@@ -3,7 +3,7 @@ id: '278'
 name: 'Kanakdurg'
 nameMarathi: 'कनकदुर्ग'
 locationAccuracy: 'approx'
-type: 'Land Fort'
+type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 altitude: 11

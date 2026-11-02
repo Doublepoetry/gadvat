@@ -4,7 +4,7 @@ name: 'Yashwantgad (Nate)'
 nameMarathi: 'यशवंतगड (नाटे)'
 coordinates: [16.6297, 73.35725]
 locationAccuracy: 'approx'
-type: 'Hill Fort'
+type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 altitude: 11
