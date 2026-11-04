@@ -14,6 +14,8 @@ notable: false
 shortDescription: 'Maratha capital; ropeway; Takmak Tok cliff'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.235,73.441'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Raigad%20Fort'
+wikidata: 'Q3626515'
+commonsCategory: 'Raigad Fort'
 images:
   - file: 'Raigad Fort Tak Mak Tok The famous cliff.JPG'
     alt: 'Takmak Tok, the sheer cliff on the edge of Raigad'
@@ -27,4 +29,12 @@ images:
     alt: 'Samadhi of Chhatrapati Shivaji Maharaj on Raigad'
     caption: 'Samadhi of Shivaji Maharaj'
     captionMarathi: 'शिवाजी महाराजांची समाधी'
+  - file: 'Raigad fort towers.jpg'
+    alt: 'Raigad fort towers'
+    caption: 'Raigad fort towers'
+    captionMarathi: ''
+  - file: 'Raigad Fort-Rigad.JPG'
+    alt: 'Raigad Fort which is situated in the near Mahad, Raigad district of Maharashtra, India'
+    caption: 'Raigad Fort which is situated in the near Mahad, Raigad district of Maharashtra, India'
+    captionMarathi: ''
 ---

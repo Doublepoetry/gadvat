@@ -12,4 +12,5 @@ notable: false
 shortDescription: 'Akole taluka'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.36,73.82'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kunjargad'
+wikidata: 'Q20573276'
 ---

@@ -12,4 +12,11 @@ notable: false
 shortDescription: 'Between the Man and Mhais rivers'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=20.67,76.77'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Balapur%20Fort'
+wikidata: 'Q4850070'
+commonsCategory: 'Balapur Fort'
+images:
+  - file: 'Annual Report of the Archaeological Survey of India 1913-14 Plate IVb (page 70 crop).jpg'
+    alt: 'Balapur Fort: Annual Report of the Archaeological Survey of India 1913-14'
+    caption: 'Annual Report of the Archaeological Survey of India 1913-14'
+    captionMarathi: ''
 ---

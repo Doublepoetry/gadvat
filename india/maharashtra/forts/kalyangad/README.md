@@ -11,4 +11,5 @@ notable: false
 shortDescription: 'Cave with water spring'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.75,74.12'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kalyangad/Nandgiri'
+wikidata: 'Q19805572'
 ---

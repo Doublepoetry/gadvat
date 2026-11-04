@@ -11,4 +11,5 @@ notable: false
 shortDescription: 'On the Godavari'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.155,77.30'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Nanded%20fort'
+wikidata: 'Q96394830'
 ---

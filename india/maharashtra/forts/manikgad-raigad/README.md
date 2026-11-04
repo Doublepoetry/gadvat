@@ -10,4 +10,10 @@ region: 'Konkan'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.80,73.20'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Manikgad%20%28Raigad%29'
+wikidata: 'Q13119866'
+images:
+  - file: 'Manikgad(Raigad).jpg'
+    alt: 'Manikgad fort from Katkarwadi'
+    caption: 'Manikgad fort from Katkarwadi'
+    captionMarathi: ''
 ---

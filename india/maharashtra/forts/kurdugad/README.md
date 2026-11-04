@@ -10,4 +10,5 @@ region: 'Konkan'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.38,73.40'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kurdugad'
+wikidata: 'Q19805995'
 ---

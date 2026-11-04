@@ -11,4 +11,5 @@ notable: false
 shortDescription: 'At Harnai, Dapoli; not in Goa state'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.81,73.09'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Goa%20Fort'
+wikidata: 'Q13116997'
 ---

@@ -11,4 +11,5 @@ notable: false
 shortDescription: 'Harnai, beside Suvarnadurg, Kanakdurg and Goa Killa'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.81,73.09'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Fattegad'
+wikidata: 'Q13119026'
 ---

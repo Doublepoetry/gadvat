@@ -11,4 +11,5 @@ builtByOrEra: 'British'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.965,72.845'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mazagon%20Fort'
+wikidata: 'Q6798200'
 ---

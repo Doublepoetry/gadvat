@@ -12,4 +12,10 @@ notable: false
 shortDescription: 'Near Junnar'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.23,73.75'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Chavand'
+wikidata: 'Q19806799'
+images:
+  - file: 'चावंड किल्ला वास्तू.jpg'
+    alt: 'Chavand: चावंड किल्ला वास्तू'
+    caption: 'चावंड किल्ला वास्तू'
+    captionMarathi: 'चावंड किल्ल्यावरील भग्न अवशेष'
 ---

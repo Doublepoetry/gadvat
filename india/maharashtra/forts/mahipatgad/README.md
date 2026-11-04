@@ -12,4 +12,11 @@ notable: false
 shortDescription: 'Khed taluka'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.87,73.55'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mahipatgad'
+wikidata: 'Q24950045'
+commonsCategory: 'Mahipatgad'
+images:
+  - file: 'Mahipatgad4.jpg'
+    alt: 'Mahipatgad4'
+    caption: 'Mahipatgad4'
+    captionMarathi: ''
 ---

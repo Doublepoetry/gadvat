@@ -11,4 +11,10 @@ notable: false
 shortDescription: 'Khed taluka'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.85,73.55'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sumargad'
+wikidata: 'Q20584295'
+images:
+  - file: 'Sumargad Fort.jpg'
+    alt: 'Sumargad Fort'
+    caption: 'Sumargad Fort'
+    captionMarathi: ''
 ---

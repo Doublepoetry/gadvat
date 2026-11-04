@@ -13,6 +13,8 @@ notable: false
 shortDescription: 'Highest fort in Pune district'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.276,73.623'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Torna%20Fort'
+wikidata: 'Q7825964'
+commonsCategory: 'Torna Fort'
 images:
   - file: 'A view of fort torna in monsoon.jpg'
     alt: 'Torna fort wrapped in monsoon cloud and green slopes'

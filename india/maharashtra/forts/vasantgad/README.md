@@ -11,4 +11,5 @@ notable: false
 shortDescription: 'Near Karad'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.30,74.15'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vasantgad'
+wikidata: 'Q99576660'
 ---

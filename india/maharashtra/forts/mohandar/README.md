@@ -10,4 +10,5 @@ region: 'North Maharashtra'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=20.45,73.90'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mohandar%20fort/Shidka%20fort'
+wikidata: 'Q96393690'
 ---

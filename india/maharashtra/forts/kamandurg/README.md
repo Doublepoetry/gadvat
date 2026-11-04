@@ -11,4 +11,5 @@ notable: false
 shortDescription: 'Vasai taluka'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.40,72.95'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kamandurg%20Fort'
+wikidata: 'Q15233143'
 ---

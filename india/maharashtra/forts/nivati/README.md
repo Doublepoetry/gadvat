@@ -11,4 +11,5 @@ notable: false
 shortDescription: 'Near Vengurla'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=15.94,73.51'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Nivati%20fort'
+wikidata: 'Q13118330'
 ---

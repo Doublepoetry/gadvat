@@ -11,4 +11,5 @@ notable: false
 shortDescription: 'Near Saputara border'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=20.55,73.80'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Hatgadh%20Fort'
+wikidata: 'Q20586402'
 ---

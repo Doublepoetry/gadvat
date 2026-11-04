@@ -11,4 +11,5 @@ notable: false
 shortDescription: 'Near Jaigad'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.30,73.25'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vijaygad%20Fort'
+wikidata: 'Q13121107'
 ---

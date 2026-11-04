@@ -10,4 +10,5 @@ region: 'Konkan'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.98,73.25'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mandangad%20fort'
+wikidata: 'Q6747808'
 ---

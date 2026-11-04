@@ -12,4 +12,5 @@ notable: false
 shortDescription: 'Jamkhed taluka'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.64,75.48'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kharda/Shivpattan%20Fort'
+wikidata: 'Q97142727'
 ---

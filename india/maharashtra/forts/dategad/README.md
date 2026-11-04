@@ -11,4 +11,6 @@ notable: false
 shortDescription: 'Patan taluka'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.40,73.85'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Dategad'
+wikidata: 'Q13117917'
+commonsCategory: 'Dategad'
 ---
