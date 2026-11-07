@@ -11,6 +11,8 @@ builtByOrEra: 'Shivaji Maharaj, 1656'
 associatedWith: 'Afzal Khan encounter, 1659'
 notable: false
 shortDescription: 'Bhavani temple; near Mahabaleshwar'
+history: >-
+  Shivaji had Pratapgad built in 1656 in the Javli country, under the direction of Moropant Trimbak Pingle, to guard the Par pass and the land along the Nira and Koyna rivers. It stands on a spur above the road between Par and Kineshwar and has two parts: a lower fort, entered by the Mahadarwaza and holding the temple of Tulja Bhavani, and an upper citadel with the Kedareshwar temple, reached past a Hanuman shrine. Bastions such as Redka and Yashwant stand on its walls. The fort's fame rests on one day, 10 November 1659. Afzal Khan, the Bijapur general sent against Shivaji, came to meet him below its walls; Shivaji killed him there, and his men then routed the Bijapur army. Afzal Khan's tomb lies at the foot of the hill. Apart from a few months, Pratapgad stayed in Maratha hands from its building until 1818, when its commander gave it up to the British without a fight during the last Anglo-Maratha war. In 1957 Jawaharlal Nehru unveiled a bronze equestrian statue of Shivaji on the upper fort.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.936,73.577'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Pratapgad'
 wikidata: 'Q3582929'
@@ -18,10 +20,25 @@ commonsCategory: 'Pratapgad'
 plan:
   outline: 'way/1569578753'
   features:
-    - 'node/13649044497'
+    - 'way/1494563058'
     - 'way/1494563057'
-    - 'way/1494563054'
     - 'way/1494563059'
+    - 'way/1494563056'
+    - 'node/13694982842'
+    - 'node/13694982841'
+    - 'node/13649044497'
+    - 'way/1494563054'
+    - 'node/13694982858'
+  paths:
+    - 'way/1494563061'
+    - 'way/1151182994'
+    - 'way/1494563060'
+    - 'way/1151182987'
+    - 'way/1494563064'
+    - 'way/1494563065'
+    - 'way/1151182995'
+    - 'way/1429135117'
+    - 'way/871662684'
 images:
   - file: 'Pratapgad The Fort of Valour.jpg'
     alt: 'Pratapgad The Fort of Valour'
