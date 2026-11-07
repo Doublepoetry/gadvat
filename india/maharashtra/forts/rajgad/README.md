@@ -11,11 +11,15 @@ altitude: 1376
 associatedWith: "Shivaji Maharaj's first capital, about 25 years"
 notable: false
 shortDescription: 'Padmavati, Suvela and Sanjivani machis'
-mainRoute:
-  ways: ['way/772034046']
-  end: 'Padmavati machi'
-  endMr: 'पद्मावती माची'
-  via: 'Chor Darwaza'
+routes:
+  - ways: ['way/772034046']
+    end: 'Padmavati machi'
+    endMr: 'पद्मावती माची'
+    via: 'Chor Darwaza'
+  - ways: ['way/1390919395']
+    end: 'Padmavati machi'
+    endMr: 'पद्मावती माची'
+    via: 'Pali Darwaza'
 history: >-
   Rajgad began as Murumbdev, a hill the young Shivaji took in the 1640s and rebuilt as his seat. With a walled citadel on the summit and three long machis, Padmavati, Suvela and Sanjivani, each with its own walls and gates, it could be held from every side, and for about 25 years it was the capital of the new Maratha state. From here Shivaji planned his campaigns against the Adilshahi and the Mughals. His wife Saibai died at Rajgad in 1659, a few months before his meeting with Afzal Khan at Pratapgad, and his son Rajaram was born here in 1670. After his escape from Agra in 1666, it was to Rajgad that Shivaji came home. In the early 1670s the capital moved to Raigad, larger and more remote, but Rajgad stayed a key fort. The Mughals under Aurangzeb took it in 1704 after a long siege and renamed it Nabishahgad; the Marathas won it back in 1707. Its Pali and Gunjavane gates, the Chor Darwaza and the Balekilla walls still stand.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.246,73.682'
