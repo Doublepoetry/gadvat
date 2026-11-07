@@ -9,4 +9,6 @@ region: 'Western Maharashtra'
 notable: false
 shortDescription: 'Man taluka'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Varugad'
+plan:
+  outline: 'way/1217176072'
 ---

@@ -11,6 +11,8 @@ shortDescription: 'Ratnagiri coast, south of the city'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Purnagad'
 wikidata: 'Q19809014'
 commonsCategory: 'Purnagad'
+plan:
+  outline: 'way/658582729'
 images:
   - file: 'Purnagad-pathway.jpg'
     alt: 'This photo is taken at the fort, Purnagad situated at 25 ksm from Ratnagiri'

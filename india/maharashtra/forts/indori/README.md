@@ -14,4 +14,6 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.73,73.72'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Indori%20fort'
 wikidata: 'Q85769387'
 commonsCategory: 'Indori Fort'
+plan:
+  outline: 'way/1158269265'
 ---

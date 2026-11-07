@@ -13,6 +13,22 @@ shortDescription: 'Earlier Kondhana; near Pune'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sinhagad'
 wikidata: 'Q3078248'
 commonsCategory: 'Sinhagad'
+plan:
+  outline: 'way/126392859'
+  features:
+    - 'node/3721058066'
+    - 'node/3721058067'
+  sources:
+    - title: 'Plan of Singurh'
+      year: '1825'
+      source: 'Lake, Sieges of the Madras Army'
+      url: 'https://commons.wikimedia.org/wiki/File:Plan_of_Singurh.jpg'
+      thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Plan_of_Singurh.jpg/250px-Plan_of_Singurh.jpg'
+    - title: 'Attack on Singhur, 1818'
+      year: '1821'
+      source: 'Blacker, Memoir of the Mahratta War'
+      url: 'https://commons.wikimedia.org/wiki/File:Attack_on_Singhur%2C_1818.jpg'
+      thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Attack_on_Singhur%2C_1818.jpg/250px-Attack_on_Singhur%2C_1818.jpg'
 images:
   - file: 'Sinhagad.jpg'
     alt: 'A Photo of Sinhagad'

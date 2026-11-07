@@ -10,6 +10,8 @@ associatedWith: 'Battle of Udgir, 1760'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Udgir%20Fort'
 wikidata: 'Q7877186'
+plan:
+  outline: 'way/361745273'
 images:
   - file: 'Udgir Fort.jpg'
     alt: 'This is Udgir fort snap I have taken in my home town Udgir in April 2009'

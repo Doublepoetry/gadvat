@@ -12,6 +12,8 @@ shortDescription: 'Flamingoes visit the mudflats nearby'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sewri%20Fort'
 wikidata: 'Q7458299'
 commonsCategory: 'Sewri Fort'
+plan:
+  outline: 'way/626249301'
 images:
   - file: 'Sewri fort courtyard.jpg'
     alt: 'Sewri Fort in Mumbai was built by the British in 1680, The fort, now in a dilapidated condition, overlooks the Mumbai…'

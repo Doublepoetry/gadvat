@@ -12,6 +12,8 @@ shortDescription: 'Hill fort at the Vetalwadi ghat in Soygaon taluka, Chhatrapat
 wikipediaLink: 'https://mr.wikipedia.org/wiki/%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B3%E0%A4%97%E0%A4%A1_%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE'
 wikidata: 'Q97142738'
 commonsCategory: 'Vetalwadi Fort'
+plan:
+  outline: 'way/1246869935'
 images:
   - file: 'Baitulwadi Fort.jpg'
     alt: 'Vetalgad (Vetalwadi): Baitulwadi fort, also known as Vetalwadi Fort or Galwada Fort or even Vasai Fort, mostly it is in…'

@@ -9,4 +9,27 @@ region: 'Western Maharashtra'
 notable: false
 shortDescription: 'Inside Koyna sanctuary; reached by boat across Shivsagar lake'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vasota%20Fort/Vyaghragad'
+plan:
+  sources:
+    - title: 'Plan of Wassota and Sattara, 1818'
+      year: '1821'
+      source: 'Blacker, Memoir of the Mahratta War'
+      url: 'https://commons.wikimedia.org/wiki/File:Wossota_%26_Sattara.jpg'
+      thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Wossota_%26_Sattara.jpg/250px-Wossota_%26_Sattara.jpg'
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Vasota-fort'
+  facts:
+    - kind: 'gate'
+      name: 'Two entrances'
+    - kind: 'temple'
+      name: 'Hanuman Temple'
+    - kind: 'other'
+      name: 'Kalkaiche Thane'
+    - kind: 'temple'
+      name: 'Mahadeo Temple'
+    - kind: 'machi'
+      name: 'Machi'
+    - kind: 'water'
+      name: 'Joint cisterns'
+    - kind: 'other'
+      name: 'Babukada'
 ---

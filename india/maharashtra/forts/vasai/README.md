@@ -15,6 +15,16 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.331,72.815'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vasai%20Fort/Bassein%20Fort'
 wikidata: 'Q3230299'
 commonsCategory: 'Vasai Fort'
+plan:
+  outline: 'way/122375191'
+  features:
+    - 'node/1203395725'
+  sources:
+    - title: 'Fortaleza de Baçaim'
+      year: '1635'
+      source: 'Bocarro and Resende, Livro das Plantas'
+      url: 'https://commons.wikimedia.org/wiki/File:Fortaleza_de_bacaim.jpg'
+      thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Fortaleza_de_bacaim.jpg/250px-Fortaleza_de_bacaim.jpg'
 images:
   - file: 'Bassein Fort entrance.jpg'
     alt: 'The Bassein Fort is a fort near Vasai, just north of Mumbai on the mainland just north of the Bombay archipelago'

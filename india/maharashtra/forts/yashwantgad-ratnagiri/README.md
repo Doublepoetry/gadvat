@@ -14,6 +14,8 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=16.6297,73.35725'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Yeshwantgad'
 wikidata: 'Q11955498'
 commonsCategory: 'Yeshwantgad'
+plan:
+  outline: 'way/1019628964'
 images:
   - file: 'Rede Ganapti1.JPG'
     alt: 'Yashwantgad (Nate): This is the famous Ganapati found near the Rede fort'

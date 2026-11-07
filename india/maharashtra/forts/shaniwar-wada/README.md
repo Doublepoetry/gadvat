@@ -13,6 +13,15 @@ shortDescription: 'Fortified palace rather than a fort'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Shaniwar%20Wada'
 wikidata: 'Q1351060'
 commonsCategory: 'Shaniwar Wada'
+plan:
+  outline: 'way/1145089204'
+  features:
+    - 'node/10696603208'
+    - 'node/13130497968'
+    - 'node/13130497973'
+    - 'node/13130497975'
+    - 'node/2868930214'
+    - 'way/327073026'
 images:
   - file: 'Pune ShaniwarWada DelhiGate.jpg'
     alt: 'The famous Delhi Gate at the Shaniwar Wada (the fortress of the Peshwas, now ruined except for the ramparts) at Pune'

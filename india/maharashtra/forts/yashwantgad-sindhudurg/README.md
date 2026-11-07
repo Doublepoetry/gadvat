@@ -11,6 +11,8 @@ shortDescription: 'Redi; another Yashwantgad is at Nate (Ratnagiri) — check wh
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Yashwantgad%20Fort'
 wikidata: 'Q19899114'
 commonsCategory: 'Yashwantgad Fort'
+plan:
+  outline: 'way/407688171'
 images:
   - file: 'Redi Fort 3.JPG'
     alt: 'Yashwantgad Fort'

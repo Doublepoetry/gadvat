@@ -11,6 +11,8 @@ shortDescription: 'Near Trimbak'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhaskargad'
 wikidata: 'Q28174165'
 commonsCategory: 'Bhaskargad'
+plan:
+  outline: 'way/1390924651'
 images:
   - file: 'Bhaskargad.jpg'
     alt: 'Bhaskargad'

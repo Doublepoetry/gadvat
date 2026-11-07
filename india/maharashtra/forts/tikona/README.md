@@ -11,6 +11,12 @@ shortDescription: 'Triangular hill near Pawna lake'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Tikona'
 wikidata: 'Q3633183'
 commonsCategory: 'Tikona'
+plan:
+  outline: 'way/83510498'
+  features:
+    - 'way/1174147646'
+    - 'way/83672406'
+    - 'node/974330624'
 images:
   - file: 'Tikona Panorama.jpg'
     alt: 'View of Tikona Fort from Hadashi Dam'

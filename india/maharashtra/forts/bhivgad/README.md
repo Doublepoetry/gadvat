@@ -11,4 +11,11 @@ notable: false
 shortDescription: 'Near Karjat'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.95,73.30'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhivgad%20Fort'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Bhivgad(Bhimgad)-fort'
+  facts:
+    - kind: 'cave'
+      name: 'Cave'
+    - kind: 'water'
+      name: '2 rock-cut water tanks'
 ---

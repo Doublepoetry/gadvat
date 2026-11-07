@@ -8,4 +8,13 @@ notable: false
 shortDescription: 'Location not confirmed'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=Kankrala%20Maharashtra'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kankrala'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Kankrala-fort'
+  facts:
+    - kind: 'water'
+      name: 'Cistern'
+    - kind: 'water'
+      name: 'Water tanks'
+    - kind: 'structure'
+      name: 'Plinths'
 ---

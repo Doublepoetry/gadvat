@@ -12,6 +12,14 @@ shortDescription: 'Near Chaul'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Revdanda%20fort'
 wikidata: 'Q24909257'
 commonsCategory: 'Revdanda Fort'
+plan:
+  outline: 'way/658563498'
+  sources:
+    - title: 'Portuguese fortress of Chaul'
+      year: '1635'
+      source: 'Bocarro and Resende, Livro das Plantas'
+      url: 'https://commons.wikimedia.org/wiki/File:Portuguese_Fortress_of_Chaul.jpg'
+      thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Portuguese_Fortress_of_Chaul.jpg/250px-Portuguese_Fortress_of_Chaul.jpg'
 images:
   - file: 'Revdanda Fort outer walls 01.JPG'
     alt: 'Outer walls of Revdanda forst as seen from Revdanda beach'

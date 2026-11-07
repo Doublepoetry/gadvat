@@ -15,6 +15,11 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.943,75.213'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Daulatabad%20Fort'
 wikidata: 'Q88667786'
 commonsCategory: 'Daulatabad Fort'
+plan:
+  outline: 'way/1246827867'
+  features:
+    - 'node/13249787002'
+    - 'node/13249784954'
 images:
   - file: 'Daulatabad Fort -Aurangabad -Maharastra -DSC001.jpg'
     alt: 'Daulatabad Prison, Daulatabad Fort'

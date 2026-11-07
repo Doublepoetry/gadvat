@@ -12,6 +12,10 @@ shortDescription: 'On a hillock in Sion'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sion%20Hillock%20Fort'
 wikidata: 'Q7525357'
 commonsCategory: 'Sion Fort'
+plan:
+  outline: 'way/431512593'
+  features:
+    - 'node/7192414641'
 images:
   - file: 'Structure at Sion Fort.jpg'
     alt: 'Sion Hillock Fort: Structure at Sion Fort'

@@ -11,6 +11,19 @@ notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Asheri%20Fort'
 wikidata: 'Q13115569'
 commonsCategory: 'Asheri Fort'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Asherigad-fort'
+  facts:
+    - kind: 'structure'
+      name: 'Settlement remains'
+    - kind: 'cave'
+      name: 'Cave'
+    - kind: 'water'
+      name: 'Square water tank'
+    - kind: 'water'
+      name: 'Two unfinished tanks'
+    - kind: 'bastion'
+      name: 'Bastion'
 images:
   - file: 'Asheri Fort.jpg'
     alt: 'Asheri Fort'

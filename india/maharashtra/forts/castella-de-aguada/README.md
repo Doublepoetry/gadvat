@@ -14,6 +14,10 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.042,72.819'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Castella%20de%20Aguada'
 wikidata: 'Q5049681'
 commonsCategory: 'Castella de Aguada'
+plan:
+  outline: 'way/654567861'
+  features:
+    - 'node/346612688'
 images:
   - file: 'Castella de Aguada 7.jpg'
     alt: 'Castella de Aguada a Portuguese fort in Bandra, Mumbai, now in ruins'

@@ -15,6 +15,10 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.281,73.978'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Purandar%20fort'
 wikidata: 'Q3824072'
 commonsCategory: 'Purandar Fort'
+plan:
+  outline: 'way/281798382'
+  features:
+    - 'way/281798401'
 images:
   - file: 'Purandar Fort - AB.jpg'
     alt: 'Purandar Fort, Pune district, Maharashtra'

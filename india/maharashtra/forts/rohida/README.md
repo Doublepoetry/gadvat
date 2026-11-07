@@ -11,6 +11,8 @@ shortDescription: 'Bhor'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Rohida%20fort'
 wikidata: 'Q19895881'
 commonsCategory: 'Rohida Fort'
+plan:
+  outline: 'way/174216367'
 images:
   - file: 'Rohida 1930168465.jpg'
     alt: 'w:Rohida fort / Vichitragad Fort'

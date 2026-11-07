@@ -14,6 +14,17 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=20.75308,74.06664'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Mora_fort'
 wikidata: 'Q24951603'
 commonsCategory: 'Mora Fort'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Moragad-fort'
+  facts:
+    - kind: 'cave'
+      name: 'Cave'
+    - kind: 'water'
+      name: 'Cisterns'
+    - kind: 'water'
+      name: 'Reservoir'
+    - kind: 'structure'
+      name: 'Residential building remains'
 images:
   - file: 'Mora fort.jpg'
     alt: 'Moragad: Mora fort'

@@ -11,6 +11,10 @@ shortDescription: 'Near Narayangaon'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Narayangad'
 wikidata: 'Q6965545'
 commonsCategory: 'Narayangad'
+plan:
+  outline: 'way/1350357777'
+  features:
+    - 'node/12492226897'
 images:
   - file: 'Narayangad.jpg'
     alt: 'Narayangad: self photographed'

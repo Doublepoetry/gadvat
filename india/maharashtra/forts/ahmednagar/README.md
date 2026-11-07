@@ -13,6 +13,10 @@ shortDescription: 'Nehru wrote The Discovery of India while held here, 1942–45
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ahmednagar%20Fort'
 wikidata: 'Q4696135'
 commonsCategory: 'Ahmednagar Fort'
+plan:
+  outline: 'way/102950579'
+  features:
+    - 'way/1512036758'
 images:
   - file: 'Ahmednagar Fort Main Gate.jpg'
     alt: 'Ahmednagar Fort Main Gate'

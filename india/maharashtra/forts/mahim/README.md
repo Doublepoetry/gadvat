@@ -13,6 +13,11 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.042,72.838'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mahim%20Fort'
 wikidata: 'Q3633207'
 commonsCategory: 'Mahim Fort'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Mahim%20Fort-fort'
+  facts:
+    - kind: 'bastion'
+      name: 'Bastions'
 images:
   - file: 'Mahim Fort 3.jpg'
     alt: 'Mahim Fort, a 17th century British fort in Mahim, Mumbai'

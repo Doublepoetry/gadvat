@@ -13,4 +13,6 @@ shortDescription: 'At Pedgaon on the Bhima river'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bahadur%20Fort'
 wikidata: 'Q76834606'
 commonsCategory: 'Bahadurgad'
+plan:
+  outline: 'way/1246450985'
 ---

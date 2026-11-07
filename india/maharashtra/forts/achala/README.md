@@ -14,6 +14,13 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=20.43172,73.81525'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Achala_Fort'
 wikidata: 'Q38251137'
 commonsCategory: 'Achala Fort'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Achala-fort'
+  facts:
+    - kind: 'water'
+      name: 'Cisterns'
+    - kind: 'temple'
+      name: 'Temple'
 images:
   - file: 'Achal Killa.jpg'
     alt: 'Achala Fort: Achal Killa Nashik'

@@ -15,6 +15,20 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.300,72.964'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Janjira%20fort%20%28Raigad%29'
 wikidata: 'Q301996'
 commonsCategory: 'Murud-Janjira'
+plan:
+  outline: 'way/19798705'
+  features:
+    - 'node/2712559148'
+    - 'way/265621030'
+    - 'way/265621045'
+    - 'way/313374677'
+    - 'way/265621386'
+  sources:
+    - title: 'Plan and view of Gingerah'
+      year: '1784'
+      source: 'A. Werner, BnF'
+      url: 'https://commons.wikimedia.org/wiki/File:Plan_and_view_of_Gingerah%2C_commonly_called_Donda_Rajapore_on_the_Malabar_coast_in_Lat._18%C2%B0.16%27N._-_by_A._Werner_%3B_engrav%27d_by_P._Begbie_-_btv1b53258353m.jpg'
+      thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Plan_and_view_of_Gingerah%2C_commonly_called_Donda_Rajapore_on_the_Malabar_coast_in_Lat._18%C2%B0.16%27N._-_by_A._Werner_%3B_engrav%27d_by_P._Begbie_-_btv1b53258353m.jpg/250px-Plan_and_view_of_Gingerah%2C_commonly_called_Donda_Rajapore_on_the_Malabar_coast_in_Lat._18%C2%B0.16%27N._-_by_A._Werner_%3B_engrav%27d_by_P._Begbie_-_btv1b53258353m.jpg'
 images:
   - file: 'Fort Janjira Unconquered.JPG'
     alt: 'Fort Janjira Unconquered'

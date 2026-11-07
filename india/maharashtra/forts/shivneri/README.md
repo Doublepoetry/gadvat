@@ -14,6 +14,10 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.199,73.859'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Shivneri'
 wikidata: 'Q3520074'
 commonsCategory: 'Shivneri Fort'
+plan:
+  outline: 'way/198116052'
+  features:
+    - 'node/5503345161'
 images:
   - file: 'Shivneri fort1.JPG'
     alt: 'Shivneri, a 17th-century fort near Junnar, India'

@@ -10,6 +10,13 @@ notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Tandulwadi%20fort'
 wikidata: 'Q24929786'
 commonsCategory: 'Tandulwadi Fort'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Tandulwadi-fort'
+  facts:
+    - kind: 'water'
+      name: 'Square pond'
+    - kind: 'water'
+      name: 'Water cisterns'
 images:
   - file: 'Tandulwadi fort.jpg'
     alt: 'Tandulwadi fort seen from Tandulwadi village'

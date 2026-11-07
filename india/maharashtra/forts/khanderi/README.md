@@ -12,6 +12,8 @@ shortDescription: 'Island fort with lighthouse; fought over with the British and
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Khanderi'
 wikidata: 'Q3827817'
 commonsCategory: 'Khanderi'
+plan:
+  outline: 'way/281255137'
 images:
   - file: 'The Lighthouse, Khanderi Fort.jpg'
     alt: 'Khanderi Fort, Mumbai'

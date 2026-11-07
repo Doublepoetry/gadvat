@@ -12,6 +12,8 @@ shortDescription: 'Looks over Mahim bay and the Sea Link'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Worli%20Fort'
 wikidata: 'Q5218318'
 commonsCategory: 'Worli Fort'
+plan:
+  outline: 'way/53361712'
 images:
   - file: 'Worli Fort Mumbai.jpg'
     alt: 'Fort situated within Worli Koliwada area'

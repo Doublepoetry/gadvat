@@ -11,6 +11,10 @@ shortDescription: 'Twin of Vandan (Chandan–Vandan)'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Chandan%20Fort'
 wikidata: 'Q24951772'
 commonsCategory: 'Chandan Fort'
+plan:
+  outline: 'way/1216323730'
+  features:
+    - 'node/5458502403'
 images:
   - file: 'Chandan Fort5.jpg'
     alt: 'Chandan Fort: Author : CC Marathe'

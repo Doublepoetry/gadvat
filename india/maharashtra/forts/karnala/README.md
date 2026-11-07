@@ -11,6 +11,8 @@ shortDescription: 'Inside Karnala Bird Sanctuary; thumb-shaped pinnacle'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Karnala%20Fort'
 wikidata: 'Q3827807'
 commonsCategory: 'Karnala Fort'
+plan:
+  outline: 'way/314366083'
 images:
   - file: 'Yash.jpg'
     alt: 'Entrance to Karnala fort, Maharashtra, India'

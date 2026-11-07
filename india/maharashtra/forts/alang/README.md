@@ -12,6 +12,17 @@ shortDescription: 'Part of the Alang–Madan–Kulang trio, among the hardest tr
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Alang%20Fort'
 wikidata: 'Q3827841'
 commonsCategory: 'Alang Fort'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Alang-fort'
+  facts:
+    - kind: 'cave'
+      name: 'Two caves'
+    - kind: 'water'
+      name: '11 water cisterns'
+    - kind: 'structure'
+      name: 'Building remains'
+    - kind: 'temple'
+      name: 'Temple'
 images:
   - file: 'Alang Traverse 1.jpg'
     alt: 'This is the long Traverse we need to take to reach the top of Alang fort'

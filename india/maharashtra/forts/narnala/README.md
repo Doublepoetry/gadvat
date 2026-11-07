@@ -13,6 +13,8 @@ shortDescription: 'Melghat; many gateways'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Narnala'
 wikidata: 'Q3824064'
 commonsCategory: 'Narnala Fort'
+plan:
+  outline: 'way/1098608504'
 images:
   - file: 'Narnala fort click.jpg'
     alt: 'Narnala: The nice and creative place ever i seen'

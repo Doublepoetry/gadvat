@@ -11,6 +11,10 @@ shortDescription: 'Igatpuri taluka'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kavnai%20fort'
 wikidata: 'Q24943532'
 commonsCategory: 'Kavnai Fort'
+plan:
+  outline: 'way/1390933694'
+  features:
+    - 'way/1390933695'
 images:
   - file: 'Kavnai fort1.jpg'
     alt: 'Kavnai fort: The water Tank on the fort'

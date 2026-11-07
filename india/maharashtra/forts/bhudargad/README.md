@@ -9,4 +9,6 @@ region: 'Western Maharashtra'
 notable: false
 shortDescription: 'Bhairavnath temple; lake on top'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhudargad'
+plan:
+  outline: 'way/1019350287'
 ---

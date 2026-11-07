@@ -9,4 +9,27 @@ region: 'North Maharashtra'
 notable: false
 shortDescription: 'Chandwad range'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Rajdher%20fort'
+plan:
+  sources:
+    - title: 'Plan of attack on Rajdeir, 13 Apr 1818'
+      year: '1821'
+      source: 'Blacker, Memoir of the Mahratta War'
+      url: 'https://commons.wikimedia.org/wiki/File:Plan_of_attack_on_Rajdeir%2C_13_Apr_1818.jpg'
+      thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Plan_of_attack_on_Rajdeir%2C_13_Apr_1818.jpg/250px-Plan_of_attack_on_Rajdeir%2C_13_Apr_1818.jpg'
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Rajdher-fort'
+  facts:
+    - kind: 'gate'
+      name: 'Entrance'
+    - kind: 'structure'
+      name: 'Mansion remains'
+    - kind: 'cave'
+      name: 'Two caves'
+    - kind: 'water'
+      name: 'Well'
+    - kind: 'water'
+      name: 'Two ponds'
+    - kind: 'temple'
+      name: 'Shiva Temple'
+    - kind: 'water'
+      name: 'Water tanks'
 ---

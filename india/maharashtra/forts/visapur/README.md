@@ -12,6 +12,17 @@ shortDescription: 'Twin of Lohagad'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Visapur%20Fort'
 wikidata: 'Q14238582'
 commonsCategory: 'Visapur Fort'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Visapur-fort'
+  facts:
+    - kind: 'structure'
+      name: 'Grinding wheel'
+    - kind: 'bastion'
+      name: 'West bastion'
+    - kind: 'structure'
+      name: 'Residential remains'
+    - kind: 'structure'
+      name: 'Fountain'
 images:
   - file: 'Fortification wall at visapur.jpg'
     alt: 'Walls of Visapur fort, Maharashtra, India'

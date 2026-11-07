@@ -11,6 +11,8 @@ notable: false
 shortDescription: 'Island near Khanderi'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Underi'
 wikidata: 'Q7883706'
+plan:
+  outline: 'way/658558581'
 images:
   - file: 'Cannons at Underi fort 12.jpg'
     alt: 'Cannons at Underi fort'

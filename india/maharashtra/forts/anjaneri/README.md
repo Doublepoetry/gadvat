@@ -14,6 +14,17 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.92,73.57'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Anjaneri%20Fort'
 wikidata: 'Q4765772'
 commonsCategory: 'Anjaneri'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Anjaneri-fort'
+  facts:
+    - kind: 'cave'
+      name: 'Jain Caves'
+    - kind: 'temple'
+      name: 'Anjani Mata Temple'
+    - kind: 'cave'
+      name: 'Sita Cave'
+    - kind: 'temple'
+      name: 'Anjani Mata Temple (Citadel)'
 images:
   - file: 'Anjineri fort Nasik.jpg'
     alt: 'Anjaneri Fort: Anjineri fort Nasik'

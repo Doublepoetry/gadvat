@@ -12,6 +12,8 @@ shortDescription: 'At the Shastri river mouth; lighthouse nearby'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Jaigad%20Fort'
 wikidata: 'Q6123540'
 commonsCategory: 'Jaigad Fort'
+plan:
+  outline: 'way/197388521'
 images:
   - file: 'Jaigad-Fort-Ratnagiri.JPG'
     alt: 'Jaigad Fort, Ratnagiri'

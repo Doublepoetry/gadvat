@@ -13,6 +13,8 @@ shortDescription: 'Overlooks Vasai creek'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ghodbunder%20Fort'
 wikidata: 'Q2724028'
 commonsCategory: 'Ghodbunder Fort'
+plan:
+  outline: 'way/626407354'
 images:
   - file: 'Ghodbunder Fort courtyard.jpg'
     alt: 'Ghodbunder Fort: Godhbunder fort'

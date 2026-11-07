@@ -15,6 +15,13 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.936,73.577'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Pratapgad'
 wikidata: 'Q3582929'
 commonsCategory: 'Pratapgad'
+plan:
+  outline: 'way/1569578753'
+  features:
+    - 'node/13649044497'
+    - 'way/1494563057'
+    - 'way/1494563054'
+    - 'way/1494563059'
 images:
   - file: 'Pratapgad The Fort of Valour.jpg'
     alt: 'Pratapgad The Fort of Valour'

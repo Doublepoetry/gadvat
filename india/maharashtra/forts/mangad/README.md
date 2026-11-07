@@ -9,4 +9,23 @@ region: 'Konkan'
 notable: false
 shortDescription: 'Near Mangaon'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mangad%20Fort/Fort%20Mangad'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Mangad-fort'
+  facts:
+    - kind: 'gate'
+      name: 'Main gate'
+    - kind: 'bastion'
+      name: 'Bastions'
+    - kind: 'gate'
+      name: 'Ruined doorway'
+    - kind: 'cave'
+      name: 'Cave'
+    - kind: 'water'
+      name: 'Water tanks'
+    - kind: 'water'
+      name: 'Six rock-cut water tanks'
+    - kind: 'structure'
+      name: 'Mansion'
+    - kind: 'temple'
+      name: 'Ruined temple'
 ---

@@ -12,6 +12,8 @@ shortDescription: 'Lies in Goa state, just across the border'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Terekhol%20Fort'
 wikidata: 'Q4121270'
 commonsCategory: 'Fort Tiracol'
+plan:
+  outline: 'way/1157983652'
 images:
   - file: 'Terekhol Fort Entrance.JPG'
     alt: 'Terekhol Heritage Resort Entrance'

@@ -10,6 +10,8 @@ notable: false
 shortDescription: 'Near Wai'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vairatgad%20Fort'
 wikidata: 'Q13121299'
+plan:
+  outline: 'way/1216323732'
 images:
   - file: 'Vairatgad from Bhuinj 01.jpg'
     alt: 'Vairatgad from Bhuinj'

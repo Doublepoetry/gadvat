@@ -14,6 +14,10 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.816,76.294'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Naldurg%20Fort'
 wikidata: 'Q24908269'
 commonsCategory: 'Naldurg Fort'
+plan:
+  outline: 'way/281999126'
+  features:
+    - 'node/2859557146'
 images:
   - file: 'Main Entrance, Naldurg fort.jpg'
     alt: 'Main entrance to Naldurg fort'

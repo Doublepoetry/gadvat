@@ -14,6 +14,8 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=21.33701,79.31576'
 wikipediaLink: 'https://mr.wikipedia.org/wiki/%E0%A4%A8%E0%A4%97%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A3'
 wikidata: 'Q97340396'
 commonsCategory: 'Nagardhan Fort'
+plan:
+  outline: 'way/388406123'
 images:
   - file: 'Nagardhan Fort.jpg'
     alt: 'Nagardhan Fort'

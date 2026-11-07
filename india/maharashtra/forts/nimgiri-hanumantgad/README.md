@@ -11,4 +11,6 @@ notable: false
 shortDescription: 'Junnar'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Nimgiri-Hanumantgad%20fort'
 wikidata: 'Q13118310'
+plan:
+  outline: 'way/1462367607'
 ---

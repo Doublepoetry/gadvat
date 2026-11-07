@@ -10,4 +10,6 @@ builtByOrEra: 'Portuguese'
 notable: false
 shortDescription: 'Near Uran'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Dronagiri%20Fort'
+plan:
+  outline: 'way/966029979'
 ---

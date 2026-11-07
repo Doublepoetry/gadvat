@@ -10,4 +10,6 @@ notable: false
 shortDescription: 'On the Godavari'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Nanded%20fort'
 wikidata: 'Q96394830'
+plan:
+  outline: 'way/826268915'
 ---

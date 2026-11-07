@@ -14,6 +14,13 @@ shortDescription: 'Called the Eastern Gibraltar; underwater wall'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vijaydurg%20Fort'
 wikidata: 'Q3827850'
 commonsCategory: 'Vijaydurg'
+plan:
+  sources:
+    - title: 'Plan du fort de Geriah, 1756'
+      year: '1756'
+      source: 'BnF'
+      url: 'https://commons.wikimedia.org/wiki/File:Plan_du_fort_de_Geriah_pris_par_l%27escadre_angloise_le_13_f%C3%A9vrier_1756_-_btv1b53258344n.jpg'
+      thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Plan_du_fort_de_Geriah_pris_par_l%27escadre_angloise_le_13_f%C3%A9vrier_1756_-_btv1b53258344n.jpg/250px-Plan_du_fort_de_Geriah_pris_par_l%27escadre_angloise_le_13_f%C3%A9vrier_1756_-_btv1b53258344n.jpg'
 images:
   - file: 'Bastions of vijaydurg.jpg'
     alt: 'Bastions of Vijaydurg'

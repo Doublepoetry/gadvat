@@ -10,4 +10,6 @@ notable: false
 shortDescription: 'Gadhinglaj taluka'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Samangad'
 wikidata: 'Q13121907'
+plan:
+  outline: 'way/1098338541'
 ---

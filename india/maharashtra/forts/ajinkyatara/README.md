@@ -15,6 +15,14 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.672,73.997'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ajinkyatara'
 wikidata: 'Q4699755'
 commonsCategory: 'Ajinkyatara'
+plan:
+  outline: 'way/218693444'
+  sources:
+    - title: 'Plan of Wassota and Sattara, 1818'
+      year: '1821'
+      source: 'Blacker, Memoir of the Mahratta War'
+      url: 'https://commons.wikimedia.org/wiki/File:Wossota_%26_Sattara.jpg'
+      thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Wossota_%26_Sattara.jpg/250px-Wossota_%26_Sattara.jpg'
 images:
   - file: 'Main Gateway, Ajinkyatara 02.jpg'
     alt: 'Main Gateway, Ajinkyatara'

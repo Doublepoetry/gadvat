@@ -12,4 +12,11 @@ notable: false
 shortDescription: 'Huge sheer rock face; base village Dehene, Shahapur taluka'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.43,73.62'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ajobagad%20Fort'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Ajoba-fort'
+  facts:
+    - kind: 'cave'
+      name: 'Luv Kush Cave'
+    - kind: 'other'
+      name: 'Cradle of Sitamai'
 ---

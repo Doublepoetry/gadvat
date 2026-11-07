@@ -11,6 +11,10 @@ shortDescription: 'Lighthouse inside the fort'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Devgad%20fort'
 wikidata: 'Q85756615'
 commonsCategory: 'Devgad'
+plan:
+  outline: 'way/658582733'
+  features:
+    - 'way/1108276259'
 images:
   - file: 'Devgad fort.JPG'
     alt: 'Devgad fort fighting with Sea waves for centuries'

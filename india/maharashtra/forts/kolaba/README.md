@@ -14,6 +14,11 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.634,72.864'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kolaba%20Fort'
 wikidata: 'Q3824083'
 commonsCategory: 'Kolaba Fort'
+plan:
+  outline: 'way/279966812'
+  features:
+    - 'node/13404030709'
+    - 'node/13404030704'
 images:
   - file: 'Kolabafort west side.jpg'
     alt: 'Kolaba fort - 1'

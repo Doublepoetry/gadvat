@@ -10,4 +10,6 @@ notable: false
 shortDescription: 'Phaltan taluka'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Santoshgad'
 wikidata: 'Q13121689'
+plan:
+  outline: 'way/1217178858'
 ---

@@ -12,6 +12,14 @@ shortDescription: 'Next to Siddheshwar lake'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Solapur%20Fort%20%28Solapur%29'
 wikidata: 'Q4902107'
 commonsCategory: 'Solapur Bhuikot Killa'
+plan:
+  outline: 'way/134016348'
+  sources:
+    - title: 'Plan of the attack on Sholapore'
+      year: '1880?'
+      source: 'Unclear; Commons dates it 1880'
+      url: 'https://commons.wikimedia.org/wiki/File:Plan_of_the_Attack_on_Sholapore.jpg'
+      thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Plan_of_the_Attack_on_Sholapore.jpg/250px-Plan_of_the_Attack_on_Sholapore.jpg'
 images:
   - file: 'Hatti Darwaja.jpg'
     alt: 'Solapur Fort (Solapur): This was the main entrance for the fort with fortifications to even keep away elephants from…'

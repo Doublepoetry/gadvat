@@ -15,6 +15,13 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.246,73.682'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Rajgad%20Fort'
 wikidata: 'Q7286112'
 commonsCategory: 'Rajgad Fort'
+plan:
+  outline: 'way/1569578752'
+  features:
+    - 'node/13299455335'
+    - 'way/1056222957'
+    - 'way/1450009803'
+    - 'way/1450009809'
 images:
   - file: 'Bali Khila Rajgad Maharashtra.jpg'
     alt: 'Bali Khila- the highest part of the Rajgad fort, which means "citadel"'

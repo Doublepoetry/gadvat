@@ -11,4 +11,15 @@ notable: false
 shortDescription: 'Near Pali'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.53,73.27'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mrugagad'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Mrugagad-fort'
+  facts:
+    - kind: 'cave'
+      name: 'Cave'
+    - kind: 'water'
+      name: 'Water tanks'
+    - kind: 'water'
+      name: 'Pond'
+    - kind: 'structure'
+      name: 'House remains'
 ---

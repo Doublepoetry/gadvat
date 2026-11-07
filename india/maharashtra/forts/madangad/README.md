@@ -11,6 +11,13 @@ shortDescription: 'Part of Alang–Madan–Kulang'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Madangad%20Fort'
 wikidata: 'Q6726455'
 commonsCategory: 'Madangad'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort'
+  facts:
+    - kind: 'water'
+      name: 'Two water tanks'
+    - kind: 'cave'
+      name: 'Cave'
 images:
   - file: 'Madan.jpg'
     alt: 'Madangad Fort: Madan is fort in Nasik region in Maharashtra state in India'

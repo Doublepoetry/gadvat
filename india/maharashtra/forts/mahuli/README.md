@@ -9,4 +9,23 @@ region: 'Konkan'
 notable: false
 shortDescription: 'Shahapur; highest point in Thane district'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mahuli'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Mahuli-fort'
+  facts:
+    - kind: 'water'
+      name: 'Water cisterns'
+    - kind: 'structure'
+      name: 'Gatehouses'
+    - kind: 'gate'
+      name: 'Maha Darwaja'
+    - kind: 'temple'
+      name: 'Mahadev Temple'
+    - kind: 'structure'
+      name: 'Palace remains'
+    - kind: 'water'
+      name: 'Lake'
+    - kind: 'other'
+      name: 'Jamun Bag'
+    - kind: 'gate'
+      name: 'Kalyan Darwaja'
 ---

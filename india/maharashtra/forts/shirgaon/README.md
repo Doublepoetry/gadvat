@@ -12,6 +12,17 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.70,72.72'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Shirgaon%20Fort'
 wikidata: 'Q6493909'
 commonsCategory: 'Shirgaon Fort'
+plan:
+  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Shirgaon-fort'
+  facts:
+    - kind: 'bastion'
+      name: '5 bastions'
+    - kind: 'gate'
+      name: 'Main entrance'
+    - kind: 'structure'
+      name: 'Pedestal'
+    - kind: 'gate'
+      name: 'West entrance'
 images:
   - file: 'शिरगावचा किल्ला.jpg'
     alt: 'Fort at Shirgaon'

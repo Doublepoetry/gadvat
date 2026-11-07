@@ -15,6 +15,13 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=16.811,74.110'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Panhala%20Fort'
 wikidata: 'Q7131008'
 commonsCategory: 'Panhala Fort'
+plan:
+  outline: 'way/120880303'
+  features:
+    - 'node/13330046393'
+    - 'node/1333684517'
+    - 'node/4593955898'
+    - 'node/4593975954'
 images:
   - file: 'Remotest Rampart on Panhala.jpg'
     alt: 'Panhala bastion'
