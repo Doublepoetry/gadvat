@@ -20,21 +20,35 @@ plan:
   features:
     - 'node/13299455335'
     - 'way/1056222957'
-    - 'way/1450009803'
-    - 'way/1450009809'
     - 'way/1056222953'
     - 'way/1056222952'
-    - 'way/1056222954'
     - 'way/1056222956'
-    - 'way/1057270312'
-    - 'way/1057294124'
-    - 'way/1057270873'
     - 'node/12875048042'
     - 'node/12875048043'
     - 'node/9717368766'
-    - 'node/9717368764'
-    - 'node/9717368765'
     - 'node/14251347888'
+  paths:
+    - 'way/1151105637'
+    - 'way/772034047'
+    - 'way/868208162'
+    - 'way/1530537234'
+    - 'way/1565104363'
+    - 'way/1151102843'
+    - 'way/1450009813'
+    - 'way/1450009815'
+    - 'way/897141529'
+    - 'way/1390919395'
+    - 'way/772034048'
+  machis:
+    - name: 'Padmavati machi'
+      mr: 'पद्मावती माची'
+      at: [18.2505, 73.683]
+    - name: 'Suvela machi'
+      mr: 'सुवेळा माची'
+      at: [18.2418, 73.688]
+    - name: 'Sanjivani machi'
+      mr: 'संजीवनी माची'
+      at: [18.2425, 73.6765]
 images:
   - file: 'Bali Khila Rajgad Maharashtra.jpg'
     alt: 'Bali Khila- the highest part of the Rajgad fort, which means "citadel"'
