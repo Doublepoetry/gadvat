@@ -42,13 +42,13 @@ plan:
   machis:
     - name: 'Padmavati machi'
       mr: 'पद्मावती माची'
-      at: [18.2508, 73.6822]
+      at: [18.2522, 73.6849]
     - name: 'Suvela machi'
       mr: 'सुवेळा माची'
-      at: [18.2418, 73.688]
+      at: [18.2408, 73.6955]
     - name: 'Sanjivani machi'
       mr: 'संजीवनी माची'
-      at: [18.2425, 73.6765]
+      at: [18.24, 73.6715]
 images:
   - file: 'Bali Khila Rajgad Maharashtra.jpg'
     alt: 'Bali Khila- the highest part of the Rajgad fort, which means "citadel"'
