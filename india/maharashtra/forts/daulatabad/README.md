@@ -11,6 +11,8 @@ builtByOrEra: 'Yadavas, 12th century; renamed by Muhammad bin Tughluq, 1327'
 associatedWith: 'Yadava capital Devagiri'
 notable: false
 shortDescription: 'Chand Minar; moat and dark tunnel (andheri)'
+history: >-
+  Daulatabad began as Devagiri, the hill the Yadava king Bhillama V fortified in the late 12th century as the capital of his kingdom. Its lower slopes were cut into sheer scarps and ringed by a moat, and the one way up to the citadel ran through a dark rock-cut tunnel, the Andheri. In 1296 Alauddin Khalji raided Devagiri and forced its king Ramachandra to pay tribute, and in 1317 the Delhi Sultanate annexed it, ending Yadava rule. In 1327 Muhammad bin Tughluq renamed it Daulatabad and made it his capital, ordering much of Delhi's population to move south; within a few years the plan had failed and the court went back. The fort passed to the Bahmanis, who raised the Chand Minar in the 15th century, and then to the Nizam Shahis of Ahmadnagar, who built most of the walls that stand today. The Mughals took it in 1633 after a long siege, and Abul Hasan, the last Qutb Shahi king of Golconda, is said to have been held in its Chini Mahal. Its three rings of walls, the moat, the Andheri, the Chand Minar and the great cannons on the summit remain.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.943,75.213'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Daulatabad%20Fort'
 wikidata: 'Q88667786'
@@ -20,6 +22,28 @@ plan:
   features:
     - 'node/13249787002'
     - 'node/13249784954'
+    - 'node/13249743587'
+    - 'way/1028089777'
+    - 'node/3306484871'
+    - 'way/323874974'
+    - 'way/1302993329'
+    - 'way/1302993326'
+    - 'way/1302993327'
+  paths:
+    - 'way/28852721'
+    - 'way/1444729590'
+    - 'way/1444729589'
+    - 'way/549229788'
+    - 'way/549229790'
+    - 'way/549229789'
+    - 'way/1444729591'
+    - 'way/1028089773'
+    - 'way/1444729594'
+    - 'way/549229787'
+    - 'way/28852726'
+    - 'way/1444729592'
+    - 'way/1444729593'
+    - 'way/1444729597'
 images:
   - file: 'Daulatabad Fort -Aurangabad -Maharastra -DSC001.jpg'
     alt: 'Daulatabad Prison, Daulatabad Fort'
