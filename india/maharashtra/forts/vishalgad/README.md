@@ -8,6 +8,8 @@ district: 'Kolhapur'
 region: 'Western Maharashtra'
 associatedWith: 'Shivaji Maharaj reached here after Pavan Khind, 1660'
 notable: false
+history: >-
+  Khelna was one of the forts the Shilahara kings raised to guard the passes between the Konkan ports and the Deccan plateau, and it passed to the Yadavas of Devgiri in the 13th century. The Bahmanis took it only after a long siege around 1470, and the dargah of their commander Malik Rehan still draws pilgrims to the top. Shivaji took it from the Adil Shahis in late 1659, at the same time as Panhala, and renamed it Vishalgad. On 13 July 1660 he reached it after slipping out of the siege of Panhala, while Baji Prabhu Deshpande held the pass behind him; the memorials of Baji Prabhu and his brother Phulaji stand in a ravine on the fort. In the hard years after 1689, Ramchandra Pant Amatya ran Maratha affairs from here. A Mughal army sent by Aurangzeb laid siege to it in December 1701, and its commander Parashuram Pant Pratinidhi gave it up on 6 June 1702 in return for safe passage. Tarabai won it back in 1707, and the Pratinidhis then held it as a jagir under Kolhapur. The British took it in the 1844 rising and wrecked its buildings.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vishalgad/Khelna%20Fort'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Vishalgad-fort'
