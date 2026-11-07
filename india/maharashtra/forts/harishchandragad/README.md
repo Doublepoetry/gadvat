@@ -11,6 +11,9 @@ altitude: 1424
 notable: false
 shortDescription: 'Konkan Kada cliff; Kedareshwar cave; Harishchandreshwar temple'
 routes:
+  - ways: ['way/864997173', 'way/1150903965']
+    end: 'Harishchandreshwar temple'
+    endMr: 'हरिश्चंद्रेश्वर मंदिर'
   - ways:
       [
         'way/594173014',
@@ -22,9 +25,6 @@ routes:
         'way/1529160653',
         'way/1150903965'
       ]
-    end: 'Harishchandreshwar temple'
-    endMr: 'हरिश्चंद्रेश्वर मंदिर'
-  - ways: ['way/864997173', 'way/1150903965']
     end: 'Harishchandreshwar temple'
     endMr: 'हरिश्चंद्रेश्वर मंदिर'
   - ways:
@@ -43,7 +43,7 @@ routes:
     endMr: 'बालेकिल्ला'
     via: 'Junnar Darwaza'
 history: >-
-  Harishchandragad is far older than the Maratha forts around it. Its first fortification is said to go back to the Kalachuri period of the 6th century, and the Harishchandreshwar temple to Shiva, with its rock-cut caves and the Saptatirtha tank, is generally placed around the 10th century. Nearby, the Kedareshwar cave holds a lingam standing in water. In the 14th century the yogi Changdev, author of the Tattvasara, is said to have meditated here. The fort mattered for where it stands: on the crest of the Sahyadri above Malshej Ghat, watching the routes that climbed from the Konkan to the Deccan. It passed into Mughal hands and was taken by the Marathas in 1747. In May 1818, during the last Anglo-Maratha war, British troops captured it, and its killedar, a Joshi, died fighting. Today the plateau holds the Bale Killa citadel, the Junnar Darwaza, the temple and caves, Taramati, its highest point, and on the western edge Konkan Kada, an overhanging cliff that falls sheer to the Konkan below.
+  Harishchandragad is far older than the Maratha forts around it. Its first fortification is said to go back to the Kalachuri period of the 6th century, and the Harishchandreshwar temple to Shiva, with its rock-cut caves and the Saptatirtha tank, is generally placed around the 10th century. Nearby, the Kedareshwar cave holds a lingam standing in water. Around 1300 the yogi Changdev, author of the Tattvasara, is said to have meditated here. The fort mattered for where it stands: on the crest of the Sahyadri above Malshej Ghat, watching the routes that climbed from the Konkan to the Deccan. It passed into Mughal hands and was taken by the Marathas in 1747. In May 1818, during the last Anglo-Maratha war, British troops captured it, and its killedar, a Joshi, died fighting. Today the plateau holds the Bale Killa citadel, the Junnar Darwaza, the temple and caves, Taramati, its highest point, and on the western edge Konkan Kada, an overhanging cliff that falls sheer to the Konkan below.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.387,73.779'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Harishchandragad'
 wikidata: 'Q3696257'
