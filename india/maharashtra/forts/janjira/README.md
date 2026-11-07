@@ -11,6 +11,8 @@ builtByOrEra: 'Siddis, 16th century'
 associatedWith: 'Siddis of Janjira'
 notable: false
 shortDescription: 'Never captured despite Maratha, Portuguese and British attempts'
+history: >-
+  Janjira stands on an oval rock at the mouth of the Rajapuri creek, off Murud: the sea fort no one ever took. Local tradition says Koli fishermen under Ram Patil first held the rock behind a stockade, until men of the Ahmadnagar sultanate under Piram Khan got in hidden in boxes. Ahmadnagar gave the island to Abyssinian captains, the Siddis, who made it the seat of a small state and later sailed as admirals for the Mughals. Shivaji attacked it again and again in the 1660s and 1670s and never got in, and in 1682 Sambhaji besieged it and began filling the channel, some 800 yards wide, with stones for a causeway before a Mughal advance called him away. The Marathas also raised Padmadurg on a rock to the north-west to watch it. The present walls, begun in 1694 and finished in 1707 under Sidi Surul Khan, rise sheer from the water and still carry the great guns Kalal Bangadi, Chavri and Landa Kasam. The Siddi nawabs held Janjira until their state merged with India in 1948. The east gate, the western sea gate, palace ruins and freshwater tanks remain, though a fire in 1860 gutted much of the interior.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.300,72.964'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Janjira%20fort%20%28Raigad%29'
 wikidata: 'Q301996'
@@ -23,6 +25,8 @@ plan:
     - 'way/265621045'
     - 'way/313374677'
     - 'way/265621386'
+  paths:
+    - 'way/1043662036'
   sources:
     - title: 'Plan and view of Gingerah'
       year: '1784'
