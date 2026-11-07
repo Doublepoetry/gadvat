@@ -42,7 +42,7 @@ plan:
   machis:
     - name: 'Padmavati machi'
       mr: 'पद्मावती माची'
-      at: [18.2505, 73.683]
+      at: [18.2508, 73.6822]
     - name: 'Suvela machi'
       mr: 'सुवेळा माची'
       at: [18.2418, 73.688]
