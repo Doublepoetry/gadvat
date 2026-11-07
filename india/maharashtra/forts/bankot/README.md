@@ -30,7 +30,7 @@ plan:
     - kind: 'water'
       name: 'Deep well'
     - kind: 'structure'
-      name: 'Soldiers'' room'
+      name: "Soldiers' room"
     - kind: 'gate'
       name: 'Secret entrance'
 images:
