@@ -8,15 +8,27 @@ district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
 shortDescription: 'Triangular hill near Pawna lake'
+history: >-
+  Tikona, also called Vitandgad, takes its name from the three-sided hill it stands on, above the Pavana valley in Maval. Rock-cut caves on its slopes, one of them now the shrine of Taljai, show that the hill was in use long before the walls went up. The fort passed to the Nizam Shahs of Ahmednagar, and Shivaji took it in the 1650s along with Lohgad and Visapur; from here his men kept watch over the Pavana Maval. Under the Treaty of Purandar in 1665 it was handed to the Mughals, and Kubad Khan took charge of it that June, but the Marathas soon won it back. In 1682 Sambhaji met Aurangzeb's rebel son Akbar here, and the prince was lodged on the fort for a time before the climate sent him on to Jaitapur. The Marathas held Tikona until 1818, when the British took it after a short fight that left it badly damaged. A narrow stair cut into the cliff still climbs through the citadel gates to the Trimbakeshwar Mahadev temple and its tanks on the summit, and a tall Maruti idol stands on the plateau below.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Tikona'
 wikidata: 'Q3633183'
 commonsCategory: 'Tikona'
 plan:
   outline: 'way/83510498'
   features:
-    - 'way/1174147646'
     - 'way/83672406'
-    - 'node/974330624'
+    - 'way/1174147646'
+    - 'way/83672542'
+    - 'node/974335115'
+  paths:
+    - 'way/83672541'
+    - 'way/1232083480'
+    - 'way/1232083479'
+    - 'way/83717410'
+    - 'way/83672382'
+    - 'way/83716551'
+    - 'way/83716861'
+    - 'way/1150983592'
 images:
   - file: 'Tikona Panorama.jpg'
     alt: 'View of Tikona Fort from Hadashi Dam'
