@@ -10,6 +10,8 @@ altitude: 1312
 associatedWith: 'Tanaji Malusare, 1670'
 notable: false
 shortDescription: 'Earlier Kondhana; near Pune'
+history: >-
+  Sinhagad was long known as Kondhana. Muhammad bin Tughlaq took it from a Koli chieftain in 1328, and it later passed to the Bahmanis, the Nizam Shahs of Ahmadnagar and then Bijapur. Shivaji won it in 1647 through the help of Bapuji Mudgal Deshpande, handed it back to Bijapur as part of the price of his father Shahaji's release, and recovered it in 1656. Under the Treaty of Purandar in 1665 it went to the Mughals. One night in 1670 Tanaji Malusare led Shivaji's men up the cliffs and took the fort from its Rajput commander Udaybhan, but was killed in the fight; Shivaji's lament that the fort was won but the lion lost became the best-known story told of it. In the long war with Aurangzeb after 1680 the fort changed hands again and again: Navji Balkawade climbed in and won it back in 1693, and Rajaram died here in 1700. In March 1818, after a heavy British bombardment, the garrison surrendered. Lokmanya Tilak later kept a summer house on the fort. The Pune and Kalyan gates, Tanaji's memorial and Rajaram's samadhi still stand.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sinhagad'
 wikidata: 'Q3078248'
 commonsCategory: 'Sinhagad'
@@ -18,6 +20,24 @@ plan:
   features:
     - 'node/3721058066'
     - 'node/3721058067'
+  paths:
+    - 'way/859719572'
+    - 'way/859739528'
+    - 'way/1151105805'
+    - 'way/859718119'
+    - 'way/859718125'
+    - 'way/859718122'
+    - 'way/859718126'
+    - 'way/859718127'
+    - 'way/859718128'
+    - 'way/859718129'
+    - 'way/859718130'
+    - 'way/859718131'
+    - 'way/1190805202'
+    - 'way/860911830'
+    - 'way/1530537228'
+    - 'way/856781948'
+    - 'way/1530537230'
   sources:
     - title: 'Plan of Singurh'
       year: '1825'
