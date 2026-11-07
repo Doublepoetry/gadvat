@@ -10,11 +10,20 @@ region: 'Konkan'
 builtByOrEra: 'Shivaji Maharaj, 1664–67'
 notable: false
 shortDescription: 'Island fort off Malvan; Shivrajeshwar temple'
+history: >-
+  Sindhudurg, the "sea fort", was Shivaji's answer to the Siddi of Janjira, whose island he had failed to take. He chose Kurte, a low rocky island off Malvan ringed by reefs, and work began in November 1664 under the architect Hiroji Indulkar; it took about three years. A rampart close to 3 km long, about 9 m high and almost 4 m thick, with some fifty towers, encloses 48 acres, and the gate is tucked between bastions so that it is hard to make out from the sea. The fort made Malvan the Maratha base on the southern coast, a check on the Siddi and on the Portuguese and English traders who sailed past. When Shivaji's kingdom was split in 1713 it fell to the Kolhapur branch, and the Malvan fleet became known for raiding ships along the coast. A Bombay expedition took the fort in 1765 and named it Fort Augustus, but handed it back to Kolhapur on terms; Kolhapur ceded it to the British in 1812. Inside stand the Shivrajeshwar temple, raised under Rajaram (1689–1700), where Shivaji's own image is worshipped, and the prints of a hand and a foot kept in small shrines.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=16.042,73.460'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sindhudurg%20Fort'
 wikidata: 'Q13413791'
 commonsCategory: 'Sindhudurg Fort'
 plan:
+  outline: 'way/19804981'
+  features:
+    - 'node/2713509503'
+  paths:
+    - 'way/426199529'
+    - 'way/426199527'
+    - 'way/426199528'
   sources:
     - title: 'View and plan of Sinderdroo or Melundy'
       year: '1765'
