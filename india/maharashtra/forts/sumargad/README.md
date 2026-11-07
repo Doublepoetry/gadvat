@@ -2,14 +2,12 @@
 id: '231'
 name: 'Sumargad'
 nameMarathi: 'सुमारगड'
-coordinates: [17.85, 73.55]
-locationAccuracy: 'rough'
+locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
 shortDescription: 'Khed taluka'
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.85,73.55'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sumargad'
 wikidata: 'Q20584295'
 images:

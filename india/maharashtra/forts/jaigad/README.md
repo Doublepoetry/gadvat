@@ -2,7 +2,6 @@
 id: '085'
 name: 'Jaigad Fort'
 nameMarathi: 'जयगड'
-coordinates: [17.295, 73.221]
 locationAccuracy: 'approx'
 type: 'Coastal Fort'
 district: 'Ratnagiri'
@@ -10,7 +9,6 @@ region: 'Konkan'
 builtByOrEra: 'Bijapur; later Marathas'
 notable: false
 shortDescription: 'At the Shastri river mouth; lighthouse nearby'
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.295,73.221'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Jaigad%20Fort'
 wikidata: 'Q6123540'
 commonsCategory: 'Jaigad Fort'
