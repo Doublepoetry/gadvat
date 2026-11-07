@@ -11,6 +11,8 @@ associatedWith: 'Angre naval base'
 checkFlag: 'Pin falls in Ratnagiri district, listed as Sindhudurg'
 notable: false
 shortDescription: 'Called the Eastern Gibraltar; underwater wall'
+history: >-
+  Vijaydurg holds a headland at the mouth of the Waghotan creek, with the sea on three sides. Its first fort, called Gheria after the nearby village of Girye, is traced to the Shilahara king Bhoja II in the late 12th century. Shivaji took it from Bijapur in 1653, named it the fort of victory and wrapped the landward side in three lines of wall studded with bastions, making it a base for his navy. From 1698 it was the capital of Kanhoji Angre, the Maratha admiral whose fleet ruled the Konkan coast, and under the Angres it beat off English and Dutch attacks. In February 1756 a British squadron under Admiral Watson, with Robert Clive's troops and the Peshwa's army on land, closed in on Tulaji Angre; his fleet burned at its moorings, the fort surrendered and later passed to the Peshwa, who held it until the British took it in 1818. Off its seaward side lies a submerged stone wall about 120 m long, and up the creek a rock-cut dock. The ramparts, bastions and ruined granaries and court still stand over about 17 acres, and since 2025 it has been a UNESCO World Heritage site.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vijaydurg%20Fort'
 wikidata: 'Q3827850'
 commonsCategory: 'Vijaydurg'
