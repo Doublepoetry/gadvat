@@ -9,6 +9,8 @@ region: 'Western Maharashtra'
 builtByOrEra: 'Bahmani'
 notable: false
 shortDescription: 'Next to Siddheshwar lake'
+history: >-
+  In the middle of Solapur city stands its Bhuikot, a land fort ringed by two walls, with a moat guarding three sides and Siddheshwar lake the remaining one. Who first built it is not known; historians think an older Hindu fort was given its outer wall under the Bahmanis. After the Bahmani kingdom broke up, the Nizam Shahis and Adil Shahis fought over it. In 1523 Burhan Nizam Shah married the daughter of Ismail Adil Shah here, but the fort promised as dowry was never handed over and war followed; later, when Chand Bibi married Ali Adil Shah, the Nizam Shah gave it to Bijapur as dowry. Inscriptions record a bastion built in Shaka 1466, that is 1544, and works under Ali Adil Shah I in Hijri 986, that is 1578 to 1579. A treaty of 1668 gave it to the Mughals. The Nizam took it in 1723, the Marathas bribed his keeper for it on 6 July 1758, and the British took it in 1818. In May 1930 rebels led by Mallappa Dhanshetti raised the national flag over it. The sunken Mallikarjun temple of Shiva, credited to the saint Siddharameshwar, gates with Persian inscriptions and the Nagbavdi stepwell remain.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Solapur%20Fort%20%28Solapur%29'
 wikidata: 'Q4902107'
 commonsCategory: 'Solapur Bhuikot Killa'

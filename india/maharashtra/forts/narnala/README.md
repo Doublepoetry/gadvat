@@ -10,6 +10,8 @@ builtByOrEra: 'Gond; Bahmani'
 checkFlag: 'Pin falls in Amravati district, listed as Akola'
 notable: false
 shortDescription: 'Melghat; many gateways'
+history: >-
+  Narnala stands on the southern edge of the Satpuda above Shahanur in Akot taluka, three forts in a row: Jafrabad to the east, Teliagarh to the west and Narnala between them. Tradition names it after a ruler called Narnal Singh, but no record of who first built it survives. Firishta, the Persian chronicler, says the Bahmani sultan Ahmad Shah Wali had it repaired in the 1420s while raising Gawilgad, and in 1487 control of it went to Fathullah Imad-ul-Mulk, who founded Berar's Imad Shahi dynasty. The Imad Shahi king Burhan was kept prisoner here in 1572 by his minister Tufal Khan until Murtaza Nizam Shah of Ahmadnagar seized the fort and had both men killed. The Mughals took it under Akbar in 1597-98, and in the eighteenth century it came under the Bhonsles of Nagpur. The Mahakali gate, of white sandstone with lotus carvings, lattice balconies and Persian inscriptions of the Bahmani period, is its finest work, standing beside the ruins of a Mahakali temple. Within the walls are many lakes, among them Shakkar lake with the tomb of the saint Burhanuddin, the Amber Mahal, a mosque, an image of Hanuman and the Nau Gazi cannon.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Narnala'
 wikidata: 'Q3824064'
 commonsCategory: 'Narnala Fort'

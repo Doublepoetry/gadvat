@@ -9,6 +9,8 @@ district: 'Nanded'
 region: 'Marathwada'
 notable: false
 shortDescription: 'Near the Renuka Devi temple'
+history: >-
+  Mahur fort, also known as Ramgad, stands on a hill commanding the Painganga valley, close to the hill of the goddess Renuka Devi. It is older than the Yadava period and was long held by Gond kings, which is why it is also called the Gond fort. The Bahmani sultans attacked it more than once, and Ahmad Shah Bahmani finally took it. In 1527 Burhan Nizam Shah of Ahmadnagar won Mahur from Alauddin Imad Shah of Berar. Under the Mughals it was the seat of the Deshmukh family of Udaram, who held it for generations. Udaram's son Jagjivanram repaired the fort and built its Hathi Darwaza, and Savitribai of the same family, after crushing the revolt of Harchandrai, was given the title Rai Bagan, royal tigress, by Aurangzeb. The fort ended with the Nizam of Hyderabad, who held it until 1948. The Renuka Devi temple is one of the three and a half Shakti Pithas of Maharashtra, temples of Dattatreya and Parashuram stand on the hills of Mahur, and a Mahakali temple sits on the Mahakali bastion near the entrance; a large fair is held at Dasara. The Hathi Darwaza, Hawa Mahal, Injala tank, granaries, mosques and nineteen bastions survive.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.83,77.93'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mahur%20Fort'
 wikidata: 'Q96391538'
