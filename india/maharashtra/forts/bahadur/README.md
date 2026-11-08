@@ -6,7 +6,7 @@ locationAccuracy: 'approx'
 type: 'Land Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'
-builtByOrEra: 'Mughal'
+builtByOrEra: 'Older fort; repaired by Bahadur Khan (Mughal), 1672'
 associatedWith: 'Chh. Sambhaji Maharaj was brought here after his capture, 1689'
 notable: false
 shortDescription: 'At Pedgaon on the Bhima river'
