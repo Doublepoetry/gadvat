@@ -6,7 +6,7 @@ locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Chandrapur'
 region: 'Vidarbha'
-builtByOrEra: 'Gond kings'
+builtByOrEra: 'Mana Nagas by tradition; renovated by the Gonds'
 notable: false
 shortDescription: 'Near Gadchandur'
 history: >-

@@ -6,7 +6,7 @@ locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Akola'
 region: 'Vidarbha'
-builtByOrEra: 'Gond; Bahmani'
+builtByOrEra: 'Builder unrecorded; repaired by the Bahmanis'
 checkFlag: 'Pin falls in Amravati district, listed as Akola'
 notable: false
 shortDescription: 'Melghat; many gateways'

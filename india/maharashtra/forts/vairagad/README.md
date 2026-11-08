@@ -7,7 +7,7 @@ locationAccuracy: 'approx'
 type: 'Land Fort'
 district: 'Gadchiroli'
 region: 'Vidarbha'
-builtByOrEra: 'Gond kings'
+builtByOrEra: 'Builder not settled; held by Mana chiefs, then Gonds'
 notable: false
 shortDescription: 'Historically known for diamond mines'
 history: >-

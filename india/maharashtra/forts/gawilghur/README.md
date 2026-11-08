@@ -7,7 +7,7 @@ locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Amravati'
 region: 'Vidarbha'
-builtByOrEra: 'Imad Shahi, 15th century'
+builtByOrEra: 'Fortified by the Bahmanis, 1425; enlarged by the Imad Shahis'
 associatedWith: 'Battle of Gawilghur, 1803 (Arthur Wellesley)'
 notable: false
 shortDescription: 'Near Chikhaldara, Melghat'
