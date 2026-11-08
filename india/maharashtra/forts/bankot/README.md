@@ -9,6 +9,8 @@ region: 'Konkan'
 associatedWith: 'Angre; later British (Fort Victoria)'
 notable: false
 shortDescription: 'At the mouth of the Savitri river'
+history: >-
+  Bankot, also called Himmatgad and, under the British, Fort Victoria, stands on a hill at the mouth of Bankot creek on the south bank of the Savitri, guarding the medieval trade route that ran up the river to Mahad. A first-century Greek writer is said to have known the place as Mandargiri or Mandagora, but nothing more is recorded until 1548, when the Portuguese took the fort from Adil Shah of Bijapur. Kanhoji Angre captured it and named it Himmatgad. In 1733 the Peshwa's chief Bankaji Mahadik took it from the Siddis of Janjira, who won it back in 1735, and in 1736 Pilajirao Jadhav retook it. When the Peshwas turned on Tulaji Angre, a joint force under Commodore James took Bankot in 1755 and named it Fort Victoria, but the British soon returned it to the Peshwas as not worth keeping. In December 1817 they took it for good. The small laterite fort has seven bastions, a moat, and a north gate with guardrooms and six small cisterns, and a Ganesh temple stands at its foot. Outside the south wall a bastion built by the Siddis holds a deep well, and below lies an old British cemetery.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bankot%20fort'
 wikidata: 'Q38251261'
 commonsCategory: 'Bankot Fort'
