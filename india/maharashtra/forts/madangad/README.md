@@ -8,6 +8,8 @@ district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
 shortDescription: 'Part of Alang–Madan–Kulang'
+history: >-
+  Madangad is the smallest of the three forts of the Alang, Madan and Kulang group in the Kalsubai range, standing about ten kilometres south of Igatpuri, between Alang and Kulang. From its summit the guards could watch both the Chendha and Mendha passes and the upper end of the Kasara ghat. Since Satavahana times goods from the Konkan ports went up this way to Junnar, Paithan and Nashik, and Ratangad, Alang, Madan and Kulang are held to have been built under the Yadavas to watch the trade. No record of who built Madangad or of events there survives, and its history is taken to have followed that of Alang and Kulang. As the region was in Maratha hands by 1760, the fort is thought to have been theirs too. In 1818 it fell to the British under Colonel McDowell, and the British broke the rock-cut steps and a gate so that the climb now needs ropes. The small, uneven top holds two rock-cut cisterns, one with drinkable water, a cave that holds fifteen or twenty people, a natural gap through the rock and a few house sites. No temple or deity is recorded on the fort.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Madangad%20Fort'
 wikidata: 'Q6726455'
 commonsCategory: 'Madangad'

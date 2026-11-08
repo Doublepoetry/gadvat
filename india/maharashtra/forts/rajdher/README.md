@@ -8,6 +8,8 @@ district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
 shortDescription: 'Chandwad range'
+history: >-
+  Rajdher stands in Chandwad taluka on the Ajanta-Satmal range, between Koldher and Indrai, and it was one of the forts built to support Chandwad in guarding the old north-south route through the Chandwad pass. Its rock-cut path, pillared cisterns and caves point to an early origin. A Persian inscription on a stone beside the eastern gate records that Alavardi Khan, a commander of Shah Jahan, took the fort from the Nizam Shahis in battle in June 1636. On 15 April 1818, after taking Chandwad, the British under McDowell captured Rajdher and broke its main entrance with cannon, and the steps they blasted below the scarp are now climbed by a ladder. The fort's shrine is a temple of Shiva in a small cave on the bank of a large stepped lake, with an arch of brick at its mouth. A three-arched building in Mughal style still stands, with the foundations of many houses, a bath house, palace walls and a tomb. A cave that local people call the horse stable, two guard caves, a domed tank, a cave on two pillars, many cisterns and a wall with watch posts also remain.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Rajdher%20fort'
 plan:
   sources:

@@ -9,6 +9,8 @@ region: 'North Maharashtra'
 associatedWith: 'Holkars'
 notable: false
 shortDescription: "Ahilyabai Holkar's Rangmahal is in Chandwad town"
+history: >-
+  Chandwad, or Chandor, stands on the hill behind the town of Chandwad in the Satmala range, where the trade routes from Surat and Bharuch to Nashik and Aurangabad and the road from Delhi crossed the Chandwad pass. No one knows who built it. A Chalukya copper plate of about 650 found at Nandgaon names the town as Chandradityapur, and the fort is believed to date from Dridhaprahara, founder of the Yadava line, in the 8th century. It passed to the Bahmanis and the Nizam Shahis, and a Persian inscription cut in the rock records that Alivardi Khan, an officer of Shah Jahan, took it in 1636. Peshwa Nanasaheb later gave it to Malharrao Holkar, and under Tukoji Holkar a mint on the fort struck the Chandwadi rupee until 1800, when it moved to the town. In April 1818 the British took it, and after 1857 they destroyed the stair to the citadel. On the lower plateau stands the Chandreshwar temple of Shiva, renovated by Ahilyabai Holkar, near a Maruti shrine, rock-cut cisterns, a pond and the ruined mint. The citadel keeps two bastions, ten to twelve caves and the inscription.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Chandwad%20fort'
 wikidata: 'Q38251023'
 commonsCategory: 'Chandwad Fort'
