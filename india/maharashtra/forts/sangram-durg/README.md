@@ -10,6 +10,8 @@ region: 'Western Maharashtra'
 associatedWith: "Firangoji Narsala's defence against Shaista Khan, 1660"
 notable: false
 shortDescription: 'Chakan'
+history: >-
+  Sangramdurg is the ground fort of Chakan, north of Pune on the road to Nashik, built to protect what was long a busy market town. Who built it is not known. Under the Bahmanis it saw a massacre of the sultanate's foreign-born courtiers by its Deccani faction in 1457, and when the sultanate broke up it passed to the Nizam Shahis of Ahmadnagar. In the 1590s Chakan was part of the fief of Pune and Supe given to Maloji Bhosale, Shivaji's grandfather; the Adil Shahis later held it, and Shivaji took it in the 1640s. It is remembered for the siege of 1660. Shaista Khan surrounded it in June with some 20,000 men, and its elderly killedar Firangoji Narsala held out with a small garrison for about 55 days, until a mine under the north-east bastion blew a breach in the wall in August and the fort was given up. The state's archaeology department has since repaired part of the walls. The square walls of stone below and brick above, their bastions and the deep moat around them still stand.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.76,73.86'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sangram%20Durg'
 wikidata: 'Q13117117'

@@ -8,6 +8,8 @@ district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
 shortDescription: 'Mulshi–Tamhini area'
+history: >-
+  Ghangad is a small fort on the edge of the Sahyadri west of Mulshi, in the hill country of thirty-six villages known as Korbarse Maval. Three old passes come up here from Pali in the Konkan, and a chain of forts guarded them: Sudhagad and Sarasgad below the crest, and Ghangad, Tailbaila and Korigad above it. Ghangad watched the head of these routes, and from its top the passes of Savashni and Bhorpyachi Nal can be seen dropping to the Konkan. Little of its history is written down. It was held first by a Koli chief, then by the Adil Shahis of Bijapur, and later by the Marathas. When the British took it, they blasted the rock stair that led to the top, leaving a sheer step of about five metres that is now climbed by an iron ladder. Below the fort, on the way up from Ekole, is the temple of the goddess Garjai, the fort's deity, with a stone lamp pillar, hero stones and an inscription naming the goddess and the fort. Above the east-facing gate are rock-cut caves, an image of the goddess Waghjai, and cisterns that hold water all year.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ghangad'
 wikidata: 'Q24950036'
 commonsCategory: 'Ghangad'

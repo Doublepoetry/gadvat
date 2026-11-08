@@ -9,6 +9,8 @@ district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
 shortDescription: 'Near Saswad; now a heritage hotel'
+history: >-
+  Jadhavgad is a fortified mansion in the hills above Saswad, south-east of Pune, at Jadhavwadi at the head of the Dive Ghat road. It was built around 1710 by Pilaji Jadhavrao, a Maratha general in the service of Chhatrapati Shahu who fought in his wars against the Mughals and later served under the Peshwas. More a gadhi, a fortified residence, than a fort, it served as his home, as a refuge when enemies came and as a place where he trained his soldiers. Behind an outer wall stood the inner quarters of the household, with tanks to collect the monsoon rain and underground rooms for storing grain. Its gates are named for Pilaji and for Purandar, among others, and local stories tell of a tunnel running from its cellars to Purandar, though nothing supports them. The Jadhav family held the place for some three hundred years. In 2007 they handed what remained of it to the hotelier Vithal Kamat, who restored the building and opened it as a heritage hotel, run on a long lease. Its walls, gates and bastions can be seen from the road, but the interior is now part of the hotel.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.42,74.00'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Fort%20Jadhavgadh'
 ---
