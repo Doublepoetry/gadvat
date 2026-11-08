@@ -13,7 +13,7 @@ associatedWith: 'Coronation of Shivaji Maharaj, 1674; his samadhi'
 notable: false
 shortDescription: 'Maratha capital; ropeway; Takmak Tok cliff'
 history: >-
-  Raigad was a hill called Rairi, held by Chandrarao More, when Shivaji took it in 1656. With cliffs on every side and a single way up, it suited a capital, and his engineer Hiroji Indulkar rebuilt it as one: a walled royal enclosure with its Nagarkhana gate and court hall, a market street, the Jagadishwar temple, tanks such as Gangasagar, the Hirkani bastion and the Maha Darwaza on the path from below. On 6 June 1674 Shivaji was crowned Chhatrapati here, and Raigad stayed his seat until he died on the fort in April 1680; his samadhi stands near the temple. His son Sambhaji succeeded him. In 1689, after Sambhaji had been captured, a Mughal army under Zulfiqar Khan besieged Raigad for months and took it, though Rajaram had already slipped away to carry on the war. The Marathas won the fort back only in the 1730s. In May 1818, in their last war with the British, Colonel Prother's guns shelled it until the garrison gave up, and much of it burned. The Maha Darwaza, the Nagarkhana, the throne platform, the market ruins, the temple and the samadhi remain.
+  Raigad was a hill called Rairi, held by Chandrarao More, when Shivaji took it in 1656. With cliffs on every side and a single way up, it suited a capital, and Hiroji Indulkar rebuilt it as one: a royal enclosure with its Nagarkhana gate and court hall, a market street, the Jagadishwar temple to Shiva, tanks such as Gangasagar and the Maha Darwaza on the path from below. The goddess Shirkai, the fort's presiding deity, has her own temple. On 6 June 1674 Shivaji was crowned Chhatrapati here, and he died on the fort in April 1680; his samadhi stands near the Jagadishwar temple. In 1689, after Sambhaji's capture, a Mughal army under Zulfiqar Khan besieged Raigad for months and took it, though Rajaram had already slipped away. The Marathas won it back only in the 1730s. In May 1818 British guns shelled it until the garrison gave up, and much of it burned. The coronation is celebrated every year on 5 and 6 June, with a gondhal for Shirkai and a palkhi to the Jagadishwar temple, and on Chaitra Purnima, which is also Hanuman Jayanti, the anniversary of Shivaji's death brings puja at the temple and the samadhi.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.235,73.441'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Raigad%20Fort'
 wikidata: 'Q3626515'
@@ -31,6 +31,8 @@ plan:
     - 'node/13678601862'
     - 'node/5719275596'
     - 'node/5719275594'
+    - 'node/13678601871'
+    - 'node/13678601857'
   paths:
     - 'way/601923670'
     - 'way/1122473932'
