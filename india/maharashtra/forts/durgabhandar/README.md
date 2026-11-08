@@ -7,7 +7,7 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-autoRoutes: false
+skipRoutesFrom: ['Metghar']
 routes:
   - ways: ['way/1150865736', 'way/1350411433', 'way/1150616758']
     end: 'Durgabhandar'
