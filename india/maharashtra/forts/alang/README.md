@@ -9,6 +9,8 @@ region: 'North Maharashtra'
 checkFlag: 'Pin falls in Nashik district, listed as Ahilyanagar'
 notable: false
 shortDescription: 'Part of the Alang–Madan–Kulang trio, among the hardest treks in the Sahyadri'
+history: >-
+  Alang stands in the Kalsubai range on the line between the Nashik and Ahmadnagar districts, almost entirely on the Ahmadnagar side in Akole taluka, and with Madan and Kulang it forms a trio of sheer, flat-topped rocks. No record of who built it survives. Its rock-cut caves and cisterns suggest that it is very old, perhaps from the Satavahana period, but it first appears in records around 1670, among the forts the Marathas took after the battle of Kanchanbari. In 1818 Colonel McDowell blew up the stair cut into its cliff with a mine. The top is a broad plateau. Two caves are cut into the rock below its rim, and on one slope is a group of eleven rock-cut cisterns, one bearing a worn inscription. A large stone building, probably the headquarters or the fort keeper's mansion, still stands by the walls. Further on are a fallen Shiva temple with an inscription in Marathi script nearby, a Shiva linga set against a broken wall, house sites and a small ruined temple. The main gate is blocked by fallen stone, and beside the rock-cut steps on the way up are carved a forest deity and a trident.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Alang%20Fort'
 wikidata: 'Q3827841'
 commonsCategory: 'Alang Fort'
