@@ -11,6 +11,8 @@ associatedWith: 'Chimaji Appa, 1737'
 checkFlag: 'Pin falls in Raigad district, listed as Thane'
 notable: false
 shortDescription: 'Now in Navi Mumbai'
+history: >-
+  Belapur Fort stands on a hill at Belapur in Navi Mumbai, near where the Panvel creek meets the Thane creek, and watched the creek traffic. The sources disagree on who built it, some naming the Siddis of Janjira and others the Portuguese. During Chimaji Appa's campaign against the Portuguese, a Maratha force under Narayan Joshi laid siege to it on 31 March 1737 and took it on 22 April. It was here that Manaji Angre seized the impostor who, after Panipat, passed himself off as Sadashivrao Bhau. The British under Colonel Kay took it on 23 November 1778 but returned it under the Wadgaon settlement of 1779. Captain Campbell captured it again on 12 April 1780, and a treaty of 1782 gave it back once more. On 23 June 1817 Captain Charles Gray won it for the East India Company. The fort's goddess is Govardhani Mata, whose temple has been rebuilt, and an image of the goddess Satasara lies near the old walls. A bastion with a spiral stair, a two-storeyed round tower and ruins on the citadel remain, with Portuguese-era wells and a pond near Retibandar; in one well a Marathi inscription dated Shaka 1732, or 1810, invokes Anjaneshwar.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Belapur%20Fort'
 wikidata: 'Q4881907'
 commonsCategory: 'Belapur Fort'
