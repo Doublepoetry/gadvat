@@ -11,6 +11,8 @@ altitude: 1424
 notable: false
 routes:
   - ways: ['way/864997173', 'way/1150903965']
+    # OSM's way stops at the edge of the courtyard; the last step, on Esri World Imagery
+    tail: [[19.39158, 73.77972]]
     end: 'Harishchandreshwar temple'
     endMr: 'हरिश्चंद्रेश्वर मंदिर'
   - ways:
@@ -24,6 +26,8 @@ routes:
         'way/1529160653',
         'way/1150903965'
       ]
+    # OSM's way stops at the edge of the courtyard; the last step, on Esri World Imagery
+    tail: [[19.39158, 73.77972]]
     end: 'Harishchandreshwar temple'
     endMr: 'हरिश्चंद्रेश्वर मंदिर'
   - ways:

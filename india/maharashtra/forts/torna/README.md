@@ -11,6 +11,8 @@ altitude: 1403
 notable: false
 routes:
   - ways: ['way/860650105']
+    # OSM's way stops short of the temple; the last step, on Esri World Imagery
+    tail: [[18.2756, 73.62235]]
     end: 'Mengai temple'
     endMr: 'मेंगाई मंदिर'
     via: 'Bini Darwaza'

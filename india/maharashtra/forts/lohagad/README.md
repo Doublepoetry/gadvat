@@ -39,7 +39,7 @@ plan:
   machis:
     - name: 'Vinchu Kata'
       mr: 'विंचूकाटा'
-      at: [18.713, 73.4711]
+      at: [18.71438, 73.46944]
 images:
   - file: 'Panoramic view of the bastions of Lohagad Fort 2.jpg'
     alt: 'Panoramic view of the bastions of Lohagad Fort'
