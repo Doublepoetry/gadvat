@@ -12,6 +12,19 @@ altitude: 1376
 notable: false
 routes:
   - ways: ['way/772034046']
+    # OSM's way stops below the north wall; the last stretch to Chor Darwaza, on Esri World Imagery
+    tail:
+      - [18.25155, 73.68474]
+      - [18.25156, 73.6846]
+      - [18.25166, 73.68457]
+      - [18.25173, 73.68448]
+      - [18.25177, 73.68434]
+      - [18.25176, 73.68419]
+      - [18.25182, 73.68411]
+      - [18.25188, 73.68396]
+      - [18.25193, 73.68382]
+      - [18.25192, 73.68367]
+      - [18.25185, 73.68355]
     end: 'Padmavati machi'
     endMr: 'पद्मावती माची'
     endHi: 'पद्मावती माची'
@@ -60,7 +73,7 @@ plan:
     - name: 'Padmavati machi'
       mr: 'पद्मावती माची'
       hi: 'पद्मावती माची'
-      at: [18.2522, 73.6849]
+      at: [18.25143, 73.68382]
     - name: 'Suvela machi'
       mr: 'सुवेळा माची'
       hi: 'सुवेला माची'
