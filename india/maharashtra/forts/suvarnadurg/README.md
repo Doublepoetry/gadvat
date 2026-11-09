@@ -6,11 +6,7 @@ locationAccuracy: 'approx'
 type: 'Sea Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
-associatedWith: 'Angre naval base; taken by the British, 1755'
 notable: false
-shortDescription: 'Island fort off Harnai'
-history: >-
-  Suvarnadurg stands on a rocky island about a kilometre off Harnai, guarding the old port. It is said to have been built under the Shilaharas and held by the Adil Shahis, and in 1660 it passed to Shivaji, who repaired it and made it a naval base. In 1688, when the Mughal general Siddi Kasim besieged it, the commander Achaloji Mohite went over to the Mughals; young Kanhoji Angre seized him, was captured in a failed sortie, escaped by swimming back and held the fort until the monsoon drove the Siddi off. Kanhoji kept his fleet here from 1696 and was given the fort by Shahu in 1713. His son Tulaji made it his seat, and from 25 March to 2 April 1755 a joint Peshwa and British force under Commodore William James took it for the Peshwas. In 1802 Bajirao II sheltered here while fleeing Holkar, and in 1818 the British took it. The hidden gomukh gate lies between two bastions, with Hanuman carved on the wall and a turtle on the step; fifteen bastions, wells, tanks, granaries and a western postern survive. There is no temple: Kanhoji's family goddess Kalambika was moved from here to Hirakot at Alibag.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Suvarnadurg'
 wikidata: 'Q2099096'
 commonsCategory: 'Suvarnadurg'
@@ -36,3 +32,15 @@ images:
     caption: 'This Suwarnadurg fort is located on an island not far off from the mainland, near Harnai'
     captionMarathi: ''
 ---
+
+## Short description
+
+Island fort off Harnai
+
+## Associated with
+
+Angre naval base; taken by the British, 1755
+
+## History
+
+Suvarnadurg stands on a rocky island about a kilometre off Harnai, guarding the old port. It is said to have been built under the Shilaharas and held by the Adil Shahis, and in 1660 it passed to Shivaji, who repaired it and made it a naval base. In 1688, when the Mughal general Siddi Kasim besieged it, the commander Achaloji Mohite went over to the Mughals; young Kanhoji Angre seized him, was captured in a failed sortie, escaped by swimming back and held the fort until the monsoon drove the Siddi off. Kanhoji kept his fleet here from 1696 and was given the fort by Shahu in 1713. His son Tulaji made it his seat, and from 25 March to 2 April 1755 a joint Peshwa and British force under Commodore William James took it for the Peshwas. In 1802 Bajirao II sheltered here while fleeing Holkar, and in 1818 the British took it. The hidden gomukh gate lies between two bastions, with Hanuman carved on the wall and a turtle on the step; fifteen bastions, wells, tanks, granaries and a western postern survive. There is no temple: Kanhoji's family goddess Kalambika was moved from here to Hirakot at Alibag.

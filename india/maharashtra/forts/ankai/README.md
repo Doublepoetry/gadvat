@@ -7,9 +7,6 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-shortDescription: 'Twin of Tankai, near Manmad; Jain caves at the base'
-history: >-
-  Ankai stands in the Satmala range in Yeola taluka, near Manmad, on a hill that shares one line of walls with its twin Tankai across a narrow saddle. The pair were built to watch the trade route between Surat and Aurangabad, and Ankai also looked over the Godavari valley to the south and Khandesh to the north. The Jain caves below Tankai and the Brahmanical caves on Ankai date from the 10th to 12th centuries, so the site is old, and the Yadavas of Devagiri are thought to have raised the fort itself around the 12th century. In 1635 a general of the Mughal emperor Shah Jahan bought the fort from its keeper with a bribe. Thirty years later, in 1665, the traveller Thevenot listed the twin forts among the halts on the road from Surat to Aurangabad. Under the Treaty of Bhalki in 1752 the fort passed to the Marathas, and on 5 April 1818 its keeper gave it up to Colonel McDowell after a few cannon shots. The hill is held to be the hermitage of the sage Agastya, whose cave shrine and samadhi in the rock-cut Kashi tank are on top, beside gates, cisterns and a ruined palace.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ankai%20Fort'
 wikidata: 'Q24942932'
 commonsCategory: 'Ankai Fort'
@@ -82,3 +79,11 @@ images:
     caption: ''
     captionMarathi: ''
 ---
+
+## Short description
+
+Twin of Tankai, near Manmad; Jain caves at the base
+
+## History
+
+Ankai stands in the Satmala range in Yeola taluka, near Manmad, on a hill that shares one line of walls with its twin Tankai across a narrow saddle. The pair were built to watch the trade route between Surat and Aurangabad, and Ankai also looked over the Godavari valley to the south and Khandesh to the north. The Jain caves below Tankai and the Brahmanical caves on Ankai date from the 10th to 12th centuries, so the site is old, and the Yadavas of Devagiri are thought to have raised the fort itself around the 12th century. In 1635 a general of the Mughal emperor Shah Jahan bought the fort from its keeper with a bribe. Thirty years later, in 1665, the traveller Thevenot listed the twin forts among the halts on the road from Surat to Aurangabad. Under the Treaty of Bhalki in 1752 the fort passed to the Marathas, and on 5 April 1818 its keeper gave it up to Colonel McDowell after a few cannon shots. The hill is held to be the hermitage of the sage Agastya, whose cave shrine and samadhi in the rock-cut Kashi tank are on top, beside gates, cisterns and a ruined palace.

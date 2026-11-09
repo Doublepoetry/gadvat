@@ -7,7 +7,6 @@ type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
-shortDescription: 'Same site as Ratandurg — check for duplicate'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ratnagiri'
 wikidata: 'Q38251357'
 commonsCategory: 'Ratnagiri Fort'
@@ -43,3 +42,7 @@ images:
     caption: 'Ratnadurg Fort'
     captionMarathi: ''
 ---
+
+## Short description
+
+Same site as Ratandurg — check for duplicate

@@ -8,11 +8,7 @@ type: 'Sea Fort'
 district: 'Palghar'
 region: 'Konkan'
 builtByOrEra: 'Gujarat Sultanate; rebuilt by Marathas'
-associatedWith: 'Chimaji Appa took it from the Portuguese, 1737'
 notable: false
-shortDescription: 'Island fort off Arnala beach, Virar'
-history: >-
-  Arnala, also called Janjire Arnala, stands on a small island off Arnala beach near Virar, where the Vaitarna river meets the sea, and watches the whole creek. The island was held by the Gujarat sultanate, which built a small fort on it. The Portuguese of Bassein later took the island and held it for some two hundred years. In 1737, during Chimaji Appa's Vasai campaign, the Marathas won it, and Bajirao I had the present fort built; an inscription over the main gate records his order to Shankaraji and names Baji Tulaji as its builder. The fort later fell to the British after a hard resistance, and on 26 May 1909 it was declared a protected monument. Of its three gates the main one, on the north, is flanked by two bastions and carved with elephants bearing garlands. Inside are the temples of Tryambakeshwar Mahadev, with an octagonal stepped tank in front, and of Bhavani, a shrine holding the paduka of Nityananda and a dargah with tombs. Outside the main gate stands a temple of the goddess Kalika, and to the south a detached bastion called Hanumant Buruj.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.466,72.733'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Arnala%20fort'
 wikidata: 'Q3778583'
@@ -56,3 +52,15 @@ images:
     caption: 'View from Arnala beach'
     captionMarathi: ''
 ---
+
+## Short description
+
+Island fort off Arnala beach, Virar
+
+## Associated with
+
+Chimaji Appa took it from the Portuguese, 1737
+
+## History
+
+Arnala, also called Janjire Arnala, stands on a small island off Arnala beach near Virar, where the Vaitarna river meets the sea, and watches the whole creek. The island was held by the Gujarat sultanate, which built a small fort on it. The Portuguese of Bassein later took the island and held it for some two hundred years. In 1737, during Chimaji Appa's Vasai campaign, the Marathas won it, and Bajirao I had the present fort built; an inscription over the main gate records his order to Shankaraji and names Baji Tulaji as its builder. The fort later fell to the British after a hard resistance, and on 26 May 1909 it was declared a protected monument. Of its three gates the main one, on the north, is flanked by two bastions and carved with elephants bearing garlands. Inside are the temples of Tryambakeshwar Mahadev, with an octagonal stepped tank in front, and of Bhavani, a shrine holding the paduka of Nityananda and a dargah with tombs. Outside the main gate stands a temple of the goddess Kalika, and to the south a detached bastion called Hanumant Buruj.

@@ -7,13 +7,10 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-shortDescription: 'Inside Koyna sanctuary; reached by boat across Shivsagar lake'
 routes:
   - ways: ['way/1151186470', 'way/158629511']
     end: 'Main gate'
     endMr: 'मुख्य दरवाजा'
-history: >-
-  Vasota is counted among the oldest forts of the Satara hills. It is credited to the Shilahara king Bhoja II of Panhala, and the Shirke and More families held it before Shivaji's men took it and named it Vyaghragad, the tiger fort. Cut off by dense forest on the Koyna side and by sheer cliffs on the Konkan side, it served the Marathas mainly as a prison: English factors seized in Shivaji's raid on Rajapur were held here. In the first years of the 19th century Tai Telin, a mistress of the Pant Pratinidhi, seized the fort for him and held it for more than eight months against the Peshwa's general Bapu Gokhale. After the Peshwa's defeat at Khadki in 1817, the family of the Satara Raja was briefly confined here, and two captured British officers were later kept on the fort. In 1818 a British force under Brigadier General Pritzler set guns on Old Vasota across the gorge and took the fort after about twenty hours of fire. Its gateway, walls and tanks survive in the forest, with a roofless Hanuman temple inside the upper gate and a Mahadev temple of Shiva on the top.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vasota%20Fort/Vyaghragad'
 plan:
   sources:
@@ -43,3 +40,11 @@ plan:
     - 'way/158629511'
     - 'way/871713450'
 ---
+
+## Short description
+
+Inside Koyna sanctuary; reached by boat across Shivsagar lake
+
+## History
+
+Vasota is counted among the oldest forts of the Satara hills. It is credited to the Shilahara king Bhoja II of Panhala, and the Shirke and More families held it before Shivaji's men took it and named it Vyaghragad, the tiger fort. Cut off by dense forest on the Koyna side and by sheer cliffs on the Konkan side, it served the Marathas mainly as a prison: English factors seized in Shivaji's raid on Rajapur were held here. In the first years of the 19th century Tai Telin, a mistress of the Pant Pratinidhi, seized the fort for him and held it for more than eight months against the Peshwa's general Bapu Gokhale. After the Peshwa's defeat at Khadki in 1817, the family of the Satara Raja was briefly confined here, and two captured British officers were later kept on the fort. In 1818 a British force under Brigadier General Pritzler set guns on Old Vasota across the gorge and took the fort after about twenty hours of fire. Its gateway, walls and tanks survive in the forest, with a roofless Hanuman temple inside the upper gate and a Mahadev temple of Shiva on the top.

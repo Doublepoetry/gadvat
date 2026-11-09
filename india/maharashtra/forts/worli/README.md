@@ -8,9 +8,6 @@ district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'British, 1675'
 notable: false
-shortDescription: 'Looks over Mahim bay and the Sea Link'
-history: >-
-  Worli Fort sits on a low hillock at the tip of what was once Worli island, one of the seven islands of Bombay, in the Koli fishing village of Worli Koliwada. When the islands of Bombay passed to the British Crown in 1661 as part of the dowry of Catherine of Braganza on her marriage to Charles II, the Portuguese garrison at Bassein refused to give up Worli, and British soldiers took it only in 1665. People often take the fort for Portuguese work, but the British built it around 1675, to keep watch over Mahim Bay for hostile ships. With the forts of Mahim and Bandra across the bay it enclosed calm water that made the bay an important passage for boats and ships, and the British kept cannon here against pirates. The fort has been repaired by the archaeology department. A small doorway leads in, with a tower for a bell above it, and a triangular bastion guards the south side. Inside are a well, a recently built temple and a gymnasium, and steps climb to the ramparts, which look out to Bandra and Mahim. Three gun platforms stand outside, close to the shore.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Worli%20Fort'
 wikidata: 'Q5218318'
 commonsCategory: 'Worli Fort'
@@ -38,3 +35,11 @@ images:
     caption: 'Main entrance of Worli Fort'
     captionMarathi: ''
 ---
+
+## Short description
+
+Looks over Mahim bay and the Sea Link
+
+## History
+
+Worli Fort sits on a low hillock at the tip of what was once Worli island, one of the seven islands of Bombay, in the Koli fishing village of Worli Koliwada. When the islands of Bombay passed to the British Crown in 1661 as part of the dowry of Catherine of Braganza on her marriage to Charles II, the Portuguese garrison at Bassein refused to give up Worli, and British soldiers took it only in 1665. People often take the fort for Portuguese work, but the British built it around 1675, to keep watch over Mahim Bay for hostile ships. With the forts of Mahim and Bandra across the bay it enclosed calm water that made the bay an important passage for boats and ships, and the British kept cannon here against pirates. The fort has been repaired by the archaeology department. A small doorway leads in, with a tower for a bell above it, and a triangular bastion guards the south side. Inside are a well, a recently built temple and a gymnasium, and steps climb to the ramparts, which look out to Bandra and Mahim. Three gun platforms stand outside, close to the shore.

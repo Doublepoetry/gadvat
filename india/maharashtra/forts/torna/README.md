@@ -8,16 +8,12 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 altitude: 1403
-associatedWith: 'First fort taken by Shivaji Maharaj, about 1646'
 notable: false
-shortDescription: 'Highest fort in Pune district'
 routes:
   - ways: ['way/860650105']
     end: 'Mengai temple'
     endMr: 'मेंगाई मंदिर'
     via: 'Bini Darwaza'
-history: >-
-  Nobody knows who first built Torna; caves and shrines on top suggest a Shaiva hermitage, and Malik Ahmad took the hill for the Bahmani kingdom in the late 15th century. By the 1640s it was held for Bijapur, and in the middle of that decade the teenage Shivaji seized it while the Bijapur court was in disarray, making it the first fort of his state. He renamed it Prachandagad, the huge fort, and treasure said to have been found during its repairs paid for the works on nearby Rajgad. At 1,403 m it is the highest fort in Pune district, and its summit runs out into the walled spurs of Zunjar machi and Budhla machi. After Sambhaji's execution in 1689 the fort fell to the Mughals, and Shankaraji Narayan won it back. In 1704 Aurangzeb's generals took it and the emperor named it Futulgaib; the Marathas regained it within a few years. On the summit stand the temple of Mengai, the fort's presiding goddess, and beside it the rebuilt Torneshwar temple of Shiva; the goddess Tornajai has a small shrine by the Kothi gate, and the walls of both machis survive.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.276,73.623'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Torna%20Fort'
 wikidata: 'Q7825964'
@@ -66,3 +62,15 @@ images:
     alt: 'Zunjar Machi and its walls dropping away below the fort'
     caption: 'Looking down on Zunjar Machi'
 ---
+
+## Short description
+
+Highest fort in Pune district
+
+## Associated with
+
+First fort taken by Shivaji Maharaj, about 1646
+
+## History
+
+Nobody knows who first built Torna; caves and shrines on top suggest a Shaiva hermitage, and Malik Ahmad took the hill for the Bahmani kingdom in the late 15th century. By the 1640s it was held for Bijapur, and in the middle of that decade the teenage Shivaji seized it while the Bijapur court was in disarray, making it the first fort of his state. He renamed it Prachandagad, the huge fort, and treasure said to have been found during its repairs paid for the works on nearby Rajgad. At 1,403 m it is the highest fort in Pune district, and its summit runs out into the walled spurs of Zunjar machi and Budhla machi. After Sambhaji's execution in 1689 the fort fell to the Mughals, and Shankaraji Narayan won it back. In 1704 Aurangzeb's generals took it and the emperor named it Futulgaib; the Marathas regained it within a few years. On the summit stand the temple of Mengai, the fort's presiding goddess, and beside it the rebuilt Torneshwar temple of Shiva; the goddess Tornajai has a small shrine by the Kothi gate, and the walls of both machis survive.

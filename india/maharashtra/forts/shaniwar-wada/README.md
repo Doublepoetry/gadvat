@@ -7,11 +7,7 @@ type: 'Land Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 builtByOrEra: 'Bajirao I, 1732'
-associatedWith: 'Seat of the Peshwas'
 notable: false
-shortDescription: 'Fortified palace rather than a fort'
-history: >-
-  Shaniwar Wada was the seat of the Peshwas in Pune, a fortified palace rather than a hill fort. Bajirao I, Peshwa to Chhatrapati Shahu, had the foundation laid on Saturday 10 January 1730, and the palace was opened on 22 January 1732, again a Saturday, which gave it its name. Later Peshwas added the walls with their bastions and gates, court halls, fountains and reservoirs, and by 1758 about a thousand people lived inside. In 1755 Nanasaheb Peshwa added the Ganesh Rang Mahal, a hall for keeping the Ganesh festival in style; the women of the household went out by the Ganesh Darwaza next to it when they visited the Kasba Ganapati temple close by. In 1773 the palace saw the murder of the young Peshwa Narayanrao by guards who acted for his uncle Raghunathrao and aunt Anandibai. After the fall of the Peshwas in 1818 the British held the palace, and on 27 February 1828 a great fire destroyed most of it. What survives is the outer wall with nine bastions and five gates, chief among them the Delhi Darwaza facing north, its doors set with iron spikes against elephants, and the foundations of the palace buildings within.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Shaniwar%20Wada'
 wikidata: 'Q1351060'
 commonsCategory: 'Shaniwar Wada'
@@ -46,3 +42,15 @@ images:
     caption: 'SHANIWAR WADA'
     captionMarathi: ''
 ---
+
+## Short description
+
+Fortified palace rather than a fort
+
+## Associated with
+
+Seat of the Peshwas
+
+## History
+
+Shaniwar Wada was the seat of the Peshwas in Pune, a fortified palace rather than a hill fort. Bajirao I, Peshwa to Chhatrapati Shahu, had the foundation laid on Saturday 10 January 1730, and the palace was opened on 22 January 1732, again a Saturday, which gave it its name. Later Peshwas added the walls with their bastions and gates, court halls, fountains and reservoirs, and by 1758 about a thousand people lived inside. In 1755 Nanasaheb Peshwa added the Ganesh Rang Mahal, a hall for keeping the Ganesh festival in style; the women of the household went out by the Ganesh Darwaza next to it when they visited the Kasba Ganapati temple close by. In 1773 the palace saw the murder of the young Peshwa Narayanrao by guards who acted for his uncle Raghunathrao and aunt Anandibai. After the fall of the Peshwas in 1818 the British held the palace, and on 27 February 1828 a great fire destroyed most of it. What survives is the outer wall with nine bastions and five gates, chief among them the Delhi Darwaza facing north, its doors set with iron spikes against elephants, and the foundations of the palace buildings within.

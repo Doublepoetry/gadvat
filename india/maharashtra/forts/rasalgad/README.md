@@ -7,9 +7,6 @@ type: 'Hill Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
-shortDescription: 'Khed taluka'
-history: >-
-  Rasalgad stands about 15 km east of Khed, at the southern tip of a narrow spur that carries Sumargad and Mahipatgad further north. Very little of its history is recorded. Shivaji took it from the More clan of Javli, and in 1755 Tulaji Angre seized it; when Nanasaheb Peshwa took the other forts from Tulaji, Rasalgad alone held out, and it came to the Marathas only when Tulaji surrendered. In 1818 the British took it from the Peshwas, and in 2003 the state declared it a protected monument. The fort is best known for its cannons, sixteen long counted on the walls and plateau, some marked with English letters, and two more were recovered from the valleys below in 2022. Past the first gate stands an image of Hanuman with a moustache and a dagger at his waist, and the Peer bastion carries a tomb. At the centre is the renovated temple of the goddess Zolai, whose sanctum holds images of Zolai, Waghjai and Bhairav; her fair comes once every three years. Behind it are a Ganesha shrine, a small Shiva temple, perennial ponds, a citadel with six bastions and a stone granary with Ganesha carved over its doors.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Rasalgad'
 wikidata: 'Q24950082'
 commonsCategory: 'Rasalgad'
@@ -58,3 +55,11 @@ images:
     caption: 'This is the historical heritage of Killar'
     captionMarathi: ''
 ---
+
+## Short description
+
+Khed taluka
+
+## History
+
+Rasalgad stands about 15 km east of Khed, at the southern tip of a narrow spur that carries Sumargad and Mahipatgad further north. Very little of its history is recorded. Shivaji took it from the More clan of Javli, and in 1755 Tulaji Angre seized it; when Nanasaheb Peshwa took the other forts from Tulaji, Rasalgad alone held out, and it came to the Marathas only when Tulaji surrendered. In 1818 the British took it from the Peshwas, and in 2003 the state declared it a protected monument. The fort is best known for its cannons, sixteen long counted on the walls and plateau, some marked with English letters, and two more were recovered from the valleys below in 2022. Past the first gate stands an image of Hanuman with a moustache and a dagger at his waist, and the Peer bastion carries a tomb. At the centre is the renovated temple of the goddess Zolai, whose sanctum holds images of Zolai, Waghjai and Bhairav; her fair comes once every three years. Behind it are a Ganesha shrine, a small Shiva temple, perennial ponds, a citadel with six bastions and a stone granary with Ganesha carved over its doors.

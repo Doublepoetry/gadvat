@@ -9,9 +9,6 @@ district: 'Pune'
 region: 'Western Maharashtra'
 altitude: 1033
 notable: false
-shortDescription: 'Vinchu Kata (scorpion-tail) spur; near Lonavala'
-history: >-
-  Lohagad, the iron fort, stands on a ridge above the Pavana valley, near the Buddhist caves of Bhaja and Bedse, and its hill was held under the Satavahanas, Chalukyas and Yadavas long before the Marathas. Malik Ahmad took it as he founded the Nizam Shahi of Ahmadnagar. Shivaji won it, ceded it to the Mughals by the Treaty of Purandar in 1665, and took it back on 13 May 1670; treasure from his first raid on Surat was stored here. In 1713 Shahu granted it to Kanhoji Angre, and in 1720 it passed to the Peshwas. Around 1790 Nana Phadnavis, who kept his wealth here, strengthened it, building gates and the sixteen-sided tank that carries his inscription. In March 1818, after a British force under Colonel Prother took neighbouring Visapur, the Marathas gave up Lohagad. Four gates in a row, Ganesh, Narayan, Hanuman and the Maha Darwaza, lead up through the walls. Just inside the Maha Darwaza is the domed dargah of Haji Hazrat Umarshah Wali Baba, where an annual urs is held on a date set by the Islamic calendar, and a restored Shiva temple stands near it. The Laxmi Kothi, the tanks and the Vinchu Kata spur survive.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.710,73.476'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Lohagad'
 wikidata: 'Q6667935'
@@ -65,3 +62,11 @@ images:
     caption: 'Bastions of Lohagad Fort'
     captionMarathi: ''
 ---
+
+## Short description
+
+Vinchu Kata (scorpion-tail) spur; near Lonavala
+
+## History
+
+Lohagad, the iron fort, stands on a ridge above the Pavana valley, near the Buddhist caves of Bhaja and Bedse, and its hill was held under the Satavahanas, Chalukyas and Yadavas long before the Marathas. Malik Ahmad took it as he founded the Nizam Shahi of Ahmadnagar. Shivaji won it, ceded it to the Mughals by the Treaty of Purandar in 1665, and took it back on 13 May 1670; treasure from his first raid on Surat was stored here. In 1713 Shahu granted it to Kanhoji Angre, and in 1720 it passed to the Peshwas. Around 1790 Nana Phadnavis, who kept his wealth here, strengthened it, building gates and the sixteen-sided tank that carries his inscription. In March 1818, after a British force under Colonel Prother took neighbouring Visapur, the Marathas gave up Lohagad. Four gates in a row, Ganesh, Narayan, Hanuman and the Maha Darwaza, lead up through the walls. Just inside the Maha Darwaza is the domed dargah of Haji Hazrat Umarshah Wali Baba, where an annual urs is held on a date set by the Islamic calendar, and a restored Shiva temple stands near it. The Laxmi Kothi, the tanks and the Vinchu Kata spur survive.

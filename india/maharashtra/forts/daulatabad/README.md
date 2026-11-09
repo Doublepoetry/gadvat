@@ -8,11 +8,7 @@ type: 'Hill Fort'
 district: 'Chhatrapati Sambhajinagar'
 region: 'Marathwada'
 builtByOrEra: 'Yadavas, 12th century; renamed by Muhammad bin Tughluq, 1327'
-associatedWith: 'Yadava capital Devagiri'
 notable: false
-shortDescription: 'Chand Minar; moat and dark tunnel (andheri)'
-history: >-
-  Daulatabad began as Devagiri, the hill the Yadava king Bhillama V fortified in the late 12th century as the capital of his kingdom. Its lower slopes were cut into sheer scarps and ringed by a moat, and the one way up to the citadel ran through a dark rock-cut tunnel, the Andheri. In 1296 Alauddin Khalji raided Devagiri and forced its king Ramachandra to pay tribute, and in 1317 the Delhi Sultanate annexed it. In 1327 Muhammad bin Tughluq renamed it Daulatabad and made it his capital, ordering much of Delhi's population to move south; within a few years the plan had failed. The Bahmanis raised the Chand Minar in the 15th century, and the Nizam Shahis of Ahmadnagar built most of the walls that stand today. The Mughals took it in 1633 after a long siege. Jain temples stand near the second gate, and behind the Hathi Haud an old Yadava-era pillared temple now holds an idol of Bharat Mata, Mother India, installed after independence. Near the top are the Sankat Vinayak temple to Ganesha and a cave shrine with the padukas of Janardan Swami, guru of Sant Eknath.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.943,75.213'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Daulatabad%20Fort'
 wikidata: 'Q88667786'
@@ -66,3 +62,15 @@ images:
     caption: 'Daulatabad Fort Geography'
     captionMarathi: ''
 ---
+
+## Short description
+
+Chand Minar; moat and dark tunnel (andheri)
+
+## Associated with
+
+Yadava capital Devagiri
+
+## History
+
+Daulatabad began as Devagiri, the hill the Yadava king Bhillama V fortified in the late 12th century as the capital of his kingdom. Its lower slopes were cut into sheer scarps and ringed by a moat, and the one way up to the citadel ran through a dark rock-cut tunnel, the Andheri. In 1296 Alauddin Khalji raided Devagiri and forced its king Ramachandra to pay tribute, and in 1317 the Delhi Sultanate annexed it. In 1327 Muhammad bin Tughluq renamed it Daulatabad and made it his capital, ordering much of Delhi's population to move south; within a few years the plan had failed. The Bahmanis raised the Chand Minar in the 15th century, and the Nizam Shahis of Ahmadnagar built most of the walls that stand today. The Mughals took it in 1633 after a long siege. Jain temples stand near the second gate, and behind the Hathi Haud an old Yadava-era pillared temple now holds an idol of Bharat Mata, Mother India, installed after independence. Near the top are the Sankat Vinayak temple to Ganesha and a cave shrine with the padukas of Janardan Swami, guru of Sant Eknath.

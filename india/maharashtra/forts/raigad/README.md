@@ -9,11 +9,7 @@ district: 'Raigad'
 region: 'Konkan'
 altitude: 820
 builtByOrEra: 'Fortified by Shivaji Maharaj as capital'
-associatedWith: 'Coronation of Shivaji Maharaj, 1674; his samadhi'
 notable: false
-shortDescription: 'Maratha capital; ropeway; Takmak Tok cliff'
-history: >-
-  Raigad was a hill called Rairi, held by Chandrarao More, when Shivaji took it in 1656. Sheer on every side, with one way up, it suited a capital, and Hiroji Indulkar rebuilt it as one: a royal enclosure with its Nagarkhana gate and court hall, a market street, the Jagadishwar temple to Shiva, tanks such as Gangasagar and the Maha Darwaza on the path from below. The goddess Shirkai, the fort's presiding deity, has her own temple, and Wadeshwar is another to Shiva. On 6 June 1674 Shivaji was crowned Chhatrapati here, and he died on the fort in April 1680; his samadhi stands near the Jagadishwar temple. In 1689, after Sambhaji's capture, a Mughal army under Zulfiqar Khan besieged Raigad for months and took it, though Rajaram had already slipped away. The Marathas won it back only in the 1730s. In May 1818 British guns shelled it into surrender, and much of it burned. The coronation is celebrated every year on 5 and 6 June, with a gondhal for Shirkai and a palkhi to the Jagadishwar temple, and on Chaitra Purnima, which is also Hanuman Jayanti, the anniversary of Shivaji's death brings puja at the temple and the samadhi.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.235,73.441'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Raigad%20Fort'
 wikidata: 'Q3626515'
@@ -74,3 +70,15 @@ images:
     caption: 'Raigad Fort which is situated in the near Mahad, Raigad district of Maharashtra, India'
     captionMarathi: ''
 ---
+
+## Short description
+
+Maratha capital; ropeway; Takmak Tok cliff
+
+## Associated with
+
+Coronation of Shivaji Maharaj, 1674; his samadhi
+
+## History
+
+Raigad was a hill called Rairi, held by Chandrarao More, when Shivaji took it in 1656. Sheer on every side, with one way up, it suited a capital, and Hiroji Indulkar rebuilt it as one: a royal enclosure with its Nagarkhana gate and court hall, a market street, the Jagadishwar temple to Shiva, tanks such as Gangasagar and the Maha Darwaza on the path from below. The goddess Shirkai, the fort's presiding deity, has her own temple, and Wadeshwar is another to Shiva. On 6 June 1674 Shivaji was crowned Chhatrapati here, and he died on the fort in April 1680; his samadhi stands near the Jagadishwar temple. In 1689, after Sambhaji's capture, a Mughal army under Zulfiqar Khan besieged Raigad for months and took it, though Rajaram had already slipped away. The Marathas won it back only in the 1730s. In May 1818 British guns shelled it into surrender, and much of it burned. The coronation is celebrated every year on 5 and 6 June, with a gondhal for Shirkai and a palkhi to the Jagadishwar temple, and on Chaitra Purnima, which is also Hanuman Jayanti, the anniversary of Shivaji's death brings puja at the temple and the samadhi.

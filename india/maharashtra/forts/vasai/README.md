@@ -8,11 +8,7 @@ type: 'Coastal Fort'
 district: 'Palghar'
 region: 'Konkan'
 builtByOrEra: 'Portuguese, 1530s'
-associatedWith: 'Chimaji Appa took it, 1739'
 notable: false
-shortDescription: 'Ruined churches inside'
-history: >-
-  Vasai Fort stands where Vasai creek meets the sea, ringed by sea and marsh on three sides, and it commanded the coast around Mumbai, Thane and Salsette. A local chieftain is said to have built a stronghold here in 1414, and the place later belonged to the Gujarat Sultanate. By a treaty of December 1534 Sultan Bahadur Shah ceded Vasai to the Portuguese, who rebuilt the fort in European style as the Fort of St Sebastian and made Bassein the seat of their northern province, second only to Goa. Jesuits, Franciscans and Dominicans built churches and convents inside the walls. In Chimaji Appa's campaign of 1737 to 1739 the Marathas mined the St Sebastian bastion and took the fort in May 1739. Chimaji had vowed a temple to the goddess Vajreshwari if he won, and it was built that year; the Nageshwar temple of Mahadev was rebuilt and a Hanuman temple consecrated. The British took the fort in 1780, and in 1860 leased it to Colonel Littlewood, who sold its stones. A protected monument since 1909, it keeps its ten-bastioned walls, its sea and land gates, the citadel and the ruins of three churches, among them St Joseph's.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.331,72.815'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vasai%20Fort/Bassein%20Fort'
 wikidata: 'Q3230299'
@@ -56,3 +52,15 @@ images:
     caption: 'Vasai fort'
     captionMarathi: ''
 ---
+
+## Short description
+
+Ruined churches inside
+
+## Associated with
+
+Chimaji Appa took it, 1739
+
+## History
+
+Vasai Fort stands where Vasai creek meets the sea, ringed by sea and marsh on three sides, and it commanded the coast around Mumbai, Thane and Salsette. A local chieftain is said to have built a stronghold here in 1414, and the place later belonged to the Gujarat Sultanate. By a treaty of December 1534 Sultan Bahadur Shah ceded Vasai to the Portuguese, who rebuilt the fort in European style as the Fort of St Sebastian and made Bassein the seat of their northern province, second only to Goa. Jesuits, Franciscans and Dominicans built churches and convents inside the walls. In Chimaji Appa's campaign of 1737 to 1739 the Marathas mined the St Sebastian bastion and took the fort in May 1739. Chimaji had vowed a temple to the goddess Vajreshwari if he won, and it was built that year; the Nageshwar temple of Mahadev was rebuilt and a Hanuman temple consecrated. The British took the fort in 1780, and in 1860 leased it to Colonel Littlewood, who sold its stones. A protected monument since 1909, it keeps its ten-bastioned walls, its sea and land gates, the citadel and the ruins of three churches, among them St Joseph's.

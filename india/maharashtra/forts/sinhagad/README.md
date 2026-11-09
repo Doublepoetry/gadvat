@@ -7,11 +7,7 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 altitude: 1312
-associatedWith: 'Tanaji Malusare, 1670'
 notable: false
-shortDescription: 'Earlier Kondhana; near Pune'
-history: >-
-  Sinhagad was long known as Kondhana. Muhammad bin Tughlaq took it from a Koli chieftain in 1328, and it later passed to the Bahmanis, the Nizam Shahs of Ahmadnagar and then Bijapur. Shivaji won it in 1647, handed it back to Bijapur as part of the price of his father Shahaji's release, and recovered it in 1656. Under the Treaty of Purandar in 1665 it went to the Mughals. One night in 1670 Tanaji Malusare led Shivaji's men up the cliffs and took the fort from its Rajput commander Udaybhan, but was killed in the fight. In the long war with Aurangzeb the fort changed hands again and again: Navji Balkawade won it back in 1693, and Rajaram died here in 1700. In March 1818, after a heavy British bombardment, the garrison surrendered. The Yadava-era Kondhaneshwar temple of Shiva and the Amruteshwar temple of Bhairav, the deity of the Kolis, still stand, with a small Ganesh temple and a ruined Narasimha shrine. Tanaji's memorial is honoured every year on Magh Vadya Navami, in January or February, and Rajaram's samadhi on Phalgun Vadya Navami in March, when a palkhi is carried from one samadhi to the other.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sinhagad'
 wikidata: 'Q3078248'
 commonsCategory: 'Sinhagad'
@@ -71,3 +67,15 @@ images:
     caption: 'Attack on Singhur, 1818'
     captionMarathi: ''
 ---
+
+## Short description
+
+Earlier Kondhana; near Pune
+
+## Associated with
+
+Tanaji Malusare, 1670
+
+## History
+
+Sinhagad was long known as Kondhana. Muhammad bin Tughlaq took it from a Koli chieftain in 1328, and it later passed to the Bahmanis, the Nizam Shahs of Ahmadnagar and then Bijapur. Shivaji won it in 1647, handed it back to Bijapur as part of the price of his father Shahaji's release, and recovered it in 1656. Under the Treaty of Purandar in 1665 it went to the Mughals. One night in 1670 Tanaji Malusare led Shivaji's men up the cliffs and took the fort from its Rajput commander Udaybhan, but was killed in the fight. In the long war with Aurangzeb the fort changed hands again and again: Navji Balkawade won it back in 1693, and Rajaram died here in 1700. In March 1818, after a heavy British bombardment, the garrison surrendered. The Yadava-era Kondhaneshwar temple of Shiva and the Amruteshwar temple of Bhairav, the deity of the Kolis, still stand, with a small Ganesh temple and a ruined Narasimha shrine. Tanaji's memorial is honoured every year on Magh Vadya Navami, in January or February, and Rajaram's samadhi on Phalgun Vadya Navami in March, when a palkhi is carried from one samadhi to the other.

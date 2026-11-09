@@ -9,9 +9,6 @@ district: 'Nashik'
 region: 'North Maharashtra'
 builtByOrEra: 'Naro Shankar, 1740'
 notable: false
-shortDescription: 'On the Mosam river'
-history: >-
-  Malegaon fort, a land fort also called the Raje Bahadur Wada, stands on the Mosam river in Malegaon town, near its meeting with the Girna; the town's old name was Mahuligram. It was built by Naroshankar of the Dani family of Saswad, a Maratha chief long in north India, whom the Mughal emperor Alamgir II made Rao Bahadur with a grant of villages here. Grant Duff gives 1740 as the year it was built, while a record of 1820 calls it sixty years old, which would place it near 1760. Craftsmen from north India built it in their style. In 1810 Chatursingh, brother of the Raja of Satara, who had risen against the Peshwa, was seized here by Trimbakji Dengle. Later Arab soldiers held it, and from 16 May 1818 the British under Lieutenant McDowell besieged it; when their fire set off the magazine, the garrison gave up on 13 June 1818. Square double walls with nine bastions, the moat on the gate side, a north gate reached by a bridge, the Rang Mahal with carved wooden doors and two domed kiosks, cannons and a deep well survive; a school uses the inside. No temple on the fort is recorded.
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=20.55,74.53'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Malegaon%20fort'
 wikidata: 'Q38251139'
@@ -57,3 +54,11 @@ images:
     caption: 'Malegaon Fort 10 11 2012'
     captionMarathi: ''
 ---
+
+## Short description
+
+On the Mosam river
+
+## History
+
+Malegaon fort, a land fort also called the Raje Bahadur Wada, stands on the Mosam river in Malegaon town, near its meeting with the Girna; the town's old name was Mahuligram. It was built by Naroshankar of the Dani family of Saswad, a Maratha chief long in north India, whom the Mughal emperor Alamgir II made Rao Bahadur with a grant of villages here. Grant Duff gives 1740 as the year it was built, while a record of 1820 calls it sixty years old, which would place it near 1760. Craftsmen from north India built it in their style. In 1810 Chatursingh, brother of the Raja of Satara, who had risen against the Peshwa, was seized here by Trimbakji Dengle. Later Arab soldiers held it, and from 16 May 1818 the British under Lieutenant McDowell besieged it; when their fire set off the magazine, the garrison gave up on 13 June 1818. Square double walls with nine bastions, the moat on the gate side, a north gate reached by a bridge, the Rang Mahal with carved wooden doors and two domed kiosks, cannons and a deep well survive; a school uses the inside. No temple on the fort is recorded.

@@ -7,15 +7,11 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 altitude: 1567
-associatedWith: 'Battle of Salher, 1672'
 notable: false
-shortDescription: 'Highest fort in Maharashtra; Parshuram temple on top'
 routes:
   - ways: ['way/1151984988', 'way/1151984985']
     end: 'Parshuram temple'
     endMr: 'परशुराम मंदिर'
-history: >-
-  Salher is the highest fort in the Sahyadri, its summit at about 1,567 m second in Maharashtra only to Kalsubai. Local legend makes it the place where Parashuram did his penance, and his temple, holding his padukas, crowns the top; a temple of his mother, Renuka, stands on the fort too, and the caves of the upper fort hold images of Hanuman and Datta. The hill was a seat of the old chiefs of Baglan, and by the time of the Ain-i-Akbari it was counted, with neighbouring Mulher, among the strongest places in the region. The Mughals took it in 1638, while Aurangzeb was governor of the Deccan. Shivaji's forces under Moropant Pingle won it in 1670–71. In 1672 a Mughal army under Ikhlas Khan besieged it; Moropant and the cavalry commander Prataprao Gujar met it in the open and routed it, the first large Maratha win over the Mughals in a pitched battle. Suryarao Kakade was killed by a cannon shot. The Mughals got Salher back in the 1680s by bribing its commander, the Peshwas held it later, and it passed to the British in 1818. Its gates, rock-cut steps and the Gangasagar tank remain.
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Salher'
 wikidata: 'Q7404420'
 commonsCategory: 'Salher Fort'
@@ -70,3 +66,15 @@ images:
     caption: 'View around Salher Fort'
     captionMarathi: ''
 ---
+
+## Short description
+
+Highest fort in Maharashtra; Parshuram temple on top
+
+## Associated with
+
+Battle of Salher, 1672
+
+## History
+
+Salher is the highest fort in the Sahyadri, its summit at about 1,567 m second in Maharashtra only to Kalsubai. Local legend makes it the place where Parashuram did his penance, and his temple, holding his padukas, crowns the top; a temple of his mother, Renuka, stands on the fort too, and the caves of the upper fort hold images of Hanuman and Datta. The hill was a seat of the old chiefs of Baglan, and by the time of the Ain-i-Akbari it was counted, with neighbouring Mulher, among the strongest places in the region. The Mughals took it in 1638, while Aurangzeb was governor of the Deccan. Shivaji's forces under Moropant Pingle won it in 1670–71. In 1672 a Mughal army under Ikhlas Khan besieged it; Moropant and the cavalry commander Prataprao Gujar met it in the open and routed it, the first large Maratha win over the Mughals in a pitched battle. Suryarao Kakade was killed by a cannon shot. The Mughals got Salher back in the 1680s by bribing its commander, the Peshwas held it later, and it passed to the British in 1818. Its gates, rock-cut steps and the Gangasagar tank remain.
