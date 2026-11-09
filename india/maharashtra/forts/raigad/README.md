@@ -11,6 +11,20 @@ altitude: 820
 builtByOrEra: 'Fortified by Shivaji Maharaj as capital'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.235,73.441'
+routes:
+  - ways: ['way/1122473935', 'way/1122477085', 'way/626407313', 'way/601923670']
+    # OSM's path past Hatti Talav loops out to the north cliff; the track to Jagadishwar, on Esri World Imagery
+    tail:
+      - [18.23686, 73.44173]
+      - [18.23705, 73.44229]
+      - [18.23724, 73.44307]
+      - [18.2374, 73.4436]
+      - [18.23757, 73.44415]
+      - [18.23731, 73.44476]
+      - [18.23713, 73.44656]
+      - [18.23691, 73.44749]
+    end: 'Jagadishwar temple'
+    endMr: 'जगदीश्वर मंदिर'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Raigad%20Fort'
 wikidata: 'Q3626515'
 commonsCategory: 'Raigad Fort'

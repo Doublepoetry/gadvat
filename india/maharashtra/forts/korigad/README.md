@@ -12,6 +12,7 @@ routes:
   - ways: ['way/96974836', 'way/96974863', 'way/96974917']
     end: 'Ganesh Darwaza'
     endMr: 'गणेश दरवाजा'
+skipRoutesFrom: ['Ambevane']
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.62,73.385'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Korigad'
 wikidata: 'Q378531'
