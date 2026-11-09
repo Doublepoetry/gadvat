@@ -11,11 +11,10 @@ altitude: 1403
 notable: false
 routes:
   - ways: ['way/860650105']
-    # OSM's way stops short of the temple; the last step, on Esri World Imagery
-    tail: [[18.2756, 73.62235]]
-    end: 'Mengai temple'
-    endMr: 'मेंगाई मंदिर'
-    via: 'Bini Darwaza'
+    # OSM's way runs on past the gate, which it doesn't map, to Budhla machi
+    stop: [18.27665, 73.62222]
+    end: 'Bini Darwaza'
+    endMr: 'बिनी दरवाजा'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.276,73.623'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Torna%20Fort'
 wikidata: 'Q7825964'
