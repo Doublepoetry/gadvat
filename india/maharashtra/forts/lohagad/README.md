@@ -14,6 +14,11 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Lohagad'
 wikidata: 'Q6667935'
 commonsCategory: 'Lohagad'
 plan:
+  # OSM maps none of the gates; Maha Darwaza, at the top of the gate stairway, on Esri World Imagery
+  gates:
+    - name: 'Maha Darwaza'
+      mr: 'महादरवाजा'
+      at: [18.70734, 73.47745]
   features:
     - 'way/78499503'
     - 'way/41392124'
