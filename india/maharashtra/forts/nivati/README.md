@@ -2,8 +2,9 @@
 id: '165'
 name: 'Nivati fort'
 nameMarathi: 'निवती किल्ला'
-coordinates: [15.94, 73.51]
-locationAccuracy: 'approx'
+coordinates: [15.93891, 73.51167]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Kille Nivati']
 type: 'Coastal Fort'
 district: 'Sindhudurg'
 region: 'Konkan'

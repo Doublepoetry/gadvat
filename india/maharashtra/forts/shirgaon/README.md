@@ -2,8 +2,9 @@
 id: '216'
 name: 'Shirgaon Fort'
 nameMarathi: 'शिरगाव किल्ला'
-coordinates: [19.7, 72.72]
-locationAccuracy: 'rough'
+coordinates: [19.69626, 72.71353]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Shirgaon']
 type: 'Coastal Fort'
 district: 'Palghar'
 region: 'Konkan'

@@ -3,6 +3,7 @@ id: '285'
 name: 'Vetalgad (Vetalwadi)'
 nameMarathi: 'वेताळगड (वेताळवाडी)'
 locationAccuracy: 'approx'
+skipRoutesFrom: ['Wetalwadi']
 type: 'Hill Fort'
 district: 'Chhatrapati Sambhajinagar'
 region: 'Marathwada'

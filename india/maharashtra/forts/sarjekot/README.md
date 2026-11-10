@@ -4,6 +4,7 @@ name: 'Sarjekot fort'
 nameMarathi: 'सर्जेकोट'
 coordinates: [16.08, 73.47]
 locationAccuracy: 'rough'
+skipRoutesFrom: ['Sarejkot']
 type: 'Coastal Fort'
 district: 'Sindhudurg'
 region: 'Konkan'

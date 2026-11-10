@@ -2,8 +2,8 @@
 id: '255'
 name: 'Vardhangad Fort'
 nameMarathi: 'वर्धनगड'
-coordinates: [17.72, 74.2]
-locationAccuracy: 'rough'
+coordinates: [17.72636, 74.26334]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
@@ -12,6 +12,9 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.72,74.20'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vardhangad%20Fort'
 wikidata: 'Q19813839'
 plan:
+  gates:
+    - name: 'Main gate'
+      at: [17.726, 74.26595]
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Vardhangad-fort'
   facts:
     - kind: 'gate'

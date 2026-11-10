@@ -2,8 +2,9 @@
 id: '038'
 name: 'Bombay Castle'
 nameMarathi: 'मुंबई किल्ला'
-coordinates: [18.932, 72.836]
+coordinates: [18.93164, 72.83741]
 locationAccuracy: 'close'
+skipRoutesFrom: ['Koli Nagar']
 type: 'Land Fort'
 district: 'Mumbai'
 region: 'Konkan'
@@ -26,6 +27,9 @@ images:
     alt: 'Bombay Castle in its modern surroundings, 1933'
     caption: 'Bombay Castle in its modern surroundings, 1933'
     captionMarathi: ''
+plan:
+  features:
+    - 'node/648837255'
 ---
 
 ## Short description

@@ -2,8 +2,9 @@
 id: '210'
 name: 'Sangram Durg'
 nameMarathi: 'संग्रामदुर्ग (चाकण)'
-coordinates: [18.76, 73.86]
-locationAccuracy: 'approx'
+coordinates: [18.75695, 73.86267]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Chakan']
 type: 'Land Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
@@ -14,8 +15,6 @@ wikidata: 'Q13117117'
 commonsCategory: 'Sangram Durg'
 plan:
   outline: 'way/1158262461'
-  features:
-    - 'node/5149351057'
   sources:
     - title: 'Attack on Chakun, 1818'
       year: '1821'

@@ -2,7 +2,13 @@
 id: '032'
 name: 'Bhorgiri fort'
 nameMarathi: 'भोरगिरी'
-locationAccuracy: 'approx'
+coordinates: [19.04995, 73.56836]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Bhimashankar']
+routes:
+  # OSM's paths from the village up to the cave cut in the fort's rock, on Esri World Imagery
+  - ways: ['way/1150673990', 'way/1150673989']
+    end: 'Bhorgiri cave'
 type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'

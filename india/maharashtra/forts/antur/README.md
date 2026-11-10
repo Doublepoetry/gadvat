@@ -2,8 +2,8 @@
 id: '011'
 name: 'Antur Fort'
 nameMarathi: 'अंतूर'
-coordinates: [20.43, 75.29]
-locationAccuracy: 'rough'
+coordinates: [20.42896, 75.23479]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Chhatrapati Sambhajinagar'
 region: 'Marathwada'

@@ -4,6 +4,7 @@ name: 'Ballarpur Fort'
 nameMarathi: 'बल्लारपूर किल्ला'
 coordinates: [19.844, 79.348]
 locationAccuracy: 'approx'
+skipRoutesFrom: ['Ballarshah']
 type: 'Land Fort'
 district: 'Chandrapur'
 region: 'Vidarbha'

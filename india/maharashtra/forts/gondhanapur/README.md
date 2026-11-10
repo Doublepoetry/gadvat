@@ -2,8 +2,9 @@
 id: '071'
 name: 'Gondhanapur'
 nameMarathi: 'गोंधनापूर'
-coordinates: [20.73, 76.57]
-locationAccuracy: 'rough'
+coordinates: [20.67483, 76.52577]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Wadi']
 type: 'Land Fort'
 district: 'Buldhana'
 region: 'Vidarbha'

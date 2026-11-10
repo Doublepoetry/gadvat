@@ -2,8 +2,9 @@
 id: '081'
 name: 'Indori fort'
 nameMarathi: 'इंदोरी किल्ला'
-coordinates: [18.73, 73.72]
-locationAccuracy: 'approx'
+coordinates: [18.736, 73.71418]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Induri']
 type: 'Land Fort'
 district: 'Pune'
 region: 'Western Maharashtra'

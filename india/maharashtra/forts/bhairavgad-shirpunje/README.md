@@ -2,8 +2,9 @@
 id: '024'
 name: 'Bhairavgad (Shirpunje)'
 nameMarathi: 'भैरवगड (शिरपुंजे)'
-coordinates: [19.38, 73.73]
-locationAccuracy: 'rough'
+coordinates: [19.46899, 73.78051]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Moroshiwadi']
 type: 'Hill Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'

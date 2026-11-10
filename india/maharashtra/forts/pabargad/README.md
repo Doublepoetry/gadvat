@@ -2,8 +2,8 @@
 id: '166'
 name: 'Pabargad'
 nameMarathi: 'पाबरगड'
-coordinates: [19.48, 73.8]
-locationAccuracy: 'rough'
+coordinates: [19.51363, 73.7783]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'

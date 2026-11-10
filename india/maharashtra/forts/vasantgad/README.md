@@ -2,8 +2,8 @@
 id: '258'
 name: 'Vasantgad'
 nameMarathi: 'वसंतगड'
-coordinates: [17.3, 74.15]
-locationAccuracy: 'rough'
+coordinates: [17.33085, 74.10482]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
@@ -12,6 +12,9 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.30,74.15'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vasantgad'
 wikidata: 'Q99576660'
 plan:
+  gates:
+    - name: 'Main gate'
+      at: [17.33131, 74.10617]
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Vasantgad-fort'
   facts:
     - kind: 'gate'

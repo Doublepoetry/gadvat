@@ -2,7 +2,8 @@
 id: '063'
 name: 'Galna Fort'
 nameMarathi: 'गाळणा'
-locationAccuracy: 'approx'
+coordinates: [20.77319, 74.53351]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'

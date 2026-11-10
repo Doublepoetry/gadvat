@@ -2,8 +2,9 @@
 id: '084'
 name: 'Fort Jadhavgadh'
 nameMarathi: 'जाधवगड'
-coordinates: [18.42, 74]
-locationAccuracy: 'rough'
+coordinates: [18.39549, 74.00279]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Jadhavwadi']
 type: 'Land Fort'
 district: 'Pune'
 region: 'Western Maharashtra'

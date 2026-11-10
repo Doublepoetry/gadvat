@@ -2,7 +2,7 @@
 id: '039'
 name: 'Castella de Aguada'
 nameMarathi: 'बांद्रा किल्ला'
-coordinates: [19.042, 72.819]
+coordinates: [19.04206, 72.81861]
 locationAccuracy: 'close'
 type: 'Coastal Fort'
 district: 'Mumbai'

@@ -2,8 +2,9 @@
 id: '241'
 name: 'Thalner'
 nameMarathi: 'थाळनेर'
-coordinates: [21.25, 74.97]
-locationAccuracy: 'approx'
+coordinates: [21.25275, 74.95075]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Thalner']
 type: 'Land Fort'
 district: 'Dhule'
 region: 'North Maharashtra'

@@ -2,8 +2,9 @@
 id: '182'
 name: 'Pisola fort'
 nameMarathi: 'पिसोळ'
-coordinates: [20.75, 74.2]
-locationAccuracy: 'rough'
+coordinates: [20.85101, 74.22236]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Bilote']
 type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'

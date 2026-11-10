@@ -2,8 +2,9 @@
 id: '060'
 name: 'Fattegad'
 nameMarathi: 'फत्तेगड'
-coordinates: [17.81, 73.09]
-locationAccuracy: 'approx'
+coordinates: [17.81244, 73.0896]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Harnai']
 type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
@@ -11,6 +12,9 @@ notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.81,73.09'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Fattegad'
 wikidata: 'Q13119026'
+plan:
+  notOnFort:
+    - 'Fatehdurg'
 ---
 
 ## Short description

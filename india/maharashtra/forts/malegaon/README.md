@@ -2,8 +2,9 @@
 id: '135'
 name: 'Malegaon fort'
 nameMarathi: 'मालेगाव किल्ला'
-coordinates: [20.55, 74.53]
-locationAccuracy: 'approx'
+coordinates: [20.54545, 74.53003]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Malegaon']
 type: 'Land Fort'
 district: 'Nashik'
 region: 'North Maharashtra'

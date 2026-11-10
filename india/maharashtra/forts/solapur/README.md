@@ -3,6 +3,7 @@ id: '226'
 name: 'Solapur Fort (Solapur)'
 nameMarathi: 'सोलापूर भुईकोट'
 locationAccuracy: 'approx'
+skipRoutesFrom: ['Solapur']
 type: 'Land Fort'
 district: 'Solapur'
 region: 'Western Maharashtra'

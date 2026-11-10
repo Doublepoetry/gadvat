@@ -2,8 +2,9 @@
 id: '092'
 name: 'Kaladgad'
 nameMarathi: 'कलाडगड'
-coordinates: [19.45, 73.75]
-locationAccuracy: 'rough'
+coordinates: [19.42054, 73.75889]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Kalkichiwadi']
 type: 'Hill Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'

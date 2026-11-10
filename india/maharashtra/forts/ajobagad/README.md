@@ -2,8 +2,9 @@
 id: '002'
 name: 'Ajobagad Fort'
 nameMarathi: 'आजोबागड'
-coordinates: [19.43, 73.62]
-locationAccuracy: 'approx'
+coordinates: [19.46604, 73.68468]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Veluk']
 type: 'Hill Fort'
 district: 'Thane'
 region: 'Konkan'

@@ -2,7 +2,7 @@
 id: '079'
 name: 'Harishchandragad'
 nameMarathi: 'हरिश्चंद्रगड'
-coordinates: [19.387, 73.779]
+coordinates: [19.39145, 73.79387]
 locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Ahilyanagar'
@@ -50,6 +50,9 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Harishchandragad'
 wikidata: 'Q3696257'
 commonsCategory: 'Harishchandragad'
 plan:
+  gates:
+    - name: 'Junnar Darwaza'
+      at: [19.3879, 73.79722]
   features:
     - 'node/10706350151'
     - 'node/13970069823'

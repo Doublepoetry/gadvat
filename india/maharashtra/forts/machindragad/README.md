@@ -2,8 +2,9 @@
 id: '122'
 name: 'Machindragad'
 nameMarathi: 'मच्छिंद्रगड'
-coordinates: [17.07, 74.25]
-locationAccuracy: 'rough'
+coordinates: [17.16371, 74.26869]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Kapuskhed']
 type: 'Hill Fort'
 district: 'Sangli'
 region: 'Western Maharashtra'

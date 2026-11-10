@@ -3,6 +3,7 @@ id: '020'
 name: 'Bankot fort'
 nameMarathi: 'बाणकोट (हिम्मतगड)'
 locationAccuracy: 'approx'
+skipRoutesFrom: ['Killawadi']
 type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
@@ -11,6 +12,9 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bankot%20fort'
 wikidata: 'Q38251261'
 commonsCategory: 'Bankot Fort'
 plan:
+  notOnFort:
+    - 'Ganesh Temple'
+    - 'Killa Mohalla Masjid'
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Bankot-fort'
   facts:
     - kind: 'gate'

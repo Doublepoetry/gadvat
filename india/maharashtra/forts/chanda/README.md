@@ -2,8 +2,9 @@
 id: '040'
 name: 'Chanda Fort'
 nameMarathi: 'चांदा किल्ला'
-coordinates: [19.95, 79.3]
-locationAccuracy: 'approx'
+coordinates: [19.945, 79.29921]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Chandrapur']
 type: 'Land Fort'
 district: 'Chandrapur'
 region: 'Vidarbha'

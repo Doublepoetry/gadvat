@@ -2,8 +2,8 @@
 id: '118'
 name: 'Kurdugad'
 nameMarathi: 'कुर्डुगड'
-coordinates: [18.38, 73.4]
-locationAccuracy: 'rough'
+coordinates: [18.37386, 73.41901]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'

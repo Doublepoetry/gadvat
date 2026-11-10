@@ -2,8 +2,9 @@
 id: '193'
 name: 'Ramtek'
 nameMarathi: 'रामटेक'
-coordinates: [21.4, 79.33]
-locationAccuracy: 'approx'
+coordinates: [21.3987, 79.33228]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Ramtek']
 type: 'Hill Fort'
 district: 'Nagpur'
 region: 'Vidarbha'

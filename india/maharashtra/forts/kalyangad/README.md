@@ -2,8 +2,8 @@
 id: '096'
 name: 'Kalyangad/Nandgiri'
 nameMarathi: 'कल्याणगड (नांदगिरी)'
-coordinates: [17.75, 74.12]
-locationAccuracy: 'rough'
+coordinates: [17.73687, 74.09944]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'

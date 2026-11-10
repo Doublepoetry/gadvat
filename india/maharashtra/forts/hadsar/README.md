@@ -11,6 +11,8 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Hadsar'
 wikidata: 'Q24951841'
 commonsCategory: 'Hadsar'
 plan:
+  gates:
+    - at: [19.27116, 73.80674]
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Hadsar-fort'
   facts:
     - kind: 'gate'

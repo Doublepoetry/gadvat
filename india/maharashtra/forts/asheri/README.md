@@ -2,8 +2,8 @@
 id: '014'
 name: 'Asheri Fort'
 nameMarathi: 'आशेरी'
-coordinates: [19.82042, 72.92111]
-locationAccuracy: 'approx'
+coordinates: [19.82148, 72.92165]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Palghar'
 region: 'Konkan'

@@ -4,6 +4,7 @@ name: 'Pimpaldoh Fort (Buldhana)'
 nameMarathi: 'पिंपळडोह किल्ला'
 coordinates: [20.5, 76.2]
 locationAccuracy: 'rough'
+skipRoutesFrom: ['Malvihir']
 type: 'Land Fort'
 district: 'Buldhana'
 region: 'Vidarbha'

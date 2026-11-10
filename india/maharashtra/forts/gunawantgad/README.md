@@ -2,7 +2,8 @@
 id: '277'
 name: 'Gunawantgad'
 nameMarathi: 'गुणवंतगड'
-locationAccuracy: 'approx'
+coordinates: [17.33341, 73.85554]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'

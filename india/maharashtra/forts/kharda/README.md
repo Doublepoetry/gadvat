@@ -2,8 +2,9 @@
 id: '108'
 name: 'Kharda/Shivpattan Fort'
 nameMarathi: 'खर्डा (शिवपट्टण)'
-coordinates: [18.64, 75.48]
-locationAccuracy: 'approx'
+coordinates: [18.6332, 75.47475]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Kharda']
 type: 'Land Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'

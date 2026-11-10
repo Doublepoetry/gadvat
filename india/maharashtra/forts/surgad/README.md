@@ -2,8 +2,9 @@
 id: '232'
 name: 'Surgad'
 nameMarathi: 'सुरगड'
-coordinates: [18.45, 73.15]
-locationAccuracy: 'rough'
+coordinates: [18.4552, 73.2265]
+locationAccuracy: 'close'
+skipRoutesFrom: ['संगाडे']
 type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'

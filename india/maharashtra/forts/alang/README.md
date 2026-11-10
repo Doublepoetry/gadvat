@@ -3,6 +3,7 @@ id: '006'
 name: 'Alang Fort'
 nameMarathi: 'अलंग'
 locationAccuracy: 'approx'
+skipRoutesFrom: ['Lavalwadi']
 type: 'Hill Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'

@@ -9,6 +9,8 @@ region: 'North Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Tringalwadi'
 plan:
+  notOnFort:
+    - 'Temple'
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Tringalwadi-fort'
   facts:
     - kind: 'structure'

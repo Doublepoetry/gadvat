@@ -12,6 +12,8 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Visapur%20Fort'
 wikidata: 'Q14238582'
 commonsCategory: 'Visapur Fort'
 plan:
+  gates:
+    - at: [18.72046, 73.49017]
   paths:
     - 'way/1395123184'
     - 'way/1395123182'

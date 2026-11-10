@@ -13,6 +13,8 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Harihar%20fort'
 wikidata: 'Q28174179'
 commonsCategory: 'Harihar Fort'
 plan:
+  notOnFort:
+    - 'Tribal Temple'
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Harihar-fort'
   facts:
     - kind: 'gate'

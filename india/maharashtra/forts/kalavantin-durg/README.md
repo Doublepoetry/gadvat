@@ -8,6 +8,11 @@ district: 'Raigad'
 region: 'Konkan'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kalavantin%20Durg'
+plan:
+  notOnFort:
+    - 'Prabalgad Fort'
+  gates:
+    - at: [18.98186, 73.22032]
 ---
 
 ## Short description

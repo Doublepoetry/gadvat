@@ -2,8 +2,9 @@
 id: '155'
 name: 'Mrugagad'
 nameMarathi: 'मृगगड'
-coordinates: [18.53, 73.27]
-locationAccuracy: 'rough'
+coordinates: [18.68872, 73.36462]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Vakanwadi']
 type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'

@@ -4,6 +4,7 @@ name: 'Bhivgad Fort'
 nameMarathi: 'भिवगड'
 coordinates: [18.95, 73.3]
 locationAccuracy: 'rough'
+skipRoutesFrom: ['Sondewadi', 'Thakurwadi']
 type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'

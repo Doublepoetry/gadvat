@@ -2,8 +2,9 @@
 id: '196'
 name: 'Ratandurg fort'
 nameMarathi: 'रत्नदुर्ग'
-coordinates: [16.996, 73.276]
-locationAccuracy: 'approx'
+coordinates: [16.99654, 73.2703]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Ratnagiri']
 type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'

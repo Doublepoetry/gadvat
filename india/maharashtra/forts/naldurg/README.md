@@ -2,8 +2,9 @@
 id: '157'
 name: 'Naldurg Fort'
 nameMarathi: 'नळदुर्ग'
-coordinates: [17.816, 76.294]
-locationAccuracy: 'approx'
+coordinates: [17.81977, 76.2914]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Naldurg']
 type: 'Land Fort'
 district: 'Dharashiv'
 region: 'Marathwada'
@@ -14,6 +15,8 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Naldurg%20Fort'
 wikidata: 'Q24908269'
 commonsCategory: 'Naldurg Fort'
 plan:
+  gates:
+    - at: [17.81548, 76.28488]
   outline: 'way/281999126'
   features:
     - 'node/2859557146'

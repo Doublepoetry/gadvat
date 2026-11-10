@@ -2,8 +2,9 @@
 id: '057'
 name: 'Dubergad'
 nameMarathi: 'दुबेरगड'
-coordinates: [19.85, 74.05]
-locationAccuracy: 'rough'
+coordinates: [19.79139, 73.96905]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Musalgaon']
 type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'

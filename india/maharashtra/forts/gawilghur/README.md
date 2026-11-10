@@ -2,8 +2,9 @@
 id: '065'
 name: 'Gawilghur'
 nameMarathi: 'गाविलगड'
-coordinates: [21.37, 77.34]
-locationAccuracy: 'approx'
+coordinates: [21.37627, 77.3377]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Lawada']
 type: 'Hill Fort'
 district: 'Amravati'
 region: 'Vidarbha'

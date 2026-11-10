@@ -2,8 +2,9 @@
 id: '061'
 name: 'Fort George'
 nameMarathi: 'फोर्ट जॉर्ज'
-coordinates: [18.94, 72.835]
-locationAccuracy: 'approx'
+coordinates: [18.94119, 72.83851]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Koli Nagar']
 type: 'Land Fort'
 district: 'Mumbai'
 region: 'Konkan'

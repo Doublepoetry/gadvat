@@ -4,6 +4,7 @@ name: 'Akola Fort'
 nameMarathi: 'अकोला किल्ला'
 coordinates: [20.70622, 76.99002]
 locationAccuracy: 'approx'
+skipRoutesFrom: ['Akola']
 type: 'Land Fort'
 district: 'Akola'
 region: 'Vidarbha'

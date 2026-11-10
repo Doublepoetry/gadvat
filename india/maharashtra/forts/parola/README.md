@@ -2,8 +2,9 @@
 id: '176'
 name: 'Parola Fort'
 nameMarathi: 'पारोळा किल्ला'
-coordinates: [20.882, 75.118]
-locationAccuracy: 'approx'
+coordinates: [20.87726, 75.11612]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Parola']
 type: 'Land Fort'
 district: 'Jalgaon'
 region: 'North Maharashtra'
