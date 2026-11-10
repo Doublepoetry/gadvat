@@ -2,8 +2,8 @@
 id: '055'
 name: 'Dongri Fort'
 nameMarathi: 'डोंगरी किल्ला'
-coordinates: [18.96, 72.84]
-locationAccuracy: 'rough'
+coordinates: [18.9412, 72.8385]
+locationAccuracy: 'approx'
 type: 'Land Fort'
 district: 'Mumbai'
 region: 'Konkan'

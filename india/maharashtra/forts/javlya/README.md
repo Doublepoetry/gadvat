@@ -3,6 +3,7 @@ id: '090'
 name: 'Javlya fort'
 nameMarathi: 'जवळ्या'
 locationAccuracy: 'approx'
+skipRoutesAt: [[20.37748, 73.93635]]
 type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'

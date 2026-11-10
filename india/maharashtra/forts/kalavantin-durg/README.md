@@ -3,6 +3,7 @@ id: '094'
 name: 'Kalavantin Durg'
 nameMarathi: 'कलावंतीण दुर्ग'
 locationAccuracy: 'approx'
+skipRoutesAt: [[18.96848, 73.20335]]
 type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'

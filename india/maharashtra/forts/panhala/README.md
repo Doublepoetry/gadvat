@@ -4,6 +4,7 @@ name: 'Panhala Fort'
 nameMarathi: 'पन्हाळा'
 coordinates: [16.811, 74.11]
 locationAccuracy: 'close'
+skipRoutesFrom: ['Panhala']
 type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'
@@ -14,6 +15,10 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Panhala%20Fort'
 wikidata: 'Q7131008'
 commonsCategory: 'Panhala Fort'
 plan:
+  # OSM's point is off the thing it names; where it is, on Esri World Imagery
+  moveSpots:
+    - name: 'Pusati Buruj'
+      at: [16.81186, 74.09832]
   outline: 'way/120880303'
   features:
     - 'node/1333684517'

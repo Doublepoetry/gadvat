@@ -11,6 +11,10 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Tikona'
 wikidata: 'Q3633183'
 commonsCategory: 'Tikona'
 plan:
+  # OSM's point is off the thing it names; where it is, on Esri World Imagery
+  moveSpots:
+    - name: 'Tikona Fort Lake'
+      at: [18.63174, 73.51245]
   outline: 'way/83510498'
   features:
     - 'way/83672406'

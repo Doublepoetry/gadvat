@@ -2,7 +2,12 @@
 id: '114'
 name: 'Korlai Fort'
 nameMarathi: 'कोर्लई किल्ला'
-locationAccuracy: 'approx'
+coordinates: [18.53615, 72.9081]
+locationAccuracy: 'close'
+routes:
+  # OSM's path from the end of the village road up the east side of the ridge to the citadel gate
+  - ways: ['way/368820382']
+    end: 'Citadel gate'
 type: 'Coastal Fort'
 district: 'Raigad'
 region: 'Konkan'

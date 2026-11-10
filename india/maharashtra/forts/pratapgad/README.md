@@ -14,6 +14,10 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Pratapgad'
 wikidata: 'Q3582929'
 commonsCategory: 'Pratapgad'
 plan:
+  # OSM's point is off the thing it names; where it is, on Esri World Imagery
+  moveSpots:
+    - name: 'Tehelni Buruj (Jiva Mahala Buruj)'
+      at: [17.93361, 73.58053]
   outline: 'way/1569578753'
   features:
     - 'way/1494563058'

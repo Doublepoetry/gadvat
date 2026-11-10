@@ -3,6 +3,7 @@ id: '161'
 name: 'Narnala'
 nameMarathi: 'नरनाळा'
 locationAccuracy: 'approx'
+skipRoutesFrom: ['Shahanur']
 type: 'Hill Fort'
 district: 'Akola'
 region: 'Vidarbha'

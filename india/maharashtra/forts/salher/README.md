@@ -16,6 +16,10 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Salher'
 wikidata: 'Q7404420'
 commonsCategory: 'Salher Fort'
 plan:
+  # OSM's point is off the thing it names; where it is, on Esri World Imagery
+  moveSpots:
+    - name: 'Parshuram Temple'
+      at: [20.72215, 73.94578]
   features:
     - 'node/9196751404'
   paths:

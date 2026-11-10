@@ -4,6 +4,7 @@ name: 'Purandar fort'
 nameMarathi: 'पुरंदर'
 coordinates: [18.2801, 73.9743]
 locationAccuracy: 'close'
+skipRoutesFrom: ['Chivhewadi']
 type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'

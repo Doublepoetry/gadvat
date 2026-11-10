@@ -4,6 +4,7 @@ name: 'Jamner Fort'
 nameMarathi: 'जामनेर किल्ला'
 coordinates: [20.81, 75.78]
 locationAccuracy: 'rough'
+skipRoutesFrom: ['Jamner']
 type: 'Land Fort'
 district: 'Jalgaon'
 region: 'North Maharashtra'

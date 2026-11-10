@@ -3,6 +3,7 @@ id: '076'
 name: 'Hadsar'
 nameMarathi: 'हडसर'
 locationAccuracy: 'approx'
+skipRoutesAt: [[19.27323, 73.79509]]
 type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'

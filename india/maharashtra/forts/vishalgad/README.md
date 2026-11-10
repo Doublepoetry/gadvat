@@ -3,6 +3,12 @@ id: '265'
 name: 'Vishalgad/Khelna Fort'
 nameMarathi: 'विशाळगड (खेळणा)'
 locationAccuracy: 'approx'
+routes:
+  # OSM maps no path past the road end: across the parking and the iron bridge, up the stepped
+  # path and its hairpin to the ruined north-facing main gate, on Esri World Imagery
+  - ways: []
+    tail: [[16.90423, 73.7475], [16.90437, 73.74733], [16.9045, 73.74718], [16.90457, 73.74693], [16.90464, 73.74668], [16.9048, 73.74672], [16.90497, 73.74671], [16.90512, 73.74667], [16.90528, 73.74663], [16.90542, 73.74662], [16.90553, 73.74658], [16.90563, 73.74651], [16.90569, 73.74644], [16.90568, 73.74637], [16.9056, 73.74631]]
+    end: 'Main gate'
 type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'

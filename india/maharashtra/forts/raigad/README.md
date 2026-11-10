@@ -29,6 +29,10 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Raigad%20Fort'
 wikidata: 'Q3626515'
 commonsCategory: 'Raigad Fort'
 plan:
+  # OSM's point is off the thing it names; where it is, on Esri World Imagery
+  moveSpots:
+    - name: 'Takmak Tok'
+      at: [18.23955, 73.44195]
   outline: 'way/604528475'
   features:
     - 'node/13678601875'

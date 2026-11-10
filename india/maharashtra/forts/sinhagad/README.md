@@ -12,6 +12,10 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sinhagad'
 wikidata: 'Q3078248'
 commonsCategory: 'Sinhagad'
 plan:
+  # OSM's point is off the thing it names; where it is, on Esri World Imagery
+  moveSpots:
+    - name: 'Kalyan Gate'
+      at: [18.36214, 73.7538]
   outline: 'way/126392859'
   features:
     - 'node/3721058066'

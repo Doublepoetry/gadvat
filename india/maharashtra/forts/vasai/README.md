@@ -4,6 +4,7 @@ name: 'Vasai Fort/Bassein Fort'
 nameMarathi: 'वसई किल्ला'
 coordinates: [19.331, 72.815]
 locationAccuracy: 'approx'
+skipRoutesFrom: ['Pachu Bandar']
 type: 'Coastal Fort'
 district: 'Palghar'
 region: 'Konkan'

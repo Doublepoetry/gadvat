@@ -2,8 +2,8 @@
 id: '246'
 name: 'Trymbakgad'
 nameMarathi: 'त्र्यंबकगड (ब्रह्मगिरी)'
-coordinates: [19.91969, 73.51897]
-locationAccuracy: 'approx'
+coordinates: [19.91519, 73.5236]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'

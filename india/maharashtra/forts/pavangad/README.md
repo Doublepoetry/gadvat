@@ -3,6 +3,7 @@ id: '178'
 name: 'Pavangad'
 nameMarathi: 'पावनगड'
 locationAccuracy: 'approx'
+skipRoutesFrom: ['Budhwarpeth']
 type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'

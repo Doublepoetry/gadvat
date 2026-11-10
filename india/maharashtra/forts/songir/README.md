@@ -2,8 +2,9 @@
 id: '228'
 name: 'Songir'
 nameMarathi: 'सोनगीर'
-coordinates: [21.07, 74.78]
-locationAccuracy: 'approx'
+coordinates: [21.0823, 74.7858]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Songvir']
 type: 'Hill Fort'
 district: 'Dhule'
 region: 'North Maharashtra'

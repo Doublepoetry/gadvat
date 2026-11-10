@@ -3,6 +3,7 @@ id: '267'
 name: 'Yashwantgad Fort'
 nameMarathi: 'यशवंतगड'
 locationAccuracy: 'approx'
+skipRoutesFrom: ['Redi']
 type: 'Coastal Fort'
 district: 'Sindhudurg'
 region: 'Konkan'

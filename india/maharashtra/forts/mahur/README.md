@@ -2,8 +2,13 @@
 id: '131'
 name: 'Mahur Fort'
 nameMarathi: 'माहूर किल्ला'
-coordinates: [19.83, 77.93]
-locationAccuracy: 'approx'
+coordinates: [19.8372, 77.9272]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Mahur']
+routes:
+  # OSM's footway and path from beside the Renuka Mata temple up to the bastion the sources name
+  - ways: ['way/388130192', 'way/388131725']
+    end: 'Mahakali Buruj'
 type: 'Hill Fort'
 district: 'Nanded'
 region: 'Marathwada'

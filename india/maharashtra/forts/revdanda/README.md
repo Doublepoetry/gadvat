@@ -3,6 +3,7 @@ id: '200'
 name: 'Revdanda fort'
 nameMarathi: 'रेवदंडा किल्ला'
 locationAccuracy: 'approx'
+skipRoutesFrom: ['Revadanda']
 type: 'Coastal Fort'
 district: 'Raigad'
 region: 'Konkan'

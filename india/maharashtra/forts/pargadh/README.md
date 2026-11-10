@@ -3,6 +3,7 @@ id: '175'
 name: 'Pargadh'
 nameMarathi: 'पारगड'
 locationAccuracy: 'approx'
+skipRoutesFrom: ['Pargad']
 type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'

@@ -4,6 +4,7 @@ name: 'Castella de Aguada'
 nameMarathi: 'बांद्रा किल्ला'
 coordinates: [19.04206, 72.81861]
 locationAccuracy: 'close'
+skipRoutesAt: [[19.04204, 72.81854]]
 type: 'Coastal Fort'
 district: 'Mumbai'
 region: 'Konkan'

@@ -2,8 +2,8 @@
 id: '031'
 name: 'Bhivgad Fort'
 nameMarathi: 'भिवगड'
-coordinates: [18.95, 73.3]
-locationAccuracy: 'rough'
+coordinates: [18.91494, 73.38365]
+locationAccuracy: 'approx'
 skipRoutesFrom: ['Sondewadi', 'Thakurwadi']
 type: 'Hill Fort'
 district: 'Raigad'

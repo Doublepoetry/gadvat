@@ -3,6 +3,7 @@ id: '018'
 name: 'Balapur Fort'
 nameMarathi: 'बाळापूर किल्ला'
 locationAccuracy: 'approx'
+skipRoutesFrom: ['Balapur']
 type: 'Land Fort'
 district: 'Akola'
 region: 'Vidarbha'

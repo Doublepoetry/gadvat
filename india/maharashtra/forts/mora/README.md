@@ -4,6 +4,7 @@ name: 'Mora fort'
 nameMarathi: 'मोरा किल्ला'
 coordinates: [18.88, 72.93]
 locationAccuracy: 'rough'
+skipRoutesFrom: ['Uran']
 type: 'Coastal Fort'
 district: 'Raigad'
 region: 'Konkan'

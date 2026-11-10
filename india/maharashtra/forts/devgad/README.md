@@ -3,6 +3,7 @@ id: '050'
 name: 'Devgad fort'
 nameMarathi: 'देवगड किल्ला'
 locationAccuracy: 'approx'
+skipRoutesFrom: ['Devgad']
 type: 'Coastal Fort'
 district: 'Sindhudurg'
 region: 'Konkan'

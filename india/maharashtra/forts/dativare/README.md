@@ -4,6 +4,7 @@ name: 'Dativare fort'
 nameMarathi: 'दातिवरे किल्ला'
 coordinates: [19.51417, 72.77222]
 locationAccuracy: 'approx'
+skipRoutesAt: [[19.51418, 72.77229]]
 type: 'Coastal Fort'
 district: 'Palghar'
 region: 'Konkan'
