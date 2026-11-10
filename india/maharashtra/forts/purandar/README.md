@@ -2,8 +2,8 @@
 id: '186'
 name: 'Purandar fort'
 nameMarathi: 'पुरंदर'
-coordinates: [18.281, 73.978]
-locationAccuracy: 'approx'
+coordinates: [18.2801, 73.9743]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
