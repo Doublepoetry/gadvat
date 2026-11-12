@@ -63,7 +63,8 @@ routes:
     shape: 'loop'
     from: [19.52381, 73.68434]
     ways: ['way/1351208223', 'way/865922026']
-# The guide's single long day: from Samrad through the gorge and the rope descent, out by Karoli Ghat
+# The guide's single long day: from Samrad through the gorge and the rope descent, out by Karoli Ghat.
+# Its facts table also says "5–7 hours (one-day trek)", tied to no exit; the 8 to 10 names this one
 routeTimes:
   # The same gorge and rope descent as the loop, which the walking estimate would put at 2 h 40. The
   # guide gives this route as about 14 km over 1 to 2 days, and no hours
