@@ -69,12 +69,19 @@ routes:
     end: 'Bhira'
     endMr: 'भिरा'
     endHi: 'भिरा'
+# andharban.org gives 6 to 7 hours on its trek page and 6 to 8 in its FAQ
+routeTimes:
+  - route: 'Pimpri to Bhira'
+    hours: [6, 8]
+    covers: 'whole route'
+    sources:
+      - { url: 'https://andharban.org/andharban-trek/', checked: '2026-11-13' }
+      - { url: 'https://andharban.org/faqs/', checked: '2026-11-13' }
 wikidata: 'Q136522668'
 commonsCategory: 'Andharban'
 plan:
   features:
     - 'way/680526932'
-    - 'way/91710341'
     - 'node/10738822445'
 images:
   - file: 'Andharban Jungle Pune.jpg'

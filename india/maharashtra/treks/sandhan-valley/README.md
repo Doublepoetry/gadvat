@@ -63,6 +63,25 @@ routes:
     shape: 'loop'
     from: [19.52381, 73.68434]
     ways: ['way/1351208223', 'way/865922026']
+# The guide's single long day: from Samrad through the gorge and the rope descent, out by Karoli Ghat
+routeTimes:
+  # The same gorge and rope descent as the loop, which the walking estimate would put at 2 h 40. The
+  # guide gives this route as about 14 km over 1 to 2 days, and no hours
+  - route: 'Samrad to Dehene'
+    hours: 'none'
+    sources:
+      - {
+          url: 'https://www.guavatrips.com/adventure-travel/sandhan-valley-trek-guide-how-to-reach-what-to-expect',
+          checked: '2026-11-13'
+        }
+  - route: 'Loop by Karoli Ghat'
+    hours: [8, 10]
+    covers: 'whole route'
+    sources:
+      - {
+          url: 'https://www.guavatrips.com/adventure-travel/sandhan-valley-trek-guide-how-to-reach-what-to-expect',
+          checked: '2026-11-13'
+        }
 wikipediaLink: 'https://en.wikipedia.org/wiki/Sandhan_Valley'
 commonsCategory: 'Sandhan Valley'
 plan:

@@ -31,14 +31,23 @@ place:
   sources:
     months:
       { url: 'https://maharashtratourism.gov.in/nature/kalsubai-peak/', checked: '2026-11-12' }
+routeTimes:
+  - from: 'Bari'
+    hours: [3.5, 4]
+    covers: 'one way'
+    sources:
+      - { url: 'https://indiahikes.com/documented-trek/kalsubai-peak-trek', checked: '2026-11-13' }
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kalsubai'
 wikidata: 'Q3629166'
 commonsCategory: 'Kalsubai'
 plan:
+  # The temple is the roof the pin sits on; OSM's point for it is the roof as Bing shows it
+  moveSpots:
+    - name: 'Kalsubai Devi Temple'
+      at: [19.60178, 73.70957]
   features:
     - 'node/2084413111'
     - 'node/12875175791'
-    - 'way/887012862'
 images:
   - file: 'Kalsubai Temple FrontView.jpg'
     alt: 'The small orange temple of Kalsubai on the summit, behind an iron railing'
