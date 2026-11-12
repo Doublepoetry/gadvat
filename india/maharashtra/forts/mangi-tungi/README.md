@@ -2,13 +2,12 @@
 id: '141'
 name: 'Mangi-Tungi'
 nameMarathi: 'मांगी-तुंगी'
-coordinates: [20.82, 74.06]
-locationAccuracy: 'approx'
+coordinates: [20.84436, 74.08536]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=20.82,74.06'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mangi-Tungi'
 ---
 

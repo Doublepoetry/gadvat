@@ -2,15 +2,16 @@
 id: '251'
 name: 'Vairagad Fort'
 nameMarathi: 'वैरागड'
-coordinates: [20.42, 79.97]
-locationAccuracy: 'approx'
+coordinates: [20.43247, 80.09205]
+locationAccuracy: 'close'
 type: 'Land Fort'
 district: 'Gadchiroli'
 region: 'Vidarbha'
 builtByOrEra: 'Builder not settled; held by Mana chiefs, then Gonds'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=20.42,79.97'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vairagad%20Fort'
+plan:
+  outline: 'way/626731282'
 ---
 
 ## Short description

@@ -12,6 +12,7 @@ notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Nivati%20fort'
 wikidata: 'Q13118330'
 plan:
+  outline: 'way/439990884'
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Nivati%20Fort-fort'
   facts:
     - kind: 'gate'

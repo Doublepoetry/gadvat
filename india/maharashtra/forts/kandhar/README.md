@@ -2,13 +2,12 @@
 id: '099'
 name: 'Kandhar Fort'
 nameMarathi: 'कंधार किल्ला'
-coordinates: [18.883, 77.196]
-locationAccuracy: 'approx'
+coordinates: [18.87386, 77.20222]
+locationAccuracy: 'close'
 type: 'Land Fort'
 district: 'Nanded'
 region: 'Marathwada'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.883,77.196'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kandhar%20Fort'
 ---
 

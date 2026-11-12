@@ -13,6 +13,8 @@ notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Gawilghur'
 wikidata: 'Q932562'
 commonsCategory: 'Gawilghur'
+plan:
+  outline: 'way/279958886'
 images:
   - file: 'Gavilgad4.jpg'
     alt: 'Gawilghur: Inside Gawilgad fort, Maharashtra, India'

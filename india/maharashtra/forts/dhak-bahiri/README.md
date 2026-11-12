@@ -2,13 +2,12 @@
 id: '051'
 name: 'Dhak Bahiri'
 nameMarathi: 'ढाक बहिरी'
-coordinates: [18.83, 73.43]
+coordinates: [18.87489, 73.42833]
 locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.83,73.43'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Dhak%20Bahiri'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Dhak-Bahiri-fort'

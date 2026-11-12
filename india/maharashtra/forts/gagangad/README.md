@@ -2,14 +2,15 @@
 id: '062'
 name: 'Gagangad'
 nameMarathi: 'गगनगड'
-coordinates: [16.53, 73.84]
-locationAccuracy: 'approx'
+coordinates: [16.54451, 73.81605]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=16.53,73.84'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Gagangad'
+plan:
+  outline: 'way/1019486640'
 ---
 
 ## Short description
