@@ -22,6 +22,8 @@ place:
       closed: [6, 9]
       source: 'https://www.punekarnews.in/pune-tourism-banned-at-rajgad-torna-forts-madhe-ghat-and-dam-areas-until-september-30-due-to-heavy-rainfall-risk/'
       checked: '2026-11-13'
+  # Indiahikes' Rajgad page says the ridge itinerary is "best attempted post-monsoon or winter", and
+  # gives "October to February; Post-Monsoon and Winter" as a heading in its season section for Rajgad
   sources:
     months: { url: 'https://indiahikes.com/documented-trek/rajgad-trek', checked: '2026-11-13' }
 routes:
@@ -36,8 +38,9 @@ routes:
     end: 'Torna Fort'
     endMr: 'तोरणा किल्ला'
     endHi: 'तोरणा किला'
-# The one page that times it gives 6 to 8 hours and 12 to 14 km for the whole trek, villages
-# included, not for the ridge between the walls. So no time is shown
+# The one page that times it describes the whole trek, from Pali up Rajgad, across and down to Velhe,
+# not the ridge between the walls: "6 to 8 hours" and "12 to 14 kilometers" in its FAQ, "8-9 hours"
+# and "around 13 km" in its overview. So no time is shown
 routeTimes:
   - route: 'Rajgad to Torna'
     hours: 'none'
@@ -68,16 +71,16 @@ images:
 
 ## Short description
 
-A ridge walk between two forts, from Alu Darwaja on Rajgad's Sanjivani Machi to Torna
+A ridge walk between two forts, from Alu Darwaja on Rajgad's Sanjivani Machi to Torna. The way up Rajgad and the way down from Torna are on the two forts' pages
 
 # Marathi
 
 ## Short description
 
-दोन किल्ल्यांना जोडणारी डोंगरधारेवरची वाट: राजगडाच्या संजीवनी माचीवरील आळू दरवाजापासून तोरण्यापर्यंत
+दोन किल्ल्यांना जोडणारी डोंगरधारेवरची वाट: राजगडाच्या संजीवनी माचीवरील आळू दरवाजापासून तोरण्यापर्यंत. राजगडावर चढण्याची आणि तोरण्यावरून उतरण्याची वाट त्या दोन किल्ल्यांच्या पानांवर आहे
 
 # Hindi
 
 ## Short description
 
-दो किलों को जोड़ने वाला पहाड़ी धार का रास्ता: राजगड की संजीवनी माची के आलू दरवाज़े से तोरणा तक
+दो किलों को जोड़ने वाला पहाड़ी धार का रास्ता: राजगड की संजीवनी माची के आलू दरवाज़े से तोरणा तक. राजगड पर चढ़ने और तोरणा से उतरने का रास्ता उन दोनों किलों के पन्नों पर है
