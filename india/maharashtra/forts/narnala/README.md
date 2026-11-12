@@ -20,7 +20,7 @@ plan:
       at: [21.23245, 77.02945]
     - name: 'Mendha Gateway'
       at: [21.23169, 77.02933]
-    - name: 'Shahanur Gateway'
+    - name: 'Shahapur Gateway'
       at: [21.23225, 77.03094]
   outline: 'way/1098608504'
 images:
