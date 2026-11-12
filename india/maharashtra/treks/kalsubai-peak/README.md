@@ -36,7 +36,7 @@ wikidata: 'Q3629166'
 commonsCategory: 'Kalsubai'
 plan:
   features:
-    - 'node/13717816001'
+    - 'node/2084413111'
     - 'node/12875175791'
     - 'way/887012862'
 images:

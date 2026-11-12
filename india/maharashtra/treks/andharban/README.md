@@ -29,11 +29,16 @@ place:
       textHi: 'प्रवेश सुबह 6:00 से 11:30 तक; शाम 4:30 तक जंगल से बाहर आना होता है.'
       source: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go'
       checked: '2026-11-12'
-    - text: 'Closed by Forest Department order from early July in 2025. In 2026 it reopened on 15 August. It can close again in heavy rain.'
-      textMr: '2025 मध्ये जुलैच्या सुरुवातीपासून वन विभागाच्या आदेशाने बंद. 2026 मध्ये 15 ऑगस्टला पुन्हा सुरू. मुसळधार पावसात पुन्हा बंद होऊ शकते.'
-      textHi: '2025 में जुलाई की शुरुआत से वन विभाग के आदेश से बंद. 2026 में 15 अगस्त को फिर खुला. भारी बारिश में फिर बंद हो सकता है.'
-      closed: [7, 8]
+    - text: 'Closed by Forest Department order from early July 2025, until further notice.'
+      textMr: '2025 मध्ये जुलैच्या सुरुवातीपासून वन विभागाच्या आदेशाने पुढील सूचनेपर्यंत बंद.'
+      textHi: '2025 में जुलाई की शुरुआत से वन विभाग के आदेश से अगली सूचना तक बंद.'
       source: 'https://www.punekarnews.in/pune-mulshi-talukas-andharban-nature-trail-and-kundalika-valley-closed-to-tourists-until-further-notice/'
+      checked: '2026-11-12'
+    - text: 'Reopened on 15 August 2026. The Forest Department can close it again in heavy rain.'
+      textMr: '15 ऑगस्ट 2026 रोजी पुन्हा सुरू. मुसळधार पावसात वन विभाग पुन्हा बंद करू शकतो.'
+      textHi: '15 अगस्त 2026 को फिर खुला. भारी बारिश में वन विभाग इसे फिर बंद कर सकता है.'
+      closed: [7, 8]
+      source: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go'
       checked: '2026-11-12'
   sources:
     guide: { url: 'https://booking.andharban.org/', checked: '2026-11-12' }
@@ -101,16 +106,16 @@ images:
 
 ## Short description
 
-An 11 km forest walk from Pimpri towards Bhira, along the rim above the Kundalika valley
+A 12.5 km forest walk from Pimpri towards Bhira, along the rim above the Kundalika valley
 
 # Marathi
 
 ## Short description
 
-पिंपरीहून भिऱ्याकडे जाणारी, कुंडलिका दरीच्या कडेने 11 किमीची जंगलवाट
+पिंपरीहून भिऱ्याकडे जाणारी, कुंडलिका दरीच्या कडेने 12.5 किमीची जंगलवाट
 
 # Hindi
 
 ## Short description
 
-पिंपरी से भिरा की ओर, कुंडलिका घाटी के किनारे-किनारे 11 किमी का जंगल का रास्ता
+पिंपरी से भिरा की ओर, कुंडलिका घाटी के किनारे-किनारे 12.5 किमी का जंगल का रास्ता
