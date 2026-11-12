@@ -1,0 +1,84 @@
+---
+id: '290'
+name: 'Kalsubai Peak'
+nameMarathi: 'कळसूबाई शिखर'
+nameHindi: 'कलसूबाई शिखर'
+# The summit temple's roof as it appears on Esri World Imagery. Bing shows it 50 m to the north-west
+# and OpenStreetMap draws the temple 65 m to the south-east, so the pin is approx
+coordinates: [19.60178, 73.70957]
+locationAccuracy: 'approx'
+type: 'Trek'
+district: 'Ahilyanagar'
+region: 'North Maharashtra'
+notable: false
+# SRTM reads about 200 m low on this summit
+summit: [19.60178, 73.70957]
+summitHeight: 1646
+# A mapped path from Udadavne that no source describes as a way up
+skipRoutesFrom: ['Udadavne']
+# The road head of the Bari route sits beside OSM's Karanda point; every source names it for Bari
+startNames: [['Karanda', 'Bari', 'बारी']]
+place:
+  goesTo: 'peak'
+  months: [9, 2]
+  access:
+    - text: 'Closed by the Forest Department until 10 August in 2025.'
+      textMr: '2025 मध्ये 10 ऑगस्टपर्यंत वन विभागाने बंद ठेवले.'
+      textHi: '2025 में 10 अगस्त तक वन विभाग ने बंद रखा.'
+      closed: [6, 8]
+      source: 'https://www.mypunepulse.com/entry-banned-at-popular-maharashtra-trekking-spots-till-august-10-check-details/'
+      checked: '2026-11-12'
+  sources:
+    months:
+      { url: 'https://maharashtratourism.gov.in/nature/kalsubai-peak/', checked: '2026-11-12' }
+wikipediaLink: 'https://en.wikipedia.org/wiki/Kalsubai'
+wikidata: 'Q3629166'
+commonsCategory: 'Kalsubai'
+plan:
+  features:
+    - 'node/13717816001'
+    - 'node/12875175791'
+    - 'way/887012862'
+images:
+  - file: 'Kalsubai Temple FrontView.jpg'
+    alt: 'The small orange temple of Kalsubai on the summit, behind an iron railing'
+    caption: 'The temple on the summit'
+    captionMarathi: 'शिखरावरील कळसूबाईचे मंदिर'
+    captionHindi: 'शिखर पर कलसूबाई का मंदिर'
+  - file: 'Kalsubai - Ladders (16201336371).jpg'
+    alt: 'Walkers climbing an iron ladder fixed to a rock face'
+    caption: 'One of the iron ladders on the climb'
+    captionMarathi: 'चढाईतील एक लोखंडी शिडी'
+    captionHindi: 'चढ़ाई की एक लोहे की सीढ़ी'
+  - file: 'Kalasubai from base.jpg'
+    alt: 'The long ridge of Kalsubai seen from the village at its foot'
+    caption: 'The mountain from the base'
+    captionMarathi: 'पायथ्यापासून दिसणारा डोंगर'
+    captionHindi: 'तलहटी से दिखता पहाड़'
+  - file: 'Kalasubai steps.jpg'
+    alt: 'Steps with a railing cut along a rocky slope'
+    caption: 'Steps and railing on the path'
+    captionMarathi: 'वाटेवरील पायऱ्या आणि कठडा'
+    captionHindi: 'रास्ते की सीढ़ियाँ और रेलिंग'
+  - file: 'Kalsubai summit.jpg'
+    alt: 'The top rock of Kalsubai with a flag and railings against a clear sky'
+    caption: 'The top rock'
+    captionMarathi: 'शिखराचा कातळ'
+    captionHindi: 'शिखर की चट्टान'
+---
+
+## Short description
+
+The highest peak in Maharashtra at 1,646 m, climbed by steps and iron ladders to a small temple on the top
+
+# Marathi
+
+## Short description
+
+1,646 मीटर उंचीचे महाराष्ट्रातील सर्वोच्च शिखर; पायऱ्या आणि लोखंडी शिड्यांनी माथ्यावरील छोट्या मंदिरापर्यंत चढाई
+
+# Hindi
+
+## Short description
+
+1,646 मीटर ऊँचा महाराष्ट्र का सबसे ऊँचा शिखर; सीढ़ियों और लोहे की सीढ़ियों से चोटी के छोटे मंदिर तक चढ़ाई
