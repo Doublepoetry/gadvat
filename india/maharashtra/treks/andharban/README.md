@@ -1,0 +1,116 @@
+---
+id: '288'
+name: 'Andharban'
+nameMarathi: 'अंधारबन'
+nameHindi: 'अंधारबन'
+# The start of the walk at Pimpri: the map pin andharban.org links from its address
+coordinates: [18.50963, 73.42515]
+locationAccuracy: 'close'
+type: 'Trek'
+district: 'Pune'
+region: 'Western Maharashtra'
+notable: false
+place:
+  guide: true
+  months: [7, 12]
+  access:
+    - text: 'Forest Department permit, booked online before the visit. No booking at the gate, 700 walkers a day, minimum age 16.'
+      textMr: 'वन विभागाचा परवाना भेटीपूर्वी ऑनलाइन घ्यावा लागतो. प्रवेशद्वारावर नोंदणी नाही, दिवसाला 700 जण, किमान वय 16.'
+      textHi: 'वन विभाग का परमिट यात्रा से पहले ऑनलाइन लेना होता है. प्रवेश द्वार पर बुकिंग नहीं, दिन में 700 लोग, न्यूनतम आयु 16.'
+      source: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go'
+      checked: '2026-11-12'
+    - text: 'Entry Rs 140 a person (Rs 280 for foreign visitors) on the booking portal.'
+      textMr: 'बुकिंग पोर्टलवर प्रवेश शुल्क प्रति व्यक्ती 140 रुपये (परदेशी पर्यटकांसाठी 280 रुपये).'
+      textHi: 'बुकिंग पोर्टल पर प्रवेश शुल्क प्रति व्यक्ति 140 रुपये (विदेशी पर्यटकों के लिए 280 रुपये).'
+      source: 'https://booking.andharban.org/'
+      checked: '2026-11-12'
+    - text: 'Entry from 6:00 to 11:30 in the morning; out of the forest by 4:30 in the afternoon.'
+      textMr: 'प्रवेश सकाळी 6:00 ते 11:30; दुपारी 4:30 पर्यंत जंगलाबाहेर यावे.'
+      textHi: 'प्रवेश सुबह 6:00 से 11:30 तक; शाम 4:30 तक जंगल से बाहर आना होता है.'
+      source: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go'
+      checked: '2026-11-12'
+    - text: 'Closed by Forest Department order from early July in 2025. In 2026 it reopened on 15 August. It can close again in heavy rain.'
+      textMr: '2025 मध्ये जुलैच्या सुरुवातीपासून वन विभागाच्या आदेशाने बंद. 2026 मध्ये 15 ऑगस्टला पुन्हा सुरू. मुसळधार पावसात पुन्हा बंद होऊ शकते.'
+      textHi: '2025 में जुलाई की शुरुआत से वन विभाग के आदेश से बंद. 2026 में 15 अगस्त को फिर खुला. भारी बारिश में फिर बंद हो सकता है.'
+      closed: [7, 8]
+      source: 'https://www.punekarnews.in/pune-mulshi-talukas-andharban-nature-trail-and-kundalika-valley-closed-to-tourists-until-further-notice/'
+      checked: '2026-11-12'
+  sources:
+    guide: { url: 'https://booking.andharban.org/', checked: '2026-11-12' }
+    months:
+      {
+        url: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go',
+        checked: '2026-11-12'
+      }
+routes:
+  - name: 'Pimpri to Bhira'
+    nameMr: 'पिंपरी ते भिरा'
+    nameHi: 'पिंपरी से भिरा'
+    shape: 'crossing'
+    from: [18.50956, 73.42513]
+    # OSM's "Andharban Trail", walked from Pimpri, then the mapped path over the bridge to the road
+    # end at Bhira
+    ways:
+      [
+        'way/860524194',
+        'way/1151100712',
+        'way/1233610459',
+        'way/1151100713',
+        'way/1168233514',
+        'way/1168233515',
+        'way/1151204554',
+        'way/1530121067'
+      ]
+    end: 'Bhira'
+    endMr: 'भिरा'
+    endHi: 'भिरा'
+wikidata: 'Q136522668'
+commonsCategory: 'Andharban'
+plan:
+  features:
+    - 'way/680526932'
+    - 'way/91710341'
+    - 'node/10738822445'
+images:
+  - file: 'Andharban Jungle Pune.jpg'
+    alt: 'A group of walkers under the entrance arch of the Andharban trail'
+    caption: 'The entrance arch at the start of the walk'
+    captionMarathi: 'पदभ्रमणाच्या सुरुवातीची प्रवेश कमान'
+    captionHindi: 'पैदल मार्ग की शुरुआत का प्रवेश द्वार'
+  - file: 'Andharban Jungle Valley Pune.jpg'
+    alt: 'A dark cliff wall streaked with thin waterfalls above a green slope, under low cloud'
+    caption: 'The valley wall in the monsoon'
+    captionMarathi: 'पावसाळ्यातील दरीचा कडा'
+    captionHindi: 'बरसात में घाटी की दीवार'
+  - file: 'AndharBan View.jpg'
+    alt: 'Green ridges dropping into a cloud-filled valley seen from the trail'
+    caption: 'Looking into the valley from the trail'
+    captionMarathi: 'वाटेवरून दिसणारी दरी'
+    captionHindi: 'रास्ते से दिखती घाटी'
+  - file: 'Andharban Jungle trek.jpg'
+    alt: 'A muddy footpath between trees in mist'
+    caption: 'The path through the forest'
+    captionMarathi: 'जंगलातून जाणारी पायवाट'
+    captionHindi: 'जंगल से गुज़रती पगडंडी'
+  - file: 'Andharban Jungle Waterfall Pune.jpg'
+    alt: 'A small waterfall dropping into a pool beside a tree, with a walker in the foreground'
+    caption: 'A stream crossing on the way'
+    captionMarathi: 'वाटेतील एक ओढा'
+    captionHindi: 'रास्ते का एक झरना'
+---
+
+## Short description
+
+An 11 km forest walk from Pimpri towards Bhira, along the rim above the Kundalika valley
+
+# Marathi
+
+## Short description
+
+पिंपरीहून भिऱ्याकडे जाणारी, कुंडलिका दरीच्या कडेने 11 किमीची जंगलवाट
+
+# Hindi
+
+## Short description
+
+पिंपरी से भिरा की ओर, कुंडलिका घाटी के किनारे-किनारे 11 किमी का जंगल का रास्ता
