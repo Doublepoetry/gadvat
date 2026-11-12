@@ -10,7 +10,6 @@ district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'Portuguese house, fortified by the British, 17th century'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.932,72.836'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bombay%20Castle'
 wikidata: 'Q4940545'
 commonsCategory: 'Bombay Castle'

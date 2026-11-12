@@ -8,7 +8,6 @@ type: 'Hill Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.48,73.80'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Pabargad'
 wikidata: 'Q13118675'
 plan:

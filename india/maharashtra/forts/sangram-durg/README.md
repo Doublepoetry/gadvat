@@ -9,7 +9,6 @@ type: 'Land Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.76,73.86'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sangram%20Durg'
 wikidata: 'Q13117117'
 commonsCategory: 'Sangram Durg'

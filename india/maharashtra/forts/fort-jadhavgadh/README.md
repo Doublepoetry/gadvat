@@ -9,7 +9,6 @@ type: 'Land Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.42,74.00'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Fort%20Jadhavgadh'
 ---
 

@@ -8,7 +8,6 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.75,74.12'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kalyangad/Nandgiri'
 wikidata: 'Q19805572'
 plan:

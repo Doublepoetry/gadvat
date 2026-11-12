@@ -10,13 +10,10 @@ district: 'Dharashiv'
 region: 'Marathwada'
 builtByOrEra: 'Bijapur (Adil Shahi) rebuilding'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.816,76.294'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Naldurg%20Fort'
 wikidata: 'Q24908269'
 commonsCategory: 'Naldurg Fort'
 plan:
-  gates:
-    - at: [17.81548, 76.28488]
   outline: 'way/281999126'
   features:
     - 'node/2859557146'

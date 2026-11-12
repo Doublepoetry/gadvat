@@ -9,7 +9,6 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.93,73.53'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Metghar%20Fort%20%28Nashik%29'
 plan:
   notOnFort:

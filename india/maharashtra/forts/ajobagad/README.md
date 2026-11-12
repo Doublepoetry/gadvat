@@ -9,7 +9,6 @@ type: 'Hill Fort'
 district: 'Thane'
 region: 'Konkan'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.43,73.62'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ajobagad%20Fort'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Ajoba-fort'

@@ -8,7 +8,6 @@ type: 'Hill Fort'
 district: 'Chhatrapati Sambhajinagar'
 region: 'Marathwada'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=20.43,75.29'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Antur%20Fort'
 wikidata: 'Q24908268'
 commonsCategory: 'Antur Fort'

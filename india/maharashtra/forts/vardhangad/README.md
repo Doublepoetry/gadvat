@@ -8,7 +8,6 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.72,74.20'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vardhangad%20Fort'
 wikidata: 'Q19813839'
 plan:

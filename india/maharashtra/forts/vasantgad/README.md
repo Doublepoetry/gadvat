@@ -8,7 +8,6 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.30,74.15'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vasantgad'
 wikidata: 'Q99576660'
 plan:

@@ -10,7 +10,6 @@ district: 'Chandrapur'
 region: 'Vidarbha'
 builtByOrEra: 'Gond kings'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.95,79.30'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Chanda%20Fort'
 plan:
   outline: 'way/494583486'

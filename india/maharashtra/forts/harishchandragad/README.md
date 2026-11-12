@@ -45,14 +45,10 @@ routes:
     end: 'Bale Killa'
     endMr: 'बालेकिल्ला'
     via: 'Junnar Darwaza'
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.387,73.779'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Harishchandragad'
 wikidata: 'Q3696257'
 commonsCategory: 'Harishchandragad'
 plan:
-  gates:
-    - name: 'Junnar Darwaza'
-      at: [19.3879, 73.79722]
   features:
     - 'node/10706350151'
     - 'node/13970069823'

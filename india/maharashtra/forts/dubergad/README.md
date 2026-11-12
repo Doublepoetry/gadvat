@@ -9,7 +9,6 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.85,74.05'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Dubergad'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Dubergad(Dubera)-fort'

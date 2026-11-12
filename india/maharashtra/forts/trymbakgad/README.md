@@ -8,6 +8,12 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
+routes:
+  # The stairway from Trimbak, to where it tops the cliff onto the plateau. No mapped path goes on
+  # to the pin, on the rock above
+  - ways: ['way/1150865736']
+    end: 'Brahmagiri'
+    endMr: 'ब्रह्मगिरी'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Trymbakgad'
 wikidata: 'Q55636258'
 images:

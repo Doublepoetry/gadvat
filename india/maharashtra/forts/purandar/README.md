@@ -10,7 +10,6 @@ district: 'Pune'
 region: 'Western Maharashtra'
 altitude: 1387
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.281,73.978'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Purandar%20fort'
 wikidata: 'Q3824072'
 commonsCategory: 'Purandar Fort'

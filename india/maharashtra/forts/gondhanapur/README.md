@@ -9,7 +9,6 @@ type: 'Land Fort'
 district: 'Buldhana'
 region: 'Vidarbha'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=20.73,76.57'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Gondhanapur'
 ---
 
