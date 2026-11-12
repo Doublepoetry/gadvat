@@ -2,7 +2,8 @@
 id: '116'
 name: 'Kulang Fort'
 nameMarathi: 'कुळंग'
-locationAccuracy: 'approx'
+coordinates: [19.5935, 73.63885]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'

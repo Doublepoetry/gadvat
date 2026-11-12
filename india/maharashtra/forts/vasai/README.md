@@ -2,19 +2,20 @@
 id: '257'
 name: 'Vasai Fort/Bassein Fort'
 nameMarathi: 'वसई किल्ला'
-coordinates: [19.331, 72.815]
-locationAccuracy: 'approx'
+coordinates: [19.32895, 72.81495]
+locationAccuracy: 'close'
 skipRoutesFrom: ['Pachu Bandar']
 type: 'Coastal Fort'
 district: 'Palghar'
 region: 'Konkan'
 builtByOrEra: 'Portuguese, 1530s'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.331,72.815'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vasai%20Fort/Bassein%20Fort'
 wikidata: 'Q3230299'
 commonsCategory: 'Vasai Fort'
 plan:
+  gates:
+    - at: [19.32882, 72.81552]
   outline: 'way/122375191'
   features:
     - 'node/1203395725'

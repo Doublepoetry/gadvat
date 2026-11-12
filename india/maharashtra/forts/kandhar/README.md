@@ -4,6 +4,18 @@ name: 'Kandhar Fort'
 nameMarathi: 'कंधार किल्ला'
 coordinates: [18.87386, 77.20222]
 locationAccuracy: 'close'
+skipRoutesFrom: ['Manaspuri']
+routes:
+  # OSM maps no way in: from the village road at the north tip, over the causeway across the moat to
+  # the round outwork at the entrance, on Esri World Imagery. The moat rings the rest of the fort
+  - ways: []
+    tail:
+      - [18.87539, 77.2015]
+      - [18.87522, 77.20153]
+      - [18.87501, 77.20153]
+      - [18.87488, 77.20156]
+      - [18.8748, 77.20158]
+    end: 'Main gate'
 type: 'Land Fort'
 district: 'Nanded'
 region: 'Marathwada'

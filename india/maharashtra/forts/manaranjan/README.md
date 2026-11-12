@@ -2,7 +2,7 @@
 id: '137'
 name: 'Manaranjan Fort'
 nameMarathi: 'मनरंजन'
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'

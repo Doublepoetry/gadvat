@@ -2,13 +2,13 @@
 id: '008'
 name: 'Anjaneri Fort'
 nameMarathi: 'अंजनेरी'
-coordinates: [19.92, 73.57]
+coordinates: [19.92228, 73.5721]
 locationAccuracy: 'approx'
+skipRoutesFrom: ['Pahine']
 type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.92,73.57'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Anjaneri%20Fort'
 wikidata: 'Q4765772'
 commonsCategory: 'Anjaneri'

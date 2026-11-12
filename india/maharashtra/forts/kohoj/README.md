@@ -2,6 +2,7 @@
 id: '109'
 name: 'Kohoj Fort'
 nameMarathi: 'कोहोज'
+coordinates: [19.66966, 72.98863]
 locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Palghar'

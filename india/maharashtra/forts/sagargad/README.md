@@ -2,6 +2,7 @@
 id: '203'
 name: 'Sagargad'
 nameMarathi: 'सागरगड'
+coordinates: [18.65572, 72.9588]
 locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Raigad'

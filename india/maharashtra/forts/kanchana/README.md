@@ -3,6 +3,7 @@ id: '100'
 name: 'Kanchana Fort'
 nameMarathi: 'कांचना'
 locationAccuracy: 'approx'
+skipRoutesAt: [[20.37408, 74.14457]]
 type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'

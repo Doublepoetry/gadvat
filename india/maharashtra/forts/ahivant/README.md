@@ -3,7 +3,7 @@ id: '270'
 name: 'Ahivant Fort'
 nameMarathi: 'अहिवंत किल्ला'
 coordinates: [20.41544, 73.86]
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'

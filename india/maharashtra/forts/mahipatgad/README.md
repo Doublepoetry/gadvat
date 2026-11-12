@@ -2,6 +2,7 @@
 id: '129'
 name: 'Mahipatgad'
 nameMarathi: 'महिपतगड'
+coordinates: [17.83977, 73.49878]
 locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Ratnagiri'

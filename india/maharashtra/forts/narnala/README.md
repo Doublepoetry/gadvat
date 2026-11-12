@@ -2,7 +2,8 @@
 id: '161'
 name: 'Narnala'
 nameMarathi: 'नरनाळा'
-locationAccuracy: 'approx'
+coordinates: [21.23521, 77.02377]
+locationAccuracy: 'close'
 skipRoutesFrom: ['Shahanur']
 type: 'Hill Fort'
 district: 'Akola'
@@ -14,6 +15,13 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Narnala'
 wikidata: 'Q3824064'
 commonsCategory: 'Narnala Fort'
 plan:
+  gates:
+    - name: 'Mahakali Gateway'
+      at: [21.23245, 77.02945]
+    - name: 'Mendha Gateway'
+      at: [21.23169, 77.02933]
+    - name: 'Shahanur Gateway'
+      at: [21.23225, 77.03094]
   outline: 'way/1098608504'
 images:
   - file: 'Narnala fort click.jpg'

@@ -2,7 +2,7 @@
 id: '020'
 name: 'Bankot fort'
 nameMarathi: 'बाणकोट (हिम्मतगड)'
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 skipRoutesFrom: ['Killawadi']
 type: 'Coastal Fort'
 district: 'Ratnagiri'

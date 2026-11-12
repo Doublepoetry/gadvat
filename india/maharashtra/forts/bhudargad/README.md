@@ -2,7 +2,8 @@
 id: '033'
 name: 'Bhudargad'
 nameMarathi: 'भुदरगड'
-locationAccuracy: 'approx'
+coordinates: [16.25189, 74.14162]
+locationAccuracy: 'close'
 skipRoutesFrom: ['Jogewadi']
 type: 'Hill Fort'
 district: 'Kolhapur'

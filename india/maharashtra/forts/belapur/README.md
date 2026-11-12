@@ -2,7 +2,8 @@
 id: '021'
 name: 'Belapur Fort'
 nameMarathi: 'बेलापूर किल्ला'
-locationAccuracy: 'approx'
+coordinates: [19.00503, 73.02838]
+locationAccuracy: 'close'
 type: 'Coastal Fort'
 district: 'Thane'
 region: 'Konkan'

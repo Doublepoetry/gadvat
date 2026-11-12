@@ -2,7 +2,7 @@
 id: '219'
 name: 'Shrivardhan Fort'
 nameMarathi: 'श्रीवर्धन'
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
@@ -11,6 +11,8 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Shrivardhan%20Fort'
 wikidata: 'Q7504205'
 commonsCategory: 'Shrivardhan Fort'
 plan:
+  gates:
+    - at: [18.82888, 73.39876]
   sources:
     - title: 'Plan of Rajmachi (Shrivardhan and Manaranjan)'
       year: '1880'

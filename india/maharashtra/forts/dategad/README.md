@@ -2,7 +2,7 @@
 id: '046'
 name: 'Dategad'
 nameMarathi: 'दातेगड'
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'

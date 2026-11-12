@@ -2,7 +2,8 @@
 id: '194'
 name: 'Rangana Fort'
 nameMarathi: 'रांगणा'
-locationAccuracy: 'approx'
+coordinates: [16.07892, 73.84463]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'

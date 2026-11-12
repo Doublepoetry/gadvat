@@ -4,7 +4,7 @@ name: 'Rajgad Fort'
 nameMarathi: 'राजगड'
 nameHindi: 'राजगढ़'
 coordinates: [18.246, 73.682]
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'

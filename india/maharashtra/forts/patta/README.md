@@ -2,7 +2,8 @@
 id: '177'
 name: 'Patta Fort'
 nameMarathi: 'पट्टा (विश्रामगड)'
-locationAccuracy: 'approx'
+coordinates: [19.70318, 73.83943]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'

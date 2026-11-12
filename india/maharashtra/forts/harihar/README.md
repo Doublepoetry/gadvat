@@ -3,7 +3,7 @@ id: '078'
 name: 'Harihar fort'
 nameMarathi: 'हरिहर'
 coordinates: [19.905, 73.471]
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'

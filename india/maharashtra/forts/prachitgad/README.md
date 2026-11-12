@@ -2,7 +2,8 @@
 id: '184'
 name: 'Prachitgad'
 nameMarathi: 'प्रचितगड'
-locationAccuracy: 'approx'
+coordinates: [17.22578, 73.69095]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Sangli'
 region: 'Western Maharashtra'

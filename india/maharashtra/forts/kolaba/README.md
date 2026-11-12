@@ -3,7 +3,7 @@ id: '110'
 name: 'Kolaba Fort'
 nameMarathi: 'कुलाबा किल्ला'
 coordinates: [18.634, 72.864]
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Sea Fort'
 district: 'Raigad'
 region: 'Konkan'
@@ -13,6 +13,8 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kolaba%20Fort'
 wikidata: 'Q3824083'
 commonsCategory: 'Kolaba Fort'
 plan:
+  gates:
+    - at: [18.63533, 72.86455]
   outline: 'way/279966812'
   features:
     - 'node/13404030709'

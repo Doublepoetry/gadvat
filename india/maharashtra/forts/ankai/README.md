@@ -2,7 +2,7 @@
 id: '010'
 name: 'Ankai Fort'
 nameMarathi: 'अंकाई'
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'

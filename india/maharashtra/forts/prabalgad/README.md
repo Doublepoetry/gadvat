@@ -2,6 +2,7 @@
 id: '183'
 name: 'Prabalgad'
 nameMarathi: 'प्रबळगड'
+coordinates: [18.97182, 73.22382]
 locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Raigad'
