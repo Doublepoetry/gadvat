@@ -3,7 +3,7 @@ id: '244'
 name: 'Torna Fort'
 nameMarathi: 'तोरणा (प्रचंडगड)'
 coordinates: [18.276, 73.623]
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'

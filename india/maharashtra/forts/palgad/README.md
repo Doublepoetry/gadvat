@@ -2,13 +2,12 @@
 id: '171'
 name: 'Palgad'
 nameMarathi: 'पालगड'
-coordinates: [17.77, 73.25]
-locationAccuracy: 'rough'
+coordinates: [17.8152, 73.351]
+locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.77,73.25'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Palgad'
 ---
 

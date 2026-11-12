@@ -2,7 +2,7 @@
 id: '173'
 name: 'Panhala Fort'
 nameMarathi: 'पन्हाळा'
-coordinates: [16.811, 74.11]
+coordinates: [16.8092, 74.1092]
 locationAccuracy: 'close'
 skipRoutesFrom: ['Panhala']
 type: 'Hill Fort'
@@ -10,7 +10,6 @@ district: 'Kolhapur'
 region: 'Western Maharashtra'
 builtByOrEra: 'Shilahara, 12th century (Bhoja II)'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=16.811,74.110'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Panhala%20Fort'
 wikidata: 'Q7131008'
 commonsCategory: 'Panhala Fort'

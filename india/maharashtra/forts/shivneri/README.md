@@ -2,13 +2,12 @@
 id: '218'
 name: 'Shivneri'
 nameMarathi: 'शिवनेरी'
-coordinates: [19.199, 73.859]
+coordinates: [19.1996, 73.8596]
 locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.199,73.859'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Shivneri'
 wikidata: 'Q3520074'
 commonsCategory: 'Shivneri Fort'

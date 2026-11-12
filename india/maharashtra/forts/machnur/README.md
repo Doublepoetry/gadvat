@@ -2,13 +2,12 @@
 id: '123'
 name: 'Machnur Fort'
 nameMarathi: 'मचनूर किल्ला'
-coordinates: [17.53, 75.67]
-locationAccuracy: 'rough'
+coordinates: [17.56811, 75.56131]
+locationAccuracy: 'close'
 type: 'Land Fort'
 district: 'Solapur'
 region: 'Western Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.53,75.67'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Machnur%20Fort'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Machnur-fort'

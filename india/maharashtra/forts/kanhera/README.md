@@ -2,13 +2,12 @@
 id: '101'
 name: 'Kanhera Fort (Chalisgaon, Jalgaon)'
 nameMarathi: 'कन्हेरगड'
-coordinates: [20.45, 74.95]
-locationAccuracy: 'rough'
+coordinates: [20.3325, 74.9707]
+locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Jalgaon'
 region: 'North Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=20.45,74.95'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kanhera%20Fort%20%28Chalisgaon%2C%20Jalgaon%29'
 ---
 

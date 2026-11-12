@@ -2,13 +2,12 @@
 id: '027'
 name: 'Bhamer'
 nameMarathi: 'भामेर'
-coordinates: [21.05, 74.1]
-locationAccuracy: 'rough'
+coordinates: [21.07045, 74.3359]
+locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Dhule'
 region: 'North Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=21.05,74.10'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhamer'
 ---
 

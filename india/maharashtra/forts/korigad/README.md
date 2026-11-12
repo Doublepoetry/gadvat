@@ -3,7 +3,7 @@ id: '113'
 name: 'Korigad'
 nameMarathi: 'कोरीगड'
 coordinates: [18.62, 73.385]
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'

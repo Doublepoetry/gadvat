@@ -2,13 +2,12 @@
 id: '028'
 name: 'Bharatgad'
 nameMarathi: 'भरतगड'
-coordinates: [16.1, 73.55]
-locationAccuracy: 'rough'
+coordinates: [16.17139, 73.49942]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Sindhudurg'
 region: 'Konkan'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=16.10,73.55'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bharatgad'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Bharatgad-fort'

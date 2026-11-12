@@ -2,7 +2,7 @@
 id: '197'
 name: 'Ratangad'
 nameMarathi: 'रतनगड'
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'

@@ -2,13 +2,12 @@
 id: '093'
 name: 'Kalanandigad'
 nameMarathi: 'कलानंदीगड'
-coordinates: [15.93, 74.1]
-locationAccuracy: 'rough'
+coordinates: [15.86021, 74.25221]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=15.93,74.10'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kalanandigad'
 ---
 

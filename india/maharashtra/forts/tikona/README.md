@@ -2,7 +2,7 @@
 id: '242'
 name: 'Tikona'
 nameMarathi: 'तिकोना (वितंडगड)'
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'

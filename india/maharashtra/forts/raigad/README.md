@@ -2,7 +2,7 @@
 id: '188'
 name: 'Raigad Fort'
 nameMarathi: 'रायगड'
-coordinates: [18.235, 73.441]
+coordinates: [18.2339, 73.4413]
 locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Raigad'
@@ -10,7 +10,6 @@ region: 'Konkan'
 altitude: 820
 builtByOrEra: 'Fortified by Shivaji Maharaj as capital'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.235,73.441'
 routes:
   - ways: ['way/1122473935', 'way/1122477085', 'way/626407313', 'way/601923670']
     # OSM's path past Hatti Talav loops out to the north cliff; the track to Jagadishwar, on Esri World Imagery

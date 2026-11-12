@@ -2,13 +2,12 @@
 id: '243'
 name: 'Tipagad (Gadchiroli)'
 nameMarathi: 'टिपागड'
-coordinates: [20.35, 80.3]
-locationAccuracy: 'rough'
+coordinates: [20.48983, 80.52893]
+locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Gadchiroli'
 region: 'Vidarbha'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=20.35,80.30'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Tipagad%20%28Gadchiroli%29'
 ---
 

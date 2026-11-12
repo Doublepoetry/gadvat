@@ -2,6 +2,7 @@
 id: '207'
 name: 'Salher'
 nameMarathi: 'साल्हेर'
+coordinates: [20.72213, 73.94587]
 locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Nashik'

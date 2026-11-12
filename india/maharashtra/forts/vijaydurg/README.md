@@ -2,7 +2,7 @@
 id: '260'
 name: 'Vijaydurg Fort'
 nameMarathi: 'विजयदुर्ग'
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 skipRoutesFrom: ['Vijaydurg']
 type: 'Sea Fort'
 district: 'Sindhudurg'
