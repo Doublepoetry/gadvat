@@ -2,6 +2,8 @@
 id: '246'
 name: 'Trymbakgad'
 nameMarathi: 'त्र्यंबकगड (ब्रह्मगिरी)'
+aliases: ['Metghar', 'मेटघर']
+formerIds: ['150']
 coordinates: [19.91519, 73.5236]
 locationAccuracy: 'close'
 type: 'Hill Fort'
