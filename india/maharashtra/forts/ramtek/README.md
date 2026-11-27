@@ -10,7 +10,6 @@ district: 'Nagpur'
 region: 'Vidarbha'
 builtByOrEra: 'Walls by Raghuji Bhonsle'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ramtek'
 ---
 
 ## Short description

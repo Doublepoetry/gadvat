@@ -8,7 +8,7 @@ type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ratnagiri'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Ratnagiri_Fort,_Maharashtra'
 wikidata: 'Q38251357'
 commonsCategory: 'Ratnagiri Fort'
 plan:

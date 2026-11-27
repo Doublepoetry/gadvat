@@ -8,7 +8,6 @@ district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'Portuguese'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Madh%20Fort'
 wikidata: 'Q1883317'
 commonsCategory: 'Madh fort'
 plan:
