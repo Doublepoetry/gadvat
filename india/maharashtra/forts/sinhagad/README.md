@@ -2,6 +2,7 @@
 id: '223'
 name: 'Sinhagad'
 nameMarathi: 'सिंहगड'
+aliases: ['Kondhana']
 locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Pune'

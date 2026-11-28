@@ -2,6 +2,7 @@
 id: '201'
 name: 'Riwa Fort'
 nameMarathi: 'रिवा किल्ला'
+aliases: ['Kala Qilla']
 locationAccuracy: 'approx'
 type: 'Land Fort'
 district: 'Mumbai'

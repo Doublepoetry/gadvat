@@ -2,6 +2,7 @@
 id: '274'
 name: 'Chambhargad'
 nameMarathi: 'चांभारगड'
+aliases: ['Mahendragad']
 locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Raigad'

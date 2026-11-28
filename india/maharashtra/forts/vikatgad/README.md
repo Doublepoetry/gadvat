@@ -2,6 +2,7 @@
 id: '262'
 name: 'Vikatgad'
 nameMarathi: 'विकटगड (पेब)'
+aliases: ['Peb']
 locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Raigad'
