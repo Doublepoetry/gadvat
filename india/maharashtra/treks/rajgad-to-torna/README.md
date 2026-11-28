@@ -3,22 +3,20 @@ id: '291'
 name: 'Rajgad to Torna'
 nameMarathi: 'राजगड ते तोरणा'
 nameHindi: 'राजगड से तोरणा'
-# The start of the ridge walk: the wall of Rajgad's Sanjivani Machi at Alu Darwaja, where OSM's
-# "Rajgad - Torna trail" begins. A trek that is the walk itself is pinned at its start
-coordinates: [18.24222, 73.67443]
+# The start of the trek: the road head at Gunjavane, Rajgad's base village to the east, where OSM's
+# "Base to Rajgad" begins. A trek that is the walk itself is pinned at its start
+coordinates: [18.25475, 73.70473]
 locationAccuracy: 'close'
 type: 'Trek'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-# The walk starts on the fort's wall; the nearest village OSM names is Pali, 1.8 km below
-startNames: [['Pali', 'Rajgad Fort', 'राजगड किल्ला']]
 place:
   months: [10, 2]
   access:
-    - text: 'Rajgad and Torna forts, where this walk starts and ends, were closed to visitors until 30 September in the 2025 monsoon by order of the district administration.'
-      textMr: '2025 च्या पावसाळ्यात जिल्हा प्रशासनाच्या आदेशाने राजगड आणि तोरणा किल्ले 30 सप्टेंबरपर्यंत पर्यटकांसाठी बंद होते. ही वाट याच किल्ल्यांवर सुरू होते आणि संपते.'
-      textHi: '2025 के मानसून में ज़िला प्रशासन के आदेश से राजगड और तोरणा किले 30 सितंबर तक पर्यटकों के लिए बंद थे. यह रास्ता इन्हीं किलों पर शुरू और खत्म होता है.'
+    - text: 'Rajgad and Torna forts, which this walk crosses, were closed to visitors until 30 September in the 2025 monsoon by order of the district administration.'
+      textMr: '2025 च्या पावसाळ्यात जिल्हा प्रशासनाच्या आदेशाने राजगड आणि तोरणा किल्ले 30 सप्टेंबरपर्यंत पर्यटकांसाठी बंद होते. ही वाट याच दोन किल्ल्यांवरून जाते.'
+      textHi: '2025 के मानसून में ज़िला प्रशासन के आदेश से राजगड और तोरणा किले 30 सितंबर तक पर्यटकों के लिए बंद थे. यह रास्ता इन्हीं दो किलों से होकर जाता है.'
       closed: [6, 9]
       source: 'https://www.punekarnews.in/pune-tourism-banned-at-rajgad-torna-forts-madhe-ghat-and-dam-areas-until-september-30-due-to-heavy-rainfall-risk/'
       checked: '2026-11-13'
@@ -31,16 +29,28 @@ routes:
     nameMr: 'राजगड ते तोरणा'
     nameHi: 'राजगड से तोरणा'
     shape: 'crossing'
-    from: [18.24222, 73.67443]
-    # OSM's "Rajgad - Torna trail", wall to wall. The climbs to Rajgad and down from Torna are on the
-    # two forts' own pages
-    ways: ['way/1530537234', 'way/772034048', 'way/1530537235', 'way/1151102844']
-    end: 'Torna Fort'
-    endMr: 'तोरणा किल्ला'
-    endHi: 'तोरणा किला'
-# The one page that times it describes the whole trek, from Pali up Rajgad, across and down to Velhe,
-# not the ridge between the walls: "6 to 8 hours" and "12 to 14 kilometers" in its FAQ, "8-9 hours"
-# and "around 13 km" in its overview. So no time is shown
+    from: [18.25475, 73.70473]
+    # Base village to base village, all on OSM: "Base to Rajgad" from Gunjavane by Chor Darwaza to
+    # Padmavati Machi, the path on to the junction below Alu Darwaja, the "Rajgad - Torna trail" along
+    # the ridge, and "Velhe to Torna" over Torna by Bini Darwaza down to Velhe. OSM maps no path up
+    # from Pali, the start the trek page below names. The 44 m stub to Alu Darwaja itself
+    # (way/1530537234) is a dead end the walk passes
+    ways:
+      [
+        'way/772034046',
+        'way/772034047',
+        'way/868208162',
+        'way/772034048',
+        'way/1530537235',
+        'way/1151102844',
+        'way/860650105'
+      ]
+    end: 'Velhe'
+    endMr: 'वेल्हे'
+    endHi: 'वेल्हे'
+# The one page that times it starts the trek from Pali, not Gunjavane, and disagrees with itself: "6 to
+# 8 hours" and "12 to 14 kilometers" in its FAQ, "8-9 hours" and "around 13 km" in its overview. So no
+# time is shown
 routeTimes:
   - route: 'Rajgad to Torna'
     hours: 'none'
@@ -71,16 +81,16 @@ images:
 
 ## Short description
 
-A ridge walk between two forts, from Alu Darwaja on Rajgad's Sanjivani Machi to Torna. The way up Rajgad and the way down from Torna are on the two forts' pages
+A trek over two forts: up Rajgad from Gunjavane, out by Alu Darwaja on Sanjivani Machi, along the ridge to Torna, and down by Bini Darwaza to Velhe
 
 # Marathi
 
 ## Short description
 
-दोन किल्ल्यांना जोडणारी डोंगरधारेवरची वाट: राजगडाच्या संजीवनी माचीवरील आळू दरवाजापासून तोरण्यापर्यंत. राजगडावर चढण्याची आणि तोरण्यावरून उतरण्याची वाट त्या दोन किल्ल्यांच्या पानांवर आहे
+दोन किल्ल्यांवरून जाणारा ट्रेक: गुंजवणेहून राजगडावर चढून, संजीवनी माचीवरील आळू दरवाजातून बाहेर पडून, डोंगरधारेने तोरण्यापर्यंत, आणि बिनी दरवाजाने वेल्ह्याला उतरून
 
 # Hindi
 
 ## Short description
 
-दो किलों को जोड़ने वाला पहाड़ी धार का रास्ता: राजगड की संजीवनी माची के आलू दरवाज़े से तोरणा तक. राजगड पर चढ़ने और तोरणा से उतरने का रास्ता उन दोनों किलों के पन्नों पर है
+दो किलों से होकर जाने वाला ट्रेक: गुंजवणे से राजगड पर चढ़कर, संजीवनी माची के आलू दरवाज़े से निकलकर, पहाड़ी धार से तोरणा तक, और बिनी दरवाज़े से वेल्हे उतरकर
