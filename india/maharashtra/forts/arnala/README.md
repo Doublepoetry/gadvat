@@ -1,6 +1,6 @@
 ---
 id: '012'
-name: 'Arnala fort'
+name: 'Arnala Fort'
 nameMarathi: 'अर्नाळा'
 coordinates: [19.466, 72.733]
 locationAccuracy: 'close'

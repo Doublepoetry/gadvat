@@ -1,6 +1,6 @@
 ---
 id: '186'
-name: 'Purandar fort'
+name: 'Purandar Fort'
 nameMarathi: 'पुरंदर'
 coordinates: [18.2801, 73.9743]
 locationAccuracy: 'close'

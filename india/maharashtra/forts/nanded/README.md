@@ -1,6 +1,6 @@
 ---
 id: '158'
-name: 'Nanded fort'
+name: 'Nanded Fort'
 nameMarathi: 'नांदेड किल्ला'
 locationAccuracy: 'approx'
 type: 'Land Fort'

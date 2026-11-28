@@ -1,6 +1,6 @@
 ---
 id: '182'
-name: 'Pisola fort'
+name: 'Pisola Fort'
 nameMarathi: 'पिसोळ'
 coordinates: [20.85101, 74.22236]
 locationAccuracy: 'close'

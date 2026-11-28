@@ -1,6 +1,6 @@
 ---
 id: '196'
-name: 'Ratandurg fort'
+name: 'Ratandurg Fort'
 nameMarathi: 'रत्नदुर्ग'
 coordinates: [16.99654, 73.2703]
 locationAccuracy: 'close'

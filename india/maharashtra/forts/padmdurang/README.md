@@ -1,6 +1,6 @@
 ---
 id: '169'
-name: 'Padmdurang fort'
+name: 'Padmdurang Fort'
 nameMarathi: 'पद्मदुरंग'
 locationAccuracy: 'none'
 type: 'Hill Fort'

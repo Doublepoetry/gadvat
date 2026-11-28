@@ -1,6 +1,6 @@
 ---
 id: '032'
-name: 'Bhorgiri fort'
+name: 'Bhorgiri Fort'
 nameMarathi: 'भोरगिरी'
 coordinates: [19.04995, 73.56836]
 locationAccuracy: 'close'

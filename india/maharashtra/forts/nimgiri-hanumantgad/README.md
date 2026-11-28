@@ -1,6 +1,6 @@
 ---
 id: '164'
-name: 'Nimgiri-Hanumantgad fort'
+name: 'Nimgiri-Hanumantgad Fort'
 nameMarathi: 'निमगिरी-हनुमंतगड'
 coordinates: [19.29496, 73.773]
 locationAccuracy: 'approx'

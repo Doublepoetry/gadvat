@@ -1,6 +1,6 @@
 ---
 id: '238'
-name: 'Tankai fort'
+name: 'Tankai Fort'
 nameMarathi: 'टंकाई'
 locationAccuracy: 'approx'
 type: 'Hill Fort'

@@ -1,6 +1,6 @@
 ---
 id: '151'
-name: 'Mohandar fort/Shidka fort'
+name: 'Mohandar fort/Shidka Fort'
 nameMarathi: 'मोहनदर (शिडका)'
 coordinates: [20.44256, 73.89442]
 locationAccuracy: 'approx'

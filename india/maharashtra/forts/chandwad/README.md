@@ -1,6 +1,6 @@
 ---
 id: '043'
-name: 'Chandwad fort'
+name: 'Chandwad Fort'
 nameMarathi: 'चांदवड किल्ला'
 locationAccuracy: 'approx'
 type: 'Hill Fort'

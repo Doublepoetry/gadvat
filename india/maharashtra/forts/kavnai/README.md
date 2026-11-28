@@ -1,6 +1,6 @@
 ---
 id: '104'
-name: 'Kavnai fort'
+name: 'Kavnai Fort'
 nameMarathi: 'कावनई'
 locationAccuracy: 'approx'
 type: 'Hill Fort'

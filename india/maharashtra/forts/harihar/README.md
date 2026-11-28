@@ -1,6 +1,6 @@
 ---
 id: '078'
-name: 'Harihar fort'
+name: 'Harihar Fort'
 nameMarathi: 'हरिहर'
 coordinates: [19.905, 73.471]
 locationAccuracy: 'close'

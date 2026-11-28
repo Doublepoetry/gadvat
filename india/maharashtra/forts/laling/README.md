@@ -1,6 +1,6 @@
 ---
 id: '119'
-name: 'Laling fort'
+name: 'Laling Fort'
 nameMarathi: 'लळिंग'
 coordinates: [20.81152, 74.7392]
 locationAccuracy: 'close'

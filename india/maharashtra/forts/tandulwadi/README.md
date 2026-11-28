@@ -1,6 +1,6 @@
 ---
 id: '237'
-name: 'Tandulwadi fort'
+name: 'Tandulwadi Fort'
 nameMarathi: 'तांदुळवाडी'
 locationAccuracy: 'approx'
 type: 'Hill Fort'

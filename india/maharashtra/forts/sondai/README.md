@@ -1,6 +1,6 @@
 ---
 id: '227'
-name: 'Sondai fort'
+name: 'Sondai Fort'
 nameMarathi: 'सोंडाई'
 locationAccuracy: 'approx'
 type: 'Hill Fort'

@@ -1,6 +1,6 @@
 ---
 id: '159'
-name: 'Nandoshi fort'
+name: 'Nandoshi Fort'
 nameMarathi: 'नांदोशी किल्ला'
 locationAccuracy: 'none'
 type: 'Hill Fort'

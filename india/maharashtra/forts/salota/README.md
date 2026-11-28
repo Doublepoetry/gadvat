@@ -1,6 +1,6 @@
 ---
 id: '208'
-name: 'Salota fort'
+name: 'Salota Fort'
 nameMarathi: 'सालोटा'
 locationAccuracy: 'approx'
 type: 'Hill Fort'

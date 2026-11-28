@@ -1,6 +1,6 @@
 ---
 id: '213'
-name: 'Sarjekot fort'
+name: 'Sarjekot Fort'
 nameMarathi: 'सर्जेकोट'
 coordinates: [16.08, 73.47]
 locationAccuracy: 'rough'

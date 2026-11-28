@@ -1,6 +1,6 @@
 ---
 id: '200'
-name: 'Revdanda fort'
+name: 'Revdanda Fort'
 nameMarathi: 'रेवदंडा किल्ला'
 locationAccuracy: 'approx'
 skipRoutesFrom: ['Revadanda']

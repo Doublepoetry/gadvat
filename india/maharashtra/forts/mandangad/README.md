@@ -1,6 +1,6 @@
 ---
 id: '138'
-name: 'Mandangad fort'
+name: 'Mandangad Fort'
 nameMarathi: 'मंडणगड किल्ला'
 locationAccuracy: 'approx'
 type: 'Hill Fort'

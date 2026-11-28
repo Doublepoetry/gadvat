@@ -1,6 +1,6 @@
 ---
 id: '050'
-name: 'Devgad fort'
+name: 'Devgad Fort'
 nameMarathi: 'देवगड किल्ला'
 locationAccuracy: 'approx'
 skipRoutesFrom: ['Devgad']

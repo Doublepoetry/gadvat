@@ -1,6 +1,6 @@
 ---
 id: '235'
-name: 'Takmak fort'
+name: 'Takmak Fort'
 nameMarathi: 'टकमक'
 locationAccuracy: 'approx'
 type: 'Hill Fort'

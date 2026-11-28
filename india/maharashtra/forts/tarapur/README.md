@@ -1,6 +1,6 @@
 ---
 id: '239'
-name: 'Tarapur fort'
+name: 'Tarapur Fort'
 nameMarathi: 'तारापूर किल्ला'
 locationAccuracy: 'approx'
 type: 'Coastal Fort'

@@ -1,6 +1,6 @@
 ---
 id: '036'
-name: 'Birwadi fort'
+name: 'Birwadi Fort'
 nameMarathi: 'बिरवाडी किल्ला'
 locationAccuracy: 'approx'
 type: 'Hill Fort'

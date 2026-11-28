@@ -1,6 +1,6 @@
 ---
 id: '202'
-name: 'Rohida fort'
+name: 'Rohida Fort'
 nameMarathi: 'रोहिडा (विचित्रगड)'
 locationAccuracy: 'approx'
 type: 'Hill Fort'

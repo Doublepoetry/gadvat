@@ -1,6 +1,6 @@
 ---
 id: '135'
-name: 'Malegaon fort'
+name: 'Malegaon Fort'
 nameMarathi: 'मालेगाव किल्ला'
 coordinates: [20.54545, 74.53003]
 locationAccuracy: 'close'

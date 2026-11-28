@@ -1,6 +1,6 @@
 ---
 id: '082'
-name: 'Indrai fort'
+name: 'Indrai Fort'
 nameMarathi: 'इंद्राई'
 locationAccuracy: 'approx'
 type: 'Hill Fort'

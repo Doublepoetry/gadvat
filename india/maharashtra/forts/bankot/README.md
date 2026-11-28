@@ -1,6 +1,6 @@
 ---
 id: '020'
-name: 'Bankot fort'
+name: 'Bankot Fort'
 nameMarathi: 'बाणकोट (हिम्मतगड)'
 locationAccuracy: 'close'
 skipRoutesFrom: ['Killawadi']

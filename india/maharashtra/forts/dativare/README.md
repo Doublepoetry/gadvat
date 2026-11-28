@@ -1,6 +1,6 @@
 ---
 id: '047'
-name: 'Dativare fort'
+name: 'Dativare Fort'
 nameMarathi: 'दातिवरे किल्ला'
 coordinates: [19.51417, 72.77222]
 locationAccuracy: 'approx'

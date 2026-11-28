@@ -1,6 +1,6 @@
 ---
 id: '165'
-name: 'Nivati fort'
+name: 'Nivati Fort'
 nameMarathi: 'निवती किल्ला'
 coordinates: [15.93891, 73.51167]
 locationAccuracy: 'close'

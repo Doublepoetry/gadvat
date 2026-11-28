@@ -1,6 +1,6 @@
 ---
 id: '153'
-name: 'Mora fort'
+name: 'Mora Fort'
 nameMarathi: 'मोरा किल्ला'
 coordinates: [18.88, 72.93]
 locationAccuracy: 'rough'

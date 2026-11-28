@@ -1,6 +1,6 @@
 ---
 id: '081'
-name: 'Indori fort'
+name: 'Indori Fort'
 nameMarathi: 'इंदोरी किल्ला'
 coordinates: [18.736, 73.71418]
 locationAccuracy: 'close'

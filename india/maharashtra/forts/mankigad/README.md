@@ -1,6 +1,6 @@
 ---
 id: '145'
-name: 'Mankigad fort'
+name: 'Mankigad Fort'
 nameMarathi: 'मानकीगड'
 locationAccuracy: 'none'
 type: 'Hill Fort'

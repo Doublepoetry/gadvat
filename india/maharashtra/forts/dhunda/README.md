@@ -1,6 +1,6 @@
 ---
 id: '054'
-name: 'Dhunda fort'
+name: 'Dhunda Fort'
 nameMarathi: 'धुंदा किल्ला'
 locationAccuracy: 'none'
 type: 'Hill Fort'

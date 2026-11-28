@@ -1,6 +1,6 @@
 ---
 id: '140'
-name: 'Mangalgad/Kangori fort'
+name: 'Mangalgad/Kangori Fort'
 nameMarathi: 'मंगळगड (कांगोरी)'
 locationAccuracy: 'approx'
 type: 'Hill Fort'

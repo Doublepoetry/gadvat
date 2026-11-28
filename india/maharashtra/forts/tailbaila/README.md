@@ -1,6 +1,6 @@
 ---
 id: '234'
-name: 'Tailbaila fort'
+name: 'Tailbaila Fort'
 nameMarathi: 'तैलबैला'
 locationAccuracy: 'approx'
 type: 'Hill Fort'
