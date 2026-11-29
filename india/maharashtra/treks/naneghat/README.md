@@ -17,17 +17,15 @@ startNames: [['Umbarwadi', 'Vaishakhare', 'वैशाखरे']]
 skipRoutesFrom: ['Kaathewadi']
 place:
   goesTo: 'pass'
-  months: [7, 9]
   access:
     - text: 'In heavy rain in July 2026 the sub-divisional officer barred entering fast water, standing under the falls and filming at dangerous spots at the Naneghat reverse waterfall.'
       textMr: 'जुलै 2026 मधील मुसळधार पावसात उपविभागीय अधिकाऱ्यांनी नाणेघाटच्या उलट्या धबधब्याजवळ वेगवान पाण्यात उतरणे, धबधब्याखाली उभे राहणे आणि धोकादायक ठिकाणी चित्रीकरण करणे यांवर बंदी घातली.'
       textHi: 'जुलाई 2026 की भारी बारिश में उप-मंडल अधिकारी ने नाणेघाट के उल्टे झरने के पास तेज़ पानी में उतरने, झरने के नीचे खड़े होने और ख़तरनाक जगहों पर फ़िल्म बनाने पर रोक लगाई.'
       source: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/'
       checked: '2026-11-29'
-  # An operator: "the peak monsoon season (July to September)"
-  sources:
-    months:
-      { url: 'https://www.mischieftreks.com/tours/naneghat-waterfall-trek', checked: '2026-11-29' }
+  # One operator gives "the peak monsoon season (July to September)", another "June to February", so
+  # no months are shown
+  sources: {}
 routes:
   - ways: ['way/860286929', 'way/1351165363']
     end: 'Naneghat'

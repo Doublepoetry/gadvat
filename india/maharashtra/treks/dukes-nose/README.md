@@ -83,13 +83,6 @@ routes:
     end: "Duke's Nose"
     endMr: 'नागफणी'
     endHi: 'नागफणी'
-# "Khandala – offbeat hiking route (about 2-3 hours one way)"
-routeTimes:
-  - route: 'Khandala'
-    hours: [2, 3]
-    covers: 'one way'
-    sources:
-      - { url: 'https://adventure-pulse.com/trek/dukes-nose-trek/', checked: '2026-11-29' }
 images:
   - file: "Duke's Nose (51428494482).jpg"
     alt: 'Green woods in front of a long ridge that ends in a sharp point against the clouds'

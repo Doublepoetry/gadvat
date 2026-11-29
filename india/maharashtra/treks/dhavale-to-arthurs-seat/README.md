@@ -7,8 +7,10 @@ nameHindi: 'ढवळे से आर्थर सीट'
 coordinates: [17.98109, 73.6369]
 locationAccuracy: 'close'
 type: 'Trek'
-district: 'Satara'
-region: 'Western Maharashtra'
+# Arthur's Seat is a Mahabaleshwar point, but OSM's district line puts the viewpoint in Poladpur
+# taluka, and Dhavale and the whole climb below it lie in Raigad too
+district: 'Raigad'
+region: 'Konkan'
 notable: false
 # The viewpoint is the top: the walk ends there, not on higher ground behind it
 summit: [17.98109, 73.6369]

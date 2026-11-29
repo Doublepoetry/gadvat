@@ -16,9 +16,9 @@ summit: [18.19746, 73.57444]
 skipRoutesFrom: ['Karanavdi', 'Dhangarwadi']
 place:
   access:
-    - text: 'Closed to visitors by the local authorities from 23 June until 30 September in 2025, with Rajgad and Torna forts.'
-      textMr: '2025 मध्ये 23 जूनपासून 30 सप्टेंबरपर्यंत स्थानिक प्रशासनाने राजगड आणि तोरणा किल्ल्यांसोबत पर्यटकांसाठी बंद ठेवले.'
-      textHi: '2025 में 23 जून से 30 सितंबर तक स्थानीय प्रशासन ने राजगड और तोरणा किलों के साथ पर्यटकों के लिए बंद रखा.'
+    - text: 'Closed to visitors from 22 June until 30 September in 2025 by order of the sub-divisional officer, with Rajgad and Torna forts.'
+      textMr: '2025 मध्ये 22 जूनपासून 30 सप्टेंबरपर्यंत उपविभागीय अधिकाऱ्यांच्या आदेशाने राजगड आणि तोरणा किल्ल्यांसोबत पर्यटकांसाठी बंद ठेवले.'
+      textHi: '2025 में 22 जून से 30 सितंबर तक उप-मंडल अधिकारी के आदेश से राजगड और तोरणा किलों के साथ पर्यटकों के लिए बंद रखा.'
       closed: [6, 9]
       source: 'https://www.punekarnews.in/pune-tourism-banned-at-rajgad-torna-forts-madhe-ghat-and-dam-areas-until-september-30-due-to-heavy-rainfall-risk/'
       checked: '2026-11-29'
@@ -38,11 +38,11 @@ routeTimes:
 wikipediaLink: 'https://en.wikipedia.org/wiki/Madhe_Ghat'
 wikidata: 'Q6727336'
 images:
-  - file: 'Way to madhe ghat.JPG'
-    alt: 'A dirt track through green woods, fading into mist'
-    caption: 'The way to Madhe Ghat in the monsoon'
-    captionMarathi: 'पावसाळ्यात मढे घाटाकडे जाणारी वाट'
-    captionHindi: 'बरसात में मढे घाट की ओर जाता रास्ता'
+  - file: 'Madhe ghat clear view.jpg'
+    alt: 'A thin white fall dropping down a green cliff into a wooded valley under low cloud'
+    caption: 'The fall in the monsoon'
+    captionMarathi: 'पावसाळ्यातील धबधबा'
+    captionHindi: 'बरसात में झरना'
 ---
 
 ## Short description

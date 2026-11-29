@@ -16,15 +16,14 @@ place:
   flows: [6, 9]
   fromRoad: true
   access:
-    - text: 'Closed by the Forest Department in heavy rain in August 2026, with rocks falling on the path; seen from the road only.'
-      textMr: 'ऑगस्ट 2026 मध्ये मुसळधार पावसात वाटेवर दगड पडत असल्याने वन विभागाने बंद केले; फक्त रस्त्यावरून पाहता येतो.'
-      textHi: 'अगस्त 2026 में भारी बारिश में रास्ते पर पत्थर गिरने से वन विभाग ने बंद किया; सिर्फ़ सड़क से देखा जा सकता है.'
-      closed: [8, 8]
+    - text: 'Closed for a time by the Forest Department in heavy rain in August 2026, as stones and soil could come down with the water; seen from the road only.'
+      textMr: 'ऑगस्ट 2026 मध्ये मुसळधार पावसात पाण्यासोबत दगड आणि माती वाहून येण्याच्या शक्यतेमुळे वन विभागाने काही काळ बंद केले; फक्त रस्त्यावरून पाहता येतो.'
+      textHi: 'अगस्त 2026 में भारी बारिश में पानी के साथ पत्थर और मिट्टी बहकर आने की आशंका से वन विभाग ने कुछ समय के लिए बंद किया; सिर्फ़ सड़क से देखा जा सकता है.'
       source: 'https://www.lokmat.com/maharashtra/amboli-waterfall-alert-amboli-waterfall-closed-for-tourists-view-from-the-road-only-due-to-heavy-rain-a-a607/'
       checked: '2026-11-29'
-    - text: "The main fall is closed after 5 in the evening, by the administration's rule since June 2025."
-      textMr: 'जून 2025 पासून प्रशासनाच्या नियमानुसार मुख्य धबधबा सायंकाळी 5 नंतर बंद असतो.'
-      textHi: 'जून 2025 से प्रशासन के नियम के अनुसार मुख्य झरना शाम 5 बजे के बाद बंद रहता है.'
+    - text: "On Saturdays and Sundays the main fall is closed after 5 in the evening, by the administration's rule since June 2025."
+      textMr: 'जून 2025 पासून प्रशासनाच्या नियमानुसार शनिवारी आणि रविवारी मुख्य धबधबा सायंकाळी 5 नंतर बंद असतो.'
+      textHi: 'जून 2025 से प्रशासन के नियम के अनुसार शनिवार और रविवार को मुख्य झरना शाम 5 बजे के बाद बंद रहता है.'
       source: 'https://kokanai.in/2025/06/01/amidst-increasing-accidents-the-administration-takes-a-big-decision-regarding-amboli-waterfall/'
       checked: '2026-11-29'
   # "During the monsoons, Amboli Ghat ... adorned with numerous waterfalls", and "The monsoon months
@@ -32,7 +31,7 @@ place:
   sources:
     flows: { url: 'https://maharashtratourism.gov.in/nature/amboli-ghat/', checked: '2026-11-29' }
 images:
-  - file: 'Amboli waterfall.jpg'
+  - file: 'Amboli falls.jpg'
     alt: 'A tall white fall pouring down a forested cliff onto boulders'
     caption: 'The fall in the monsoon'
     captionMarathi: 'पावसाळ्यातील धबधबा'
