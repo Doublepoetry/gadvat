@@ -6,6 +6,7 @@ nameHindi: 'मुंबई किला'
 coordinates: [18.93164, 72.83741]
 locationAccuracy: 'close'
 skipRoutesFrom: ['Koli Nagar']
+roadFrom: ['Mumbai', 'मुंबई']
 type: 'Land Fort'
 district: 'Mumbai'
 region: 'Konkan'
