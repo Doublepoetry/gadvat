@@ -14,7 +14,7 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Belapur%20Fort'
 wikidata: 'Q4881907'
 commonsCategory: 'Belapur Fort'
 plan:
-  outline: 'way/835846779'
+  outline: 'way/708635268'
 images:
   - file: 'Belapur fort 7.jpg'
     alt: 'Belapur Fort in Navi Mumbai (New Bombay), built by the Siddhis in the mid sixteenth century'
