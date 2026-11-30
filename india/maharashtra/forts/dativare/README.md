@@ -2,6 +2,7 @@
 id: '047'
 name: 'Dativare Fort'
 nameMarathi: 'दातिवरे किल्ला'
+nameHindi: 'दातिवरे किला'
 coordinates: [19.51417, 72.77222]
 locationAccuracy: 'approx'
 skipRoutesAt: [[19.51418, 72.77229]]

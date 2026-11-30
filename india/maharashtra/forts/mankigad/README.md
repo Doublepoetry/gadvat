@@ -2,6 +2,7 @@
 id: '145'
 name: 'Mankigad Fort'
 nameMarathi: 'मानकीगड'
+nameHindi: 'मानकीगढ़'
 locationAccuracy: 'none'
 type: 'Hill Fort'
 notable: false
@@ -12,3 +13,15 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mankigad%20fort'
 ## Short description
 
 Location not confirmed
+
+# Marathi
+
+## Short description
+
+ठिकाण निश्चित झालेले नाही
+
+# Hindi
+
+## Short description
+
+स्थान की पुष्टि नहीं हुई

@@ -2,6 +2,7 @@
 id: '181'
 name: 'Pimpaldoh Fort (Buldhana)'
 nameMarathi: 'पिंपळडोह किल्ला'
+nameHindi: 'पिंपलडोह किला'
 coordinates: [21.18663, 76.6347]
 locationAccuracy: 'approx'
 skipRoutesFrom: ['Malvihir']

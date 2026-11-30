@@ -2,6 +2,7 @@
 id: '169'
 name: 'Padmdurang Fort'
 nameMarathi: 'पद्मदुरंग'
+nameHindi: 'पद्मदुरंग'
 locationAccuracy: 'none'
 type: 'Hill Fort'
 notable: false
@@ -12,3 +13,15 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Padmdurang%20fort'
 ## Short description
 
 Location not confirmed
+
+# Marathi
+
+## Short description
+
+ठिकाण निश्चित झालेले नाही
+
+# Hindi
+
+## Short description
+
+स्थान की पुष्टि नहीं हुई

@@ -2,6 +2,7 @@
 id: '180'
 name: 'Pimpalgaon Raja Fort (Buldhana)'
 nameMarathi: 'पिंपळगाव राजा किल्ला'
+nameHindi: 'पिंपलगाँव राजा किला'
 coordinates: [20.65, 76.4]
 locationAccuracy: 'rough'
 type: 'Land Fort'
