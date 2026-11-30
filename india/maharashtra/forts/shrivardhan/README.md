@@ -25,7 +25,7 @@ images:
     alt: 'Shrivardhan Fort: "Shreevardhan Fort" in Rajmachi in the State of Maharashtra'
     caption: '"Shreevardhan Fort" in Rajmachi in the State of Maharashtra.'
     captionMarathi: 'महाराष्ट्र राज्यातील राजमाची येथील "श्रीवर्धन किल्ला".'
-    captionHindi: 'महाराष्ट्र राज्य में राजमाची स्थित "श्रीवर्धन किला".'
+    captionHindi: 'महाराष्ट्र राज्य में राजमाची स्थित "श्रीवर्धन किला"।'
 ---
 
 ## Short description

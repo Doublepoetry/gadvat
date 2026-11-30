@@ -24,7 +24,7 @@ images:
     alt: '"Worli Fort" (Mumbai) receiving a architectural "FACE-LIFT" to preserve the fort from complete disintegration.(Wednesday…'
     caption: '"Worli Fort" (Mumbai) receiving a architectural "FACE-LIFT" to preserve the fort from complete disintegration.(Wednesday 28-11-07)'
     captionMarathi: 'किल्ला पूर्णपणे ढासळू नये म्हणून "वरळी किल्ल्याचा" (मुंबई) स्थापत्य "कायापालट" होत आहे.(बुधवार 28-11-07)'
-    captionHindi: 'किले को पूरी तरह ढहने से बचाने के लिए "वरली किले" (मुंबई) का स्थापत्य "कायाकल्प" हो रहा है.(बुधवार 28-11-07)'
+    captionHindi: 'किले को पूरी तरह ढहने से बचाने के लिए "वरली किले" (मुंबई) का स्थापत्य "कायाकल्प" हो रहा है। (बुधवार 28-11-07)'
   - file: 'Worli fort, 2013-10-06 15-43.jpg'
     alt: 'Worli fort,'
     caption: 'Worli fort,'

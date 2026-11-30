@@ -1,7 +1,7 @@
 ---
 id: '132'
 name: 'Mailagad Fort (Buldhana district)'
-nameMarathi: 'मैलगड'
+nameMarathi: 'मैलागड'
 nameHindi: 'मैलागढ़'
 coordinates: [21.07835, 76.42318]
 locationAccuracy: 'approx'
