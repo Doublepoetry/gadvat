@@ -3,21 +3,24 @@ id: '306'
 name: 'Nakhind'
 nameMarathi: 'नाखिंद'
 nameHindi: 'नाखिंद'
-# OSM's Nakhind peak (node 9196971653), where the path up from Bedisgaon passes over the ridge. OSM has
-# a second peak, "Nakinda Hill", 730 m to the south
+# OSM's Nakhind peak (node 9196971653), where the path up from Bedisgaon reaches the ridge. The top is
+# higher ground 205 m to the south-east, which the build finds from the name and walks on to.
+# OSM has a second peak, "Nakinda Hill", 730 m to the south
 coordinates: [19.05593, 73.27093]
 locationAccuracy: 'close'
 type: 'Trek'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# OSM has only an isolated dwelling at the pin, no village; the walk starts from Bedisgaon
+startNames: [['Dwelling', 'Bedisgaon', 'बेडिसगाव']]
 place:
   goesTo: 'peak'
   sources: {}
 routes:
   # From the road end west of OSM's Bedijgaon (the Bedisgaon of every source) on OSM's track 776460317
   # and ridge path 776473614. The ridge path runs on 2.7 km past the top towards Peb, which a route of
-  # whole ways would add, so the line is their own nodes from the road to the top, simplified to 5 m
+  # whole ways would add, so the line is their own nodes from the road to the pin, simplified to 5 m
   - name: 'Bedisgaon'
     nameMr: 'बेडिसगाव'
     nameHi: 'बेडिसगाव'
@@ -77,7 +80,7 @@ routes:
     endMr: 'नाखिंद'
     endHi: 'नाखिंद'
 # Operators give "3.5 Hours to ascend" and "Ascend 4hour" from Bedisgaon, and another 3 hours to the
-# needle hole on a 7 km trek; none says it is for this 2.9 km from the road end, so no time is given
+# needle hole on a 7 km trek; none says it is for this 2.8 km from the road end, so no time is given
 ---
 
 ## Short description

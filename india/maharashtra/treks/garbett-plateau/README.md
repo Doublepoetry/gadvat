@@ -14,8 +14,8 @@ notable: false
 summit: [18.98443, 73.28917]
 place:
   guide: false
-  water: true
-  # One guide gives "July-September", another operator "June to February", so no months are shown
+  # One guide gives "July-September", another operator "June to February", so no months are shown.
+  # An operator has water at Sagachiwadi and none on the plateau, so no water line
   sources:
     # "the trail is appropriately marked & hence you do not require a local guide"
     guide:
@@ -23,8 +23,6 @@ place:
         url: 'https://nomadsofindia.com/trekking-destinations/garbett-plateau-complete-guide/',
         checked: '2026-12-01'
       }
-    # "You can refill at Sagachiwadi village, but there's no water on the plateau"
-    water: { url: 'https://www.treksandtrails.org/tours/garbett-plateau-trek', checked: '2026-12-01' }
 routes:
   # From the road end at Diksal on OSM's paths and tracks (ways 563997644, 775859066, 775859064,
   # 1530041075, 864209194 and 1530041076). The path from Diksal meets track 775859066 part-way along
@@ -135,6 +133,12 @@ images:
     caption: 'The Garbett plateau from Garbett Point'
     captionMarathi: 'गारबेट पॉइंटवरून दिसणारे गारबेट पठार'
     captionHindi: 'गारबेट पॉइंट से दिखता गारबेट पठार'
+  # The uploader's title; a guide has the trek start "from Dhom lake to Sagachiwadi"
+  - file: 'Dhom lake, seen from Garbett trail (52787281402).jpg'
+    alt: 'Dry trees framing a lake in the haze far below'
+    caption: 'Dhom lake from the trail'
+    captionMarathi: 'वाटेवरून दिसणारा धोम तलाव'
+    captionHindi: 'रास्ते से दिखती धोम झील'
 ---
 
 ## Short description

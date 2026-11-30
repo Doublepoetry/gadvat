@@ -169,7 +169,7 @@ routes:
     endMr: 'घनचक्कर'
     endHi: 'घनचक्कर'
 # Wikipedia's "around 2.5 hours" and an operator's "3 hours ascending" for a "6-kilometer round trip"
-# are for a shorter walk than this 4.85 km route, so no time is given
+# are for a shorter walk than this 4.7 km route, so no time is given
 wikipediaLink: 'https://en.wikipedia.org/wiki/Ghanchakkar'
 wikidata: 'Q5555521'
 images:
@@ -177,7 +177,7 @@ images:
     alt: 'Dry grass in front of a long, flat-topped ridge under a clear sky'
     caption: 'The Ghanchakkar plateau from Bhairavgad'
     captionMarathi: 'भैरवगडावरून दिसणारे घनचक्कर पठार'
-    captionHindi: 'भैरवगड से दिखता घनचक्कर पठार'
+    captionHindi: 'भैरवगढ़ से दिखता घनचक्कर पठार'
 ---
 
 ## Short description
@@ -194,4 +194,4 @@ A high peak on a long, bare plateau above Shirpunje, in the Kalsubai–Harishcha
 
 ## Short description
 
-कलसूबाई-हरिश्चंद्रगड वन्यजीव अभयारण्य में, शिरपुंजे के ऊपर लंबे, खुले पठार पर एक ऊँचा शिखर
+कलसूबाई-हरिश्चंद्रगढ़ वन्यजीव अभयारण्य में, शिरपुंजे के ऊपर लंबे, खुले पठार पर एक ऊँचा शिखर
