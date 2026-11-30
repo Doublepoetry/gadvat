@@ -2,7 +2,7 @@
 id: '291'
 name: 'Rajgad to Torna'
 nameMarathi: 'राजगड ते तोरणा'
-nameHindi: 'राजगड से तोरणा'
+nameHindi: 'राजगढ़ से तोरणा'
 # The start of the trek: the road head at Gunjavane, Rajgad's base village to the east, where OSM's
 # "Base to Rajgad" begins. A trek that is the walk itself is pinned at its start
 coordinates: [18.25475, 73.70473]
@@ -16,7 +16,7 @@ place:
   access:
     - text: 'Rajgad and Torna forts, which this walk crosses, were closed to visitors until 30 September in the 2025 monsoon by order of the district administration.'
       textMr: '2025 च्या पावसाळ्यात जिल्हा प्रशासनाच्या आदेशाने राजगड आणि तोरणा किल्ले 30 सप्टेंबरपर्यंत पर्यटकांसाठी बंद होते. ही वाट याच दोन किल्ल्यांवरून जाते.'
-      textHi: '2025 के मानसून में ज़िला प्रशासन के आदेश से राजगड और तोरणा किले 30 सितंबर तक पर्यटकों के लिए बंद थे. यह रास्ता इन्हीं दो किलों से होकर जाता है.'
+      textHi: '2025 के मानसून में ज़िला प्रशासन के आदेश से राजगढ़ और तोरणा किले 30 सितंबर तक पर्यटकों के लिए बंद थे. यह रास्ता इन्हीं दो किलों से होकर जाता है.'
       closed: [6, 9]
       source: 'https://www.punekarnews.in/pune-tourism-banned-at-rajgad-torna-forts-madhe-ghat-and-dam-areas-until-september-30-due-to-heavy-rainfall-risk/'
       checked: '2026-11-13'
@@ -27,7 +27,7 @@ place:
 routes:
   - name: 'Rajgad to Torna'
     nameMr: 'राजगड ते तोरणा'
-    nameHi: 'राजगड से तोरणा'
+    nameHi: 'राजगढ़ से तोरणा'
     shape: 'crossing'
     from: [18.25475, 73.70473]
     # Base village to base village, all on OSM: "Base to Rajgad" from Gunjavane by Chor Darwaza to
@@ -66,17 +66,17 @@ images:
     alt: 'A grassy green ridge with a fort wall running along its crest, dropping towards hills under cloud'
     caption: 'The ridge towards Rajgad, seen from Torna in the monsoon'
     captionMarathi: 'पावसाळ्यात तोरण्यावरून दिसणारी राजगडाकडे जाणारी डोंगरधार'
-    captionHindi: 'बरसात में तोरणा से दिखती राजगड की ओर जाती पहाड़ी धार'
+    captionHindi: 'बरसात में तोरणा से दिखती राजगढ़ की ओर जाती पहाड़ी धार'
   - file: 'Torna fort view from Rajgad.jpg'
     alt: 'A broad flat-topped hill across a hazy valley, with ruined fort walls in the foreground'
     caption: 'Torna seen from Rajgad'
     captionMarathi: 'राजगडावरून दिसणारा तोरणा'
-    captionHindi: 'राजगड से दिखता तोरणा'
+    captionHindi: 'राजगढ़ से दिखता तोरणा'
   - file: 'Western Ghats Rajgad view from Torna fort.jpg'
     alt: 'A narrow ridge leading away to a distant hill with a rock knob on top, in haze'
     caption: 'Rajgad at the far end of the ridge, seen from Torna'
     captionMarathi: 'तोरण्यावरून डोंगरधारेच्या टोकाला दिसणारा राजगड'
-    captionHindi: 'तोरणा से पहाड़ी धार के छोर पर दिखता राजगड'
+    captionHindi: 'तोरणा से पहाड़ी धार के छोर पर दिखता राजगढ़'
 ---
 
 ## Short description
@@ -93,4 +93,4 @@ A trek over two forts: up Rajgad from Gunjavane, out by Alu Darwaja on Sanjivani
 
 ## Short description
 
-दो किलों से होकर जाने वाला ट्रेक: गुंजवणे से राजगड पर चढ़कर, संजीवनी माची के आलू दरवाज़े से निकलकर, पहाड़ी धार से तोरणा तक, और बिनी दरवाज़े से वेल्हे उतरकर
+दो किलों से होकर जाने वाला ट्रेक: गुंजवणे से राजगढ़ पर चढ़कर, संजीवनी माची के आलू दरवाज़े से निकलकर, पहाड़ी धार से तोरणा तक, और बिनी दरवाज़े से वेल्हे उतरकर

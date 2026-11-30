@@ -23,7 +23,7 @@ images:
   - file: 'चावंड किल्ला वास्तू.jpg'
     alt: 'Chavand: चावंड किल्ला वास्तू'
     caption: 'Chavand fort structure'
-    captionMarathi: 'चावंड किल्ल्यावरील भग्न अवशेष'
+    captionMarathi: 'चावंड किल्ल्यावरील वास्तू'
     captionHindi: 'चावंड किले की संरचना'
 ---
 

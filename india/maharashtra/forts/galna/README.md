@@ -2,7 +2,7 @@
 id: '063'
 name: 'Galna Fort'
 nameMarathi: 'गाळणा'
-nameHindi: 'गालणा'
+nameHindi: 'गालना'
 coordinates: [20.77319, 74.53351]
 locationAccuracy: 'close'
 type: 'Hill Fort'

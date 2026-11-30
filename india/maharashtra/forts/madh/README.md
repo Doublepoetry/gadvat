@@ -24,7 +24,7 @@ images:
   - file: 'Madh Fort from Versova side.jpg'
     alt: 'Madh Fort from Versova side'
     caption: 'Madh Fort from Versova side'
-    captionMarathi: 'वर्सोव्याच्या बाजूने दिसणारा मढ किल्ला'
+    captionMarathi: 'वेसाव्याच्या बाजूने दिसणारा मढ किल्ला'
     captionHindi: 'वर्सोवा की ओर से दिखता मढ किला'
 ---
 

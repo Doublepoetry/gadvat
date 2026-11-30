@@ -26,7 +26,7 @@ images:
   - file: 'Steps of Narayangad.jpg'
     alt: 'Steps of narayangad'
     caption: 'Steps of narayangad'
-    captionMarathi: 'नारायणगडच्या पायऱ्या'
+    captionMarathi: 'नारायणगडाच्या पायऱ्या'
     captionHindi: 'नारायणगढ़ की सीढ़ियाँ'
   - file: 'Top of Narayangad.jpg'
     alt: 'Top of Narayangad'

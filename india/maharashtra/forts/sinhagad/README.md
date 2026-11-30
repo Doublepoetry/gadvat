@@ -60,7 +60,7 @@ images:
   - file: 'Sinhagad 2010.JPG'
     alt: 'View of Sinhagad Fort near Pune'
     caption: 'View of Sinhagad Fort near Pune'
-    captionMarathi: 'पुण्याजवळील सिंहगड किल्ला'
+    captionMarathi: 'पुण्याजवळील सिंहगड किल्ल्याचे दृश्य'
     captionHindi: 'पुणे के पास सिंहगढ़ किले का दृश्य'
   - file: 'Kalyan Darwaza, Sinhgad fort, Pune.jpg'
     alt: 'Sinhagad: Kalyan Darwaza, Sinhgad fort, Pune'

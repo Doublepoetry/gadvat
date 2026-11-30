@@ -2,7 +2,7 @@
 id: '297'
 name: 'Katraj to Sinhagad'
 nameMarathi: 'कात्रज ते सिंहगड'
-nameHindi: 'कात्रज से सिंहगड'
+nameHindi: 'कात्रज से सिंहगढ़'
 # The start of the trek: the road head on the old Katraj Ghat road, where OSM's "Katraj to Sinhagad"
 # hiking route begins. A trek that is the walk itself is pinned at its start
 coordinates: [18.39749, 73.85758]
@@ -20,7 +20,7 @@ place:
 routes:
   - name: 'Katraj to Sinhagad'
     nameMr: 'कात्रज ते सिंहगड'
-    nameHi: 'कात्रज से सिंहगड'
+    nameHi: 'कात्रज से सिंहगढ़'
     shape: 'crossing'
     from: [18.39749, 73.85758]
     # OSM's hiking route: the paths from the ghat road over the hills of the ridge, then the Sinhagad
@@ -28,7 +28,7 @@ routes:
     ways: ['way/765034265', 'way/1530537227', 'way/767846411', 'way/859736712', 'way/126399715']
     end: 'Sinhagad'
     endMr: 'सिंहगड'
-    endHi: 'सिंहगड'
+    endHi: 'सिंहगढ़'
 # Both time the walk from the Katraj tunnel to Sinhagad fort: "7-8 hours one way", and "anywhere
 # between 6-10 hours"
 routeTimes:
@@ -66,4 +66,4 @@ A long ridge walk from the Katraj Ghat over a string of hills on the edge of Pun
 
 ## Short description
 
-कात्रज घाट से पुणे के किनारे की पहाड़ियों की कतार पर से सिंहगड किले तक की लंबी पहाड़ी धार की पैदल राह; अक्सर रात भर चली जाती है
+कात्रज घाट से पुणे के किनारे की पहाड़ियों की कतार पर से सिंहगढ़ किले तक की लंबी पहाड़ी धार की पैदल राह; अक्सर रात भर चली जाती है

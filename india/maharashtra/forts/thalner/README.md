@@ -41,7 +41,7 @@ Thalner stands on a low hill where the Tapi makes a sharp bend, in Shirpur taluk
 
 ## Short description
 
-तापीकाठी; फारुकी राजांच्या कबरी
+तापीकाठी; फारुकी कबरी
 
 ## History
 
@@ -51,7 +51,7 @@ Thalner stands on a low hill where the Tapi makes a sharp bend, in Shirpur taluk
 
 ## Short description
 
-तापी के किनारे; फ़ारूक़ी राजाओं के मक़बरे
+तापी के किनारे; फ़ारूक़ी मक़बरे
 
 ## History
 

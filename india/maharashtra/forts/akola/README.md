@@ -18,7 +18,7 @@ images:
   - file: 'Akola Fort.png'
     alt: 'Akola Fort'
     caption: 'Akola Fort'
-    captionMarathi: 'असदगड किल्ला, अकोला शहर'
+    captionMarathi: 'अकोला किल्ला'
     captionHindi: 'अकोला किला'
 ---
 

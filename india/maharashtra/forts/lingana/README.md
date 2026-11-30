@@ -2,7 +2,7 @@
 id: '120'
 name: 'Lingana'
 nameMarathi: 'लिंगाणा'
-nameHindi: 'लिंगाना'
+nameHindi: 'लिंगाणा'
 locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Raigad'

@@ -22,8 +22,8 @@ images:
   - file: 'Castella de Aguada 7.jpg'
     alt: 'Castella de Aguada a Portuguese fort in Bandra, Mumbai, now in ruins'
     caption: 'Castella de Aguada a Portuguese fort in Bandra, Mumbai, now in ruins'
-    captionMarathi: 'कास्टेला दे अगुआदा, बांद्रा, मुंबई येथील पोर्तुगीज किल्ला, आता भग्नावस्थेत'
-    captionHindi: 'कास्टेला दे अगुआदा, बांद्रा, मुंबई में एक पुर्तगाली किला, अब खंडहर'
+    captionMarathi: 'कास्तेला द आग्वादा, बांद्रा, मुंबई येथील पोर्तुगीज किल्ला, आता भग्नावस्थेत'
+    captionHindi: 'कास्तेला द अगुआडा, बांद्रा, मुंबई में एक पुर्तगाली किला, अब खंडहर'
   - file: 'Bandra-fort-mumbai.jpg'
     alt: 'Castella de Aguada: This article is about the fort in Bandra, Mumbai'
     caption: 'This article is about the fort in Bandra, Mumbai'
@@ -32,13 +32,13 @@ images:
   - file: 'Castella de Aguada 3.jpg'
     alt: 'Castella de Aguada a Portuguese fort in Bandra, Mumbai, now in ruins'
     caption: 'Castella de Aguada a Portuguese fort in Bandra, Mumbai, now in ruins'
-    captionMarathi: 'कास्टेला दे अगुआदा, बांद्रा, मुंबई येथील पोर्तुगीज किल्ला, आता भग्नावस्थेत'
-    captionHindi: 'कास्टेला दे अगुआदा, बांद्रा, मुंबई में एक पुर्तगाली किला, अब खंडहर'
+    captionMarathi: 'कास्तेला द आग्वादा, बांद्रा, मुंबई येथील पोर्तुगीज किल्ला, आता भग्नावस्थेत'
+    captionHindi: 'कास्तेला द अगुआडा, बांद्रा, मुंबई में एक पुर्तगाली किला, अब खंडहर'
   - file: 'Castella de Aguada 4.jpg'
     alt: 'Castella de Aguada a Portuguese fort in Bandra, Mumbai, now in ruins'
     caption: 'Castella de Aguada a Portuguese fort in Bandra, Mumbai, now in ruins'
-    captionMarathi: 'कास्टेला दे अगुआदा, बांद्रा, मुंबई येथील पोर्तुगीज किल्ला, आता भग्नावस्थेत'
-    captionHindi: 'कास्टेला दे अगुआदा, बांद्रा, मुंबई में एक पुर्तगाली किला, अब खंडहर'
+    captionMarathi: 'कास्तेला द आग्वादा, बांद्रा, मुंबई येथील पोर्तुगीज किल्ला, आता भग्नावस्थेत'
+    captionHindi: 'कास्तेला द अगुआडा, बांद्रा, मुंबई में एक पुर्तगाली किला, अब खंडहर'
   - file: 'Entrance to Bandra Fort.jpg'
     alt: 'Castella de Aguada: Entrance to the restored Bandra Fort'
     caption: 'Entrance to the restored Bandra Fort'
@@ -58,7 +58,7 @@ Castella de Aguada, the Bandra Fort, stands at Land's End, the southern tip of t
 
 ## Short description
 
-लँड्स एंड येथील बांद्रा किल्ला (गोव्यातील आग्वाद नव्हे)
+लँड्स एंड येथील बांद्रा किल्ला (गोव्यातील आग्वादा नव्हे)
 
 ## History
 

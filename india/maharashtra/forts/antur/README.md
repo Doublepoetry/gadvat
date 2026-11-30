@@ -17,7 +17,7 @@ images:
     alt: 'Antur Fort near Nagapur village in Kannad taluka in Aurangabad now named as Chhatrapati Sambhajinagar district of…'
     caption: 'Antur Fort near Nagapur village in Kannad taluka in Aurangabad now named as Chhatrapati Sambhajinagar district of Maharashtra state of India'
     captionMarathi: 'भारतातील महाराष्ट्र राज्यातील औरंगाबाद (आता छत्रपती संभाजीनगर) जिल्ह्यातील कन्नड तालुक्यातील नागापूर गावाजवळील अंतूर किल्ला'
-    captionHindi: 'भारत के महाराष्ट्र राज्य के औरंगाबाद (अब छत्रपति संभाजीनगर) जिले की कन्नड तहसील में नागापुर गाँव के पास अंतूर किला'
+    captionHindi: 'भारत के महाराष्ट्र राज्य के औरंगाबाद (अब छत्रपति संभाजीनगर) जिले की कन्नड़ तहसील में नागापुर गाँव के पास अंतूर किला'
   - file: 'Entrance and Exit.jpg'
     alt: 'Antur Fort: Entrance and Exit'
     caption: 'Entrance and Exit'
@@ -37,7 +37,7 @@ images:
     alt: 'Antur Fort near Nagapur village in Kannad taluka in Aurangabad now named as Chhatrapati Sambhajinagar district of…'
     caption: 'Antur Fort near Nagapur village in Kannad taluka in Aurangabad now named as Chhatrapati Sambhajinagar district of Maharashtra state of India'
     captionMarathi: 'भारतातील महाराष्ट्र राज्यातील औरंगाबाद (आता छत्रपती संभाजीनगर) जिल्ह्यातील कन्नड तालुक्यातील नागापूर गावाजवळील अंतूर किल्ला'
-    captionHindi: 'भारत के महाराष्ट्र राज्य के औरंगाबाद (अब छत्रपति संभाजीनगर) जिले की कन्नड तहसील में नागापुर गाँव के पास अंतूर किला'
+    captionHindi: 'भारत के महाराष्ट्र राज्य के औरंगाबाद (अब छत्रपति संभाजीनगर) जिले की कन्नड़ तहसील में नागापुर गाँव के पास अंतूर किला'
 ---
 
 ## Short description

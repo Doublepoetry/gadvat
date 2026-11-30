@@ -76,7 +76,7 @@ images:
   - file: 'Mahadarwaja, Raigad Fort, India.jpg'
     alt: 'Maha Darwaza, the main gate of Raigad fort'
     caption: 'Maha Darwaza, the main gate'
-    captionMarathi: 'महादरवाजा'
+    captionMarathi: 'महादरवाजा, मुख्य दरवाजा'
     captionHindi: 'महादरवाज़ा, मुख्य द्वार'
   - file: 'Raigad Fort-Raigad -Maharashtra-002.jpg'
     alt: 'Samadhi of Chhatrapati Shivaji Maharaj on Raigad'

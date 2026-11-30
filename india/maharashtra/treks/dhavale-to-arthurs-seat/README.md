@@ -20,7 +20,7 @@ place:
 routes:
   - name: 'Dhavale'
     nameMr: 'ढवळे'
-    nameHi: 'ढवळे'
+    nameHi: 'ढवले'
     # From the road head at Dhavale up past Chandragad on OSM's "Chandragad-Mahableshwar" path
     ways:
       [
@@ -71,4 +71,4 @@ A long climb from Dhavale village in the Konkan, past Chandragad fort, to Arthur
 
 ## Short description
 
-कोंकण के ढवले गाँव से चंद्रगड किले के पास से होकर महाबलेश्वर पठार के किनारे आर्थर सीट तक की लंबी चढ़ाई
+कोंकण के ढवले गाँव से चंद्रगढ़ किले के पास से होकर महाबलेश्वर पठार के किनारे आर्थर सीट तक की लंबी चढ़ाई
