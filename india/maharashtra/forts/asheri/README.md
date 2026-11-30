@@ -2,6 +2,7 @@
 id: '014'
 name: 'Asheri Fort'
 nameMarathi: 'आशेरी'
+nameHindi: 'आशेरी'
 coordinates: [19.82148, 72.92165]
 locationAccuracy: 'close'
 type: 'Hill Fort'
@@ -28,7 +29,8 @@ images:
   - file: 'Asheri Fort.jpg'
     alt: 'Asheri Fort'
     caption: 'Asheri Fort'
-    captionMarathi: ''
+    captionMarathi: 'आशेरी किल्ला'
+    captionHindi: 'आशेरी किला'
   - file: 'Asheri1.jpg'
     alt: 'Asheri Fort'
     caption: ''
@@ -49,4 +51,16 @@ images:
 
 ## History
 
-Asheri, or Asherigad, the largest fort around Palghar, rises above the village of Khodkona near the Mendhavan pass on the Mumbai to Ahmedabad highway, its top covering more than fifty acres. It is said to have been built by the Shilahara king Bhoj in the twelfth century. According to the Mahikavati Bakhar the region was held by King Pratap Bimba and later came under the Sultan of Gujarat. In 1556 the Portuguese took the fort, rebuilt it and made it the northern limit of their territory and the centre of 38 villages and six parishes. In 1683, under Sambhaji, the Marathas captured it, but the Portuguese regained it in 1687. In Chimaji Appa's Vasai campaign the Marathas took it once more, and in 1818 Captain Dickinson captured it for the British. Waghdev is worshipped at a small shrine at the village gate and at another in the col below the fort, and a small Ganesha is carved on a rock below the broken gate. A bastion by the gate bears a carved Portuguese crown, and the top holds ruined mansions, a cave in which a wall smeared with shendur is worshipped, built ponds and many rock-cut cisterns.
+Asheri, also called Asherigad, is the largest fort around Palghar. Its top, more than fifty acres across, rises above Khodkona village close to the Mendhavan pass on the Mumbai to Ahmedabad highway. Tradition holds that the Shilahara king Bhoj built it in the twelfth century. The Mahikavati Bakhar records that King Pratap Bimba once held the region, which afterwards passed to the Sultan of Gujarat. The Portuguese captured the fort in 1556 and rebuilt it, and it became the northern edge of their lands and the seat of 38 villages and six parishes. Under Sambhaji the Marathas took it in 1683, losing it to the Portuguese again in 1687. They won it back in Chimaji Appa's Vasai campaign, and Captain Dickinson took it for the British in 1818. Two shrines of Waghdev stand below, one at the village gate and one in the col beneath the fort, and a small Ganesha is cut into a rock under the broken gate. Beside the gate, a bastion carries a carved Portuguese crown. On top are ruined mansions, built ponds, many rock-cut cisterns and a cave where a wall smeared with shendur is worshipped.
+
+# Marathi
+
+## History
+
+आशेरी, किंवा आशेरीगड, हा पालघर परिसरातील सर्वात मोठा किल्ला आहे. पन्नास एकरांहून अधिक पसरलेला त्याचा माथा मुंबई–अहमदाबाद महामार्गावरील मेंढवण खिंडीजवळ खोडकोना गावाच्या वर उभा आहे. परंपरेनुसार शिलाहार राजा भोज याने बाराव्या शतकात तो बांधला. महिकावतीच्या बखरीनुसार हा प्रदेश एकेकाळी राजा प्रताप बिंब याच्याकडे होता आणि नंतर गुजरातच्या सुलतानाकडे गेला. 1556 मध्ये पोर्तुगीजांनी किल्ला घेऊन त्याची पुनर्बांधणी केली; तो त्यांच्या प्रदेशाची उत्तर सीमा आणि 38 गावे व सहा पॅरिशांचे केंद्र बनला. संभाजी महाराजांच्या काळात 1683 मध्ये मराठ्यांनी तो घेतला, पण 1687 मध्ये पोर्तुगीजांनी तो परत मिळवला. चिमाजी अप्पांच्या वसई मोहिमेत मराठ्यांनी तो पुन्हा जिंकला, आणि 1818 मध्ये कॅप्टन डिकिन्सनने तो इंग्रजांसाठी घेतला. खाली वाघदेवाची दोन स्थाने आहेत, एक गावाच्या वेशीवर आणि एक किल्ल्याखालच्या खिंडीत, आणि भग्न दरवाजाखालच्या खडकावर लहानसा गणपती कोरलेला आहे. दरवाजाजवळच्या एका बुरुजावर पोर्तुगीज मुकुट कोरलेला आहे. माथ्यावर पडके वाडे, बांधीव तळी, खडकात खोदलेली अनेक टाकी आणि एक गुहा आहे, जिथे शेंदूर लावलेल्या भिंतीची पूजा होते.
+
+# Hindi
+
+## History
+
+आशेरी, या आशेरीगढ़, पालघर के आसपास का सबसे बड़ा किला है। पचास एकड़ से अधिक में फैला इसका शिखर मुंबई–अहमदाबाद राजमार्ग पर मेंढवण खिंड के पास खोडकोना गाँव के ऊपर उठता है। परंपरा के अनुसार शिलाहार राजा भोज ने बारहवीं सदी में इसे बनवाया। महिकावती की बखर के अनुसार यह क्षेत्र कभी राजा प्रताप बिंब के अधीन था और बाद में गुजरात के सुलतान के पास चला गया। 1556 में पुर्तगालियों ने किला लेकर इसका पुनर्निर्माण किया, और यह उनके क्षेत्र की उत्तरी सीमा तथा 38 गाँवों और छह पैरिशों का केंद्र बना। संभाजी के समय 1683 में मराठों ने इसे ले लिया, पर 1687 में पुर्तगालियों ने इसे वापस पा लिया। चिमाजी अप्पा के वसई अभियान में मराठों ने इसे फिर जीता, और 1818 में कैप्टन डिकिन्सन ने इसे अंग्रेज़ों के लिए ले लिया। नीचे वाघदेव के दो स्थान हैं, एक गाँव के द्वार पर और एक किले के नीचे की खिंड में, और टूटे दरवाज़े के नीचे एक चट्टान पर छोटे-से गणेश उकेरे गए हैं। दरवाज़े के पास के एक बुर्ज पर पुर्तगाली मुकुट उकेरा हुआ है। शिखर पर खंडहर हवेलियाँ, बनाए गए तालाब, चट्टान में कटे अनेक हौज़ और एक गुफा है, जिसमें सिंदूर पुती एक दीवार की पूजा होती है।

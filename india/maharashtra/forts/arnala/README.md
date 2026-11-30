@@ -2,6 +2,7 @@
 id: '012'
 name: 'Arnala Fort'
 nameMarathi: 'अर्नाळा'
+nameHindi: 'अर्नाला'
 coordinates: [19.466, 72.733]
 locationAccuracy: 'close'
 type: 'Sea Fort'
@@ -34,23 +35,28 @@ images:
   - file: 'Arnala-fort-entrance.jpg'
     alt: 'This is the entrance to Arnala Fort'
     caption: 'This is the entrance to Arnala Fort'
-    captionMarathi: ''
+    captionMarathi: 'हे अर्नाळा किल्ल्याचे प्रवेशद्वार आहे'
+    captionHindi: 'यह अर्नाला किले का प्रवेश द्वार है'
   - file: 'Arnala killa.jpg'
     alt: 'Arnala fort'
     caption: 'Arnala fort'
-    captionMarathi: ''
+    captionMarathi: 'अर्नाळा किल्ला'
+    captionHindi: 'अर्नाला किला'
   - file: 'Arnala-fort-octagonal-reservoir.jpg'
     alt: 'The octagonal water reservoir inside Arnala Fort'
     caption: 'The octagonal water reservoir inside Arnala Fort'
-    captionMarathi: ''
+    captionMarathi: 'अर्नाळा किल्ल्यातील अष्टकोनी पाण्याचा तलाव'
+    captionHindi: 'अर्नाला किले के अंदर अष्टकोणीय जलाशय'
   - file: 'Arnala-fort-entrance-detail.jpg'
     alt: 'Detail of the designs on the entrance to Arnala Fort'
     caption: 'Detail of the designs on the entrance to Arnala Fort'
-    captionMarathi: ''
+    captionMarathi: 'अर्नाळा किल्ल्याच्या प्रवेशद्वारावरील नक्षीकामाचा तपशील'
+    captionHindi: 'अर्नाला किले के प्रवेश द्वार पर नक्काशी का ब्योरा'
   - file: 'Arnala Fort.JPG'
     alt: 'View from Arnala beach'
     caption: 'View from Arnala beach'
-    captionMarathi: ''
+    captionMarathi: 'अर्नाळा किनाऱ्यावरून दिसणारे दृश्य'
+    captionHindi: 'अर्नाला समुद्र तट से दृश्य'
 ---
 
 ## Short description
@@ -63,4 +69,32 @@ Chimaji Appa took it from the Portuguese, 1737
 
 ## History
 
-Arnala, also called Janjire Arnala, stands on a small island off Arnala beach near Virar, where the Vaitarna river meets the sea, and watches the whole creek. The island was held by the Gujarat sultanate, which built a small fort on it. The Portuguese of Bassein later took the island and held it for some two hundred years. In 1737, during Chimaji Appa's Vasai campaign, the Marathas won it, and Bajirao I had the present fort built; an inscription over the main gate records his order to Shankaraji and names Baji Tulaji as its builder. The fort later fell to the British after a hard resistance, and on 26 May 1909 it was declared a protected monument. Of its three gates the main one, on the north, is flanked by two bastions and carved with elephants bearing garlands. Inside are the temples of Tryambakeshwar Mahadev, with an octagonal stepped tank in front, and of Bhavani, a shrine holding the paduka of Nityananda and a dargah with tombs. Outside the main gate stands a temple of the goddess Kalika, and to the south a detached bastion called Hanumant Buruj.
+Arnala, also called Janjire Arnala, occupies a small island off Arnala beach near Virar. The Vaitarna river reaches the sea here, and from the fort the whole creek could be watched. The Gujarat sultanate held the island and built a small fort on it. For some two hundred years after that the island belonged to the Portuguese of Bassein. The Marathas won it in 1737, in Chimaji Appa's Vasai campaign, and the present fort was raised on the orders of Bajirao I: the inscription above the main gate records his order to Shankaraji and gives Baji Tulaji as the builder. The fort passed to the British in 1817, and it was declared a protected monument on 26 May 1909. It has three gates. The main one faces north between two bastions, and its carvings show elephants carrying garlands. Within the walls stand the temples of Tryambakeshwar Mahadev, with an eight-sided stepped tank before it, and of Bhavani, along with a shrine holding the paduka of Nityananda and a dargah with tombs. The goddess Kalika has a temple outside the main gate, and Hanumant Buruj, a bastion standing on its own, lies to the south.
+
+# Marathi
+
+## Short description
+
+विरारजवळ अर्नाळा किनाऱ्यासमोरील बेटावरचा किल्ला
+
+## Associated with
+
+चिमाजी अप्पांनी 1737 मध्ये पोर्तुगीजांकडून घेतला
+
+## History
+
+अर्नाळा, ज्याला जंजिरे अर्नाळा असेही म्हणतात, विरारजवळ अर्नाळा किनाऱ्यासमोरच्या एका लहान बेटावर आहे. वैतरणा नदी येथे समुद्राला मिळते, आणि किल्ल्यावरून संपूर्ण खाडीवर नजर ठेवता येत असे. हे बेट गुजरातच्या सुलतानशाहीकडे होते आणि तिने त्यावर एक लहान किल्ला बांधला. त्यानंतर सुमारे दोनशे वर्षे बेट वसईच्या पोर्तुगीजांकडे होते. 1737 मध्ये, चिमाजी अप्पांच्या वसई मोहिमेत, मराठ्यांनी ते जिंकले, आणि सध्याचा किल्ला पहिल्या बाजीरावांच्या आज्ञेने उभा राहिला: मुख्य दरवाजावरील शिलालेखात शंकराजींना दिलेल्या त्यांच्या आज्ञेची नोंद आहे आणि बांधकाम करणारा म्हणून बाजी तुळाजीचे नाव आहे. 1817 मध्ये किल्ला इंग्रजांकडे गेला, आणि 26 मे 1909 रोजी तो संरक्षित स्मारक म्हणून घोषित झाला. किल्ल्याला तीन दरवाजे आहेत. मुख्य दरवाजा उत्तराभिमुख असून दोन बुरुजांच्या मध्ये आहे, आणि त्यावर हार घेतलेल्या हत्तींचे कोरीवकाम आहे. तटबंदीच्या आत त्र्यंबकेश्वर महादेवाचे मंदिर, त्यासमोर पायऱ्यांची अष्टकोनी पुष्करणी, आणि भवानीचे मंदिर आहे; शिवाय नित्यानंदांच्या पादुका असलेले एक स्थान आणि कबरी असलेला एक दर्गा आहे. मुख्य दरवाजाबाहेर कालिका देवीचे मंदिर आहे, आणि दक्षिणेला स्वतंत्रपणे उभा असलेला हनुमंत बुरुज आहे.
+
+# Hindi
+
+## Short description
+
+विरार के पास अर्नाला तट के सामने द्वीप पर बना किला
+
+## Associated with
+
+चिमाजी अप्पा ने 1737 में पुर्तगालियों से लिया
+
+## History
+
+अर्नाला, जिसे जंजिरे अर्नाला भी कहते हैं, विरार के पास अर्नाला तट के सामने एक छोटे द्वीप पर है। वैतरणा नदी यहाँ समुद्र से मिलती है, और किले से पूरी खाड़ी पर नज़र रखी जा सकती थी। द्वीप गुजरात सल्तनत के अधीन था और उसी ने इस पर एक छोटा किला बनवाया। इसके बाद लगभग दो सौ वर्ष तक यह द्वीप वसई के पुर्तगालियों के पास रहा। 1737 में, चिमाजी अप्पा के वसई अभियान में, मराठों ने इसे जीत लिया, और वर्तमान किला बाजीराव प्रथम के आदेश से बना: मुख्य दरवाज़े के ऊपर के शिलालेख में शंकराजी को दिए गए उनके आदेश का उल्लेख है और निर्माता के रूप में बाजी तुलाजी का नाम है। 1817 में किला अंग्रेज़ों के हाथ गया, और 26 मई 1909 को इसे संरक्षित स्मारक घोषित किया गया। किले के तीन दरवाज़े हैं। मुख्य दरवाज़ा उत्तर की ओर, दो बुर्जों के बीच है, और उस पर मालाएँ लिए हाथियों की नक्काशी है। परकोटे के भीतर त्र्यंबकेश्वर महादेव का मंदिर, जिसके सामने सीढ़ियों वाला अष्टकोणीय कुंड है, और भवानी का मंदिर है; साथ ही नित्यानंद की पादुकाओं वाला एक स्थान और कब्रों वाली एक दरगाह भी है। मुख्य दरवाज़े के बाहर देवी कालिका का मंदिर है, और दक्षिण में अलग खड़ा हनुमंत बुर्ज है।

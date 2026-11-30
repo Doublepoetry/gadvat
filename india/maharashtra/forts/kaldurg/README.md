@@ -2,6 +2,7 @@
 id: '095'
 name: 'Kaldurg Fort'
 nameMarathi: 'काळदुर्ग'
+nameHindi: 'कालदुर्ग'
 locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Palghar'
@@ -19,4 +20,16 @@ plan:
 
 ## History
 
-Kaldurg stands east of Palghar above the Waghoba pass on the Palghar to Manor road, looking out over the confluence of the Surya and Vaitarna rivers. It was more a watch post than a fort, and its summit is a single square block of rock. In older records it is named Kalmegh and Nandimal. No record of who built it survives. It is said to have belonged to the Bimb king of Mahim, and the Portuguese later took it. Under Sambhaji the Marathas held it for a time before the Portuguese won it back, and it passed to the Marathas in the Vasai campaign of 1737 to 1739. A few rock-cut steps join the plateau to the summit rock. Ruined ramparts, rock-cut cisterns, a large round hole cut in the rock and rows of holes along the cliff edge, where posts for the guards' shelters were set, remain. Below the summit lies the temple of Meghoba, where broken Shiva lingas, a Nandi and other images lie in the yard; legend says the first rain of the north Konkan fell on this temple, which gave the god his name.
+Kaldurg rises east of Palghar, over the Waghoba pass on the road from Palghar to Manor, and looks across to where the Surya joins the Vaitarna. Its summit is one square block of rock, and it served more as a lookout than as a fort. Older records call it Kalmegh or Nandimal. There is no record of its builder. Tradition holds that it belonged to the Bimb king of Mahim before the Portuguese took it. The Marathas held it for a while under Sambhaji, but the Portuguese recovered it, and it became Maratha during the Vasai campaign of 1737 to 1739. From the plateau a few steps cut in the rock climb to the summit. Broken ramparts and rock-cut cisterns survive, along with a large round hole in the rock and lines of holes along the cliff edge that once held posts for the guards' shelters. The temple of Meghoba lies beneath the summit, its yard scattered with broken Shiva lingas, a Nandi and other images. By legend the first rain of the north Konkan fell on this temple, and the god's name comes from that.
+
+# Marathi
+
+## History
+
+काळदुर्ग पालघरच्या पूर्वेला, पालघर–मनोर रस्त्यावरील वाघोबा खिंडीच्या वर उभा आहे, आणि तेथून सूर्या व वैतरणा नद्यांचा संगम दिसतो. त्याचा माथा म्हणजे एकच चौकोनी कातळ असून तो किल्ल्यापेक्षा टेहळणीचे ठाणे अधिक होता. जुन्या नोंदींत त्याला कालमेघ किंवा नंदिमाळ म्हटले आहे. तो कोणी बांधला याची नोंद नाही. परंपरेनुसार पोर्तुगीजांनी घेण्याआधी तो माहीमच्या बिंब राजाचा होता. संभाजी महाराजांच्या काळात काही काळ तो मराठ्यांकडे होता, पण पोर्तुगीजांनी तो परत घेतला, आणि 1737 ते 1739 च्या वसई मोहिमेत तो मराठ्यांकडे आला. पठारावरून कातळात कोरलेल्या काही पायऱ्या माथ्यावर जातात. पडकी तटबंदी आणि खडकात खोदलेली टाकी शिल्लक आहेत, तसेच खडकात कोरलेले एक मोठे गोल भोक आणि कड्याच्या काठाने भोकांच्या रांगा, ज्यांत पहारेकऱ्यांच्या निवाऱ्यासाठी खांब रोवले जात. माथ्याखाली मेघोबाचे मंदिर आहे; त्याच्या अंगणात भग्न शिवलिंगे, नंदी आणि इतर मूर्ती पडलेल्या आहेत. दंतकथेनुसार उत्तर कोकणातला पहिला पाऊस या मंदिरावर पडला, आणि त्यावरूनच देवाला हे नाव मिळाले.
+
+# Hindi
+
+## History
+
+कालदुर्ग पालघर के पूर्व में, पालघर–मनोर सड़क पर वाघोबा दर्रे के ऊपर उठता है, और यहाँ से सूर्या और वैतरणा नदियों का संगम दिखता है। इसका शिखर एक ही चौकोर चट्टान है, और यह किले से अधिक एक निगरानी चौकी था। पुराने अभिलेखों में इसे कालमेघ या नंदिमाल कहा गया है। इसके निर्माता का कोई अभिलेख नहीं है। परंपरा के अनुसार पुर्तगालियों के लेने से पहले यह माहिम के बिंब राजा का था। संभाजी के समय कुछ काल तक यह मराठों के पास रहा, पर पुर्तगालियों ने इसे वापस ले लिया, और 1737 से 1739 के वसई अभियान में यह मराठों के पास आया। पठार से चट्टान में कटी कुछ सीढ़ियाँ शिखर तक जाती हैं। टूटी प्राचीरें और चट्टान में कटे हौज़ बचे हैं, साथ ही चट्टान में काटा गया एक बड़ा गोल छेद और चट्टान के किनारे छेदों की कतारें, जिनमें पहरेदारों के आश्रयों के खंभे गाड़े जाते थे। शिखर के नीचे मेघोबा का मंदिर है, जिसके आँगन में खंडित शिवलिंग, एक नंदी और अन्य मूर्तियाँ पड़ी हैं। किंवदंती है कि उत्तर कोंकण की पहली बारिश इसी मंदिर पर पड़ी, और इसी से देवता को यह नाम मिला।
