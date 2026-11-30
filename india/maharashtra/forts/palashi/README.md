@@ -2,6 +2,7 @@
 id: '170'
 name: 'Palashi Fort'
 nameMarathi: 'पळशी किल्ला'
+nameHindi: 'पलशी किला'
 locationAccuracy: 'approx'
 type: 'Land Fort'
 district: 'Ahilyanagar'
@@ -38,3 +39,23 @@ Parner taluka
 ## History
 
 Palashi is a plains fort in Parner taluka, standing on the bank of the Palashi river, and the whole village of Palashi lives inside its walls. It was built by Ramrao Appaji Kamble of the Palshikar family, who served the Holkars as their diwan. Two Devanagari inscriptions flank the main gate. One names Ramrao Appaji Kamble, a Kulkarni and jagirdar, as the man who had the work done, and the other records that building began in the Shaka year 1709 and was finished in Shaka 1719. Stone walls with many bastions ring the rectangular enclosure, and the east gate has a strong bastion on each side. Inside stands a medieval stone temple of Mahadev, with an image of Hanuman carved on its rear wall and a hero stone in front of it. Nearby are the ruins of several old mansions and the Palshikar wada, with finely carved wooden doors and pillars, now badly decayed. Close by stands a goddess's temple; her image carries a mace and wheel, has an elephant at her feet and a cobra's hood spread over her head. Across the river is a carved temple of Vitthal.
+
+# Marathi
+
+## Short description
+
+पारनेर तालुका
+
+## History
+
+पळशी हा पारनेर तालुक्यातील, पळशी नदीच्या काठावरचा भुईकोट आहे, आणि संपूर्ण पळशी गाव त्याच्या तटबंदीच्या आत वसलेले आहे. होळकरांचे दिवाण असलेल्या पळशीकर घराण्यातील रामराव आप्पाजी कांबळे यांनी तो बांधला. मुख्य दरवाजाच्या दोन्ही बाजूंना देवनागरीतील दोन शिलालेख आहेत. एकात कुलकर्णी आणि जहागीरदार रामराव आप्पाजी कांबळे यांनी हे काम करवून घेतले असे नाव आहे, तर दुसऱ्यात बांधकाम शके 1709 मध्ये सुरू होऊन शके 1719 मध्ये पूर्ण झाल्याची नोंद आहे. अनेक बुरूज असलेली दगडी तटबंदी आयताकृती आवाराला वेढते, आणि पूर्व दरवाजाच्या दोन्ही बाजूंना एकेक मजबूत बुरूज आहे. आत महादेवाचे मध्ययुगीन दगडी मंदिर आहे; त्याच्या मागील भिंतीवर हनुमानाची मूर्ती कोरलेली आहे आणि समोर एक वीरगळ आहे. जवळच अनेक जुन्या वाड्यांचे अवशेष आणि बारीक कोरीव लाकडी दरवाजे व खांब असलेला, आता बराच जीर्ण झालेला पळशीकरांचा वाडा आहे. जवळच एका देवीचे मंदिर आहे; तिच्या मूर्तीच्या हातात गदा आणि चक्र आहे, पायाशी हत्ती आहे आणि डोक्यावर नागाचा फणा पसरलेला आहे. नदीपलीकडे विठ्ठलाचे कोरीव मंदिर आहे.
+
+# Hindi
+
+## Short description
+
+पारनेर तालुका
+
+## History
+
+पळशी पारनेर तालुका में पळशी नदी के किनारे बसा एक मैदानी किला है, और पूरा पळशी गाँव इसकी दीवारों के भीतर रहता है। इसे होलकरों के दीवान रहे पळशीकर परिवार के रामराव आप्पाजी कांबळे ने बनवाया था। मुख्य द्वार के दोनों ओर देवनागरी में दो शिलालेख हैं। एक में कुलकर्णी और जागीरदार रामराव आप्पाजी कांबळे का नाम उस व्यक्ति के रूप में है जिसने यह काम करवाया, और दूसरे में दर्ज है कि निर्माण शक वर्ष 1709 में शुरू होकर शक 1719 में पूरा हुआ। अनेक बुर्जों वाली पत्थर की दीवारें आयताकार परिसर को घेरती हैं, और पूर्वी द्वार के दोनों ओर एक-एक मज़बूत बुर्ज है। भीतर महादेव का एक मध्यकालीन पत्थर का मंदिर है, जिसकी पिछली दीवार पर हनुमान की आकृति उकेरी गई है और सामने एक वीरगल है। पास ही कई पुरानी हवेलियों के खंडहर और पळशीकरों का वाड़ा है, जिसके बारीक नक्काशीदार लकड़ी के दरवाज़े और खंभे अब बहुत जर्जर हो चुके हैं। पास ही एक देवी का मंदिर है; उनकी प्रतिमा के हाथों में गदा और चक्र है, पैरों के पास हाथी है और सिर पर नाग का फन फैला है। नदी के उस पार विठ्ठल का एक नक्काशीदार मंदिर है।

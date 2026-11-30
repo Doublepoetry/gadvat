@@ -2,6 +2,7 @@
 id: '266'
 name: 'Worli Fort'
 nameMarathi: 'वरळी किल्ला'
+nameHindi: 'वरली किला'
 locationAccuracy: 'approx'
 type: 'Coastal Fort'
 district: 'Mumbai'
@@ -17,23 +18,28 @@ images:
   - file: 'Worli Fort Mumbai.jpg'
     alt: 'Fort situated within Worli Koliwada area'
     caption: 'Fort situated within Worli Koliwada area'
-    captionMarathi: ''
+    captionMarathi: 'वरळी कोळीवाडा परिसरातील किल्ला'
+    captionHindi: 'वरली कोलीवाडा क्षेत्र में स्थित किला'
   - file: "'Worli Portuguese Fort' receiving a face-lift.JPG"
     alt: '"Worli Fort" (Mumbai) receiving a architectural "FACE-LIFT" to preserve the fort from complete disintegration.(Wednesday…'
     caption: '"Worli Fort" (Mumbai) receiving a architectural "FACE-LIFT" to preserve the fort from complete disintegration.(Wednesday 28-11-07)'
-    captionMarathi: ''
+    captionMarathi: 'किल्ला पूर्णपणे ढासळू नये म्हणून "वरळी किल्ल्याचा" (मुंबई) स्थापत्य "कायापालट" होत आहे.(बुधवार 28-11-07)'
+    captionHindi: 'किले को पूरी तरह ढहने से बचाने के लिए "वरली किले" (मुंबई) का स्थापत्य "कायाकल्प" हो रहा है.(बुधवार 28-11-07)'
   - file: 'Worli fort, 2013-10-06 15-43.jpg'
     alt: 'Worli fort,'
     caption: 'Worli fort,'
-    captionMarathi: ''
+    captionMarathi: 'वरळी किल्ला,'
+    captionHindi: 'वरली किला,'
   - file: 'Worli Fort..jpg'
     alt: 'The external edifice of the renovated "Worli Fort" in Mumbai'
     caption: 'The external edifice of the renovated "Worli Fort" in Mumbai'
-    captionMarathi: ''
+    captionMarathi: 'मुंबईतील नूतनीकरण केलेल्या "वरळी किल्ल्याची" बाहेरील वास्तू'
+    captionHindi: 'मुंबई में नवीनीकृत "वरली किले" की बाहरी इमारत'
   - file: 'Worli Fort Entrance.jpg'
     alt: 'Main entrance of Worli Fort'
     caption: 'Main entrance of Worli Fort'
-    captionMarathi: ''
+    captionMarathi: 'वरळी किल्ल्याचे मुख्य प्रवेशद्वार'
+    captionHindi: 'वरली किले का मुख्य प्रवेश द्वार'
 ---
 
 ## Short description
@@ -42,4 +48,24 @@ Looks over Mahim bay and the Sea Link
 
 ## History
 
-Worli Fort sits on a low hillock at the tip of what was once Worli island, one of the seven islands of Bombay, in the Koli fishing village of Worli Koliwada. When the islands of Bombay passed to the British Crown in 1661 as part of the dowry of Catherine of Braganza on her marriage to Charles II, the Portuguese garrison at Bassein refused to give up Worli, and British soldiers took it only in 1665. People often take the fort for Portuguese work, but the British built it around 1675, to keep watch over Mahim Bay for hostile ships. With the forts of Mahim and Bandra across the bay it enclosed calm water that made the bay an important passage for boats and ships, and the British kept cannon here against pirates. The fort has been repaired by the archaeology department. A small doorway leads in, with a tower for a bell above it, and a triangular bastion guards the south side. Inside are a well, a recently built temple and a gymnasium, and steps climb to the ramparts, which look out to Bandra and Mahim. Three gun platforms stand outside, close to the shore.
+Worli Fort sits on a low hillock at the tip of what was once Worli island, one of the seven islands of Bombay, in the Koli fishing village of Worli Koliwada. The islands of Bombay passed to the British Crown in 1661 with Catherine of Braganza's dowry on her marriage to Charles II, but the Portuguese garrison at Bassein would not hand over Worli, and British soldiers took it only in 1665. People often take the fort for Portuguese work, but the British built it around 1675, to keep watch over Mahim Bay for hostile ships. Together with the forts of Mahim and Bandra across the bay it closed in a stretch of calm water, which made the bay a busy passage for boats and ships, and the British kept cannon here against pirates. The archaeology department has repaired the fort. A small doorway, with a bell tower over it, leads inside, and a triangular bastion protects the south side. Within the walls are a well, a temple of recent date and a gymnasium, and steps go up to the ramparts, with views across to Bandra and Mahim. Three gun platforms stand outside, close to the shore.
+
+# Marathi
+
+## Short description
+
+माहीमचा उपसागर आणि सी लिंककडे पाहतो
+
+## History
+
+वरळी किल्ला एके काळच्या वरळी बेटाच्या टोकाला, मुंबईच्या सात बेटांपैकी एका बेटावर, वरळी कोळीवाडा या कोळी मच्छीमारांच्या गावात एका सखल टेकडीवर आहे. 1661 मध्ये कॅथरीन ऑफ ब्रगांझा हिच्या चार्ल्स दुसरा याच्याशी झालेल्या विवाहातील हुंड्यासोबत मुंबईची बेटे ब्रिटिश राजसत्तेकडे गेली, पण वसईच्या पोर्तुगीज शिबंदीने वरळी सोडली नाही, आणि इंग्रज सैनिकांनी ती 1665 मध्येच घेतली. हा किल्ला पोर्तुगीजांचा आहे असे लोक अनेकदा समजतात, पण इंग्रजांनी तो सुमारे 1675 मध्ये, माहीमच्या उपसागरात शत्रूच्या जहाजांवर नजर ठेवण्यासाठी बांधला. उपसागरापलीकडच्या माहीम आणि वांद्रे किल्ल्यांसह त्याने शांत पाण्याचा एक पट्टा वेढला होता, ज्यामुळे हा उपसागर होड्या आणि जहाजांच्या वर्दळीचा मार्ग बनला, आणि इंग्रज येथे चाच्यांविरुद्ध तोफा ठेवत. पुरातत्त्व विभागाने किल्ल्याची दुरुस्ती केली आहे. वर घंटेचा मनोरा असलेला एक लहान दरवाजा आत नेतो, आणि दक्षिण बाजूचे रक्षण एक त्रिकोणी बुरूज करतो. आत एक विहीर, अलीकडे बांधलेले एक मंदिर आणि एक व्यायामशाळा आहे, आणि पायऱ्या तटबंदीवर जातात, जेथून वांद्रे आणि माहीमपर्यंत दिसते. बाहेर किनाऱ्याजवळ तोफांचे तीन चौथरे आहेत.
+
+# Hindi
+
+## Short description
+
+माहिम खाड़ी और सी लिंक की ओर देखता है
+
+## History
+
+वर्ली किला कभी के वर्ली द्वीप के सिरे पर, बंबई के सात द्वीपों में से एक पर, वर्ली कोलीवाड़ा नाम के कोली मछुआरों के गाँव में एक नीची पहाड़ी पर है। 1661 में कैथरीन ऑफ़ ब्रगांज़ा के चार्ल्स द्वितीय से विवाह के दहेज के साथ बंबई के द्वीप ब्रिटिश राजसत्ता के पास चले गए, पर बसई की पुर्तगाली सेना ने वर्ली नहीं सौंपा, और अंग्रेज़ सैनिकों ने इसे 1665 में जाकर लिया। लोग अक्सर इस किले को पुर्तगाली काम समझते हैं, पर अंग्रेज़ों ने इसे लगभग 1675 में, माहिम खाड़ी में शत्रु जहाज़ों पर नज़र रखने के लिए बनवाया। खाड़ी के पार माहिम और बांद्रा के किलों के साथ इसने शांत पानी का एक हिस्सा घेर रखा था, जिससे यह खाड़ी नावों और जहाज़ों का व्यस्त रास्ता बनी, और अंग्रेज़ यहाँ समुद्री लुटेरों के ख़िलाफ़ तोपें रखते थे। पुरातत्व विभाग ने किले की मरम्मत की है। ऊपर घंटाघर वाला एक छोटा दरवाज़ा भीतर ले जाता है, और दक्षिणी ओर की रक्षा एक त्रिकोणीय बुर्ज करता है। भीतर एक कुआँ, हाल में बना एक मंदिर और एक व्यायामशाला है, और सीढ़ियाँ परकोटे तक जाती हैं, जहाँ से बांद्रा और माहिम तक दिखता है। बाहर तट के पास तोपों के तीन चबूतरे हैं।
