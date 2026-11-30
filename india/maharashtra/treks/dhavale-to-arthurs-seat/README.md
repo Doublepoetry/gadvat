@@ -2,7 +2,7 @@
 id: '292'
 name: "Dhavale to Arthur's Seat"
 nameMarathi: 'ढवळे ते आर्थर सीट'
-nameHindi: 'ढवळे से आर्थर सीट'
+nameHindi: 'ढवले से आर्थर सीट'
 # OSM's Arthur's Seat viewpoint, where the walk from Dhavale tops out on the Mahabaleshwar plateau
 coordinates: [17.98109, 73.6369]
 locationAccuracy: 'close'
@@ -71,4 +71,4 @@ A long climb from Dhavale village in the Konkan, past Chandragad fort, to Arthur
 
 ## Short description
 
-कोंकण के ढवळे गाँव से चंद्रगड किले के पास से होकर महाबलेश्वर पठार के किनारे आर्थर सीट तक की लंबी चढ़ाई
+कोंकण के ढवले गाँव से चंद्रगड किले के पास से होकर महाबलेश्वर पठार के किनारे आर्थर सीट तक की लंबी चढ़ाई

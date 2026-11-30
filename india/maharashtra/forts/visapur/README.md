@@ -2,7 +2,7 @@
 id: '264'
 name: 'Visapur Fort'
 nameMarathi: 'विसापूर'
-nameHindi: 'विसापूर'
+nameHindi: 'विसापुर'
 locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Pune'
