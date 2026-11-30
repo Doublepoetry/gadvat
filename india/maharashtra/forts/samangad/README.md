@@ -2,6 +2,7 @@
 id: '209'
 name: 'Samangad'
 nameMarathi: 'सामानगड'
+nameHindi: 'सामानगढ़'
 locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Kolhapur'
@@ -19,4 +20,24 @@ Gadhinglaj taluka
 
 ## History
 
-Samangad stands on the laterite plateau of Gadhinglaj taluka above Chinchewadi. It served the nearby forts as a supply depot, and its name is read as the fort of stores. It was built by the Shilahara king Bhoj II. Shivaji took it from the Adil Shahis in 1667, and in 1676 it was rebuilt under Annaji Datto, officer of the southern region. Prataprao Gujar and his six companions made it their base before they charged Bahlol Khan at Nesari in 1674. The Mughals took it in 1688 and the Marathas had it back by 1701; Prince Bedar Bakht then won it and made Shah Amir its keeper. In 1704 the Marathas retook it, and it stayed with the Kolhapur Chhatrapatis. In 1844 the first flag of the revolt against the British was raised here by Munjappa Kadam and the garrison, who beat back two assaults before General Delamotte took the fort on 13 October 1844 and wrecked it with his guns. Its goddess is Ambabai, whose temple stands beside a square laterite well. The fort is known for its laterite stepwells, above all the Sat Kaman well of seven arches, and keeps ten bastions and a secret gate.
+Samangad stands on the laterite plateau of Gadhinglaj taluka above Chinchewadi. Its name is taken to mean the fort of stores, since it kept supplies for the forts around it. The Shilahara king Bhoj II was its builder. Shivaji won it from the Adil Shahis in 1667, and in 1676 Annaji Datto, officer of the southern region, had it rebuilt. Prataprao Gujar and his six companions rode out from here to charge Bahlol Khan at Nesari in 1674. Lost to the Mughals in 1688, it was in Maratha hands again by 1701, until Prince Bedar Bakht captured it and installed Shah Amir as keeper. The Marathas recovered it in 1704, after which the Kolhapur Chhatrapatis kept it. In 1844 Munjappa Kadam and the garrison raised here the first flag of revolt against the British; they repelled two assaults, but on 13 October 1844 General Delamotte took the fort and his guns wrecked it. Its goddess is Ambabai, whose temple stands beside a square laterite well. The fort is known for its laterite stepwells, above all the Sat Kaman well of seven arches, and keeps ten bastions and a secret gate.
+
+# Marathi
+
+## Short description
+
+गडहिंग्लज तालुका
+
+## History
+
+सामानगड गडहिंग्लज तालुक्यातील जांभ्या दगडाच्या पठारावर चिंचेवाडीच्या वर उभा आहे. आसपासच्या किल्ल्यांसाठी तो रसद ठेवत असे, म्हणून त्याच्या नावाचा अर्थ सामानाचा किल्ला असा लावला जातो. शिलाहार राजा दुसरा भोज याने तो बांधला. 1667 मध्ये शिवाजी महाराजांनी तो आदिलशाहीकडून जिंकला, आणि 1676 मध्ये दक्षिण प्रांताचे अधिकारी अण्णाजी दत्तो यांनी त्याची पुनर्बांधणी करवली. 1674 मध्ये प्रतापराव गुजर आणि त्यांचे सहा साथीदार नेसरी येथे बहलोलखानावर चालून जाण्यासाठी येथूनच निघाले. 1688 मध्ये मुघलांनी तो घेतला, 1701 पर्यंत तो पुन्हा मराठ्यांच्या हाती होता, आणि मग शहजादा बेदारबख्तने तो जिंकून शाह अमीरला किल्लेदार नेमले. 1704 मध्ये मराठ्यांनी तो परत मिळवला, आणि त्यानंतर तो कोल्हापूरच्या छत्रपतींकडे राहिला. 1844 मध्ये मुंजाप्पा कदम आणि शिबंदीने इंग्रजांविरुद्ध उठावाचे पहिले निशाण येथे उभारले; त्यांनी दोन हल्ले परतवले, पण 13 ऑक्टोबर 1844 रोजी जनरल डेलामोटने किल्ला घेतला आणि त्याच्या तोफांनी तो उद्ध्वस्त केला. त्याची देवी अंबाबाई; तिचे मंदिर जांभ्या दगडाच्या एका चौकोनी विहिरीशेजारी आहे. हा किल्ला जांभ्या दगडातील पायऱ्यांच्या विहिरींसाठी ओळखला जातो, विशेषतः सात कमानींच्या सात कमान विहिरीसाठी, आणि येथे दहा बुरुज आणि एक चोर दरवाजा आहेत.
+
+# Hindi
+
+## Short description
+
+गडहिंग्लज तालुका
+
+## History
+
+सामानगढ़ गडहिंग्लज तालुका के लैटराइट पठार पर चिंचेवाड़ी के ऊपर खड़ा है। इसके नाम का अर्थ भंडार का किला माना जाता है, क्योंकि यह आसपास के किलों के लिए रसद रखता था। इसे शिलाहार राजा भोज द्वितीय ने बनवाया था। 1667 में शिवाजी ने इसे आदिलशाहियों से जीता, और 1676 में दक्षिणी प्रांत के अधिकारी अण्णाजी दत्तो ने इसका पुनर्निर्माण करवाया। 1674 में प्रतापराव गुजर और उनके छह साथी नेसरी में बहलोल ख़ान पर धावा बोलने यहीं से निकले थे। 1688 में मुग़लों ने इसे ले लिया, 1701 तक यह फिर मराठों के हाथ में था, और फिर शहज़ादे बेदार बख़्त ने इसे जीतकर शाह अमीर को किलेदार बनाया। 1704 में मराठों ने इसे वापस लिया, जिसके बाद यह कोल्हापुर के छत्रपतियों के पास रहा। 1844 में मुंजप्पा कदम और सैनिकों ने यहाँ अंग्रेज़ों के विरुद्ध विद्रोह का पहला झंडा उठाया; उन्होंने दो हमले नाकाम किए, पर 13 अक्टूबर 1844 को जनरल डेलामोट ने किला ले लिया और उसकी तोपों ने इसे तहस-नहस कर दिया। इसकी देवी अंबाबाई हैं, जिनका मंदिर लैटराइट के एक चौकोर कुएँ के पास है। यह किला लैटराइट की सीढ़ीदार बावड़ियों के लिए जाना जाता है, ख़ासकर सात मेहराबों वाली सात कमान बावड़ी के लिए, और इसमें दस बुर्ज और एक चोर दरवाज़ा है।
