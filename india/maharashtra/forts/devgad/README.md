@@ -3,7 +3,7 @@ id: '050'
 name: 'Devgad Fort'
 nameMarathi: 'देवगड किल्ला'
 nameHindi: 'देवगढ़ किला'
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 skipRoutesFrom: ['Devgad']
 type: 'Coastal Fort'
 district: 'Sindhudurg'

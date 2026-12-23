@@ -3,7 +3,7 @@ id: '018'
 name: 'Balapur Fort'
 nameMarathi: 'बाळापूर किल्ला'
 nameHindi: 'बालापुर किला'
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 skipRoutesFrom: ['Balapur']
 type: 'Land Fort'
 district: 'Akola'

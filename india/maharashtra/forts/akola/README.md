@@ -5,7 +5,7 @@ nameMarathi: 'अकोला किल्ला'
 nameHindi: 'अकोला किला'
 aliases: ['Asadgad']
 coordinates: [20.70622, 76.99002]
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 skipRoutesFrom: ['Akola']
 type: 'Land Fort'
 district: 'Akola'

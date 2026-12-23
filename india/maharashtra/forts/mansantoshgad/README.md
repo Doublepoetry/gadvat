@@ -3,7 +3,7 @@ id: '147'
 name: 'Mansantoshgad'
 nameMarathi: 'मनसंतोषगड'
 nameHindi: 'मनसंतोषगढ़'
-coordinates: [16.05039, 73.96997]
+coordinates: [16.0494, 73.9665]
 locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Sindhudurg'

@@ -4,7 +4,7 @@ name: 'Nagardhan Fort'
 nameMarathi: 'नगरधन किल्ला'
 nameHindi: 'नगरधन किला'
 coordinates: [21.33701, 79.31576]
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Land Fort'
 district: 'Nagpur'
 region: 'Vidarbha'

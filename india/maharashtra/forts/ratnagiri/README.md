@@ -3,7 +3,7 @@ id: '198'
 name: 'Ratnagiri'
 nameMarathi: 'रत्नागिरी किल्ला'
 nameHindi: 'रत्नागिरी किला'
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 skipRoutesFrom: ['Ratnagiri']
 type: 'Coastal Fort'
 district: 'Ratnagiri'

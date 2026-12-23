@@ -3,10 +3,13 @@ id: '102'
 name: 'Kankrala'
 nameMarathi: 'कंक्राळा'
 nameHindi: 'कंक्राला'
-locationAccuracy: 'none'
+# Wikidata Q24949937; checked on Esri World Imagery
+coordinates: [20.70667, 74.48661]
+locationAccuracy: 'approx'
 type: 'Hill Fort'
+district: 'Nashik'
+region: 'North Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=Kankrala%20Maharashtra'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kankrala'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Kankrala-fort'
@@ -21,7 +24,7 @@ plan:
 
 ## Short description
 
-Location not confirmed
+Near Malegaon
 
 ## History
 
@@ -31,7 +34,7 @@ Kankrala stands south of Galna fort in Nashik district's Malegaon taluka. The Se
 
 ## Short description
 
-ठिकाण निश्चित झालेले नाही
+मालेगावजवळ
 
 ## History
 
@@ -41,7 +44,7 @@ Kankrala stands south of Galna fort in Nashik district's Malegaon taluka. The Se
 
 ## Short description
 
-स्थान की पुष्टि नहीं हुई
+मालेगांव के पास
 
 ## History
 

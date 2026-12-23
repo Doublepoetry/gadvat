@@ -3,7 +3,7 @@ id: '066'
 name: 'Ghangad'
 nameMarathi: 'घनगड'
 nameHindi: 'घनगढ़'
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 # SRTM's highest point is the knob 230 m south-east; the fort's plateau, on Esri World Imagery
 summit: [18.54545, 73.35927]
 type: 'Hill Fort'

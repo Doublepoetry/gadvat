@@ -3,6 +3,7 @@ id: '200'
 name: 'Revdanda Fort'
 nameMarathi: 'रेवदंडा किल्ला'
 nameHindi: 'रेवदंडा किला'
+coordinates: [18.54664, 72.9248]
 locationAccuracy: 'approx'
 skipRoutesFrom: ['Revadanda']
 type: 'Coastal Fort'

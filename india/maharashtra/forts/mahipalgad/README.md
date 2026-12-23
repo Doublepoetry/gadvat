@@ -3,10 +3,13 @@ id: '128'
 name: 'Mahipalgad'
 nameMarathi: 'महिपालगड'
 nameHindi: 'महिपालगढ़'
-locationAccuracy: 'none'
+# Wikidata Q96391524; checked on Esri World Imagery
+coordinates: [15.90247, 74.38664]
+locationAccuracy: 'approx'
 type: 'Hill Fort'
+district: 'Kolhapur'
+region: 'Western Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=Mahipalgad%20Maharashtra'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mahipalgad'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Mahipalgad-fort'
@@ -29,7 +32,7 @@ plan:
 
 ## Short description
 
-Location not confirmed
+Near Belgaum
 
 ## History
 
@@ -39,7 +42,7 @@ Mahipalgad stands on a hill about 3,220 feet high in Chandgad taluka of Kolhapur
 
 ## Short description
 
-ठिकाण निश्चित झालेले नाही
+बेळगावजवळ
 
 ## History
 
@@ -49,7 +52,7 @@ Mahipalgad stands on a hill about 3,220 feet high in Chandgad taluka of Kolhapur
 
 ## Short description
 
-स्थान की पुष्टि नहीं हुई
+बेलगाम के पास
 
 ## History
 

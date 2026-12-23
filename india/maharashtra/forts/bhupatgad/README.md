@@ -3,10 +3,13 @@ id: '034'
 name: 'Bhupatgad Fort'
 nameMarathi: 'भूपतगड'
 nameHindi: 'भूपतगढ़'
-locationAccuracy: 'none'
+# Wikidata Q13119573; checked on Esri World Imagery
+coordinates: [19.81893, 73.29358]
+locationAccuracy: 'approx'
 type: 'Hill Fort'
+district: 'Palghar'
+region: 'Konkan'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=Bhupatgad%20Fort%20Maharashtra'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhupatgad%20Fort'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Bhupatgad-fort'
@@ -23,7 +26,7 @@ plan:
 
 ## Short description
 
-Location not confirmed
+Near Jawhar
 
 ## History
 
@@ -33,7 +36,7 @@ Bhupatgad stands in thick forest in Jawhar taluka of Palghar district, on a spur
 
 ## Short description
 
-ठिकाण निश्चित झालेले नाही
+जव्हारजवळ
 
 ## History
 
@@ -43,7 +46,7 @@ Bhupatgad stands in thick forest in Jawhar taluka of Palghar district, on a spur
 
 ## Short description
 
-स्थान की पुष्टि नहीं हुई
+जव्हार के पास
 
 ## History
 

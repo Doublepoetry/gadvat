@@ -3,16 +3,17 @@ id: '049'
 name: 'Dermal Fort'
 nameMarathi: 'देरमल किल्ला'
 nameHindi: 'देरमल किला'
-locationAccuracy: 'none'
+locationAccuracy: 'approx'
 type: 'Hill Fort'
+district: 'Nashik'
+region: 'North Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=Dermal%20Fort%20Maharashtra'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Dermal%20Fort'
 ---
 
 ## Short description
 
-Location not confirmed
+Baglan
 
 ## History
 
@@ -22,7 +23,7 @@ Dermal, also spelled Deramal, stands in the Galna hills of Satana taluka in Nash
 
 ## Short description
 
-ठिकाण निश्चित झालेले नाही
+बागलाण
 
 ## History
 
@@ -32,7 +33,7 @@ Dermal, also spelled Deramal, stands in the Galna hills of Satana taluka in Nash
 
 ## Short description
 
-स्थान की पुष्टि नहीं हुई
+बागलाण
 
 ## History
 

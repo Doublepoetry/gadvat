@@ -3,6 +3,7 @@ id: '140'
 name: 'Mangalgad/Kangori Fort'
 nameMarathi: 'मंगळगड (कांगोरी)'
 nameHindi: 'मंगलगढ़ (कांगोरी)'
+coordinates: [18.05114, 73.57937]
 locationAccuracy: 'approx'
 type: 'Hill Fort'
 district: 'Raigad'

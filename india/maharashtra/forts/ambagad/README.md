@@ -4,7 +4,7 @@ name: 'Ambagad'
 nameMarathi: 'अंबागड'
 nameHindi: 'अंबागढ़'
 coordinates: [21.45884, 79.6482]
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Forest Fort'
 district: 'Bhandara'
 region: 'Vidarbha'

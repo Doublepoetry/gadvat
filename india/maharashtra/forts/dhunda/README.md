@@ -3,16 +3,19 @@ id: '054'
 name: 'Dhunda Fort'
 nameMarathi: 'धुंदा किल्ला'
 nameHindi: 'धुंदा किला'
-locationAccuracy: 'none'
+# Wikipedia's infobox; checked on Esri World Imagery
+coordinates: [20.62031, 74.34197]
+locationAccuracy: 'approx'
 type: 'Hill Fort'
+district: 'Nashik'
+region: 'North Maharashtra'
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=Dhunda%20fort%20Maharashtra'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Dhunda%20fort'
 ---
 
 ## Short description
 
-Location not confirmed
+Near Satana
 
 ## History
 
@@ -22,7 +25,7 @@ Dhunda stands on a lone hill in the Baglan country of Nashik district, between S
 
 ## Short description
 
-ठिकाण निश्चित झालेले नाही
+सटाण्याजवळ
 
 ## History
 
@@ -32,7 +35,7 @@ Dhunda stands on a lone hill in the Baglan country of Nashik district, between S
 
 ## Short description
 
-स्थान की पुष्टि नहीं हुई
+सटाणा के पास
 
 ## History
 

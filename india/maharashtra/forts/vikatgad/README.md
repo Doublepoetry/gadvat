@@ -4,7 +4,7 @@ name: 'Vikatgad'
 nameMarathi: 'विकटगड (पेब)'
 nameHindi: 'विकटगढ़ (पेब)'
 aliases: ['Peb']
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'

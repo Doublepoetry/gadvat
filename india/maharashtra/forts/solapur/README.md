@@ -3,7 +3,7 @@ id: '226'
 name: 'Solapur Fort (Solapur)'
 nameMarathi: 'सोलापूर भुईकोट'
 nameHindi: 'सोलापुर किला'
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 skipRoutesFrom: ['Solapur']
 type: 'Land Fort'
 district: 'Solapur'

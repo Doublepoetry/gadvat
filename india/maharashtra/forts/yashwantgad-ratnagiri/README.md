@@ -3,14 +3,12 @@ id: '287'
 name: 'Yashwantgad (Nate)'
 nameMarathi: 'यशवंतगड (नाटे)'
 nameHindi: 'यशवंतगढ़ (नाटे)'
-coordinates: [16.6297, 73.35725]
-locationAccuracy: 'approx'
+locationAccuracy: 'close'
 type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 altitude: 11
 notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=16.6297,73.35725'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Yeshwantgad'
 wikidata: 'Q11955498'
 commonsCategory: 'Yeshwantgad'
