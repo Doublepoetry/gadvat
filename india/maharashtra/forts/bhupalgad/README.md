@@ -4,6 +4,7 @@ name: 'Bhupalgad (Banurgad)'
 nameMarathi: 'भूपाळगड (बाणूरगड)'
 nameHindi: 'भूपालगढ़ (बाणूरगढ़)'
 coordinates: [17.24205, 74.8806]
+summit: [17.24205, 74.8806] # the walled temple compound; OSM's "Bhupalgad" peak is another plateau, 2.3 km off
 locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Sangli'

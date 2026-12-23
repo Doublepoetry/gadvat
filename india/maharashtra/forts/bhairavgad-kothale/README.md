@@ -8,6 +8,7 @@ type: 'Hill Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'
 notable: false
+summit: [19.40594, 73.81024] # OSM's fort node; the name also matches the Shirpunje fort's peak, 7.7 km off
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhairavgad%20%28Kothale%29'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Bhairavgad(kothale)-fort'
