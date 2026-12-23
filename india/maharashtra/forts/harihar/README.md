@@ -14,6 +14,7 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Harihar%20fort'
 wikidata: 'Q28174179'
 commonsCategory: 'Harihar Fort'
 plan:
+  outline: 'way/20000000091' # our trace, in shared/patch.osc
   notOnFort:
     - 'Tribal Temple'
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Harihar-fort'
