@@ -4,6 +4,8 @@ name: 'Ahmednagar Fort'
 nameMarathi: 'अहमदनगर किल्ला'
 nameHindi: 'अहमदनगर किला'
 locationAccuracy: 'close'
+# where the road from the west gate ends inside the walls, on OpenStreetMap and Esri World Imagery
+summit: [19.0958, 74.7555]
 type: 'Land Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'
