@@ -19,6 +19,7 @@ routes:
     endHi: 'त्र्यंबक दरवाज़ा'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ratangad'
 plan:
+  outline: 'way/20000000352'
   features:
     - 'node/12555764102'
     - 'node/12555764104'
