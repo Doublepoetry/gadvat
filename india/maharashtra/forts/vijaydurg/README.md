@@ -35,8 +35,8 @@ images:
   - file: 'Francis Holman, Commodore James in the Protector, with the Revenge and the grab Bombay in the bay off the fort at Gheriah, India, April 1755 (18th century).jpg'
     alt: 'Vijaydurg Fort: Commodore James in the Protector, with the Revenge and the grab Bombay in the bay off the Suvarnadrug fort…'
     caption: 'Commodore James in the Protector, with the Revenge and the grab Bombay in the bay off the Suvarnadrug fort at Gheriah, India, April 1755'
-    captionMarathi: 'घेरिया, भारत येथील सुवर्णदुर्ग किल्ल्याजवळच्या उपसागरात ''प्रोटेक्टर'' जहाजावरील कमोडोर जेम्स, सोबत ''रिव्हेंज'' आणि ''बॉम्बे'' गुराब, एप्रिल 1755'
-    captionHindi: 'घेरिया, भारत में सुवर्णदुर्ग किले के पास की खाड़ी में ''प्रोटेक्टर'' जहाज़ पर कमोडोर जेम्स, साथ में ''रिवेंज'' और ''बॉम्बे'' ग्राब, अप्रैल 1755'
+    captionMarathi: "घेरिया, भारत येथील सुवर्णदुर्ग किल्ल्याजवळच्या उपसागरात 'प्रोटेक्टर' जहाजावरील कमोडोर जेम्स, सोबत 'रिव्हेंज' आणि 'बॉम्बे' गुराब, एप्रिल 1755"
+    captionHindi: "घेरिया, भारत में सुवर्णदुर्ग किले के पास की खाड़ी में 'प्रोटेक्टर' जहाज़ पर कमोडोर जेम्स, साथ में 'रिवेंज' और 'बॉम्बे' ग्राब, अप्रैल 1755"
   - file: 'Painting of Vijaydurg sea fortress - Maratha Navy.jpg'
     alt: 'Painting of Vijaydurg sea fortress built by Maratha Navy'
     caption: 'Painting of Vijaydurg sea fortress built by Maratha Navy'
