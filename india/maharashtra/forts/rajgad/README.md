@@ -43,7 +43,7 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Rajgad%20Fort'
 wikidata: 'Q7286112'
 commonsCategory: 'Rajgad Fort'
 plan:
-  outline: 'way/1569578752'
+  outline: 'way/20000000243' # our trace, in shared/patch.osc
   features:
     - 'node/13299455335'
     - 'way/1056222957'
