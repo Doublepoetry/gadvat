@@ -22,6 +22,7 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Torna%20Fort'
 wikidata: 'Q7825964'
 commonsCategory: 'Torna Fort'
 plan:
+  outline: 'way/20000000318'
   features:
     - 'way/1450013139'
     - 'way/1450013140'
