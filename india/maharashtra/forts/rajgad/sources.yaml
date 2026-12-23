@@ -1,0 +1,57 @@
+water:
+  - at: 'top'
+    text: 'The tanks opposite the Padmavati temple hold drinking water all year.'
+    textMr: 'पद्मावती मंदिरासमोरील टाक्यांत वर्षभर पिण्याचे पाणी असते.'
+    textHi: 'पद्मावती मंदिर के सामने की टंकियों में साल भर पीने का पानी रहता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rajgad-fort', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Rajgad_Fort', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rajgad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'Leave the Pune to Satara highway at Nasrapur; Gunjavane is 28 km from there.'
+    textMr: 'पुणे-सातारा महामार्ग नसरापूर येथे सोडावा; तिथून गुंजवणे 28 किमी.'
+    textHi: 'पुणे-सातारा राजमार्ग नसरापुर पर छोड़ें; वहाँ से गुंजवणे 28 किमी.'
+    sources:
+      - { url: 'https://en.wikivoyage.org/wiki/Rajgad', checked: '2026-12-24' }
+walk:
+  - hours: [2.5, 2.5]
+    covers: 'one way'
+    text: 'Gunjavane to Padmavati machi through Chor Darwaza, about 2.5 hours.'
+    textMr: 'गुंजवणे ते पद्मावती माची, चोर दरवाजामार्गे सुमारे 2.5 तास.'
+    textHi: 'गुंजवणे से पद्मावती माची, चोर दरवाज़े से लगभग 2.5 घंटे.'
+    sources:
+      - { url: 'https://en.wikivoyage.org/wiki/Rajgad', checked: '2026-12-24' }
+  - hours: [3, 3]
+    covers: 'one way'
+    text: 'The climb through Pali Darwaza, about 3 hours.'
+    textMr: 'पाली दरवाजामार्गे चढाई, सुमारे 3 तास.'
+    textHi: 'पाली दरवाज़े से चढ़ाई, लगभग 3 घंटे.'
+    sources:
+      - { url: 'https://en.wikivoyage.org/wiki/Rajgad', checked: '2026-12-24' }
+checks:
+  - about: 'stay'
+    text: 'The Padmavati temple sleeps 20 to 25 on one page and about 50 on the other'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rajgad-fort', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Rajgad_Fort', checked: '2026-12-24' }
+notFound:
+  [
+    'water way',
+    'months',
+    'rope',
+    'guide',
+    'access',
+    'food base',
+    'stay base',
+    'station',
+    'airport',
+    'signal'
+  ]
