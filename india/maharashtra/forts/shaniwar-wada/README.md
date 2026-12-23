@@ -4,6 +4,8 @@ name: 'Shaniwar Wada'
 nameMarathi: 'शनिवारवाडा'
 nameHindi: 'शनिवारवाडा'
 locationAccuracy: 'close'
+# inside the walls; without it the top falls on the street south of them
+summit: [18.51944, 73.85522]
 type: 'Land Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
