@@ -14,7 +14,10 @@ mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.710,73.476'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Lohagad'
 wikidata: 'Q6667935'
 commonsCategory: 'Lohagad'
+# The top is OSM's Lohgad peak: SRTM's highest point is below the rim, outside the walls on Esri World Imagery
+summit: [18.70966, 73.47689]
 plan:
+  outline: 'way/20000000049' # our trace, in shared/patch.osc
   # OSM maps none of the gates; Maha Darwaza, at the top of the gate stairway, on Esri World Imagery
   gates:
     - name: 'Maha Darwaza'
