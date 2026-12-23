@@ -4,6 +4,8 @@ name: 'Kalavantin Durg'
 nameMarathi: 'कलावंतीण दुर्ग'
 nameHindi: 'कलावंतिन दुर्ग'
 locationAccuracy: 'approx'
+# the pinnacle on Esri World Imagery; without it the top falls on Prabalgad's plateau
+summit: [18.98285, 73.21995]
 skipRoutesAt: [[18.96848, 73.20335]]
 type: 'Hill Fort'
 district: 'Raigad'
