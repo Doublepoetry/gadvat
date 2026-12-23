@@ -15,6 +15,7 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vijaydurg%20Fort'
 wikidata: 'Q3827850'
 commonsCategory: 'Vijaydurg'
 plan:
+  outline: 'way/20000000353'
   sources:
     - title: 'Plan du fort de Geriah, 1756'
       year: '1756'
