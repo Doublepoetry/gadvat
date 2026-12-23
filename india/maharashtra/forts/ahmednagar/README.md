@@ -5,7 +5,13 @@ nameMarathi: 'अहमदनगर किल्ला'
 nameHindi: 'अहमदनगर किला'
 locationAccuracy: 'close'
 # where the road from the west gate ends inside the walls, on OpenStreetMap and Esri World Imagery
-summit: [19.0958, 74.7555]
+summit: [19.09581, 74.75552]
+routes:
+  - ways: ['way/435093308']
+    stop: [19.09547, 74.75306] # the gate with the round outwork, the one the old road crosses the moat to
+    end: 'Main Gate'
+    endMr: 'मुख्य दरवाजा'
+    endHi: 'मुख्य दरवाज़ा'
 type: 'Land Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'
