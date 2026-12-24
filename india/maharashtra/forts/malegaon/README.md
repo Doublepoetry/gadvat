@@ -5,6 +5,8 @@ nameMarathi: 'मालेगाव किल्ला'
 nameHindi: 'मालेगाव किला'
 coordinates: [20.54545, 74.53003]
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 skipRoutesFrom: ['Malegaon']
 type: 'Land Fort'
 district: 'Nashik'

@@ -4,8 +4,8 @@ name: 'Kankrala'
 nameMarathi: 'कंक्राळा'
 nameHindi: 'कंक्राला'
 # Wikidata Q24949937; checked on Esri World Imagery
-coordinates: [20.70667, 74.48661]
-locationAccuracy: 'approx'
+coordinates: [20.70651, 74.48784]
+locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'

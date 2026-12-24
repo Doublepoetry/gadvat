@@ -3,6 +3,7 @@ id: '265'
 name: 'Vishalgad/Khelna Fort'
 nameMarathi: 'विशाळगड (खेळणा)'
 nameHindi: 'विशालगढ़ (खेलणा)'
+coordinates: [16.90488, 73.74489]
 locationAccuracy: 'approx'
 routes:
   # OSM maps no path past the road end: across the parking and the iron bridge, up the stepped

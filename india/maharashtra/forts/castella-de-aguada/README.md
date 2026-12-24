@@ -5,6 +5,8 @@ nameMarathi: 'बांद्रा किल्ला'
 nameHindi: 'बांद्रा किला'
 coordinates: [19.04206, 72.81861]
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 skipRoutesAt: [[19.04204, 72.81854]]
 type: 'Coastal Fort'
 district: 'Mumbai'

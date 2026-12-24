@@ -5,6 +5,8 @@ nameMarathi: 'अर्नाळा'
 nameHindi: 'अर्नाला'
 coordinates: [19.466, 72.733]
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 type: 'Sea Fort'
 district: 'Palghar'
 region: 'Konkan'

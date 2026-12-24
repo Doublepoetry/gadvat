@@ -4,6 +4,8 @@ name: 'Devgad Fort'
 nameMarathi: 'देवगड किल्ला'
 nameHindi: 'देवगढ़ किला'
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 skipRoutesFrom: ['Devgad']
 type: 'Coastal Fort'
 district: 'Sindhudurg'

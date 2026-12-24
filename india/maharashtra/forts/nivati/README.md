@@ -5,6 +5,8 @@ nameMarathi: 'निवती किल्ला'
 nameHindi: 'निवती किला'
 coordinates: [15.93891, 73.51167]
 locationAccuracy: 'close'
+# middle of the violet wall outline on the headland, on Esri World Imagery; the highest ground within 250 m is off the fort
+summit: [15.93896, 73.51172]
 skipRoutesFrom: ['Kille Nivati']
 type: 'Coastal Fort'
 district: 'Sindhudurg'

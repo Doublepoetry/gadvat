@@ -5,6 +5,8 @@ nameMarathi: 'भैरवगड (शिरपुंजे)'
 nameHindi: 'भैरवगढ़ (शिरपुंजे)'
 coordinates: [19.46899, 73.78051]
 locationAccuracy: 'close'
+# flat grassy top of the knob east of the col, on Esri World Imagery; the highest ground within 250 m is off the fort
+summit: [19.46907, 73.78066]
 skipRoutesFrom: ['Moroshiwadi']
 type: 'Hill Fort'
 district: 'Ahilyanagar'

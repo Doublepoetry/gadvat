@@ -5,6 +5,8 @@ nameMarathi: 'मंडणगड किल्ला'
 nameHindi: 'मंडणगढ़ किला'
 coordinates: [17.97897, 73.24485]
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 type: 'Hill Fort'
 district: 'Ratnagiri'
 region: 'Konkan'

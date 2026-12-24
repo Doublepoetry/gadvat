@@ -5,6 +5,8 @@ nameMarathi: 'संग्रामदुर्ग (चाकण)'
 nameHindi: 'संग्रामदुर्ग (चाकण)'
 coordinates: [18.75695, 73.86267]
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 skipRoutesFrom: ['Chakan']
 type: 'Land Fort'
 district: 'Pune'

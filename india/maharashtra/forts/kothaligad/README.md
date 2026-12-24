@@ -4,6 +4,8 @@ name: 'Kothaligad/Bhairavgad (Kothali)'
 nameMarathi: 'कोथळीगड'
 nameHindi: 'कोथलीगढ़'
 locationAccuracy: 'close'
+# middle of the flat top of the rock pinnacle, on Esri World Imagery; the highest ground within 250 m is off the fort
+summit: [18.99217, 73.51263]
 type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'

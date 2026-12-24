@@ -5,6 +5,8 @@ nameMarathi: 'मचनूर किल्ला'
 nameHindi: 'मचनूर किला'
 coordinates: [17.56811, 75.56131]
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 type: 'Land Fort'
 district: 'Solapur'
 region: 'Western Maharashtra'

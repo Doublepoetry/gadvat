@@ -4,6 +4,8 @@ name: 'Nanded Fort'
 nameMarathi: 'नांदेड किल्ला'
 nameHindi: 'नांदेड किला'
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 type: 'Land Fort'
 district: 'Nanded'
 region: 'Marathwada'

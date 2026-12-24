@@ -4,6 +4,8 @@ name: 'Purnagad'
 nameMarathi: 'पूर्णगड'
 nameHindi: 'पूर्णगढ़'
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'

@@ -5,6 +5,8 @@ nameMarathi: 'माहीम किल्ला'
 nameHindi: 'माहीम किला'
 coordinates: [19.042, 72.838]
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 type: 'Coastal Fort'
 district: 'Mumbai'
 region: 'Konkan'

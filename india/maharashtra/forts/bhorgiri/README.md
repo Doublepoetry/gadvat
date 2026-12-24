@@ -5,6 +5,8 @@ nameMarathi: 'भोरगिरी'
 nameHindi: 'भोरगिरी'
 coordinates: [19.04995, 73.56836]
 locationAccuracy: 'close'
+# middle of the flat grassy top inside the ring of rock scarp, on Esri World Imagery; the highest ground within 250 m is off the fort
+summit: [19.04979, 73.56841]
 skipRoutesFrom: ['Bhimashankar']
 routes:
   # OSM's paths from the village up to the cave cut in the fort's rock, on Esri World Imagery

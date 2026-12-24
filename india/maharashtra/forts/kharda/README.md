@@ -5,6 +5,8 @@ nameMarathi: 'खर्डा (शिवपट्टण)'
 nameHindi: 'खर्डा (शिवपट्टण)'
 coordinates: [18.6332, 75.47475]
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 skipRoutesFrom: ['Kharda']
 type: 'Land Fort'
 district: 'Ahilyanagar'

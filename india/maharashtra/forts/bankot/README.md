@@ -4,6 +4,8 @@ name: 'Bankot Fort'
 nameMarathi: 'बाणकोट (हिम्मतगड)'
 nameHindi: 'बाणकोट (हिम्मतगढ़)'
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 skipRoutesFrom: ['Killawadi']
 type: 'Coastal Fort'
 district: 'Ratnagiri'

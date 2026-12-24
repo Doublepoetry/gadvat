@@ -4,6 +4,8 @@ name: 'Jamgaon Fort'
 nameMarathi: 'जामगाव किल्ला'
 nameHindi: 'जामगाँव किला'
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 type: 'Land Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'

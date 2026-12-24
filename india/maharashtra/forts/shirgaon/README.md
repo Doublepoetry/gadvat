@@ -5,6 +5,8 @@ nameMarathi: 'शिरगाव किल्ला'
 nameHindi: 'शिरगाव किला'
 coordinates: [19.69626, 72.71353]
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 skipRoutesFrom: ['Shirgaon']
 type: 'Coastal Fort'
 district: 'Palghar'

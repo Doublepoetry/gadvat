@@ -5,6 +5,8 @@ nameMarathi: 'भुदरगड'
 nameHindi: 'भुदरगढ़'
 coordinates: [16.25189, 74.14162]
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 skipRoutesFrom: ['Jogewadi']
 type: 'Hill Fort'
 district: 'Kolhapur'

@@ -5,6 +5,8 @@ nameMarathi: 'पद्मदुर्ग (कासा)'
 nameHindi: 'पद्मदुर्ग'
 coordinates: [18.32203, 72.93263]
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 type: 'Sea Fort'
 district: 'Raigad'
 region: 'Konkan'

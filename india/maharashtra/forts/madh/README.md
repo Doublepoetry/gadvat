@@ -4,6 +4,8 @@ name: 'Madh Fort'
 nameMarathi: 'मढ किल्ला'
 nameHindi: 'मढ किला'
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 type: 'Coastal Fort'
 district: 'Mumbai'
 region: 'Konkan'

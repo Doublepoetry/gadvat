@@ -5,6 +5,8 @@ nameMarathi: 'जाधवगड'
 nameHindi: 'जाधवगढ़'
 coordinates: [18.39549, 74.00279]
 locationAccuracy: 'close'
+# the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
+summit: 'pin'
 skipRoutesFrom: ['Jadhavwadi']
 type: 'Land Fort'
 district: 'Pune'
