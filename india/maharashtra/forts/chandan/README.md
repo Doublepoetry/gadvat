@@ -9,6 +9,10 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/chandan/: "Chandan and Vandan fort was built between 1178 and 1192"
+#   https://durgbharari.in/chandan/: "According to the copperplate of the year 1191-1192, these forts were built by Shilahar king II Bhoj"
+builtByOrEra: 'Shilahara king Bhoj II, 1178-1192'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Chandan_Fort'
 wikidata: 'Q24951772'
 commonsCategory: 'Chandan Fort'

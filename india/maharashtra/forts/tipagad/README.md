@@ -9,6 +9,10 @@ type: 'Hill Fort'
 district: 'Gadchiroli'
 region: 'Vidarbha'
 notable: false
+# builder or period, as the page has it
+#   https://web.archive.org/web/2012/http://cultural.maharashtra.gov.in/english/gazetteer/CHANDRAPUR/places_Tipagad.html: "According to tradition the greatest of the lords of Tipagad was a Gond prince named Puram Raja"
+#   https://durgbharari.in/tipagad/: "A Gond king named Puramshah once ruled here"
+builtByOrEra: 'Gond rule; Puram Raja by tradition'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Tipagad_(Gadchiroli)'
 wikidata: 'Q60787172'
 ---

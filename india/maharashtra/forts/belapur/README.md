@@ -6,10 +6,13 @@ nameHindi: 'बेलापुर किला'
 coordinates: [19.00503, 73.02838]
 locationAccuracy: 'close'
 type: 'Coastal Fort'
+# the district the pages give; the pin is on the district line
+#   https://durgbharari.in/belapur/: "BELAPUR TYPE : COASTAL FORT DISTRICT : THANE"
+#   https://trekshitiz.com/marathi/fort/index.php?slug=belapur-fort: "ठाणे जिल्ह्यातील इतर किल्ले आजोबा (आजा पर्वत)"
+#   https://trekshitiz.com/fort/index.php?slug=Belapur-fort: "Belapur Fort Land Forts Thane"
 district: 'Thane'
 region: 'Konkan'
 builtByOrEra: 'Siddis; Portuguese'
-checkFlag: 'Pin falls in Raigad district, listed as Thane'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Belapur_Fort'
 wikidata: 'Q4881907'

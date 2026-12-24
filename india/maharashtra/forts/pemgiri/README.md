@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/pemgiri/: "was built in the 12th century by the Yadav kings"
+builtByOrEra: 'Yadava kings, 12th century'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Pemgiri%20Fort/Shahagad'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Pemgiri(Shahagad)-fort'

@@ -10,6 +10,10 @@ district: 'Sangli'
 region: 'Western Maharashtra'
 checkFlag: 'Pin falls in Ratnagiri district, listed as Sangli'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/prachitgad/: "Though exact construction details are unknown, the rock-cut tanks and cisterns suggest a pre-Shivaji era origin."
+#   https://durgbharari.in/prachitgad/: "Prachitgad history becomes prominent with the Surve family of Shringarpur."
+builtByOrEra: 'Pre-Shivaji; held by Surves of Shringarpur'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Prachitgad'
 wikidata: 'Q19809121'
 # the base village the pages name; OpenStreetMap maps no place within 3 km of the start

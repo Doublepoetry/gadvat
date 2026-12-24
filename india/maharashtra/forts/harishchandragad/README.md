@@ -10,6 +10,9 @@ district: 'Ahilyanagar'
 region: 'North Maharashtra'
 altitude: 1424
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/harishchandragad/: "The fort is believed to have been built in the 5th or 6th century during the Traikutaka or Kalchuri dynasties"
+builtByOrEra: 'Said to be 5th-6th c. Traikutaka or Kalachuri'
 routes:
   - ways: ['way/864997173', 'way/1150903965']
     # OSM's way stops at the edge of the courtyard; the last step, on Esri World Imagery

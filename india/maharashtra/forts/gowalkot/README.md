@@ -8,6 +8,9 @@ type: 'Land Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/gowalkot/: "this fort is believed to have been built by Siddi during the Adilshahi period"
+builtByOrEra: 'Said to be Siddi, Adilshahi period'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Gowalkot'
 wikidata: 'Q5589978'
 plan:

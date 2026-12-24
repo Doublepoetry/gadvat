@@ -5,14 +5,25 @@ nameMarathi: 'विराथन किल्ला'
 nameHindi: 'विराथन किला'
 locationAccuracy: 'none'
 type: 'Hill Fort'
+# the district the pages give
+#   https://durgbharari.in/virathan/: "In Virathan village, near the Vitthal Wadi area of Virathan Budruk, the fort stands atop a small, tree-covered hillock"
+#   https://mr.wikipedia.org/wiki/विराथन_बुद्रुक: "विराथन बुद्रुक हे भारताच्या महाराष्ट्र राज्यातील उत्तर कोकणातील पालघर जिल्ह्यातील पालघर तालुक्यातील एक गाव आहे"
+district: 'Palghar'
+region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/virathan/: "These small forts, constructed by the Portuguese around the 16th century, primarily served to supply provisions"
+builtByOrEra: 'Portuguese, around the 16th century'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=Virathan%20Fort%20Maharashtra'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Virathan%20Fort'
+# the text below
+#   https://durgbharari.in/virathan/: "near the Vitthal Wadi area of Virathan Budruk, the fort stands atop a small, tree-covered hillock about 100 feet high"
+#   https://durgbharari.in/virathan/: "this fort was likely used as a Portuguese administrative office and warehouse"
 ---
 
 ## Short description
 
-Location not confirmed
+Portuguese post on a hillock at Virathan Budruk, near Saphale
 
 ## History
 
@@ -22,7 +33,7 @@ Virathan Fort crowns a low wooded hillock, about 100 feet high, near Vitthal Wad
 
 ## Short description
 
-ठिकाण निश्चित झालेले नाही
+सफाळ्याजवळ विराथन बुद्रुक येथील टेकडीवरचे पोर्तुगीज ठाणे
 
 ## History
 
@@ -32,7 +43,7 @@ Virathan Fort crowns a low wooded hillock, about 100 feet high, near Vitthal Wad
 
 ## Short description
 
-स्थान की पुष्टि नहीं हुई
+सफाले के पास विराथन बुद्रुक की टेकरी पर बनी पुर्तगाली चौकी
 
 ## History
 

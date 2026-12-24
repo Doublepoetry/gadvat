@@ -5,14 +5,21 @@ nameMarathi: 'नांदोशी किल्ला'
 nameHindi: 'नांदोशी किला'
 locationAccuracy: 'none'
 type: 'Hill Fort'
+# the district the pages give
+#   https://durgbharari.in/nandoshi/: "The fort is located in Nandoshi village of Khatav taluka, Satara district."
+district: 'Satara'
+region: 'Western Maharashtra'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=Nandoshi%20fort%20Maharashtra'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Nandoshi%20fort'
+# the text below
+#   https://durgbharari.in/nandoshi/: "The fort is located in Nandoshi village of Khatav taluka, Satara district."
+#   https://durgbharari.in/nandoshi/: "In the village, the structure is known as Gosavi’s Fort."
 ---
 
 ## Short description
 
-Location not confirmed
+Gosavi's gadhi in Nandoshi village, Khatav taluka
 
 ## History
 
@@ -22,7 +29,7 @@ Nandoshi fort is not a hill fort but a gadhi, a small walled stronghold on level
 
 ## Short description
 
-ठिकाण निश्चित झालेले नाही
+खटाव तालुक्यातील नांदोशी गावातील गोसाव्याची गढी
 
 ## History
 
@@ -32,7 +39,7 @@ Nandoshi fort is not a hill fort but a gadhi, a small walled stronghold on level
 
 ## Short description
 
-स्थान की पुष्टि नहीं हुई
+खटाव तालुका के नांदोशी गाँव में गोसावी की गढ़ी
 
 ## History
 

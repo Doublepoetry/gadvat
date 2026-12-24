@@ -9,6 +9,10 @@ type: 'Coastal Fort'
 district: 'Sindhudurg'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://en.wikipedia.org/wiki/Yashwantgad_Fort: "Redi Fort was built before the rise of the Marathas"
+#   https://durgbharari.in/yashwantgad-redi/: "The fort passed from the Adilshahi rulers to the Sawant of Sawantwadi"
+builtByOrEra: 'Pre-Maratha; held by the Adil Shahis'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Yashwantgad_Fort'
 wikidata: 'Q19899114'
 commonsCategory: 'Yashwantgad Fort'
@@ -40,11 +44,14 @@ images:
     caption: 'Redi Fort, January, 2018'
     captionMarathi: 'रेडी किल्ला, जानेवारी 2018'
     captionHindi: 'रेडी किला, जनवरी 2018'
+# the text below
+#   https://durgbharari.in/yashwantgad-redi/: "Yashwantgad is known as the last fort on Maharashtra’s 720 km long coastline"
+#   https://durgbharari.in/yashwantgad-redi/: "A road beside the Vitthal temple in Redi leads directly to the fort, which is located by the creek"
 ---
 
 ## Short description
 
-Redi; another Yashwantgad is at Nate (Ratnagiri) — check which
+Redi fort on the creek; last fort on the Maharashtra coast
 
 ## History
 
@@ -54,7 +61,7 @@ Yashwantgad, also called Redi fort, stands on a small hill at Redi in Vengurla t
 
 ## Short description
 
-रेडी; दुसरा यशवंतगड नाटे (रत्नागिरी) येथे आहे — हा कोणता ते तपासा
+रेडीच्या खाडीवरील किल्ला; महाराष्ट्राच्या किनाऱ्यावरील शेवटचा किल्ला
 
 ## History
 
@@ -64,7 +71,7 @@ Yashwantgad, also called Redi fort, stands on a small hill at Redi in Vengurla t
 
 ## Short description
 
-रेडी; एक और यशवंतगढ़ नाटे (रत्नागिरी) में है — यह कौन-सा है, जाँचें
+रेडी की खाड़ी पर बना किला; महाराष्ट्र के तट का आख़िरी किला
 
 ## History
 

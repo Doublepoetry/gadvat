@@ -6,10 +6,15 @@ nameHindi: 'रांगणा'
 coordinates: [16.07892, 73.84463]
 locationAccuracy: 'close'
 type: 'Hill Fort'
+# the district the pages give; the pin is on the district line
+#   https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort: "कोल्हापूर जिल्हयात असलेल्या १३ किल्ल्यांमध्ये रांगण्याचा पहिला क्रमांक लागतो"
 district: 'Kolhapur'
 region: 'Western Maharashtra'
-checkFlag: 'Pin falls in Sindhudurg district, listed as Kolhapur'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/rangana/: "built 15 forts for defense, including Rangana in 1187 CE"
+#   https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort: "रांगणा किल्ला बांधण्याचे श्रेय शिलाहार राजा भोज दुसरा याच्याकडे जाते"
+builtByOrEra: 'Shilahara king Bhoj II, 1187'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Rangana%20Fort'
 plan:
   outline: 'way/119980736'

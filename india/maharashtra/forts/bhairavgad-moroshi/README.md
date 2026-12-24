@@ -5,16 +5,23 @@ nameMarathi: 'भैरवगड (मोरोशी)'
 nameHindi: 'भैरवगढ़ (मोरोशी)'
 locationAccuracy: 'approx'
 type: 'Hill Fort'
+# the district the pages give; the pin is on the district line
+#   https://durgbharari.in/bhairavgad-moroshi/: "Moroshi is a village near Malshej Ghat in Murbad taluka of Thane district"
+#   https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad: "ठाणे जिल्ह्याच्या मुरबाड तालुक्यात माळशेज घाटाच्या पायथ्याशी मोरोशी गाव आहे"
 district: 'Thane'
 region: 'Konkan'
-checkFlag: 'Pin falls in Pune district, listed as Thane'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/bhairavgad-moroshi/: "In the year 1672, this fort was in the possession of the Marathas"
+builtByOrEra: 'On record from 1672 (Maratha)'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhairavgad%20%28Moroshi%29'
+# the text below
+#   https://durgbharari.in/bhairavgad-moroshi/: "The citadel of Bhairavgad is built on a similar dyke, a 400 feet high straight wall of basalt rock"
 ---
 
 ## Short description
 
-Sheer rock pinnacle near Malshej Ghat
+Citadel on a sheer 400 ft basalt wall (dyke) near Malshej Ghat
 
 ## History
 
@@ -24,7 +31,7 @@ Bhairavgad of Moroshi stands in Murbad taluka just below Malshej Ghat, on a spur
 
 ## Short description
 
-माळशेज घाटाजवळील सरळसोट सुळका
+माळशेज घाटाजवळ 400 फूट उंच सरळसोट बेसाल्ट भिंतीवरचा बालेकिल्ला
 
 ## History
 
@@ -34,7 +41,7 @@ Bhairavgad of Moroshi stands in Murbad taluka just below Malshej Ghat, on a spur
 
 ## Short description
 
-मालशेज घाट के पास खड़ा चट्टानी शिखर
+मालशेज घाट के पास 400 फ़ुट ऊँची खड़ी बेसाल्ट दीवार पर बना बाला किला
 
 ## History
 

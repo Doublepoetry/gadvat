@@ -10,6 +10,10 @@ district: 'Pune'
 region: 'Western Maharashtra'
 altitude: 1312
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/sinhagad/: "Although it cannot be stated with certainty when Sinhagad was originally built"
+#   https://durgbharari.in/sinhagad/: "The first historical mention of this fort appears in the 14th century during the reign of Muhammad bin Tughlaq"
+builtByOrEra: 'Origin uncertain; first recorded 14th century'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Sinhagad'
 wikidata: 'Q3078248'
 commonsCategory: 'Sinhagad'

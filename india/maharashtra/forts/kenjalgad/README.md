@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/fort/index.php?slug=kenjalgad-fort: "This fort is said to have been built by Bhoj Rajas of Panhala who flourished in the 12th century"
+#   https://durgbharari.in/kenjalgad/: "this fort is believed to have been built by Bhoj Raja in the 12th century"
+builtByOrEra: 'Said to be Bhoj of Panhala, 12th century'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kenjalgad'
 # Trekshitiz: from Ghera Kenjal "It takes about half an hour to reach the top of the fort"; its Marathi page
 # gives "पाऊण तासात" (three quarters of an hour) from the hamlet

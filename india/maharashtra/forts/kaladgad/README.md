@@ -10,6 +10,9 @@ type: 'Hill Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/kaladgad/: "forts were built in ancient times to keep an eye on the various routes leading to Harishchandragad"
+builtByOrEra: 'Ancient, to watch the way to Harishchandragad'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kaladgad'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Kaladgad-fort'
@@ -28,7 +31,14 @@ routeGrades:
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Kaladgad-fort', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/kaladgad/', checked: '2026-12-24' }
+# the text below
+#   https://durgbharari.in/kaladgad/: "Kaladgad was built at the top of the Sadhale Ghat"
+#   https://durgbharari.in/kaladgad/: "we reach the cave of Bhairoba carved under a square-shaped ground"
 ---
+
+## Short description
+
+Watch fort atop the Sadhale Ghat with a rock-cut cave of Bhairoba
 
 ## History
 
@@ -36,11 +46,19 @@ Kaladgad stands at the head of the Sadhale Ghat in Akole taluka, a lone hill wes
 
 # Marathi
 
+## Short description
+
+साधले घाटाच्या माथ्यावरचा टेहळणीचा किल्ला; खडकात कोरलेली भैरोबाची गुहा
+
 ## History
 
 कलाडगड अकोले तालुक्यात साधले घाटाच्या माथ्यावर उभा आहे, हरिश्चंद्रगडाच्या पश्चिमेला, मुळा नदी आणि हरिश्चंद्रगडावरून खाली वाहणारी मंगळगंगा यांच्या मधला एकाकी डोंगर. कुंजरगड आणि कोथळे व शिरपुंजे येथील भैरवगड यांच्यासह हा चार लहान किल्ल्यांपैकी एक आहे, जे हरिश्चंद्रगडाकडे जाणाऱ्या वाटांवर नजर ठेवण्यासाठी पूर्वीच्या काळी बांधले गेले असे सांगितले जाते, आणि कलाडगड साधले घाटातून तिकडे चढणाऱ्या वाटेवर नजर ठेवत असे. त्याच्या रचनेवरून तो हरिश्चंद्रगडासोबतच बांधला गेला असावा असे दिसते, पण तो कोणी बांधला याची, किंवा त्याच्या इतिहासातील कोणत्याही घटनेची नोंद उपलब्ध नाही. किल्ल्याची देवता भैरोबा; शेंदूर फासलेली त्याची मूर्ती चढणीच्या शेवटी माथ्याजवळ कातळात खाली खोदलेल्या गुहेत आहे, बाहेर दोन कोरलेले नाग आहेत, आणि डोंगराभोवतीच्या गावांतील लोक आजही त्याच्या पूजेसाठी वर येतात. गुहेच्या पुढे दगडमातीने भरलेली कातळात खोदलेली दोन टाकी, कड्याच्या कडेने तटबंदीच्या खुणा, मूर्ती असलेल्या दोन मोठ्या गोल दगडांशेजारी वेताळाचा चाळा नावाचे घुमटाचे एक लहान देऊळ, आणि माथ्यावर ध्वजस्तंभाचा पाया, एक टाके आणि काही इमारतींचे अवशेष आहेत.
 
 # Hindi
+
+## Short description
+
+साधले घाट के सिरे पर निगरानी का किला; चट्टान में कटी भैरोबा की गुफा
 
 ## History
 

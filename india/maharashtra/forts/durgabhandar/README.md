@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/durgbhandar/: "this fort may have been built during the Satvahana period but the history of the fort is known from the Yadav period"
+builtByOrEra: 'Possibly Satavahana; on record under Yadavas'
 skipRoutesFrom: ['Metghar']
 routes:
   - ways: ['way/1150865736', 'way/1350411433', 'way/1150616758']
@@ -15,7 +18,14 @@ routes:
     endMr: 'दुर्गभांडार'
     endHi: 'दुर्गभांडार'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Durgabhandar'
+# the text below
+#   https://durgbharari.in/durgbhandar/: "The passage is a natural wall of about 350 feet long and about 8 to 10 feet wide"
+#   https://durgbharari.in/durgbhandar/: "As Durgbhandar is a fort or sub-fort of Brahmagiri fort, there are no separate references to it"
 ---
+
+## Short description
+
+Brahmagiri's outwork, reached by a hidden stair and a narrow rock wall
 
 ## History
 
@@ -23,11 +33,19 @@ Durg Bhandar is a small fort at the northern end of Brahmagiri above Trimbakeshw
 
 # Marathi
 
+## Short description
+
+ब्रह्मगिरीचा जोडकिल्ला; छुप्या पायऱ्या आणि अरुंद कातळभिंतीवरून वाट
+
 ## History
 
 दुर्गभांडार हा त्र्यंबकेश्वरच्या वर ब्रह्मगिरीच्या उत्तर टोकाला असलेला लहान किल्ला आहे; सुमारे 350 फूट लांब आणि फक्त आठ ते दहा फूट रुंद अशा नैसर्गिक खडकाच्या भिंतीने तो मुख्य किल्ल्याशी जोडलेला आहे. त्र्यंबकगडाच्या संरक्षणासाठी तो बांधला गेला असावा, आणि ब्रह्मगिरीचा उपदुर्ग असल्याने त्याला स्वतंत्र इतिहास नाही. तो कोणी बांधला याची नोंद उरलेली नाही, आणि त्याची कहाणी त्र्यंबकगडाचीच आहे: तो सातवाहन काळापर्यंत मागे जातो असे मानले जाते, आणि यादवांकडून निजामशाही, शहाजी आणि मुघल असा प्रवास करून 1670 मध्ये मोरोपंत पिंगळे यांच्याकडे, 8 जानेवारी 1689 रोजी पुन्हा मुघलांकडे आणि नंतर पेशव्यांकडे गेला, ज्यांच्याकडे तो 1818 पर्यंत राहिला. त्याची वाट जटाशंकर शिवमंदिराच्या मागून ब्रह्मगिरी सोडते. सुमारे पंचावन्न पायऱ्यांचा एक लपलेला जिना, ज्याच्या वरच्या टोकाला हनुमानाची कोरीव मूर्ती आहे, शंभर फुटांहून खोल घळीत अर्धवट गाडलेल्या दरवाजापर्यंत उतरतो, आणि खडकाच्या भिंतीच्या पलीकडच्या टोकाला असाच दुसरा दरवाजा किल्ल्यात वर नेतो. सुमारे पाच एकरांच्या माथ्यावर खडकात खोदलेली दोन टाकी, टोकावर खडकात खोदलेला एक बुरुज आणि दोन घरांची जोती आहेत.
 
 # Hindi
+
+## Short description
+
+ब्रह्मगिरि का उप-किला; छिपी सीढ़ियों और सँकरी चट्टानी दीवार से रास्ता
 
 ## History
 

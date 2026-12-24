@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/shriwardhan/: "The fort has been situated on the ancient wharves since the Satvahan period"
+builtByOrEra: 'Satavahana period'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Shrivardhan_Fort'
 wikidata: 'Q7504205'
 commonsCategory: 'Shrivardhan Fort'

@@ -10,6 +10,9 @@ district: 'Nashik'
 region: 'North Maharashtra'
 altitude: 1567
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/salher/: "suggests that Salher existed as early as the Satavahana period"
+builtByOrEra: 'Rock-cut work suggests Satavahana period'
 routes:
   - ways: ['way/1151984988', 'way/1151984985']
     end: 'Parshuram temple'

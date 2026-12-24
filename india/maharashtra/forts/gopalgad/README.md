@@ -8,6 +8,9 @@ type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/gopalgad/: "Anjanvel fort was built at the mouth of the Vashishti river in Anjanvel village during the Adilshahi period in the 16th century"
+builtByOrEra: 'Adilshahi, 16th century'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Gopalgad'
 plan:
   outline: 'way/1019637856'

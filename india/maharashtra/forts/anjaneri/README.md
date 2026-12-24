@@ -10,6 +10,9 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/anjaneri/: "this fort must have been a delight since the time of Rashtrakut-Chalukyas"
+builtByOrEra: 'Said to date from Rashtrakuta-Chalukya times'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Anjaneri'
 wikidata: 'Q4765772'
 commonsCategory: 'Anjaneri'

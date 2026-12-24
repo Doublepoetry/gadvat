@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/bhairavgad-kothle/: "forts were built in ancient times to keep an eye on the various routes leading to this fort"
+builtByOrEra: 'Ancient; watch fort for Harishchandragad'
 summit: [19.40594, 73.81024] # OSM's fort node; the name also matches the Shirpunje fort's peak, 7.7 km off
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhairavgad%20%28Kothale%29'
 plan:
@@ -34,7 +37,14 @@ routeGrades:
   - grade: 'moderate'
     sources:
       - { url: 'https://durgbharari.in/bhairavgad-kothle/', checked: '2026-12-24' }
+# the text below
+#   https://trekshitiz.com/fort/index.php?slug=bhairavgad_kothale_-fort: "The main aim to build this fort was to keep an eye on the Tolarkhind route of Harishchandragad fort"
+#   https://durgbharari.in/bhairavgad-kothle/: "on the right side, there is a square structure with Bhairoba idol on it"
 ---
+
+## Short description
+
+Watch fort on the Tolar Khind way to Harishchandragad; Bhairoba shrine
 
 ## History
 
@@ -42,11 +52,19 @@ Bhairavgad above Kothale, known locally as Bhairobagad, stands in Akole taluka o
 
 # Marathi
 
+## Short description
+
+हरिश्चंद्रगडाच्या तोलार खिंड वाटेवरचा टेहळणीचा किल्ला; भैरोबाचे ठाणे
+
 ## History
 
 कोथळ्यावरचा भैरवगड, ज्याला स्थानिक लोक भैरोबागड म्हणतात, अकोले तालुक्यात बालाघाट रांगेवर उभा आहे; ही रांग सह्याद्रीची एक उपरांग असून माळशेज घाटापासून पूर्वेकडे पुणे आणि अहिल्यानगर जिल्ह्यांच्या मधून जाते, आणि हा किल्ला हरिश्चंद्रगडाच्या थोडा पूर्वेला आहे. खिरेश्वर (पुणे जिल्हा) आणि कोथळे येथून येणाऱ्या, तोलार खिंडीतून हरिश्चंद्रगडाकडे जाणाऱ्या मुख्य वाटेवर नजर ठेवण्यासाठी तो बांधला गेला, आणि त्या मोठ्या किल्ल्याभोवती असलेल्या चार लहान किल्ल्यांपैकी तो एक आहे. त्याच्या रचनेवरून तो हरिश्चंद्रगडाइतकाच जुना असावा असे दिसते, पण तो कोणी बांधला याची नोंद उपलब्ध नाही, आणि सहा-सात किल्ल्यांचे हेच नाव असल्याने कोणतीही नोंदलेली घटना खात्रीने त्याच्याशी जोडता येत नाही. किल्ल्याची देवता भैरोबा, स्थानिक गावकऱ्यांचा देव; गावकरी शेवटचा टप्पा अनवाणी चढतात; त्याची यात्रा दरवर्षी चैत्रात भरते. गावकरी हा किल्ला देवाचा रथ मानतात, आणि शेजारचा उंच डोंगर, गाढवाचा डोंगर, म्हणजे तो रथ ओढणारे गाढव. अरुंद माथ्यावर मूर्ती आणि वीरगळ असलेले भैरोबाचे ठाणे, कातळात खोदलेली दोन टाकी आणि दोन दगडी दीपमाळा आहेत, आणि पुढे पाच टाक्यांचा एक समूह आणि एका भिंतीचे अवशेष आहेत. खालच्या वाटेजवळ गावलदेवीची एक कोरीव मूर्ती आहे.
 
 # Hindi
+
+## Short description
+
+हरिश्चंद्रगढ़ के तोलार खिंड मार्ग पर निगरानी का किला; भैरोबा का स्थान
 
 ## History
 

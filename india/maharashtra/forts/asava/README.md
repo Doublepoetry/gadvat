@@ -9,12 +9,21 @@ type: 'Hill Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/asawa/: "The Asava fort is believed to have been built by the Bimba king of Mahikavati"
+builtByOrEra: 'Said to be Bimba king of Mahikavati'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Asava%20Fort'
 # the base village the pages name; OpenStreetMap maps no place within 3 km of the start
 #   https://trekshitiz.com/fort/index.php?slug=asawa-fort: "The road is alongside the compound wall of the factory at 850 metres leads to the Baripada village; the base village of the fort."
 #   https://durgbharari.in/asawa/: "At the beginning of the village, an unpaved road is seen on the right leading to the fort."
 startNames: [[null, 'Baripada', 'बारीपाडा']]
+# the text below
+#   https://trekshitiz.com/fort/index.php?slug=asawa-fort: "built in ancient times to oversee the route connecting the country to the ports of Dahanu and Tarapur"
 ---
+
+## Short description
+
+Watch fort above Baripada on the old Dahanu and Tarapur port routes
 
 ## History
 
@@ -22,11 +31,19 @@ Asava, which also goes by the names Visavagad, Visama and Asavagad, crowns a hil
 
 # Marathi
 
+## Short description
+
+डहाणू व तारापूर बंदरांच्या मार्गांवरील, बारीपाड्याच्या वरचा टेहळणीचा किल्ला
+
 ## History
 
 असावा, ज्याला विसावगड, विसामा आणि असावगड अशीही नावे आहेत, बोईसर–चिल्हार रस्त्यावर वरंगडेजवळ बारीपाड्याच्या वरच्या डोंगरावर आहे. प्राचीन काळी सोपारा, डहाणू आणि तारापूर यांसारख्या बंदरांतून सागरापार व्यापार चालत असे, आणि डहाणू व तारापूरला आतल्या प्रदेशाशी जोडणाऱ्या मार्गांवर लक्ष ठेवण्यासाठी हा किल्ला बांधला गेला असे मानले जाते. परंपरेनुसार तो महिकावतीच्या बिंब राजाने बांधला. पुढे तो गुजरातच्या सुलतानाकडे आणि नंतर पोर्तुगीजांकडे गेला; त्यांच्या बांधकामशैलीची छाप चौकोनी बुरुजांत आणि पहारेकऱ्यांच्या देवड्यांत दिसते. 1683 मध्ये, संभाजी महाराजांच्या काळात, मराठ्यांनी तो घेतला, पण लवकरच पोर्तुगीजांनी तो परत मिळवला; अखेर चिमाजी अप्पांनी वसई मोहिमेत तो त्यांच्याकडून घेतला. 1818 मध्ये कॅप्टन डिकिन्सनने तो इंग्रजांसाठी जिंकला. माथ्यावर चुना न वापरता रचलेली दगडी तटबंदी आणि बुरुज, पश्चिमाभिमुख पडका दरवाजा आणि खडकात खोदलेली दोन टाकी आहेत. दक्षिण टोकाला एक मोठा तलाव आहे: त्याची एक बाजू नैसर्गिक कातळाची, तर बाकी तीन घडीव दगडांच्या आहेत, आणि पाणी आत जाण्याआधी गाळ बसावा म्हणून खडकात खड्डे कोरले आहेत. दरवाजाखाली हनुमानाची भग्न मूर्ती पडलेली आहे, आणि आणखी खाली तीन गुहा आहेत.
 
 # Hindi
+
+## Short description
+
+डहाणू और तारापुर बंदरगाहों के रास्तों पर, बारीपाड़ा के ऊपर निगरानी का किला
 
 ## History
 

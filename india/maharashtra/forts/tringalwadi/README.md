@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/tringalwadi/: "From the 10th-century Jain caves at its base, it can be assumed the fort was built around that time."
+builtByOrEra: 'Assumed 10th century, from the Jain caves'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Tringalwadi'
 wikidata: 'Q20575648'
 plan:

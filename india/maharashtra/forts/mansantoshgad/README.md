@@ -9,6 +9,10 @@ type: 'Hill Fort'
 district: 'Sindhudurg'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/manohargad/: "the Manohar–Mansantosh twin forts were constructed at the base during pre-Shivaji times"
+#   https://durgbharari.in/mansantoshgad/: "Though the exact date and builder of the fort are unknown, it is believed that the fort was under Adilshahi control"
+builtByOrEra: 'Pre-Shivaji period; builder unknown'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Mansantoshgad'
 wikidata: 'Q13119641'
 images:

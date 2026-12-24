@@ -12,6 +12,9 @@ type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort: "हा अजुनही चांगल्या स्थितीत असलेला गड, शिलाहार राजा भोज (दुसरा) यांने बांधला होता"
+builtByOrEra: 'Shilahara king Bhoj II'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhudargad'
 wikidata: 'Q97340184'
 commonsCategory: 'Bhudargad Fort'

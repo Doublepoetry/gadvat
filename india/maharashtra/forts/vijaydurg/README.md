@@ -6,10 +6,11 @@ nameHindi: 'विजयदुर्ग'
 locationAccuracy: 'close'
 skipRoutesFrom: ['Vijaydurg']
 type: 'Sea Fort'
+# the district the pages give; the pin is on the district line
+#   https://en.wikipedia.org/wiki/Vijaydurg_Fort: "Vijaydurg fort is located at the tip of the peninsular region of Vijaydurg in Devgad Taluka , of district Sindhudurg"
 district: 'Sindhudurg'
 region: 'Konkan'
 builtByOrEra: 'Shilahara origins; expanded by Shivaji Maharaj'
-checkFlag: 'Pin falls in Ratnagiri district, listed as Sindhudurg'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Vijaydurg_Fort'
 wikidata: 'Q3827850'

@@ -10,6 +10,9 @@ type: 'Hill Fort'
 district: 'Dhule'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/songir/: "it is believed that King Ugrasen of this dynasty built the fort"
+builtByOrEra: 'Said to be Yadava, 12th century'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Songir'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Songir%20(Dhule)-fort'
@@ -26,7 +29,13 @@ plan:
       name: 'Mansion remains'
     - kind: 'bastion'
       name: 'Bastion ruins'
+# the text below
+#   https://trekshitiz.com/fort/index.php?slug=songir: "This fort was built to keep an eye on the Surat-Burhanpur trade route"
 ---
+
+## Short description
+
+Watch-fort on the old Surat-Burhanpur trade road
 
 ## History
 
@@ -34,11 +43,19 @@ Songir, or Suvarnagiri, is a narrow fort on a low hill above Songir town north o
 
 # Marathi
 
+## Short description
+
+सुरत-बऱ्हाणपूर या जुन्या व्यापारी मार्गावरील टेहळणीचा किल्ला
+
 ## History
 
 सोनगीर, किंवा सुवर्णगिरी, हा धुळ्याच्या उत्तरेला सोनगीर गावाच्या वर एका कमी उंचीच्या टेकडीवरील अरुंद किल्ला आहे. तो कोणी बांधला याची नोंद नाही, पण सुरत आणि बऱ्हाणपूर यांच्यामधील जुन्या व्यापारी मार्गावर लक्ष ठेवण्यासाठी तो उभारला गेला. सातवाहन, वाकाटक, चालुक्य, राष्ट्रकूट आणि यादव यांनी एकामागून एक या प्रदेशावर राज्य केले, आणि 1370 पर्यंत किल्ला हिंदूंच्या ताब्यात होता; त्या वर्षी खानदेशचे फारुकी घराणे स्थापन करणाऱ्या मलिक राजाने तो जिंकला. अकबराने फारुकींचा अंत केला तेव्हा किल्लेदार असलेल्या फुलादखानाने मुघलांचे वर्चस्व मान्य केले आणि तो आपल्या पदावर कायम राहिला. 1752 च्या भालकीच्या तहानुसार सोनगीर मराठ्यांकडे आला, आणि पेशव्यांनी तो विंचूरकर घराण्याला दिला; त्यांच्याकडून 1818 मध्ये तो इंग्रजांकडे गेला. त्यानंतर लवकरच सुमारे दोन हजार अरब सैनिकांनी गावावर हल्ला केला, पण कॅप्टन ब्रिग्जने ठेवलेल्या 250 जणांच्या तुकडीने त्यांना पिटाळून लावले. शिल्लक असलेल्या एकमेव दरवाजावर पूर्वी 1575 चा एक संस्कृत शिलालेख होता, ज्यात मानसिंगचा पुत्र उग्रसेन याची स्तुती आहे; तो आता धुळ्याच्या राजवाडे संशोधन केंद्रात ठेवला आहे. पठारावर सती आसरा देवीचे स्थान, पडकी तटबंदी आणि बुरूज, जमिनीखालील कोठारे, सासू-सुनेची विहीर नावाची खूप खोल विहीर आणि एक पायऱ्यांचे कुंड आहे.
 
 # Hindi
+
+## Short description
+
+सूरत-बुरहानपुर के पुराने व्यापार मार्ग पर निगरानी का किला
 
 ## History
 

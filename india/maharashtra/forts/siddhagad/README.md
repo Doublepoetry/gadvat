@@ -13,6 +13,9 @@ type: 'Hill Fort'
 district: 'Thane'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/siddhgad/: "the Shilahara dynasty likely built this fort in the 9th century to guard the Gaydara pass"
+builtByOrEra: 'Likely Shilahara, 9th century'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Siddhagad'
 # Durgbharari: "It takes about three hours to reach the machi from Narivali or Borwadi and an additional
 # hour and a half to ascend to the Balekilla", and "about three hours to reach the machi from Dhaptapada"

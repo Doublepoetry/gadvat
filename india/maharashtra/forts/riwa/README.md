@@ -9,6 +9,10 @@ type: 'Land Fort'
 district: 'Mumbai'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://en.wikipedia.org/wiki/Riwa_Fort: "John Horne, the then Governor of Bombay, had commissioned the construction of this fort"
+#   https://durgbharari.in/kala-killa/: "a stone inscription on it stating that the fort was built in the year 1737"
+builtByOrEra: 'British, 1737 (Governor John Horne)'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Riwa_Fort'
 wikidata: 'Q7338999'
 commonsCategory: 'Riwa Fort'

@@ -9,6 +9,10 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/fort/index.php?slug=sudhagad-fort: "Sudhagad is one of the ancient forts in Sahyadri."
+#   https://trekshitiz.com/fort/index.php?slug=sudhagad-fort: "Sudhagad was included in ‘Swarajya’ in 1648."
+builtByOrEra: 'Ancient fort; in Swarajya from 1648'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Sudhagad'
 wikidata: 'Q7633748'
 commonsCategory: 'Sudhagad'

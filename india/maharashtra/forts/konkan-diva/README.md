@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/kokandiva/: "he created a chain of forts on all sides of Raigad and strengthened the old forts"
+#   https://durgbharari.in/kokandiva/: "One of these forts, Kokandiwa, stands on the top of Kavalya Ghat as the guardian fort of this Ghat and Raigad"
+builtByOrEra: "One of Shivaji's guard forts around Raigad"
 wikipediaLink: 'https://en.wikipedia.org/wiki/Konkan_Diva_Fort'
 wikidata: 'Q60761583'
 ---

@@ -8,9 +8,20 @@ type: 'Hill Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/bhavangad/: "at the beginning of July 1737, two thousand Marathas started the construction of Bhavangad"
+#   https://trekshitiz.com/marathi/fort/index.php?slug=bhavangad-fort: "वसई मोहिमेत १७३७ च्या ऐन पावसाळ्यात २००० मजूरांकडून भवानगडाची उभारणी करण्यात आली"
+builtByOrEra: 'Marathas, 1737 (Vasai campaign)'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Bhavangad_Fort'
 wikidata: 'Q13119581'
+# the text below
+#   https://trekshitiz.com/fort/index.php?slug=bhavangad-fort: "During Vasai campaign the Marathas built this fort to put a check on Portuguese"
+#   https://durgbharari.in/bhavangad/: "Bhavangad fort is situated on a small bushy hill 150 to 200 feet high at a distance of about 3 km from the shores of Kelve"
 ---
+
+## Short description
+
+Maratha fort of the 1737 Vasai campaign on a low hill 3 km from Kelve
 
 ## History
 
@@ -18,11 +29,19 @@ Bhavangad occupies a low wooded hill about three kilometres inland from Kelve, o
 
 # Marathi
 
+## Short description
+
+1737 च्या वसई मोहिमेत केळव्याजवळच्या टेकडीवर मराठ्यांनी बांधलेला किल्ला
+
 ## History
 
 भवानगड केळव्याच्या किनाऱ्यापासून सुमारे तीन किलोमीटर आत, कमी उंचीच्या झाडीभरल्या टेकडीवर आहे, आणि तेथून दांडा खाडी दिसते. वसईच्या किल्ल्यातून पोर्तुगीज शिरगाव, माहीम आणि केळवे येथील किल्ल्यांच्या साखळीद्वारे हा किनारा ताब्यात ठेवत. त्यांनी लोकांवर केलेल्या अत्याचारांमुळे पेशवे सरकारने 1737 मध्ये वसई मोहीम सुरू केली; तिचे नेतृत्व चिमाजी अप्पांकडे होते, आणि सोबत गंगाजी नाईक, शंकराजी फडके आणि बाजी रेठरेकर होते. याच मोहिमेदरम्यान, भर पावसाळ्यात, दोन हजार कामगारांच्या साहाय्याने मराठ्यांनी भवानगड उभारला; पेशवे दप्तरानुसार काम जुलै 1737 च्या सुरुवातीला सुरू झाले. धारावीसह या किल्ल्याचा उद्देश एडवण, कोरे, मथाणे आणि उसरणी येथून पोर्तुगीजांना होणारा पुरवठा तोडणे हा होता. मोहिमेनंतर हा भाग मराठ्यांकडेच राहिला आणि 1818 मध्ये इंग्रजांकडे गेला. घाईने बांधल्यामुळे त्याच्या भिंती चुना न वापरता रचलेल्या दगडांच्या आहेत; फक्त बालेकिल्ल्याच्या दरवाजाला चुना वापरला असून त्याच्या बाजूला पहारेकऱ्यांच्या देवड्या आहेत. सुमारे एक एकरात आठ लहान बुरुज आणि खडकात खोदलेले एक चौकोनी टाके आहे, आणि उतारावर कातळात कोरलेल्या गुहा आहेत. किल्ल्याचे दैवत भवानगडेश्वर रूपातील शिव आहे; त्याचे मंदिर 1917 मध्ये बांधले गेले, नंतर त्याचा जीर्णोद्धार झाला, आणि महाशिवरात्रीला तेथे मोठी मिरवणूक निघते.
 
 # Hindi
+
+## Short description
+
+1737 के वसई अभियान में केलवे के पास की पहाड़ी पर मराठों का बनाया किला
 
 ## History
 

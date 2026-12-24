@@ -10,6 +10,9 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://en.wikipedia.org/wiki/Kothaligad: "The cave and the temple carvings date back to the 13th century"
+builtByOrEra: 'Cave and carvings date to the 13th century'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kothaligad'
 wikidata: 'Q6433988'
 commonsCategory: 'Kothaligad'

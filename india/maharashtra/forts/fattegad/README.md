@@ -10,6 +10,10 @@ type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/fattegad/: "Fattegad was built by Kharyat Khan after Shivaji Maharaj’s period, while others believe that both these forts were built during the reign of Chhatrapati Shahu Maharaj"
+#   https://trekshitiz.com/marathi/fort/index.php?slug=fattegad-fort: "फत्तेगडाची उभारणी खर्यातखान याने केली व त्याची निर्मिती शिवकालानंतरची असावी असे मानतात"
+builtByOrEra: "Said to be after Shivaji's period"
 wikipediaLink: 'https://en.wikipedia.org/wiki/Fattegad'
 wikidata: 'Q13119026'
 plan:

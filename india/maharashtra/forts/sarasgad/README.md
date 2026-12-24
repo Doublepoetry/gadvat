@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://mr.wikipedia.org/wiki/सरसगड: "यावरून हा किल्ला सातवाहनांच्या काळातील असल्याचे दिसून येते"
+builtByOrEra: 'Appears to be Satavahana period'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sarasgad'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Sarasgad-fort'

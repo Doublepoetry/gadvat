@@ -12,6 +12,9 @@ type: 'Land Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/kharda/: "bears a Marathi inscription stating that the fort was built in 1743 by Sardar Sultanrao Nimbalkar"
+builtByOrEra: 'Sultanrao Nimbalkar, 1743'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kharda/Shivpattan%20Fort'
 wikidata: 'Q97142727'
 plan:

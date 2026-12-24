@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/birwadi/: "Shivaji Raje built the fort of Birwadi around 1658 after conquering Dandarajapuri from Siddi in 1661"
+#   https://en.wikipedia.org/wiki/Birwadi_fort: "In 1648, this fort was built by Shivaji Maharaj"
+builtByOrEra: 'Shivaji Maharaj, mid-17th century'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Birwadi_fort'
 wikidata: 'Q24943477'
 commonsCategory: 'Birwadi Fort'

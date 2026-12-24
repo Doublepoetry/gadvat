@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/kamalgad/: "Kamalgad is believed to be among the forts built by Bhoj Shilahar of Panhala in this area"
+builtByOrEra: 'Said to be Bhoj Shilahara of Panhala'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kamalgad'
 wikidata: 'Q6355699'
 commonsCategory: 'Kamalgad Fort'
@@ -15,11 +18,14 @@ plan:
   outline: 'way/1216423340'
   paths:
     - 'way/1150729988'
+# the text below
+#   https://durgbharari.in/kamalgad/: "Due to the red moist soil, this well is known as"
+#   https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort: "हीच ती गेरूची किंवा कावेची विहीर"
 ---
 
 ## Short description
 
-Near Wai; deep well (Kavdichi Vihir)
+Near Wai; deep well (Kavechi Vihir)
 
 ## History
 
@@ -29,7 +35,7 @@ Kamalgad rises in the old Wai pargana on the ridge that parts the Valki valley, 
 
 ## Short description
 
-वाईजवळ; खोल विहीर (कावडीची विहीर)
+वाईजवळ; खोल विहीर (कावेची विहीर)
 
 ## History
 
@@ -39,7 +45,7 @@ Kamalgad rises in the old Wai pargana on the ridge that parts the Valki valley, 
 
 ## Short description
 
-वाई के पास; गहरा कुआँ (कावडीची विहीर)
+वाई के पास; गहरा कुआँ (कावेची विहीर)
 
 ## History
 

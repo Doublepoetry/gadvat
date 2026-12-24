@@ -5,9 +5,11 @@ nameMarathi: 'कुंजरगड'
 nameHindi: 'कुंजरगढ़'
 locationAccuracy: 'approx'
 type: 'Hill Fort'
+# the district the pages give; the pin is on the district line
+#   https://en.wikipedia.org/wiki/Kunjargad: "The fort is in Akole taluka in Ahmednagar district in Maharashtra"
+#   https://durgbharari.in/kunjargad/: "Akole Taluka in Ahmednagar district is rich in forts, and Harishchandragad is perhaps the favourite among trekkers"
 district: 'Ahilyanagar'
 region: 'North Maharashtra'
-checkFlag: 'Pin falls in Pune district, listed as Ahilyanagar'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kunjargad'
 wikidata: 'Q20573276'

@@ -11,6 +11,10 @@ type: 'Land Fort'
 district: 'Akola'
 region: 'Vidarbha'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/akola/: "Abdul Latif completed the construction of the fort in 1698 under the supervision of Asad Khan"
+#   https://durgbharari.in/akola/: "In 1697, Asad Khan, the Diwan of Aurangzeb, received the Akola Village as an Award and he built strong fortifications"
+builtByOrEra: "Asad Khan, Aurangzeb's diwan, 1697-1698"
 wikipediaLink: 'https://en.wikipedia.org/wiki/Akola_Fort'
 wikidata: 'Q4701516'
 commonsCategory: 'Akola Fort'

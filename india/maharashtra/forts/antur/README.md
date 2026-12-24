@@ -9,6 +9,9 @@ type: 'Hill Fort'
 district: 'Chhatrapati Sambhajinagar'
 region: 'Marathwada'
 notable: false
+# builder or period, as the page has it
+#   https://en.wikipedia.org/wiki/Antur_Fort: "The fort was built about the middle of the 15th century by a Maratha Chief and was named after him"
+builtByOrEra: 'Maratha chief, mid-15th century'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Antur%20Fort'
 wikidata: 'Q24908268'
 commonsCategory: 'Antur Fort'

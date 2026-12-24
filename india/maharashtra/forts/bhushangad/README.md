@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/fort/index.php?slug=Bhushangad-fort: "Bhushangad fort was built by the King of Devgiri Singhan II (1210-1247). Chhatrapati Shivaji Maharaj won this fort from Adilshah in 1676 and re-built it"
+builtByOrEra: 'Yadava king Singhan II; rebuilt 1676'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Bhushangad'
 wikidata: 'Q4902228'
 commonsCategory: 'Bhushangad'

@@ -9,6 +9,10 @@ district: 'Ratnagiri'
 region: 'Konkan'
 altitude: 11
 notable: false
+# builder or period, as the page has it
+#   https://web.archive.org/web/2012/http://cultural.maharashtra.gov.in/english/gazetteer/RATNAGIRI/places_Harnai.html: "According to one account they were built by Shahu in 1710 to overawe Suvarnadurg"
+#   https://web.archive.org/web/2012/http://cultural.maharashtra.gov.in/english/gazetteer/RATNAGIRI/places_Harnai.html: "According to another account they were built in 1700 by Khairat Khan, the Habshi of Janjira"
+builtByOrEra: 'Early 18th century; accounts differ on who'
 wikipediaLink: 'https://mr.wikipedia.org/wiki/%E0%A4%95%E0%A4%A8%E0%A4%95%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%97'
 ---
 

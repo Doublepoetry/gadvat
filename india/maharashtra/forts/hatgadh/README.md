@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/hatgad/: "The fort, which has been in existence since the 13th century"
+builtByOrEra: 'In existence since the 13th century'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Hatgadh_Fort'
 wikidata: 'Q20586402'
 ---

@@ -14,9 +14,19 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/kanchana/: "forts may have been built in ancient times to control trade passing through the Kanchanbari pass in Baglan"
+builtByOrEra: 'May have been built in ancient times'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kanchana_Fort'
 wikidata: 'Q97486855'
+# the text below
+#   https://durgbharari.in/kanchana/: "Kanchana and Manchana are two separate peaks on the same hill. Some consider them a single fort, while others see them as twin forts"
+#   https://durgbharari.in/kanchana/: "reached the Kanchanbari area. On 17 October 1670, the battle began in the morning"
 ---
+
+## Short description
+
+Twin of Manchana above the Kanchanbari pass, scene of the 1670 battle
 
 ## History
 
@@ -24,11 +34,19 @@ Kanchana stands on the Ajanta-Satmal range in Deola taluka, on a hill it shares 
 
 # Marathi
 
+## Short description
+
+कांचनबारी खिंडीच्या वरचा मंचनाचा जुळा किल्ला; 1670 च्या लढाईचे ठिकाण
+
 ## History
 
 कांचना देवळा तालुक्यात अजिंठा-सातमाळा रांगेवर, मंचनाबरोबर सामायिक असलेल्या डोंगरावर उभा आहे; दोन्ही शिखरांच्या वाटा वेगळ्या आहेत आणि त्यांना जुळे किल्ले मानले जाते. खालच्या कांचनबारी खिंडीतून जाणाऱ्या व्यापारावर नजर ठेवण्यासाठी ते बहुधा प्राचीन काळी बांधले गेले. एका नाथ कथेनुसार, गोरक्षनाथांनी आपले शिष्य मच्छिंद्रनाथ यांचा लोभ दूर करण्यासाठी डोंगर सोन्याचा केला, आणि त्यावरून त्याला कांचना, म्हणजे सोनेरी, हे नाव पडले. इंद्राईवरील फारसी शिलालेखात अलावर्दीखानाने 1636 मध्ये शहाजहानसाठी घेतलेल्या किल्ल्यांमध्ये कांचनाचे नाव आहे. ऑक्टोबर 1670 मध्ये शिवाजी महाराज सुरतेची दुसरी लूट करून परत येत असताना मुघल सरदार दाऊदखान आणि इखलासखान कांचनबारी परिसरात त्यांच्या सैन्याला भिडले, आणि 17 ऑक्टोबर रोजी, शिवाजी महाराजांनी स्वतः प्रतापराव गुजर आणि मोरोपंत पिंगळे यांच्यासह नेतृत्व केलेल्या सहा तासांच्या लढाईत मराठ्यांनी त्यांचा धुव्वा उडवला; या लढाईला वणी-दिंडोरीची लढाई असेही म्हणतात. जून 1818 मध्ये इंग्रजांनी कांचना घेतला. शिखराखालच्या एका गुहेत खडकात खोदलेली दहा टाकी आहेत, आणि दोन शिखरांमधील बेचक्यातल्या एका कोनाड्यात हनुमानाचे झिजलेले कोरीव शिल्प आहे. लहान गुहा, एक खांबांची गुहा, अरुंद माथ्यावरील सात टाकी आणि दोन कबरी टिकून आहेत.
 
 # Hindi
+
+## Short description
+
+कांचनबारी दर्रे के ऊपर मंचना का जुड़वाँ किला; 1670 की लड़ाई का स्थल
 
 ## History
 

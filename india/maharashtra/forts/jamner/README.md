@@ -13,7 +13,14 @@ notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Jamner%20Fort'
 plan:
   outline: 'way/1246963205'
+# the text below
+#   https://web.archive.org/web/2012/http://cultural.maharashtra.gov.in/english/gazetteer/JALGAON/places_Jamner.html: "Formerly, it was surrounded with walls and with a good fort which is not in existence now"
+#   https://web.archive.org/web/2012/http://cultural.maharashtra.gov.in/english/gazetteer/JALGAON/places_Jamner.html: "speaks of it as a village by a stream with a walled fort in good repair"
 ---
+
+## Short description
+
+Walled town's fort, in good repair in 1750, that no longer stands
 
 ## History
 
@@ -21,11 +28,19 @@ Jamner, the headquarters of Jamner taluka in Jalgaon district, lies on the Kang 
 
 # Marathi
 
+## Short description
+
+तटबंदीच्या गावातील किल्ला; 1750 मध्ये सुस्थितीत, आज अस्तित्वात नाही
+
 ## History
 
 जामनेर हे जळगाव जिल्ह्यातील जामनेर तालुक्याचे मुख्य ठिकाण कांग नदीच्या काठी, धुळ्याच्या पूर्वेस सुमारे साठ मैलांवर आहे. एके काळी गावाभोवती तटबंदी होती आणि गावात एक चांगला किल्ला होता, आणि 1750 मध्ये लिहिताना टिफेनथालरने त्याचे वर्णन एका ओढ्याकाठचे गाव असे केले, ज्याचा तटबंदीचा किल्ला चांगल्या स्थितीत होता. किल्ला कोणी बांधला याची नोंद उरलेली नाही, आणि साधनांमध्ये तो कोणाच्या ताब्यात होता याचा किंवा त्यासाठी झालेल्या कोणत्याही वेढ्याचा उल्लेख नाही. इंग्रजांच्या काळात मामलेदार आणि मुख्य कॉन्स्टेबल यांच्या कचेऱ्या जुन्या किल्ल्यातच होत्या, तर पूना हॉर्सच्या एका तुकडीची छावणी गावाबाहेर होती. नंतरचे जिल्हा गॅझेटियर लिहिले गेले त्या वेळी किल्ला अस्तित्वात नाही असे सांगितले गेले, आणि कोणत्याही साधनात शिल्लक दरवाजा, बुरूज किंवा शिलालेखाचे वर्णन नाही. चौरस बांधणीची काही भक्कम घरे उरली होती; त्यांतील सर्वांत चांगले म्हणजे देशमुखांचा वाडा. नदीकडील दरवाजाजवळ विठोबाचे मंदिर होते; त्याच्या समोर एक कमान होती, जिच्यावर एके काळी एक खोली होती; पुढे तेथे वाचनालय होते. गावाच्या पूर्वेस एक मोठी विहीर आणि राम मंदिर हे रामाचे देऊळ आहे.
 
 # Hindi
+
+## Short description
+
+परकोटे वाले नगर का किला; 1750 में अच्छी हालत में, अब मौजूद नहीं
 
 ## History
 

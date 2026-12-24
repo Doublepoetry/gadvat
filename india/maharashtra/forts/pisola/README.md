@@ -10,6 +10,9 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/pisol/: "It is believed that in the 13th century, the fort was constructed by Gavli Raja Mahesh"
+builtByOrEra: 'Believed Gavli king Mahesh, 13th century'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Pisola_fort'
 wikidata: 'Q51764657'
 commonsCategory: 'Pisola Fort'

@@ -9,6 +9,9 @@ type: 'Hill Fort'
 district: 'Dhule'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://en.wikipedia.org/wiki/Laling_fort: "the fort is supposed to have been built during the reign of the first of the Faruqi Kings"
+builtByOrEra: 'Supposed built under the first Faruqi king'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Laling%20fort'
 plan:
   outline: 'way/20000000490' # our trace, in shared/patch.osc

@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/madhumakrandgad/: "It is not known who originally built Madhu-Makarandgad, but the pillar-supported cistern suggests the fort existed since ancient times."
+builtByOrEra: 'Builder unknown; pre-Shivaji period'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Makrandgad'
 wikidata: 'Q38251281'
 ---

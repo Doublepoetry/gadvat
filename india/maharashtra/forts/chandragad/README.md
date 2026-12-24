@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/chandragad/: "Chandrarao was the title of the More family who ruled this valley of Jawali for generations. Chandra Rao built this fort in the valley of Jawali and named it Chandragad"
+builtByOrEra: 'Chandrarao More of Jawali'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Chandragad_Fort'
 wikidata: 'Q13117071'
 plan:

@@ -9,6 +9,11 @@ type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/marathi/fort/index.php?slug=gagangad-fort: "गगनगड उभारणीचे श्रेय शिलाहार शाखेतील अखेरचा राजा दुसरा भोज याच्याकडे जाते"
+#   https://en.wikipedia.org/wiki/Gagangad: "It was built in 1190"
+#   https://durgbharari.in/gagangad/: "the Gagangad fort was built in the 12th century on a hill in the Sahyadri range"
+builtByOrEra: 'Shilahara king Bhoja II, 1190'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Gagangad'
 wikidata: 'Q24910495'
 plan:

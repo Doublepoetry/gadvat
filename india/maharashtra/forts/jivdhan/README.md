@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/jivdhan/: "they constructed forts of Jivdhan, Chavand, Hadsar, Nimgiri, and Shivneri on the banks of river Kukdi"
+builtByOrEra: 'Satavahana period'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Jivdhan'
 wikidata: 'Q6203460'
 commonsCategory: 'Jivdhan Fort'

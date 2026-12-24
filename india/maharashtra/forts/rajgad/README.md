@@ -15,6 +15,10 @@ district: 'Pune'
 region: 'Western Maharashtra'
 altitude: 1376
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/fort/index.php?slug=rajgad-fort: "somewhere during the period from 1646 to 1647, Shivaji Maharaj conquered this fort along with Torna. He undertook major reconstruction work of the fort"
+#   https://trekshitiz.com/fort/index.php?slug=rajgad-fort: "Rajgad was initially known as ‘Murumbdev’ during the Bahamani regime"
+builtByOrEra: 'Shivaji Maharaj, 1646-47; older Murumbdev'
 routes:
   - ways: ['way/772034046']
     # OSM's way stops below the north wall; the last stretch to Chor Darwaza, on Esri World Imagery
@@ -210,6 +214,8 @@ images:
     caption: 'Rajgad'
     captionMarathi: 'राजगड'
     captionHindi: 'राजगढ़'
+# the text below
+#   https://trekshitiz.com/marathi/fort/index.php?slug=rajgad-fort: "चंद्र टाक्याच्या बाजुला ब्रम्हर्षी ऋषींचे मंदिर आणि पाण्याची टाकी आहे"
 ---
 
 ## Short description
@@ -222,7 +228,7 @@ Shivaji Maharaj's first capital, about 25 years
 
 ## History
 
-Rajgad began as Murumbdev, a hill the young Shivaji took in the 1640s and rebuilt as his seat. With a walled citadel on the summit and three long machis, Padmavati, Suvela and Sanjivani, each with its own walls and gates, it could be held from every side, and for about 25 years it was the capital of the new Maratha state. His wife Saibai died at Rajgad in 1659, a few months before his meeting with Afzal Khan at Pratapgad, and his son Rajaram was born here in 1670. After his escape from Agra in 1666, it was to Rajgad that Shivaji came home. In the early 1670s the capital moved to Raigad, larger and more remote, but Rajgad stayed a key fort. The Mughals under Aurangzeb took it in 1704 after a long siege and renamed it Nabishahgad; the Marathas won it back in 1707. The fort's main deity is the goddess Padmavati, whose temple on Padmavati machi, restored in 2002, holds three idols, one of them credited to Shivaji. The Rameshwar and Brahmeshwar temples to Shiva and Janani Mata's shrine remain, as do the Pali and Gunjavane gates, the Chor Darwaza and the Balekilla walls.
+Rajgad began as Murumbdev, a hill the young Shivaji took in the 1640s and rebuilt as his seat. With a walled citadel on the summit and three long machis, Padmavati, Suvela and Sanjivani, each with its own walls and gates, it could be held from every side, and for about 25 years it was the capital of the new Maratha state. His wife Saibai died at Rajgad in 1659, a few months before his meeting with Afzal Khan at Pratapgad, and his son Rajaram was born here in 1670. After his escape from Agra in 1666, it was to Rajgad that Shivaji came home. In the early 1670s the capital moved to Raigad, larger and more remote, but Rajgad stayed a key fort. The Mughals under Aurangzeb took it in 1704 after a long siege and renamed it Nabishahgad; the Marathas won it back in 1707. The fort's main deity is the goddess Padmavati, whose temple on Padmavati machi, restored in 2002, holds three idols, one of them credited to Shivaji. The Rameshwar temple to Shiva, the temple of the sage Brahmarshi and Janani Mata's shrine remain, as do the Pali and Gunjavane gates, the Chor Darwaza and the Balekilla walls.
 
 # Marathi
 
@@ -236,7 +242,7 @@ Rajgad began as Murumbdev, a hill the young Shivaji took in the 1640s and rebuil
 
 ## History
 
-राजगडचे मूळ नाव मुरुंबदेव. 1640 च्या दशकात तरुण शिवाजी महाराजांनी हा डोंगर घेतला आणि आपले ठाणे म्हणून तो नव्याने बांधला. शिखरावर तटबंदीचा बालेकिल्ला आणि पद्मावती, सुवेळा व संजीवनी या तीन लांब माच्या, प्रत्येकीला स्वतःची तटबंदी आणि दरवाजे, यांमुळे तो प्रत्येक बाजूने लढवता येत असे, आणि सुमारे 25 वर्षे तो नव्या मराठा राज्याची राजधानी होता. प्रतापगडावर अफजलखानाला भेटण्याच्या काही महिने आधी, 1659 मध्ये, महाराजांच्या पत्नी सईबाई यांचे राजगडावर निधन झाले, आणि 1670 मध्ये त्यांचे पुत्र राजाराम यांचा जन्म येथेच झाला. 1666 मध्ये आग्र्याहून सुटका झाल्यावर महाराज परतले ते राजगडावरच. 1670 च्या दशकाच्या सुरुवातीला राजधानी अधिक मोठ्या आणि दुर्गम रायगडावर गेली, पण राजगड महत्त्वाचा किल्ला राहिला. औरंगजेबाच्या मुघलांनी दीर्घ वेढ्यानंतर 1704 मध्ये तो जिंकला आणि त्याचे नाव नबीशाहगड ठेवले; 1707 मध्ये मराठ्यांनी तो परत मिळवला. किल्ल्याची मुख्य देवता पद्मावती देवी. पद्मावती माचीवरील तिच्या मंदिराचा 2002 मध्ये जीर्णोद्धार झाला; तेथे तीन मूर्ती आहेत, त्यांपैकी एक शिवाजी महाराजांनी स्थापन केली असे मानले जाते. रामेश्वर आणि ब्रह्मेश्वर ही शिवमंदिरे आणि जननी मातेचे स्थान आजही आहे, तसेच पाली आणि गुंजवणे दरवाजे, चोर दरवाजा आणि बालेकिल्ल्याची तटबंदीही.
+राजगडचे मूळ नाव मुरुंबदेव. 1640 च्या दशकात तरुण शिवाजी महाराजांनी हा डोंगर घेतला आणि आपले ठाणे म्हणून तो नव्याने बांधला. शिखरावर तटबंदीचा बालेकिल्ला आणि पद्मावती, सुवेळा व संजीवनी या तीन लांब माच्या, प्रत्येकीला स्वतःची तटबंदी आणि दरवाजे, यांमुळे तो प्रत्येक बाजूने लढवता येत असे, आणि सुमारे 25 वर्षे तो नव्या मराठा राज्याची राजधानी होता. प्रतापगडावर अफजलखानाला भेटण्याच्या काही महिने आधी, 1659 मध्ये, महाराजांच्या पत्नी सईबाई यांचे राजगडावर निधन झाले, आणि 1670 मध्ये त्यांचे पुत्र राजाराम यांचा जन्म येथेच झाला. 1666 मध्ये आग्र्याहून सुटका झाल्यावर महाराज परतले ते राजगडावरच. 1670 च्या दशकाच्या सुरुवातीला राजधानी अधिक मोठ्या आणि दुर्गम रायगडावर गेली, पण राजगड महत्त्वाचा किल्ला राहिला. औरंगजेबाच्या मुघलांनी दीर्घ वेढ्यानंतर 1704 मध्ये तो जिंकला आणि त्याचे नाव नबीशाहगड ठेवले; 1707 मध्ये मराठ्यांनी तो परत मिळवला. किल्ल्याची मुख्य देवता पद्मावती देवी. पद्मावती माचीवरील तिच्या मंदिराचा 2002 मध्ये जीर्णोद्धार झाला; तेथे तीन मूर्ती आहेत, त्यांपैकी एक शिवाजी महाराजांनी स्थापन केली असे मानले जाते. रामेश्वराचे शिवमंदिर, ब्रह्मर्षी ऋषींचे मंदिर आणि जननी मातेचे स्थान आजही आहे, तसेच पाली आणि गुंजवणे दरवाजे, चोर दरवाजा आणि बालेकिल्ल्याची तटबंदीही.
 
 # Hindi
 
@@ -250,4 +256,4 @@ Rajgad began as Murumbdev, a hill the young Shivaji took in the 1640s and rebuil
 
 ## History
 
-राजगढ़ का मूल नाम मुरुंबदेव था। 1640 के दशक में युवा शिवाजी ने यह पहाड़ी ली और इसे अपने ठिकाने के रूप में फिर से बनवाया। शिखर पर परकोटे से घिरा बाला किला और तीन लंबी माचियाँ, पद्मावती, सुवेला और संजीवनी, जिनमें से हर एक की अपनी दीवारें और दरवाज़े थे, इसे हर ओर से बचाए रखने लायक बनाती थीं, और लगभग 25 वर्ष तक यह नए मराठा राज्य की राजधानी रहा। प्रतापगढ़ में अफ़ज़ल ख़ान से उनकी भेंट के कुछ महीने पहले, 1659 में, उनकी पत्नी सईबाई का निधन राजगढ़ पर हुआ, और 1670 में उनके पुत्र राजाराम का जन्म यहीं हुआ। 1666 में आगरा से निकल भागने के बाद शिवाजी लौटकर राजगढ़ ही आए। 1670 के दशक की शुरुआत में राजधानी अधिक बड़े और दुर्गम रायगढ़ में चली गई, पर राजगढ़ एक प्रमुख किला बना रहा। औरंगज़ेब के अधीन मुग़लों ने लंबी घेराबंदी के बाद 1704 में इसे जीत लिया और इसका नाम नबीशाहगढ़ रखा; 1707 में मराठों ने इसे वापस ले लिया। किले की मुख्य देवी पद्मावती हैं। पद्मावती माची पर उनके मंदिर का 2002 में जीर्णोद्धार हुआ; इसमें तीन मूर्तियाँ हैं, जिनमें से एक की स्थापना शिवाजी द्वारा मानी जाती है। शिव के रामेश्वर और ब्रह्मेश्वर मंदिर और जननी माता का स्थान आज भी हैं, साथ ही पाली और गुंजवणे दरवाज़े, चोर दरवाज़ा और बाला किले की दीवारें भी।
+राजगढ़ का मूल नाम मुरुंबदेव था। 1640 के दशक में युवा शिवाजी ने यह पहाड़ी ली और इसे अपने ठिकाने के रूप में फिर से बनवाया। शिखर पर परकोटे से घिरा बाला किला और तीन लंबी माचियाँ, पद्मावती, सुवेला और संजीवनी, जिनमें से हर एक की अपनी दीवारें और दरवाज़े थे, इसे हर ओर से बचाए रखने लायक बनाती थीं, और लगभग 25 वर्ष तक यह नए मराठा राज्य की राजधानी रहा। प्रतापगढ़ में अफ़ज़ल ख़ान से उनकी भेंट के कुछ महीने पहले, 1659 में, उनकी पत्नी सईबाई का निधन राजगढ़ पर हुआ, और 1670 में उनके पुत्र राजाराम का जन्म यहीं हुआ। 1666 में आगरा से निकल भागने के बाद शिवाजी लौटकर राजगढ़ ही आए। 1670 के दशक की शुरुआत में राजधानी अधिक बड़े और दुर्गम रायगढ़ में चली गई, पर राजगढ़ एक प्रमुख किला बना रहा। औरंगज़ेब के अधीन मुग़लों ने लंबी घेराबंदी के बाद 1704 में इसे जीत लिया और इसका नाम नबीशाहगढ़ रखा; 1707 में मराठों ने इसे वापस ले लिया। किले की मुख्य देवी पद्मावती हैं। पद्मावती माची पर उनके मंदिर का 2002 में जीर्णोद्धार हुआ; इसमें तीन मूर्तियाँ हैं, जिनमें से एक की स्थापना शिवाजी द्वारा मानी जाती है। शिव का रामेश्वर मंदिर, ब्रह्मर्षि ऋषि का मंदिर और जननी माता का स्थान आज भी हैं, साथ ही पाली और गुंजवणे दरवाज़े, चोर दरवाज़ा और बाला किले की दीवारें भी।

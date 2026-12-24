@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Thane'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/fort/index.php?slug=mahuli-fort: "The creator of this fort is unknown. In 1485 this place came under rule of Malik Ahmed who was the founder of Nijamshahi."
+builtByOrEra: 'Builder unknown; Nizam Shahi from 1485'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Mahuli'
 wikidata: 'Q97309169'
 commonsCategory: 'Mahuli Fort'

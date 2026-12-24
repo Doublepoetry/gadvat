@@ -6,9 +6,10 @@ nameHindi: 'महिपतगढ़'
 coordinates: [17.83977, 73.49878]
 locationAccuracy: 'approx'
 type: 'Hill Fort'
+# the district the pages give; the pin is on the district line
+#   https://durgbharari.in/mahipatgad/: "about 25 km from Khed, the taluka headquarters in Ratnagiri district"
 district: 'Ratnagiri'
 region: 'Konkan'
-checkFlag: 'Pin falls in Raigad district, listed as Ratnagiri'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Mahipatgad'
 wikidata: 'Q24950045'

@@ -9,6 +9,10 @@ type: 'Hill Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/fort/index.php?slug=palgad-fort: "Palgad was built by Shivaji Maharaj."
+#   https://durgbharari.in/palgad/: "It is believed that this fort was built by Chhatrapati Shivaji Maharaj."
+builtByOrEra: 'Shivaji Maharaj'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Palgad'
 # the base village the pages name; OpenStreetMap maps no place within 3 km of the start
 #   https://trekshitiz.com/marathi/fort/index.php?slug=palgad-fort: "किल्लेमाची या पालगडच्या पायथ्याशी असलेल्या गावात पोहोचल्यावर गावातूनच एक डांबरी रस्ता गडाकडे जातो."

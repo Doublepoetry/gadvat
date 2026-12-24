@@ -8,6 +8,9 @@ type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/vijaygad/: "The exact date and builder of Vijaygad are unknown, but its construction predates Shivaji"
+builtByOrEra: "Builder unknown; predates Shivaji's era"
 wikipediaLink: 'https://en.wikipedia.org/wiki/Vijaygad_Fort'
 wikidata: 'Q13121107'
 ---

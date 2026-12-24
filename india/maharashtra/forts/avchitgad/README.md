@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/avchitgad/: "The fort of Avchitgad seems to have been built as a military outpost during the Shilahar period"
+#   https://durgbharari.in/avchitgad/: "Shivaji Maharaj's army conquered the fort from Adilshah in 1658. The fort was militarily rebuilt"
+builtByOrEra: 'Said to be Shilahara; rebuilt after 1658'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Avchitgad'
 wikidata: 'Q4827896'
 commonsCategory: 'Avchitgad'

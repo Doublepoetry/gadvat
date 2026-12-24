@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/vasota/: "It is believed to have been built during the reign of Shilahara King Bhoj II"
+#   https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort: "हा किल्ला शिलाहारकालीन असावा"
+builtByOrEra: 'Said to be Shilahara king Bhoj II, 1178-1193'
 routes:
   - ways: ['way/1151186470', 'way/158629511']
     end: 'Main gate'

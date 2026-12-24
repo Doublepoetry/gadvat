@@ -9,6 +9,9 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/marathi/fort/index.php?slug=korigad-fort: "गडावरील गुहा गड प्राचीन असल्याचे सिध्द करतात. इ.स. १४८६ मध्ये हा किल्ला निजामाने कोळी राजाकडून जिंकला"
+builtByOrEra: 'Ancient; taken by the Nizam Shahi in 1486'
 routes:
   - ways: ['way/96974836', 'way/96974863', 'way/96974917']
     end: 'Ganesh Darwaza'

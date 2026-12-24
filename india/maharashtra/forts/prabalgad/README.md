@@ -10,6 +10,9 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/fort/index.php?slug=prabalgad-fort: "The fort might have been built on this hill during the Bahamani era"
+builtByOrEra: 'May have been built in the Bahmani era'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Prabalgad'
 wikidata: 'Q7237204'
 commonsCategory: 'Prabalgad'

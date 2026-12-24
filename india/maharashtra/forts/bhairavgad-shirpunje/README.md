@@ -9,12 +9,23 @@ locationAccuracy: 'close'
 summit: [19.46907, 73.78066]
 skipRoutesFrom: ['Moroshiwadi']
 type: 'Hill Fort'
+# the district the pages give; the pin is on the district line
+#   https://durgbharari.in/bhairavgad-shirpunje/: "Harishchandragad fort in Akole Taluka of Ahmednagar district is a favorite fort of trekkers"
 district: 'Ahilyanagar'
 region: 'North Maharashtra'
-checkFlag: 'Pin falls in Thane district, listed as Ahilyanagar'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/bhairavgad-shirpunje/: "forts were built in ancient times to keep an eye on the various routes leading to Harishchandragad and its region"
+builtByOrEra: 'Ancient; watch fort for Harishchandragad'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhairavgad%20%28Shirpunje%29'
+# the text below
+#   https://durgbharari.in/bhairavgad-shirpunje/: "Bhairavgad fort was built between the villages of Shirpunje and Kumshet on the way to Harishchandragad via Rajur to keep an eye on the Mula river valley"
+#   https://durgbharari.in/bhairavgad-shirpunje/: "The cave has two halls, one with a five-foot-tall equestrian statue of Bhairoba"
 ---
+
+## Short description
+
+Watch fort on the Rajur way to Harishchandragad, with a Bhairoba cave
 
 ## History
 
@@ -22,11 +33,19 @@ Bhairavgad of Shirpunje, known locally as Bhairobagad, rises behind Shirpunje vi
 
 # Marathi
 
+## Short description
+
+हरिश्चंद्रगडाच्या राजूर वाटेवरचा टेहळणीचा किल्ला; भैरोबाची गुहा
+
 ## History
 
 शिरपुंजेचा भैरवगड, ज्याला स्थानिक लोक भैरोबागड म्हणतात, अकोले तालुक्यात शिरपुंजे गावामागे, हरिश्चंद्रगडाच्या उत्तरेकडील डोंगरांत आणि कळसूबाई-हरिश्चंद्रगड अभयारण्याच्या आत उभा आहे. कुंजरगड, कलाडगड आणि कोथळ्यावरचा भैरवगड यांच्यासह हा चार लहान किल्ल्यांपैकी एक आहे, जे हरिश्चंद्रगडाकडे जाणाऱ्या वाटांवर नजर ठेवण्यासाठी प्राचीन काळी बांधले गेले असे सांगितले जाते, आणि हा किल्ला राजूरमार्गे वर येणाऱ्या वाटेवर आणि मुळा नदीच्या खोऱ्यावर पहारा देत असे. त्याच्या रचनेवरून तो हरिश्चंद्रगडाच्याच काळात बांधला गेला असावा असे दिसते, पण तो कोणी बांधला याची नोंद उपलब्ध नाही, आणि महाराष्ट्रात याच नावाचे अनेक किल्ले असल्याने लिखित इतिहासातील कोणतीही घटना या किल्ल्याशी जोडता येत नाही. किल्ल्याची देवता भैरोबा, आसपासच्या गावांचा देव; त्याची पाच फूट उंचीची अश्वारूढ मूर्ती कड्याच्या टोकाला खोदलेल्या गुहेत आहे; त्याची यात्रा दरवर्षी आश्विन महिन्यात, साधारण ऑक्टोबरमध्ये, भरते. उत्तराभिमुख भग्न दरवाजा, बुरुजाचा पाया आणि तटबंदीच्या खुणा, तसेच खांबांचे एक मोठे टाके, कातळात खोदलेल्या टाक्यांचे अनेक समूह, अनेक गुहा, वीरगळ, गणेशाच्या झिजलेल्या मूर्ती आणि माथ्यावर एका मोठ्या वाड्याचे अवशेष आजही आहेत.
 
 # Hindi
+
+## Short description
+
+हरिश्चंद्रगढ़ के राजूर मार्ग पर निगरानी का किला; भैरोबा की गुफा
 
 ## History
 

@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/tandulwadi/: "The fort’s exact date of construction is unknown, but the rock-cut cisterns suggest it has existed since ancient times"
+#   https://durgbharari.in/tandulwadi/: "Sultan Bahadur Shah of Gujarat appointed Malik Allauddin as the fort commander of Tandulwadi"
+builtByOrEra: 'On record under Bahadur Shah of Gujarat'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Tandulwadi_Fort'
 wikidata: 'Q24929786'
 commonsCategory: 'Tandulwadi Fort'
@@ -44,7 +48,14 @@ images:
     caption: 'Tandulwadi4'
     captionMarathi: 'तांदुळवाडी4'
     captionHindi: 'तांदुलवाडी4'
+# the text below
+#   https://durgbharari.in/tandulwadi/: "stands the Tandulwadi Fort, surrounded by dense forests and guarding the Vaitarna River"
+#   https://durgbharari.in/tandulwadi/: "Currently, the fort has 14 cisterns, 1 small square well, and 1 pond"
 ---
+
+## Short description
+
+Forested hill fort above the Vaitarna with many rock-cut cisterns
 
 ## History
 
@@ -52,11 +63,19 @@ Tandulwadi occupies a long hill running north to south above Tandulwadi village 
 
 # Marathi
 
+## Short description
+
+वैतरणेवर नजर ठेवणारा जंगलातला गिरिदुर्ग; खडकात खोदलेली अनेक टाकी
+
 ## History
 
 तांदुळवाडी किल्ला सफाळ्याजवळच्या तांदुळवाडी गावाच्या वर, उत्तर-दक्षिण पसरलेल्या लांब डोंगरावर आहे, केळवे माहीमपासून सुमारे 16 किमी आग्नेयेला. येथून शिबंदीला वैतरणेचे रक्षण करता येत असे आणि सूर्या नदी तिला मिळताना पाहता येत असे. तो केव्हा बांधला हे कोणालाच माहीत नाही, पण खडकात खोदलेल्या टाक्यांवरून तो जुना असावा असे दिसते. तेराव्या शतकात या किनाऱ्यावर राजा भीमदेवाची सत्ता होती, त्यात शूर्पारक, म्हणजे आजचे नालासोपारा, आणि महिकावती, म्हणजे आजचे माहीम, यांचा समावेश होता; 1454 मध्ये महिकावती गुजरातच्या सुलतानाच्या हाती पडली. पुढे गुजरातच्या बहादूरशहाने मलिक अल्लाउद्दीनला तांदुळवाडीचा अधिकारी नेमले, आणि त्याच्या नंतर किल्ला पोर्तुगीजांकडे राहिला. चिमाजी अप्पांच्या वसईच्या पोर्तुगीजांविरुद्धच्या युद्धात विठ्ठल विश्वनाथ आणि आवजी कवडे या दोन मराठा सरदारांनी 2 मे 1737 रोजी तो घेतला, आणि 8 मे रोजी चिमाजी अप्पांनी सैनिकांना बक्षीस म्हणून 500 रुपये पाठवले. मार्च 1738 मध्ये शंकराजी फडके यांनी त्यांना कळवले की किल्ल्यावर 60 टाकी आहेत, आणि दुरुस्तीसाठी पाच गवंडी मागितले. किल्ल्यासाठी कोणत्याही देवतेचे नाव मिळत नाही, पण पडक्या बालेकिल्ल्यात शेंदूर फासलेली एक दगडी मूर्ती आहे. माथ्यावर ढासळलेल्या तटबंदीचे भाग, एकत्र खोदलेली आठ टाकी, एक लहान तलाव आणि एक चौकोनी हौद उरले आहेत.
 
 # Hindi
+
+## Short description
+
+वैतरणा पर नज़र रखता जंगल से घिरा गिरिदुर्ग; चट्टान में खुदे कई टांके
 
 ## History
 

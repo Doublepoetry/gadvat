@@ -10,6 +10,10 @@ type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/marathi/fort/index.php?slug=mahipalgad-fort: "प्राचीन काळात महिपाल नावाच्या राजाने हा किल्ला बांधला असे स्थानिक लोक सांगतात"
+#   https://trekshitiz.com/marathi/fort/index.php?slug=mahipalgad-fort: "महिपाल गडाखालील वैजनाथ देवालय पाहता, हा गड प्राचिन आहे याची साक्ष पटते"
+builtByOrEra: 'Ancient; said to be built by a King Mahipal'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Mahipalgad'
 wikidata: 'Q96391524'
 plan:

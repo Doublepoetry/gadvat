@@ -9,6 +9,10 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/rohida/: "Originally built during the Yadav period"
+#   https://durgbharari.in/rohida/: "the fort was renovated by Muhammad Adil Shah between 16 March and 23 May 1656"
+builtByOrEra: 'Yadava period; renovated by Adil Shah, 1656'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Rohida_fort'
 wikidata: 'Q19895881'
 commonsCategory: 'Rohida Fort'

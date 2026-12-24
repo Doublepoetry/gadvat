@@ -8,6 +8,9 @@ type: 'Coastal Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://en.wikipedia.org/wiki/Kelve_Fort: "This fort was built by Portuguese"
+builtByOrEra: 'Portuguese'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kelve_Fort'
 wikidata: 'Q19806079'
 plan:
@@ -20,7 +23,14 @@ plan:
 # the base village the pages name; OpenStreetMap maps no place within 3 km of the start
 #   https://trekshitiz.com/marathi/fort/index.php?slug=kelve: "केळवे शितलादेवी मंदीरापासून चालत १० मिनीटे लागतात."
 startNames: [[null, 'Kelve', 'केळवे']]
+# the text below
+#   https://trekshitiz.com/marathi/fort/index.php?slug=kelve: "किल्ल्याचा आकार चांदणी प्रमाणे असून त्याचे बुरुज त्रिकोणाकृती आहेत"
+#   https://en.wikipedia.org/wiki/Kelve_Fort: "This fort was built by Portuguese"
 ---
+
+## Short description
+
+Star-shaped Portuguese fort with triangular bastions by Kelve beach
 
 ## History
 
@@ -28,11 +38,19 @@ Kelve Fort stands among the casuarina trees at the northern end of Kelve beach. 
 
 # Marathi
 
+## Short description
+
+केळवे किनाऱ्याजवळचा, त्रिकोणी बुरुजांचा चांदणीच्या आकाराचा पोर्तुगीज किल्ला
+
 ## History
 
 केळवे किल्ला केळवे किनाऱ्याच्या उत्तर टोकाला सुरूच्या झाडांमध्ये उभा आहे. केळवे खाडीच्या मुखाशी असलेल्या केळवे पाणकोट या जलदुर्गाशी त्याची गल्लत करू नये. दोन्ही किल्ले एकेकाळी पाण्यात उभे होते, आणि किनारा पुढे सरकत गेला तसा हा किल्ला कोरड्या जमिनीवर राहिला. तो पोर्तुगीजांनी बांधला. चिमाजी अप्पांच्या वसई मोहिमेत मराठ्यांनी आधी माहीम घेतले आणि मग 10 जानेवारी 1739 रोजी केळवेही; 1818 मध्ये किल्ला इंग्रजांच्या ताब्यात गेला. पुढे तो वाळूखाली गाडला गेला, आणि 2008 व 2009 मध्ये डॉ. श्रीदत्त राऊत यांच्या नेतृत्वाखाली किल्ले वसई मोहिमेने त्याचा पहिला स्तर मोकळा केला. पूर्वेकडचा दरवाजा आजही अर्धा वाळूने भरलेला आहे, आणि त्यातून कसेबसे आत शिरल्यावर पहिल्याशी काटकोनात वळलेला दुसरा दरवाजा लागतो. चारही कोपऱ्यांवर तोफांसाठी जंग्या असलेला एकेक त्रिकोणी बुरूज आहे, आणि दगडी भिंती, जिने आणि कठडे आजही चांगल्या स्थितीत आहेत. किल्ल्यावर कोणत्याही देवतेची नोंद नाही; किनाऱ्याजवळ केळवे गावाचे शीतलादेवीचे मंदिर आहे.
 
 # Hindi
+
+## Short description
+
+केलवे तट के पास तिकोने बुर्जों वाला तारे के आकार का पुर्तगाली किला
 
 ## History
 

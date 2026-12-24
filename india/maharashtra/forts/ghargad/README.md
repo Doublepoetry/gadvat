@@ -30,7 +30,14 @@ routeGrades:
 #   https://trekshitiz.com/marathi/fort/index.php?slug=gadgada: "गडगड सांगवी गावातून गडमाथा गाठण्यास २ ते ३ तास लागतात."
 #   https://durgbharari.in/gadgada/: "It takes 2 to 3 hours to reach the top of the fort from Gadgad Sangvi village."
 startNames: [['Dahigaon', 'Gadgad Sangvi', 'गडगड सांगवी']]
+# the text below
+#   https://durgbharari.in/gadgada/: "The peak on the left is known as Aghori and the peak on the right is known as Amboli. The hill between these two peaks is Gadgada Fort"
+#   https://durgbharari.in/gadgada/: "To reach the fort, one needs to be aware of the mountaineering equipment and climbing techniques"
 ---
+
+## Short description
+
+Rock fort between the Aghori and Amboli peaks; summit needs rope work
 
 ## History
 
@@ -38,11 +45,19 @@ Ghargad, also known as Gadgada, stands in the Trimbak range of Igatpuri taluka a
 
 # Marathi
 
+## Short description
+
+अघोरी आणि अंबोली शिखरांमधील कातळकिल्ला; माथ्यासाठी दोर आणि प्रस्तरारोहण लागते
+
 ## History
 
 घारगड, ज्याला गडगडा असेही म्हणतात, इगतपुरी तालुक्याच्या त्र्यंबक रांगेत गडगडा सांगवीच्या वर, नाशिकच्या नैऋत्येला उभा आहे; त्याचा कातळ अघोरी आणि आंबोली शिखरांच्या मध्ये उठतो. त्याचा लहान आकार आणि स्थान पाहता तो मुख्यतः टेहळणी चौकी म्हणून वापरला जात असावा. तो कोणी बांधला याची नोंद उरलेली नाही, आणि त्याचा इतिहासही फारसा ज्ञात नाही. शिवाजी महाराजांच्या काळात 1670 ते 1672 दरम्यान तो मराठ्यांच्या हाती आला, आणि 18 जुलै 1748 रोजी शंकराजी केशव सबनीसांनी तो जिंकला, मात्र कोणाकडून हे माहीत नाही. 1818 मध्ये त्र्यंबकगड पडल्यानंतर लगेचच तो कॅप्टन ब्रिग्जला शरण गेला, आणि इंग्रजांनी त्याचा जुना जिना फोडला. किल्ल्याची देवता भवानी; तिचे स्थान शिखराच्या कड्याच्या पायथ्याशी, जुन्या वाटेवरील एका लहान, चुना लावलेल्या गुहेत आहे, ज्यात दोन देवी आणि एका वाघाच्या मूर्ती आहेत; ती बहुधा पूर्वी दरवाजाखालची पहारेकऱ्यांची चौकी होती. खाली हनुमानाचे मंदिर आहे, आणि जवळच्या घळीत खडकात कोरलेले शिवलिंग आणि नंदी आहेत. माथ्यावर उत्तर दरवाजाची चौकट आणि पहारेकऱ्यांच्या देवड्या, खडकात खोदलेल्या टाक्यांचे समूह, अनेक इमारतींची जोती, तटबंदी आणि अघोरीकडे तोंड केलेला एक बुरुज आजही आहेत.
 
 # Hindi
+
+## Short description
+
+अघोरी और अंबोली चोटियों के बीच चट्टानी किला; शिखर के लिए रस्सी और चढ़ाई की तकनीक ज़रूरी
 
 ## History
 

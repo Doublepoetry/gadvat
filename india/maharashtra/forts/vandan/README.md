@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort: "इ.स ११९१ - ११९२ सालच्या ताम्रलेखानुसार हे किल्ले शिलाहार राजा दुसरा भोज याने बांधले."
+#   https://durgbharari.in/vandan/: "According to copper plate inscriptions from 1191–1192 CE, Shilahara king Bhoj II built these forts."
+builtByOrEra: 'Shilahara, 12th century (Bhoj II)'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Vandan_Fort'
 wikidata: 'Q24951778'
 commonsCategory: 'Vandan Fort'

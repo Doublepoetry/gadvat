@@ -10,7 +10,14 @@ district: 'Buldhana'
 region: 'Vidarbha'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sakharkherda%20Fort%20%28Buldhana%29'
+# the text below
+#   https://durgbharari.in/sakharkherda/: "at the edge of Sakhar Kherda village, we discovered the last remnants of a small fort"
+#   https://durgbharari.in/sakharkherda/: "in 1724 this very village witnessed an event that changed the political map of the Deccan"
 ---
+
+## Short description
+
+Last remains of a small square fort; site of the 1724 battle
 
 ## History
 
@@ -18,11 +25,19 @@ Sakharkherda, a village in Sindkhed Raja taluka about 22 kilometres from Mehkar,
 
 # Marathi
 
+## Short description
+
+लहान चौकोनी किल्ल्याचे शेवटचे अवशेष; 1724 च्या लढाईचे ठिकाण
+
 ## History
 
 मेहकरपासून सुमारे 22 किलोमीटरवरील सिंदखेड राजा तालुक्यातील साखरखेर्डा गावाच्या कडेला, एका उंचवट्यावर, सुमारे दीड एकराच्या छोट्या चौकोनी किल्ल्याचे शेवटचे अवशेष आहेत. तो कोणी बांधला याची नोंद नाही; हे ठिकाण लक्षात राहिले ते 1724 मध्ये गावाजवळ झालेल्या लढाईमुळे. येथे निजाम-उल-मुल्कने बादशहाचा दख्खनचा सुभेदार मुबारिझखान याच्या सैन्याशी सामना करून त्याचा पराभव केला, आणि मुबारिझखान मारला गेला. पेशवे बाजीराव पहिले निजामाच्या बाजूने लढले, आणि त्यांची मदत निर्णायक ठरली; निजामाने त्यांना 7,000 स्वारांची मनसब देऊन गौरवले. या विजयाने निजामाच्या हैदराबाद राज्याचा पाया घातला, आणि निजामाने गावाचे नाव फत्तेखेर्डा, म्हणजे विजयाचे गाव, ठेवले, तरी जुने नावच टिकून राहिले. किल्ल्याचे कोपऱ्यातील दोन बुरूज आणि दरवाजाजवळचा तिसरा बुरूज तटबंदीच्या काही भागांसह उरले आहेत; ते खाली दगडाचे आणि वर विटा व मातीचे आहेत, आणि पूर्वेला घडीव दगडाचे, अर्धवट पडलेले कमानदार प्रवेशद्वार आहे. चौथा बुरूज गावाची पाण्याची टाकी बांधण्यासाठी पाडला गेला, आणि बराचसा दगड इथून हलवला गेला आहे. किल्ल्यावर कोणत्याही मंदिराची किंवा देवस्थानाची नोंद नाही.
 
 # Hindi
+
+## Short description
+
+छोटे चौकोर किले के आख़िरी अवशेष; 1724 की लड़ाई का स्थल
 
 ## History
 

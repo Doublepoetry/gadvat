@@ -10,6 +10,9 @@ type: 'Land Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://en.wikipedia.org/wiki/Indori_fort: "Indori fort was built by Sarsenapati Khandojirao Yesajirao Dabhade in the year 1720–21"
+builtByOrEra: 'Khanderao Dabhade, 1720-21'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Indori_fort'
 wikidata: 'Q85769387'
 commonsCategory: 'Indori Fort'

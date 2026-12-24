@@ -10,7 +10,15 @@ region: 'North Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Koldher_Fort'
 wikidata: 'Q96386218'
+# the text below
+#   https://durgbharari.in/koldher/: "Koldher Fort likely served only as a watchtower and might have been left incomplete during its construction"
+#   https://durgbharari.in/koldher/: "Chandwad Fort was built, supported by the satellite forts of Rajdher, Indrai, Koldher, and Mesna"
+#   https://durgbharari.in/koldher/: "Since Koldher Fort lies behind Rajdher, it remains hidden unless one climbs the plateau behind the village"
 ---
+
+## Short description
+
+Watch post behind Rajdher, a satellite of Chandwad fort
 
 ## History
 
@@ -18,11 +26,19 @@ Koldher stands in Chandwad taluka in the Ajanta-Satmala range, behind Rajdher ab
 
 # Marathi
 
+## Short description
+
+राजधेरच्या मागचे टेहळणीचे ठाणे; चांदवड किल्ल्याचा उपकिल्ला
+
 ## History
 
 कोळधेर चांदवड तालुक्यात अजिंठा-सातमाळा रांगेत, राजधेरवाडीच्या वर राजधेरच्या मागे उभा आहे. उत्तर आणि दक्षिणेदरम्यान प्रवास करणाऱ्यांसाठीच्या एका महत्त्वाच्या घाटावर चांदवड वसले होते, आणि राजधेर, इंद्राई, कोळधेर आणि मेसणा हे उपकिल्ले असलेला चांदवड किल्ला या मार्गावर लक्ष ठेवण्यासाठी बांधला गेला. कोळधेर कोणी आणि केव्हा बांधला याची नोंद उरलेली नाही, आणि त्याचा इतिहास राजधेरच्या इतिहासाबरोबरच चालतो. त्यावर उरलेल्या थोड्याशा अवशेषांवरून तो केवळ टेहळणीचे ठाणे असावा असे दिसते, आणि कदाचित तो कधी पूर्ण झालाच नाही. 1818 मध्ये त्र्यंबकगड पडल्यानंतर इंग्रजांच्या स्वाधीन झालेल्या सतरा किल्ल्यांमध्ये तो होता, आणि त्याला भेट देणाऱ्या कॅप्टन ब्रिग्जने त्याला दुबळा किल्ला म्हटले. वर जाणाऱ्या वाटेवर पूजला जाणारा शेंदूर फासलेला एक खडक, अर्धवट गाडलेले खडकात खोदलेले टाके, त्याच्या वर मार्चपर्यंत पाणी टिकणारे एक कोरीव टाके आणि काही इमारतींची जोती लागतात. शिखराच्या धारेखाली खडकात कोरलेल्या पायऱ्यांवरून तिथे कधी दरवाजा असावा असे दिसते. सुळक्याखाली सुमारे तीस फूट चौरस अशी मोठी नैसर्गिक गुहा आहे, आणि तिच्या तोंडाशी घडीव दगडांचे बांधकाम आहे. सुळक्याला वळसा घालणाऱ्या वाटेवर एका खडकावर शिवलिंग आहे, आणि खालच्या पठारावर हनुमानाची आधुनिक मूर्ती उभी आहे.
 
 # Hindi
+
+## Short description
+
+राजधेर के पीछे की निगरानी चौकी; चांदवड किले का उपकिला
 
 ## History
 

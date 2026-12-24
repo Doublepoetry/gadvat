@@ -10,6 +10,10 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/marathi/fort/index.php?slug=mangad-fort: "मानगड, पन्हाळघर, सोनगड, चांभारगड, लिंगाणा असे काही जुने गड मजबुत केले."
+#   https://durgbharari.in/mangad/: "Considering the excavated cisterns in the rock on the fort, this fort must have existed before Raigad fort."
+builtByOrEra: 'Older fort; strengthened by Shivaji Maharaj'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Mangad_Fort'
 wikidata: 'Q19893668'
 plan:

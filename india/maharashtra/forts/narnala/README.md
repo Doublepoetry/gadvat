@@ -7,10 +7,12 @@ coordinates: [21.23521, 77.02377]
 locationAccuracy: 'close'
 skipRoutesFrom: ['Shahanur']
 type: 'Hill Fort'
+# the district the pages give; the pin is on the district line
+#   https://en.wikipedia.org/wiki/Narnala: "The fort is located in the Akot Taluka of Akola district, Berar"
+#   https://mr.wikipedia.org/wiki/नरनाळा: "अकोला जिल्ह्यातील हा अतिशय दुर्गम गिरिदुर्ग आहे."
 district: 'Akola'
 region: 'Vidarbha'
 builtByOrEra: 'Builder unrecorded; repaired by the Bahmanis'
-checkFlag: 'Pin falls in Amravati district, listed as Akola'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Narnala'
 wikidata: 'Q3824064'

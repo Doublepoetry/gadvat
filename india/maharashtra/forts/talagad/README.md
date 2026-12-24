@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://en.wikipedia.org/wiki/Talagad: "It is not known who built this fort. In the 16th century, this fort was under the control of Adilshah of Bijapur"
+builtByOrEra: 'Builder unknown; Adil Shahi in 16th century'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Talagad'
 wikidata: 'Q19807538'
 commonsCategory: 'Talagad'

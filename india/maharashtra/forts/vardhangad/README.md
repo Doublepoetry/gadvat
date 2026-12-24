@@ -9,6 +9,10 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://en.wikipedia.org/wiki/Vardhangad_Fort: "The construction of the fort was undertaken in 1673 by Chhatrapati Shivaji Maharaj and was finished in 1674."
+#   https://durgbharari.in/vardhangad/: "It is believed that Chhatrapati Shivaji Maharaj built Vardhangad after the killing of Afzal Khan."
+builtByOrEra: 'Shivaji Maharaj'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vardhangad%20Fort'
 wikidata: 'Q19813839'
 plan:

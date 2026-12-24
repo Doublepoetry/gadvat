@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/madangad/: "Ratangad, Alang, Madan, and Kulang forts were built during the Yadav period"
+builtByOrEra: 'Yadava period'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Madangad_Fort'
 wikidata: 'Q6726455'
 commonsCategory: 'Madangad'

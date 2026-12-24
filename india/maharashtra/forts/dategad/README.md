@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/dategad/: "It is believed to have been built in the 12th century by King Bhoj II of the Shilahara dynasty"
+builtByOrEra: 'Said to be Shilahara, Bhoj II, 12th century'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Dategad'
 wikidata: 'Q13117917'
 commonsCategory: 'Dategad'

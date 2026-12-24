@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Nagpur'
 region: 'Vidarbha'
 notable: false
+# builder or period, as the page has it
+#   https://en.wikipedia.org/wiki/Sitabuldi_Fort: "The fort was built by the British after they won this area."
+#   https://durgbharari.in/sitabardi/: "on 28 November 1817, the hill was captured by the British and they converted it into a fort"
+builtByOrEra: 'British, after 1817'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Sitabuldi_Fort'
 wikidata: 'Q7531596'
 plan:

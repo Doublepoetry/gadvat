@@ -9,6 +9,9 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/sagargad/: "The fort may have been built during the Bahamani or Nizamshahi period"
+builtByOrEra: 'May be Bahmani or Nizam Shahi period'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Sagargad'
 wikidata: 'Q20583012'
 plan:

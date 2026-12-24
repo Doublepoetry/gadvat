@@ -11,6 +11,9 @@ district: 'Ratnagiri'
 region: 'Konkan'
 altitude: 11
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/yashwantgad/: "it is believed that the Bijapur rulers constructed it in the 16th century"
+builtByOrEra: 'Said to be Adil Shahi, 16th century'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Yeshwantgad'
 wikidata: 'Q11955498'
 commonsCategory: 'Yeshwantgad'

@@ -11,6 +11,10 @@ district: 'Pune'
 region: 'Western Maharashtra'
 altitude: 1387
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/purandar/: "in 1350, Chandrasampat Deshpande of Bedar captured Purandar fort and rebuilt it"
+#   https://en.wikipedia.org/wiki/Purandar_fort: "further fortified the Purandar Fort in 1350 A.D."
+builtByOrEra: 'Older fort; rebuilt under Bahmanis, 1350'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Purandar_Fort'
 wikidata: 'Q3824072'
 commonsCategory: 'Purandar Fort'

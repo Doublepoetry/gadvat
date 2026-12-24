@@ -8,6 +8,10 @@ type: 'Land Fort'
 district: 'Latur'
 region: 'Marathwada'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/fort/index.php?slug=udgir-fort: "This fort is believed to be built in the Chalukya era"
+#   https://en.wikipedia.org/wiki/Udgir_Fort: "is a fort built in pre- Bahamani age, dating from the twelfth century CE"
+builtByOrEra: 'Believed to be Chalukya-era; pre-Bahmani'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Udgir_Fort'
 wikidata: 'Q7877186'
 plan:
@@ -38,7 +42,14 @@ images:
     caption: 'Indien2012 1241 Kandhar Fort'
     captionMarathi: 'Indien2012 1241 कंधार किल्ला'
     captionHindi: 'Indien2012 1241 कंधार किला'
+# the text below
+#   https://en.wikipedia.org/wiki/Udgir_Fort: "It is famous for the historic Battle of Udgir of 1760, in which the Marathas , led by Sadashivrao Bhau , defeated the Nizam"
+#   https://trekshitiz.com/fort/index.php?slug=udgir-fort: "is protected by a 40 feet deep and 20 feet wide trench"
 ---
+
+## Short description
+
+Moated land fort in Udgir town; Marathas beat the Nizam here in 1760
 
 ## Associated with
 
@@ -50,6 +61,10 @@ Udgir fort stands in Udgir town among the hills of the Balaghat range near the K
 
 # Marathi
 
+## Short description
+
+उदगीर शहरातील खंदकाने वेढलेला भुईकोट; 1760 मध्ये मराठ्यांनी येथे निजामाला हरवले
+
 ## Associated with
 
 उदगीरची लढाई, 1760
@@ -59,6 +74,10 @@ Udgir fort stands in Udgir town among the hills of the Balaghat range near the K
 उदगीर किल्ला कर्नाटकच्या सीमेजवळ बालाघाट डोंगररांगेतील टेकड्यांमध्ये उदगीर शहरात आहे. उदालिंग ऋषींनी किल्ल्यातील एका गुहेत शिवाची उपासना करून तेथे लिंगाची स्थापना केली, असे एका जुन्या ग्रंथात सांगितले आहे, आणि शहराचे नाव त्यांच्यावरूनच पडले. त्यांचे स्थान, उदगीर महाराजांची समाधी, खडकात खोदलेल्या एका टाक्याशेजारी जमिनीच्या पातळीखाली खोलवर आहे. किल्ला चालुक्य काळापासूनचा मानला जातो, आणि एका यादवकालीन शिलालेखात उदगीरचा उल्लेख आहे. यादवांनंतर तो खिलजींकडे आणि मग बहमनींकडे गेला, आणि 1422 मध्ये बहमनी राजधानी बीदरला गेल्यावर त्याचे महत्त्व वाढले. बरीदशाहीचा संस्थापक कासिम बरीद याच्याकडे औसा आणि कंधारसह उदगीर होता. 1636 मध्ये शहाजहानने मुघलांसाठी किल्ला जिंकला, आणि नंतर तो निजामाकडे आला. 1760 मध्ये सदाशिवराव भाऊंच्या नेतृत्वाखाली मराठ्यांनी येथे निजामाचा पराभव केला आणि तह झाला, पण पानिपतनंतर निजामाने किल्ला परत मिळवला आणि 1948 पर्यंत तो त्याच्याकडे राहिला. चाळीस फूट खोल खंदकाच्या आत दरवाजे, महाल आणि फारसी शिलालेख असलेला दरबार महाल आहे; त्यांतील एका शिलालेखावर हिजरी 1092 ही तारीख आहे. अष्टकोनी चांदणी बुरुजावर मगर आणि सूर्याची नक्षी कोरलेली कांस्याची तोफ आहे.
 
 # Hindi
+
+## Short description
+
+उदगीर शहर में खाई से घिरा भुईकोट; 1760 में मराठों ने यहाँ निज़ाम को हराया
 
 ## Associated with
 

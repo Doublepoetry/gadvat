@@ -10,6 +10,10 @@ type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/fort/index.php?slug=ratnadurg-fort: "Ratnadurg was built during the reign of Bahamanis"
+#   https://durgbharari.in/ratnadurg/: "Originally built during the Bahamani rule"
+builtByOrEra: 'Bahmani period'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ratandurg%20fort'
 plan:
   outline: 'way/40263918'

@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/sajjangad/: "The fort is said to have been built in the 11th century by Shilahara king Bhoj"
+#   https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort: "या किल्ल्याची उभारणी शिलाहार राजा भोज ह्याने ११व्या शतकात केली"
+builtByOrEra: 'Said to be Shilahara king Bhoj, 11th century'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Sajjangad'
 wikidata: 'Q7402696'
 commonsCategory: 'Sajjangad'

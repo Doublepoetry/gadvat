@@ -8,6 +8,11 @@ type: 'Sea Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/fort/index.php?slug=suvarnadurg-fort: "This fort which was built during the Shilahar dynasty was captured by Shivaji Maharaj in 1660"
+#   https://trekshitiz.com/fort/index.php?slug=suvarnadurg-fort: "Shivaji Maharaj later rebuilt and strengthened the fort."
+#   https://durgbharari.in/suvarnadurg/: "Initially constructed by the Shilaharas, the fort came under Adilshahi control in the 16th century."
+builtByOrEra: 'Said to be Shilahara; rebuilt by Shivaji'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Suvarnadurg'
 wikidata: 'Q2099096'
 commonsCategory: 'Suvarnadurg'

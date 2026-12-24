@@ -7,7 +7,10 @@ locationAccuracy: 'close'
 type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
-builtByOrEra: 'Panse brothers, around 1757'
+# builder or period, as the page has it
+#   https://durgbharari.in/malhargad/: "The fort was built between 1757 and 1760 by the Peshwa artillery chiefs Krishna Rao Mahadev Panse and Bhairav Yashwant Panse."
+#   https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort: "मल्हारगडाचे बांधकाम १७५७ ते १७६० या काळात झाले."
+builtByOrEra: 'Panse, Peshwa artillery chiefs, 1757-1760'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Malhargad'
 wikidata: 'Q19810929'

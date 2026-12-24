@@ -34,6 +34,10 @@ type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/vishalgad/: "The construction of Vishalgad is attributed to Shilahara King Marsinha in 1058 CE, though some historians believe that Shilahara King Bhoj II (1175–1212 CE) built this fort"
+#   https://en.wikipedia.org/wiki/Vishalgad: "The fort was built by the last Shilahara dynasty ruler Bhoja II between 1178 and 1209 CE"
+builtByOrEra: 'Shilahara period, 11th or 12th century'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vishalgad/Khelna%20Fort'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Vishalgad-fort'
@@ -78,7 +82,14 @@ plan:
       name: 'Bastion'
     - kind: 'other'
       name: 'Ranmandal Hill'
+# the text below
+#   https://durgbharari.in/vishalgad/: "To protect the Anuskura Ghat and Amba Ghat, which connected the ports in Konkan with the markets on the plateau"
+#   https://durgbharari.in/vishalgad/: "Shivaji Maharaj broke out of the Panhala siege and, after the heroic stand of Baji Prabhu Deshpande at Pavan Khind, reached Vishalgad"
 ---
+
+## Short description
+
+Shivaji's refuge after Panhala; guards the Amba and Anuskura ghats
 
 ## Associated with
 
@@ -90,6 +101,10 @@ Khelna was one of the forts the Shilahara kings raised to guard the passes betwe
 
 # Marathi
 
+## Short description
+
+पन्हाळ्याहून निसटल्यावर शिवरायांचा आश्रय; आंबा व अणुस्कुरा घाटांचा रक्षक
+
 ## Associated with
 
 पावनखिंडीनंतर शिवाजी महाराज येथे पोहोचले, 1660
@@ -99,6 +114,10 @@ Khelna was one of the forts the Shilahara kings raised to guard the passes betwe
 कोकण आणि देश यांच्यामधील घाटांच्या रक्षणासाठी शिलाहार राजांनी उभारलेल्या किल्ल्यांपैकी खेळणा हा एक होता, आणि तेराव्या शतकात तो देवगिरीच्या यादवांकडे गेला. बहमनींना तो सुमारे 1470 मध्ये दीर्घ वेढ्यानंतरच घेता आला. 1659 च्या अखेरीस शिवाजी महाराजांनी तो आदिलशाहीकडून घेतला आणि त्याचे नाव विशाळगड ठेवले. 13 जुलै 1660 रोजी पन्हाळ्याच्या वेढ्यातून निसटून महाराज येथे पोहोचले, तर बाजीप्रभू देशपांडे यांनी मागे खिंड लढवली; बाजीप्रभू आणि त्यांचे बंधू फुलाजी यांची स्मारके किल्ल्यावर आहेत. 1689 नंतर रामचंद्रपंत अमात्य येथून मराठ्यांचा कारभार चालवत. डिसेंबर 1701 पासून मुघल सैन्याने त्याला वेढा दिला, आणि 6 जून 1702 रोजी परशुरामपंत प्रतिनिधींनी तो स्वाधीन केला. 1707 मध्ये ताराबाईंनी तो परत जिंकला, आणि त्यानंतर कोल्हापूरच्या अधिपत्याखाली प्रतिनिधींनी तो सांभाळला. 1844 मध्ये इंग्रजांनी तो घेतला आणि त्यातील इमारती उद्ध्वस्त केल्या. बहमनी सरदार हजरत पीर मलिक रेहान यांच्या दर्ग्याला हिंदू आणि मुस्लिम दोन्ही भाविक येतात, आणि त्यांचा वार्षिक उरूस झिलहज महिन्यात, बकरी ईदनंतर लगेच भरतो. किल्ल्यावर अमृतेश्वर आणि भगवंतेश्वर ही शिवमंदिरे, जीर्णोद्धार केलेले राम मंदिर आणि मारुती मंदिरही आहे.
 
 # Hindi
+
+## Short description
+
+पन्हाला से निकलने के बाद शिवाजी की शरणस्थली; आंबा और अणुस्कुरा घाटों का रक्षक
 
 ## Associated with
 

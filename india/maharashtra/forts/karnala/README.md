@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://en.wikipedia.org/wiki/Karnala_Fort: "The fort was likely constructed before 1400"
+#   https://durgbharari.in/karnala/: "History does not mention exactly who built the Karnala fort, but from 1248 to 1318, Karnala was ruled by Devagiri Yadavs"
+builtByOrEra: 'Likely before 1400; Yadava-held 1248-1318'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Karnala_Fort'
 wikidata: 'Q3827807'
 commonsCategory: 'Karnala Fort'

@@ -10,6 +10,9 @@ district: 'Nashik'
 region: 'North Maharashtra'
 altitude: 1288
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/moragad/: "Mulher was the capital of Baglan, and Mora and Hargad Forts were constructed by the Bagul dynasty"
+builtByOrEra: 'Bagul dynasty of Baglan'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=20.75308,74.06664'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Mora_fort'
 wikidata: 'Q24951603'

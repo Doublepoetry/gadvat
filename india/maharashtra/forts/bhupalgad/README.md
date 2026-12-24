@@ -11,6 +11,10 @@ district: 'Sangli'
 region: 'Western Maharashtra'
 altitude: 779
 notable: false
+# builder or period, as the page has it
+#   https://mr.wikipedia.org/wiki/भूपाळगड: "छत्रपती शिवरायानी मांजऱ्यानजीकच्या पर्वतावर एक मजबूत किल्ला बांधून त्यास भूपाळगड नाव दिले"
+#   https://durgbharari.in/bhupalgad/: "Bhupalgad is a historical fort from Shivaji"
+builtByOrEra: 'Shivaji Maharaj (per Busatin-us-Salatin)'
 wikipediaLink: 'https://mr.wikipedia.org/wiki/%E0%A4%AC%E0%A4%BE%E0%A4%A3%E0%A5%82%E0%A4%B0%E0%A4%97%E0%A4%A1'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Bhupalgad%20(Banurgad)-fort'

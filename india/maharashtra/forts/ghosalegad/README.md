@@ -9,6 +9,10 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/ghosalgad/: "this fort, which has existed since before Shivaji Maharaj’s period"
+#   https://durgbharari.in/ghosalgad/: "In the 16th century, the fort was in the possession of the Nizam Shah"
+builtByOrEra: 'Pre-Shivaji; Nizam Shahi in the 16th century'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Ghosalegad_Fort'
 wikidata: 'Q24950067'
 commonsCategory: 'Ghosalegad Fort'

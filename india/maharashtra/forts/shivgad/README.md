@@ -9,6 +9,9 @@ type: 'Hill Fort'
 district: 'Sindhudurg'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/shivgad/: "the Chhatrapati sent ministers to take control of the area and built Shivgad"
+builtByOrEra: 'Karveer Chhatrapati, 1732'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Shivgad'
 ---
 

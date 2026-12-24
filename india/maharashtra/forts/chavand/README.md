@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/chawand/: "During the reign of Satvahan, forts were built on the shoulders of Sahyadri in Maharashtra and the whole Sahyadri was adorned with forts. One of these forts is Chavand"
+#   https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort: "येथील अवशेषांना पाहता आणि राजमार्ग अभ्यासता चावंड सातवाहनकालीन असल्याची चिन्हे दिसतात"
+builtByOrEra: 'Satavahana period'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Chavand,_Maharashtra'
 wikidata: 'Q19806799'
 plan:

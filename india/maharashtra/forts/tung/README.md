@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://en.wikipedia.org/wiki/Tung_Fort: "Tung Fort was built before 1600 CE."
+#   https://durgbharari.in/kathingad/: "The earliest known mention is during the Nizam Shahi era."
+builtByOrEra: 'Before 1600'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Tung_Fort'
 wikidata: 'Q7852984'
 commonsCategory: 'Tung fort'

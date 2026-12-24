@@ -10,6 +10,10 @@ type: 'Land Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/palshi/: "Construction of Palshi Nagardurg commenced in Shaka 1709, in the year of Plavanga, on Shravan Shukla 13 (Trayodashi), and completed in Shaka 1719"
+#   https://durgbharari.in/palshi/: "stands a ground fort built by Ramaji Kamble-Palshikar, the Diwan of the Holkar"
+builtByOrEra: 'Holkar diwan Palshikar, Shaka 1709-1719'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Palashi%20Fort'
 plan:
   outline: 'way/20000000553' # our trace, in shared/patch.osc

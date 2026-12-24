@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/marathi/fort/index.php?slug=padargad-fort: "पदरगड कोणी व केंव्हा बांधला याची माहीती उपलब्ध नाही."
+#   https://trekshitiz.com/marathi/fort/index.php?slug=padargad-fort: "त्यावेळी पदरगड व तुंगी हे पूरातन किल्ले त्याने टेहळणीसाठी पुन्हा बांधून घेतले."
+builtByOrEra: 'Builder unknown; rebuilt under Aurangzeb'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Padargad'
 wikidata: 'Q19808720'
 plan:

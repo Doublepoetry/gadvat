@@ -8,6 +8,9 @@ type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/ambolgad/: "It is not possible to say exactly when this fort was built, but around the 16th century, the Ambolgad fort must have been built"
+builtByOrEra: 'Thought to be around the 16th century'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ambolgad%20Fort'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Ambolgad-fort'

@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/tikona/: "the fort was likely built between 800–1000 CE."
+builtByOrEra: 'Likely built 800–1000 CE'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Tikona'
 wikidata: 'Q3633183'
 commonsCategory: 'Tikona'

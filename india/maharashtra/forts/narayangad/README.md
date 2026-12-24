@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://en.wikipedia.org/wiki/Narayangad: "The fort is from the Satvahana era and was used as a watch point for the Junnar Paithan route."
+#   https://mr.wikipedia.org/wiki/नारायणगड: "किल्याची तटबंदी बाळाजी विश्वनाथाच्या कालखंडात बांधली गेली."
+builtByOrEra: 'Satavahana era; ramparts by Balaji Vishwanath'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Narayangad'
 wikidata: 'Q6965545'
 commonsCategory: 'Narayangad'

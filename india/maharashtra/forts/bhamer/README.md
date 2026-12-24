@@ -9,6 +9,10 @@ type: 'Hill Fort'
 district: 'Dhule'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/bhamergad/: "This fort was once the capital of the Ahir kings"
+#   https://durgbharari.in/bhamergad/: "The fort must have existed during the Satvahana period, this could be said by looking at the caves on the fort"
+builtByOrEra: "Ahir kings' capital; said to be Satavahana"
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhamer'
 ---
 

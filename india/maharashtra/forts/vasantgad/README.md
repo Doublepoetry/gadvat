@@ -9,6 +9,10 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort: "या किल्ल्याची बांधणी १२ व्या शतकात शिलाघर राजा भोज याने केली"
+#   https://durgbharari.in/vasantgad/: "Vasantgad was built by the Shilahara king Bhoj in the 12th century"
+builtByOrEra: 'Shilahara king Bhoj, 12th century'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vasantgad'
 wikidata: 'Q99576660'
 plan:

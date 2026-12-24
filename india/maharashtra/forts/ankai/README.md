@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://en.wikipedia.org/wiki/Ankai_Fort: "The fort was built by Yadava of Devgiri"
+#   https://trekshitiz.com/marathi/fort/index.php?slug=ankai-fort: "या किल्ल्याची निर्मिती बाराव्या शतकात देवगिरीच्या यादवांच्या कारकीर्दीत झाली अस मानल जात"
+builtByOrEra: 'Yadavas of Devagiri; said to be 12th century'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Ankai_Fort'
 wikidata: 'Q24942932'
 commonsCategory: 'Ankai Fort'

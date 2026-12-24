@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/basgad/: "it seems that the fort was built during the Satvahana period or the contemporary monarchy"
+builtByOrEra: 'Thought to be Satavahana period'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Bhaskargad'
 wikidata: 'Q28174165'
 commonsCategory: 'Bhaskargad'

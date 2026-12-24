@@ -8,6 +8,9 @@ type: 'Hill Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/fort/index.php?slug=kamandurg-fort: "A reference to this fort can be found in “Mahakavti Bakhar” of the 11th century which states it as “Kamvandurg”"
+builtByOrEra: 'Mentioned in an 11th-century bakhar'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kamandurg_Fort'
 wikidata: 'Q15233143'
 plan:

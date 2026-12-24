@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://trekshitiz.com/marathi/fort/index.php?slug=mulher-fort: "मुल्हेरचा किल्ला बागुल राजांनी बांधला. इ.स १३०८ ते १६१९ पर्यंत बागुलांनी येथे राज्य केले."
+#   https://durgbharari.in/mulher/: "Around 1340 CE, under the Abhir dynasty's King Jagatchhaya, the Rathod clan from Kanauj, led by Nanadev Bagul, seized power and built the fort."
+builtByOrEra: 'Bagul kings of Baglan, 14th century'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mulher'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Mulher-fort'

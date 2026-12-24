@@ -9,6 +9,10 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
+# builder or period, as the page has it
+#   https://en.wikipedia.org/wiki/Mangalgad: "Mangalgad was built by Chandrarao More of Jawli"
+#   https://durgbharari.in/mangalgad/: "Although the exact date of construction of this fort is not known, it is said that this fort was built by Chandrarao."
+builtByOrEra: 'Chandrarao More of Jawali'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Mangalgad'
 wikidata: 'Q6748699'
 commonsCategory: 'Mangalgad'

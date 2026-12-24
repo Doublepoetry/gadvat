@@ -9,6 +9,9 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/pattagad/: "The fort was probably built during the reign of the Bahamani (1347 to 1490)."
+builtByOrEra: 'Probably Bahmani period (1347 to 1490)'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Patta_Fort'
 wikidata: 'Q14917566'
 commonsCategory: 'Patta Fort'
@@ -16,7 +19,14 @@ commonsCategory: 'Patta Fort'
 #   https://trekshitiz.com/marathi/fort/index.php?slug=patta-fort: "पट्टावाडी हे किल्ल्याच्या पायथ्याचे गाव आहे"
 #   https://durgbharari.in/pattagad/: "There is a paved road from Pattawadi to the base of the fort."
 startNames: [[null, 'Pattawadi', 'पट्टावाडी']]
+# the text below
+#   https://durgbharari.in/pattagad/: "Shivaji Maharaj came to Patta fort on 21st November 1679"
+#   https://durgbharari.in/pattagad/: "While returning, Shivaji Maharaj renamed the fort as Vishramgad."
 ---
+
+## Short description
+
+Kalsubai-range fort where Shivaji rested in 1679, hence Vishramgad
 
 ## Associated with
 
@@ -28,6 +38,10 @@ Patta, also called Vishramgad, stands on the border of the Nashik and Ahmednagar
 
 # Marathi
 
+## Short description
+
+कळसूबाई रांगेतील किल्ला; 1679 मध्ये शिवाजी महाराजांनी येथे विश्रांती घेतली, म्हणून विश्रामगड
+
 ## Associated with
 
 शिवाजी महाराजांनी येथे विश्रांती घेतली, 1679 (विश्रामगड)
@@ -37,6 +51,10 @@ Patta, also called Vishramgad, stands on the border of the Nashik and Ahmednagar
 पट्टा, ज्याला विश्रामगड असेही म्हणतात, कळसूबाई रांगेच्या पूर्व टोकाला, औंढा आणि बितनगड यांच्यामध्ये, नाशिक आणि अहमदनगर जिल्ह्यांच्या सीमेवर उभा आहे. तो बहुधा बहमनी काळात बांधला गेला. 1490 मध्ये बहमनी राज्य फुटल्यानंतर तो निजामशाहीकडे गेला, आणि 1627 मध्ये मुघलांनी तो घेतला. 1671 मध्ये मोरोपंत पिंगळे यांनी तो शिवाजी महाराजांसाठी जिंकला, 1672 मध्ये मुघलांनी तो परत घेतला, आणि 1675 मध्ये मोरोपंतांनी तो पुन्हा मिळवला. नोव्हेंबर 1679 मध्ये जालन्याच्या लुटीनंतर बहिर्जी नाईकांच्या मार्गदर्शनाने शिवाजी महाराज खजिन्यासह किल्ल्यावर पोहोचले आणि सुमारे सतरा दिवस येथे विश्रांती घेतली; त्यावरून त्याला विश्रामगड हे नाव मिळाले. 11 जानेवारी 1688 रोजी मातबरखानाच्या माणसांनी दोरांच्या साहाय्याने तट चढून रात्री तो घेतला. पुढे तो पेशव्यांकडे होता, आणि 1818 मध्ये इंग्रजांनी तो घेतला. किल्ल्याची देवता अष्टभुजा पट्टाई, म्हणजेच पट्टा देवी; तिच्यावरूनच किल्ल्याचे नाव पडले. त्याच्या गुहांमध्ये एक जैन गुहा आहे, त्यात नेमिनाथ आणि एका यक्षाच्या मूर्ती आहेत. त्र्यंबक दरवाजा, ढासळलेला दिल्ली दरवाजा, घुमटाकार अंबरखाना, बारा टाकी म्हणून ओळखली जाणारी बारा टाक्यांची रांग आणि एक मोठा बुरूज आजही आहेत.
 
 # Hindi
+
+## Short description
+
+कलसूबाई श्रेणी का किला; 1679 में शिवाजी महाराज ने यहाँ विश्राम किया, इसलिए विश्रामगढ़
 
 ## Associated with
 

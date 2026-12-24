@@ -21,7 +21,14 @@ plan:
       name: 'Building remains'
     - kind: 'temple'
       name: 'Goddess temple'
+# the text below
+#   https://durgbharari.in/gambhirgad/: "Gambhirgad fort is situated in Dahanu taluka on the border of East Thane (now Palghar) district and Dadra Nagar Haveli in North Konkan"
+#   https://durgbharari.in/gambhirgad/: "there is a large dry water cistern with pillars and at the bottom of this cistern, there is a cave"
 ---
+
+## Short description
+
+Forest fort on the Dadra and Nagar Haveli border; pillared cistern
 
 ## History
 
@@ -29,11 +36,19 @@ Gambhirgad rises in the forest of Dahanu taluka, where the north Konkan meets Da
 
 # Marathi
 
+## Short description
+
+दादरा नगर हवेलीच्या सीमेवरील जंगलातला किल्ला; खांब असलेले मोठे टाके
+
 ## History
 
 गंभीरगड डहाणू तालुक्याच्या जंगलात, उत्तर कोकण आणि दादरा-नगर हवेली यांच्या सीमेवर उभा आहे. तो कोणी बांधला याची नोंद नाही. स्थानिक परंपरेनुसार कोळी सरदार जयाबा मुकणे याने जव्हार तेथील वारली राजाकडून घेतले आणि मग त्या राजाला गंभीरगड व भोवतालची जमीन दिली; वारली राजाने किल्ल्याची दुरुस्ती केली, पण पुढे मुकणे राज्यकर्त्यांनी तेथेच त्याला ठार मारले आणि गंभीरगड जव्हार संस्थानाला जोडला. शिवाजी महाराजांनी दुरुस्त केलेल्या किल्ल्यांच्या यादीत गंभीरगडाचे नाव आहे, आणि 1672 ते 1677 दरम्यान मोरोपंत पिंगळे यांनी तो मराठ्यांच्या ताब्यात आणला. 1683 मध्ये संभाजी महाराजांनी तारापूर आणि आशेरीगडासोबत तो जिंकला, आणि 1737 ते 1739 च्या वसई मोहिमेत चिमाजी अप्पांच्या सैन्याने तो पुन्हा घेतला. पेशवे दप्तरानुसार 24 फेब्रुवारी 1750 रोजी रघोबा नारायण याने रामदेव राणा रामगिरकर कोळी याच्याकडून किल्ला आणि भोवतालचा प्रदेश घेतला. एका दंतकथेनुसार 1670 मध्ये सुरत लुटल्यानंतर पाठलाग होत असताना शिवाजी महाराजांनी लुटीचा काही भाग किल्ल्यावरील एका खड्ड्यात टाकला. आजही पडकी तटबंदी आणि बुरुज, बालेकिल्ल्याखालचा भग्न दरवाजा, खडकात खोदलेली टाकी, तळाशी गुहा असलेले खांबांचे मोठे टाके, आणि शिखराजवळ किल्ल्याच्या देवीचे घुमट असलेले लहान देऊळ शिल्लक आहे.
 
 # Hindi
+
+## Short description
+
+दादरा नगर हवेली की सीमा पर जंगल का किला; खंभों वाला बड़ा कुंड
 
 ## History
 

@@ -8,6 +8,10 @@ type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'
 notable: false
+# builder or period, as the page has it
+#   https://durgbharari.in/samangad/: "dates back to the 12th century when it was constructed by King Bhoj II"
+#   https://trekshitiz.com/fort/index.php?slug=samangad-fort: "The Shilahar king Bhoj II built this fort"
+builtByOrEra: 'Shilahara king Bhoj II, 12th century'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Samangad'
 wikidata: 'Q13121907'
 plan:
