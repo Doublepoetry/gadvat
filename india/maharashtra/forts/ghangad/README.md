@@ -39,6 +39,14 @@ images:
     caption: 'Ghanagad3'
     captionMarathi: 'घनगड3'
     captionHindi: 'घनगढ़3'
+# a fixed iron ladder on the rock patch
+#   durgbharari.in: "Shivaji Trail has now installed an iron ladder here."
+#   trekshitiz.com: "It is advisable to carry long rope to climb it, which will directly take you to the fort."
+routeGrades:
+  - grade: 'moderate'
+    sources:
+      - { url: 'https://durgbharari.in/ghangad/', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ghangad-fort', checked: '2026-12-24' }
 ---
 
 ## Short description

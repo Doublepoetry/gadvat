@@ -5,11 +5,6 @@ nameMarathi: 'बितनगड'
 nameHindi: 'बितनगढ़'
 coordinates: [19.6532, 73.7861]
 locationAccuracy: 'close'
-summit: [19.65376, 73.7861]
-# the height two sites give; the terrain model reads 1183 m here
-#   https://durgbharari.in/bitangad/: "The height of the fort is 4000 feet above sea level and about 1200 feet from the base."
-#   https://trekshitiz.com/marathi/fort/index.php?slug=bitangad-fort: "समुद्र सपाटीपासून उंची (फ़ूट) 4000"
-summitHeight: 1219
 type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'

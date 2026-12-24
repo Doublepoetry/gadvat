@@ -10,6 +10,14 @@ region: 'North Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Ravlya_Fort'
 wikidata: 'Q19812238'
+# the last rock step needs a rope and climbing gear
+#   trekshitiz.com: "त्यासाठी रोप आणि गिर्यारोहणाचे सामान वापरावे लागते."
+#   durgbharari.in: "The British had destroyed the original steps, leaving only narrow foot-holds carved into the rock, requiring caution during the ascent."
+routeGrades:
+  - grade: 'hard'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rawlya-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/rawlya/', checked: '2026-12-24' }
 ---
 
 ## Short description

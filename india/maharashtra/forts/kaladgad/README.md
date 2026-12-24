@@ -20,6 +20,14 @@ plan:
       name: 'Two rock-cut water tanks'
     - kind: 'temple'
       name: 'Vetal Cha Challa'
+# the last stage is toe-holds in a steep rock wall, climbed on the hands
+#   trekshitiz.com: "It is advisable to carry a 40 ft long rope for safety reasons."
+#   durgbharari.in: "These steps are so small that your legs can barely fit on them, they are carved in a slanting direction."
+routeGrades:
+  - grade: 'moderate'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kaladgad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/kaladgad/', checked: '2026-12-24' }
 ---
 
 ## History

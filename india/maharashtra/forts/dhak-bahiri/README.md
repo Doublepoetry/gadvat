@@ -22,6 +22,14 @@ plan:
       name: 'Bahiri Caves'
     - kind: 'other'
       name: 'Kalakrai Pinnacle'
+# climbing gear and technique are needed on the way to the cave
+#   trekshitiz.com: "गिर्यारोहणाचे साहित्य व गिर्यारोहण तंत्राची माहिती असल्याशिवाय या किल्ल्यावर जाणे धोक्याचे आहे."
+#   durgbharari.in: "If your foot slips here, it's sure for you to fall 200 meters below in the gorge."
+routeGrades:
+  - grade: 'hard'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/dhakbhairi/', checked: '2026-12-24' }
 ---
 
 ## Short description

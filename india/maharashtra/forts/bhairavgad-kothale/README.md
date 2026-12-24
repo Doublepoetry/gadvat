@@ -27,6 +27,13 @@ plan:
       name: 'Two rock-cut water tanks'
     - kind: 'water'
       name: 'Five water tanks'
+# fixed ladders on the way up, one about forty feet; no rope
+#   durgbharari.in: "At the foot of the ladder, which is about forty feet high, you can see the carved steps."
+#   durgbharari.in: "Iron ladders and ramparts have been installed at some of the dangerous places."
+routeGrades:
+  - grade: 'moderate'
+    sources:
+      - { url: 'https://durgbharari.in/bhairavgad-kothle/', checked: '2026-12-24' }
 ---
 
 ## History

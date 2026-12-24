@@ -35,6 +35,14 @@ images:
     caption: 'Kavnai fort gate'
     captionMarathi: 'कावनई किल्ल्याचा दरवाजा'
     captionHindi: 'कावनई किले का दरवाज़ा'
+# a fixed iron ladder below the gate; no rope
+#   trekshitiz.com: "प्रवेशव्दारा जवळील पायर्‍या उध्वस्त केल्यामुळे या ठिकाणी सध्या लोखंडी शिडी लावलेली आहे."
+#   durgbharari.in: "an iron ladder has been installed in that place."
+routeGrades:
+  - grade: 'moderate'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kavnai-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/kavnai/', checked: '2026-12-24' }
 ---
 
 ## Short description

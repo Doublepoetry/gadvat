@@ -5,11 +5,6 @@ nameMarathi: 'भामेर'
 nameHindi: 'भामेर'
 coordinates: [21.07045, 74.3359]
 locationAccuracy: 'approx'
-summit: [21.07073, 74.33562]
-# the height two sites give; the terrain model reads 722 m here
-#   https://durgbharari.in/bhamergad/: "This fort is 2500 feet above sea level."
-#   https://trekshitiz.com/marathi/fort/index.php?slug=bhamer-fort: "समुद्र सपाटीपासून उंची (फ़ूट) 2500"
-summitHeight: 762
 type: 'Hill Fort'
 district: 'Dhule'
 region: 'North Maharashtra'

@@ -14,6 +14,15 @@ plan:
   facts:
     - kind: 'temple'
       name: 'Shambhu Mahadeo Temple'
+# a fixed iron ladder on the last stage of this route
+#   trekshitiz.com: "शेवटच्या टप्प्यात शिडी लावलेली आहे"
+#   durgbharari.in: "Previously when the ladder was not placed here, one had to climb this path by using mountaineering equipment and techniques."
+routeGrades:
+  - from: 'Pudchewadi'
+    grade: 'moderate'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raireshwar-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/raireshwar/', checked: '2026-12-24' }
 ---
 
 ## Short description

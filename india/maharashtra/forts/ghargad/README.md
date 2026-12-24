@@ -18,6 +18,14 @@ plan:
     - 'way/1350405055'
     - 'way/1150616751'
     - 'way/1150616752'
+# two rock pitches need a rope and climbing technique
+#   trekshitiz.com: "गडगडा किल्ला सर करण्यासाठी गिर्यारोहण तंत्राची माहिती असणे व साहित्य बरोबर असणे असणे आवश्यक आहे."
+#   durgbharari.in: "you have to climb a difficult cliff of about 15-20 feet with the help of a rope."
+routeGrades:
+  - grade: 'hard'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/gadgada/', checked: '2026-12-24' }
 ---
 
 ## History
