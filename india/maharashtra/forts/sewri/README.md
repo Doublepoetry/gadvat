@@ -29,7 +29,7 @@ images:
     captionMarathi: 'मुंबईतील शिवडी किल्ला ब्रिटिशांनी 1680 मध्ये बांधला. आता जीर्ण अवस्थेत असलेल्या या किल्ल्यावरून मुंबई बंदर आणि शिवडीची दलदलीची किनारपट्टी दिसते'
     captionHindi: 'मुंबई का शिवड़ी किला अंग्रेज़ों ने 1680 में बनवाया था। अब जर्जर हालत में यह किला मुंबई बंदरगाह और शिवड़ी के दलदली तट की ओर देखता है'
   - file: 'Sewri Fort Inside 12.jpg'
-    alt: 'Inside Sewri Fort'
+    alt: 'Paved courtyard between plastered stone walls with a large tree and steps to a doorway inside Sewri Fort'
     caption: 'Inside Sewri Fort'
     captionMarathi: 'शिवडी किल्ल्याच्या आत'
     captionHindi: 'शिवड़ी किले के अंदर'

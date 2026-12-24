@@ -31,7 +31,7 @@ images:
     captionMarathi: 'किल्ल्यावरील पाण्याचे टाके'
     captionHindi: 'किले पर पानी का कुंड'
   - file: 'Kavnai fort gate.jpg'
-    alt: 'Kavnai fort gate'
+    alt: 'Trekkers climbing a steep rock-cut stairway towards a small arched gate high on Kavnai Fort'
     caption: 'Kavnai fort gate'
     captionMarathi: 'कावनई किल्ल्याचा दरवाजा'
     captionHindi: 'कावनई किले का दरवाज़ा'

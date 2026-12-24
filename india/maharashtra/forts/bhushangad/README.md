@@ -37,7 +37,7 @@ plan:
       name: 'Bhuyari Devi Temple'
 images:
   - file: 'Fort Bhushangad.jpg'
-    alt: 'Fort Bhushangad, Maharashtra, India'
+    alt: 'Flat-topped Bhushangad hill rising from a dry plain under heavy clouds with sunbeams breaking through'
     caption: 'Fort Bhushangad, Maharashtra, India'
     captionMarathi: 'भूषणगड किल्ला, महाराष्ट्र, भारत'
     captionHindi: 'भूषणगढ़ किला, महाराष्ट्र, भारत'

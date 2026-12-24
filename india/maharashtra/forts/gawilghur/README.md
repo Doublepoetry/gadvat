@@ -38,7 +38,7 @@ images:
     captionMarathi: 'चिखलदऱ्याजवळील गाविलगड किल्ल्यातील तलाव, महाराष्ट्र, भारत'
     captionHindi: 'चिखलदरा के पास गाविलगढ़ किले में तालाब, महाराष्ट्र, भारत'
   - file: 'Assault of Fort Gawilghur by Jean Duplessis-Bertaux.jpg'
-    alt: 'Assault of Fort Gawilghur by Jean Duplessis-Bertaux'
+    alt: 'Old engraving of soldiers, horsemen and a cannon on a plain below the cliffside walls of Fort Gawilghur'
     caption: 'Assault of Fort Gawilghur by Jean Duplessis-Bertaux'
     captionMarathi: 'गाविलगड किल्ल्यावरील हल्ला — झाँ द्युप्लेसी-बेर्तो'
     captionHindi: 'गाविलगढ़ किले पर हमला — झाँ द्युप्लेसी-बेर्तो'

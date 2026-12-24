@@ -37,7 +37,7 @@ plan:
       name: 'Bastion'
 images:
   - file: 'Asheri Fort.jpg'
-    alt: 'Asheri Fort'
+    alt: 'Forested hillside rising to the rocky, grass-topped summit of Asheri Fort under a clear blue sky'
     caption: 'Asheri Fort'
     captionMarathi: 'आशेरी किल्ला'
     captionHindi: 'आशेरी किला'

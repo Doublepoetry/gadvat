@@ -17,7 +17,7 @@ wikipediaLink: 'https://en.wikipedia.org/wiki/Mansantoshgad'
 wikidata: 'Q13119641'
 images:
   - file: 'Manohar Mansantoshgad Sahyadri Secondary Forest northern Western Ghats IMG20260610095856.jpg'
-    alt: 'Manohar Mansantoshgad Sahyadri Secondary Forest northern Western Ghats'
+    alt: 'Flat-topped Mansantoshgad on the skyline under grey cloud, beyond rolling hills of dense green forest'
     caption: 'Manohar Mansantoshgad Sahyadri Secondary Forest northern Western Ghats'
     captionMarathi: 'मनोहर मनसंतोषगड, सह्याद्री, दुय्यम वन, उत्तर पश्चिम घाट'
     captionHindi: 'मनोहर मनसंतोषगढ़, सह्याद्रि, द्वितीयक वन, उत्तरी पश्चिमी घाट'

@@ -27,7 +27,7 @@ plan:
       thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ratnagiri_Fort_map.jpg/250px-Ratnagiri_Fort_map.jpg'
 images:
   - file: 'Ratnadurg Entrance.jpg'
-    alt: 'Entrance of Ratnadurg Fort, Ratnagiri'
+    alt: 'Dark stone wall painted with white joints above red and cream steps at the Ratnadurg entrance in Ratnagiri'
     caption: 'Entrance of Ratnadurg Fort, Ratnagiri'
     captionMarathi: 'रत्नदुर्ग किल्ल्याचे प्रवेशद्वार, रत्नागिरी'
     captionHindi: 'रत्नदुर्ग किले का प्रवेश द्वार, रत्नागिरी'
@@ -42,7 +42,7 @@ images:
     captionMarathi: 'मी काढलेला फोटो'
     captionHindi: 'मेरी खींची तस्वीर'
   - file: 'Kanoji-Angre-Ratnagad.JPG'
-    alt: 'Kanoji Angre Statue, Ratnagad, Ratnagiri'
+    alt: 'Painted bust of a moustached man in a red turban and pearl necklace inside a glass case at Ratnagiri'
     caption: 'Kanoji Angre Statue, Ratnagad, Ratnagiri'
     captionMarathi: 'कान्होजी आंग्रे यांचा पुतळा, रत्नगड, रत्नागिरी'
     captionHindi: 'कान्होजी आंग्रे की प्रतिमा, रत्नगढ़, रत्नागिरी'

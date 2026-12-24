@@ -34,7 +34,7 @@ plan:
       name: 'Vardhanimata Temple'
 images:
   - file: 'Vardhangad.jpg'
-    alt: 'Vardhangad'
+    alt: 'Saffron flag on a pole above a low dark stone wall on the dry grassy hilltop of Vardhangad'
     caption: 'Vardhangad'
     captionMarathi: 'वर्धनगड'
     captionHindi: 'वर्धनगढ़'

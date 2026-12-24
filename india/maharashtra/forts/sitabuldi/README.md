@@ -18,7 +18,7 @@ plan:
   outline: 'way/123890250'
 images:
   - file: 'Sitabuldi fort gate.JPG'
-    alt: 'Nagpur Sitabuldi fort gate'
+    alt: 'Modern entrance to Sitabuldi Fort with a raised striped barrier, white gateposts, signboards and tall trees'
     caption: 'Nagpur Sitabuldi fort gate'
     captionMarathi: 'नागपूर सीताबर्डी किल्ल्याचा दरवाजा'
     captionHindi: 'नागपुर सीताबर्डी किले का द्वार'

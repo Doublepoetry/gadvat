@@ -20,7 +20,7 @@ wikidata: 'Q4701516'
 commonsCategory: 'Akola Fort'
 images:
   - file: 'Akola Fort.png'
-    alt: 'Akola Fort'
+    alt: 'Large round stone bastion topped by a pillared open pavilion and railings, set in a high wall at Akola Fort'
     caption: 'Akola Fort'
     captionMarathi: 'अकोला किल्ला'
     captionHindi: 'अकोला किला'

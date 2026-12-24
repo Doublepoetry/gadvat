@@ -39,7 +39,7 @@ plan:
       name: 'Ruins'
 images:
   - file: 'Mahipatgad4.jpg'
-    alt: 'Mahipatgad4'
+    alt: 'Narrow dirt footpath covered in dry leaves running through dense green forest at Mahipatgad'
     caption: 'Mahipatgad4'
     captionMarathi: 'महिपतगड 4'
     captionHindi: 'महिपतगढ़ 4'

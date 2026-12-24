@@ -35,7 +35,7 @@ plan:
       name: 'Eastern bastion'
 images:
   - file: 'Mangalgad.jpg'
-    alt: 'Fort Mangalgad aka Kangorimal'
+    alt: 'Flat-topped rocky summit of Mangalgad above green forest, with a small pale temple spire among the trees'
     caption: 'Fort Mangalgad aka Kangorimal'
     captionMarathi: 'मंगळगड किल्ला, ऊर्फ कांगोरीमाळ'
     captionHindi: 'मंगलगढ़ किला, उर्फ़ कांगोरीमाल'

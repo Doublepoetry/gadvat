@@ -37,7 +37,7 @@ plan:
       name: 'Building ruins'
 images:
   - file: 'Manikgad(Raigad).jpg'
-    alt: 'Manikgad fort from Katkarwadi'
+    alt: 'Bare rock peak of Manikgad rising behind green bushes, with a dirt track crossing dry red ground in front'
     caption: 'Manikgad fort from Katkarwadi'
     captionMarathi: 'काटकरवाडीतून दिसणारा माणिकगड किल्ला'
     captionHindi: 'काटकरवाड़ी से दिखता माणिकगढ़ किला'

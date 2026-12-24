@@ -25,7 +25,7 @@ plan:
       name: 'Two-room cave'
 images:
   - file: 'Sumargad Fort.jpg'
-    alt: 'Sumargad Fort'
+    alt: 'Trekkers on a dry grassy ridge walking towards the rocky, cliff-sided summit of Sumargad'
     caption: 'Sumargad Fort'
     captionMarathi: 'सुमारगड किल्ला'
     captionHindi: 'सुमारगढ़ किला'

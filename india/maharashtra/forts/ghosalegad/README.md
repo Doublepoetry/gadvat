@@ -18,7 +18,7 @@ wikidata: 'Q24950067'
 commonsCategory: 'Ghosalegad Fort'
 images:
   - file: 'Ghosale7.jpg'
-    alt: 'Wall of the Fort at w:Ghosale gad'
+    alt: 'Path along a low stone wall on a narrow ridge at Ghosalegad Fort, with forested hills beyond'
     caption: 'Wall of the Fort at w:Ghosale gad'
     captionMarathi: 'घोसाळगडावरील किल्ल्याची तटबंदी'
     captionHindi: 'घोसालगढ़ पर किले की दीवार'

@@ -21,7 +21,7 @@ images:
     captionMarathi: 'घोडबंदर किल्ला'
     captionHindi: 'घोड़बंदर किला'
   - file: 'Ghodbander Fort, Ghodbunder Village at Mira Bhayandar, Maharashtra 401107.jpg'
-    alt: 'Ramparts of the Ghodbunder Fort overlooking the Ulhas creek'
+    alt: 'Red flag on a tall pole above a crowded round bastion at Ghodbunder Fort, with creek, mangroves and city towers'
     caption: 'Ramparts of the Ghodbunder Fort overlooking the Ulhas creek'
     captionMarathi: 'उल्हास खाडीकडे पाहणारी घोडबंदर किल्ल्याची तटबंदी'
     captionHindi: 'उल्हास खाड़ी की ओर देखती घोड़बंदर किले की प्राचीर'

@@ -28,7 +28,7 @@ plan:
       name: 'Secret passage'
 images:
   - file: 'Madh Fort from Versova side.jpg'
-    alt: 'Madh Fort from Versova side'
+    alt: "Madh Fort's battlemented wall and round tower among trees on a low rise above a rocky shore"
     caption: 'Madh Fort from Versova side'
     captionMarathi: 'वेसाव्याच्या बाजूने दिसणारा मढ किल्ला'
     captionHindi: 'वर्सोवा की ओर से दिखता मढ़ किला'

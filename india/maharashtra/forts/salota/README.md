@@ -19,7 +19,7 @@ plan:
       name: 'Three water tanks'
 images:
   - file: 'Salotafort.JPG'
-    alt: 'Salota fort in India'
+    alt: 'Steep dome-topped rock peak of Salota Fort with banded cliffs and dry grassy slopes, seen across a valley'
     caption: 'Salota fort in India'
     captionMarathi: 'भारतातील सालोटा किल्ला'
     captionHindi: 'भारत में सालोटा किला'

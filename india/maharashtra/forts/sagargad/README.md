@@ -37,7 +37,7 @@ plan:
       name: 'Rest house remains'
 images:
   - file: 'Sagargad.jpg'
-    alt: 'Fort sagargad near alibaug'
+    alt: 'Cliff edge of dark rock and dry golden grass with a thin rock pinnacle at Sagargad above a hazy plain'
     caption: 'Fort sagargad near alibaug'
     captionMarathi: 'अलिबागजवळील सागरगड किल्ला'
     captionHindi: 'अलीबाग के पास सागरगढ़ किला'
@@ -57,7 +57,7 @@ images:
     captionMarathi: 'दोधाणे धबधबा'
     captionHindi: 'दोधाणे जलप्रपात'
   - file: 'Sagargad Monkey Point.jpg'
-    alt: 'Sagargad Monkey Point'
+    alt: 'Sheer rock cliff and a small pinnacle at Sagargad Monkey Point rising from dense green monsoon forest'
     caption: 'Sagargad Monkey Point'
     captionMarathi: 'सागरगड मंकी पॉइंट'
     captionHindi: 'सागरगढ़ मंकी पॉइंट'

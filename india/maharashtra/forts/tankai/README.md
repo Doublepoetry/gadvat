@@ -12,7 +12,7 @@ wikipediaLink: 'https://en.wikipedia.org/wiki/Tankai_fort'
 wikidata: 'Q24950427'
 images:
   - file: 'TankaiFort.jpg'
-    alt: 'Tankai fort viewed from Ankai'
+    alt: 'Flat-topped Tankai hill with sheer dark rock cliffs and a bare plateau under a hazy blue sky'
     caption: 'Tankai fort viewed from Ankai'
     captionMarathi: 'अंकाईहून दिसणारा टंकाई किल्ला'
     captionHindi: 'अंकाई से दिखता टंकाई किला'

@@ -18,7 +18,7 @@ plan:
   outline: 'way/361745273'
 images:
   - file: 'Udgir Fort.jpg'
-    alt: 'This is Udgir fort snap I have taken in my home town Udgir in April 2009'
+    alt: "Wide panorama of Udgir Fort's dark stone walls, round bastions and arched battlements above dry ground"
     caption: 'This is Udgir fort snap I have taken in my home town Udgir in April 2009'
     captionMarathi: 'मी एप्रिल 2009 मध्ये माझ्या गावी उदगीर येथे काढलेले हे उदगीर किल्ल्याचे छायाचित्र'
     captionHindi: 'यह उदगीर किले की तस्वीर है, जो मैंने अप्रैल 2009 में अपने गृहनगर उदगीर में ली थी'

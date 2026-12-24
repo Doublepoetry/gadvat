@@ -17,7 +17,7 @@ plan:
   outline: 'way/658582729'
 images:
   - file: 'Purnagad-pathway.jpg'
-    alt: 'This photo is taken at the fort, Purnagad situated at 25 ksm from Ratnagiri'
+    alt: 'Red laterite paved walkway leading to an arched opening in a dark wall that frames the sea at Purnagad'
     caption: 'This photo is taken at the fort, Purnagad situated at 25 ksm from Ratnagiri'
     captionMarathi: 'रत्नागिरीपासून २५ किमीवर असलेल्या पूर्णगड किल्ल्यावरून दिसणारे दृश्य'
     captionHindi: 'रत्नागिरी से 25 किमी दूर स्थित पूर्णगढ़ किले पर ली गई तस्वीर'
@@ -27,7 +27,7 @@ images:
     captionMarathi: 'समुद्राचे दृश्य'
     captionHindi: 'पूर्णगढ़ किले से दृश्य'
   - file: 'Purnagad.jpg'
-    alt: "This picture shows view of the Arabian sea from the 'Purnagad' fort situated at 25 kms from Ratnagiri, Maharashtra"
+    alt: 'Arched laterite doorway with iron spikes at Purnagad, looking down on a red brick parapet and surf'
     caption: "This picture shows view of the Arabian sea from the 'Purnagad' fort situated at 25 kms from Ratnagiri, Maharashtra"
     captionMarathi: 'या छायाचित्रात पूर्णगड किल्ल्यावरून अरबी समुद्राचे दृश्य दिसत आहे'
     captionHindi: 'रत्नागिरी, महाराष्ट्र से 25 किमी दूर स्थित पूर्णगढ़ किले से अरब सागर का दृश्य'

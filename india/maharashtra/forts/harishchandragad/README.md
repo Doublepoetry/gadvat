@@ -124,7 +124,7 @@ images:
     captionMarathi: 'Euphorbiaceae (एरंड, युफोर्बिया किंवा स्पर्ज कुळ) » Euphorbia neriifolia L'
     captionHindi: 'Euphorbiaceae (अरंडी, यूफोर्बिया या स्पर्ज कुल) » Euphorbia neriifolia L'
   - file: 'Harishchandragad view from caves.jpg'
-    alt: 'Harishchandragad view from caves'
+    alt: 'Rocky stream running through bright green monsoon meadows on the Harishchandragad plateau under a blue sky'
     caption: 'Harishchandragad view from caves'
     captionMarathi: 'लेण्यांमधून दिसणारा हरिश्चंद्रगड'
     captionHindi: 'गुफाओं से दिखता हरिश्चंद्रगढ़'
