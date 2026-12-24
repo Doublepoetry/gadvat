@@ -64,6 +64,16 @@ images:
 # the base village the pages name; the road head is 190 m from it, and OpenStreetMap maps Kotmachiwadi 310 m off
 #   https://trekshitiz.com/marathi/fort/index.php?slug=harihar-fort: "वाटेत असणारे निरगुडपाडा हे हरिहरच्या पायथ्याचे गाव आहे."
 startNames: [['Kotmachiwadi', 'Nirgudpada', 'निरगुडपाडा']]
+# Trekshitiz, in its time box: "हर्षेवाडी मार्गे १ तास तर निरगुडपाडा मार्गे २ तास लागतात" (an hour by Harshewadi)
+routeTimes:
+  - from: 'Harshewadi'
+    hours: [1, 1]
+    covers: 'one way'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harihar-fort',
+          checked: '2026-12-24'
+        }
 ---
 
 ## Short description

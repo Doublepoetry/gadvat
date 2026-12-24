@@ -10,6 +10,16 @@ district: 'Kolhapur'
 region: 'Western Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kalanandigad'
+# Trekshitiz, in its time box: "कलानिधीगडावर पोहोचण्यास कालिवडे गावातून १ तास लागतो" (an hour from Kalivade)
+routeTimes:
+  - from: 'Kalivade'
+    hours: [1, 1]
+    covers: 'one way'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kalanidhigad-_kalanandigad_-fort',
+          checked: '2026-12-24'
+        }
 ---
 
 ## Short description
