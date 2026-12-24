@@ -42,6 +42,7 @@ plan:
     - 'way/1151186469'
     - 'way/158629511'
     - 'way/871713450'
+startNames: [['Tambi', 'Met Indavli', 'मेट इंदवली']]
 ---
 
 ## Short description

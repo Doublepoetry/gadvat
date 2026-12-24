@@ -33,6 +33,7 @@ images:
     caption: 'Top of Narayangad'
     captionMarathi: 'नारायणगडाचा माथा'
     captionHindi: 'नारायणगढ़ की चोटी'
+startNames: [[null, 'Gadachiwadi', 'गडाची वाडी']]
 ---
 
 ## Short description

@@ -38,6 +38,7 @@ images:
     caption: 'Ghosale4'
     captionMarathi: 'घोसाळे 4'
     captionHindi: 'घोसाले 4'
+startNames: [[null, 'Ghosale', 'घोसाळे']]
 ---
 
 ## Short description

@@ -42,6 +42,7 @@ images:
     caption: 'Chandan Fort'
     captionMarathi: 'चंदन किल्ला'
     captionHindi: 'चंदन किला'
+startNames: [[null, 'Belmachi', 'बेलमाची']]
 ---
 
 ## Short description

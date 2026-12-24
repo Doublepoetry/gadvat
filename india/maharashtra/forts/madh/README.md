@@ -29,6 +29,7 @@ images:
     caption: 'Madh Fort from Versova side'
     captionMarathi: 'वेसाव्याच्या बाजूने दिसणारा मढ किल्ला'
     captionHindi: 'वर्सोवा की ओर से दिखता मढ किला'
+startNames: [['Sunder Wadi', 'Madh', 'मढ']]
 ---
 
 ## Short description

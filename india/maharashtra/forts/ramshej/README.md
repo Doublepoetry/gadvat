@@ -33,6 +33,7 @@ plan:
       name: 'Gupt Darwaja'
     - kind: 'structure'
       name: 'House remains'
+startNames: [[null, 'Aashewadi', 'आशेवाडी']]
 ---
 
 ## Short description

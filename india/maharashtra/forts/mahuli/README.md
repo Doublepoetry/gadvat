@@ -30,6 +30,7 @@ plan:
       name: 'Jamun Bag'
     - kind: 'gate'
       name: 'Kalyan Darwaja'
+startNames: [[null, 'Mahuli', 'माहुली']]
 ---
 
 ## Short description

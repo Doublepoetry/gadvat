@@ -10,6 +10,7 @@ district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mangi-Tungi'
+startNames: [[null, 'Bhilwad', 'भिलवाड']]
 ---
 
 ## Short description

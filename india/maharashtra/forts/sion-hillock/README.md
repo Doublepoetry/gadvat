@@ -42,6 +42,7 @@ images:
     caption: 'Sion Fort Panorama view'
     captionMarathi: 'शीव किल्ल्याचे विहंगम दृश्य'
     captionHindi: 'शीव किले का विहंगम दृश्य'
+startNames: [['Mumbai', 'Sion', 'सायन']]
 ---
 
 ## Short description

@@ -56,6 +56,7 @@ images:
     alt: 'Tikona'
     caption: ''
     captionMarathi: ''
+startNames: [['Shindewadi', 'Tikona Peth', 'तिकोनापेठ']]
 ---
 
 ## Short description

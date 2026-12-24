@@ -34,6 +34,7 @@ plan:
       name: 'Lake'
     - kind: 'structure'
       name: 'Palace remains'
+startNames: [[null, 'Nandgiri', 'नांदगिरी']]
 ---
 
 ## Short description

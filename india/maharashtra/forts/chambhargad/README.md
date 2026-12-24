@@ -18,6 +18,7 @@ plan:
       name: 'Old structures'
     - kind: 'water'
       name: 'Water tanks'
+startNames: [['Mahad', 'Chambharkhind', 'चांभारखिंड']]
 ---
 
 ## Short description

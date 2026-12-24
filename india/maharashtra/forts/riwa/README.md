@@ -33,6 +33,7 @@ images:
     caption: 'British era fort in Sion region of Mumbai'
     captionMarathi: 'मुंबईच्या शीव भागातील ब्रिटिशकालीन किल्ला'
     captionHindi: 'मुंबई के सायन क्षेत्र में ब्रिटिशकालीन किला'
+startNames: [['Mumbai', 'Sion', 'सायन']]
 ---
 
 ## Short description

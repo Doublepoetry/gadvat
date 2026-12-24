@@ -30,6 +30,7 @@ plan:
       name: 'South Gomukhi doorway'
     - kind: 'structure'
       name: 'Grinding wheel'
+startNames: [[null, 'Talbid', 'तळबीड']]
 ---
 
 ## Short description

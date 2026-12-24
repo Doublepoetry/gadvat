@@ -31,6 +31,7 @@ plan:
       name: 'Mansion'
     - kind: 'temple'
       name: 'Ruined temple'
+startNames: [['Manjurne', 'Mashidwadi', 'मशिदवाडी']]
 ---
 
 ## Short description

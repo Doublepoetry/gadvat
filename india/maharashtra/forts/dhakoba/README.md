@@ -10,6 +10,7 @@ region: 'Western Maharashtra'
 altitude: 1249
 notable: false
 wikipediaLink: 'https://mr.wikipedia.org/wiki/%E0%A4%A2%E0%A4%BE%E0%A4%95%E0%A5%8B%E0%A4%AC%E0%A4%BE_%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE'
+startNames: [['Ganapatchiwadi', 'Amboli', 'आंबोली']]
 ---
 
 ## Short description

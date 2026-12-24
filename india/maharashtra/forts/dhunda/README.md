@@ -12,6 +12,7 @@ region: 'North Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Dhunda_fort'
 wikidata: 'Q85756727'
+startNames: [['Surane', 'Dundha', 'दुंधा']]
 ---
 
 ## Short description

@@ -21,6 +21,7 @@ plan:
       name: 'Platforms'
     - kind: 'other'
       name: 'Two pinnacles'
+startNames: [['Kadhewadi', 'Khandas', 'खांडस']]
 ---
 
 ## Short description

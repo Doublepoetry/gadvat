@@ -12,6 +12,7 @@ notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Patta_Fort'
 wikidata: 'Q14917566'
 commonsCategory: 'Patta Fort'
+startNames: [[null, 'Pattawadi', 'पट्टावाडी']]
 ---
 
 ## Associated with

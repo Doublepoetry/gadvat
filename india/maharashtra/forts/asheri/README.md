@@ -47,6 +47,7 @@ images:
     alt: 'Asheri Fort'
     caption: ''
     captionMarathi: ''
+startNames: [[null, 'Khodkona', 'खोडकोना']]
 ---
 
 ## History

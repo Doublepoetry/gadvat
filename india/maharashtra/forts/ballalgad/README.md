@@ -19,6 +19,7 @@ plan:
       name: 'Four bastions'
     - kind: 'water'
       name: 'Two reservoirs'
+startNames: [[null, 'Kajali', 'काजळी']]
 ---
 
 ## Short description

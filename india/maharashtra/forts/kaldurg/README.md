@@ -17,6 +17,7 @@ plan:
       name: 'Water tank'
     - kind: 'water'
       name: 'Cistern'
+startNames: [[null, 'Waghoba Khind', 'वाघोबा खिंड']]
 ---
 
 ## History

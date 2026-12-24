@@ -15,6 +15,7 @@ plan:
   facts:
     - kind: 'temple'
       name: 'Shiva Temple'
+startNames: [[null, 'Hajarmachi', 'हजारमाची']]
 ---
 
 ## Short description

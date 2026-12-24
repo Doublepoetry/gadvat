@@ -24,6 +24,7 @@ district: 'Nanded'
 region: 'Marathwada'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kandhar%20Fort'
+startNames: [['Navrangpura', 'Kandhar', 'कंधार']]
 ---
 
 ## Short description

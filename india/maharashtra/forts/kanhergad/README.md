@@ -25,6 +25,7 @@ plan:
       name: 'Cave'
     - kind: 'structure'
       name: 'Mansion remains'
+startNames: [['Athambe', 'Sadadvihir', 'सादडविहीर']]
 ---
 
 ## Short description

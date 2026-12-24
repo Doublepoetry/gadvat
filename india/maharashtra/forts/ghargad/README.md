@@ -26,6 +26,7 @@ routeGrades:
     sources:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/gadgada/', checked: '2026-12-24' }
+startNames: [['Dahigaon', 'Gadgad Sangvi', 'गडगड सांगवी']]
 ---
 
 ## History

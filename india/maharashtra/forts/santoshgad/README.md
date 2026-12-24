@@ -14,6 +14,7 @@ plan:
   outline: 'way/1217178858'
   paths:
     - 'way/1151923345'
+startNames: [[null, 'Tathavade', 'ताथवडे']]
 ---
 
 ## Short description

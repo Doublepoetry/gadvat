@@ -13,6 +13,7 @@ notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Pisola_fort'
 wikidata: 'Q51764657'
 commonsCategory: 'Pisola Fort'
+startNames: [[null, 'Wadi Pisol', 'वाडी पिसोळ']]
 ---
 
 ## Short description

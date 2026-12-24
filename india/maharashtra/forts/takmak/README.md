@@ -24,6 +24,7 @@ plan:
       name: 'House remains'
     - kind: 'structure'
       name: 'Watch tower'
+startNames: [[null, 'Sakwar', 'सकवार']]
 ---
 
 ## History

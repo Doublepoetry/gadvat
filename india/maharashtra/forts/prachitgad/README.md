@@ -12,6 +12,7 @@ checkFlag: 'Pin falls in Ratnagiri district, listed as Sangli'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Prachitgad'
 wikidata: 'Q19809121'
+startNames: [[null, 'Shringarpur', 'शृंगारपूर']]
 ---
 
 ## Short description

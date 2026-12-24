@@ -17,6 +17,7 @@ plan:
     - 'node/5458510154'
   paths:
     - 'way/1151914924'
+startNames: [[null, 'Belmachi', 'बेलमाची']]
 ---
 
 ## Short description

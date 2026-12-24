@@ -11,6 +11,7 @@ district: 'Nagpur'
 region: 'Vidarbha'
 builtByOrEra: 'Walls by Raghuji Bhonsle'
 notable: false
+startNames: [['Pipriyapeth (R)', 'Ramtek', 'रामटेक']]
 ---
 
 ## Short description

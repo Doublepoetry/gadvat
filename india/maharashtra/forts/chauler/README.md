@@ -11,6 +11,7 @@ region: 'North Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Chauler_Fort'
 wikidata: 'Q13117230'
+startNames: [[null, 'Wadi Chaulher', 'वाडी चौल्हेर']]
 ---
 
 ## Short description

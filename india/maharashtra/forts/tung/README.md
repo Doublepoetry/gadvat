@@ -52,6 +52,7 @@ images:
     caption: 'Colchicaceae (Colchicum family) » Iphigenia indica (L.) Kunth if-uh-juh-NY-uh -- the genus named for daughter of Clytemnestra and Agamemnon IN-dih-kuh or…'
     captionMarathi: 'Colchicaceae (कोल्चिकम कुळ) » Iphigenia indica (L.) Kunth if-uh-juh-NY-uh -- क्लायटेम्नेस्ट्रा आणि अ‍ॅगामेम्नॉन यांच्या मुलीच्या नावावरून ठेवलेली प्रजाती IN-dih-kuh किंवा…'
     captionHindi: 'Colchicaceae (कोल्चिकम कुल) » Iphigenia indica (L.) Kunth if-uh-juh-NY-uh -- क्लाइटेम्नेस्ट्रा और अगामेम्नन की बेटी के नाम पर रखा गया वंश IN-dih-kuh या…'
+startNames: [[null, 'Tungwadi', 'तुंगवाडी']]
 ---
 
 ## Short description

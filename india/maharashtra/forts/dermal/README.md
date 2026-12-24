@@ -10,6 +10,7 @@ region: 'North Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Dermal_Fort'
 wikidata: 'Q20575323'
+startNames: [[null, 'Tinghari', 'टिंघरी']]
 ---
 
 ## Short description

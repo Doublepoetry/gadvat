@@ -21,6 +21,7 @@ plan:
       name: 'Bastion'
     - kind: 'temple'
       name: 'Siddheshwar Temple'
+startNames: [['Masure', 'Bhagwantgad', 'भगवंतगड']]
 ---
 
 ## History

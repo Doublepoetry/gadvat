@@ -38,6 +38,7 @@ images:
     caption: 'Fort Bhushangad, Maharashtra, India'
     captionMarathi: 'भूषणगड किल्ला, महाराष्ट्र, भारत'
     captionHindi: 'भूषणगढ़ किला, महाराष्ट्र, भारत'
+startNames: [[null, 'Bhushangadwadi', 'भूषणगडवाडी']]
 ---
 
 ## Short description

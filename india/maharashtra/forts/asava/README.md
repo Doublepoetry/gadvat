@@ -10,6 +10,7 @@ district: 'Palghar'
 region: 'Konkan'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Asava%20Fort'
+startNames: [[null, 'Baripada', 'बारीपाडा']]
 ---
 
 ## History

@@ -19,6 +19,7 @@ plan:
     - 'way/1150729971'
     - 'way/1150729970'
     - 'way/1150729972'
+startNames: [[null, 'Morgiri', 'मोरगिरी']]
 ---
 
 ## Short description

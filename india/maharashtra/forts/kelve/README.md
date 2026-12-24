@@ -17,6 +17,7 @@ plan:
       name: 'Two entrances'
     - kind: 'bastion'
       name: '4 triangular bastions'
+startNames: [[null, 'Kelve', 'केळवे']]
 ---
 
 ## History

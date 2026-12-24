@@ -12,6 +12,7 @@ notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Galna_Fort'
 wikidata: 'Q21076421'
 commonsCategory: 'Galna fort'
+startNames: [[null, 'Galna', 'गाळणा']]
 ---
 
 ## Short description

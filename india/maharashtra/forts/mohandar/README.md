@@ -22,6 +22,7 @@ plan:
       name: 'House remains'
     - kind: 'bastion'
       name: 'Bastion'
+startNames: [[null, 'Mohandari', 'मोहनदरी']]
 ---
 
 ## History

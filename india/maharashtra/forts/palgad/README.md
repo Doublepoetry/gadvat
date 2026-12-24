@@ -10,6 +10,7 @@ district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Palgad'
+startNames: [[null, 'Killemachi', 'किल्लेमाची']]
 ---
 
 ## Short description
