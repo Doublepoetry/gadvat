@@ -10,7 +10,9 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kankrala'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Kankrala'
+wikidata: 'Q24949937'
+commonsCategory: 'Kankrala'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Kankrala-fort'
   facts:

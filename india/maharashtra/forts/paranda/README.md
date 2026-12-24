@@ -9,7 +9,9 @@ district: 'Dharashiv'
 region: 'Marathwada'
 builtByOrEra: 'Bahmani'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Paranda%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Paranda_Fort'
+wikidata: 'Q18615537'
+commonsCategory: 'Paranda Fort'
 plan:
   outline: 'way/261196799'
 ---

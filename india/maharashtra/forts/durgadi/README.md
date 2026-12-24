@@ -8,7 +8,7 @@ type: 'Land Fort'
 district: 'Thane'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Durgadi%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Durgadi_Fort'
 wikidata: 'Q112741341'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Durgadi%20Fort-fort'

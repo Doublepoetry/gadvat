@@ -10,7 +10,8 @@ type: 'Hill Fort'
 district: 'Sangli'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Machindragad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Machindragad'
+wikidata: 'Q19810106'
 ---
 
 ## Short description

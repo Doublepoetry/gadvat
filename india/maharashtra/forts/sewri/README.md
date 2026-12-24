@@ -9,7 +9,7 @@ district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'British, 1680'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sewri%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Sewri_Fort'
 wikidata: 'Q7458299'
 commonsCategory: 'Sewri Fort'
 plan:

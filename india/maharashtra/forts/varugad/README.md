@@ -8,7 +8,8 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Varugad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Varugad'
+wikidata: 'Q19814062'
 plan:
   outline: 'way/1217176072'
 ---

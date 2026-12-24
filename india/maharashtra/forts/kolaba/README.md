@@ -10,7 +10,7 @@ district: 'Raigad'
 region: 'Konkan'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.634,72.864'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kolaba%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Kolaba_Fort'
 wikidata: 'Q3824083'
 commonsCategory: 'Kolaba Fort'
 plan:

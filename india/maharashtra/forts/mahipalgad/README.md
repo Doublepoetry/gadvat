@@ -10,7 +10,8 @@ type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mahipalgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Mahipalgad'
+wikidata: 'Q96391524'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Mahipalgad-fort'
   facts:

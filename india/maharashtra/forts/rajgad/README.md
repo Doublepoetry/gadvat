@@ -136,7 +136,7 @@ routes:
     viaMr: 'पाली दरवाजा'
     viaHi: 'पाली दरवाज़ा'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.246,73.682'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Rajgad%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Rajgad'
 wikidata: 'Q7286112'
 commonsCategory: 'Rajgad Fort'
 plan:

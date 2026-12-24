@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Madangad%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Madangad_Fort'
 wikidata: 'Q6726455'
 commonsCategory: 'Madangad'
 plan:

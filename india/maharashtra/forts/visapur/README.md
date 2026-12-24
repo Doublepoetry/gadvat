@@ -9,7 +9,7 @@ district: 'Pune'
 region: 'Western Maharashtra'
 builtByOrEra: 'Peshwa Balaji Vishwanath, 1713–20'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Visapur%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Visapur_Fort'
 wikidata: 'Q14238582'
 commonsCategory: 'Visapur Fort'
 plan:

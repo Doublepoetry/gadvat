@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Gambhirgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Gambhirgad'
 wikidata: 'Q13116794'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Gambhirgad-fort'

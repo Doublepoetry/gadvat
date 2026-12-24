@@ -8,7 +8,9 @@ type: 'Hill Fort'
 district: 'Thane'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mahuli'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Mahuli'
+wikidata: 'Q97309169'
+commonsCategory: 'Mahuli Fort'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Mahuli-fort'
   facts:

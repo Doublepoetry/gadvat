@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Rasalgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Rasalgad'
 wikidata: 'Q24950082'
 commonsCategory: 'Rasalgad'
 plan:

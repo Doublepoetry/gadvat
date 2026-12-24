@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ankai%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Ankai_Fort'
 wikidata: 'Q24942932'
 commonsCategory: 'Ankai Fort'
 plan:

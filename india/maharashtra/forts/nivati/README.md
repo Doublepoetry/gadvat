@@ -10,7 +10,7 @@ type: 'Coastal Fort'
 district: 'Sindhudurg'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Nivati%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Nivati_fort'
 wikidata: 'Q13118330'
 plan:
   outline: 'way/439990884'

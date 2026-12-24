@@ -8,7 +8,9 @@ type: 'Hill Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Takmak%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Takmak_fort'
+wikidata: 'Q19807300'
+commonsCategory: 'Takmak Fort'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Takmak-fort'
   facts:

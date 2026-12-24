@@ -9,7 +9,7 @@ type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bankot%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Bankot_fort'
 wikidata: 'Q38251261'
 commonsCategory: 'Bankot Fort'
 plan:

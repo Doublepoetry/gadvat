@@ -11,7 +11,7 @@ region: 'Konkan'
 builtByOrEra: 'Siddis; Portuguese'
 checkFlag: 'Pin falls in Raigad district, listed as Thane'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Belapur%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Belapur_Fort'
 wikidata: 'Q4881907'
 commonsCategory: 'Belapur Fort'
 plan:

@@ -18,8 +18,9 @@ routes:
     end: 'Brahmagiri'
     endMr: 'ब्रह्मगिरी'
     endHi: 'ब्रह्मगिरी'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Trymbakgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Trymbakgad'
 wikidata: 'Q55636258'
+commonsCategory: 'Rohida Fort'
 images:
   - file: 'Bhandardurg Trek in Nashik.jpg'
     alt: 'Trymbakgad: Bhandardurg Trek in Nashik (https://urbanchats.com/brahmagiri-bhandardurg-trek-nashik/)'

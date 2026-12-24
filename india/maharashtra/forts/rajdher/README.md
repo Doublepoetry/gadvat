@@ -8,7 +8,9 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Rajdher%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Rajdher_fort'
+wikidata: 'Q30627428'
+commonsCategory: 'Rajdher Fort'
 plan:
   sources:
     - title: 'Plan of attack on Rajdeir, 13 Apr 1818'

@@ -10,7 +10,9 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mrugagad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Mrugagad'
+wikidata: 'Q24884182'
+commonsCategory: 'Mrugagad'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Mrugagad-fort'
   facts:

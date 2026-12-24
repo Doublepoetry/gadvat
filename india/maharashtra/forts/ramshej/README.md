@@ -8,7 +8,8 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ramshej%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Ramsej_Fort'
+wikidata: 'Q7290176'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Ramshej-fort'
   facts:

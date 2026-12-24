@@ -10,7 +10,7 @@ district: 'Pune'
 region: 'Western Maharashtra'
 altitude: 1312
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sinhagad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Sinhagad'
 wikidata: 'Q3078248'
 commonsCategory: 'Sinhagad'
 plan:

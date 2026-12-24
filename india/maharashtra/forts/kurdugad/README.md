@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kurdugad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Kurdugad'
 wikidata: 'Q19805995'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Kurdugad-fort'

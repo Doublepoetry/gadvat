@@ -26,7 +26,7 @@ routes:
     end: 'Jagadishwar temple'
     endMr: 'जगदीश्वर मंदिर'
     endHi: 'जगदीश्वर मंदिर'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Raigad%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Raigad_Fort'
 wikidata: 'Q3626515'
 commonsCategory: 'Raigad Fort'
 plan:

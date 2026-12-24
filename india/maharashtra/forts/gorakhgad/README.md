@@ -8,7 +8,9 @@ type: 'Hill Fort'
 district: 'Thane'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Gorakhgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Gorakhgad'
+wikidata: 'Q38251004'
+commonsCategory: 'Gorakhgad'
 ---
 
 ## Short description

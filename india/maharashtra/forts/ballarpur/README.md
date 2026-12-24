@@ -11,7 +11,7 @@ district: 'Chandrapur'
 region: 'Vidarbha'
 builtByOrEra: 'Gond kings'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ballarpur%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Ballarpur_Fort'
 wikidata: 'Q85745061'
 ---
 

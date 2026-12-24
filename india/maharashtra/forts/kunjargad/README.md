@@ -9,7 +9,7 @@ district: 'Ahilyanagar'
 region: 'North Maharashtra'
 checkFlag: 'Pin falls in Pune district, listed as Ahilyanagar'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kunjargad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Kunjargad'
 wikidata: 'Q20573276'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad(Kombadgad)-fort'

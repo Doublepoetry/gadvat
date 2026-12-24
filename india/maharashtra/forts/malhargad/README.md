@@ -9,7 +9,9 @@ district: 'Pune'
 region: 'Western Maharashtra'
 builtByOrEra: 'Panse brothers, around 1757'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Malhargad/Sonori%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Malhargad'
+wikidata: 'Q19810929'
+commonsCategory: 'Malhargad'
 plan:
   outline: 'way/823068911'
   paths:

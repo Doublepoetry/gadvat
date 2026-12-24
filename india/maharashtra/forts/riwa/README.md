@@ -9,7 +9,7 @@ type: 'Land Fort'
 district: 'Mumbai'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Riwa%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Riwa_Fort'
 wikidata: 'Q7338999'
 commonsCategory: 'Riwa Fort'
 images:

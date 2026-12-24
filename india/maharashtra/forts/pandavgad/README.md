@@ -8,7 +8,8 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Pandavgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Pandavgad'
+wikidata: 'Q13118637'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Pandavgad-fort'
   facts:

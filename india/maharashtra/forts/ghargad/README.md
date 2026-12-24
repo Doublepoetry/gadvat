@@ -8,7 +8,8 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ghargad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Ghargad'
+wikidata: 'Q20574314'
 plan:
   outline: 'way/1390932113'
   features:

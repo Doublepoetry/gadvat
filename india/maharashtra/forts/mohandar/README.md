@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mohandar%20fort/Shidka%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Mohandar_fort'
 wikidata: 'Q96393690'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Mohandar(Shidaka)-fort'

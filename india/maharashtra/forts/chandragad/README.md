@@ -8,7 +8,8 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Chandragad%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Chandragad_Fort'
+wikidata: 'Q13117071'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Chandragad(Dhavalgad)-fort'
   facts:

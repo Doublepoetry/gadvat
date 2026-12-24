@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mandangad%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Mandangad_fort'
 wikidata: 'Q6747808'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Mandangad-fort'

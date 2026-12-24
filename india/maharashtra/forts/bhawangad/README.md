@@ -8,7 +8,8 @@ type: 'Hill Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhawangad%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Bhavangad_Fort'
+wikidata: 'Q13119581'
 ---
 
 ## History

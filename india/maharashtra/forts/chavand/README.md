@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Chavand'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Chavand,_Maharashtra'
 wikidata: 'Q19806799'
 plan:
   outline: 'way/1462366794'

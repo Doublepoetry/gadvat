@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Manikgad%20%28Raigad%29'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Manikgad_(Raigad)'
 wikidata: 'Q13119866'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Manikgad-fort'

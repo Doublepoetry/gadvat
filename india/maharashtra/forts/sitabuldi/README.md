@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Nagpur'
 region: 'Vidarbha'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sitabuldi%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Sitabuldi_Fort'
 wikidata: 'Q7531596'
 plan:
   outline: 'way/123890250'

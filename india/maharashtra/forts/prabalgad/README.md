@@ -10,7 +10,9 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Prabalgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Prabalgad'
+wikidata: 'Q7237204'
+commonsCategory: 'Prabalgad'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Prabalgad-fort'
   facts:

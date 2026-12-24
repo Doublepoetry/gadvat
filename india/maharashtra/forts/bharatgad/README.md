@@ -9,7 +9,9 @@ type: 'Hill Fort'
 district: 'Sindhudurg'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bharatgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Bharatgad'
+wikidata: 'Q55605342'
+commonsCategory: 'Bharatgad'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Bharatgad-fort'
   facts:

@@ -16,7 +16,8 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhorgiri%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Bhorgiri_Fort'
+wikidata: 'Q19810046'
 ---
 
 ## Short description

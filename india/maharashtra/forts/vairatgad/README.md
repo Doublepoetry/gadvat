@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vairatgad%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Vairatgad_Fort'
 wikidata: 'Q13121299'
 plan:
   outline: 'way/1216323732'

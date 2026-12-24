@@ -8,7 +8,8 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mahimangad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Mahimangad'
+wikidata: 'Q19811164'
 plan:
   outline: 'way/1217178857'
   paths:

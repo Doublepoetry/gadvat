@@ -10,7 +10,7 @@ district: 'Ratnagiri'
 region: 'Konkan'
 checkFlag: 'Pin falls in Raigad district, listed as Ratnagiri'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mahipatgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Mahipatgad'
 wikidata: 'Q24950045'
 commonsCategory: 'Mahipatgad'
 plan:

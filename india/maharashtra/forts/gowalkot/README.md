@@ -8,7 +8,8 @@ type: 'Land Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Gowalkot'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Gowalkot'
+wikidata: 'Q5589978'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Gowalkot-fort'
   facts:

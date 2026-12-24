@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Santoshgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Santoshgad'
 wikidata: 'Q13121689'
 plan:
   outline: 'way/1217178858'

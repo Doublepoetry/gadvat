@@ -9,7 +9,7 @@ district: 'Raigad'
 region: 'Konkan'
 builtByOrEra: 'Siddis, 1680'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Underi'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Underi'
 wikidata: 'Q7883706'
 plan:
   outline: 'way/658558581'

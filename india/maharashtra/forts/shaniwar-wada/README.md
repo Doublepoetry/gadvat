@@ -11,7 +11,7 @@ district: 'Pune'
 region: 'Western Maharashtra'
 builtByOrEra: 'Bajirao I, 1732'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Shaniwar%20Wada'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Shaniwar_Wada'
 wikidata: 'Q1351060'
 commonsCategory: 'Shaniwar Wada'
 plan:

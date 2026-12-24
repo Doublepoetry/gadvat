@@ -9,7 +9,9 @@ district: 'Raigad'
 region: 'Konkan'
 builtByOrEra: 'Portuguese'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Dronagiri%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Dronagiri_Fort'
+wikidata: 'Q24950049'
+commonsCategory: 'Dronagiri Fort'
 plan:
   outline: 'way/966029979'
 ---

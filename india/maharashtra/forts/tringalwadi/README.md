@@ -8,7 +8,8 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Tringalwadi'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Tringalwadi'
+wikidata: 'Q20575648'
 plan:
   notOnFort:
     - 'Temple'

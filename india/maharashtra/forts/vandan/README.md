@@ -8,7 +8,9 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vandan%20Fort%20%28Satara%29'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Vandan_Fort'
+wikidata: 'Q24951778'
+commonsCategory: 'Vandan Fort'
 plan:
   outline: 'way/1216323731'
   features:

@@ -10,7 +10,7 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Anjaneri%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Anjaneri'
 wikidata: 'Q4765772'
 commonsCategory: 'Anjaneri'
 plan:

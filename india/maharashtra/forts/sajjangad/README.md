@@ -8,7 +8,9 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sajjangad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Sajjangad'
+wikidata: 'Q7402696'
+commonsCategory: 'Sajjangad'
 plan:
   outline: 'way/131560969'
   features:

@@ -8,7 +8,9 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kamalgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Kamalgad'
+wikidata: 'Q6355699'
+commonsCategory: 'Kamalgad Fort'
 plan:
   outline: 'way/1216423340'
   paths:

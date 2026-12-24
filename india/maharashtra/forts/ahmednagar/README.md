@@ -17,7 +17,7 @@ district: 'Ahilyanagar'
 region: 'North Maharashtra'
 builtByOrEra: 'Nizam Shahi; stone walls by Hussain Nizam Shah'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ahmednagar%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Ahmednagar_Fort'
 wikidata: 'Q4696135'
 commonsCategory: 'Ahmednagar Fort'
 plan:

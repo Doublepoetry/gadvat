@@ -18,7 +18,7 @@ routes:
     endMr: 'बिनी दरवाजा'
     endHi: 'बिनी दरवाज़ा'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.276,73.623'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Torna%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Torna_Fort'
 wikidata: 'Q7825964'
 commonsCategory: 'Torna Fort'
 plan:

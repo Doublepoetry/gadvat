@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Hadsar'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Hadsar'
 wikidata: 'Q24951841'
 commonsCategory: 'Hadsar'
 plan:

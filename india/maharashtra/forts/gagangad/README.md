@@ -9,7 +9,8 @@ type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Gagangad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Gagangad'
+wikidata: 'Q24910495'
 plan:
   outline: 'way/1019486640'
 ---

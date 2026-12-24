@@ -10,7 +10,8 @@ district: 'Gadchiroli'
 region: 'Vidarbha'
 builtByOrEra: 'Builder not settled; held by Mana chiefs, then Gonds'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vairagad%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Vairagad_Fort'
+wikidata: 'Q60786586'
 plan:
   outline: 'way/626731282'
 ---

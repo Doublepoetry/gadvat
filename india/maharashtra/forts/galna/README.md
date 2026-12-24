@@ -9,7 +9,9 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Galna%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Galna_Fort'
+wikidata: 'Q21076421'
+commonsCategory: 'Galna fort'
 ---
 
 ## Short description

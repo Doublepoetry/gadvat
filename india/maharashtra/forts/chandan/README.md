@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Chandan%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Chandan_Fort'
 wikidata: 'Q24951772'
 commonsCategory: 'Chandan Fort'
 plan:

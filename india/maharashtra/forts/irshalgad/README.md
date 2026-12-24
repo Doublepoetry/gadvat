@@ -8,7 +8,9 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Irshalgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Irshalgad'
+wikidata: 'Q13115923'
+commonsCategory: 'Irshalgad'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Irshalgad-fort'
   facts:

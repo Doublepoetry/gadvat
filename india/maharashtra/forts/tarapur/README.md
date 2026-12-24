@@ -9,7 +9,7 @@ district: 'Palghar'
 region: 'Konkan'
 builtByOrEra: 'Portuguese'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Tarapur%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Tarapur_fort'
 wikidata: 'Q119039589'
 ---
 

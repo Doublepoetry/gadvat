@@ -10,6 +10,6 @@ type: 'Coastal Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Dativare%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Dativare_fort'
 wikidata: 'Q13117922'
 ---

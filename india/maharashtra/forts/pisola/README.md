@@ -10,7 +10,9 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Pisola%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Pisola_fort'
+wikidata: 'Q51764657'
+commonsCategory: 'Pisola Fort'
 ---
 
 ## Short description

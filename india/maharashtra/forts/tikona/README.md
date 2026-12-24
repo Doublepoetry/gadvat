@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Tikona'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Tikona'
 wikidata: 'Q3633183'
 commonsCategory: 'Tikona'
 plan:

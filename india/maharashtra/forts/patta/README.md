@@ -9,7 +9,9 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Patta%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Patta_Fort'
+wikidata: 'Q14917566'
+commonsCategory: 'Patta Fort'
 ---
 
 ## Associated with

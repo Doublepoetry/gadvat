@@ -9,7 +9,7 @@ district: 'Thane'
 region: 'Konkan'
 builtByOrEra: 'Portuguese, 16th century'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ghodbunder%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Ghodbunder_Fort'
 wikidata: 'Q2724028'
 commonsCategory: 'Ghodbunder Fort'
 plan:

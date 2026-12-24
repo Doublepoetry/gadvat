@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Narayangad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Narayangad'
 wikidata: 'Q6965545'
 commonsCategory: 'Narayangad'
 plan:

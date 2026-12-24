@@ -11,7 +11,7 @@ district: 'Amravati'
 region: 'Vidarbha'
 builtByOrEra: 'Fortified by the Bahmanis, 1425; enlarged by the Imad Shahis'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Gawilghur'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Gawilghur'
 wikidata: 'Q932562'
 commonsCategory: 'Gawilghur'
 plan:

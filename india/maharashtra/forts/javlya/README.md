@@ -9,7 +9,8 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Javlya%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Javlya_fort'
+wikidata: 'Q55614965'
 ---
 
 ## Short description

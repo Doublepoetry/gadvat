@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Tankai%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Tankai_fort'
 wikidata: 'Q24950427'
 images:
   - file: 'TankaiFort.jpg'

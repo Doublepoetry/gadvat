@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Jivdhan'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Jivdhan'
 wikidata: 'Q6203460'
 commonsCategory: 'Jivdhan Fort'
 plan:

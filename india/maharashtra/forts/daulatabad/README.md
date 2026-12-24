@@ -11,7 +11,7 @@ region: 'Marathwada'
 builtByOrEra: 'Yadavas, 12th century; renamed by Muhammad bin Tughluq, 1327'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.943,75.213'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Daulatabad%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Daulatabad_Fort'
 wikidata: 'Q88667786'
 commonsCategory: 'Daulatabad Fort'
 plan:

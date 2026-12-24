@@ -11,7 +11,7 @@ region: 'Konkan'
 builtByOrEra: 'Gujarat Sultanate; rebuilt by Marathas'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.466,72.733'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Arnala%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Arnala_fort'
 wikidata: 'Q3778583'
 commonsCategory: 'Fort Arnala'
 plan:

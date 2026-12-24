@@ -10,7 +10,8 @@ district: 'Sangli'
 region: 'Western Maharashtra'
 checkFlag: 'Pin falls in Ratnagiri district, listed as Sangli'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Prachitgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Prachitgad'
+wikidata: 'Q19809121'
 ---
 
 ## Short description

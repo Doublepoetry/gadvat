@@ -11,7 +11,7 @@ region: 'Western Maharashtra'
 builtByOrEra: 'Shilahara, 12th century (Bhoja II)'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.672,73.997'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ajinkyatara'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Ajinkyatara'
 wikidata: 'Q4699755'
 commonsCategory: 'Ajinkyatara'
 plan:

@@ -11,7 +11,9 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kalavantin%20Durg'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Kalavantin_Durg'
+wikidata: 'Q16508414'
+commonsCategory: 'Kalavantin Durg'
 plan:
   notOnFort:
     - 'Prabalgad Fort'

@@ -11,7 +11,7 @@ district: 'Palghar'
 region: 'Konkan'
 builtByOrEra: 'Portuguese, 1530s'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vasai%20Fort/Bassein%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Fort_Vasai'
 wikidata: 'Q3230299'
 commonsCategory: 'Vasai Fort'
 plan:

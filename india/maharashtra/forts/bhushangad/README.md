@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhushangad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Bhushangad'
 wikidata: 'Q4902228'
 commonsCategory: 'Bhushangad'
 plan:

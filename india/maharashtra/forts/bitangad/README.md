@@ -9,7 +9,8 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bitangad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Bitangad'
+wikidata: 'Q13119285'
 ---
 
 ## History

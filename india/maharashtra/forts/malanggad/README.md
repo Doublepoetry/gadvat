@@ -9,7 +9,9 @@ type: 'Hill Fort'
 district: 'Thane'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Malanggad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Malanggad'
+wikidata: 'Q6741274'
+commonsCategory: 'Malanggad'
 plan:
   outline: 'way/265619741'
   features:

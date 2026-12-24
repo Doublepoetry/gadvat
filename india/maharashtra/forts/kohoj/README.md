@@ -9,7 +9,8 @@ type: 'Hill Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kohoj%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Kohoj'
+wikidata: 'Q13116668'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Kohoj-fort'
   facts:

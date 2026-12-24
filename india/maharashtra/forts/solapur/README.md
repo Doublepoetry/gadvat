@@ -10,7 +10,7 @@ district: 'Solapur'
 region: 'Western Maharashtra'
 builtByOrEra: 'Bahmani'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Solapur%20Fort%20%28Solapur%29'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Solapur_Bhuikot_Killa'
 wikidata: 'Q4902107'
 commonsCategory: 'Solapur Bhuikot Killa'
 plan:

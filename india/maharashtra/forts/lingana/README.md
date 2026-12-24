@@ -8,7 +8,9 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Lingana'
+wikipediaLink: 'https://mr.wikipedia.org/wiki/%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%BE%E0%A4%A3%E0%A4%BE'
+wikidata: 'Q12941801'
+commonsCategory: 'Lingana'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Lingana-fort'
   facts:

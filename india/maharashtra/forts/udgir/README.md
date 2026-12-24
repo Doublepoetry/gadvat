@@ -8,7 +8,7 @@ type: 'Land Fort'
 district: 'Latur'
 region: 'Marathwada'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Udgir%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Udgir_Fort'
 wikidata: 'Q7877186'
 plan:
   outline: 'way/361745273'

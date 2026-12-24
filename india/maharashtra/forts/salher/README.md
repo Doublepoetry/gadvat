@@ -15,7 +15,7 @@ routes:
     end: 'Parshuram temple'
     endMr: 'परशुराम मंदिर'
     endHi: 'परशुराम मंदिर'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Salher'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Salher'
 wikidata: 'Q7404420'
 commonsCategory: 'Salher Fort'
 plan:

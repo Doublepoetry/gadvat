@@ -17,7 +17,9 @@ routes:
     end: 'Trimbak Darwaza'
     endMr: 'त्र्यंबक दरवाजा'
     endHi: 'त्र्यंबक दरवाज़ा'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ratangad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Ratangad'
+wikidata: 'Q3632669'
+commonsCategory: 'Ratangad'
 plan:
   outline: 'way/20000000352'
   features:

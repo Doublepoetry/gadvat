@@ -11,7 +11,7 @@ region: 'Konkan'
 builtByOrEra: 'Shivaji Maharaj, 1664–67'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=16.042,73.460'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sindhudurg%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Sindhudurg_Fort'
 wikidata: 'Q13413791'
 commonsCategory: 'Sindhudurg Fort'
 plan:

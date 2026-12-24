@@ -16,7 +16,7 @@ routes:
     endHi: 'गणेश दरवाज़ा'
 skipRoutesFrom: ['Ambevane']
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.62,73.385'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Korigad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Korigad'
 wikidata: 'Q378531'
 commonsCategory: 'Korigad'
 plan:

@@ -8,7 +8,8 @@ type: 'Hill Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kaldurg%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Kaldurg_Fort'
+wikidata: 'Q16893050'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Kaldurg-fort'
   facts:

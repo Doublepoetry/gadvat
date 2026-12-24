@@ -8,7 +8,9 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Avchitgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Avchitgad'
+wikidata: 'Q4827896'
+commonsCategory: 'Avchitgad'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Avchitgad-fort'
   facts:

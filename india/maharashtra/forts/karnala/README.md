@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Karnala%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Karnala_Fort'
 wikidata: 'Q3827807'
 commonsCategory: 'Karnala Fort'
 plan:

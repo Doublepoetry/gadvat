@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Samangad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Samangad'
 wikidata: 'Q13121907'
 plan:
   outline: 'way/1098338541'

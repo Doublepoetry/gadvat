@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kavnai%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Kavnai_fort'
 wikidata: 'Q24943532'
 commonsCategory: 'Kavnai Fort'
 plan:

@@ -11,7 +11,7 @@ district: 'Kolhapur'
 region: 'Western Maharashtra'
 builtByOrEra: 'Shilahara, 12th century (Bhoja II)'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Panhala%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Panhala_Fort'
 wikidata: 'Q7131008'
 commonsCategory: 'Panhala Fort'
 plan:

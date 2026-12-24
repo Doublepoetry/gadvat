@@ -10,7 +10,8 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Dhunda%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Dhunda_fort'
+wikidata: 'Q85756727'
 ---
 
 ## Short description

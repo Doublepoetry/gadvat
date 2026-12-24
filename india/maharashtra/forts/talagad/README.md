@@ -8,7 +8,9 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Talagad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Talagad'
+wikidata: 'Q19807538'
+commonsCategory: 'Talagad'
 plan:
   outline: 'way/902551410'
   paths:

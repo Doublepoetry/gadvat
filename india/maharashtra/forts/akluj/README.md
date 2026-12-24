@@ -8,7 +8,7 @@ type: 'Land Fort'
 district: 'Solapur'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Akluj%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Akluj_Fort'
 wikidata: 'Q55603450'
 plan:
   outline: 'way/1079832744'

@@ -9,7 +9,7 @@ district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'British, 1675'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Worli%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Worli_Fort'
 wikidata: 'Q5218318'
 commonsCategory: 'Worli Fort'
 plan:

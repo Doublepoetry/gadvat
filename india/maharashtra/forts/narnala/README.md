@@ -12,7 +12,7 @@ region: 'Vidarbha'
 builtByOrEra: 'Builder unrecorded; repaired by the Bahmanis'
 checkFlag: 'Pin falls in Amravati district, listed as Akola'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Narnala'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Narnala'
 wikidata: 'Q3824064'
 commonsCategory: 'Narnala Fort'
 plan:

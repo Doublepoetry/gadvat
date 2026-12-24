@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Sindhudurg'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mansantoshgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Mansantoshgad'
 wikidata: 'Q13119641'
 images:
   - file: 'Manohar Mansantoshgad Sahyadri Secondary Forest northern Western Ghats IMG20260610095856.jpg'

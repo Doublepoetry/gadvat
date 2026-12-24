@@ -10,7 +10,8 @@ type: 'Hill Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhupatgad%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Bhupatgad_Fort'
+wikidata: 'Q13119573'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Bhupatgad-fort'
   facts:

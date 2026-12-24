@@ -11,7 +11,7 @@ district: 'Raigad'
 region: 'Konkan'
 builtByOrEra: 'Portuguese, 16th century'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Revdanda%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Revdanda_Fort'
 wikidata: 'Q24909257'
 commonsCategory: 'Revdanda Fort'
 plan:

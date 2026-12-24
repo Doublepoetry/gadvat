@@ -51,7 +51,7 @@ routes:
     via: 'Junnar Darwaza'
     viaMr: 'जुन्नर दरवाजा'
     viaHi: 'जुन्नर दरवाज़ा'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Harishchandragad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Harishchandragad'
 wikidata: 'Q3696257'
 commonsCategory: 'Harishchandragad'
 plan:

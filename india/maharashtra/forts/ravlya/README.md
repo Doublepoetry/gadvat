@@ -8,7 +8,8 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ravlya%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Ravlya_Fort'
+wikidata: 'Q19812238'
 ---
 
 ## Short description

@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Chandwad%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Chandwad_fort'
 wikidata: 'Q38251023'
 commonsCategory: 'Chandwad Fort'
 images:

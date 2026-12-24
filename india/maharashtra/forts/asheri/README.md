@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Asheri%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Asheri_fort'
 wikidata: 'Q13115569'
 commonsCategory: 'Asheri Fort'
 plan:

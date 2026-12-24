@@ -16,7 +16,9 @@ district: 'Raigad'
 region: 'Konkan'
 builtByOrEra: 'Portuguese, 1594'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Korlai%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Korlai_Fort'
+wikidata: 'Q6432353'
+commonsCategory: 'Korlai Fort'
 plan:
   outline: 'way/279967536'
   sources:

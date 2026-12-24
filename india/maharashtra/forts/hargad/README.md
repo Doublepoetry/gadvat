@@ -9,7 +9,8 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Hargad%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Hargad_Fort'
+wikidata: 'Q55423524'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Hargad-fort'
   facts:

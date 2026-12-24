@@ -8,7 +8,7 @@ type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vijaygad%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Vijaygad_Fort'
 wikidata: 'Q13121107'
 ---
 

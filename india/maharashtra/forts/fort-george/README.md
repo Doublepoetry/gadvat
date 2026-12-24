@@ -11,7 +11,7 @@ district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'British, 1769'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Fort%20George'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Fort_George,_Mumbai'
 wikidata: 'Q5471207'
 commonsCategory: 'Fort George, India'
 plan:

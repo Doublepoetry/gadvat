@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kanchana%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Kanchana_Fort'
 wikidata: 'Q97486855'
 ---
 

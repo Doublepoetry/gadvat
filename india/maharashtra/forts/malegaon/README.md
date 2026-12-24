@@ -11,7 +11,7 @@ district: 'Nashik'
 region: 'North Maharashtra'
 builtByOrEra: 'Naro Shankar, 1740'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Malegaon%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Malegaon_Fort'
 wikidata: 'Q38251139'
 commonsCategory: 'Malegaon Fort'
 plan:

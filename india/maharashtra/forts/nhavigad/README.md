@@ -8,7 +8,9 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Nhavigad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Nhavigad'
+wikidata: 'Q24951391'
+commonsCategory: 'Nhavigad'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Nhavigad-fort'
   facts:

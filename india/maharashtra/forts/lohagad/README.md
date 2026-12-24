@@ -11,7 +11,7 @@ region: 'Western Maharashtra'
 altitude: 1033
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.710,73.476'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Lohagad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Lohagad'
 wikidata: 'Q6667935'
 commonsCategory: 'Lohagad'
 # The top is OSM's Lohgad peak: SRTM's highest point is below the rim, outside the walls on Esri World Imagery

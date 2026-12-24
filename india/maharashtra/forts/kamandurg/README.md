@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kamandurg%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Kamandurg_Fort'
 wikidata: 'Q15233143'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Kamandurg-fort'

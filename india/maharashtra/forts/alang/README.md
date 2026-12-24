@@ -10,7 +10,7 @@ district: 'Ahilyanagar'
 region: 'North Maharashtra'
 checkFlag: 'Pin falls in Nashik district, listed as Ahilyanagar'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Alang%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Alang_Fort'
 wikidata: 'Q3827841'
 commonsCategory: 'Alang Fort'
 plan:

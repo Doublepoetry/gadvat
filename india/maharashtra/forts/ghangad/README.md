@@ -10,7 +10,7 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ghangad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Ghangad'
 wikidata: 'Q24950036'
 commonsCategory: 'Ghangad'
 images:

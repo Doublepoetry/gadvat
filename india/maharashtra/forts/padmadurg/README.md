@@ -10,7 +10,9 @@ district: 'Raigad'
 region: 'Konkan'
 builtByOrEra: 'Shivaji Maharaj'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Padmadurg'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Padmadurg'
+wikidata: 'Q7123842'
+commonsCategory: 'Padmadurg'
 plan:
   outline: 'way/19798559'
   factsUrl: 'https://web.archive.org/web/20200416134528/http://trekshitiz.com:80/Ei/Padmadurg_(_Kasa_Killa)-Trek-Raigad-District.html'

@@ -9,7 +9,9 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kulang%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Kulang_Fort'
+wikidata: 'Q28173976'
+commonsCategory: 'Kulang Fort'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Kulang-fort'
   facts:

@@ -8,7 +8,8 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Makrandgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Makrandgad'
+wikidata: 'Q38251281'
 ---
 
 ## Short description

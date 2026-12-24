@@ -11,7 +11,7 @@ region: 'Konkan'
 builtByOrEra: 'Siddis, 16th century'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.300,72.964'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Janjira%20fort%20%28Raigad%29'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Murud-Janjira'
 wikidata: 'Q301996'
 commonsCategory: 'Murud-Janjira'
 plan:

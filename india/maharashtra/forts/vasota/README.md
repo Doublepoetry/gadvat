@@ -13,7 +13,8 @@ routes:
     end: 'Main gate'
     endMr: 'मुख्य दरवाजा'
     endHi: 'मुख्य दरवाज़ा'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vasota%20Fort/Vyaghragad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Vasota_Fort'
+wikidata: 'Q7916886'
 plan:
   sources:
     - title: 'Plan of Wassota and Sattara, 1818'

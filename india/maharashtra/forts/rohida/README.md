@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Rohida%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Rohida_fort'
 wikidata: 'Q19895881'
 commonsCategory: 'Rohida Fort'
 plan:

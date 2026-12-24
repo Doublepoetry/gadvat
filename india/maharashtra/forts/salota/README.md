@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Salota%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Salota_fort'
 wikidata: 'Q27961962'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Salota-fort'

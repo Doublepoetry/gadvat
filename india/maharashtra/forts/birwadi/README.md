@@ -8,7 +8,9 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Birwadi%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Birwadi_fort'
+wikidata: 'Q24943477'
+commonsCategory: 'Birwadi Fort'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Birwadi-fort'
   facts:

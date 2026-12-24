@@ -11,7 +11,7 @@ type: 'Land Fort'
 district: 'Akola'
 region: 'Vidarbha'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Akola%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Akola_Fort'
 wikidata: 'Q4701516'
 commonsCategory: 'Akola Fort'
 images:

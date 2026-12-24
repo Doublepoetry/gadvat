@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhaskargad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Bhaskargad'
 wikidata: 'Q28174165'
 commonsCategory: 'Bhaskargad'
 plan:

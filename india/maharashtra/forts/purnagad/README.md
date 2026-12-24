@@ -8,7 +8,7 @@ type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Purnagad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Purnagad'
 wikidata: 'Q19809014'
 commonsCategory: 'Purnagad'
 plan:

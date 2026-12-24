@@ -9,7 +9,8 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vikatgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Vikatgad'
+wikidata: 'Q13118841'
 ---
 
 ## Short description

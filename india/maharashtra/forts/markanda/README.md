@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Markanda%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Markanda_Fort'
 wikidata: 'Q19811437'
 ---
 

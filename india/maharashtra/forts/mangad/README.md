@@ -8,7 +8,8 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mangad%20Fort/Fort%20Mangad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Mangad_Fort'
+wikidata: 'Q19893668'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Mangad-fort'
   facts:

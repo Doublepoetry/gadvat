@@ -10,7 +10,7 @@ type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Fattegad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Fattegad'
 wikidata: 'Q13119026'
 plan:
   notOnFort:

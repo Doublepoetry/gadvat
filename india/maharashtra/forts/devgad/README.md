@@ -9,7 +9,7 @@ type: 'Coastal Fort'
 district: 'Sindhudurg'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Devgad%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Devgad_Fort'
 wikidata: 'Q85756615'
 commonsCategory: 'Devgad'
 plan:

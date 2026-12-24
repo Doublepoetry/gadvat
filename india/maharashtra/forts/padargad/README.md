@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Padargad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Padargad'
 wikidata: 'Q19808720'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Padargad-fort'

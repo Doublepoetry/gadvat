@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Jangali%20Jayagad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Jangali_Jayagad'
 wikidata: 'Q24949391'
 images:
   - file: 'JJayagad Fort.jpg'

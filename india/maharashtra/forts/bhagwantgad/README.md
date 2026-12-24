@@ -10,7 +10,8 @@ district: 'Sindhudurg'
 region: 'Konkan'
 checkFlag: 'Pin falls in Ratnagiri district, listed as Sindhudurg'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhagwantgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Bhagwantgad'
+wikidata: 'Q55605318'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Bhagwantgad-fort'
   facts:

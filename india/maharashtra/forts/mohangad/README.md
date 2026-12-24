@@ -13,7 +13,9 @@ routes:
     end: 'Mohangad'
     endMr: 'मोहनगड'
     endHi: 'मोहनगढ़'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mohangad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Mohangad'
+wikidata: 'Q28173434'
+commonsCategory: 'Mohangad'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Mohangad-fort'
   facts:

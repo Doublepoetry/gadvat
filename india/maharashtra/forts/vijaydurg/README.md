@@ -11,7 +11,7 @@ region: 'Konkan'
 builtByOrEra: 'Shilahara origins; expanded by Shivaji Maharaj'
 checkFlag: 'Pin falls in Ratnagiri district, listed as Sindhudurg'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vijaydurg%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Vijaydurg_Fort'
 wikidata: 'Q3827850'
 commonsCategory: 'Vijaydurg'
 plan:

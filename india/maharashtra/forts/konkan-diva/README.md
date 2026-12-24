@@ -8,7 +8,8 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Konkan%20Diva%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Konkan_Diva_Fort'
+wikidata: 'Q60761583'
 ---
 
 ## Short description

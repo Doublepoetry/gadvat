@@ -10,7 +10,7 @@ district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.905,73.471'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Harihar%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Harihar_fort'
 wikidata: 'Q28174179'
 commonsCategory: 'Harihar Fort'
 plan:

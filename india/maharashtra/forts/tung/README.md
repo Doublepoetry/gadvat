@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Tung%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Tung_Fort'
 wikidata: 'Q7852984'
 commonsCategory: 'Tung fort'
 plan:

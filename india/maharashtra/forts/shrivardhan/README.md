@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Shrivardhan%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Shrivardhan_Fort'
 wikidata: 'Q7504205'
 commonsCategory: 'Shrivardhan Fort'
 plan:

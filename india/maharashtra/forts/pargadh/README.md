@@ -9,7 +9,8 @@ type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Pargadh'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Pargad'
+wikidata: 'Q7136953'
 plan:
   outline: 'way/190683122'
 ---

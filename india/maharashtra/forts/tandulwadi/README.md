@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Tandulwadi%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Tandulwadi_Fort'
 wikidata: 'Q24929786'
 commonsCategory: 'Tandulwadi Fort'
 plan:

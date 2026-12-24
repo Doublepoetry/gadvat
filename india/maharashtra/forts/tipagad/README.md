@@ -9,7 +9,8 @@ type: 'Hill Fort'
 district: 'Gadchiroli'
 region: 'Vidarbha'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Tipagad%20%28Gadchiroli%29'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Tipagad_(Gadchiroli)'
+wikidata: 'Q60787172'
 ---
 
 ## Short description

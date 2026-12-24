@@ -8,7 +8,7 @@ type: 'Sea Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Suvarnadurg'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Suvarnadurg'
 wikidata: 'Q2099096'
 commonsCategory: 'Suvarnadurg'
 images:

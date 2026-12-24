@@ -10,7 +10,7 @@ type: 'Land Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sangram%20Durg'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Chakan_fort'
 wikidata: 'Q13117117'
 commonsCategory: 'Sangram Durg'
 plan:

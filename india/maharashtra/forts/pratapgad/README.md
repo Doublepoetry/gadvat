@@ -10,7 +10,7 @@ district: 'Satara'
 region: 'Western Maharashtra'
 builtByOrEra: 'Shivaji Maharaj, 1656'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Pratapgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Pratapgad'
 wikidata: 'Q3582929'
 commonsCategory: 'Pratapgad'
 plan:

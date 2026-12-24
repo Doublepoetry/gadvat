@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Nimgiri-Hanumantgad%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Nimgiri-Hanumantgad_Fort'
 wikidata: 'Q13118310'
 plan:
   outline: 'way/1462367607'

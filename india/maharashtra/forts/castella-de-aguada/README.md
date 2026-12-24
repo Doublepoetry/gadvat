@@ -11,7 +11,7 @@ district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'Portuguese, 1640'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Castella%20de%20Aguada'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Castella_de_Aguada'
 wikidata: 'Q5049681'
 commonsCategory: 'Castella de Aguada'
 plan:

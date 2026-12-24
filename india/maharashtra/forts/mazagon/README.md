@@ -9,7 +9,7 @@ district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'Disputed; last held by the British'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mazagon%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Mazgaon_Fort'
 wikidata: 'Q6798200'
 ---
 

@@ -8,7 +8,7 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Dategad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Dategad'
 wikidata: 'Q13117917'
 commonsCategory: 'Dategad'
 plan:

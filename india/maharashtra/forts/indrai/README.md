@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Indrai%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Indrai_fort'
 wikidata: 'Q13115867'
 commonsCategory: 'Indrai Fort'
 plan:

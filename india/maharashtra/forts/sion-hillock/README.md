@@ -9,7 +9,7 @@ district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'British'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sion%20Hillock%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Sion_Hillock_Fort'
 wikidata: 'Q7525357'
 commonsCategory: 'Sion Fort'
 plan:

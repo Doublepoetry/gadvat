@@ -8,7 +8,8 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Koldher%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Koldher_Fort'
+wikidata: 'Q96386218'
 ---
 
 ## History

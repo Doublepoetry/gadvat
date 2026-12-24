@@ -9,7 +9,9 @@ district: 'Chandrapur'
 region: 'Vidarbha'
 builtByOrEra: 'Mana Nagas by tradition; renovated by the Gonds'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Manikgad%20%28Chandrapur%29'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Manikgad'
+wikidata: 'Q6749619'
+commonsCategory: 'Manikgad Fort'
 plan:
   outline: 'way/846758341'
 ---

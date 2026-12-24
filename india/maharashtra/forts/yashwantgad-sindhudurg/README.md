@@ -9,7 +9,7 @@ type: 'Coastal Fort'
 district: 'Sindhudurg'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Yashwantgad%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Yashwantgad_Fort'
 wikidata: 'Q19899114'
 commonsCategory: 'Yashwantgad Fort'
 plan:

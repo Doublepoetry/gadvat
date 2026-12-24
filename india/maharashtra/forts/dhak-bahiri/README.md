@@ -10,7 +10,9 @@ district: 'Pune'
 region: 'Western Maharashtra'
 checkFlag: 'Pin falls in Raigad district, listed as Pune'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Dhak%20Bahiri'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Dhak_Bahiri'
+wikidata: 'Q24945465'
+commonsCategory: 'Dhak Bahiri'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Dhak-Bahiri-fort'
   facts:

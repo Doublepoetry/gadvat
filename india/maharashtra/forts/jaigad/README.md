@@ -9,7 +9,7 @@ district: 'Ratnagiri'
 region: 'Konkan'
 builtByOrEra: 'Bijapur; later Marathas'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Jaigad%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Jaigad_Fort'
 wikidata: 'Q6123540'
 commonsCategory: 'Jaigad Fort'
 plan:

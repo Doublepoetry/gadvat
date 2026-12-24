@@ -10,7 +10,7 @@ district: 'Mumbai'
 region: 'Konkan'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.042,72.838'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mahim%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Mahim_Fort'
 wikidata: 'Q3633207'
 commonsCategory: 'Mahim Fort'
 plan:

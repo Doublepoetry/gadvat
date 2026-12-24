@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sagargad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Sagargad'
 wikidata: 'Q20583012'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort'

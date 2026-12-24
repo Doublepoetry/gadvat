@@ -8,7 +8,8 @@ type: 'Hill Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Dermal%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Dermal_Fort'
+wikidata: 'Q20575323'
 ---
 
 ## Short description

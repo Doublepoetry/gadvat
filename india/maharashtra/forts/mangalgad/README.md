@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mangalgad/Kangori%20fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Mangalgad'
 wikidata: 'Q6748699'
 commonsCategory: 'Mangalgad'
 plan:

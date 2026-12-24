@@ -11,6 +11,8 @@ district: 'Kolhapur'
 region: 'Western Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhudargad'
+wikidata: 'Q97340184'
+commonsCategory: 'Bhudargad Fort'
 plan:
   outline: 'way/1019350287'
 ---

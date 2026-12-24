@@ -16,7 +16,7 @@ type: 'Hill Fort'
 district: 'Nanded'
 region: 'Marathwada'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mahur%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Mahur_Fort'
 wikidata: 'Q96391538'
 commonsCategory: 'Mahur Fort'
 images:

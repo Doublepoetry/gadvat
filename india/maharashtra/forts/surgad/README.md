@@ -10,7 +10,9 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Surgad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Surgad'
+wikidata: 'Q20584360'
+commonsCategory: 'Surgad'
 ---
 
 ## Short description

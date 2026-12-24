@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ghosalegad%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Ghosalegad_Fort'
 wikidata: 'Q24950067'
 commonsCategory: 'Ghosalegad Fort'
 images:

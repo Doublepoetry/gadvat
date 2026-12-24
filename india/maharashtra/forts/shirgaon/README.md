@@ -10,7 +10,7 @@ type: 'Coastal Fort'
 district: 'Palghar'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Shirgaon%20Fort'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Shirgaon_Fort'
 wikidata: 'Q6493909'
 commonsCategory: 'Shirgaon Fort'
 plan:

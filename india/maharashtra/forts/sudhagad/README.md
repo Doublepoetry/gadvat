@@ -9,7 +9,7 @@ type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'
 notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sudhagad'
+wikipediaLink: 'https://en.wikipedia.org/wiki/Sudhagad'
 wikidata: 'Q7633748'
 commonsCategory: 'Sudhagad'
 images:
