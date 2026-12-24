@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Well on top all year, village runs short'
+    textMr: 'गडावर विहिरीत बारमाही, गावात टंचाई'
+    textHi: 'किले पर कुएँ में साल भर, गाँव में कमी'
+  stay:
+    text: 'Temples on top and in Wadi Beldar'
+    textMr: 'गडावर आणि वाडी बेलदारला मंदिरात'
+    textHi: 'किले पर और वाडी बेलदार में मंदिर'
+  reach:
+    text: 'Bus from Khed to Wadi Jaitapur'
+    textMr: 'खेडहून वाडी जैतापूरला बस'
+    textHi: 'खेड से वाडी जैतापूर की बस'
 water:
   - at: 'top'
     text: 'The well near the Pareshwar temple on the fort has water all year.'

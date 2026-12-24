@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'In Tailbaila village or its temple'
+    textMr: 'तैलबैला गावात किंवा मंदिरात'
+    textHi: 'तैलबैला गाँव या उसके मंदिर में'
+  reach:
+    text: 'Evening bus from Lonavala to Tailbaila'
+    textMr: 'लोणावळ्याहून तैलबैलाला संध्याकाळची बस'
+    textHi: 'लोणावळा से तैलबैला तक शाम की बस'
 months:
   best: [11, 5]
   sources:
@@ -95,7 +104,9 @@ walk:
       - { url: 'https://durgbharari.in/telbaila/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'The cistern in the cave or temple at the notch: Trekshitiz, Durgbharari (2025) and a March 2026 blog call it perennial and drinkable; a 2011 blog found both cisterns undrinkable.'
+    text: 'Trekshitiz, Durgbharari (2025) and a March 2026 blog say the cistern in the cave or temple at the notch has drinkable water all year. A 2011 blog found both cisterns undrinkable.'
+    textMr: 'ट्रेकक्षितिज, दुर्गभरारी (2025) आणि मार्च 2026 चा एक ब्लॉग म्हणतात की खाचेतील गुहेतल्या किंवा मंदिरातल्या टाक्यात बारमाही पिण्यायोग्य पाणी आहे. 2011 च्या एका ब्लॉगला दोन्ही टाक्यांचे पाणी पिण्यायोग्य आढळले नाही.'
+    textHi: 'ट्रेकक्षितिज, दुर्गभरारी (2025) और मार्च 2026 का एक ब्लॉग कहते हैं कि खाँचे की गुफा या मंदिर की टंकी में साल भर पीने लायक पानी रहता है. 2011 के एक ब्लॉग को दोनों टंकियों का पानी पीने लायक नहीं मिला.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tailbaila-fort',
@@ -108,7 +119,9 @@ checks:
         }
       - { url: 'https://freaktrekking.blogspot.com/2011/', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Trekshitiz says there is no stay on the fort; Durgbharari says the cave at the notch can hold three to four people.'
+    text: 'Trekshitiz says there is no place to stay on the fort. Durgbharari says the cave at the notch can hold three to four people.'
+    textMr: 'ट्रेकक्षितिज म्हणते की गडावर राहण्याची सोय नाही. दुर्गभरारी म्हणते की खाचेतील गुहेत 3 ते 4 जण राहू शकतात.'
+    textHi: 'ट्रेकक्षितिज कहता है कि किले पर ठहरने की व्यवस्था नहीं है. दुर्गभरारी कहता है कि खाँचे की गुफा में 3 से 4 लोग ठहर सकते हैं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tailbaila-fort',

@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'Drinking water on top all year'
+    textMr: 'गडावर बारमाही पिण्याचे पाणी'
+    textHi: 'किले पर साल भर पीने का पानी'
+  stay:
+    text: 'Temple and ashram at the foot'
+    textMr: 'पायथ्याला मंदिर आणि आश्रम'
+    textHi: 'तलहटी में मंदिर और आश्रम'
 water:
   - at: 'top'
     text: 'Drinking water is on the fort all year; of the two Devatake cisterns one is drinkable, the other mossy.'

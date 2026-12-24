@@ -1,3 +1,16 @@
+short:
+  stay:
+    text: 'Stay in Murud or Rajapuri village'
+    textMr: 'मुरुड किंवा राजापुरी गावात'
+    textHi: 'मुरुड या राजापुरी गाँव में'
+  access:
+    text: 'Closed in the monsoon, entry ₹25'
+    textMr: 'पावसाळ्यात बंद, प्रवेश ₹25'
+    textHi: 'बरसात में बंद, प्रवेश ₹25'
+  reach:
+    text: 'Boat from Danda Rajapuri'
+    textMr: 'दंडा राजापुरीहून बोट'
+    textHi: 'दंडा राजापुरी से नाव'
 months:
   best: [10, 5]
   sources:
@@ -94,7 +107,9 @@ reach:
       - { url: 'https://durgbharari.in/janjira/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says there is no drinking water on the fort; Wikipedia says a deep well there still gives fresh water.'
+    text: 'Trekshitiz says there is no drinking water on the fort. Wikipedia says a deep well there still gives fresh water.'
+    textMr: 'ट्रेकक्षितिजनुसार किल्ल्यावर पिण्याचे पाणी नाही. विकिपीडियानुसार तिथल्या एका खोल विहिरीला अजूनही गोडे पाणी आहे.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर पीने का पानी नहीं है. विकिपीडिया के अनुसार वहाँ के एक गहरे कुएँ में अब भी मीठा पानी है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort',

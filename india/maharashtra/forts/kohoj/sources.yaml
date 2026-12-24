@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No water on the climb from Vaghote'
+    textMr: 'वाघोटेहून चढताना वाटेत पाणी नाही'
+    textHi: 'वाघोटे से चढ़ाई में पानी नहीं'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
+  reach:
+    text: 'Rickshaw from Manor to Vaghote or Nane'
+    textMr: 'मनोरहून वाघोटे किंवा नाणेला रिक्षा'
+    textHi: 'मनोर से वाघोटे या नाणे तक रिक्शा'
 water:
   - at: 'way'
     has: false
@@ -86,7 +99,9 @@ walk:
         }
 checks:
   - about: 'water'
-    text: 'Trekshitiz (Marathi) and the district tourism page say the pillar tanks have drinking water until March; the English Trekshitiz page and Mumbai Trekkers call it a perennial source'
+    text: 'Trekshitiz in Marathi and the district tourism page say the pillared tanks have drinking water until March. Trekshitiz in English and Mumbai Trekkers say they have water all year.'
+    textMr: 'ट्रेकक्षितिजचे मराठी पान आणि जिल्हा पर्यटनाच्या पानानुसार खांब टाक्यांत मार्चपर्यंत पिण्याचे पाणी असते. ट्रेकक्षितिजचे इंग्रजी पान आणि मुंबई ट्रेकर्सनुसार तिथे बारमाही पाणी असते.'
+    textHi: 'ट्रेकक्षितिज के मराठी पेज और ज़िला पर्यटन के पेज के अनुसार खंभों वाली टंकियों में मार्च तक पीने का पानी रहता है. ट्रेकक्षितिज के अंग्रेज़ी पेज और मुंबई ट्रेकर्स के अनुसार वहाँ साल भर पानी रहता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort',

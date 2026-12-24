@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Tank on top, bring a rope to draw it'
+    textMr: 'गडावर टाके, पाणी काढायला दोर लागतो'
+    textHi: 'किले पर टांका, पानी निकालने को रस्सी लें'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
+  reach:
+    text: 'Irregular ST bus from Boisar to Kasa'
+    textMr: 'बोईसर ते कासा एसटी, नियमित नाही'
+    textHi: 'बोईसर से कासा एसटी, नियमित नहीं'
 water:
   - at: 'top'
     text: 'A rock-cut tank below the citadel has drinking water, but a rope is needed to draw it, more so after Diwali.'
@@ -88,7 +101,9 @@ checks:
       - { url: 'https://www.mumbaitrekkers.com/archive-1/gambhirgad', checked: '2026-12-24' }
       - { url: 'https://en.wikipedia.org/wiki/Gambhirgad', checked: '2026-12-24' }
   - about: 'reach'
-    text: 'Trekshitiz puts Aslon 8 km from Kasa and Patilwadi 3 km further on an unpaved road; Durgbharari puts Vyahali (Patilwadi) 21 km from Charoti (Kasa) naka, through Saiwan at 16 km'
+    text: 'Trekshitiz puts Aslon 8 km from Kasa, and Patilwadi 3 km further on an unpaved road. Durgbharari puts Vyahali (Patilwadi) 21 km from Charoti (Kasa) naka, with Saiwan on the way at 16 km.'
+    textMr: 'ट्रेकक्षितिजनुसार कासापासून आसलोन 8 किमी आणि तिथून कच्च्या रस्त्याने पाटीलवाडी 3 किमी आहे. दुर्गभरारीनुसार चारोटी (कासा) नाक्यापासून व्याहाळी (पाटीलवाडी) 21 किमी असून वाटेत 16 किमीवर सायवन लागते.'
+    textHi: 'ट्रेकक्षितिज के अनुसार कासा से आसलोन 8 किमी और वहाँ से कच्ची सड़क से पाटीलवाडी 3 किमी है. दुर्गभरारी के अनुसार चारोटी (कासा) नाके से व्याहाळी (पाटीलवाडी) 21 किमी है और रास्ते में 16 किमी पर सायवन आता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gambhirgad-fort',

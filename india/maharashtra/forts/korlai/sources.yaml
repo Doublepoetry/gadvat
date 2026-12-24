@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Tank on top, bring a rope and bucket'
+    textMr: 'गडावर टाके, दोर आणि बादली लागते'
+    textHi: 'किले पर टंकी, रस्सी और बाल्टी चाहिए'
+  stay:
+    text: 'No shelter on top, stay in Revdanda'
+    textMr: 'किल्ल्यावर नाही, रेवदंड्याला सोय'
+    textHi: 'किले पर नहीं, रेवदंडा में व्यवस्था'
+  reach:
+    text: 'Murud-Janjira bus stops by Korlai'
+    textMr: 'मुरुड-जंजिरा बस कोर्लईच्या वेशीवर'
+    textHi: 'मुरुड-जंजिरा की बस, कोर्लई के पास उतरें'
 water:
   - at: 'top'
     text: 'A covered cistern on the fort has drinking water; a rope and bucket are needed to draw it.'

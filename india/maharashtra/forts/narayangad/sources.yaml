@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'Temples on top and at the foot'
+    textMr: 'गडावर आणि पायथ्याशी मंदिरे'
+    textHi: 'किले पर और नीचे मंदिर'
+  reach:
+    text: 'Khodad ST bus, then 30 min on foot'
+    textMr: 'खोडदची एसटी, पुढे अर्धा तास चालत'
+    textHi: 'खोडद की एसटी, फिर आधा घंटा पैदल'
 months:
   best: [1, 12]
   sources:
@@ -76,7 +85,9 @@ walk:
       - { url: 'https://durgbharari.in/narayangad-pune/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says the water in the tanks on the fort is not drinkable; Durgbharari (2020) says one rock-cut cistern has drinkable water.'
+    text: 'Trekshitiz says the water in the tanks on the fort is not drinkable. Durgbharari (2020) says one rock-cut tank has drinkable water.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावरील टाक्यांचे पाणी पिण्यायोग्य नाही. दुर्गभरारीनुसार (2020) कातळात कोरलेल्या एका टाक्यातील पाणी पिण्यायोग्य आहे.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले की टंकियों का पानी पीने लायक नहीं है. दुर्गभरारी (2020) के अनुसार चट्टान में खुदी एक टंकी का पानी पीने लायक है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad',

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Cisterns on top all year'
+    textMr: 'गडावर टाक्यांत बारमाही पाणी'
+    textHi: 'किले पर टंकियों में साल भर पानी'
+  stay:
+    text: 'No stay on top'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
+  reach:
+    text: 'ST bus from Saphale to Tandulwadi'
+    textMr: 'सफाळेहून तांदुळवाडीला एसटी'
+    textHi: 'सफाळे से तांदुळवाडी तक एसटी'
 water:
   - at: 'top'
     text: 'The fort has cisterns that hold water all year.'
@@ -95,7 +108,9 @@ walk:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=tandulwadi-fort', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: "Short monsoon measures of July 2026 that have run out: on 12 July 2026 authorities asked trekkers to stay away for a few days after a landslide blocked the access road; a magistrate's order closed Tandulwadi waterfall (the fort is not named) from 15 to 31 July 2026. No standing order found."
+    text: 'Two news reports from July 2026 speak of different places, and both measures are over. Trekkers were asked on 12 July to stay away for a few days after a landslide blocked the road (Pudhari, Free Press Journal), and an order closed Tandulwadi waterfall from 15 to 31 July without naming the fort.'
+    textMr: 'जुलै 2026 च्या बातम्यांत दोन वेगळ्या गोष्टी आहेत, आणि दोन्हींची मुदत संपली आहे. दरड कोसळून रस्ता बंद झाल्याने 12 जुलैला ट्रेकर्सना काही दिवस न येण्यास सांगितले होते, तर 15 ते 31 जुलैच्या आदेशाने तांदुळवाडी धबधबा बंद होता, त्यात किल्ल्याचे नाव नाही (पुढारी, फ्री प्रेस जर्नल).'
+    textHi: 'जुलाई 2026 की ख़बरों में दो अलग बातें हैं, और दोनों की अवधि खत्म हो चुकी है. भूस्खलन से रास्ता बंद होने पर 12 जुलाई को ट्रेकर्स से कुछ दिन न आने को कहा गया था, जबकि 15 से 31 जुलाई के आदेश से तांदुळवाडी झरना बंद था, उसमें किले का नाम नहीं है (पुढारी, फ्री प्रेस जर्नल).'
     sources:
       - {
           url: 'https://www.freepressjournal.in/mumbai/watch-heavy-rains-trigger-landslide-in-maharashtras-palghar-authorities-warn-tourists-trekkers-to-avoid-visiting-tandulwadi-fort',

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Hand pump where the path starts'
+    textMr: 'वाट सुरू होते तिथे हातपंप'
+    textHi: 'जहाँ रास्ता शुरू होता है वहाँ हैंडपंप'
+  stay:
+    text: 'Caves on top, good stay in Chavandwadi'
+    textMr: 'गडावरील गुहांत किंवा चावंडवाडीत'
+    textHi: 'किले की गुफाओं में या चावंडवाडी में'
+  reach:
+    text: 'ST bus from Junnar to Chavandwadi'
+    textMr: 'जुन्नरहून चावंडवाडीला एसटी'
+    textHi: 'जुन्नर से चावंडवाडी तक एसटी'
 water:
   - at: 'base'
     text: 'A hand pump stands in front of the Prasannagad restaurant in Chavandwadi, where the path starts.'
@@ -103,7 +116,9 @@ walk:
       - { url: 'https://durgbharari.in/chawand/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz Marathi says many tanks hold drinking water all year; Durgbharari says the cistern water is not fit to drink; a 2015 blog says water runs short in summer.'
+    text: 'Trekshitiz (Marathi page) says many tanks hold drinking water all year. Durgbharari says the cistern water is not fit to drink. The blog Forts and Treks (2015) says water runs short in summer.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार अनेक टाक्यांत वर्षभर पिण्याचे पाणी असते. दुर्गभरारीनुसार टाक्यांचे पाणी पिण्यायोग्य नाही. फोर्ट्स अँड ट्रेक्स ब्लॉगनुसार (2015) उन्हाळ्यात पाणी कमी पडते.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार कई टंकियों में साल भर पीने का पानी रहता है. दुर्गभरारी के अनुसार टंकियों का पानी पीने लायक नहीं है. फोर्ट्स एंड ट्रेक्स ब्लॉग (2015) के अनुसार गर्मी में पानी कम पड़ जाता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort',
@@ -127,7 +142,9 @@ checks:
         }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=chavand-fort', checked: '2026-12-24' }
   - about: 'access'
-    text: 'News of 7 July 2026: the Forest Department extended a temporary entry ban to Chavand Fort during heavy rain, to be reviewed as the rain eased. No end date given and no later news found; it has probably ended.'
+    text: 'Punekar News (7 July 2026) says the Forest Department extended a temporary entry ban on the fort during heavy rain, to be reviewed as the rain eased. It gives no end date. No later news was found, and the ban has probably ended.'
+    textMr: 'पुणेकर न्यूजनुसार (7 जुलै 2026) वनविभागाने मुसळधार पावसामुळे किल्ल्यावरील तात्पुरती प्रवेशबंदी वाढवली, आणि पाऊस ओसरल्यावर फेरविचार होणार होता. शेवटची तारीख दिलेली नाही. नंतरची बातमी सापडली नाही, बंदी बहुधा संपली असावी.'
+    textHi: 'पुणेकर न्यूज़ (7 जुलाई 2026) के अनुसार वन विभाग ने भारी बारिश के कारण किले पर अस्थायी प्रवेश बंदी बढ़ाई, जिस पर बारिश घटने पर फिर विचार होना था. आखिरी तारीख नहीं दी गई है. बाद की कोई खबर नहीं मिली, बंदी शायद खत्म हो चुकी है.'
     sources:
       - {
           url: 'https://www.punekarnews.in/landslides-trigger-temporary-closure-of-shivneri-fort-and-popular-tourist-spots-amid-heavy-rain/',

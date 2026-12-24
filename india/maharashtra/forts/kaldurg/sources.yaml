@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Fill up at the Waghoba temple hand pump'
+    textMr: 'वाघोबा मंदिरामागे हातपंपाचे पाणी'
+    textHi: 'वाघोबा मंदिर के पीछे हैंडपंप का पानी'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
+  reach:
+    text: 'Bus from Palghar to Waghoba Khind'
+    textMr: 'पालघरहून वाघोबा खिंडीत बस'
+    textHi: 'पालघर से वाघोबा खिंड की बस'
 water:
   - at: 'base'
     text: 'A hand pump behind the Waghoba temple in the pass gives water before the climb.'
@@ -73,7 +86,9 @@ walk:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=kaldurg-fort', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says a tank on the fort has drinking water all year; Durgbharari says there is no water on the fort and the cistern water is not drinkable'
+    text: 'Trekshitiz says a tank on the fort has drinking water all year. Durgbharari says there is no water on the fort and the cistern water is not drinkable.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावरील एका टाक्यात वर्षभर पिण्याचे पाणी असते. दुर्गभरारीनुसार गडावर पाणी नाही आणि टाक्यातील पाणी पिण्यायोग्य नाही.'
+    textHi: 'ट्रेकक्षितिज के अनुसार गढ़ की एक टंकी में साल भर पीने का पानी रहता है. दुर्गभरारी के अनुसार गढ़ पर पानी नहीं है और टंकी का पानी पीने लायक नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort',
@@ -82,7 +97,9 @@ checks:
       - { url: 'https://durgbharari.in/kaldurg/', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/kaldurg/', checked: '2026-12-24' }
   - about: 'access'
-    text: 'News of 15 July 2026: the Palghar sub-divisional magistrate banned entry to the waterfall at Waghoba Khind from 15 to 31 July 2026. The order has ended and names the waterfall, not the fort path; a similar monsoon order may be issued again.'
+    text: 'Pudhari of 15 July 2026 says the Palghar sub-divisional magistrate banned entry to the waterfall at Waghoba Khind from 15 to 31 July 2026. That order has ended and names the waterfall, not the fort path; a similar order may come in another monsoon.'
+    textMr: 'पुढारीच्या 15 जुलै 2026 च्या बातमीनुसार पालघरच्या उपविभागीय दंडाधिकाऱ्यांनी वाघोबा खिंडीतील धबधब्यावर 15 ते 31 जुलै 2026 प्रवेशबंदी केली होती. तो आदेश संपला आहे आणि त्यात धबधब्याचे नाव आहे, गडाच्या वाटेचे नाही; पुढच्या पावसाळ्यात असा आदेश पुन्हा येऊ शकतो.'
+    textHi: 'पुढारी की 15 जुलाई 2026 की खबर के अनुसार पालघर के उपविभागीय दंडाधिकारी ने वाघोबा खिंड के झरने पर 15 से 31 जुलाई 2026 तक प्रवेश बंद किया था. वह आदेश खत्म हो चुका है और उसमें झरने का नाम है, किले के रास्ते का नहीं; आगे किसी बरसात में ऐसा आदेश फिर आ सकता है.'
     sources:
       - {
           url: 'https://pudhari.news/maharashtra/palghar/palghar-imposes-tourist-ban-at-waterfalls-and-dam-during-monsoon-sb97',

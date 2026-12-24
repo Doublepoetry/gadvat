@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No drinking water in the fort'
+    textMr: 'किल्ल्यात पिण्याचे पाणी नाही'
+    textHi: 'किले में पीने का पानी नहीं'
+  stay:
+    text: 'No stay in the fort'
+    textMr: 'किल्ल्यात राहण्याची सोय नाही'
+    textHi: 'किले में ठहरने की व्यवस्था नहीं'
+  access:
+    text: 'Shinde mansion shut on college days'
+    textMr: 'कॉलेज चालू असताना शिंदे वाडा बंद'
+    textHi: 'कॉलेज के समय शिंदे वाड़ा बंद'
 water:
   - at: 'top'
     has: false

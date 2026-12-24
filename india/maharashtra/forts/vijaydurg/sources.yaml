@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No stay in the fort, rooms in village'
+    textMr: 'किल्ल्यात सोय नाही, गावात आहे'
+    textHi: 'किले में जगह नहीं, गाँव में है'
+  reach:
+    text: 'ST bus from Devgad or Kankavli'
+    textMr: 'देवगड किंवा कणकवलीहून एसटी'
+    textHi: 'देवगड या कणकवली से एसटी'
 months:
   best: [1, 12]
   sources:
@@ -64,7 +73,9 @@ station:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Vijaydurg-fort', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says there is no drinking water in the fort; Durgbharari describes wells, one of them sweet-water, without saying it is usable today.'
+    text: 'Trekshitiz says there is no drinking water in the fort. Durgbharari describes wells there, one of them with sweet water, but does not say it can be used today.'
+    textMr: 'ट्रेकक्षितिजनुसार किल्ल्यात पिण्याचे पाणी नाही. दुर्गभरारी तिथल्या विहिरींचे वर्णन करते, त्यातील एक गोड्या पाण्याची आहे, पण ते पाणी आज वापरता येते का हे सांगत नाही.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले में पीने का पानी नहीं है. दुर्गभरारी वहाँ के कुओं का वर्णन करता है, जिनमें एक मीठे पानी का है, पर यह नहीं बताता कि वह आज इस्तेमाल लायक है या नहीं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vijaydurg-fort',

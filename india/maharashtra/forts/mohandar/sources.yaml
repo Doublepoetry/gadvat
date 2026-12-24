@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'Tank water on top is not drinkable'
+    textMr: 'गडावरील टाक्यांचे पाणी पिण्यायोग्य नाही'
+    textHi: 'किले की टंकियों का पानी पीने लायक नहीं'
+  stay:
+    text: 'School veranda in Mohandari village'
+    textMr: 'मोहनदरी गावात शाळेचा व्हरांडा'
+    textHi: 'मोहनदरी गाँव में स्कूल का बरामदा'
 water:
   - at: 'top'
     has: false

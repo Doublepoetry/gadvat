@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'Stay in Ganpatipule, Pawas or Ratnagiri'
+    textMr: 'गणपतीपुळे, पावस किंवा रत्नागिरीत'
+    textHi: 'गणपतीपुळे, पावस या रत्नागिरी में'
+  reach:
+    text: 'ST bus from Ratnagiri to Jaigad'
+    textMr: 'रत्नागिरीहून जयगडला एसटी'
+    textHi: 'रत्नागिरी से जयगड की एसटी'
 months:
   best: [1, 12]
   sources:
@@ -83,7 +92,9 @@ walk:
         }
 checks:
   - about: 'water'
-    text: 'One page says there is no water on the fort; the other says two masonry wells in the citadel hold drinking water all year but have nothing to draw it with.'
+    text: 'Of Trekshitiz and Durgbharari, one says there is no water on the fort. The other says two masonry wells in the citadel hold drinking water all year, but there is nothing to draw it with.'
+    textMr: 'ट्रेकक्षितिज आणि दुर्गभरारी यांपैकी एकानुसार गडावर पाणी नाही. दुसऱ्यानुसार बालेकिल्ल्यातील दोन बांधीव विहिरींत वर्षभर पिण्याचे पाणी असते, पण ते काढण्याची सोय नाही.'
+    textHi: 'ट्रेकक्षितिज और दुर्गभरारी में से एक के अनुसार गढ़ पर पानी नहीं है. दूसरे के अनुसार बालेकिले के दो पक्के कुओं में साल भर पीने का पानी रहता है, पर उसे निकालने का साधन नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jaigad-fort',

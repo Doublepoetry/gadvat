@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'On top only until February, filter it'
+    textMr: 'गडावर फेब्रुवारीपर्यंतच, गाळून प्यावे'
+    textHi: 'किले पर फरवरी तक ही, छानकर पिएँ'
+  reach:
+    text: 'Bus to Varangade, ask the conductor'
+    textMr: 'वारंगडेला बस, वाहकाला विचारून चढा'
+    textHi: 'वारंगडे तक बस, कंडक्टर से पूछकर चढ़ें'
 water:
   - at: 'top'
     text: "Water on the fort lasts only until February; the large tank's water is drinkable after filtering."
@@ -94,7 +103,9 @@ checks:
         }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=asawa-fort', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Trekshitiz says no stay on the fort; Durgbharari says 5 to 6 people can stay in the small cave below the gate if necessary'
+    text: 'Trekshitiz says there is no stay on the fort. Durgbharari says 5 to 6 people can stay in the small cave below the gate if they have to.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावर राहण्याची सोय नाही. दुर्गभरारीनुसार गरज पडल्यास दरवाजाखालच्या लहान गुहेत 5 ते 6 जण राहू शकतात.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर ठहरने की जगह नहीं है. दुर्गभरारी के अनुसार ज़रूरत पड़ने पर दरवाज़े के नीचे की छोटी गुफा में 5 से 6 लोग रुक सकते हैं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=asawa-fort',

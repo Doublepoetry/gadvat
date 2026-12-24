@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'Temple on top fits only 5 to 6 people'
+    textMr: 'गडावरील मंदिरात फक्त 5 ते 6 जण'
+    textHi: 'किले के मंदिर में केवल 5 से 6 लोग'
+  reach:
+    text: 'ST bus from Saswad to Sonori, 3 a day'
+    textMr: 'सासवडहून सोनोरीला एसटी, दिवसात 3'
+    textHi: 'सासवड से सोनोरी की एसटी, दिन में 3'
 months:
   best: [1, 12]
   sources:
@@ -97,7 +106,9 @@ walk:
         }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says there is no drinking water and the wells are dry; Durgbharari (modified 2025-07-19) says one well towards the Kalewadi bastion holds some potable water that needs a rope to draw.'
+    text: 'Trekshitiz says there is no drinking water and the wells are dry. Durgbharari (July 2025) says one well towards the Kalewadi bastion has some drinkable water, and a rope is needed to draw it.'
+    textMr: 'ट्रेकक्षितिजनुसार पिण्याचे पाणी नाही आणि विहिरी कोरड्या आहेत. दुर्गभरारीनुसार (जुलै 2025) काळेवाडी बुरुजाकडील एका विहिरीत थोडे पिण्यायोग्य पाणी आहे; ते काढायला दोर लागतो.'
+    textHi: 'ट्रेकक्षितिज के अनुसार पीने का पानी नहीं है और कुएँ सूखे हैं. दुर्गभरारी (जुलाई 2025) के अनुसार काळेवाडी बुर्ज की ओर के एक कुएँ में थोड़ा पीने लायक पानी है; उसे निकालने के लिए रस्सी चाहिए.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort',

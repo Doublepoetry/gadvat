@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'Drinking water tanks on top'
+    textMr: 'गडावर पिण्याच्या पाण्याची टाकी'
+    textHi: 'किले पर पीने के पानी की टंकियाँ'
+  stay:
+    text: 'Hotels, dharamshalas in Trimbakeshwar'
+    textMr: 'त्र्यंबकेश्वरला धर्मशाळा आणि हॉटेल'
+    textHi: 'त्र्यंबकेश्वर में धर्मशालाएँ और होटल'
 water:
   - at: 'top'
     text: 'There are drinking water tanks on the fort.'
@@ -49,7 +58,9 @@ walk:
         }
 checks:
   - about: 'stay'
-    text: 'Trekshitiz says there is no stay on the fort; Wikipedia says the night can be spent in the temple on the fort'
+    text: 'Trekshitiz says there is no place to stay on the fort. Wikipedia says you can spend the night in the temple there.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावर राहण्याची सोय नाही. विकिपीडियानुसार गडावरील मंदिरात रात्री राहता येते.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर ठहरने की जगह नहीं है. विकिपीडिया के अनुसार वहाँ के मंदिर में रात बिताई जा सकती है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Trimbakgad-fort',

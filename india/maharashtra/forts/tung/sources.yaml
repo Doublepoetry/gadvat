@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Near the temple in Tungwadi village'
+    textMr: 'तुंगवाडीत मंदिराजवळ पाणी'
+    textHi: 'तुंगवाडी में मंदिर के पास पानी'
+  stay:
+    text: 'Two temples in Tungwadi village'
+    textMr: 'तुंगवाडीतील दोन मंदिरांत'
+    textHi: 'तुंगवाडी के दो मंदिरों में'
+  reach:
+    text: 'Bus to Tungwadi turn, 45 min walk'
+    textMr: 'बसने तुंगवाडी फाटा, मग पाऊण तास चालत'
+    textHi: 'बस से तुंगवाडी फाटा, 45 मिनट पैदल'
 water:
   - at: 'base'
     text: 'Water is available in Tungwadi village, near the temple.'
@@ -89,7 +102,9 @@ walk:
       - { url: 'https://durgbharari.in/kathingad/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'One 2026 guide (not a news page) says the Pune Collector banned visits to Tung and nine other Lonavala-Maval spots from 6 July to 31 August 2026 and revoked the order in mid-July. Ended; check for a new order each monsoon.'
+    text: 'Only one 2026 guide, Go Plan Ready, reports this. It says the Pune Collector banned visits to Tung and nine other places around Lonavala and Maval from 6 July to 31 August 2026, then lifted the ban in mid-July.'
+    textMr: 'ही माहिती फक्त गो प्लॅन रेडी या 2026 च्या मार्गदर्शिकेत आहे. त्यानुसार पुणे जिल्हाधिकाऱ्यांनी तुंग आणि लोणावळा-मावळमधील आणखी नऊ ठिकाणी जाण्यास 6 जुलै ते 31 ऑगस्ट 2026 बंदी घातली होती, आणि जुलैच्या मध्यात ती उठवली.'
+    textHi: 'यह जानकारी केवल गो प्लान रेडी की 2026 की गाइड में है. उसके अनुसार पुणे कलेक्टर ने तुंग और लोणावळा-मावळ की नौ और जगहों पर जाने पर 6 जुलाई से 31 अगस्त 2026 तक रोक लगाई थी, और जुलाई के मध्य में उसे हटा लिया.'
     sources:
       - { url: 'https://goplanready.com/picnic-spots-near-pune/', checked: '2026-12-24' }
 notFound: ['water top', 'rope', 'guide', 'food base', 'stay top', 'airport', 'signal']

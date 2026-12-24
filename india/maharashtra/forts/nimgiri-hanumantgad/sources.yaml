@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'One tank on top, filter it first'
+    textMr: 'माथ्यावर एका टाक्यात, गाळून प्या'
+    textHi: 'चोटी पर एक टंकी में, छानकर पिएँ'
+  stay:
+    text: 'Cave on top, temple near the village'
+    textMr: 'गडावर गुहा, गावाजवळ मंदिर'
+    textHi: 'किले पर गुफा, गाँव के पास मंदिर'
+  reach:
+    text: 'ST bus to Nimgiri, then on foot'
+    textMr: 'निमगिरीपर्यंत एसटी, पुढे चालत'
+    textHi: 'निमगिरी तक एसटी, फिर पैदल'
 water:
   - at: 'top'
     text: 'Of the rock-cut tanks on top of Nimgiri, one holds water fit to drink; Durgbharari says to filter it.'

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Large lake in the fort, all year'
+    textMr: 'किल्ल्यातील तलावात वर्षभर पाणी'
+    textHi: 'किले के तालाब में साल भर पानी'
+  stay:
+    text: 'No stay in Korchi, halt at Kurkheda'
+    textMr: 'कोरचीत सोय नाही, मुक्काम कुरखेड्याला'
+    textHi: 'कोरची में जगह नहीं, कुरखेडा में रुकें'
+  reach:
+    text: 'Buses hard to find, use private vehicle'
+    textMr: 'बस मिळणे कठीण, खाजगी वाहन गरजेचे'
+    textHi: 'बस मिलना कठिन, निजी वाहन ज़रूरी'
 water:
   - at: 'top'
     text: 'The lake of more than 12 acres inside the fort holds water all year.'
@@ -12,9 +25,9 @@ months:
     - { url: 'https://www.gadchirolikar.in/2022/03/blog-post_19.html', checked: '2026-12-24' }
 stay:
   - at: 'base'
-    text: 'Korchi has no lodging; the page suggests a night halt at Kurkheda.'
-    textMr: 'कोरची येथे राहण्याची सोय नाही; कुरखेडा येथे मुक्काम करावा असे पान सुचवते.'
-    textHi: 'कोरची में ठहरने की सुविधा नहीं; पन्ना कुरखेडा में रात रुकने का सुझाव देता है.'
+    text: 'Korchi has no lodging; halt for the night at Kurkheda.'
+    textMr: 'कोरची येथे राहण्याची सोय नाही; मुक्काम कुरखेडा येथे करावा.'
+    textHi: 'कोरची में ठहरने की सुविधा नहीं; रात कुरखेडा में रुकें.'
     sources:
       - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }
@@ -27,9 +40,9 @@ reach:
       - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }
   - by: 'bus'
-    text: 'This area has hardly any public transport; the page calls a private vehicle essential.'
-    textMr: 'या भागात सार्वजनिक वाहन मिळणे कठीण आहे; खाजगी वाहन गरजेचे असल्याचे पान सांगते.'
-    textHi: 'इस इलाके में सार्वजनिक वाहन मिलना कठिन है; पन्ने के अनुसार निजी वाहन ज़रूरी है.'
+    text: 'This area has hardly any public transport; a private vehicle is essential.'
+    textMr: 'या भागात सार्वजनिक वाहन मिळणे कठीण आहे; खाजगी वाहन गरजेचे आहे.'
+    textHi: 'इस इलाके में सार्वजनिक वाहन मिलना कठिन है; निजी वाहन ज़रूरी है.'
     sources:
       - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }

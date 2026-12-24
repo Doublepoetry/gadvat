@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'No drinking water on the fort'
+    textMr: 'किल्ल्यावर पिण्याचे पाणी नाही'
+    textHi: 'किले पर पीने का पानी नहीं'
+  reach:
+    text: 'Bus from Borivali to Ghodbunder village'
+    textMr: 'बोरीवलीहून घोडबंदर गावाला बस'
+    textHi: 'बोरीवली से घोडबंदर गाँव की बस'
 water:
   - at: 'top'
     has: false
@@ -73,7 +82,9 @@ checks:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Ghodbunder', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/ghodbunder/', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Trekshitiz says there is no stay on the fort; Durgbharari says an old building in the fort was converted into MTDC tourist accommodation.'
+    text: 'Trekshitiz says there is no place to stay on the fort. Durgbharari says an old building in the fort was turned into MTDC tourist accommodation.'
+    textMr: 'ट्रेकक्षितिजनुसार किल्ल्यावर राहण्याची सोय नाही. दुर्गभरारीनुसार किल्ल्यातील एका जुन्या इमारतीत एमटीडीसीचे पर्यटक निवास करण्यात आले.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर ठहरने की व्यवस्था नहीं है. दुर्गभरारी के अनुसार किले की एक पुरानी इमारत को एमटीडीसी का पर्यटक निवास बनाया गया.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ghodbunder',

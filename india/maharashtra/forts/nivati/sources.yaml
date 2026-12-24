@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No water anywhere on the fort'
+    textMr: 'गडावर कुठेही पाणी नाही'
+    textHi: 'किले पर कहीं भी पानी नहीं'
+  stay:
+    text: 'No stay on top, homestays near Bhogave'
+    textMr: 'गडावर नाही, भोगवेजवळ घरगुती निवास'
+    textHi: 'किले पर नहीं, भोगवे के पास घरेलू आवास'
+  reach:
+    text: 'Bus from Kudal to Kille Nivati'
+    textMr: 'कुडाळहून किल्ले निवतीला बस'
+    textHi: 'कुडाळ से किल्ले निवती तक बस'
 water:
   - at: 'top'
     has: false

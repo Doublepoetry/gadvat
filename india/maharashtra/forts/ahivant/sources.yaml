@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No stay on top, temple in Daregaon'
+    textMr: 'गडावर सोय नाही, दरेगावात मंदिर'
+    textHi: 'किले पर जगह नहीं, दरेगाव में मंदिर'
+  reach:
+    text: 'ST bus from Vani to Daregaon phata'
+    textMr: 'वणीहून दरेगाव फाट्यापर्यंत एसटी'
+    textHi: 'वणी से दरेगाव फाटे तक एसटी'
 months:
   best: [7, 2]
   sources:
@@ -90,7 +99,9 @@ walk:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Ahivant-fort', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says the tank on the fort has water until February; Wikipedia says there is no potable water on the fort'
+    text: 'Trekshitiz says the tank on the fort has water until February. Wikipedia says there is no drinking water on the fort.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावरील टाक्यात फेब्रुवारीपर्यंत पाणी असते. विकिपीडियानुसार गडावर पिण्यायोग्य पाणी नाही.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले की टंकी में फ़रवरी तक पानी रहता है. विकिपीडिया के अनुसार किले पर पीने लायक पानी नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort',

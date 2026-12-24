@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Drinking water on the fort'
+    textMr: 'किल्ल्यावर पिण्याचे पाणी आहे'
+    textHi: 'किले पर पीने का पानी है'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
+  access:
+    text: 'Only 26 Jan, 1 May and 15 Aug, with ID'
+    textMr: 'फक्त 26 जाने, 1 मे, 15 ऑगस्ट, ओळखपत्रासह'
+    textHi: 'केवल 26 जनवरी, 1 मई, 15 अगस्त, आईडी लाएँ'
+  reach:
+    text: 'Bus from Nagpur station on open days'
+    textMr: 'खुल्या दिवशी नागपूर स्थानकाहून बस'
+    textHi: 'खुले दिनों में नागपुर स्टेशन से बस'
 water:
   - at: 'top'
     text: 'There is drinking water on the fort.'
@@ -82,7 +99,9 @@ walk:
       - { url: 'https://durgbharari.in/sitabardi/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'Hours on the open days: Trekshitiz says 9 am to 3 pm, the January 2026 press release said 9 am to 4 pm.'
+    text: 'For the open days, Trekshitiz says 9 am to 3 pm. The January 2026 press release said 9 am to 4 pm.'
+    textMr: 'खुल्या दिवसांची वेळ ट्रेकक्षितिज सकाळी 9 ते दुपारी 3 सांगते. जानेवारी 2026 च्या प्रसिद्धिपत्रकात सकाळी 9 ते दुपारी 4 होती.'
+    textHi: 'खुले दिनों का समय ट्रेकक्षितिज सुबह 9 से दोपहर 3 बजे बताता है. जनवरी 2026 की प्रेस विज्ञप्ति में सुबह 9 से शाम 4 बजे था.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sitabuldi',

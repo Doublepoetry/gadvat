@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'None to drink on top, well at the foot'
+    textMr: 'गडावर पिण्याचे पाणी नाही, खाली विहीर'
+    textHi: 'किले पर पीने का पानी नहीं, नीचे कुआँ'
+  stay:
+    text: 'Ashram or temple at the foot'
+    textMr: 'पायथ्याला आश्रम किंवा मंदिर'
+    textHi: 'तलहटी में आश्रम या मंदिर'
+  reach:
+    text: 'Hourly ST bus from Sinnar to Dubera'
+    textMr: 'सिन्नरहून डुबेराला दर तासाला एसटी'
+    textHi: 'सिन्नर से डुबेरा हर घंटे एसटी'
 water:
   - at: 'top'
     has: false

@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'Dargah on top for 30 to 40 people'
+    textMr: 'गडावरील दर्ग्यात 30 ते 40 जण'
+    textHi: 'किले की दरगाह में 30 से 40 लोग'
+  reach:
+    text: 'ST bus to Kikali from Wai or Satara'
+    textMr: 'वाई किंवा साताऱ्याहून किकलीला एसटी'
+    textHi: 'वाई या सातारा से किकली तक एसटी'
 months:
   best: [7, 3]
   sources:
@@ -69,7 +78,9 @@ walk:
       - { url: 'https://en.wikipedia.org/wiki/Chandan_Fort', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz: drinking water only in the monsoon, otherwise none. Durgbharari: the well behind the dargah holds drinking water from the monsoon till March. Wikipedia: no good potable water.'
+    text: 'Trekshitiz says there is drinking water only in the monsoon. Durgbharari says the well behind the dargah holds drinking water from the monsoon until March. Wikipedia says there is no good drinking water.'
+    textMr: 'ट्रेकक्षितिजनुसार फक्त पावसाळ्यात पिण्याचे पाणी असते. दुर्गभरारीनुसार दर्ग्यामागील विहिरीत पावसाळ्यापासून मार्चपर्यंत पिण्याचे पाणी असते. विकिपीडियानुसार पिण्याचे चांगले पाणी नाही.'
+    textHi: 'ट्रेकक्षितिज के अनुसार पीने का पानी सिर्फ़ बरसात में रहता है. दुर्गभरारी के अनुसार दरगाह के पीछे के कुएँ में बरसात से मार्च तक पीने का पानी रहता है. विकिपीडिया के अनुसार पीने का अच्छा पानी नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort',

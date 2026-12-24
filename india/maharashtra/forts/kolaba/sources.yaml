@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Water available in Alibag'
+    textMr: 'अलिबागमध्ये पाणी मिळते'
+    textHi: 'अलिबाग में पानी मिलता है'
+  stay:
+    text: 'No stay in the fort, stay in Alibag'
+    textMr: 'किल्ल्यात नाही, अलिबागला सोय'
+    textHi: 'किले में नहीं, अलिबाग में व्यवस्था'
+  access:
+    text: 'Entry fee at the fort'
+    textMr: 'किल्ल्यावर प्रवेश शुल्क'
+    textHi: 'किले पर प्रवेश शुल्क'
+  reach:
+    text: 'Bus to Alibag, on foot only at low tide'
+    textMr: 'अलिबागला बस, पायी फक्त ओहोटीला'
+    textHi: 'अलिबाग तक बस, पैदल सिर्फ़ भाटे में'
 water:
   - at: 'base'
     text: 'Water is available in Alibag.'
@@ -17,9 +34,9 @@ months:
       }
 access:
   - kind: 'fee'
-    text: 'An entry fee is paid to the Archaeological Department at the fort; the page gives no amount.'
-    textMr: 'किल्ला पाहण्यासाठी पुरातत्त्व खात्याला प्रवेश शुल्क द्यावे लागते; पानावर रक्कम दिलेली नाही.'
-    textHi: 'किला देखने के लिए पुरातत्व विभाग को प्रवेश शुल्क देना पड़ता है; पन्ने पर रकम नहीं दी गई.'
+    text: 'An entry fee is paid to the Archaeological Department at the fort; the amount is not known.'
+    textMr: 'किल्ला पाहण्यासाठी पुरातत्त्व खात्याला प्रवेश शुल्क द्यावे लागते; रक्कम माहीत नाही.'
+    textHi: 'किला देखने के लिए पुरातत्व विभाग को प्रवेश शुल्क देना पड़ता है; रकम पता नहीं है.'
     sources:
       - { url: 'https://durgbharari.in/kulaba/', checked: '2026-12-24' }
 food:
@@ -112,7 +129,9 @@ walk:
         }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says there is no water in the fort; Durgbharari and Wikipedia describe freshwater wells inside it.'
+    text: 'Trekshitiz says there is no water in the fort. Durgbharari and Wikipedia describe freshwater wells inside it.'
+    textMr: 'ट्रेकक्षितिजनुसार किल्ल्यात पाणी नाही. दुर्गभरारी आणि विकिपीडियानुसार किल्ल्यात गोड्या पाण्याच्या विहिरी आहेत.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले में पानी नहीं है. दुर्गभरारी और विकिपीडिया के अनुसार किले में मीठे पानी के कुएँ हैं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking water on top all year'
+    textMr: 'गडावर बारमाही पिण्याचे पाणी'
+    textHi: 'किले पर साल भर पीने का पानी'
+  stay:
+    text: 'School in the village, temple halfway'
+    textMr: 'गावात शाळा, अर्ध्या वाटेत मंदिर'
+    textHi: 'गाँव में स्कूल, आधे रास्ते में मंदिर'
+  reach:
+    text: 'ST bus to Wadivhare, then a 4 km walk'
+    textMr: 'वाडीव्हीरेपर्यंत एसटी, पुढे 4 किमी चालत'
+    textHi: 'वाडीव्हीरे तक एसटी, आगे 4 किमी पैदल'
 water:
   - at: 'top'
     text: 'The tanks near the entrance gate on top hold drinkable water all 12 months.'
@@ -81,7 +94,9 @@ reach:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz (both languages) says the well near the Hanuman temple has water all year; Durgbharari says that well no longer exists and villagers have built a pond in its place.'
+    text: 'Trekshitiz says the well near the Hanuman temple has water all year. Durgbharari says that well no longer exists and villagers have built a pond in its place.'
+    textMr: 'ट्रेकक्षितिजनुसार हनुमान मंदिराजवळच्या विहिरीला वर्षभर पाणी असते. दुर्गभरारीनुसार ती विहीर आता नाही आणि गावकऱ्यांनी तिच्या जागी तलाव बांधला आहे.'
+    textHi: 'ट्रेकक्षितिज के अनुसार हनुमान मंदिर के पास के कुएँ में साल भर पानी रहता है. दुर्गभरारी के अनुसार वह कुआँ अब नहीं है और गाँववालों ने उसकी जगह तालाब बनाया है.'
     sources:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/gadgada/', checked: '2026-12-24' }

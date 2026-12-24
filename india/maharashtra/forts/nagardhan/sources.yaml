@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Well in the fort, water all year'
+    textMr: 'किल्ल्यातील विहिरीत बारमाही पाणी'
+    textHi: 'किले के कुएँ में साल भर पानी'
+  stay:
+    text: 'No stay at the fort'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
+  reach:
+    text: 'ST bus to Ramtek, then rickshaw'
+    textMr: 'एसटीने रामटेक, मग रिक्षा'
+    textHi: 'एसटी से रामटेक, फिर रिक्शा'
 water:
   - at: 'top'
     text: 'The well inside the fort has water all year.'

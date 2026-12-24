@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Tank on top by the gate, all year'
+    textMr: 'गडावर दरवाजाजवळ बारमाही टाके'
+    textHi: 'किले पर दरवाज़े के पास साल भर पानी'
+  stay:
+    text: 'Temple on top for 4 to 5, wet in rains'
+    textMr: 'गडावर मंदिर, पावसाळ्यात आत पाणी साठते'
+    textHi: 'किले पर मंदिर, बरसात में पानी भरता है'
+  reach:
+    text: 'Bus from Junnar to Hadsar village'
+    textMr: 'जुन्नरहून हडसर गावाला बस'
+    textHi: 'जुन्नर से हडसर गाँव की बस'
 water:
   - at: 'top'
     text: 'A cistern right in front as you come up through the gate has drinking water all year.'

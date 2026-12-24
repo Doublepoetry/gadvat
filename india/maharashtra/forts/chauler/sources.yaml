@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Moti tank on top, not the one beside it'
+    textMr: 'गडावर मोती टाक्याचे प्या, शेजारचे नको'
+    textHi: 'किले पर मोती टाके का पिएँ, बगल का नहीं'
+  stay:
+    text: 'No place to stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
+  reach:
+    text: 'ST bus from Satana to Tilwan'
+    textMr: 'सटाण्याहून तिळवणला एसटी'
+    textHi: 'सटाणा से तिळवण तक एसटी'
 water:
   - at: 'top'
     text: 'The water in the Moti tank on the fort is fit to drink; the tank beside it is mossy and not drinkable.'

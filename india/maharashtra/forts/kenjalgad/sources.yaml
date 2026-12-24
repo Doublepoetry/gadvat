@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No shelter on top, temple at the foot'
+    textMr: 'गडावर सोय नाही, पायथ्याशी देऊळ'
+    textHi: 'किले पर नहीं, तलहटी में मंदिर'
+  reach:
+    text: 'ST bus from Bhor to Korle, 7.30 am'
+    textMr: 'भोरहून कोर्लेला एसटी, सकाळी 7.30'
+    textHi: 'भोर से कोर्ले की एसटी, सुबह 7.30'
 months:
   best: [10, 5]
   sources:
@@ -117,7 +126,9 @@ walk:
         }
 checks:
   - about: 'water'
-    text: 'Trekshitiz (Marathi) and Durgbharari say the pond on top is drinkable, and Trekshitiz adds a small drinkable tank just past the cave below the rock steps. Trekshitiz (English) and Wikipedia say there is no water on the fort.'
+    text: 'Trekshitiz in Marathi and Durgbharari say the pond on top is drinkable, and Trekshitiz adds a small drinkable tank just past the cave below the rock steps. Trekshitiz in English and Wikipedia say there is no water on the fort.'
+    textMr: 'ट्रेकक्षितिजचे मराठी पान आणि दुर्गभरारीनुसार गडावरील तळ्याचे पाणी पिण्यायोग्य आहे; कातळ पायऱ्यांखालच्या गुहेपुढे पिण्याच्या पाण्याचे छोटे टाकेही आहे, असे ट्रेकक्षितिज सांगते. ट्रेकक्षितिजचे इंग्रजी पान आणि विकिपीडियानुसार गडावर पाणी नाही.'
+    textHi: 'ट्रेकक्षितिज के मराठी पेज और दुर्गभरारी के अनुसार किले के तालाब का पानी पीने लायक है; ट्रेकक्षितिज यह भी बताता है कि चट्टानी सीढ़ियों के नीचे की गुफा से आगे पीने के पानी की छोटी टंकी है. ट्रेकक्षितिज के अंग्रेज़ी पेज और विकिपीडिया के अनुसार किले पर पानी नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
@@ -127,7 +138,9 @@ checks:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort', checked: '2026-12-24' }
       - { url: 'https://en.wikipedia.org/wiki/Kenjalgad', checked: '2026-12-24' }
   - about: 'water'
-    text: 'The English Trekshitiz page and Wikipedia say there is no water on the route; the Marathi page names a small drinkable tank just past the cave below the rock steps.'
+    text: 'Trekshitiz in English and Wikipedia say there is no water on the way up. Trekshitiz in Marathi names a small drinkable tank just past the cave below the rock steps.'
+    textMr: 'ट्रेकक्षितिजचे इंग्रजी पान आणि विकिपीडियानुसार वाटेत पाणी नाही. ट्रेकक्षितिजच्या मराठी पानानुसार कातळ पायऱ्यांखालच्या गुहेच्या थोडे पुढे पिण्यायोग्य पाण्याचे छोटे टाके आहे.'
+    textHi: 'ट्रेकक्षितिज के अंग्रेज़ी पेज और विकिपीडिया के अनुसार रास्ते में पानी नहीं है. ट्रेकक्षितिज के मराठी पेज के अनुसार चट्टानी सीढ़ियों के नीचे की गुफा से ज़रा आगे पीने लायक पानी की छोटी टंकी है.'
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort', checked: '2026-12-24' }
       - {

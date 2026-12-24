@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No water on top in winter and summer'
+    textMr: 'हिवाळ्यात, उन्हाळ्यात गडावर पाणी नाही'
+    textHi: 'सर्दी और गर्मी में किले पर पानी नहीं'
+  stay:
+    text: 'Temple on top for 10 to 15 people'
+    textMr: 'गडावरील मंदिरात 10 ते 15 जण'
+    textHi: 'किले के मंदिर में 10 से 15 लोग'
+  reach:
+    text: 'Bus from Satara to Adalat Wada'
+    textMr: 'साताऱ्याहून अदालत वाड्यापर्यंत बस'
+    textHi: 'सातारा से अदालत वाडा तक बस'
 water:
   - at: 'top'
     text: 'There is no water on the fort in summer and winter; its eight small lakes all dry up in summer.'
@@ -85,7 +98,9 @@ walk:
       - { url: 'https://durgbharari.in/ajinkyatara/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'On 19 June 2025 the Satara collector ordered tourist spots including this fort shut from 20 June to 19 August 2025, then within a day said it was restrictions, not a ban. Past order; nothing found for later years.'
+    text: 'On 19 June 2025 the Satara collector ordered tourist spots, this fort among them, shut from 20 June to 19 August 2025. Within a day it was explained as restrictions, not a ban. No order for later years was found.'
+    textMr: '19 जून 2025 रोजी सातारा जिल्हाधिकाऱ्यांनी या किल्ल्यासह पर्यटनस्थळे 20 जून ते 19 ऑगस्ट 2025 बंद ठेवण्याचा आदेश दिला. एका दिवसातच ही बंदी नसून निर्बंध आहेत, असे सांगण्यात आले. नंतरच्या वर्षांचा आदेश सापडला नाही.'
+    textHi: '19 जून 2025 को सातारा के जिलाधिकारी ने इस किले समेत पर्यटन स्थल 20 जून से 19 अगस्त 2025 तक बंद रखने का आदेश दिया. एक दिन के भीतर ही कहा गया कि यह रोक नहीं, सिर्फ़ पाबंदियाँ हैं. बाद के वर्षों का कोई आदेश नहीं मिला.'
     sources:
       - {
           url: 'https://www.aaplamahanagar.com/maharashtra/restrictions-imposed-at-satara-tourist-spots-till-august-19/',

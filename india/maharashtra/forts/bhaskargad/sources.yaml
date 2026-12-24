@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No water on top or on the way'
+    textMr: 'गडावर आणि वाटेत पाणी नाही'
+    textHi: 'किले पर और रास्ते में पानी नहीं'
+  stay:
+    text: 'No stay on top, ask in Nirgudpada'
+    textMr: 'गडावर नाही, निरगुडपाड्यात आधी कळवा'
+    textHi: 'किले पर नहीं, निरगुडपाडा में पहले बताएँ'
+  reach:
+    text: 'Bus from Igatpuri to Nirgudpada'
+    textMr: 'इगतपुरीहून निरगुडपाड्याला बस'
+    textHi: 'इगतपुरी से निरगुडपाडा तक बस'
 water:
   - at: 'top'
     has: false

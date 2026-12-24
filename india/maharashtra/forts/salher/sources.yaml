@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'On top until March, little on the way'
+    textMr: 'गडावर मार्चपर्यंत, वाटेत फारसे नाही'
+    textHi: 'किले पर मार्च तक, रास्ते में न के बराबर'
+  stay:
+    text: 'Caves on top, forest permission first'
+    textMr: 'गडावर गुहा, आधी वन विभागाची परवानगी'
+    textHi: 'किले पर गुफाएँ, पहले वन विभाग की अनुमति'
+  access:
+    text: 'Permit needed, 6 am to 6 pm'
+    textMr: 'वन पावती लागते, सकाळी 6 ते संध्याकाळी 6'
+    textHi: 'वन विभाग की रसीद ज़रूरी, सुबह 6 से शाम 6'
+  reach:
+    text: 'ST bus to Vaghambe'
+    textMr: 'वाघांबेपर्यंत एसटी'
+    textHi: 'वाघांबे तक एसटी'
 water:
   - at: 'top'
     text: 'The small Sanjeevani cistern beside the Renuka temple, fed by a spring, has drinking water until March.'
@@ -170,7 +187,9 @@ walk:
       - { url: 'https://durgbharari.in/salher/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says Gangasagar lake and the two tanks beside it are drinkable; Durgbharari says all three are greenish and unfit; Marathi Wikipedia says the lake is unfit but the two tanks are drinkable'
+    text: 'Trekshitiz says Gangasagar lake and the two tanks beside it are drinkable, Durgbharari says all three are greenish and unfit. Marathi Wikipedia says the lake is unfit but the two tanks are drinkable.'
+    textMr: 'ट्रेकक्षितिज म्हणते की गंगासागर तलाव आणि शेजारच्या दोन टाक्यांचे पाणी पिण्यायोग्य आहे, दुर्गभरारी म्हणते की तिन्हींचे पाणी हिरवट आणि पिण्यास अयोग्य आहे. मराठी विकिपीडिया म्हणते की तलावाचे पाणी अयोग्य, पण दोन टाक्यांचे पिण्यायोग्य आहे.'
+    textHi: 'ट्रेकक्षितिज कहता है कि गंगासागर तालाब और पास की दो टंकियों का पानी पीने लायक है, दुर्गभरारी कहता है कि तीनों का पानी हरा-सा और पीने लायक नहीं है. मराठी विकिपीडिया कहता है कि तालाब का पानी पीने लायक नहीं, पर दोनों टंकियों का है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort',

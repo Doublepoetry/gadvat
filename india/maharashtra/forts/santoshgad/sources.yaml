@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
+  reach:
+    text: 'ST bus from Phaltan to Tathavade'
+    textMr: 'फलटणहून ताथवडेला एसटी'
+    textHi: 'फलटण से ताथवडे तक एसटी'
 guide:
   needed: true
   text: 'A cave on the path to the Mahalakshmi temple, left of the main trail, can be found only with guidance from local people.'
@@ -71,7 +80,9 @@ walk:
       - { url: 'https://durgbharari.in/santoshgad/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says a tank on the fort has drinkable water; Durgbharari says the big cistern now holds only a small amount of water.'
+    text: 'Trekshitiz says a tank on the fort has drinkable water. Durgbharari says the big cistern now holds only a little water.'
+    textMr: 'ट्रेकक्षितिज म्हणते की गडावरील एका टाक्यात पिण्यायोग्य पाणी आहे. दुर्गभरारी म्हणते की मोठ्या टाक्यात आता थोडेच पाणी आहे.'
+    textHi: 'ट्रेकक्षितिज कहता है कि किले की एक टंकी में पीने लायक पानी है. दुर्गभरारी कहता है कि बड़ी टंकी में अब थोड़ा ही पानी है.'
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Santoshgad-fort', checked: '2026-12-24' }
       - {

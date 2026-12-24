@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'None on top, fill up in Navja village'
+    textMr: 'गडावर पाणी नाही, नवजाला भरून घ्या'
+    textHi: 'किले पर पानी नहीं, नवजा में भर लें'
+  stay:
+    text: 'No stay or camping on top, stay in Navja'
+    textMr: 'गडावर मुक्काम, कॅम्पिंग नाही, नवजाला आहे'
+    textHi: 'किले पर ठहरना, कैंपिंग नहीं, नवजा में है'
+  access:
+    text: 'Permit needed, ask in Koynanagar first'
+    textMr: 'परवानगी लागते, आधी कोयनानगरला विचारा'
+    textHi: 'अनुमति ज़रूरी, पहले कोयनानगर में पूछें'
+  reach:
+    text: 'Bus from Koynanagar to Navja'
+    textMr: 'कोयनानगरहून नवजाला बस'
+    textHi: 'कोयनानगर से नवजा की बस'
 water:
   - at: 'way'
     text: 'A spring about half an hour up the forest trail has water only until January or February.'
@@ -112,7 +129,9 @@ walk:
       - { url: 'https://durgbharari.in/jungli-jaigad/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'Is the fort open at all? A 2018 write-up (later note) and a 2022 commenter say entry is fully shut and no permission is given (red zone; surge well visible from the fort). A May 2022 trek went with permission, and Durgbharari (modified Aug 2025) says it can be done with fee and guide. No official order found.'
+    text: 'A 2018 write-up on Misalpav, in a later note, and a 2022 commenter say entry is fully shut and no permission is given, as it is a red zone and the surge well can be seen from the fort. A trek in May 2022 went with permission, and Durgbharari (changed in August 2025) says it can be done with a fee and a guide; no official order is known.'
+    textMr: 'मिसळपाववरील 2018 च्या लेखातील नंतरची नोंद आणि 2022 ची एक प्रतिक्रिया यांनुसार प्रवेश पूर्ण बंद आहे आणि परवानगी मिळत नाही, कारण हा रेड झोन आहे आणि गडावरून सर्ज वेल दिसते. मे 2022 मध्ये एक ट्रेक परवानगीने झाला, आणि दुर्गभरारीनुसार (ऑगस्ट 2025 मध्ये बदललेले पान) शुल्क भरून आणि गाइड घेऊन जाता येते; अधिकृत आदेश आढळला नाही.'
+    textHi: 'मिसळपाव के 2018 के लेख में बाद की टिप्पणी और 2022 की एक प्रतिक्रिया के अनुसार प्रवेश पूरी तरह बंद है और अनुमति नहीं मिलती, क्योंकि यह रेड ज़ोन है और गढ़ से सर्ज वेल दिखता है. मई 2022 में एक ट्रेक अनुमति से हुआ, और दुर्गभरारी (अगस्त 2025 में बदला पन्ना) के अनुसार शुल्क देकर और गाइड लेकर जा सकते हैं; कोई आधिकारिक आदेश नहीं मिला.'
     sources:
       - { url: 'https://www.misalpav.com/tourism/42281', checked: '2026-12-24' }
       - { url: 'https://www.misalpav.com/tourism/50552', checked: '2026-12-24' }

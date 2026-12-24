@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No drinking water, not even in the well'
+    textMr: 'गडावर पिण्याचे पाणी नाही, विहिरीतही नाही'
+    textHi: 'पीने का पानी नहीं, कुएँ में भी नहीं'
+  stay:
+    text: 'No stay on top, lodging in Patan'
+    textMr: 'गडावर सोय नाही, पाटणमध्ये आहे'
+    textHi: 'किले पर नहीं, पाटण में ठहर सकते हैं'
+  reach:
+    text: 'No ST bus from Patan, drive or walk'
+    textMr: 'पाटणहून एसटी नाही, गाडीने किंवा चालत'
+    textHi: 'पाटण से एसटी नहीं, गाड़ी से या पैदल'
 water:
   - at: 'top'
     has: false

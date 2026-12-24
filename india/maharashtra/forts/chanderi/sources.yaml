@@ -1,3 +1,8 @@
+short:
+  reach:
+    text: 'Rickshaw from Badlapur or Vangani'
+    textMr: 'बदलापूर किंवा वांगणीहून रिक्षा'
+    textHi: 'बदलापूर या वांगणी से रिक्शा'
 months:
   best: [10, 5]
   sources:
@@ -55,7 +60,9 @@ station:
       - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'The cistern near the cave: Trekshitiz says water only until the end of October, Durgbharari until February. Durgbharari adds cisterns higher up with water all year, beyond the roped stretch.'
+    text: 'For the cistern near the cave, Trekshitiz says it has water only until the end of October, Durgbharari says until February. Durgbharari also tells of cisterns higher up, past the stretch that needs a rope, with water all year.'
+    textMr: 'गुहेजवळच्या टाक्यात ट्रेकक्षितिजनुसार फक्त ऑक्टोबर अखेरपर्यंत पाणी असते, दुर्गभरारीनुसार फेब्रुवारीपर्यंत. दुर्गभरारीनुसार दोर लागणाऱ्या टप्प्याच्या पुढे, वरच्या टाक्यांत वर्षभर पाणी असते.'
+    textHi: 'गुफा के पास की टंकी में ट्रेकक्षितिज के अनुसार केवल अक्टूबर के अंत तक पानी रहता है, दुर्गभरारी के अनुसार फ़रवरी तक. दुर्गभरारी के अनुसार रस्सी वाले हिस्से के आगे, ऊपर की टंकियों में साल भर पानी रहता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
@@ -63,7 +70,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'The cave holds 8 to 10 people on Trekshitiz and 30 to 40 on Durgbharari.'
+    text: 'Trekshitiz says the cave holds 8 to 10 people. Durgbharari says 30 to 40.'
+    textMr: 'ट्रेकक्षितिजनुसार गुहेत 8 ते 10 जण राहू शकतात. दुर्गभरारीनुसार 30 ते 40.'
+    textHi: 'ट्रेकक्षितिज के अनुसार गुफा में 8 से 10 लोग ठहर सकते हैं. दुर्गभरारी के अनुसार 30 से 40.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
@@ -79,7 +88,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
   - about: 'access'
-    text: "News of 4 July 2024: the Thane collector's monsoon order banned tourists from Chanderi gad among Ambernath spots. No page found saying whether it is in force now or repeats every year."
+    text: "Navarashtra reported on 4 July 2024 that the Thane collector's monsoon order kept tourists out of Chanderi and other places around Ambernath. It is not known if the order holds now or comes back every year."
+    textMr: 'नवराष्ट्रच्या 4 जुलै 2024 च्या बातमीनुसार ठाणे जिल्हाधिकाऱ्यांच्या पावसाळ्यातील आदेशाने चंदेरी आणि अंबरनाथ परिसरातील इतर ठिकाणी पर्यटकांना बंदी होती. तो आदेश आता लागू आहे का किंवा दरवर्षी निघतो का, हे माहीत नाही.'
+    textHi: 'नवराष्ट्र की 4 जुलाई 2024 की ख़बर के अनुसार ठाणे कलेक्टर के बरसात के आदेश से चंदेरी और अंबरनाथ इलाके की दूसरी जगहों पर पर्यटकों के जाने पर रोक थी. वह आदेश अभी लागू है या हर साल आता है, यह मालूम नहीं.'
     sources:
       - {
           url: 'https://www.navarashtra.com/latest-news/ban-on-monsoon-tourist-spots-in-thane-district-orders-of-collectors-562376.html',

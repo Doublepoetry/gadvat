@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'Only one drinkable tank on top, all year'
+    textMr: 'गडावर एकाच टाक्यात वर्षभर पिण्याचे पाणी'
+    textHi: 'पीने का पानी एक ही टंकी में, साल भर'
+  stay:
+    text: 'No shelter on top, stay in Moroshi'
+    textMr: 'गडावर सोय नाही, मोरोशी गावात राहता येते'
+    textHi: 'किले पर नहीं, मोरोशी गाँव में ठहरें'
 water:
   - at: 'top'
     text: 'A rock-cut cistern at the foot of the citadel holds drinking water all year; it is the only drinking water on the fort.'

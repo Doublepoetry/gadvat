@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'On the plateau below the top, all year'
+    textMr: 'बालेकिल्ल्याखालील माचीवर वर्षभर'
+    textHi: 'बालेकिले के नीचे माची पर साल भर'
+  access:
+    text: 'Rishi Panchami fair on the hill banned'
+    textMr: 'पर्वतावरील ऋषीपंचमी यात्रेवर बंदी'
+    textHi: 'पर्वत की ऋषिपंचमी यात्रा पर रोक'
+  reach:
+    text: 'ST bus to the Mulane pass'
+    textMr: 'मुळाणे खिंडीपर्यंत एसटी'
+    textHi: 'मुळाणे खिंड तक एसटी'
 water:
   - at: 'way'
     text: 'Ramkund on the machi, the plateau below the citadel, has drinking water all year.'
@@ -83,7 +96,9 @@ walk:
       - { url: 'https://durgbharari.in/markandeya/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Kamandalu Tirth on the citadel: Trekshitiz says it holds drinking water all year; Durgbharari (2024) says it is silted and drinkable only in the rains.'
+    text: 'Trekshitiz says Kamandalu Tirth on the citadel has drinking water all year. Durgbharari (2024) says it is silted up and drinkable only in the rains.'
+    textMr: 'ट्रेकक्षितिजनुसार बालेकिल्ल्यावरील कमंडलू तीर्थात वर्षभर पिण्याचे पाणी असते. दुर्गभरारी (2024) म्हणते की ते गाळाने भरले आहे आणि पाणी फक्त पावसाळ्यात पिण्यायोग्य असते.'
+    textHi: 'ट्रेकक्षितिज के अनुसार बालेकिले के कमंडलु तीर्थ में साल भर पीने का पानी रहता है. दुर्गभरारी (2024) कहता है कि उसमें गाद भरी है और पानी सिर्फ़ बरसात में पीने लायक होता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=markandeya-fort',
@@ -91,7 +106,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/markandeya/', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Trekshitiz says there is nowhere to stay on the fort; Durgbharari says one can stay in the ashram on the machi.'
+    text: 'Trekshitiz says there is nowhere to stay on the fort. Durgbharari says you can stay in the ashram on the plateau below the citadel.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावर राहण्याची सोय नाही. दुर्गभरारीनुसार माचीवरील आश्रमात राहता येते.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर ठहरने की व्यवस्था नहीं है. दुर्गभरारी के अनुसार माची के आश्रम में ठहर सकते हैं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=markandeya-fort',

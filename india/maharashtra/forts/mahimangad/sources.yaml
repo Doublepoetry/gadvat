@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'One drinkable cistern on the way up'
+    textMr: 'वाटेत एका टाक्यात पिण्यायोग्य पाणी'
+    textHi: 'रास्ते में एक टंकी का पानी पीने लायक'
+  stay:
+    text: 'No stay on top, maybe the village school'
+    textMr: 'गडावर नाही, गावातील शाळेत होऊ शकते'
+    textHi: 'किले पर नहीं, शायद गाँव के स्कूल में'
+  reach:
+    text: 'Satara bus to the Mahimangad turn'
+    textMr: 'सातारा बसने महिमानगड फाटा'
+    textHi: 'सातारा की बस से महिमानगड फाटा'
 water:
   - at: 'way'
     text: 'Of the three rock-cut cisterns below the ramparts on the way up from Mahimangad village, one holds drinkable water.'

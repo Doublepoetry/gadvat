@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'All year below the top, rope in summer'
+    textMr: 'माथ्याखाली वर्षभर, उन्हाळ्यात दोर हवा'
+    textHi: 'चोटी के नीचे साल भर, गर्मी में रस्सी'
+  stay:
+    text: 'No stay on top, ask at village schools'
+    textMr: 'गडावर नाही, गावच्या शाळेत विचारून'
+    textHi: 'गढ़ पर नहीं, गाँव की शाला में पूछकर'
+  reach:
+    text: 'ST bus to Borgaon phata, then 4 km walk'
+    textMr: 'बोरगाव फाट्यापर्यंत एसटी, मग 4 किमी चाल'
+    textHi: 'बोरगाव फाटे तक एसटी, फिर 4 किमी पैदल'
 water:
   - at: 'way'
     text: 'The plateau below the summit has two cisterns cut in the rock with water all year; in summer the water can only be drawn with a rope.'

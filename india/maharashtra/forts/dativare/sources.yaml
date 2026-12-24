@@ -1,3 +1,8 @@
+short:
+  reach:
+    text: 'ST bus from Safale to Dativare'
+    textMr: 'सफाळेहून दातिवरेला एसटी'
+    textHi: 'सफाळे से दातिवरे तक एसटी'
 reach:
   - by: 'bus'
     text: 'ST buses run from Safale station to Dativare.'

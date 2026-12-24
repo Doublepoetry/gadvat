@@ -1,3 +1,8 @@
+short:
+  water:
+    text: 'Drinkable water in a well in the fort'
+    textMr: 'किल्ल्यातील विहिरीत पिण्यायोग्य पाणी'
+    textHi: 'किले के कुएँ में पीने योग्य पानी'
 water:
   - at: 'top'
     text: 'A deep round well inside a square tank in the fort, covered with stone slabs, still holds drinkable water.'

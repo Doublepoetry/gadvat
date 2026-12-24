@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Tank and hand pump on machi, all year'
+    textMr: 'माचीवर टाकी आणि हातपंप, वर्षभर पाणी'
+    textHi: 'माची पर टंकी और हैंडपंप, साल भर पानी'
+  stay:
+    text: 'Dharamshala on machi, not on new moon'
+    textMr: 'माचीवर धर्मशाळा, अमावास्येला जागा नाही'
+    textHi: 'माची पर धर्मशाला, अमावस्या को नहीं'
+  reach:
+    text: 'ST bus to Varugad machi via Phaltan'
+    textMr: 'फलटणमार्गे वारुगड माचीपर्यंत एसटी'
+    textHi: 'फलटण होकर वारुगड माची तक एसटी'
 water:
   - at: 'top'
     text: 'The machi has a drinking water tank and a hand pump with water all year.'

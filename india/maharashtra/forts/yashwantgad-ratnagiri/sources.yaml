@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No water on top'
+    textMr: 'गडावर पाण्याची सोय नाही'
+    textHi: 'किले पर पानी नहीं'
+  stay:
+    text: 'None on top, maybe in Ambolgad village'
+    textMr: 'गडावर नाही, आंबोळगड गावात शक्य'
+    textHi: 'किले पर नहीं, आंबोलगढ़ गाँव में संभव'
+  reach:
+    text: 'Ambolgad ST bus stops at the fort'
+    textMr: 'आंबोळगडची एसटी किल्ल्यासमोर थांबते'
+    textHi: 'आंबोलगढ़ वाली एसटी से किले के सामने तक'
 water:
   - at: 'top'
     has: false

@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Stream on the way above Met Indavali'
+    textMr: 'वाटेत मेट इंदवलीच्या वर ओढा'
+    textHi: 'रास्ते में मेट इंदवली के ऊपर नाला'
+  stay:
+    text: 'Not allowed on top, temple in Bamnoli'
+    textMr: 'गडावर मनाई, बामणोलीत मंदिर'
+    textHi: 'किले पर मना, बामणोली में मंदिर'
+  access:
+    text: 'Permit needed, shut mid-June to mid-Oct'
+    textMr: 'परवानगी हवी, 15 जून ते 15 ऑक्टो. बंद'
+    textHi: 'अनुमति ज़रूरी, 15 जून से 15 अक्टू. बंद'
+  reach:
+    text: 'Bus from Satara to Bamnoli, then boat'
+    textMr: 'साताऱ्याहून बामणोलीला बस, मग बोट'
+    textHi: 'सातारा से बामणोली तक बस, फिर नाव'
 water:
   - at: 'way'
     text: 'Bottles can be filled at the stream by the roofless Hanuman temple above Met Indavali.'
@@ -192,7 +209,9 @@ walk:
       - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz: the joint tanks on the fort have drinking water. Durgbharari: the water on the fort (well, joint cistern, stepped tank) is not fit to drink.'
+    text: 'Trekshitiz says the joined tanks on the fort have drinking water. Durgbharari says the water on the fort, in the well, the joined tank and the stepped tank, is not fit to drink.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावरील जोडटाक्यांत पिण्याचे पाणी आहे. दुर्गभरारीनुसार गडावरील विहीर, जोडटाके आणि पायऱ्यांचे टाके यांतील पाणी पिण्यायोग्य नाही.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले की जुड़ी हुई टंकियों में पीने का पानी है. दुर्गभरारी के अनुसार किले के कुएँ, जुड़ी टंकी और सीढ़ियों वाली टंकी का पानी पीने लायक नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
@@ -200,7 +219,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Boat hire Bamnoli to Met Indavali, one boat of 12: Trekshitiz Rs 3000 (dated 2014), Durgbharari Rs 3,540 (page modified 2025). No 2026 figure found.'
+    text: 'For a boat for 12 people from Bamnoli to Met Indavali, Trekshitiz gives Rs 3,000 (2014). Durgbharari gives Rs 3,540 (2025).'
+    textMr: 'बामणोली ते मेट इंदवली या 12 जणांच्या बोटीचे भाडे ट्रेकक्षितिजनुसार 3,000 रुपये आहे (2014). दुर्गभरारीनुसार 3,540 रुपये (2025).'
+    textHi: 'बामणोली से मेट इंदवली तक 12 लोगों की नाव का किराया ट्रेकक्षितिज के अनुसार 3,000 रुपये है (2014). दुर्गभरारी के अनुसार 3,540 रुपये (2025).'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
@@ -208,7 +229,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Trekshitiz (undated) describes a refundable Rs 10 deposit per plastic bottle or bag at the Met Indavali forest office; no newer page confirms it or the amount.'
+    text: 'Only Trekshitiz mentions a deposit of Rs 10 for each plastic bottle or bag at the Met Indavali forest office, paid back on return. No newer page confirms it or the amount.'
+    textMr: 'मेट इंदवलीच्या वन कार्यालयात प्रत्येक प्लास्टिक बाटली किंवा पिशवीसाठी 10 रुपये परत मिळणारी अनामत घेतात, असे फक्त ट्रेकक्षितिज सांगते. नव्या कोणत्याही पानावर याची किंवा रकमेची खात्री मिळत नाही.'
+    textHi: 'मेट इंदवली के वन कार्यालय में हर प्लास्टिक बोतल या थैली के लिए 10 रुपये की वापस मिलने वाली जमा राशि ली जाती है, यह केवल ट्रेकक्षितिज बताता है. किसी नए पन्ने पर इसकी या रकम की पुष्टि नहीं मिलती.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',

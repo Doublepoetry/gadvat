@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Tanks on top, drinkable all year'
+    textMr: 'गडावरील टाक्यांत वर्षभर पिण्याचे पाणी'
+    textHi: 'किले की टंकियों में साल भर पीने का पानी'
+  stay:
+    text: 'Two caves on top for 30 to 40 people'
+    textMr: 'गडावरील 2 गुहांत 30 ते 40 जण'
+    textHi: 'किले की 2 गुफाओं में 30 से 40 लोग'
+  reach:
+    text: 'ST bus from Ghoti to Ambewadi'
+    textMr: 'घोटीहून आंबेवाडीला एसटी'
+    textHi: 'घोटी से आंबेवाडी तक एसटी'
 water:
   - at: 'top'
     text: 'Rock-cut tanks on the fort hold drinking water all year.'
@@ -123,14 +136,18 @@ walk:
       - { url: 'https://durgbharari.in/alang/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'Lokmat Times, 27 June 2025: the Forest Department banned trekking to the Alang-Madan-Kulang forts till 10 August 2025. That order has ended; no 2026 order was found, and whether it repeats each monsoon is not confirmed.'
+    text: 'Lokmat Times (27 June 2025) reported that the Forest Department had banned trekking to Alang, Madan and Kulang until 10 August 2025. No order for 2026 was found, and it is not known whether the ban returns each monsoon.'
+    textMr: 'लोकमत टाइम्सच्या 27 जून 2025 च्या बातमीनुसार वनविभागाने अलंग, मदन आणि कुलंगच्या ट्रेकवर 10 ऑगस्ट 2025 पर्यंत बंदी घातली होती. 2026 चा आदेश सापडला नाही. दर पावसाळ्यात अशी बंदी असते का, हे स्पष्ट नाही.'
+    textHi: 'लोकमत टाइम्स की 27 जून 2025 की खबर के अनुसार वन विभाग ने अलंग, मदन और कुलंग के ट्रेक पर 10 अगस्त 2025 तक रोक लगाई थी. 2026 का कोई आदेश नहीं मिला. हर बरसात में ऐसी रोक लगती है या नहीं, यह साफ़ नहीं है.'
     sources:
       - {
           url: 'https://www.lokmattimes.com/nashik/nashik-trekking-banned-at-harishchandragad-sandhan-valley-and-amk-forts-till-august-10-a519/',
           checked: '2026-12-24'
         }
   - about: 'reach'
-    text: 'Departure of the Ghoti to Ambewadi bus: Trekshitiz says 6.00 am, Wikipedia says 7:30 am.'
+    text: 'Trekshitiz says the bus from Ghoti to Ambewadi leaves at 6 am. Wikipedia says 7.30 am.'
+    textMr: 'घोटी-आंबेवाडी बस ट्रेकक्षितिजनुसार सकाळी 6 वाजता सुटते. विकिपीडियानुसार सकाळी 7.30 वाजता.'
+    textHi: 'घोटी से आंबेवाडी की बस ट्रेकक्षितिज के अनुसार सुबह 6 बजे निकलती है. विकिपीडिया के अनुसार सुबह 7.30 बजे.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=alang-fort',

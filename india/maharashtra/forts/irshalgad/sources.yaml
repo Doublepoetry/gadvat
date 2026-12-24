@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'On top until March, none after that'
+    textMr: 'गडावर मार्चपर्यंत, त्यानंतर पाणी नाही'
+    textHi: 'किले पर मार्च तक, उसके बाद नहीं'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
+  reach:
+    text: 'ST bus from Khopoli to Chowk'
+    textMr: 'खोपोलीहून चौकला एसटी'
+    textHi: 'खोपोली से चौक की एसटी'
 water:
   - at: 'top'
     text: 'The rock-cut tank just past the needle hole has drinkable water until March; after that there is none.'
@@ -123,7 +136,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/irshalgad/', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Trekshitiz says the school in Irshalwadi can take trekkers, but that page predates the landslide of 19 July 2023 that buried much of the hamlet; whether any stay exists there now is unconfirmed.'
+    text: 'Trekshitiz says trekkers can stay in the school in Irshalwadi, but that page is older than the landslide of 19 July 2023, which buried much of the hamlet according to Wikipedia. It is not confirmed whether there is any place to stay there now.'
+    textMr: 'ट्रेकक्षितिजनुसार इर्शाळवाडीच्या शाळेत राहता येते, पण ते पान 19 जुलै 2023 च्या दरडीपूर्वीचे आहे; विकिपीडियानुसार त्या दरडीत वाडीचा मोठा भाग गाडला गेला. आता तिथे राहण्याची सोय आहे का याची खात्री नाही.'
+    textHi: 'ट्रेकक्षितिज के अनुसार इर्शाळवाडी के स्कूल में ठहर सकते हैं, पर वह पन्ना 19 जुलाई 2023 के भूस्खलन से पहले का है; विकिपीडिया के अनुसार उसमें बस्ती का बड़ा हिस्सा दब गया. अब वहाँ ठहरने की कोई व्यवस्था है या नहीं, यह पक्का नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort',
@@ -136,7 +151,9 @@ checks:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=irshalgad-fort', checked: '2026-12-24' }
       - { url: 'https://en.wikipedia.org/wiki/2023_Raigad_landslide', checked: '2026-12-24' }
   - about: 'access'
-    text: 'After the landslide an entry ban on tourists and citizens was imposed around Irshalwadi and Irshalgad (news of 23 July 2023). No page found saying when it ended; a July 2026 news report shows trekkers on Irshalgad, without mentioning a ban.'
+    text: 'News of 23 July 2023 says entry around Irshalwadi and Irshalgad was banned for tourists and citizens after the landslide, and it is not known when that ended. A July 2026 news report shows trekkers on Irshalgad and does not mention a ban.'
+    textMr: '23 जुलै 2023 च्या बातमीनुसार दरडीनंतर इर्शाळवाडी आणि इर्शाळगड परिसरात पर्यटक आणि नागरिकांना प्रवेशबंदी करण्यात आली; ती कधी संपली हे कळलेले नाही. जुलै 2026 च्या एका बातमीत इर्शाळगडावर ट्रेकर्स दिसतात आणि बंदीचा उल्लेख नाही.'
+    textHi: '23 जुलाई 2023 की खबर के अनुसार भूस्खलन के बाद इर्शाळवाडी और इर्शाळगड इलाके में पर्यटकों और नागरिकों का प्रवेश बंद किया गया; यह रोक कब हटी, पता नहीं. जुलाई 2026 की एक खबर में इर्शाळगड पर ट्रेकर दिखते हैं और रोक का ज़िक्र नहीं है.'
     sources:
       - {
           url: 'https://policekaka.com/main-news/irshalwadi-landslide-rescue-operation-will-stop-says-minister-uday-samant/1058/',

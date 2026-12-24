@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Tanks on top, not all fit to drink'
+    textMr: 'गडावर टाकी, सगळी पिण्यायोग्य नाहीत'
+    textHi: 'किले पर टंकियाँ, सब पीने लायक नहीं'
+  stay:
+    text: 'Mosque on top for 10 to 15 people'
+    textMr: 'किल्ल्यावरील मशिदीत 10 ते 15 जण'
+    textHi: 'किले की मस्जिद में 10 से 15 लोग'
+  reach:
+    text: 'ST bus from Kannad only to Nagapur'
+    textMr: 'कन्नडहून फक्त नागापूरपर्यंत एसटी'
+    textHi: 'कन्नड से सिर्फ़ नागापूर तक एसटी'
 water:
   - at: 'top'
     text: 'There are tanks with drinking water on the fort; of the rock-cut tanks by the path, only one is fit to drink.'

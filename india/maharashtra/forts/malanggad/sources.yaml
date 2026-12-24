@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'On the citadel until the end of May'
+    textMr: 'बालेकिल्ल्यावर मे अखेरपर्यंत'
+    textHi: 'बालेकिले पर मई के अंत तक'
+  access:
+    text: 'Funicular return ₹150, child ₹75'
+    textMr: 'फ्युनिक्युलर येऊन-जाऊन ₹150, मुले ₹75'
+    textHi: 'फ्यूनिक्युलर आना-जाना ₹150, बच्चे ₹75'
+  reach:
+    text: 'Bus from Kalyan to Malangwadi'
+    textMr: 'कल्याणहून मलंगवाडीला बस'
+    textHi: 'कल्याण से मलंगवाडी की बस'
 water:
   - at: 'top'
     text: 'The rock-cut tanks on the citadel hold drinking water until the end of May.'
@@ -101,7 +114,9 @@ checks:
           checked: '2026-12-24'
         }
   - about: 'water'
-    text: 'Sone Machi tank: Trekshitiz Marathi says it has usable drinking water until the end of May; Durgbharari says its water is not fit for drinking.'
+    text: 'Trekshitiz in Marathi says the Sone Machi tank has drinking water until the end of May. Durgbharari says its water is not fit to drink.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार सोने माचीवरील टाक्यात मे अखेरपर्यंत पिण्याचे पाणी असते. दुर्गभरारीनुसार ते पाणी पिण्यायोग्य नाही.'
+    textHi: 'ट्रेकक्षितिज के मराठी पेज के अनुसार सोने माची की टंकी में मई के अंत तक पीने का पानी रहता है. दुर्गभरारी के अनुसार वह पानी पीने लायक नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort',
@@ -109,7 +124,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/malanggad/', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Trekshitiz Marathi says hotels on Malanggad take guests and tents can go up on Sone Machi or the citadel; its English page says accommodation: none.'
+    text: 'Trekshitiz in Marathi says hotels on Malanggad take guests, and tents can be pitched on Sone Machi or the citadel. Its English page says there is no place to stay.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार मलंगगडावरील हॉटेलांत राहता येते आणि सोने माची किंवा बालेकिल्ल्यावर तंबू लावता येतो. त्याच्या इंग्रजी पानानुसार राहण्याची सोय नाही.'
+    textHi: 'ट्रेकक्षितिज के मराठी पेज के अनुसार मलंगगढ़ के होटलों में ठहर सकते हैं और सोने माची या बालेकिले पर तंबू लगा सकते हैं. उसके अंग्रेज़ी पेज के अनुसार ठहरने की जगह नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort',
@@ -125,7 +142,9 @@ checks:
         }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Malanggad-fort', checked: '2026-12-24' }
   - about: 'reach'
-    text: 'Bus time from Kalyan to the foot: half an hour on Trekshitiz, about an hour on Durgbharari.'
+    text: 'Trekshitiz says the bus from Kalyan to the foot takes half an hour. Durgbharari says about an hour.'
+    textMr: 'ट्रेकक्षितिजनुसार कल्याणहून पायथ्यापर्यंत बसने अर्धा तास लागतो. दुर्गभरारीनुसार सुमारे एक तास.'
+    textHi: 'ट्रेकक्षितिज के अनुसार कल्याण से तलहटी तक बस से आधा घंटा लगता है. दुर्गभरारी के अनुसार लगभग एक घंटा.'
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Malanggad-fort', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/malanggad/', checked: '2026-12-24' }

@@ -1,3 +1,8 @@
+short:
+  reach:
+    text: 'ST bus from Mehkar to Sakharkherda'
+    textMr: 'मेहकरहून साखरखेर्ड्याला एसटी'
+    textHi: 'मेहकर से साखरखेर्डा तक एसटी'
 reach:
   - by: 'road'
     text: 'A small mound next to the road into Sakharkherda village, 22 km from Mehkar and 47 km from Sindkhed Raja, holds what is left of the fort.'

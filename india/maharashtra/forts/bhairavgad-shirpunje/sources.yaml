@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'Only 2 of 23 tanks on top are drinkable'
+    textMr: '23 पैकी 2 टाक्यांतच पिण्याचे पाणी'
+    textHi: '23 में से 2 टंकियों में ही पीने का पानी'
+  stay:
+    text: 'Hall by the shrine on top, 10 people'
+    textMr: 'गडावर गुहेशेजारील दालनात 10 जण'
+    textHi: 'किले पर गुफा के पास के कक्ष में 10 लोग'
 water:
   - at: 'top'
     text: 'Tank water on the fort is drinkable; of the 23 tanks only two hold drinking water.'
@@ -36,7 +45,7 @@ stay:
     sources:
       - { url: 'https://durgbharari.in/bhairavgad-shirpunje/', checked: '2026-12-24' }
   - at: 'base'
-    text: 'The nearest lodging the page names is in Pachnai village, 27 km away.'
+    text: 'There is lodging in Pachnai village, 27 km away.'
     textMr: '27 किमीवरील पाचनई गावात राहण्याची व्यवस्था आहे.'
     textHi: '27 किमी दूर पाचनई गाँव में ठहरने की व्यवस्था है.'
     sources:
@@ -95,7 +104,9 @@ walk:
       - { url: 'https://durgbharari.in/bhairavgad-shirpunje/', checked: '2026-12-24' }
 checks:
   - about: 'reach'
-    text: 'Trekshitiz says a state bus runs from Rajur to Ambit past the Shirpunje turn-off; Durgbharari (2020) says there is no public transport in the area.'
+    text: 'Trekshitiz says a state bus runs from Rajur to Ambit past the Shirpunje turn-off. Durgbharari (2020) says there is no public transport in the area.'
+    textMr: 'ट्रेकक्षितिजनुसार राजूर-आंबित एसटी बस शिरपुंजे फाट्यावरून जाते. दुर्गभरारीनुसार (2020) या भागात सार्वजनिक वाहतूक नाही.'
+    textHi: 'ट्रेकक्षितिज के अनुसार राजूर से आंबित की एसटी बस शिरपुंजे के मोड़ से होकर जाती है. दुर्गभरारी (2020) के अनुसार इस इलाके में सार्वजनिक परिवहन नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort',
@@ -103,7 +114,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/bhairavgad-shirpunje/', checked: '2026-12-24' }
   - about: 'reach'
-    text: 'Trekshitiz says jeeps run from Rajur to Ambit; Durgbharari (2020) says there is no public transport in the area.'
+    text: 'Trekshitiz says jeeps run from Rajur to Ambit. Durgbharari (2020) says there is no public transport in the area.'
+    textMr: 'ट्रेकक्षितिजनुसार राजूरहून आंबितला जीप जातात. दुर्गभरारीनुसार (2020) या भागात सार्वजनिक वाहतूक नाही.'
+    textHi: 'ट्रेकक्षितिज के अनुसार राजूर से आंबित तक जीपें चलती हैं. दुर्गभरारी (2020) के अनुसार इस इलाके में सार्वजनिक परिवहन नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort',

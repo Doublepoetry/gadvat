@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
+  reach:
+    text: 'ST bus to the Aamby Valley turnoff'
+    textMr: 'ॲम्बी व्हॅली फाट्यापर्यंत एसटी'
+    textHi: 'ॲम्बी व्हॅली मोड़ तक एसटी'
 months:
   best: [11, 4]
   sources:
@@ -93,7 +102,9 @@ walk:
       - { url: 'https://durgbharari.in/morgiri/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says there is no drinking water on the fort; Durgbharari (modified 2025-07-21) says the tank in the Jakhmata cave just below the top is drinkable, the other tanks are not.'
+    text: 'Trekshitiz says there is no drinking water on the fort. Durgbharari (2025) says the tank in the Jakhmata cave just below the top is drinkable, but the other tanks are not.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावर पिण्याचे पाणी नाही. दुर्गभरारीनुसार (2025) माथ्याच्या थोडे खाली जाखमाता गुहेतील टाक्याचे पाणी पिण्यायोग्य आहे, पण इतर टाक्यांचे नाही.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर पीने का पानी नहीं है. दुर्गभरारी (2025) के अनुसार चोटी से थोड़ा नीचे जाखमाता गुफा की टंकी का पानी पीने लायक है, पर बाकी टंकियों का नहीं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort',

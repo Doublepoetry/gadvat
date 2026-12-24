@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'No water at the fort, bring your own'
+    textMr: 'किल्ल्यावर नाही, पाणी सोबत आणा'
+    textHi: 'किले पर नहीं, पानी साथ लाएँ'
+  stay:
+    text: 'Hotels in Chakan and Talegaon'
+    textMr: 'चाकण आणि तळेगावात हॉटेल'
+    textHi: 'चाकण और तळेगाव में होटल'
 water:
   - at: 'top'
     has: false
@@ -45,7 +54,9 @@ walk:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chakan', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'No closure is reported, but work is under way: news of 2026-12-22 says conservation and excavation began four days earlier and is planned for four to five months; an undated report says the south rampart collapsed in rain and locals asked for the area to be cordoned off.'
+    text: 'News of 22 December 2026 says conservation and excavation began four days earlier and is planned for four to five months, though no closure is reported. An undated report says the south rampart collapsed in rain and locals asked for the area to be cordoned off.'
+    textMr: '22 डिसेंबर 2026 च्या बातमीनुसार संवर्धन आणि उत्खनन चार दिवसांपूर्वी सुरू झाले असून चार ते पाच महिने चालणार आहे, मात्र किल्ला बंद असल्याची बातमी नाही. तारीख नसलेल्या एका बातमीनुसार दक्षिणेची तटबंदी पावसात कोसळली आणि स्थानिकांनी तो भाग बंदिस्त करण्याची मागणी केली.'
+    textHi: '22 दिसंबर 2026 की खबर के अनुसार संरक्षण और खुदाई का काम चार दिन पहले शुरू हुआ और चार से पाँच महीने चलना है, पर किला बंद होने की खबर नहीं है. बिना तारीख की एक खबर के अनुसार दक्षिण की दीवार बारिश में गिर गई और स्थानीय लोगों ने उस हिस्से की घेराबंदी की माँग की.'
     sources:
       - {
           url: 'https://news18marathi.com/pune/treasures-of-ancient-history-have-been-uncovered-during-excavations-at-chakans-sangramdurg-pune-local18-ws-b-1863945.html',

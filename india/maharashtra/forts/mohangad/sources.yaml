@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'One tank near the top is drinkable'
+    textMr: 'माथ्याजवळ एका टाक्यात पिण्याचे पाणी'
+    textHi: 'चोटी के पास एक टंकी में पीने का पानी'
+  stay:
+    text: 'Temple on top for 3 or 4, one below'
+    textMr: 'गडावरील मंदिरात 3 ते 4 जण, खालीही मंदिर'
+    textHi: 'किले के मंदिर में 3 से 4 लोग, नीचे भी'
 water:
   - at: 'top'
     text: 'Of the three rock-cut tanks just below the temple on top, one holds drinkable water.'
@@ -85,7 +94,9 @@ walk:
       - { url: 'https://durgbharari.in/mohangad/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'Order that has ended: news of 2026-07-07 says the Pune collector closed the Varandha Ghat road (the approach to Shirgaon/Durgadi) until 31 August 2026 for landslide risk. It is a road closure, not a ban on the fort; no current order found.'
+    text: 'An order that has ended: Lokmat reported on 7 July 2026 that the Pune collector had closed the Varandha Ghat road, the way to Shirgaon and Durgadi, until 31 August 2026 for landslide risk. It closed the road, not the fort, and no current order was found.'
+    textMr: 'मुदत संपलेला आदेश: दरडींच्या धोक्यामुळे पुणे जिल्हाधिकाऱ्यांनी शिरगाव-दुर्गाडीकडे जाणारा वरंधा घाट रस्ता 31 ऑगस्ट 2026 पर्यंत बंद केल्याची बातमी लोकमतने 7 जुलै 2026 रोजी दिली. बंदी रस्त्यावर होती, किल्ल्यावर नाही; सध्याचा आदेश सापडला नाही.'
+    textHi: 'अवधि पूरी कर चुका आदेश: लोकमत ने 7 जुलाई 2026 को ख़बर दी कि भूस्खलन के खतरे से पुणे के जिलाधिकारी ने शिरगाव-दुर्गाडी जाने वाली वरंधा घाट सड़क 31 अगस्त 2026 तक बंद की. रोक सड़क पर थी, किले पर नहीं; अभी का कोई आदेश नहीं मिला.'
     sources:
       - {
           url: 'https://www.lokmat.com/pune/varandha-ghat-road-closed-till-august-31-orders-from-district-collector-a-a1008/',

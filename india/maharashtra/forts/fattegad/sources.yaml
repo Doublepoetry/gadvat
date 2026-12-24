@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'None in the fort, fill up in Harne'
+    textMr: 'किल्ल्यात पाणी नाही, हर्णेत भरून घ्या'
+    textHi: 'किले में पानी नहीं, हर्णे में भर लें'
+  stay:
+    text: 'None in the fort, stay in Harne'
+    textMr: 'किल्ल्यात सोय नाही, हर्णे गावात आहे'
+    textHi: 'किले में व्यवस्था नहीं, हर्णे में है'
 water:
   - at: 'top'
     has: false

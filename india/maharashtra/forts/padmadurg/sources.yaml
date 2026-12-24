@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'None on top, drinking water in Murud'
+    textMr: 'गडावर नाही, पिण्याचे पाणी मुरुडमध्ये'
+    textHi: 'किले पर नहीं, पीने का पानी मुरुड में'
+  stay:
+    text: 'No stay on the fort, stay in Murud'
+    textMr: 'गडावर नाही, मुरुडमध्ये सोय'
+    textHi: 'किले पर नहीं, मुरुड में व्यवस्था'
+  access:
+    text: 'Permit needed, from Navy or Customs'
+    textMr: 'परवानगी लागते, नौदल किंवा कस्टम्सची'
+    textHi: 'अनुमति ज़रूरी, नौसेना या कस्टम्स की'
+  reach:
+    text: 'Hired boat from Murud, fair weather only'
+    textMr: 'मुरुडहून खाजगी होडी, हवामान ठीक असेल तर'
+    textHi: 'मुरुड से निजी नाव, मौसम ठीक हो तभी'
 water:
   - at: 'top'
     has: false
@@ -25,9 +42,9 @@ months:
     - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padmadurg', checked: '2026-12-24' }
 access:
   - kind: 'permit'
-    text: 'Permission is needed to visit: one page names the Navy, another Customs or the Navy.'
-    textMr: 'किल्ल्यावर जाण्यासाठी परवानगी लागते: एका पानानुसार नौदलाची, दुसऱ्यानुसार कस्टम्स किंवा नौदलाची.'
-    textHi: 'किले पर जाने के लिए अनुमति चाहिए: एक पन्ने के अनुसार नौसेना की, दूसरे के अनुसार कस्टम्स या नौसेना की.'
+    text: 'Permission is needed to visit: from the Navy, or from Customs.'
+    textMr: 'किल्ल्यावर जाण्यासाठी परवानगी लागते: नौदलाची किंवा कस्टम्सची.'
+    textHi: 'किले पर जाने के लिए अनुमति चाहिए: नौसेना की या कस्टम्स की.'
     sources:
       - { url: 'https://alibagonline.com/places/kasa-padmadurg/', checked: '2026-12-24' }
       - { url: 'https://en.wikipedia.org/wiki/Padmadurg', checked: '2026-12-24' }

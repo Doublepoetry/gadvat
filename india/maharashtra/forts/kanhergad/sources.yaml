@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'One tank on top, drinkable all year'
+    textMr: 'एका टाक्यात बारमाही पिण्याचे पाणी'
+    textHi: 'एक टंकी में साल भर पीने का पानी'
+  stay:
+    text: 'Rock-cut caves on top, for 5 to 8'
+    textMr: 'गडावरील गुहांमध्ये 5 ते 8 जण'
+    textHi: 'किले की गुफाओं में 5 से 8 लोग'
 water:
   - at: 'top'
     text: 'A cistern on the fort holds drinking water all year; of the masonry tanks only the small one is drinkable.'

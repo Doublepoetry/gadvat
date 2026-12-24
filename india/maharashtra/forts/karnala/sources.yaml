@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'None on the way, cistern on top all year'
+    textMr: 'वाटेत नाही, गडावर टाक्यात बारमाही'
+    textHi: 'रास्ते में नहीं, किले पर टंकी में साल भर'
+  stay:
+    text: 'Rest house and hotels at the foot'
+    textMr: 'पायथ्याशी विश्रामधाम आणि हॉटेल'
+    textHi: 'तलहटी में विश्रामगृह और होटल'
+  access:
+    text: 'Entry ₹60, plastic-free zone'
+    textMr: 'प्रवेश ₹60, प्लास्टिकमुक्त क्षेत्र'
+    textHi: 'प्रवेश ₹60, प्लास्टिक मुक्त क्षेत्र'
+  reach:
+    text: 'Bus from Panvel to the sanctuary gate'
+    textMr: 'पनवेलहून अभयारण्याच्या दारापर्यंत बस'
+    textHi: 'पनवेल से अभयारण्य के द्वार तक बस'
 water:
   - at: 'top'
     text: 'A rock-cut cistern on the fort has drinking water all year.'
@@ -137,12 +154,16 @@ checks:
       - { url: 'https://durgbharari.in/karnala/', checked: '2026-12-24' }
       - { url: 'https://en.wikipedia.org/wiki/Karnala_Fort', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Opening hours disagree: Wikipedia says the sanctuary is open 7 am to 3 pm; a July 2026 trek guide says gate 7 am, last entry 4 pm, closing 5:30 pm, shut on Mondays.'
+    text: 'Wikipedia says the sanctuary is open 7 am to 3 pm. A July 2026 guide by Mumbai Trekizens says the gate opens at 7 am, last entry is 4 pm, it closes at 5:30 pm, and it is shut on Mondays.'
+    textMr: 'विकिपीडियानुसार अभयारण्य सकाळी 7 ते दुपारी 3 पर्यंत उघडे असते. मुंबई ट्रेकिझन्सच्या जुलै 2026 च्या माहितीनुसार गेट सकाळी 7 ला उघडते, शेवटचा प्रवेश दुपारी 4 ला, बंद संध्याकाळी 5:30 ला, आणि सोमवारी बंद असते.'
+    textHi: 'विकिपीडिया के अनुसार अभयारण्य सुबह 7 से दोपहर 3 बजे तक खुला रहता है. मुंबई ट्रेकिज़न्स की जुलाई 2026 की गाइड के अनुसार गेट सुबह 7 बजे खुलता है, आखिरी प्रवेश शाम 4 बजे, बंद शाम 5:30 बजे, और सोमवार को बंद रहता है.'
     sources:
       - { url: 'https://en.wikipedia.org/wiki/Karnala_Bird_Sanctuary', checked: '2026-12-24' }
       - { url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Trekshitiz Marathi says there is no stay on the fort; its English page says the caves can be used but at risk because of the beehives above them.'
+    text: 'Trekshitiz in Marathi says there is no stay on the fort. Its English page says the caves can be used, but at a risk because of the beehives above them.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावर राहण्याची सोय नाही. त्याच्या इंग्रजी पानानुसार गुहांत राहता येते, पण वरच्या मधमाश्यांच्या पोळ्यांमुळे धोका असतो.'
+    textHi: 'ट्रेकक्षितिज के मराठी पेज के अनुसार किले पर ठहरने की जगह नहीं है. उसके अंग्रेज़ी पेज के अनुसार गुफाओं में रुक सकते हैं, पर ऊपर मधुमक्खियों के छत्तों से खतरा रहता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort',

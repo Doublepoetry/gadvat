@@ -1,3 +1,16 @@
+short:
+  stay:
+    text: 'Cave on top, homes in Peth village'
+    textMr: 'गडावर गुहा, पेठ गावात घरांत सोय'
+    textHi: 'किले पर गुफा, पेठ गाँव के घरों में'
+  access:
+    text: 'Entry ₹20 per person'
+    textMr: 'प्रवेश प्रत्येकी ₹20'
+    textHi: 'प्रवेश ₹20 प्रति व्यक्ति'
+  reach:
+    text: 'ST bus from Karjat to Ambivali'
+    textMr: 'कर्जतहून आंबिवलीला एसटी'
+    textHi: 'कर्जत से आंबिवली की एसटी'
 months:
   best: [7, 3]
   sources:
@@ -81,7 +94,9 @@ walk:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says the fort has drinking-water tanks all year; a 2020 write-up says the cistern water is dirty and tells walkers to carry their own.'
+    text: 'Trekshitiz says the fort has drinking-water tanks all year. A 2020 write-up on Trekbook says the cistern water is dirty and tells walkers to carry their own.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावर बारमाही पिण्याच्या पाण्याची टाकी आहेत. ट्रेकबुकवरील 2020 च्या लेखानुसार टाक्यांतील पाणी घाण आहे आणि स्वतःचे पाणी न्यावे.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर साल भर पीने के पानी की टंकियाँ हैं. ट्रेकबुक के 2020 के लेख के अनुसार टंकियों का पानी गंदा है और अपना पानी साथ ले जाना चाहिए.'
     sources:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth', checked: '2026-12-24' }
       - { url: 'https://trekbook.in/kothaligad-trek/', checked: '2026-12-24' }

@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'No drinkable water on the fort'
+    textMr: 'गडावर पिण्यायोग्य पाणी नाही'
+    textHi: 'गढ़ पर पीने लायक पानी नहीं'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
 water:
   - at: 'top'
     has: false

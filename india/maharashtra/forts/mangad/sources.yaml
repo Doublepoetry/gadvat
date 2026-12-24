@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking water on the fort'
+    textMr: 'गडावर पिण्याचे पाणी मिळते'
+    textHi: 'किले पर पीने का पानी मिलता है'
+  stay:
+    text: 'Vinzai temple below the gate'
+    textMr: 'दरवाजाखालील विंझाई मंदिरात'
+    textHi: 'दरवाज़े के नीचे विंझाई मंदिर में'
+  reach:
+    text: 'Bus Mangaon to Nizampur, then rickshaw'
+    textMr: 'माणगावहून निजामपूरला बस, पुढे रिक्षा'
+    textHi: 'माणगाव से निजामपूर बस, फिर रिक्शा'
 water:
   - at: 'top'
     text: 'Drinking water is available on the fort.'

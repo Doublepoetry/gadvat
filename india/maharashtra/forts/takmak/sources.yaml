@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Hand pump in Sakwar village'
+    textMr: 'सकवार गावात हातपंप'
+    textHi: 'सकवार गाँव में हैंडपंप'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
+  reach:
+    text: 'City bus to Shirsad Naka, then rickshaw'
+    textMr: 'शिरसाड नाक्यापर्यंत बस, पुढे रिक्षा'
+    textHi: 'शिरसाड नाका तक बस, फिर रिक्शा'
 water:
   - at: 'base'
     text: 'A hand pump stands just past the school in Sakwar, opposite the start of the trail.'
@@ -80,7 +93,9 @@ station:
       - { url: 'https://durgbharari.in/takmakgad/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says the first cistern has drinking water all year; Durgbharari says the tanks hold it only until February; a 2014 blog found water at the end of October.'
+    text: 'Trekshitiz says the first cistern has drinking water all year, Durgbharari says the tanks hold it only until February. A 2014 post on the blog Life of Aash found water at the end of October.'
+    textMr: 'ट्रेकक्षितिज म्हणते की पहिल्या टाक्यात बारमाही पिण्याचे पाणी आहे, दुर्गभरारी म्हणते की टाक्यांत ते फक्त फेब्रुवारीपर्यंत असते. लाइफ ऑफ आश ब्लॉगच्या 2014 च्या नोंदीत ऑक्टोबरअखेर पाणी आढळले.'
+    textHi: 'ट्रेकक्षितिज कहता है कि पहली टंकी में साल भर पीने का पानी रहता है, दुर्गभरारी कहता है कि टंकियों में वह सिर्फ फरवरी तक रहता है. लाइफ ऑफ आश ब्लॉग की 2014 की पोस्ट में अक्टूबर के अंत में पानी मिला.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort',

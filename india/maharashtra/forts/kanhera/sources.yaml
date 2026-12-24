@@ -1,3 +1,16 @@
+short:
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
+  access:
+    text: 'Shut 1 Jul to 15 Sep, gate 6 am to 6 pm'
+    textMr: '1 जुलै ते 15 सप्टेंबर बंद, गेट 6 ते 6'
+    textHi: '1 जुलाई से 15 सितंबर बंद, गेट 6 से 6'
+  reach:
+    text: 'ST bus from Chalisgaon to Patnadevi'
+    textMr: 'चाळीसगावहून पाटणादेवीला एसटी'
+    textHi: 'चाळीसगाव से पाटणादेवी की एसटी'
 access:
   - kind: 'hours'
     text: 'The Gautala sanctuary gate on the Patnadevi road is open from 6 am to 6 pm.'
@@ -105,7 +118,9 @@ walk:
       - { url: 'https://durgbharari.in/kanhergad/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says there is no drinking water on the fort; Durgbharari says one pillar cistern below the citadel holds potable water.'
+    text: 'Trekshitiz says there is no drinking water on the fort. Durgbharari says one pillared cistern below the citadel has drinkable water.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावर पिण्याचे पाणी नाही. दुर्गभरारीनुसार बालेकिल्ल्याखालच्या एका खांब टाक्यातील पाणी पिण्यायोग्य आहे.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर पीने का पानी नहीं है. दुर्गभरारी के अनुसार बालेकिले के नीचे खंभों वाली एक टंकी का पानी पीने लायक है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)',

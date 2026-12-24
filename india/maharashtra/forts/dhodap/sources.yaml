@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking water on top all year'
+    textMr: 'गडावर बारमाही पिण्याचे पाणी'
+    textHi: 'किले पर साल भर पीने का पानी'
+  stay:
+    text: 'Two caves on top, or ask in the village'
+    textMr: 'गडावर दोन गुहा, किंवा गावात विचारा'
+    textHi: 'किले पर दो गुफाएँ, या गाँव में पूछें'
+  reach:
+    text: 'No bus to Hatti, ST only to Dhodambe'
+    textMr: 'हट्टीला बस नाही, एसटी धोडांबेपर्यंतच'
+    textHi: 'हट्टी तक बस नहीं, एसटी धोडांबे तक ही'
 water:
   - at: 'top'
     text: 'Rock-cut tanks on the fort hold drinking water all year.'
@@ -29,9 +42,9 @@ food:
         }
 stay:
   - at: 'top'
-    text: 'Two caves on the fort give shelter; one page says for 30 to 40 people, the other 40 to 50.'
-    textMr: 'गडावरील दोन गुहांत राहता येते; एका पानानुसार 30 ते 40, दुसऱ्यानुसार 40 ते 50 जण.'
-    textHi: 'गढ़ की दो गुफाओं में ठहरा जा सकता है; एक पन्ने के अनुसार 30 से 40, दूसरे के अनुसार 40 से 50 लोग.'
+    text: 'Two caves on the fort give shelter; some say for 30 to 40 people, others 40 to 50.'
+    textMr: 'गडावरील दोन गुहांत राहता येते; काहींच्या मते 30 ते 40, तर काहींच्या मते 40 ते 50 जण.'
+    textHi: 'गढ़ की दो गुफाओं में ठहरा जा सकता है; कुछ के अनुसार 30 से 40, कुछ के अनुसार 40 से 50 लोग.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort',

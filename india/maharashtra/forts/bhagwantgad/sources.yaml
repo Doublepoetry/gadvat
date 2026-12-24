@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No water on top, fill up in Masure'
+    textMr: 'गडावर पाणी नाही, मसुरे गावात भरा'
+    textHi: 'किले पर पानी नहीं, मसुरे गाँव में भरें'
+  stay:
+    text: 'No stay on top, possible in Malvan'
+    textMr: 'गडावर नाही, मालवणमध्ये सोय होऊ शकते'
+    textHi: 'किले पर नहीं, मालवण में ठहरना संभव'
+  reach:
+    text: 'ST bus from Malvan to Bhagwantgad'
+    textMr: 'मालवणहून भगवंतगड गावात एसटी'
+    textHi: 'मालवण से भगवंतगड गाँव तक एसटी'
 water:
   - at: 'top'
     has: false
@@ -9,7 +22,7 @@ water:
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort',
           checked: '2026-12-24'
         }
-  - at: 'way'
+  - at: 'base'
     text: 'Water is available in Masure village or in Malvan.'
     textMr: 'पाणी मसुरे गावात किंवा मालवणमध्ये मिळते.'
     textHi: 'पानी मसुरे गाँव में या मालवण में मिलता है.'

@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'Camp on the Prabalmachi plateau'
+    textMr: 'प्रबळमाचीच्या पठारावर तंबूत'
+    textHi: 'प्रबळमाची के पठार पर तंबू में'
+  reach:
+    text: 'Bus from Panvel to Thakurwadi'
+    textMr: 'पनवेलहून ठाकुरवाडीला बस'
+    textHi: 'पनवेल से ठाकुरवाडी की बस'
 months:
   best: [11, 3]
   sources:
@@ -79,17 +88,23 @@ walk:
       - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'Adventure Pulse (Nov 2026) says about 50 rupees a person is usually collected at Thakurwadi; Wikipedia records a 20 rupee registration fee under rules brought in after a death in February 2018. Amount and collector not confirmed by an official page.'
+    text: 'Adventure Pulse (November 2026) says about ₹50 a person is usually collected at Thakurwadi. Wikipedia records a ₹20 registration fee under rules brought in after a death in February 2018; no official page confirms the amount or who collects it.'
+    textMr: 'अ‍ॅडव्हेंचर पल्सनुसार (नोव्हेंबर 2026) ठाकुरवाडीत सहसा प्रतिव्यक्ती सुमारे ₹50 घेतले जातात. विकिपीडियानुसार फेब्रुवारी 2018 मधील मृत्यूनंतरच्या नियमांत ₹20 नोंदणी शुल्क होते; रक्कम किंवा ती कोण घेते याला अधिकृत दुजोरा नाही.'
+    textHi: 'एडवेंचर पल्स (नवंबर 2026) के अनुसार ठाकुरवाडी में आम तौर पर प्रति व्यक्ति लगभग ₹50 लिए जाते हैं. विकिपीडिया के अनुसार फरवरी 2018 की एक मौत के बाद बने नियमों में ₹20 पंजीकरण शुल्क था; रकम और उसे कौन लेता है, इसकी आधिकारिक पुष्टि नहीं है.'
     sources:
       - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
       - { url: 'https://en.wikipedia.org/wiki/Kalavantin_Durg', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Rules of 2018 (after a February 2018 death) barred entry from 5 pm to 6 am and banned plastic bags and bottles; no page found saying whether they still apply. Adventure Pulse (Nov 2026) says Kalavantin often features in Raigad monsoon restrictions, without dates.'
+    text: "Wikipedia says rules of 2018, made after a death that February, barred entry from 5 pm to 6 am and banned plastic bags and bottles; it is not known whether they still apply. Adventure Pulse (November 2026) says Kalavantin often features in Raigad's monsoon restrictions, but gives no dates."
+    textMr: 'विकिपीडियानुसार फेब्रुवारी 2018 मधील मृत्यूनंतरच्या नियमांत संध्याकाळी 5 ते सकाळी 6 प्रवेशबंदी आणि प्लास्टिक पिशव्या व बाटल्यांवर बंदी होती; हे नियम अजून लागू आहेत का, हे कळलेले नाही. अ‍ॅडव्हेंचर पल्सनुसार (नोव्हेंबर 2026) रायगड जिल्ह्याच्या पावसाळी निर्बंधांत कलावंतीणचे नाव अनेकदा असते, पण तारखा दिलेल्या नाहीत.'
+    textHi: 'विकिपीडिया के अनुसार फरवरी 2018 की एक मौत के बाद बने नियमों में शाम 5 से सुबह 6 बजे तक प्रवेश बंद था और प्लास्टिक की थैलियों व बोतलों पर रोक थी; ये नियम अब भी लागू हैं या नहीं, पता नहीं. एडवेंचर पल्स (नवंबर 2026) के अनुसार रायगड ज़िले की बरसाती पाबंदियों में कलावंतिन का नाम अक्सर आता है, पर तारीखें नहीं दी हैं.'
     sources:
       - { url: 'https://en.wikipedia.org/wiki/Kalavantin_Durg', checked: '2026-12-24' }
       - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
   - about: 'access'
-    text: 'The 2018 rules required every trekker to register with personal details; not confirmed as current.'
+    text: 'Wikipedia says the 2018 rules required every trekker to register with personal details. It is not confirmed whether this still applies.'
+    textMr: 'विकिपीडियानुसार 2018 च्या नियमांत प्रत्येक ट्रेकरला वैयक्तिक माहिती देऊन नोंदणी करणे बंधनकारक होते. हे अजून लागू आहे का याची खात्री नाही.'
+    textHi: 'विकिपीडिया के अनुसार 2018 के नियमों में हर ट्रेकर को निजी जानकारी देकर पंजीकरण कराना ज़रूरी था. यह अब भी लागू है या नहीं, यह पक्का नहीं है.'
     sources:
       - { url: 'https://en.wikipedia.org/wiki/Kalavantin_Durg', checked: '2026-12-24' }
   - about: 'guide'

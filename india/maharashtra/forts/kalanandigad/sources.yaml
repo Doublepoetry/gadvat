@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Well on top, bring your own bucket'
+    textMr: 'गडावर विहीर, बादली सोबत न्या'
+    textHi: 'किले पर कुआँ, बाल्टी साथ ले जाएँ'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
+  reach:
+    text: 'ST bus from Chandgad to Patne (2017)'
+    textMr: 'चंदगडहून पाटणेला एसटी (2017)'
+    textHi: 'चंदगड से पाटणे की एसटी (2017)'
 water:
   - at: 'top'
     text: 'One of the two wells on top holds drinkable water, but there is no bucket; bring your own means to draw it.'

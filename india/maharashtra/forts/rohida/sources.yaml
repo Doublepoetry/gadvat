@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Only one drinkable tank on top, all year'
+    textMr: 'गडावर एकाच टाक्यात, बारमाही'
+    textHi: 'गढ़ पर एक ही टाके में, साल भर'
+  stay:
+    text: 'Temple on top, but not in the rains'
+    textMr: 'गडावर मंदिरात, पावसाळ्यात नाही'
+    textHi: 'गढ़ के मंदिर में, बरसात में नहीं'
+  reach:
+    text: 'ST bus from Bhor to Bajarwadi'
+    textMr: 'भोरहून बाजारवाडीपर्यंत एसटी'
+    textHi: 'भोर से बाजारवाडी तक एसटी'
 water:
   - at: 'top'
     text: 'Drinking water is available on the fort all year; of its eight tanks only the stepped underground one is drinkable.'
@@ -96,7 +109,9 @@ checks:
       - { url: 'https://en.wikipedia.org/wiki/Rohida_fort', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/rohida/', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Old news. June 2021: Bhor taluka banned tourism on the fort during Covid. August 2023: the rampart by the main gate collapsed in rain and rubble blocked the footpath; the gram panchayat asked visitors to take care. No page says whether the path was cleared.'
+    text: 'Old news says Bhor taluka banned tourism on the fort in June 2021 during Covid, and that in August 2023 the rampart by the main gate collapsed in rain and rubble blocked the footpath. The gram panchayat asked visitors to take care, and it is not known whether the path was cleared.'
+    textMr: 'जुन्या बातम्यांनुसार जून 2021 मध्ये कोविडच्या काळात भोर तालुक्याने गडावर पर्यटनबंदी घातली होती, आणि ऑगस्ट 2023 मध्ये पावसाने मुख्य दरवाजाजवळची तटबंदी कोसळून पायवाट ढिगाऱ्याने अडली. ग्रामपंचायतीने काळजी घेण्यास सांगितले होते, वाट मोकळी झाली का हे कळत नाही.'
+    textHi: 'पुरानी खबरों के अनुसार जून 2021 में कोविड के दौरान भोर तालुका ने गढ़ पर पर्यटन बंद किया था, और अगस्त 2023 में बारिश से मुख्य दरवाज़े के पास की दीवार गिरी और मलबे से पगडंडी रुक गई. ग्राम पंचायत ने सावधानी बरतने को कहा था, रास्ता साफ हुआ या नहीं, यह पता नहीं.'
     sources:
       - {
           url: 'https://www.lokmat.com/pune/big-decision-bhor-administration-tourism-ban-raireshwar-rohideshwar-forts-avoid-congestion-a727/',

@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Tank on the path from Aundha fort'
+    textMr: 'औंढा किल्ल्याच्या वाटेवर टाके'
+    textHi: 'औंढा किले वाले रास्ते पर टाँका'
+  stay:
+    text: 'Shed on top, stay also in Pattawadi'
+    textMr: 'गडावर शेड, पट्टावाडीतही सोय'
+    textHi: 'किले पर शेड, पट्टावाडी में भी व्यवस्था'
+  access:
+    text: 'Register at the forest post, entry ₹5'
+    textMr: 'वन चौकीवर नोंद, प्रवेश ₹5'
+    textHi: 'वन चौकी पर नाम दर्ज, प्रवेश ₹5'
+  reach:
+    text: 'Bus to Kadwa Colony for Aundha route'
+    textMr: 'औंढामार्गे जाण्यास कडवा कॉलनीला बस'
+    textHi: 'औंढा वाले रास्ते को कडवा कॉलनी तक बस'
 water:
   - at: 'way'
     text: "On the route from Aundha fort there is a water tank on the path just below Patta's wall."
@@ -148,7 +165,9 @@ walk:
       - { url: 'https://durgbharari.in/pattagad/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: "Trekshitiz and Durgbharari say the fort's cisterns hold drinking water (Trekshitiz: all year); a 2020 trip report says there is no water on top"
+    text: 'Trekshitiz and Durgbharari say the tanks on the fort have drinking water, all year according to Trekshitiz. A 2020 trip report on Hungry Little Pai says there is no water on top.'
+    textMr: 'ट्रेकक्षितिज आणि दुर्गभरारीनुसार गडावरील टाक्यांत पिण्याचे पाणी आहे; ट्रेकक्षितिजनुसार ते वर्षभर असते. हंग्री लिटल पै या ब्लॉगवरील 2020 च्या वृत्तांतानुसार वर पाणी नाही.'
+    textHi: 'ट्रेकक्षितिज और दुर्गभरारी के अनुसार किले की टंकियों में पीने का पानी है; ट्रेकक्षितिज के अनुसार साल भर रहता है. हंग्री लिटल पै ब्लॉग के 2020 के यात्रा वर्णन के अनुसार ऊपर पानी नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=patta-fort',

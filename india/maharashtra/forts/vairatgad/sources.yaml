@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'Drinking water on top all year'
+    textMr: 'गडावर बारमाही पिण्याचे पाणी'
+    textHi: 'किले पर साल भर पीने का पानी'
+  stay:
+    text: 'Temple on top, for 8 to 10 people'
+    textMr: 'गडावरील मंदिरात 8 ते 10 जण'
+    textHi: 'किले के मंदिर में 8 से 10 लोग'
 water:
   - at: 'top'
     text: 'Drinking water is available all year; there are 5 to 6 cisterns to the left of the entrance gate.'

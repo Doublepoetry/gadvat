@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'No drinking water in the fort'
+    textMr: 'किल्ल्यावर पिण्याचे पाणी नाही'
+    textHi: 'किले पर पीने का पानी नहीं'
+  stay:
+    text: 'No stay in the fort, hotels in Nanded'
+    textMr: 'किल्ल्यावर सोय नाही, नांदेडला हॉटेल'
+    textHi: 'किले पर नहीं, नांदेड में होटल'
+  access:
+    text: 'In 2017: sign in at the gate, no fee'
+    textMr: '2017 मध्ये दारावर नोंद, शुल्क नव्हते'
+    textHi: '2017 में द्वार पर नाम दर्ज, शुल्क नहीं'
+  reach:
+    text: 'Bus from Nanded to Kandhar'
+    textMr: 'नांदेडहून कंधारला बस'
+    textHi: 'नांदेड से कंधार की बस'
 water:
   - at: 'top'
     has: false
@@ -122,7 +139,9 @@ station:
         }
 checks:
   - about: 'access'
-    text: 'Gate hours differ: Durgbharari says 9:30 am to 5 pm, a November 2017 blog 9 am to 5 pm, a June 2017 blog open till 6 pm.'
+    text: 'Durgbharari gives the gate hours as 9:30 am to 5 pm. A November 2017 blog says 9 am to 5 pm, and a June 2017 blog says it is open till 6 pm.'
+    textMr: 'दुर्गभरारीनुसार दरवाजा सकाळी 9:30 ते संध्याकाळी 5 पर्यंत उघडा असतो. नोव्हेंबर 2017 चा एक ब्लॉग सकाळी 9 ते संध्याकाळी 5 सांगतो, तर जून 2017 चा दुसरा ब्लॉग संध्याकाळी 6 पर्यंत.'
+    textHi: 'दुर्गभरारी के अनुसार द्वार सुबह 9:30 से शाम 5 बजे तक खुला रहता है. नवंबर 2017 का एक ब्लॉग सुबह 9 से शाम 5 बजे बताता है, और जून 2017 का दूसरा ब्लॉग शाम 6 बजे तक.'
     sources:
       - { url: 'https://durgbharari.in/kandhar/', checked: '2026-12-24' }
       - {

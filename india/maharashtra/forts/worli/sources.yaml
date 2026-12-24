@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'A well inside the fort'
+    textMr: 'किल्ल्यात एक विहीर'
+    textHi: 'किले के अंदर एक कुआँ'
+  reach:
+    text: 'BEST bus from Dadar to Worli Koliwada'
+    textMr: 'दादरहून वरळी कोळीवाड्याला बेस्ट बस'
+    textHi: 'दादर से वरली कोलीवाडा तक बेस्ट बस'
 water:
   - at: 'top'
     text: 'There is a well inside the fort.'

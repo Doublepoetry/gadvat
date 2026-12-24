@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'One tank on top, take a cord in summer'
+    textMr: 'गडावर एका टाक्यात, उन्हाळ्यात दोरी न्या'
+    textHi: 'किले पर एक टंकी, गर्मी में रस्सी रखें'
+  stay:
+    text: 'No stay on the fort, ask in Vadgaon'
+    textMr: 'गडावर सोय नाही, वडगावात विचारा'
+    textHi: 'किले पर व्यवस्था नहीं, वडगाव में पूछें'
+  reach:
+    text: 'Bus from Panvel to Vashivali'
+    textMr: 'पनवेलहून वाशिवलीपर्यंत बस'
+    textHi: 'पनवेल से वाशिवली तक बस'
 water:
   - at: 'top'
     text: 'One of four tanks in a row on top has drinking water; in summer the level drops and a short cord is needed to draw it.'

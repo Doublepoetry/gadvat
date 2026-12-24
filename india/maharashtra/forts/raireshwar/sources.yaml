@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'On the plateau all year'
+    textMr: 'पठारावर बारमाही'
+    textHi: 'पठार पर साल भर'
+  stay:
+    text: 'Homes or tents on top, tell them ahead'
+    textMr: 'पठारावर घरात किंवा तंबूत, आधी कळवा'
+    textHi: 'पठार पर घर या तंबू में, पहले बताएँ'
+  reach:
+    text: 'ST bus from Bhor to the foot'
+    textMr: 'भोरहून पायथ्यापर्यंत एसटी'
+    textHi: 'भोर से पायथे तक एसटी'
 water:
   - at: 'top'
     text: 'Drinking water is available on the plateau all year; the families living there drink from the gomukh cistern on the way to the temple.'
@@ -111,7 +124,9 @@ checks:
           checked: '2026-12-24'
         }
   - about: 'access'
-    text: 'Old order, June 2021: the Bhor taluka administration banned tourism on Raireshwar and Rohideshwar during Covid. No page says it still stands or names a later ban.'
+    text: 'In June 2021, during Covid, the Bhor taluka administration banned tourism on Raireshwar and Rohideshwar, Lokmat reported. It is not known whether that order still stands, and no later ban was found.'
+    textMr: 'जून 2021 मध्ये कोविडच्या काळात भोर तालुका प्रशासनाने रायरेश्वर आणि रोहिडेश्वरवर पर्यटनबंदी घातली होती, असे लोकमतने म्हटले आहे. तो आदेश अजून लागू आहे का हे कळत नाही, आणि नंतरची बंदी आढळली नाही.'
+    textHi: 'जून 2021 में कोविड के दौरान भोर तालुका प्रशासन ने रायरेश्वर और रोहिडेश्वर पर पर्यटन बंद किया था, ऐसा लोकमत ने बताया. वह आदेश अब भी लागू है या नहीं, यह पता नहीं, और बाद की कोई रोक नहीं मिली.'
     sources:
       - {
           url: 'https://www.lokmat.com/pune/big-decision-bhor-administration-tourism-ban-raireshwar-rohideshwar-forts-avoid-congestion-a727/',

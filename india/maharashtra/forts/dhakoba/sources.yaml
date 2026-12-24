@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'Temple below the peak, for about 15'
+    textMr: 'शिखराखालील मंदिरात सुमारे 15 जण'
+    textHi: 'चोटी के नीचे मंदिर में लगभग 15 लोग'
+  reach:
+    text: 'Hourly ST bus from Junnar to Amboli'
+    textMr: 'जुन्नरहून आंबोलीला दर तासाला एसटी'
+    textHi: 'जुन्नर से आंबोली तक हर घंटे एसटी'
 months:
   best: [10, 5]
   sources:
@@ -103,7 +112,9 @@ walk:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Dhakoba-fort', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'The well by the Dhakoba temple: Trekshitiz Marathi says its water is not fit to drink; Durgbharari (2020) says it has drinking water all year. Trekshitiz English speaks of ponds beside the temple.'
+    text: 'For the well by the Dhakoba temple, the Marathi page of Trekshitiz says its water is not fit to drink, while Durgbharari (2020) says it has drinking water all year. The English page of Trekshitiz speaks of ponds beside the temple.'
+    textMr: 'धाकोबा मंदिराजवळच्या विहिरीचे पाणी ट्रेकक्षितिजच्या मराठी पानानुसार पिण्यायोग्य नाही, तर दुर्गभरारीनुसार (2020) तिथे वर्षभर पिण्याचे पाणी असते. ट्रेकक्षितिजच्या इंग्रजी पानावर मंदिराशेजारच्या तळ्यांचा उल्लेख आहे.'
+    textHi: 'धाकोबा मंदिर के पास के कुएँ का पानी ट्रेकक्षितिज के मराठी पन्ने के अनुसार पीने लायक नहीं है, जबकि दुर्गभरारी (2020) के अनुसार उसमें साल भर पीने का पानी रहता है. ट्रेकक्षितिज के अंग्रेज़ी पन्ने पर मंदिर के बगल के तालाबों का ज़िक्र है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort',

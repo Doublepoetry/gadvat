@@ -1,3 +1,8 @@
+short:
+  water:
+    text: 'No water in the fort'
+    textMr: 'किल्ल्यात पाण्याची सोय नाही'
+    textHi: 'किले में पानी की व्यवस्था नहीं'
 water:
   - at: 'top'
     has: false
@@ -34,7 +39,9 @@ reach:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi', checked: '2026-12-24' }
 checks:
   - about: 'stay'
-    text: 'Trekshitiz says there is no stay in the fort and Pilgrim Data says no accommodation nearby; Durgbharari says food and lodging can be arranged at the temples in the village inside the fort.'
+    text: 'Trekshitiz says there is no stay in the fort, and Pilgrim Data says there is none nearby. Durgbharari says food and a place to sleep can be arranged at the temples in the village inside the fort.'
+    textMr: 'ट्रेकक्षितिजनुसार किल्ल्यात राहण्याची सोय नाही आणि पिलग्रिम डेटानुसार जवळपासही नाही. दुर्गभरारीनुसार किल्ल्यातील गावातल्या मंदिरांत जेवणाची आणि राहण्याची सोय होऊ शकते.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले में ठहरने की व्यवस्था नहीं है और पिलग्रिम डेटा के अनुसार आसपास भी नहीं है. दुर्गभरारी के अनुसार किले के अंदर के गाँव के मंदिरों में खाने और ठहरने का इंतज़ाम हो सकता है.'
     sources:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi', checked: '2026-12-24' }
       - {
@@ -43,7 +50,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/palshi/', checked: '2026-12-24' }
   - about: 'reach'
-    text: "Only one page mentions a bus, Parner to Palashi, and it names the operator as GSRTC (Gujarat's); no MSRTC page found."
+    text: "Only Pilgrim Data mentions a bus, from Parner to Palashi, and it names Gujarat's state transport as the operator. No Maharashtra ST page about it was found."
+    textMr: 'पारनेर ते पळशी बसचा उल्लेख फक्त पिलग्रिम डेटावर आहे आणि तिथे ती गुजरात राज्य परिवहनाची असल्याचे म्हटले आहे. महाराष्ट्र एसटीचे तसे पान सापडले नाही.'
+    textHi: 'पारनेर से पळशी की बस का ज़िक्र सिर्फ़ पिलग्रिम डेटा पर है और वहाँ उसे गुजरात राज्य परिवहन की बताया गया है. महाराष्ट्र एसटी का ऐसा कोई पन्ना नहीं मिला.'
     sources:
       - {
           url: 'https://pilgrimdata.in/temple/vitthal-mandir-palashi-parner-distt-ahmednagar/',

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'None on top, below until about December'
+    textMr: 'वर नाही, पायथ्याशी साधारण डिसेंबरपर्यंत'
+    textHi: 'ऊपर नहीं, नीचे लगभग दिसंबर तक'
+  stay:
+    text: 'No place to stay on the fort'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
+  access:
+    text: 'Forest toll at the gate, amount unknown'
+    textMr: 'फाटकावर वनविभागाचा टोल, रक्कम माहीत नाही'
+    textHi: 'फाटक पर वन विभाग का टोल, रकम पता नहीं'
 water:
   - at: 'top'
     has: false
@@ -39,9 +52,9 @@ rope:
       }
 access:
   - kind: 'fee'
-    text: 'A forest department toll is paid at the gate by the arch on the road to the Chandreshwar temple; the page gives no amount.'
-    textMr: 'चंद्रेश्वर मंदिराकडे जाणाऱ्या रस्त्यावर कमानीजवळच्या फाटकावर वनविभागाचा टोल भरावा लागतो; रक्कम पानावर दिलेली नाही.'
-    textHi: 'चंद्रेश्वर मंदिर की सड़क पर मेहराब के पास के फाटक पर वन विभाग का टोल देना पड़ता है; रकम पन्ने पर नहीं दी गई है.'
+    text: 'A forest department toll is paid at the gate by the arch on the road to the Chandreshwar temple; the amount is not known.'
+    textMr: 'चंद्रेश्वर मंदिराकडे जाणाऱ्या रस्त्यावर कमानीजवळच्या फाटकावर वनविभागाचा टोल भरावा लागतो; रक्कम माहीत नाही.'
+    textHi: 'चंद्रेश्वर मंदिर की सड़क पर मेहराब के पास के फाटक पर वन विभाग का टोल देना पड़ता है; रकम पता नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort',

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No drinking water on the fort'
+    textMr: 'गडावर पिण्याचे पाणी नाही'
+    textHi: 'गढ़ पर पीने का पानी नहीं'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं'
+  reach:
+    text: 'Rickshaw from Karjat to Nevali'
+    textMr: 'कर्जतहून नेवालीपर्यंत रिक्षा'
+    textHi: 'कर्जत से नेवाली तक रिक्शा'
 water:
   - at: 'top'
     has: false

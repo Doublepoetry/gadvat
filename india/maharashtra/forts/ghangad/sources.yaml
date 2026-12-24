@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'Homestay or camping in Ekole village'
+    textMr: 'एकोले गावात घरगुती मुक्काम किंवा तंबू'
+    textHi: 'एकोले गाँव में घर या तंबू में'
+  reach:
+    text: 'ST bus to Bhamburde, walk to Ekole'
+    textMr: 'भांबुर्डेपर्यंत एसटी, पुढे एकोलेला चालत'
+    textHi: 'भांबुर्डे तक एसटी, आगे एकोले पैदल'
 guide:
   needed: false
   sources:
@@ -26,7 +35,7 @@ stay:
     textHi: 'एकोले गाँव के लोग घर में ठहरने और तंबू की सुविधा देते हैं; वहाँ पहुँचकर तय की जा सकती है.'
     sources:
       - { url: 'https://www.onacheaptrip.com/ghangad-fort-trek/', checked: '2026-12-24' }
-  - at: 'top'
+  - at: 'way'
     text: 'The Garjai temple on the way up can be used for a night stay, but it has no water.'
     textMr: 'वाटेवरील गारजाई मंदिरात रात्री मुक्काम करता येतो, पण तिथे पाण्याची सोय नाही.'
     textHi: 'रास्ते के गारजाई मंदिर में रात को ठहरा जा सकता है, पर वहाँ पानी की व्यवस्था नहीं है.'
@@ -94,7 +103,9 @@ walk:
       - { url: 'https://durgbharari.in/ghangad/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz Marathi, Durgbharari and Wikipedia say the cistern at the ladder has drinking water (the last two: all year); the older Trekshitiz English page says no water is available on the fort.'
+    text: 'The Marathi page of Trekshitiz, Durgbharari and Wikipedia say the cistern at the ladder has drinking water; the last two say all year. The older English page of Trekshitiz says there is no water on the fort.'
+    textMr: 'ट्रेकक्षितिजचे मराठी पान, दुर्गभरारी आणि विकिपीडियानुसार शिडीजवळच्या टाक्यात पिण्याचे पाणी आहे; शेवटच्या दोघांनुसार ते वर्षभर असते. ट्रेकक्षितिजच्या जुन्या इंग्रजी पानानुसार गडावर पाणी मिळत नाही.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने, दुर्गभरारी और विकिपीडिया के अनुसार सीढ़ी के पास की टंकी में पीने का पानी है; आख़िरी दोनों के अनुसार साल भर. ट्रेकक्षितिज के पुराने अंग्रेज़ी पन्ने के अनुसार गढ़ पर पानी नहीं मिलता.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghangad-fort',
@@ -110,7 +121,9 @@ checks:
       - { url: 'https://durgbharari.in/ghangad/', checked: '2026-12-24' }
       - { url: 'https://www.onacheaptrip.com/ghangad-fort-trek/', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Capacity and place differ: Trekshitiz Marathi says 4 to 5 in the cave and 10 in the Garjai temple; Trekshitiz English says no stay on the fort and about 20 in the temple; Durgbharari says the two caves at the gate hold 8 to 10; a 2019 write-up says there is no stay option on the fort.'
+    text: 'The Marathi page of Trekshitiz says 4 to 5 people fit in the cave and 10 in the Garjai temple, and Durgbharari says the two caves at the gate hold 8 to 10. The English page of Trekshitiz says there is no stay on the fort but about 20 fit in the temple, and a 2019 write-up on On A Cheap Trip also says there is no stay on the fort.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गुहेत 4 ते 5 आणि गारजाई मंदिरात 10 जण राहू शकतात, तर दुर्गभरारीनुसार दरवाजाजवळच्या दोन गुहांत 8 ते 10 जण राहू शकतात. ट्रेकक्षितिजच्या इंग्रजी पानानुसार गडावर सोय नाही पण मंदिरात सुमारे 20 जण राहू शकतात, आणि ऑन अ चीप ट्रिपच्या 2019 च्या लेखानुसारही गडावर राहण्याची सोय नाही.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार गुफा में 4 से 5 और गारजाई मंदिर में 10 लोग ठहर सकते हैं, जबकि दुर्गभरारी के अनुसार दरवाज़े के पास की दो गुफाओं में 8 से 10 लोग. ट्रेकक्षितिज के अंग्रेज़ी पन्ने के अनुसार गढ़ पर व्यवस्था नहीं पर मंदिर में लगभग 20 लोग ठहर सकते हैं, और ऑन अ चीप ट्रिप के 2019 के लेख के अनुसार भी गढ़ पर ठहरने की व्यवस्था नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghangad-fort',

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Tank on the plateau below, all year'
+    textMr: 'गडाखालच्या पठारावर बारमाही टाके'
+    textHi: 'नीचे के पठार पर साल भर पानी'
+  stay:
+    text: 'Homes on the plateau, or camp outside'
+    textMr: 'पठारावरील घरांत किंवा उघड्यावर'
+    textHi: 'पठार के घरों में या खुले में डेरा'
+  reach:
+    text: 'ST bus from Vani to pass beyond Babapur'
+    textMr: 'वणीहून बाबापूरपुढच्या खिंडीत एसटी'
+    textHi: 'वणी से बाबापूर के आगे की खिंड तक एसटी'
 water:
   - at: 'way'
     text: 'A cistern on the plateau in front of the Tiwari settlement has drinking water all year.'
@@ -28,7 +41,7 @@ food:
           checked: '2026-12-24'
         }
 stay:
-  - at: 'top'
+  - at: 'way'
     text: 'The houses of the Tiwari settlement on the plateau below the fort take 4 to 5 people, or one can camp in the open.'
     textMr: 'गडाखालच्या पठारावरील तिवारी वस्तीतील घरांत 4 ते 5 जण राहू शकतात किंवा उघड्यावर मुक्काम करता येतो.'
     textHi: 'गढ़ के नीचे पठार पर तिवारी बस्ती के घरों में 4 से 5 लोग ठहर सकते हैं या खुले में डेरा डाल सकते हैं.'
@@ -85,7 +98,9 @@ checks:
           checked: '2026-12-24'
         }
   - about: 'water'
-    text: 'Trekshitiz says no cistern on its Javlya is drinkable; Durgbharari says one cistern near the gate of its Javlya is. The sites may be describing different hills.'
+    text: 'Trekshitiz says no cistern on Javlya is drinkable. Durgbharari says one cistern near the gate is, but the two may be describing different hills.'
+    textMr: 'ट्रेकक्षितिजनुसार जवळ्यावरील एकाही टाक्याचे पाणी पिण्यायोग्य नाही. दुर्गभरारीनुसार दरवाजाजवळच्या एका टाक्याचे आहे, पण दोघे वेगवेगळ्या डोंगरांबद्दल सांगत असू शकतात.'
+    textHi: 'ट्रेकक्षितिज के अनुसार जवल्या की किसी भी टंकी का पानी पीने लायक नहीं है. दुर्गभरारी के अनुसार दरवाज़े के पास की एक टंकी का है, पर दोनों अलग-अलग पहाड़ियों की बात कर रहे हो सकते हैं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jawlya-fort',
@@ -93,7 +108,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/jawalya/', checked: '2026-12-24' }
   - about: 'reach'
-    text: 'Which of the twin hills is Javlya. Durgbharari says "the Javlya fort on the side of Markanda and the Ravalya fort on the side of Dhodap", the western hill, where our pin is. Trekshitiz describes the two the other way round: its Javlya has the rock-cut steps and the gate, its Rawlya the rope cliff.'
+    text: 'The two differ on which of the twin hills is Javlya. Durgbharari says Javlya is the western hill, on the side of Markanda, and Ravalya is on the side of Dhodap; Trekshitiz has them the other way round, with the rock-cut steps and the gate on Javlya and the rope cliff on Ravalya.'
+    textMr: 'जोडीच्या दोन डोंगरांपैकी जवळ्या कोणता, यावर दोघांचे वेगळे म्हणणे आहे. दुर्गभरारीनुसार मार्कंड्याच्या बाजूचा पश्चिमेकडील डोंगर जवळ्या आणि धोडपच्या बाजूचा रवळ्या; ट्रेकक्षितिजनुसार उलट, म्हणजे कातळातील पायऱ्या आणि दरवाजा जवळ्यावर आणि दोर लागणारा कडा रवळ्यावर आहे.'
+    textHi: 'जुड़वाँ पहाड़ियों में जवल्या कौन सी है, इस पर दोनों अलग बताते हैं. दुर्गभरारी के अनुसार मार्कंडा की ओर की पश्चिमी पहाड़ी जवल्या है और धोडप की ओर की रवल्या; ट्रेकक्षितिज के अनुसार उल्टा, यानी चट्टान में कटी सीढ़ियाँ और दरवाज़ा जवल्या पर और रस्सी वाली खड़ी चट्टान रवल्या पर है.'
     sources:
       - { url: 'https://durgbharari.in/jawalya/', checked: '2026-12-24' }
       - {

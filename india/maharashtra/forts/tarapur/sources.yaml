@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'No drinking water in the fort'
+    textMr: 'किल्ल्यात पिण्याचे पाणी नाही'
+    textHi: 'किले में पीने का पानी नहीं'
+  stay:
+    text: 'No stay in the fort'
+    textMr: 'किल्ल्यात राहण्याची सोय नाही'
+    textHi: 'किले में ठहरने की व्यवस्था नहीं'
+  access:
+    text: 'Private property, but visits allowed'
+    textMr: 'खाजगी मालकी, पण किल्ला पाहता येतो'
+    textHi: 'निजी संपत्ति, पर किला देख सकते हैं'
+  reach:
+    text: 'Bus from Boisar to Tarapur chowk'
+    textMr: 'बोईसरहून तारापूर चौकापर्यंत बस'
+    textHi: 'बोईसर से तारापूर चौक तक बस'
 water:
   - at: 'top'
     has: false

@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'Dargah on top, or ashram at the foot'
+    textMr: 'गडावर दर्गा, पायथ्याला आश्रम'
+    textHi: 'किले पर दरगाह, तलहटी में आश्रम'
+  reach:
+    text: 'ST bus to Dongrale, a few km short'
+    textMr: 'डोंगराळेपर्यंत एसटी, पुढे काही किमी'
+    textHi: 'डोंगराळे तक एसटी, आगे कुछ किमी'
 months:
   best: [1, 12]
   sources:
@@ -79,7 +88,9 @@ reach:
       - { url: 'https://www.misalpav.com/tourism/42495', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz and the 2018 write-up say there is at present no drinkable water on the fort; Durgbharari says the pond behind the mosque is the one drinking-water cistern and a spring flows all year; the 2018 write-up itself calls the mosque tank undrinkable but a spring-fed tank sweet all year.'
+    text: 'Trekshitiz and a 2018 Misalpav write-up say there is no drinkable water on the fort at present, though the same write-up calls the mosque tank undrinkable and a spring-fed tank sweet all year. Durgbharari says the pond behind the mosque is the one drinking-water cistern, and a spring flows all year.'
+    textMr: 'ट्रेकक्षितिज आणि मिसळपाववरील 2018 च्या लेखानुसार सध्या गडावर पिण्यायोग्य पाणी नाही; पण त्याच लेखात मशिदीजवळच्या टाक्याचे पाणी पिण्यायोग्य नाही आणि झऱ्याच्या एका टाक्याचे पाणी वर्षभर गोड असते असेही म्हटले आहे. दुर्गभरारीनुसार मशिदीमागील तलाव हेच पिण्याच्या पाण्याचे एकमेव टाके आहे आणि एक झरा वर्षभर वाहतो.'
+    textHi: 'ट्रेकक्षितिज और मिसळपाव के 2018 के लेख के अनुसार अभी गढ़ पर पीने लायक पानी नहीं है; पर उसी लेख में यह भी है कि मस्जिद की टंकी का पानी पीने लायक नहीं और झरने की एक टंकी का पानी साल भर मीठा रहता है. दुर्गभरारी के अनुसार मस्जिद के पीछे का तालाब ही पीने के पानी की एकमात्र टंकी है और एक झरना साल भर बहता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort',

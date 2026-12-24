@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Clean tank on top, village water unfit'
+    textMr: 'गडावर स्वच्छ टाके, गावातले पिऊ नये'
+    textHi: 'किले पर साफ़ टंकी, गाँव का पानी खराब'
+  stay:
+    text: 'Cave on top, temple in Garjaiwadi'
+    textMr: 'गडावर गुहा, गारजाईवाडीत मंदिर'
+    textHi: 'किले पर गुफा, गारजाईवाडी में मंदिर'
+  reach:
+    text: 'ST bus from Mahad to Sandoshi'
+    textMr: 'महाडहून सांदोशीला एसटी'
+    textHi: 'महाड से सांदोशी की एसटी'
 water:
   - at: 'top'
     text: 'One cistern outside the cave has clean drinking water.'

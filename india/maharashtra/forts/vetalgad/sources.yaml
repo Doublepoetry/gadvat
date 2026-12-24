@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No drinkable water on top'
+    textMr: 'गडावर पिण्यायोग्य पाणी नाही'
+    textHi: 'किले पर पीने लायक पानी नहीं'
+  stay:
+    text: 'No stay on top'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
+  reach:
+    text: 'ST bus from Soygaon to Vetalwadi'
+    textMr: 'सोयगावहून वेताळवाडीला एसटी'
+    textHi: 'सोयगाव से वेताळवाडी तक एसटी'
 water:
   - at: 'top'
     has: false

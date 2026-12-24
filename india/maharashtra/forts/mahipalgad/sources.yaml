@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinkable water in the well on the fort'
+    textMr: 'गडावरील विहिरीत पिण्यायोग्य पाणी'
+    textHi: 'किले के कुएँ में पीने लायक पानी'
+  stay:
+    text: 'On the fort, where the village stands'
+    textMr: 'गडावरच, महिपालगड गावात'
+    textHi: 'किले पर ही, महिपालगड गाँव में'
+  reach:
+    text: 'Bus from Belgaum to Mahipalgad'
+    textMr: 'बेळगावहून महिपालगडला बस'
+    textHi: 'बेलगाम से महिपालगड की बस'
 water:
   - at: 'top'
     text: 'The well on the fort has drinkable water.'

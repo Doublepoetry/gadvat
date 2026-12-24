@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'Tanks on top all year'
+    textMr: 'गडावरील टाक्यांत बारमाही'
+    textHi: 'गढ़ के टाकों में साल भर'
+  stay:
+    text: 'Verandah on top, for 10 to 12 people'
+    textMr: 'गडावर व्हरांड्यात 10 ते 12 जण'
+    textHi: 'गढ़ पर बरामदे में 10 से 12 लोग'
 water:
   - at: 'top'
     text: 'The Ganga and Jamuna tanks on the fort hold drinking water all year.'
@@ -89,7 +98,9 @@ checks:
       - { url: 'https://durgbharari.in/shivneri/', checked: '2026-12-24' }
       - { url: 'https://en.wikipedia.org/wiki/Shivneri_Fort', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Past closures, both ended. July 2024: the forest department barred tourists until 31 July after a rock and part of the rampart fell near Ganesh Darwaja. April 2025: the fort was shut until 2 pm one day after bees attacked visitors, the fifth such attack.'
+    text: 'Both of these closures have ended. In July 2024 the forest department barred tourists until 31 July after a rock and part of the rampart fell near Ganesh Darwaja, and in April 2025 the fort was shut until 2 pm one day after bees attacked visitors, the fifth such attack.'
+    textMr: 'या दोन्ही बंदी संपल्या आहेत. जुलै 2024 मध्ये गणेश दरवाजाजवळ दरड आणि तटबंदीचा भाग कोसळल्याने वन विभागाने 31 जुलैपर्यंत पर्यटकांना बंदी केली, आणि एप्रिल 2025 मध्ये मधमाश्यांनी पर्यटकांवर हल्ला केल्याने, असा हा पाचवा हल्ला होता, गड एक दिवस दुपारी 2 पर्यंत बंद होता.'
+    textHi: 'ये दोनों बंदियाँ खत्म हो चुकी हैं. जुलाई 2024 में गणेश दरवाज़े के पास चट्टान और दीवार का हिस्सा गिरने पर वन विभाग ने 31 जुलाई तक पर्यटकों को रोका, और अप्रैल 2025 में मधुमक्खियों के पर्यटकों पर हमले के बाद, जो ऐसा पाँचवाँ हमला था, गढ़ एक दिन दोपहर 2 बजे तक बंद रहा.'
     sources:
       - {
           url: 'https://pudhari.news/maharashtra/pune/gates-of-shivneri-fort-are-closed-for-tourists',

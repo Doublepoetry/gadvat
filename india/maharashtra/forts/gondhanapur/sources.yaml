@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No water on the fort'
+    textMr: 'गडावर पाणी नाही'
+    textHi: 'किले पर पानी नहीं'
+  stay:
+    text: 'Nearest stay in Shegaon, 25 km away'
+    textMr: 'राहण्याची सोय 25 किमीवर शेगावला'
+    textHi: 'ठहरने की व्यवस्था 25 किमी दूर शेगाव में'
+  reach:
+    text: 'ST bus or rickshaw from Khamgaon'
+    textMr: 'खामगावहून एसटी किंवा रिक्षा'
+    textHi: 'खामगाव से एसटी या रिक्शा'
 water:
   - at: 'top'
     has: false

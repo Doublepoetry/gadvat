@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'None on the way, tanks on top all year'
+    textMr: 'वाटेत नाही, गडावर टाक्यांत वर्षभर'
+    textHi: 'रास्ते में नहीं, किले पर साल भर'
+  stay:
+    text: 'Paid stay and food with villagers'
+    textMr: 'गावात पैसे देऊन मुक्काम आणि जेवण'
+    textHi: 'गाँव में पैसे देकर ठहरना और खाना'
+  reach:
+    text: 'ST bus from Palghar to Khodkona'
+    textMr: 'पालघरहून खोडकोनाला एसटी'
+    textHi: 'पालघर से खोडकोना तक एसटी'
 water:
   - at: 'base'
     text: 'Fill up at the well in Khodkona; there is no drinking water on the way up.'
@@ -119,7 +132,9 @@ checks:
           checked: '2026-12-24'
         }
   - about: 'stay'
-    text: 'How many the cave holds: Trekshitiz says 10 to 12 with the platforms outside, Durgbharari says 5 to 6 and not in the rainy season'
+    text: 'Trekshitiz says the cave and the platforms outside it hold 10 to 12 people. Durgbharari says 5 to 6, and not in the rains.'
+    textMr: 'ट्रेकक्षितिजनुसार गुहेत आणि बाहेरच्या ओट्यांवर मिळून 10 ते 12 जण राहू शकतात. दुर्गभरारीनुसार 5 ते 6 जण, तेही पावसाळ्यात नाही.'
+    textHi: 'ट्रेकक्षितिज के अनुसार गुफा और बाहर के चबूतरों पर मिलाकर 10 से 12 लोग रुक सकते हैं. दुर्गभरारी के अनुसार 5 से 6 लोग, और बरसात में नहीं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Asherigad-fort',

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking water on the fort all year'
+    textMr: 'गडावर वर्षभर पिण्याचे पाणी'
+    textHi: 'किले पर साल भर पीने का पानी'
+  access:
+    text: 'Afzal Khan tomb site shut, no entry fee'
+    textMr: 'अफझलखान कबर परिसर बंद, प्रवेश शुल्क नाही'
+    textHi: 'अफ़ज़ल ख़ान कब्र बंद, प्रवेश शुल्क नहीं'
+  reach:
+    text: 'ST bus from Mahabaleshwar to the foot'
+    textMr: 'महाबळेश्वरहून पायथ्यापर्यंत एसटी'
+    textHi: 'महाबळेश्वर से किले के नीचे तक एसटी'
 water:
   - at: 'top'
     text: 'Drinking water is available on the fort all year.'
@@ -82,7 +95,9 @@ walk:
         }
 checks:
   - about: 'stay'
-    text: 'Trekshitiz says a government rest house on the fort takes 25 to 30 people with booking; go2india says there is no lodging on the fort.'
+    text: 'Trekshitiz says a government rest house on the fort takes 25 to 30 people if booked. Go2India says there is no lodging on the fort.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावरील सरकारी विश्रामगृहात आरक्षण केल्यास 25 ते 30 जण राहू शकतात. गो टू इंडियानुसार गडावर राहण्याची सोय नाही.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले के सरकारी विश्रामगृह में बुकिंग करने पर 25 से 30 लोग रह सकते हैं. गो टू इंडिया के अनुसार किले पर ठहरने की व्यवस्था नहीं है.'
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Pratapgad-fort', checked: '2026-12-24' }
       - {
@@ -91,12 +106,16 @@ checks:
         }
       - { url: 'https://www.go2india.in/maharashtra/pratapgad.php', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Opening hours: Durgbharari says the main gate shuts after sunset and opens before sunrise; go2india says entry is 7:30 AM to 5:30 PM. Neither is dated.'
+    text: 'Durgbharari says the main gate shuts after sunset and opens before sunrise. Go2India says entry is from 7:30 am to 5:30 pm; neither gives a date.'
+    textMr: 'दुर्गभरारीनुसार मुख्य दरवाजा सूर्यास्तानंतर बंद होतो आणि सूर्योदयापूर्वी उघडतो. गो टू इंडियानुसार प्रवेश सकाळी 7:30 ते संध्याकाळी 5:30 असतो; दोन्हीकडे तारीख दिलेली नाही.'
+    textHi: 'दुर्गभरारी के अनुसार मुख्य दरवाज़ा सूर्यास्त के बाद बंद होता है और सूर्योदय से पहले खुलता है. गो टू इंडिया के अनुसार प्रवेश सुबह 7:30 से शाम 5:30 बजे तक है; दोनों ने तारीख़ नहीं दी है.'
     sources:
       - { url: 'https://durgbharari.in/pratapgad/', checked: '2026-12-24' }
       - { url: 'https://www.go2india.in/maharashtra/pratapgad.php', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Guide fee: go2india gives about Rs 1000 from the guide office at the parking area, undated (page lines date to 2016); no second source.'
+    text: 'Only Go2India gives a guide fee: about ₹1000 from the guide office at the parking area. The page has no date and parts of it go back to 2016.'
+    textMr: 'गाइडचे शुल्क फक्त गो टू इंडियावर दिले आहे: वाहनतळाजवळील गाइड कार्यालयात सुमारे ₹1000. पानावर तारीख नाही आणि त्यातील काही माहिती 2016 ची आहे.'
+    textHi: 'गाइड का शुल्क सिर्फ़ गो टू इंडिया पर दिया है: पार्किंग के पास के गाइड कार्यालय में लगभग ₹1000. पन्ने पर तारीख़ नहीं है और उसकी कुछ जानकारी 2016 की है.'
     sources:
       - { url: 'https://www.go2india.in/maharashtra/pratapgad.php', checked: '2026-12-24' }
   - about: 'station'

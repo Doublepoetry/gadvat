@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Pond and well on top, even in summer'
+    textMr: 'गडावर तलाव व विहीर, उन्हाळ्यातही पाणी'
+    textHi: 'किले पर तालाब और कुआँ, गर्मी में भी'
+  stay:
+    text: 'Simple lodging on top, arrange ahead'
+    textMr: 'गडावर साधी सोय, आधी कळवा'
+    textHi: 'किले पर सादी व्यवस्था, पहले बताएँ'
+  reach:
+    text: 'ST bus from Chandgad to the foot'
+    textMr: 'चंदगडहून पायथ्यापर्यंत एसटी'
+    textHi: 'चंदगड से तलहटी तक एसटी'
 water:
   - at: 'top'
     text: 'The pond and the well on the fort have drinkable water, and the tanks keep a good supply even in summer.'

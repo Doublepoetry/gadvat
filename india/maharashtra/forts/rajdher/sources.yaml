@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'Cave on top, temple in the village'
+    textMr: 'गडावर गुहा, गावात मंदिर'
+    textHi: 'किले पर गुफा, गाँव में मंदिर'
+  reach:
+    text: 'ST bus from Chandwad to Rajdherwadi'
+    textMr: 'चांदवडहून राजधेरवाडीला एसटी'
+    textHi: 'चांदवड से राजधेरवाडी तक एसटी'
 months:
   best: [7, 3]
   sources:
@@ -94,7 +103,9 @@ walk:
         }
 checks:
   - about: 'water'
-    text: 'Trekshitiz Marathi and Wikipedia say the fort has drinking water all year; the Trekshitiz English page lists Water: None'
+    text: "Trekshitiz's Marathi page and Wikipedia say the fort has drinking water all year. Trekshitiz's English page says there is none."
+    textMr: 'ट्रेकक्षितिजचे मराठी पान आणि विकिपीडिया म्हणतात की गडावर बारमाही पिण्याचे पाणी आहे. ट्रेकक्षितिजचे इंग्रजी पान म्हणते की पाणी नाही.'
+    textHi: 'ट्रेकक्षितिज का मराठी पन्ना और विकिपीडिया कहते हैं कि किले पर साल भर पीने का पानी है. ट्रेकक्षितिज का अंग्रेज़ी पन्ना कहता है कि पानी नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajdher-fort',

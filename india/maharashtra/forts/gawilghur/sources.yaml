@@ -1,3 +1,16 @@
+short:
+  stay:
+    text: 'None on top, stay in Chikhaldara'
+    textMr: 'गडावर सोय नाही, चिखलदऱ्यात आहे'
+    textHi: 'किले पर व्यवस्था नहीं, चिखलदरा में है'
+  access:
+    text: 'Sunrise to sunset, entry ₹25'
+    textMr: 'सूर्योदय ते सूर्यास्त, प्रवेश ₹25'
+    textHi: 'सूर्योदय से सूर्यास्त, प्रवेश ₹25'
+  reach:
+    text: 'Bus from Amravati to Chikhaldara'
+    textMr: 'अमरावतीहून चिखलदऱ्याला बस'
+    textHi: 'अमरावती से चिखलदरा की बस'
 months:
   best: [11, 2]
   sources:
@@ -131,7 +144,9 @@ walk:
       - { url: 'https://durgbharari.in/gavilgad/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says the water of the lake on the fort is drinkable; Durgbharari says there is no drinkable water on the fort.'
+    text: 'Trekshitiz says the water of the lake on the fort is drinkable. Durgbharari says there is no drinkable water on the fort.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावरील तलावाचे पाणी पिण्यायोग्य आहे. दुर्गभरारीनुसार गडावर पिण्यायोग्य पाणी नाही.'
+    textHi: 'ट्रेकक्षितिज के अनुसार गढ़ के तालाब का पानी पीने लायक है. दुर्गभरारी के अनुसार गढ़ पर पीने लायक पानी नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gavilgad-fort',

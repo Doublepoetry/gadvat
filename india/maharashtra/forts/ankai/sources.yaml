@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No stay on top, hotels in Manmad'
+    textMr: 'किल्ल्यावर सोय नाही, मनमाडमध्ये हॉटेल'
+    textHi: 'किले पर नहीं, मनमाड में होटल'
+  reach:
+    text: 'ST bus from Manmad to Ankai turn-off'
+    textMr: 'मनमाडहून अंकाई फाट्यापर्यंत एसटी'
+    textHi: 'मनमाड से अंकाई फाटे तक एसटी'
 months:
   best: [1, 12]
   sources:
@@ -89,7 +98,9 @@ walk:
       - { url: 'https://durgbharari.in/ankai/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says there is no water on the fort; Durgbharari (2020) says a rock-cut tank near the Agastya cave is used for drinking on the fort.'
+    text: 'Trekshitiz says there is no water on the fort. Durgbharari (2020) says a rock-cut tank near the Agastya cave is used for drinking.'
+    textMr: 'ट्रेकक्षितिजनुसार किल्ल्यावर पाणी नाही. दुर्गभरारीनुसार (2020) अगस्त्य गुहेजवळील कातळकोरीव टाक्याचे पाणी पिण्यासाठी वापरतात.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर पानी नहीं है. दुर्गभरारी (2020) के अनुसार अगस्त्य गुफा के पास चट्टान में खुदी टंकी का पानी पीने के काम आता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ankai-fort',
@@ -97,7 +108,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/ankai/', checked: '2026-12-24' }
   - about: 'water'
-    text: 'Trekshitiz lists no water at all; Durgbharari (2020) says the pillared tank in a small cave by the ramparts in the col below Ankai has drinkable water.'
+    text: 'Trekshitiz mentions no water at all. Durgbharari (2020) says there is drinkable water in a pillared tank, in a small cave by the ramparts in the col below Ankai.'
+    textMr: 'ट्रेकक्षितिजवर कुठेच पाणी असल्याचा उल्लेख नाही. दुर्गभरारीनुसार (2020) अंकाईखालच्या खिंडीत तटबंदीजवळच्या लहान गुहेतील खांब असलेल्या टाक्यात पिण्यायोग्य पाणी आहे.'
+    textHi: 'ट्रेकक्षितिज पर कहीं भी पानी का ज़िक्र नहीं है. दुर्गभरारी (2020) के अनुसार अंकाई के नीचे के दर्रे में परकोटे के पास छोटी गुफा की खंभों वाली टंकी में पीने लायक पानी है.'
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=ankai-fort', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/ankai/', checked: '2026-12-24' }

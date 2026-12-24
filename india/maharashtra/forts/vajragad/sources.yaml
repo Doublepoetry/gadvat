@@ -1,3 +1,8 @@
+short:
+  access:
+    text: 'Closed, held by the Army'
+    textMr: 'प्रवेश बंद, सैन्याच्या ताब्यात'
+    textHi: 'प्रवेश बंद, सेना के कब्ज़े में'
 access:
   - kind: 'closure'
     text: 'Vajragad and the Bhairavkhind saddle are held by the Indian Army and entry is fully banned; visitors cannot go up.'

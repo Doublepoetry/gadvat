@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'No drinking water, not even in tanks'
+    textMr: 'पिण्याचे पाणी नाही, टाक्यांतही नाही'
+    textHi: 'पीने का पानी नहीं, टंकियों में भी नहीं'
+  stay:
+    text: 'No stay on top, resorts in Thal'
+    textMr: 'किल्ल्यावर सोय नाही, थळला रिसॉर्ट'
+    textHi: 'किले पर जगह नहीं, थळ में रिसॉर्ट'
+  access:
+    text: "Port Trust's written permit needed"
+    textMr: 'पोर्ट ट्रस्टची लेखी परवानगी हवी'
+    textHi: 'पोर्ट ट्रस्ट की लिखित अनुमति ज़रूरी'
+  reach:
+    text: 'ST bus to Thal, then boat at low tide'
+    textMr: 'एसटीने थळ, मग ओहोटीला होडी'
+    textHi: 'एसटी से थळ, फिर भाटे में नाव'
 water:
   - at: 'top'
     has: false

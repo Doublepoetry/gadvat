@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No water in the fort'
+    textMr: 'किल्ल्यात पाणी नाही'
+    textHi: 'किले में पानी नहीं'
+  stay:
+    text: 'No place to stay in the fort'
+    textMr: 'किल्ल्यात राहण्याची सोय नाही'
+    textHi: 'किले में ठहरने की जगह नहीं'
+  access:
+    text: 'Entry ₹20, children up to 12 ₹15'
+    textMr: 'प्रवेश ₹20, 12 वर्षांपर्यंत ₹15'
+    textHi: 'प्रवेश ₹20, 12 साल तक ₹15'
 water:
   - at: 'top'
     has: false
@@ -46,7 +59,9 @@ reach:
       - { url: 'https://durgbharari.in/akluj/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'Opening hours: Trekshitiz says 10 am to 1.30 pm and 2.30 pm to 6.30 pm; Durgbharari (2020) and Wikipedia say 10 am to 6 pm.'
+    text: 'Trekshitiz says the fort is open from 10 am to 1.30 pm and from 2.30 pm to 6.30 pm. Durgbharari (2020) and Wikipedia say 10 am to 6 pm.'
+    textMr: 'ट्रेकक्षितिजनुसार किल्ला सकाळी 10 ते दुपारी 1.30 आणि दुपारी 2.30 ते संध्याकाळी 6.30 खुला असतो. दुर्गभरारी (2020) आणि विकिपीडियानुसार सकाळी 10 ते संध्याकाळी 6.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किला सुबह 10 से दोपहर 1.30 और दोपहर 2.30 से शाम 6.30 तक खुला रहता है. दुर्गभरारी (2020) और विकिपीडिया के अनुसार सुबह 10 से शाम 6 तक.'
     sources:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/akluj/', checked: '2026-12-24' }

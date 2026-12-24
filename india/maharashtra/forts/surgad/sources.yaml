@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'North-east tank on top is drinkable'
+    textMr: 'गडावर ईशान्येच्या टाक्यात पिण्यायोग्य'
+    textHi: 'गढ़ की उत्तर-पूर्व टंकी में पीने योग्य'
+  stay:
+    text: 'No stay on top, temple in the village'
+    textMr: 'गडावर नाही, गावातील मंदिरात'
+    textHi: 'गढ़ पर नहीं, गाँव के मंदिर में'
 water:
   - at: 'top'
     text: 'The fort has many rock-cut cisterns; the one on the north-east side has drinkable water.'

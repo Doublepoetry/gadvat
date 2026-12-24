@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'All year on top, but not the cave tanks'
+    textMr: 'गडावर बारमाही, गुहांजवळचे पिऊ नये'
+    textHi: 'किले पर साल भर, गुफाओं के पास का नहीं'
+  stay:
+    text: 'Caves on the fort'
+    textMr: 'गडावरील गुहांत'
+    textHi: 'किले की गुफाओं में'
+  reach:
+    text: 'ST bus from Ghoti to Ambewadi'
+    textMr: 'घोटीहून आंबेवाडीला एसटी'
+    textHi: 'घोटी से आंबेवाडी की एसटी'
 water:
   - at: 'way'
     text: 'The streams on the way up hold water until December.'
@@ -93,7 +106,9 @@ checks:
         }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Kulang-fort', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Cave capacity: Trekshitiz says 30 to 40 people, Wikipedia says up to 100.'
+    text: 'Trekshitiz says the caves hold 30 to 40 people. Wikipedia says up to 100.'
+    textMr: 'ट्रेकक्षितिजनुसार गुहांत 30 ते 40 जण राहू शकतात. विकिपीडियानुसार 100 पर्यंत.'
+    textHi: 'ट्रेकक्षितिज के अनुसार गुफाओं में 30 से 40 लोग ठहर सकते हैं. विकिपीडिया के अनुसार 100 तक.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kulang-fort',
@@ -109,7 +124,9 @@ checks:
         }
       - { url: 'https://en.wikipedia.org/wiki/Kulang_Fort', checked: '2026-12-24' }
   - about: 'access'
-    text: 'June 2025 news: the Forest Department banned trekking to the Alang, Madan and Kulang forts until 10 August 2025. That order has ended; no later order was found.'
+    text: 'June 2025 news reports say the Forest Department banned trekking to Alang, Madan and Kulang until 10 August 2025. That ban has ended, and no later order was found.'
+    textMr: 'जून 2025 च्या बातम्यांनुसार वन विभागाने अलंग, मदन आणि कुलंग गडांवर 10 ऑगस्ट 2025 पर्यंत ट्रेकिंगला बंदी घातली होती. त्या बंदीची मुदत संपली आहे; नंतरचा आदेश आढळला नाही.'
+    textHi: 'जून 2025 की खबरों के अनुसार वन विभाग ने अलंग, मदन और कुलंग किलों पर 10 अगस्त 2025 तक ट्रेकिंग पर रोक लगाई थी. उस रोक की अवधि खत्म हो चुकी है; बाद का कोई आदेश नहीं मिला.'
     sources:
       - {
           url: 'https://www.lokmattimes.com/nashik/nashik-trekking-banned-at-harishchandragad-sandhan-valley-and-amk-forts-till-august-10-a519/',
@@ -120,7 +137,9 @@ checks:
           checked: '2026-12-24'
         }
   - about: 'access'
-    text: 'Lokmat Times (June 2025) says the Forest Department collects entry fees in the sanctuary but gives no amount or collection point.'
+    text: 'Lokmat Times (June 2025) says the Forest Department collects entry fees in the sanctuary. It does not say how much, or where they are paid.'
+    textMr: 'लोकमत टाइम्सनुसार (जून 2025) वन विभाग अभयारण्यात प्रवेश शुल्क घेतो. ते किती आणि कुठे भरायचे हे त्यात दिलेले नाही.'
+    textHi: 'लोकमत टाइम्स (जून 2025) के अनुसार वन विभाग अभयारण्य में प्रवेश शुल्क लेता है. कितना और कहाँ देना है, यह उसमें नहीं बताया गया है.'
     sources:
       - {
           url: 'https://www.lokmattimes.com/nashik/nashik-trekking-banned-at-harishchandragad-sandhan-valley-and-amk-forts-till-august-10-a519/',

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'In a cave on top, all year'
+    textMr: 'गडावरील गुहेतील टाक्यांत वर्षभर'
+    textHi: 'किले की गुफा की टंकियों में साल भर'
+  stay:
+    text: 'No stay on top, possible in Aundhawadi'
+    textMr: 'किल्ल्यावर नाही, औंढावाडीत राहता येते'
+    textHi: 'किले पर नहीं, औंढावाडी में ठहर सकते हैं'
+  reach:
+    text: 'ST bus to Kadva Colony, then walk'
+    textMr: 'कडवा कॉलनीपर्यंत एसटी, पुढे चालत'
+    textHi: 'कडवा कॉलनी तक एसटी, आगे पैदल'
 water:
   - at: 'top'
     text: 'The rock-cut tanks on top, in one of the caves, hold drinking water all year.'

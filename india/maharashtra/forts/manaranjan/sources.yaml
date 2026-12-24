@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'None after Upper Deck, then in Udhewadi'
+    textMr: 'अपर डेकनंतर नाही, मग थेट उधेवाडीत'
+    textHi: 'अपर डेक के बाद नहीं, फिर उधेवाडी में'
+  stay:
+    text: 'Rooms and a temple in Udhewadi village'
+    textMr: 'उधेवाडी गावात खोल्या आणि मंदिर'
+    textHi: 'उधेवाडी गाँव में कमरे और मंदिर'
+  access:
+    text: 'Entry ₹10, no camping on the citadels'
+    textMr: 'शुल्क ₹10, बालेकिल्ल्यांवर तंबूला मनाई'
+    textHi: 'शुल्क ₹10, बालेकिलों पर तंबू मना'
+  reach:
+    text: 'Bus from Karjat to Kondivade'
+    textMr: 'कर्जतहून कोंदीवडेला बस'
+    textHi: 'कर्जत से कोंदीवडे की बस'
 water:
   - at: 'base'
     text: 'Water is available in Rajmachi (Udhewadi) village at the foot of the citadel.'

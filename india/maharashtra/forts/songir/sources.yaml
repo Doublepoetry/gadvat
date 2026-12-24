@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No drinking water on the fort'
+    textMr: 'गडावर पिण्याचे पाणी नाही'
+    textHi: 'गढ़ पर पीने का पानी नहीं'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं'
+  reach:
+    text: 'ST bus from Dhule to Songir junction'
+    textMr: 'धुळ्याहून सोनगिर फाट्यापर्यंत एसटी'
+    textHi: 'धुळे से सोनगिर फाटे तक एसटी'
 water:
   - at: 'top'
     has: false

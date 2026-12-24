@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'No water in the fort, get it in town'
+    textMr: 'गडावर नाही, पारोळा गावात मिळते'
+    textHi: 'किले में नहीं, पारोळा गाँव में मिलता है'
+  stay:
+    text: 'No stay in the fort, stay in Parola'
+    textMr: 'गडावर नाही, पारोळा गावात सोय'
+    textHi: 'किले में नहीं, पारोळा गाँव में व्यवस्था'
 water:
   - at: 'top'
     has: false

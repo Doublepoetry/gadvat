@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No stay on top'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
+  reach:
+    text: 'Bus from Vengurla to Redi'
+    textMr: 'वेंगुर्ल्याहून रेडीला बस'
+    textHi: 'वेंगुर्ला से रेडी तक बस'
 months:
   best: [1, 12]
   sources:
@@ -78,7 +87,9 @@ walk:
       - { url: 'https://durgbharari.in/yashwantgad-redi/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says there is no water on the fort and Durgbharari saw no usable well; Wikipedia says the lower fort has a freshwater well.'
+    text: 'Trekshitiz says there is no water on the fort, and Durgbharari saw no well that can be used. Wikipedia says the lower fort has a freshwater well.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावर पाणी नाही, आणि दुर्गभरारीला वापरण्याजोगी विहीर दिसली नाही. विकिपीडियानुसार खालच्या किल्ल्यात गोड्या पाण्याची विहीर आहे.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर पानी नहीं है, और दुर्गभरारी को इस्तेमाल लायक कोई कुआँ नहीं दिखा. विकिपीडिया के अनुसार निचले किले में मीठे पानी का कुआँ है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashawantgad',

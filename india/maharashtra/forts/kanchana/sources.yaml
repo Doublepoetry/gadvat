@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Cave tanks on top, only some drinkable'
+    textMr: 'गडावर गुहेत टाकी, मोजकीच पिण्यायोग्य'
+    textHi: 'गुफा में टंकियाँ, कुछ ही पीने लायक'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
+  reach:
+    text: 'Satana bus from Nashik to Kheldari'
+    textMr: 'नाशिकहून सटाणा बसने खेळदरी'
+    textHi: 'नाशिक से सटाणा की बस, खेळदरी उतरें'
 water:
   - at: 'top'
     text: 'A cave beneath the pinnacle of Kanchana has ten rock-cut tanks, some with drinkable water.'

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking water on top all year'
+    textMr: 'गडावर बारमाही पिण्याचे पाणी'
+    textHi: 'किले पर साल भर पीने का पानी'
+  stay:
+    text: 'Caves on top, but not in the rains'
+    textMr: 'गडावरील गुहा, पण पावसाळ्यात नाही'
+    textHi: 'किले की गुफाएँ, पर बरसात में नहीं'
+  reach:
+    text: 'Bus from Chandwad to Rajdherwadi'
+    textMr: 'चांदवडहून राजधेरवाडीला बस'
+    textHi: 'चांदवड से राजधेरवाडी की बस'
 water:
   - at: 'way'
     text: 'A rock-cut cistern beside two caves below the rock-cut steps has drinkable water.'

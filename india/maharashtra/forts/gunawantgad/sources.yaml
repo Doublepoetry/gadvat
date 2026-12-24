@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No drinking water on top, tank at foot'
+    textMr: 'गडावर पिण्याचे पाणी नाही, खाली टाकी'
+    textHi: 'किले पर पीने का पानी नहीं, नीचे टंकी'
+  stay:
+    text: 'No stay on top'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
+  reach:
+    text: 'ST bus from Patan to Morgiri'
+    textMr: 'पाटणहून मोरगिरीला एसटी'
+    textHi: 'पाटण से मोरगिरी तक एसटी'
 water:
   - at: 'top'
     has: false

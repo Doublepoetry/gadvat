@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No stay on top, a home in Bheliv'
+    textMr: 'गडावर नाही, भेलिवमध्ये एका घरी'
+    textHi: 'किले पर नहीं, भेलिव में एक घर में'
+  reach:
+    text: 'Bus to Jambhulpada, before Bheliv'
+    textMr: 'भेलिवआधीच्या जांभुळपाड्यापर्यंत बस'
+    textHi: 'भेलिव से पहले के जांभुळपाडा तक बस'
 months:
   best: [9, 3]
   sources:
@@ -123,7 +132,9 @@ walk:
       - { url: 'https://bijoor.me/trek-to-mrugagad-fort/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz Marathi says there are drinking-water tanks that are empty in summer; Trekshitiz English, Durgbharari (2025) and Wikipedia say there is no water on the fort and the cisterns are dry.'
+    text: 'Trekshitiz in Marathi says there are drinking water tanks that run empty in summer. Trekshitiz in English, Durgbharari (2025) and Wikipedia say there is no water on the fort and the tanks are dry.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार पिण्याच्या पाण्याची टाकी आहेत, पण ती उन्हाळ्यात रिकामी असतात. ट्रेकक्षितिजचे इंग्रजी पान, दुर्गभरारी (2025) आणि विकिपीडियानुसार गडावर पाणी नाही आणि टाकी कोरडी आहेत.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार पीने के पानी की टंकियाँ हैं, पर गर्मी में खाली रहती हैं. ट्रेकक्षितिज का अंग्रेज़ी पन्ना, दुर्गभरारी (2025) और विकिपीडिया कहते हैं कि किले पर पानी नहीं है और टंकियाँ सूखी हैं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mrugagad-fort',

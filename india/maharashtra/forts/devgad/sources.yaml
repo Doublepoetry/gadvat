@@ -1,3 +1,16 @@
+short:
+  stay:
+    text: 'Hotels in Devgad town'
+    textMr: 'देवगडमध्ये हॉटेल'
+    textHi: 'देवगड में होटल'
+  access:
+    text: 'Lighthouse area 4 to 5 pm, small fee'
+    textMr: 'दीपगृहाचा भाग दुपारी 4 ते 5, अल्प शुल्क'
+    textHi: 'दीपगृह का हिस्सा शाम 4 से 5, थोड़ा शुल्क'
+  reach:
+    text: 'Bus to Devgad, rickshaw to the fort'
+    textMr: 'देवगडपर्यंत बस, किल्ल्यापर्यंत रिक्षा'
+    textHi: 'देवगड तक बस, किले तक रिक्शा'
 months:
   best: [1, 12]
   sources:
@@ -78,7 +91,9 @@ walk:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=devgad', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says there is no drinking water in the fort; Durgbharari says the well near the port office is still in use (it does not say for drinking).'
+    text: 'Trekshitiz says there is no drinking water in the fort. Durgbharari says the well near the port office is still in use, but does not say whether for drinking.'
+    textMr: 'ट्रेकक्षितिजनुसार किल्ल्यात पिण्याचे पाणी नाही. दुर्गभरारीनुसार बंदर कार्यालयाजवळील विहीर अजूनही वापरात आहे, पण पिण्यासाठी की नाही हे दिलेले नाही.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले में पीने का पानी नहीं है. दुर्गभरारी के अनुसार बंदरगाह कार्यालय के पास का कुआँ अब भी इस्तेमाल में है, पर पीने के लिए है या नहीं, यह नहीं बताया.'
     sources:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=devgad', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/devgad/', checked: '2026-12-24' }

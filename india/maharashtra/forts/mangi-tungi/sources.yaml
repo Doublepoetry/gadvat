@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'No water to drink above, fill up below'
+    textMr: 'वर पिण्याचे पाणी नाही, खाली भरून घ्या'
+    textHi: 'ऊपर पीने का पानी नहीं, नीचे भर लें'
+  stay:
+    text: 'Dharamshala in the base village'
+    textMr: 'पायथ्याच्या गावात धर्मशाळा'
+    textHi: 'तलहटी के गाँव में धर्मशाला'
+  access:
+    text: 'No private cars to statue, jeep ₹100'
+    textMr: 'मूर्तीपर्यंत खाजगी वाहन नाही, जीप ₹100'
+    textHi: 'मूर्ति तक निजी वाहन नहीं, जीप ₹100'
+  reach:
+    text: 'ST bus from Taharabad to Bhilwadi'
+    textMr: 'ताहाराबादहून भिलवाडीला एसटी'
+    textHi: 'ताहाराबाद से भिलवाडी तक एसटी'
 water:
   - at: 'way'
     has: false

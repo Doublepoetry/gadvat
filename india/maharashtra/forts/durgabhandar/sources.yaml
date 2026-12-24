@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'One of two tanks on top is drinkable'
+    textMr: 'गडावर दोनपैकी एका टाक्यात पिण्याचे पाणी'
+    textHi: 'किले की दो में से एक टंकी पीने लायक'
+  stay:
+    text: 'Dharmashala or hotel in Trimbakeshwar'
+    textMr: 'त्र्यंबकेश्वरला धर्मशाळा आणि हॉटेल'
+    textHi: 'त्र्यंबकेश्वर में धर्मशाला और होटल'
 water:
   - at: 'top'
     text: 'Of the two rock-cut cisterns on top of Durgabhandar, one has drinkable water.'
@@ -58,7 +67,9 @@ walk:
         }
 checks:
   - about: 'access'
-    text: "News of 6 July 2026: the forest department shut Brahmagiri and the other tourist spots in its Nashik, Trimbakeshwar and Igatpuri limits 'until further orders' on a red alert for rain. No page found saying when it was lifted; a weather order of this kind may have ended."
+    text: 'News of 6 July 2026 in Prahaar and Lokmat says the forest department shut Brahmagiri and other tourist spots around Nashik, Trimbakeshwar and Igatpuri until further orders, on a red alert for rain. It is not known whether that order has been lifted.'
+    textMr: 'प्रहार आणि लोकमतच्या 6 जुलै 2026 च्या बातमीनुसार पावसाच्या रेड अलर्टमुळे वन विभागाने ब्रह्मगिरी आणि नाशिक, त्र्यंबकेश्वर, इगतपुरी भागातील इतर पर्यटनस्थळे पुढील आदेशापर्यंत बंद केली. हा आदेश मागे घेतला का, हे कळलेले नाही.'
+    textHi: 'प्रहार और लोकमत की 6 जुलाई 2026 की खबर के अनुसार बारिश के रेड अलर्ट के कारण वन विभाग ने ब्रह्मगिरी और नाशिक, त्र्यंबकेश्वर, इगतपुरी इलाके के दूसरे पर्यटन स्थल अगले आदेश तक बंद किए. यह आदेश हटा या नहीं, पता नहीं.'
     sources:
       - {
           url: 'https://prahaar.in/2026/07/06/all-tourist-spots-including-anjaneri-and-brahmagiri-are-closed-until-further-orders/',

@@ -1,5 +1,18 @@
+short:
+  water:
+    text: 'Get water in Malvan'
+    textMr: 'पाणी मालवणात मिळते'
+    textHi: 'पानी मालवण में मिलता है'
+  stay:
+    text: 'No stay on the fort, stay in Malvan'
+    textMr: 'गडावर नाही, मालवणात सोय आहे'
+    textHi: 'गढ़ पर नहीं, मालवण में व्यवस्था है'
+  reach:
+    text: 'ST bus from Malvan to Sarjekot'
+    textMr: 'मालवणहून सर्जेकोटला एसटी'
+    textHi: 'मालवण से सर्जेकोट तक एसटी'
 water:
-  - at: 'way'
+  - at: 'base'
     text: 'Water is available in Malvan.'
     textMr: 'पाणी मालवणात मिळते.'
     textHi: 'पानी मालवण में मिलता है.'
@@ -103,7 +116,9 @@ walk:
         }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says there is no water on the fort; Durgbharari says the well in one of the private houses inside still gives water.'
+    text: 'Trekshitiz says there is no water on the fort. Durgbharari says the well in one of the private houses inside still gives water.'
+    textMr: 'ट्रेकक्षितिज म्हणते की गडावर पाणी नाही. दुर्गभरारी म्हणते की आतील एका खाजगी घराच्या विहिरीत अजून पाणी मिळते.'
+    textHi: 'ट्रेकक्षितिज कहता है कि गढ़ पर पानी नहीं है. दुर्गभरारी कहता है कि अंदर के एक निजी घर के कुएँ से अब भी पानी मिलता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sarjekot',

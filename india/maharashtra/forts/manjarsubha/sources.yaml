@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No drinking water on the fort'
+    textMr: 'गडावर पिण्याचे पाणी नाही'
+    textHi: 'किले पर पीने का पानी नहीं'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
+  reach:
+    text: 'ST bus from Nagar towards Wambori'
+    textMr: 'नगरहून वांबोरीकडे जाणारी एसटी'
+    textHi: 'नगर से वांबोरी जाने वाली एसटी'
 water:
   - at: 'top'
     has: false

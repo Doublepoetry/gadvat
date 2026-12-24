@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'None to drink on top, fill up in Harne'
+    textMr: 'गडावर पिण्याचे पाणी नाही, हर्णेत मिळते'
+    textHi: 'किले पर पीने का पानी नहीं, हर्णे में है'
+  stay:
+    text: 'None on top, stay in Harne or Dapoli'
+    textMr: 'गडावर सोय नाही, हर्णे, दापोलीत आहे'
+    textHi: 'किले पर नहीं, हर्णे या दापोली में ठहरें'
 water:
   - at: 'top'
     has: false

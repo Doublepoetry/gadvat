@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'No drinking water in the fort'
+    textMr: 'किल्ल्यात पिण्याचे पाणी नाही'
+    textHi: 'किले में पीने का पानी नहीं'
+  stay:
+    text: 'No stay in fort, rest houses in town'
+    textMr: 'किल्ल्यात नाही, गावात विश्रामगृहे'
+    textHi: 'किले में नहीं, गाँव में विश्रामगृह'
+  access:
+    text: 'Entry ₹20, children ₹10'
+    textMr: 'प्रवेश ₹20, मुलांना ₹10'
+    textHi: 'प्रवेश ₹20, बच्चों के लिए ₹10'
+  reach:
+    text: 'ST bus from Solapur to Naldurg'
+    textMr: 'सोलापूरहून नळदुर्गला एसटी'
+    textHi: 'सोलापूर से नळदुर्ग तक एसटी'
 water:
   - at: 'top'
     has: false
@@ -87,7 +104,9 @@ walk:
       - { url: 'https://durgbharari.in/naldurg/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'Opening hours: Trekshitiz says 9 am to 5 pm, Durgbharari (2020) says 9 am to 6 pm.'
+    text: 'Trekshitiz says the fort is open from 9 am to 5 pm. Durgbharari (2020) says 9 am to 6 pm.'
+    textMr: 'ट्रेकक्षितिजनुसार किल्ला सकाळी 9 ते संध्याकाळी 5 खुला असतो. दुर्गभरारीनुसार (2020) वेळ सकाळी 9 ते संध्याकाळी 6 आहे.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किला सुबह 9 से शाम 5 बजे तक खुला रहता है. दुर्गभरारी (2020) के अनुसार समय सुबह 9 से शाम 6 बजे तक है.'
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Naldurg-fort', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/naldurg/', checked: '2026-12-24' }

@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'No drinking water on the fort'
+    textMr: 'गडावर पिण्याचे पाणी नाही'
+    textHi: 'गढ़ पर पीने का पानी नहीं'
+  stay:
+    text: 'No stay on top, stay at Dajipur'
+    textMr: 'गडावर नाही, दाजीपूरला सोय आहे'
+    textHi: 'गढ़ पर नहीं, दाजीपूर में व्यवस्था है'
+  access:
+    text: 'Closed Jun to Oct, entry 9 am to 2:30 pm'
+    textMr: 'जून ते ऑक्टोबर बंद, प्रवेश 9 ते 2:30'
+    textHi: 'जून से अक्टूबर बंद, प्रवेश 9 से 2:30'
+  reach:
+    text: 'ST bus from Kolhapur to Dajipur'
+    textMr: 'कोल्हापूरहून दाजीपूरला एसटी'
+    textHi: 'कोल्हापुर से दाजीपूर तक एसटी'
 water:
   - at: 'top'
     has: false
@@ -130,7 +147,9 @@ walk:
       - { url: 'https://en.wikipedia.org/wiki/Shivgad', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: "Sanctuary entry fee: Trekshitiz (undated) says Rs 20 a person at the gate; the sanctuary's own site lists Rs 100 for adults and Rs 50 for children 6-12."
+    text: "For the sanctuary entry fee, Trekshitiz (undated) says ₹20 a person at the gate. The sanctuary's own site says ₹100 for adults and ₹50 for children aged 6 to 12."
+    textMr: 'अभयारण्याचे प्रवेश शुल्क ट्रेकक्षितिज (तारीख नाही) प्रवेशद्वारावर माणशी ₹20 सांगते. अभयारण्याचे स्वतःचे संकेतस्थळ प्रौढांसाठी ₹100 आणि 6 ते 12 वर्षांच्या मुलांसाठी ₹50 सांगते.'
+    textHi: 'अभयारण्य का प्रवेश शुल्क ट्रेकक्षितिज (तारीख नहीं) गेट पर प्रति व्यक्ति ₹20 बताता है. अभयारण्य की अपनी वेबसाइट वयस्कों के लिए ₹100 और 6 से 12 साल के बच्चों के लिए ₹50 बताती है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shivgad-fort',

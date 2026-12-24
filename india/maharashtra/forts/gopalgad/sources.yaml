@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'None on top, stay in Anjanvel or Guhagar'
+    textMr: 'गडावर सोय नाही, अंजनवेल, गुहागरला आहे'
+    textHi: 'किले पर नहीं, अंजनवेल या गुहागर में'
+  reach:
+    text: 'ST bus to Anjanvel, then walk up'
+    textMr: 'अंजनवेलपर्यंत एसटी, पुढे चालत'
+    textHi: 'अंजनवेल तक एसटी, आगे पैदल'
 months:
   best: [1, 12]
   sources:
@@ -78,7 +87,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/gopalgad/', checked: '2026-12-24' }
   - about: 'water'
-    text: 'One page says there is no drinking water on the fort; the other says a rock-cut stepped well outside the sea-side door has drinkable water.'
+    text: 'Of Trekshitiz and Durgbharari, one says there is no drinking water on the fort. The other says a stepped well cut in the rock outside the sea-side door has drinkable water.'
+    textMr: 'ट्रेकक्षितिज आणि दुर्गभरारी यांपैकी एकानुसार गडावर पिण्याचे पाणी नाही. दुसऱ्यानुसार समुद्राकडील दरवाजाबाहेर कातळात खोदलेल्या पायऱ्यांच्या विहिरीत पिण्यायोग्य पाणी आहे.'
+    textHi: 'ट्रेकक्षितिज और दुर्गभरारी में से एक के अनुसार गढ़ पर पीने का पानी नहीं है. दूसरे के अनुसार समुद्र की ओर के दरवाज़े के बाहर चट्टान में खुदी सीढ़ीदार बावड़ी में पीने लायक पानी है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gopalgad-fort',
@@ -86,7 +97,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/gopalgad/', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Not an official closure: news of late May 2026 says land holders named on the land record told tourists they own the fort and turned them away. The fort is a state protected monument and the government takeover was still pending then.'
+    text: 'News of late May 2026 in Guhagar News and Sakal says people named on the land record told tourists they own the fort and turned them away. This is not an official closure: the fort is a state protected monument, and the government takeover was still pending then.'
+    textMr: 'गुहागर न्यूज आणि सकाळच्या मे 2026 च्या अखेरच्या बातम्यांनुसार जमिनीच्या नोंदीत नाव असलेल्या जमीनधारकांनी किल्ला आपला असल्याचे सांगून पर्यटकांना परत पाठवले. ही अधिकृत बंदी नाही: किल्ला राज्य संरक्षित स्मारक आहे आणि सरकारी ताबा तेव्हा बाकी होता.'
+    textHi: 'गुहागर न्यूज़ और सकाळ की मई 2026 के आख़िर की खबरों के अनुसार ज़मीन के कागज़ात में दर्ज धारकों ने किला अपना बताकर पर्यटकों को लौटा दिया. यह आधिकारिक बंदी नहीं है: किला राज्य संरक्षित स्मारक है और सरकारी कब्ज़ा तब बाकी था.'
     sources:
       - {
           url: 'https://guhagarnews.com/dispute-over-ownership-of-gopalgad-again/',

@@ -1,3 +1,8 @@
+short:
+  reach:
+    text: 'Bus from Daund to Pedgaon'
+    textMr: 'दौंडहून पेडगावला बस'
+    textHi: 'दौंड से पेडगाव तक बस'
 months:
   best: [9, 3]
   sources:
@@ -71,7 +76,9 @@ walk:
         }
 checks:
   - about: 'water'
-    text: 'Trekshitiz Marathi says there is no drinking water on the fort; Trekshitiz English says water is available in front of the Goddess temple. The English page looks mixed up with another fort.'
+    text: 'The Marathi page of Trekshitiz says there is no drinking water on the fort. Its English page says there is water in front of the goddess temple.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावर पिण्याचे पाणी नाही. त्याच्याच इंग्रजी पानानुसार देवीच्या मंदिरासमोर पाणी मिळते.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार किले पर पीने का पानी नहीं है. उसी के अंग्रेज़ी पन्ने के अनुसार देवी के मंदिर के सामने पानी मिलता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad',
@@ -79,7 +86,9 @@ checks:
         }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=bahadurgad', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Trekshitiz Marathi says there is nowhere to stay on the fort; Trekshitiz English says 15 to 20 people can stay in the temple outside the monsoon.'
+    text: 'The Marathi page of Trekshitiz says there is nowhere to stay on the fort. Its English page says 15 to 20 people can stay in the temple outside the monsoon.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावर राहण्याची सोय नाही. त्याच्याच इंग्रजी पानानुसार पावसाळा सोडून मंदिरात 15 ते 20 जण राहू शकतात.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार किले पर ठहरने की जगह नहीं है. उसी के अंग्रेज़ी पन्ने के अनुसार बरसात को छोड़कर मंदिर में 15 से 20 लोग ठहर सकते हैं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad',

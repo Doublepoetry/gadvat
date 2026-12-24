@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No good hotels or resorts nearby'
+    textMr: 'जवळ चांगले हॉटेल किंवा रिसॉर्ट नाही'
+    textHi: 'पास में अच्छे होटल या रिसॉर्ट नहीं'
+  reach:
+    text: 'ST bus from Wai or Satara to Kikali'
+    textMr: 'वाई किंवा साताऱ्याहून किकलीला एसटी'
+    textHi: 'वाई या सातारा से किकली तक एसटी'
 months:
   best: [7, 3]
   sources:
@@ -46,7 +55,9 @@ reach:
       - { url: 'https://durgbharari.in/vandan/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz: water on the fort only in the rains. Durgbharari: the dargah tank usually dries up after April. Wikipedia: no good potable water on the fort.'
+    text: 'Trekshitiz says there is water on the fort only in the rains. Durgbharari says the tank by the dargah usually dries up after April, and Wikipedia says there is no good drinking water on the fort.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावर फक्त पावसाळ्यात पाणी असते. दुर्गभरारीनुसार दर्ग्याजवळचे टाके साधारण एप्रिलनंतर आटते, आणि विकिपीडियानुसार गडावर पिण्याचे चांगले पाणी नाही.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर केवल बरसात में पानी रहता है. दुर्गभरारी के अनुसार दरगाह के पास की टंकी आम तौर पर अप्रैल के बाद सूख जाती है, और विकिपीडिया के अनुसार किले पर पीने का अच्छा पानी नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort',
@@ -55,7 +66,9 @@ checks:
       - { url: 'https://durgbharari.in/vandan/', checked: '2026-12-24' }
       - { url: 'https://en.wikipedia.org/wiki/Vandan_Fort', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Trekshitiz says 30 to 40 people can stay in the dargah (English page: mosque); Durgbharari says the dargah holds 15 to 20.'
+    text: 'Trekshitiz says 30 to 40 people can stay in the dargah, which its English page calls a mosque. Durgbharari says the dargah holds 15 to 20.'
+    textMr: 'ट्रेकक्षितिजनुसार दर्ग्यात 30 ते 40 जण राहू शकतात, त्यांच्या इंग्रजी पानावर तिला मशीद म्हटले आहे. दुर्गभरारीनुसार दर्ग्यात 15 ते 20 जण राहू शकतात.'
+    textHi: 'ट्रेकक्षितिज के अनुसार दरगाह में 30 से 40 लोग ठहर सकते हैं, उसके अंग्रेज़ी पन्ने पर इसे मस्जिद कहा गया है. दुर्गभरारी के अनुसार दरगाह में 15 से 20 लोग आते हैं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort',

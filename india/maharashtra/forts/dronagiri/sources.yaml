@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'No drinking water on the fort'
+    textMr: 'गडावर पिण्याचे पाणी नाही'
+    textHi: 'किले पर पीने का पानी नहीं'
+  stay:
+    text: 'No stay on top, night halts restricted'
+    textMr: 'गडावर सोय नाही, मुक्कामावर निर्बंध'
+    textHi: 'किले पर व्यवस्था नहीं, रुकने पर पाबंदी'
+  access:
+    text: 'Entry may be barred, ask first'
+    textMr: 'प्रवेशबंदी असू शकते, आधी विचारा'
+    textHi: 'प्रवेश बंद हो सकता है, पहले पूछें'
+  reach:
+    text: 'ST bus to Uran every hour'
+    textMr: 'उरणला दर तासाला एसटी'
+    textHi: 'उरण के लिए हर घंटे एसटी'
 water:
   - at: 'top'
     has: false
@@ -103,7 +120,9 @@ walk:
       - { url: 'https://durgbharari.in/dronagiri/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: "Wikipedia's Uran article says entry to the fort has been banned for security reasons (no date); Wikipedia's fort article lists it as open to the public and Trekshitiz describes visitors signing in at the police post. An ONGC warning board stands at the fence on the path. Needs a current local check."
+    text: "Wikipedia's article on Uran says entry to the fort is banned for security reasons, without giving a date, and an ONGC warning board stands at the fence on the path. Wikipedia's article on the fort says it is open to the public, and Trekshitiz describes visitors signing in at the police post."
+    textMr: 'विकिपीडियाच्या उरणवरील लेखात सुरक्षेच्या कारणाने किल्ल्यावर प्रवेशबंदी असल्याचे म्हटले आहे, पण तारीख दिलेली नाही; वाटेवरील कुंपणाजवळ ओएनजीसीचा इशारा फलकही आहे. विकिपीडियाच्या किल्ल्यावरील लेखानुसार तो लोकांसाठी खुला आहे, आणि ट्रेकक्षितिजनुसार पर्यटक पोलिस चौकीत नोंद करून जातात.'
+    textHi: 'विकिपीडिया के उरण वाले लेख में सुरक्षा कारणों से किले पर प्रवेश बंद बताया है, पर तारीख नहीं दी है; रास्ते की बाड़ के पास ओएनजीसी का चेतावनी बोर्ड भी है. विकिपीडिया के किले वाले लेख के अनुसार यह लोगों के लिए खुला है, और ट्रेकक्षितिज के अनुसार पर्यटक पुलिस चौकी में नाम दर्ज करके जाते हैं.'
     sources:
       - { url: 'https://en.wikipedia.org/wiki/Uran', checked: '2026-12-24' }
       - { url: 'https://en.wikipedia.org/wiki/Dronagiri_Fort', checked: '2026-12-24' }

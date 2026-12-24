@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'One tank on top has it all year'
+    textMr: 'गडावरील एका टाक्यात वर्षभर'
+    textHi: 'गढ़ की एक टंकी में साल भर'
+  stay:
+    text: 'Khandale hall, or temple on the way'
+    textMr: 'खंडाळे समाजमंदिर, किंवा वाटेत मंदिर'
+    textHi: 'खंडाळे समाज मंदिर, या रास्ते का मंदिर'
+  reach:
+    text: 'Boat from Mumbai to Alibag'
+    textMr: 'मुंबईहून अलिबागला बोट'
+    textHi: 'मुंबई से अलीबाग तक नाव'
 water:
   - at: 'top'
     text: 'Of three cisterns on the fort, the third holds drinkable spring water all year.'
@@ -45,7 +58,7 @@ stay:
           checked: '2026-12-24'
         }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort', checked: '2026-12-24' }
-  - at: 'base'
+  - at: 'way'
     text: 'On the way up, a stay is possible at the Siddheshwar temple or the school at Sagargad Machi.'
     textMr: 'वाटेवर सिद्धेश्वर मंदिरात किंवा सागरगड माचीवरील शाळेत राहता येते.'
     textHi: 'रास्ते में सिद्धेश्वर मंदिर या सागरगड माची की शाला में ठहरा जा सकता है.'
@@ -94,7 +107,9 @@ walk:
       - { url: 'https://en.wikipedia.org/wiki/Sagargad', checked: '2026-12-24' }
 checks:
   - about: 'stay'
-    text: 'Trekshitiz says there is no place to stay on the fort; Durgbharari says the temple on the fort sleeps 5-6 and its gallery 5.'
+    text: 'Trekshitiz says there is no place to stay on the fort. Durgbharari says 5 to 6 people can sleep in the temple on the fort and 5 in its gallery.'
+    textMr: 'ट्रेकक्षितिज म्हणते की गडावर राहण्याची सोय नाही. दुर्गभरारी म्हणते की गडावरील मंदिरात 5 ते 6 जण आणि त्याच्या सज्जात 5 जण राहू शकतात.'
+    textHi: 'ट्रेकक्षितिज कहता है कि गढ़ पर ठहरने की व्यवस्था नहीं है. दुर्गभरारी कहता है कि गढ़ के मंदिर में 5 से 6 लोग और उसकी गैलरी में 5 लोग ठहर सकते हैं.'
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/sagargad/', checked: '2026-12-24' }

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'In Rajmachi village below the citadel'
+    textMr: 'बालेकिल्ल्याखालील राजमाची गावात'
+    textHi: 'बालेकिले के नीचे राजमाची गाँव में'
+  stay:
+    text: 'In Udhewadi village, temple or cave'
+    textMr: 'उधेवाडी गावात, मंदिरात किंवा गुहेत'
+    textHi: 'उधेवाडी गाँव, मंदिर या गुफा में'
+  reach:
+    text: 'Bus or rickshaw, Karjat to Kondivade'
+    textMr: 'कर्जतहून कोंदीवडेला बस किंवा रिक्षा'
+    textHi: 'कर्जत से कोंदीवडे तक बस या रिक्शा'
 water:
   - at: 'base'
     text: 'Water is available in Rajmachi (Udhewadi) village on the plateau below the citadel.'

@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Cave cistern on top, all year'
+    textMr: 'गडावरील गुहेतील टाक्यात वर्षभर'
+    textHi: 'किले की गुफा वाली टंकी में साल भर'
+  stay:
+    text: "Caretaker's shed on top for 10 people"
+    textMr: 'गडावर राखणदाराची शेड, 10 जणांसाठी'
+    textHi: 'किले पर रखवाले का छप्पर, 10 लोगों का'
+  access:
+    text: "Private land, sign the guards' logbook"
+    textMr: 'खाजगी जागा, नोंदवहीत नोंद करावी लागते'
+    textHi: 'निजी ज़मीन, रजिस्टर में नाम लिखना होगा'
+  reach:
+    text: 'Vehicles from Wai to Menavali all day'
+    textMr: 'वाईहून मेणवलीला दिवसभर गाड्या'
+    textHi: 'वाई से मेणवली दिन भर गाड़ियाँ'
 water:
   - at: 'top'
     text: 'A fenced cave cistern on the fort is the main drinking water source and holds water all twelve months.'
@@ -86,7 +103,9 @@ checks:
       - { url: 'https://durgbharari.in/pandavgad/', checked: '2026-12-24' }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Pandavgad-fort', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Pandjai temple capacity: Trekshitiz Marathi says 10 to 15 people, English says 15 to 20.'
+    text: 'The Marathi page of Trekshitiz says Pandjai temple sleeps 10 to 15 people. Its English page says 15 to 20.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार पांडजाई मंदिरात 10 ते 15 जण राहू शकतात. त्याच्या इंग्रजी पानानुसार 15 ते 20 जण राहू शकतात.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार पांडजाई मंदिर में 10 से 15 लोग रह सकते हैं. उसके अंग्रेज़ी पन्ने के अनुसार 15 से 20 लोग रह सकते हैं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pandavgad-fort',

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No drinking water on the fort'
+    textMr: 'किल्ल्यावर पिण्याचे पाणी नाही'
+    textHi: 'किले पर पीने का पानी नहीं'
+  stay:
+    text: 'No stay on the fort, lodging in Harnai'
+    textMr: 'किल्ल्यावर नाही, हर्णै गावात सोय'
+    textHi: 'किले पर नहीं, हर्णै गाँव में व्यवस्था'
+  reach:
+    text: 'ST bus to Harnai, then a fishing boat'
+    textMr: 'हर्णैपर्यंत एसटी, पुढे मच्छीमारांची होडी'
+    textHi: 'हर्णै तक एसटी, फिर मछुआरों की नाव'
 water:
   - at: 'top'
     has: false
@@ -98,7 +111,9 @@ station:
         }
 checks:
   - about: 'access'
-    text: 'Boat fare from Harnai: Durgbharari (modified 2025-07) says about Rs 60-70 a person return; a June 2025 trip report says Rs 200 a person. No official rate found.'
+    text: 'For the boat from Harnai, Durgbharari (July 2025) says about ₹60 to ₹70 a person return, while a June 2025 trip report on Life of Aash says ₹200 a person. No official rate was found.'
+    textMr: 'हर्णैहून होडीचे भाडे दुर्गभरारी (जुलै 2025) जाऊन-येऊन माणशी सुमारे ₹60 ते ₹70 सांगते, तर लाइफ ऑफ आश ब्लॉग (जून 2025) माणशी ₹200 सांगतो. अधिकृत दर आढळला नाही.'
+    textHi: 'हर्णै से नाव का किराया दुर्गभरारी (जुलाई 2025) आने-जाने का प्रति व्यक्ति लगभग ₹60 से ₹70 बताता है, जबकि लाइफ ऑफ आश ब्लॉग (जून 2025) प्रति व्यक्ति ₹200 बताता है. कोई आधिकारिक दर नहीं मिली.'
     sources:
       - { url: 'https://durgbharari.in/suvarnadurg/', checked: '2026-12-24' }
       - {

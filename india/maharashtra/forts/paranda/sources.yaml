@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'Places to stay in Paranda town'
+    textMr: 'परांडा गावात राहण्याची सोय'
+    textHi: 'परांडा गाँव में ठहरने की व्यवस्था'
+  reach:
+    text: 'ST bus from Solapur to Paranda'
+    textMr: 'सोलापूरहून परांड्याला एसटी'
+    textHi: 'सोलापूर से परांडा तक एसटी'
 months:
   best: [1, 12]
   sources:
@@ -80,7 +89,9 @@ walk:
       - { url: 'https://durgbharari.in/paranda/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz Marathi says there is no water in the fort; Durgbharari describes wells inside with plenty of water (not said to be drinkable).'
+    text: 'The Marathi page of Trekshitiz says there is no water in the fort. Durgbharari describes wells inside with plenty of water, but does not say it is drinkable.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार किल्ल्यात पाणी नाही. दुर्गभरारीनुसार आतल्या विहिरींना भरपूर पाणी आहे, पण ते पिण्यायोग्य आहे असे म्हटलेले नाही.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार किले में पानी नहीं है. दुर्गभरारी के अनुसार अंदर के कुओं में खूब पानी है, पर वह पीने लायक है ऐसा नहीं लिखा.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Paranda-fort',

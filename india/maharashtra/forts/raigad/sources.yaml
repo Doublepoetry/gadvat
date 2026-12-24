@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Lake and tank on top, found foul in 2015'
+    textMr: 'गडावर तलाव व टाके, 2015 मध्ये खराब आढळले'
+    textHi: 'किले पर तालाब, टंकी, 2015 में खराब मिले'
+  stay:
+    text: 'Homestays and a resort in Pachad'
+    textMr: 'पाचाडमध्ये होमस्टे आणि रिसॉर्ट'
+    textHi: 'पाचाड में होमस्टे और रिसॉर्ट'
+  access:
+    text: 'Steps may shut in rain, open in daylight'
+    textMr: 'पावसात पायरी मार्ग बंद शक्य, दिवसा खुला'
+    textHi: 'बारिश में सीढ़ी बंद संभव, दिन में खुला'
+  reach:
+    text: 'ST bus from Mahad to Raigad'
+    textMr: 'महाडहून रायगडासाठी एसटी'
+    textHi: 'महाड से रायगड के लिए एसटी'
 water:
   - at: 'top'
     text: 'Gangasagar lake and the Hanuman tank are the drinking water sources on the fort; both were found fouled in 2015.'
@@ -143,7 +160,9 @@ walk:
       - { url: 'https://trekmaharashtra.com/raigad-fort/', checked: '2026-12-24' }
 checks:
   - about: 'stay'
-    text: 'Trekshitiz Marathi says there is nowhere to stay on the fort; Trekshitiz English says MTDC rooms and dormitories and ZP rooms are on the fort.'
+    text: 'The Marathi page of Trekshitiz says there is nowhere to stay on the fort. Its English page says there are MTDC rooms and dormitories and Zilla Parishad rooms on the fort.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावर राहण्याची सोय नाही. त्याच्या इंग्रजी पानानुसार गडावर एमटीडीसीच्या खोल्या व डॉर्मिटरी आणि जिल्हा परिषदेच्या खोल्या आहेत.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार किले पर ठहरने की व्यवस्था नहीं है. उसके अंग्रेज़ी पन्ने के अनुसार किले पर एमटीडीसी के कमरे और डॉरमेट्री और जिला परिषद के कमरे हैं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort',
@@ -151,7 +170,9 @@ checks:
         }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=raigad-fort', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Fort entry fee: one guide (updated November 2026) says Rs 25; other pages are said to give different amounts, and no ASI page was found. Not confirmed.'
+    text: 'Trek Maharashtra (November 2026) says fort entry is ₹25. Other pages give different amounts, and no official page was found to confirm any of them.'
+    textMr: 'ट्रेक महाराष्ट्रनुसार (नोव्हेंबर 2026) गडाचे प्रवेश शुल्क ₹25 आहे. इतर पानांवर वेगळ्या रकमा आहेत आणि दुजोरा देणारे अधिकृत पान सापडले नाही.'
+    textHi: 'ट्रेक महाराष्ट्र (नवंबर 2026) के अनुसार किले का प्रवेश शुल्क ₹25 है. दूसरे पन्नों पर अलग रकम है और पुष्टि करने वाला कोई आधिकारिक पन्ना नहीं मिला.'
     sources:
       - { url: 'https://trekmaharashtra.com/raigad-fort/', checked: '2026-12-24' }
 notFound: ['water way', 'rope', 'guide', 'signal']

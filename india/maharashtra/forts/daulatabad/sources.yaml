@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'None inside, restaurants outside have it'
+    textMr: 'किल्ल्यात नाही, समोरच्या हॉटेलांत मिळते'
+    textHi: 'किले में नहीं, सामने के होटलों में है'
+  stay:
+    text: 'No stay in the fort, hotels in the city'
+    textMr: 'किल्ल्यात सोय नाही, शहरात हॉटेल'
+    textHi: 'किले में नहीं, शहर में होटल'
+  access:
+    text: 'Entry ₹25'
+    textMr: 'प्रवेश ₹25'
+    textHi: 'प्रवेश ₹25'
+  reach:
+    text: 'ST bus from Sambhajinagar, past the fort'
+    textMr: 'संभाजीनगरहून एसटी किल्ल्यावरून जाते'
+    textHi: 'संभाजीनगर से एसटी, किले से होकर'
 water:
   - at: 'top'
     has: false

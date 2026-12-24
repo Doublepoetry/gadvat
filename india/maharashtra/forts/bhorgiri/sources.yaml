@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking water in tanks on top'
+    textMr: 'गडावरील टाक्यांत पिण्याचे पाणी'
+    textHi: 'किले की टंकियों में पीने का पानी'
+  stay:
+    text: 'Temple and cave on top, 10 people'
+    textMr: 'गडावरील मंदिरात आणि गुहेत 10 जण'
+    textHi: 'किले के मंदिर और गुफा में 10 लोग'
+  reach:
+    text: 'Bus reaches Bhorgiri at 10 am and 2 pm'
+    textMr: 'भोरगिरीला बस, सकाळी 10 आणि दुपारी 2'
+    textHi: 'भोरगिरी तक बस, सुबह 10 और दोपहर 2 बजे'
 water:
   - at: 'top'
     text: 'The rock-cut tanks on the fort hold drinking water.'

@@ -1,3 +1,12 @@
+short:
+  access:
+    text: '6 to 10 am and 4 to 6 pm, no entry fee'
+    textMr: 'सकाळी 6 ते 10, सायं. 4 ते 6, शुल्क नाही'
+    textHi: 'सुबह 6 से 10, शाम 4 से 6, शुल्क नहीं'
+  reach:
+    text: 'BEST bus to Bandra Band Stand'
+    textMr: 'बांद्रा बॅण्ड स्टँडपर्यंत बेस्ट बस'
+    textHi: 'बांद्रा बैंड स्टैंड तक बेस्ट बस'
 months:
   best: [1, 12]
   sources:

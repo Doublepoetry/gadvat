@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'Drinking water tank on top, all year'
+    textMr: 'गडावर बारमाही पिण्याचे पाणी'
+    textHi: 'किले पर साल भर पीने का पानी'
+  reach:
+    text: 'ST bus from Vita to Banurgad'
+    textMr: 'विट्याहून बाणूरगडावर एसटी'
+    textHi: 'विटा से बाणूरगढ़ तक एसटी'
 water:
   - at: 'top'
     text: 'A cistern on the fort holds drinking water all year.'
@@ -67,7 +76,9 @@ walk:
         }
 checks:
   - about: 'stay'
-    text: 'The Marathi Trekshitiz page says one can stay in the Mahadev temple precinct on the fort; the English page says accommodation is nil.'
+    text: 'The Marathi page of Trekshitiz says you can stay in the Mahadev temple grounds on the fort. Its English page says there is no place to stay.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावरील महादेव मंदिराच्या आवारात राहता येते. त्यांच्या इंग्रजी पानानुसार राहण्याची सोय नाही.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार किले पर महादेव मंदिर के परिसर में ठहरा जा सकता है. उसके अंग्रेज़ी पन्ने के अनुसार ठहरने की जगह नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',

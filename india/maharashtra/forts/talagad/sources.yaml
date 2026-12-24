@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Tank on top all year'
+    textMr: 'किल्ल्यावरील टाक्यात बारमाही'
+    textHi: 'किले की टंकी में साल भर'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
+  reach:
+    text: 'ST bus from Indapur or Roha to Tala'
+    textMr: 'इंदापूर किंवा रोह्याहून तळ्याला एसटी'
+    textHi: 'इंदापूर या रोहा से तळा तक एसटी'
 water:
   - at: 'top'
     text: 'A tank on the fort has drinking water all year.'

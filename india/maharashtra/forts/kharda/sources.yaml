@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'No drinking water in the fort'
+    textMr: 'किल्ल्यात पिण्याचे पाणी नाही'
+    textHi: 'किले में पीने का पानी नहीं'
+  stay:
+    text: 'No hotels in Kharda village'
+    textMr: 'खर्डा गावात हॉटेल नाहीत'
+    textHi: 'खर्डा गाँव में होटल नहीं'
+  access:
+    text: 'Gate locked, guard may be in the village'
+    textMr: 'दार कुलूपबंद, रखवालदार गावात असू शकतो'
+    textHi: 'द्वार पर ताला, चौकीदार शायद गाँव में'
+  reach:
+    text: 'ST bus to Kharda from Pune or Nagar'
+    textMr: 'पुणे, नगरहून खर्ड्याला एसटी'
+    textHi: 'पुणे, नगर से खर्डा की एसटी'
 water:
   - at: 'top'
     has: false

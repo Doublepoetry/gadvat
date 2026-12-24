@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'None on top, fill up at the ashram'
+    textMr: 'गडावर पाणी नाही, आश्रमात मिळते'
+    textHi: 'किले पर पानी नहीं, आश्रम में मिलता है'
+  stay:
+    text: 'No stay on top, ashram near the fort'
+    textMr: 'गडावर सोय नाही, जवळच्या आश्रमात मुक्काम'
+    textHi: 'किले पर नहीं, पास के आश्रम में ठहरें'
+  reach:
+    text: 'Bus from Ratnagiri to Ambolgad'
+    textMr: 'रत्नागिरीहून आंबोळगडला बस'
+    textHi: 'रत्नागिरी से आंबोळगड तक बस'
 water:
   - at: 'top'
     has: false

@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'On top all year, not all drinkable'
+    textMr: 'गडावर बारमाही, सर्व पिण्यायोग्य नाही'
+    textHi: 'किले पर साल भर, सब पीने लायक नहीं'
+  stay:
+    text: 'Naneghat cave or the base village'
+    textMr: 'नाणेघाटाची गुहा किंवा पायथ्याचे गाव'
+    textHi: 'नाणेघाट की गुफा या तलहटी का गाँव'
 water:
   - at: 'top'
     text: 'The fort has water tanks all year; drink from the cistern cut in the rock by the Kalyan gate, not from the open tanks near the store house.'
@@ -81,7 +90,9 @@ checks:
         }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Jivdhan-fort', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Trekshitiz Marathi says there is nowhere to stay on the fort; Trekshitiz English says one can stay in the Kothi (store house), though mice are a problem.'
+    text: 'The Marathi page of Trekshitiz says there is nowhere to stay on the fort. Its English page says one can stay in the Kothi (store house), though mice are a problem.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावर राहण्याची सोय नाही. त्याच्याच इंग्रजी पानानुसार कोठीत राहता येते, पण उंदरांचा त्रास आहे.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार गढ़ पर ठहरने की व्यवस्था नहीं है. उसी के अंग्रेज़ी पन्ने के अनुसार कोठी (भंडार घर) में ठहर सकते हैं, पर चूहों की परेशानी है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jivdhan-fort',
@@ -89,14 +100,18 @@ checks:
         }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Jivdhan-fort', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Only a general Outlook Traveller article (April 2024) says there is no entry fee; no trek page or official page confirms it either way.'
+    text: 'Only an Outlook Traveller article of April 2024 says there is no entry fee. No trek page or official page confirms it either way.'
+    textMr: 'प्रवेश शुल्क नाही असे फक्त आउटलुक ट्रॅव्हलरच्या एप्रिल 2024 च्या लेखात म्हटले आहे. कोणत्याही ट्रेक पानावर किंवा अधिकृत पानावर याबद्दल दुजोरा नाही.'
+    textHi: 'प्रवेश शुल्क नहीं है, यह सिर्फ़ आउटलुक ट्रैवलर के अप्रैल 2024 के लेख में लिखा है. किसी ट्रेक पन्ने या आधिकारिक पन्ने पर इसकी पुष्टि नहीं है.'
     sources:
       - {
           url: 'https://www.outlooktraveller.com/destinations/india/offbeat-alert-all-about-the-jivdhan-fort-of-the-western-ghats',
           checked: '2026-12-24'
         }
   - about: 'access'
-    text: 'Only a general Outlook Traveller article (April 2024) gives timings of 6 am to 6 pm; no official source found.'
+    text: 'Only an Outlook Traveller article of April 2024 gives timings of 6 am to 6 pm. No official source for this is known.'
+    textMr: 'सकाळी 6 ते संध्याकाळी 6 ही वेळ फक्त आउटलुक ट्रॅव्हलरच्या एप्रिल 2024 च्या लेखात दिली आहे. त्याला अधिकृत स्रोत आढळलेला नाही.'
+    textHi: 'सुबह 6 से शाम 6 का समय सिर्फ़ आउटलुक ट्रैवलर के अप्रैल 2024 के लेख में दिया है. इसका कोई आधिकारिक स्रोत नहीं मिला.'
     sources:
       - {
           url: 'https://www.outlooktraveller.com/destinations/india/offbeat-alert-all-about-the-jivdhan-fort-of-the-western-ghats',

@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'Cave below the pinnacle, no water there'
+    textMr: 'सुळक्याखाली गुहा, तिथे पाणी नाही'
+    textHi: 'चोटी के नीचे गुफा, वहाँ पानी नहीं'
+  reach:
+    text: 'ST bus from Chandwad to Rajdherwadi'
+    textMr: 'चांदवडहून राजधेरवाडीला एसटी'
+    textHi: 'चांदवड से राजधेरवाडी की एसटी'
 guide:
   needed: true
   text: 'A guide from Rajdherwadi village is needed for the trek from Rajdher to Koldher.'
@@ -86,7 +95,9 @@ walk:
         }
 checks:
   - about: 'water'
-    text: "Durgbharari says a cistern below the pinnacle has drinking water until March; Wikipedia says there is no water on the fort; a Tripoto trek account found the cistern's water not fit to drink."
+    text: "Durgbharari says a cistern below the pinnacle has drinking water until March. Wikipedia says there is no water on the fort, and a trek account on Tripoto found the cistern's water not fit to drink."
+    textMr: 'दुर्गभरारीनुसार सुळक्याखालच्या टाक्यात मार्चपर्यंत पिण्याचे पाणी असते. विकिपीडियानुसार गडावर पाणी नाही, आणि ट्रिपोटोवरील एका ट्रेक वर्णनानुसार टाक्याचे पाणी पिण्यायोग्य नव्हते.'
+    textHi: 'दुर्गभरारी के अनुसार चोटी के नीचे की टंकी में मार्च तक पीने का पानी रहता है. विकिपीडिया के अनुसार किले पर पानी नहीं है, और ट्रिपोटो पर एक ट्रेक विवरण के अनुसार टंकी का पानी पीने लायक नहीं था.'
     sources:
       - { url: 'https://durgbharari.in/koldher/', checked: '2026-12-24' }
       - { url: 'https://en.wikipedia.org/wiki/Koldher_Fort', checked: '2026-12-24' }

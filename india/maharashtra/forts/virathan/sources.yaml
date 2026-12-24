@@ -1,3 +1,12 @@
+short:
+  access:
+    text: 'The fort is on private land'
+    textMr: 'किल्ला खाजगी जागेत आहे'
+    textHi: 'किला निजी ज़मीन पर है'
+  reach:
+    text: 'ST bus from Saphale to Virathan'
+    textMr: 'सफाळेहून विराथनला एसटी'
+    textHi: 'सफाळे से विराथन तक एसटी'
 access:
   - kind: 'rule'
     text: 'The fort stands on private land.'

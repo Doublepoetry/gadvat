@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Tank on top, drinkable all year'
+    textMr: 'गडावरील टाक्यात वर्षभर पिण्याचे पाणी'
+    textHi: 'किले की टंकी में साल भर पीने का पानी'
+  stay:
+    text: 'Temple on the fort'
+    textMr: 'गडावरील मंदिरात'
+    textHi: 'किले के मंदिर में'
+  reach:
+    text: 'Bus to Madhukarnagar, then 1.5 km'
+    textMr: 'मधुकरनगरपर्यंत बस, पुढे 1.5 किमी'
+    textHi: 'मधुकरनगर तक बस, आगे 1.5 किमी'
 water:
   - at: 'top'
     text: 'The rock-cut tank in front of the citadel gate has drinking water all year.'

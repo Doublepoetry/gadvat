@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No water at the fort'
+    textMr: 'किल्ल्यावर पाणी नाही'
+    textHi: 'किले पर पानी नहीं'
+  stay:
+    text: 'Hotels in Shirgaon, along the beach'
+    textMr: 'शिरगावात किनाऱ्यालगत हॉटेल'
+    textHi: 'शिरगाव में समुद्र तट के पास होटल'
+  reach:
+    text: 'Bus from Palghar to the Masjid stop'
+    textMr: 'पालघरहून मशीद स्टॉपपर्यंत बस'
+    textHi: 'पालघर से मशीद स्टॉप तक बस'
 water:
   - at: 'top'
     has: false

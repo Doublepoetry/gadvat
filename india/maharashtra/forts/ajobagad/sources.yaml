@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Dry on top, all-year spring on the way'
+    textMr: 'वर टाकी कोरडी, वाटेत बारमाही झरा'
+    textHi: 'ऊपर टंकियाँ सूखी, रास्ते में झरना साल भर'
+  stay:
+    text: 'Ashram at the foot, about 20 people'
+    textMr: 'पायथ्याच्या आश्रमात सुमारे 20 जण'
+    textHi: 'तलहटी के आश्रम में लगभग 20 लोग'
+  reach:
+    text: 'Bus to Dolkhamb, then a jeep'
+    textMr: 'डोळखांबपर्यंत बस, पुढे जीप'
+    textHi: 'डोळखांब तक बस, आगे जीप'
 water:
   - at: 'way'
     text: 'A spring beside the tank at the Valmiki ashram runs all year and is drinkable.'

@@ -1,3 +1,12 @@
+short:
+  access:
+    text: 'Citadel closed, it is a prison'
+    textMr: 'बालेकिल्ला बंद, तिथे कारागृह आहे'
+    textHi: 'बालेकिल्ला बंद, वहाँ जेल है'
+  reach:
+    text: 'Bus to Chandrapur from Nagpur or Wardha'
+    textMr: 'नागपूर किंवा वर्ध्याहून चंद्रपूरला बस'
+    textHi: 'नागपूर या वर्धा से चंद्रपूर तक बस'
 access:
   - kind: 'rule'
     text: 'The citadel in the centre of the city is used as a prison, so visitors cannot go in.'

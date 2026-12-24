@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'None on top, well on Manohargad'
+    textMr: 'माथ्यावर नाही, मनोहरगडावर विहीर'
+    textHi: 'ऊपर नहीं, मनोहरगड पर कुआँ'
+  stay:
+    text: 'No stay on top, school veranda below'
+    textMr: 'गडावर नाही, खाली शाळेचा व्हरांडा'
+    textHi: 'किले पर नहीं, नीचे स्कूल का बरामदा'
+  reach:
+    text: 'Few ST buses to Gothavevadi, Shivapur'
+    textMr: 'गोठवेवाडी, शिवापूरला मोजक्याच एसटी'
+    textHi: 'गोठवेवाडी, शिवापूर के लिए कम एसटी'
 water:
   - at: 'top'
     has: false

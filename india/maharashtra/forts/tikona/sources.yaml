@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking water tanks on top all year'
+    textMr: 'गडावर टाक्यांत बारमाही पिण्याचे पाणी'
+    textHi: 'किले पर साल भर पीने का पानी'
+  stay:
+    text: 'Cave on top, not in the monsoon'
+    textMr: 'गडावर गुहा, पण पावसाळ्यात नाही'
+    textHi: 'किले पर गुफा, पर बरसात में नहीं'
+  reach:
+    text: 'Bus from Kamshet to Tikonapeth'
+    textMr: 'कामशेतहून तिकोनापेठला बस'
+    textHi: 'कामशेत से तिकोनापेठ तक बस'
 water:
   - at: 'top'
     text: 'Tanks on the fort hold drinking water all year.'
@@ -117,7 +130,9 @@ walk:
       - { url: 'https://durgbharari.in/tikona/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'Monsoon orders by the Pune Collector, both ended: the June 2025 one (to 31 August 2025) named Tikona and banned risky acts, not the trek; a 2026 guide says a 6 July to 31 August 2026 ban on visits was revoked in mid-July. Check for a new order each monsoon.'
+    text: 'Two monsoon orders by the Pune Collector are reported, both now over. My Pune Pulse says the June 2025 one, until 31 August 2025, named Tikona and banned risky acts but not the trek; Go Plan Ready says a ban on visits from 6 July to 31 August 2026 was lifted in mid-July.'
+    textMr: 'पुणे जिल्हाधिकाऱ्यांच्या पावसाळ्यातील दोन आदेशांची माहिती मिळते, दोन्ही आता संपले आहेत. माय पुणे पल्सनुसार जून 2025 च्या, 31 ऑगस्ट 2025 पर्यंतच्या आदेशात तिकोनाचे नाव होते आणि धोकादायक कृत्यांवर बंदी होती, ट्रेकवर नाही; गो प्लॅन रेडीनुसार 6 जुलै ते 31 ऑगस्ट 2026 ची भेटीवरील बंदी जुलैच्या मध्यात उठवली गेली.'
+    textHi: 'पुणे कलेक्टर के बरसात के दो आदेशों की जानकारी मिलती है, दोनों अब खत्म हो चुके हैं. माय पुणे पल्स के अनुसार जून 2025 के, 31 अगस्त 2025 तक के आदेश में तिकोना का नाम था और जोखिम भरे कामों पर रोक थी, ट्रेक पर नहीं; गो प्लान रेडी के अनुसार 6 जुलाई से 31 अगस्त 2026 तक जाने पर लगी रोक जुलाई के मध्य में हटा ली गई.'
     sources:
       - {
           url: 'https://www.mypunepulse.com/pune-prohibitory-orders-imposed-at-these-lonavala-tourist-spots-till-august-31-to-ensure-public-safety/',

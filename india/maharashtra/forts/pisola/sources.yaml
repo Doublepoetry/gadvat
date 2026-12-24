@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking water in two caves on top'
+    textMr: 'गडावर दोन गुहांत पिण्याचे पाणी'
+    textHi: 'किले पर दो गुफाओं में पीने का पानी'
+  stay:
+    text: 'Caves on top for 5 to 10 people'
+    textMr: 'गडावर गुहा, 5 ते 10 जणांसाठी'
+    textHi: 'किले पर गुफाएँ, 5 से 10 लोगों के लिए'
+  reach:
+    text: 'ST bus to Jaykheda, 5 km short'
+    textMr: 'जायखेड्यापर्यंत एसटी, पुढे 5 किमी'
+    textHi: 'जायखेडा तक एसटी, आगे 5 किमी'
 water:
   - at: 'top'
     text: 'The rock-cut cave right of the second gate and the cave on the left near the gorge hold drinking water.'
@@ -11,9 +24,9 @@ water:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=pisol-fort', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/pisol/', checked: '2026-12-24' }
   - at: 'way'
-    text: 'Two rock-cut water tanks lie on the trail a little above the Maruti idol; the pages do not say if it is drinkable.'
-    textMr: 'मारुतीच्या मूर्तीपासून थोडे वर वाटेवर कातळात कोरलेली दोन पाण्याची टाकी आहेत; पाणी पिण्यायोग्य आहे का ते सांगितलेले नाही.'
-    textHi: 'मारुति की मूर्ति से थोड़ा ऊपर रास्ते पर चट्टान में खुदी पानी की दो टंकियाँ हैं; पानी पीने लायक है या नहीं, यह नहीं बताया गया.'
+    text: 'Two rock-cut water tanks lie on the trail a little above the Maruti idol; it is not known if the water is drinkable.'
+    textMr: 'मारुतीच्या मूर्तीपासून थोडे वर वाटेवर कातळात कोरलेली दोन पाण्याची टाकी आहेत; पाणी पिण्यायोग्य आहे का ते माहीत नाही.'
+    textHi: 'मारुति की मूर्ति से थोड़ा ऊपर रास्ते पर चट्टान में खुदी पानी की दो टंकियाँ हैं; पानी पीने लायक है या नहीं, यह पता नहीं है.'
     sources:
       - { url: 'https://durgbharari.in/pisol/', checked: '2026-12-24' }
 months:

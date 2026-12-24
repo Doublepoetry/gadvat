@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Tanks near the cave below the pinnacle'
+    textMr: 'सुळक्याखालील गुहेजवळ टाकी'
+    textHi: 'सुळके के नीचे की गुफा के पास टंकियाँ'
+  stay:
+    text: 'Only the cave below the pinnacle'
+    textMr: 'फक्त सुळक्याखालच्या गुहेत'
+    textHi: 'सिर्फ़ सुळके के नीचे की गुफा में'
+  reach:
+    text: 'Bus from Mahad to Pane, 11 am and 4 pm'
+    textMr: 'महाडहून पानेला बस, सकाळी 11, सायं. 4'
+    textHi: 'महाड से पाने की बस, सुबह 11, शाम 4'
 water:
   - at: 'top'
     text: 'Drinking-water cisterns lie just beyond the cave below the pinnacle.'

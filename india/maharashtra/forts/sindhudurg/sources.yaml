@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Sweet-water wells on the fort'
+    textMr: 'किल्ल्यावर गोड्या पाण्याच्या विहिरी'
+    textHi: 'किले पर मीठे पानी के कुएँ'
+  stay:
+    text: 'No stay on the fort, hotels in Malvan'
+    textMr: 'किल्ल्यावर नाही, मालवणात हॉटेल'
+    textHi: 'किले पर नहीं, मालवण में होटल'
+  access:
+    text: 'No boats to the fort in the monsoon'
+    textMr: 'पावसाळ्यात किल्ल्यावर होडी बंद'
+    textHi: 'बरसात में किले की नाव बंद'
+  reach:
+    text: 'ST bus to Malvan, then a boat'
+    textMr: 'मालवणपर्यंत एसटी, पुढे बोट'
+    textHi: 'मालवण तक एसटी, फिर नाव'
 water:
   - at: 'top'
     text: 'The fort has sweet-water wells with drinking water.'
@@ -109,12 +126,16 @@ station:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'Boat fare: the government island database (undated) says Rs 50 for Indians and Rs 200 for foreigners; a travel guide says about Rs 70 to 100 for the round trip.'
+    text: 'For the boat fare, the government island database (undated) says ₹50 for Indians and ₹200 for foreigners. The travel guide Visit My Konkan says about ₹70 to ₹100 for the round trip.'
+    textMr: 'बोटीचे भाडे सरकारी बेट माहितीकोश (तारीख नाही) भारतीयांसाठी ₹50 आणि परदेशी पर्यटकांसाठी ₹200 सांगतो. व्हिजिट माय कोकण ही प्रवास मार्गदर्शिका जाऊन-येऊन सुमारे ₹70 ते ₹100 सांगते.'
+    textHi: 'नाव का किराया सरकारी द्वीप डेटाबेस (तारीख नहीं) भारतीयों के लिए ₹50 और विदेशियों के लिए ₹200 बताता है. यात्रा गाइड विज़िट माय कोंकण आने-जाने का लगभग ₹70 से ₹100 बताती है.'
     sources:
       - { url: 'https://dwiep.ncscm.res.in/Island/IslandDetails/INMH053', checked: '2026-12-24' }
       - { url: 'https://visitmykonkan.com/attractions/sindhudurg-fort', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Boat hours: the island database says 8 am to 5.30 pm, the travel guide 9 am to 5 pm. Both undated.'
+    text: 'For boat hours, the government island database says 8 am to 5:30 pm and Visit My Konkan says 9 am to 5 pm. Neither gives a date.'
+    textMr: 'बोटीची वेळ सरकारी बेट माहितीकोश सकाळी 8 ते संध्याकाळी 5:30 सांगतो आणि व्हिजिट माय कोकण सकाळी 9 ते संध्याकाळी 5 सांगते. दोन्हींवर तारीख नाही.'
+    textHi: 'नाव का समय सरकारी द्वीप डेटाबेस सुबह 8 से शाम 5:30 बताता है और विज़िट माय कोंकण सुबह 9 से शाम 5 बजे. दोनों पर तारीख नहीं है.'
     sources:
       - { url: 'https://dwiep.ncscm.res.in/Island/IslandDetails/INMH053', checked: '2026-12-24' }
       - { url: 'https://visitmykonkan.com/attractions/sindhudurg-fort', checked: '2026-12-24' }

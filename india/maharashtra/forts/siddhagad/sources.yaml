@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Summit water unfit, wells on the machi'
+    textMr: 'माथ्यावर पिण्यायोग्य नाही, माचीवर विहिरी'
+    textHi: 'शिखर पर पीने लायक नहीं, माची पर कुएँ'
+  stay:
+    text: 'School on the machi, cave higher up'
+    textMr: 'माचीवर शाळा, वरच्या वाटेत गुहा'
+    textHi: 'माची पर स्कूल, ऊपर के रास्ते में गुफा'
+  access:
+    text: 'Permit needed on the Jamburde route'
+    textMr: 'जांबुर्डे मार्गासाठी परवानगी लागते'
+    textHi: 'जांबुर्डे के रास्ते के लिए अनुमति चाहिए'
+  reach:
+    text: 'Bus from Murbad to Narivali'
+    textMr: 'मुरबाडहून नारिवलीपर्यंत बस'
+    textHi: 'मुरबाड से नारिवली तक बस'
 water:
   - at: 'way'
     text: 'On the climb from Dhaptapada, a rock-cut tank on the left, reached by rock-cut steps below the machi gate, has drinkable water.'
@@ -145,7 +162,9 @@ checks:
       - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
       - { url: 'https://www.oocities.org/trekforts/f_siddhagad.html', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'The temple on the machi sleeps 10 to 15 on Trekshitiz and 20 to 25 on Durgbharari.'
+    text: 'Trekshitiz says the temple on the machi sleeps 10 to 15 people. Durgbharari says 20 to 25.'
+    textMr: 'ट्रेकक्षितिज म्हणते की माचीवरील मंदिरात 10 ते 15 जण राहू शकतात. दुर्गभरारी 20 ते 25 जण म्हणते.'
+    textHi: 'ट्रेकक्षितिज कहता है कि माची के मंदिर में 10 से 15 लोग ठहर सकते हैं. दुर्गभरारी 20 से 25 लोग कहता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort',
@@ -153,7 +172,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
   - about: 'access'
-    text: "Thane collector's monsoon orders named Siddhagad: June 2021 (from 8 June 2021 until further orders) and again in news of 4 July 2024 banning tourists. No page found saying whether an order is in force now or repeats every year."
+    text: "The Thane collector's monsoon orders named Siddhagad from 8 June 2021 until further orders, and news of 4 July 2024 again reported a ban on tourists. It is not known whether an order is in force now or comes every year."
+    textMr: 'ठाणे जिल्हाधिकाऱ्यांच्या पावसाळी आदेशात 8 जून 2021 पासून पुढील आदेशापर्यंत सिद्धगडाचे नाव होते, आणि 4 जुलै 2024 च्या बातमीत पुन्हा पर्यटकांना बंदी होती. आता बंदी लागू आहे का किंवा ती दरवर्षी असते का हे कळत नाही.'
+    textHi: 'ठाणे कलेक्टर के बरसाती आदेश में 8 जून 2021 से अगले आदेश तक सिद्धगढ़ का नाम था, और 4 जुलाई 2024 की खबर में फिर पर्यटकों पर रोक थी. रोक अभी लागू है या हर साल लगती है, यह पता नहीं.'
     sources:
       - {
           url: 'https://www.navarashtra.com/latest-news/ban-on-monsoon-tourist-spots-in-thane-district-orders-of-collectors-562376.html',

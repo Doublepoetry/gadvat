@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No stay on top, maybe the Vihir school'
+    textMr: 'गडावर नाही, विहिरच्या शाळेत होऊ शकते'
+    textHi: 'किले पर नहीं, शायद विहिर के स्कूल में'
+  reach:
+    text: 'Few ST buses in this area'
+    textMr: 'या भागात एसटी मोजक्याच'
+    textHi: 'इस इलाके में एसटी बसें कम'
 months:
   best: [7, 2]
   sources:
@@ -86,7 +95,9 @@ walk:
         }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says drinking water is available all year; Durgbharari says five tanks are dry and one tank in a crevice holds drinkable water only until April-May.'
+    text: 'Trekshitiz says there is drinking water all year. Durgbharari says five tanks are dry, and one tank in a crevice has drinkable water only until April or May.'
+    textMr: 'ट्रेकक्षितिजनुसार पिण्याचे पाणी बारमाही मिळते. दुर्गभरारीनुसार पाच टाकी कोरडी आहेत आणि कपारीतील एका टाक्यात फक्त एप्रिल-मेपर्यंत पिण्यायोग्य पाणी असते.'
+    textHi: 'ट्रेकक्षितिज के अनुसार पीने का पानी साल भर मिलता है. दुर्गभरारी के अनुसार पाँच टंकियाँ सूखी हैं और दरार में बनी एक टंकी में सिर्फ़ अप्रैल-मई तक पीने लायक पानी रहता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
@@ -94,7 +105,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/kunjargad/', checked: '2026-12-24' }
   - about: 'access'
-    text: 'On 23 July 2026 the Nashik wildlife division kept all treks in the Kalsubai-Harishchandragad sanctuary shut for the monsoon, naming Kunjargad; that order has likely ended and no later page was found.'
+    text: 'Nashik Calling reports that on 23 July 2026 the Nashik wildlife division kept all treks in the Kalsubai-Harishchandragad sanctuary shut for the monsoon, Kunjargad among them. That order has probably ended, but no later news was found.'
+    textMr: 'नाशिक कॉलिंगनुसार 23 जुलै 2026 रोजी नाशिक वन्यजीव विभागाने कळसूबाई-हरिश्चंद्रगड अभयारण्यातील सर्व ट्रेक पावसाळ्यासाठी बंद ठेवले; त्यात कुंजरगडही होता. तो आदेश बहुधा संपला आहे, पण नंतरची बातमी आढळली नाही.'
+    textHi: 'नाशिक कॉलिंग के अनुसार 23 जुलाई 2026 को नाशिक वन्यजीव विभाग ने कळसूबाई-हरिश्चंद्रगड अभयारण्य के सभी ट्रेक बरसात के लिए बंद रखे, जिनमें कुंजरगढ़ भी था. वह आदेश शायद खत्म हो चुका है, पर बाद की कोई खबर नहीं मिली.'
     sources:
       - { url: 'https://nashikcalling.com/nashik-district-news-24072026-1/', checked: '2026-12-24' }
 notFound: ['water way', 'rope', 'guide', 'food base', 'station', 'airport', 'signal']

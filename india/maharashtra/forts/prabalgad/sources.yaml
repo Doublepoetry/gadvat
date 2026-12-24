@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Tanks on top all year, not all drinkable'
+    textMr: 'गडावर वर्षभर, काही टाक्यांचे पिऊ नये'
+    textHi: 'किले पर साल भर, हर टंकी पीने लायक नहीं'
+  stay:
+    text: 'No stay on top, lodging at Prabalmachi'
+    textMr: 'गडावर नाही, प्रबळमाची गावात सोय'
+    textHi: 'किले पर नहीं, प्रबळमाची में व्यवस्था'
+  access:
+    text: '₹50 and register at the checkpost'
+    textMr: 'चेकपोस्टवर ₹50 आणि नोंद'
+    textHi: 'चेकपोस्ट पर ₹50 और नाम दर्ज'
+  reach:
+    text: 'ST bus from Panvel to Thakurwadi'
+    textMr: 'पनवेलहून ठाकुरवाडीला एसटी'
+    textHi: 'पनवेल से ठाकुरवाडी तक एसटी'
 water:
   - at: 'top'
     text: 'Rock-cut cisterns on top hold drinking water all year, one at Kala Buruj; others are hidden in the forest and some are not drinkable.'
@@ -136,7 +153,9 @@ checks:
           checked: '2026-12-24'
         }
   - about: 'access'
-    text: "A trek operator's page (2024, modified December 2025) says the local government bans the Kalavantin trek in the monsoon because of crowding, with no order or dates; no official notice was found, and it is not clear that Prabalgad itself is covered."
+    text: 'Muddie Trails, a trek operator, says the local government bans the Kalavantin trek in the monsoon because of crowds, but gives no order or dates. No official notice was found, and it is not clear if Prabalgad itself is covered.'
+    textMr: 'मडी ट्रेल्स या ट्रेक कंपनीनुसार गर्दीमुळे स्थानिक प्रशासन पावसाळ्यात कलावंतीण ट्रेकवर बंदी घालते, पण आदेश किंवा तारखा दिलेल्या नाहीत. अधिकृत सूचना सापडली नाही आणि बंदी प्रबळगडालाही लागू आहे का, हे स्पष्ट नाही.'
+    textHi: 'ट्रेक कंपनी मडी ट्रेल्स के अनुसार भीड़ के कारण स्थानीय प्रशासन बरसात में कलावंतीण ट्रेक पर रोक लगाता है, पर कोई आदेश या तारीख़ नहीं दी है. आधिकारिक सूचना नहीं मिली और यह साफ़ नहीं कि रोक प्रबळगड पर भी है या नहीं.'
     sources:
       - {
           url: 'https://muddietrails.com/blog/everything-about-kalavantin-durg-trek/',

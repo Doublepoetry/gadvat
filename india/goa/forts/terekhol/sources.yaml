@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'No water for visitors in the fort'
+    textMr: 'किल्ल्यात पाण्याची सोय नाही'
+    textHi: 'किले में पानी की व्यवस्था नहीं'
+  stay:
+    text: 'Luxury hotel in fort, or Aravali 8 km'
+    textMr: 'गडात आलिशान हॉटेल, 8 किमीवर आरवली'
+    textHi: 'किले में आलीशान होटल, 8 किमी पर आरवली'
+  access:
+    text: 'Ask the hotel to go in, 9 am to 7 pm'
+    textMr: 'आत हॉटेलच्या परवानगीने, सकाळी 9 ते 7'
+    textHi: 'अंदर होटल की अनुमति से, सुबह 9 से 7'
+  reach:
+    text: 'Bus from Vengurle to Terekhol'
+    textMr: 'वेंगुर्ल्याहून तेरेखोलला बस'
+    textHi: 'वेंगुर्ले से तेरेखोल तक बस'
 water:
   - at: 'top'
     has: false

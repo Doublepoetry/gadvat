@@ -1,3 +1,8 @@
+short:
+  access:
+    text: 'Entry is free'
+    textMr: 'प्रवेश विनामूल्य'
+    textHi: 'प्रवेश निःशुल्क'
 months:
   best: [1, 12]
   sources:
@@ -36,7 +41,9 @@ walk:
       - { url: 'https://nandinireviews.blogspot.com/2026/06/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'A June 2026 visitor blog found the fort shut from 12 to 3 pm, open in the morning and from 3 pm to about 8 pm; search listings give other hours. No official page found.'
+    text: 'The blog Nandini Reviews (June 2026) found the fort shut from 12 to 3 pm, and open in the morning and from 3 pm to about 8 pm. Other listings give different hours, and no official hours were found.'
+    textMr: 'नंदिनी रिव्ह्यूज या ब्लॉगला (जून 2026) किल्ला दुपारी 12 ते 3 बंद आढळला, तो सकाळी आणि दुपारी 3 ते रात्री सुमारे 8 उघडा होता. इतर ठिकाणी वेगळ्या वेळा दिल्या आहेत, आणि अधिकृत वेळ आढळली नाही.'
+    textHi: 'नंदिनी रिव्यूज़ ब्लॉग (जून 2026) को किला दोपहर 12 से 3 बजे बंद मिला, वह सुबह और दोपहर 3 से रात लगभग 8 बजे तक खुला था. दूसरी जगहों पर अलग समय दिए हैं, और कोई आधिकारिक समय नहीं मिला.'
     sources:
       - { url: 'https://nandinireviews.blogspot.com/2026/06/', checked: '2026-12-24' }
       - { url: 'https://nandinireviews.blogspot.com/2026/06/', checked: '2026-12-24' }

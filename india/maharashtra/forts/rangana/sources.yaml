@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Stepwell on top all year'
+    textMr: 'गडावरील पायविहिरीत वर्षभर'
+    textHi: 'गढ़ की बावड़ी में साल भर'
+  stay:
+    text: 'Roomy temple on top'
+    textMr: 'गडावर प्रशस्त मंदिर'
+    textHi: 'गढ़ पर बड़ा मंदिर'
+  reach:
+    text: 'ST bus to Tambyachiwadi'
+    textMr: 'तांब्याचीवाडीपर्यंत एसटी'
+    textHi: 'तांब्याचीवाडी तक एसटी'
 water:
   - at: 'top'
     text: 'The lake on the fort has drinkable water, and a square stepwell holds drinkable water all year.'

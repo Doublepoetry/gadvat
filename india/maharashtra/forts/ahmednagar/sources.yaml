@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'No drinking water in the fort'
+    textMr: 'किल्ल्यात पिण्याचे पाणी नाही'
+    textHi: 'किले में पीने का पानी नहीं'
+  stay:
+    text: 'Lodging in Ahilyanagar city'
+    textMr: 'अहिल्यानगर शहरात राहण्याची सोय'
+    textHi: 'अहिल्यानगर शहर में ठहरने की जगह'
+  access:
+    text: 'Photo ID needed, open 9 am to 5 pm'
+    textMr: 'फोटो ओळखपत्र लागते, सकाळी 9 ते सायं. 5'
+    textHi: 'फोटो पहचान पत्र ज़रूरी, सुबह 9 से शाम 5'
+  reach:
+    text: 'ST bus to Nagar, then bus or rickshaw'
+    textMr: 'नगरपर्यंत एसटी, पुढे बस किंवा रिक्षा'
+    textHi: 'नगर तक एसटी, आगे बस या रिक्शा'
 water:
   - at: 'top'
     has: false

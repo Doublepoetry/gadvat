@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'Village wells, only one in summer'
+    textMr: 'गावात विहीर, उन्हाळ्यात एकीलाच पाणी'
+    textHi: 'गाँव में कुआँ, गर्मी में एक में ही पानी'
+  stay:
+    text: 'In the open on top, about 10 people'
+    textMr: 'गडावर उघड्यावर, सुमारे 10 जण'
+    textHi: 'किले पर खुले में, लगभग 10 लोग'
 water:
   - at: 'base'
     text: 'A large old well supplies Bhamer village; in the four or five summer months only one well in the village has water.'
@@ -79,7 +88,9 @@ walk:
       - { url: 'https://durgbharari.in/bhamergad/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz Marathi says there is no drinking water on the fort; Durgbharari says some cave tanks hold clean water; Wikipedia (old gazetteer text) says several cisterns of good water.'
+    text: 'Trekshitiz (Marathi page) says there is no drinking water on the fort. Durgbharari says some cave tanks hold clean water. Wikipedia, quoting an old gazetteer, says there are several cisterns of good water.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावर पिण्याचे पाणी नाही. दुर्गभरारीनुसार काही गुहांतील टाक्यांत स्वच्छ पाणी आहे. विकिपीडियावरील जुन्या गॅझेटियरच्या मजकुरानुसार चांगल्या पाण्याची अनेक टाकी आहेत.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार किले पर पीने का पानी नहीं है. दुर्गभरारी के अनुसार कुछ गुफाओं की टंकियों में साफ़ पानी है. विकिपीडिया पर दिए पुराने गज़ेटियर के अनुसार अच्छे पानी की कई टंकियाँ हैं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhamer-fort',

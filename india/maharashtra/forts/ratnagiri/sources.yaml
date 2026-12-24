@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Near the temple on top'
+    textMr: 'गडावर मंदिराजवळ मिळू शकते'
+    textHi: 'किले पर मंदिर के पास मिल सकता है'
+  stay:
+    text: 'No stay on top, lodging in Ratnagiri'
+    textMr: 'गडावर सोय नाही, रत्नागिरी शहरात आहे'
+    textHi: 'किले पर नहीं, रत्नागिरी शहर में है'
+  access:
+    text: 'Lighthouse open only 4 to 5 pm'
+    textMr: 'दीपगृह सायंकाळी 4 ते 5 खुले'
+    textHi: 'दीपस्तंभ शाम 4 से 5 बजे खुला'
+  reach:
+    text: 'Rickshaw from Ratnagiri bus stand'
+    textMr: 'रत्नागिरी बस स्थानकाहून रिक्षा'
+    textHi: 'रत्नागिरी बस अड्डे से रिक्शा'
 water:
   - at: 'top'
     text: 'Drinking water can be had near the temple.'
@@ -91,7 +108,9 @@ reach:
       - { url: 'https://durgbharari.in/ratnadurg/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'Gate hours of the citadel (Bhagwati temple): Durgbharari and Majha Paper (2017) say 8 AM to 6 PM; Pilgrim Data (December 2026) says 7 AM to 7 PM.'
+    text: 'For the citadel gate at the Bhagwati temple, Durgbharari and Majha Paper (2017) say 8 am to 6 pm. Pilgrim Data (December 2026) says 7 am to 7 pm.'
+    textMr: 'भगवती मंदिराच्या बालेकिल्ल्याचा दरवाजा सकाळी 8 ते संध्याकाळी 6 उघडा असतो, असे दुर्गभरारी आणि माझा पेपर (2017) म्हणतात. पिलग्रिम डेटा (डिसेंबर 2026) सकाळी 7 ते संध्याकाळी 7 म्हणते.'
+    textHi: 'भगवती मंदिर वाले बालेकिले का दरवाज़ा सुबह 8 से शाम 6 बजे तक खुला रहता है, ऐसा दुर्गभरारी और माझा पेपर (2017) कहते हैं. पिलग्रिम डेटा (दिसंबर 2026) सुबह 7 से शाम 7 बजे कहता है.'
     sources:
       - { url: 'https://durgbharari.in/ratnadurg/', checked: '2026-12-24' }
       - {

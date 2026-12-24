@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Ponds on top, fit for drinking'
+    textMr: 'गडावर पिण्यायोग्य पाण्याची तळी'
+    textHi: 'किले पर पीने लायक पानी के तालाब'
+  stay:
+    text: 'Two caves on top, flooded in the rains'
+    textMr: 'दोन गुहा, पण पावसाळ्यात पाणी भरते'
+    textHi: 'दो गुफाएँ, पर बरसात में पानी भरता है'
+  reach:
+    text: 'Shared auto or taxi from Malavli'
+    textMr: 'मळवलीहून शेअर रिक्षा किंवा टॅक्सी'
+    textHi: 'मळवली से शेयर ऑटो या टैक्सी'
 water:
   - at: 'top'
     text: 'Ponds on the fort hold water fit for drinking.'
@@ -119,7 +132,9 @@ walk:
         }
 checks:
   - about: 'access'
-    text: 'Monsoon orders by the Pune Collector, both ended: the June 2025 one (to 31 August 2025) named Visapur and banned risky acts, not the trek; a 2026 guide says a 6 July to 31 August 2026 ban on visits was revoked in mid-July. Check for a new order each monsoon.'
+    text: 'Two monsoon orders by the Pune Collector are reported, both now over. My Pune Pulse says the June 2025 one, until 31 August 2025, named Visapur and banned risky acts but not the trek; Go Plan Ready says a ban on visits from 6 July to 31 August 2026 was lifted in mid-July.'
+    textMr: 'पुणे जिल्हाधिकाऱ्यांच्या पावसाळ्यातील दोन आदेशांची माहिती मिळते, दोन्ही आता संपले आहेत. माय पुणे पल्सनुसार जून 2025 च्या, 31 ऑगस्ट 2025 पर्यंतच्या आदेशात विसापूरचे नाव होते आणि धोकादायक कृत्यांवर बंदी होती, ट्रेकवर नाही; गो प्लॅन रेडीनुसार 6 जुलै ते 31 ऑगस्ट 2026 ची भेटीवरील बंदी जुलैच्या मध्यात उठवली गेली.'
+    textHi: 'पुणे कलेक्टर के बरसात के दो आदेशों की जानकारी मिलती है, दोनों अब खत्म हो चुके हैं. माय पुणे पल्स के अनुसार जून 2025 के, 31 अगस्त 2025 तक के आदेश में विसापुर का नाम था और जोखिम भरे कामों पर रोक थी, ट्रेक पर नहीं; गो प्लान रेडी के अनुसार 6 जुलाई से 31 अगस्त 2026 तक जाने पर लगी रोक जुलाई के मध्य में हटा ली गई.'
     sources:
       - {
           url: 'https://www.mypunepulse.com/pune-prohibitory-orders-imposed-at-these-lonavala-tourist-spots-till-august-31-to-ensure-public-safety/',

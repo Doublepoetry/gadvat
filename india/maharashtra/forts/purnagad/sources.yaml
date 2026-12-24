@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No water on the fort'
+    textMr: 'गडावर पाणी नाही'
+    textHi: 'किले पर पानी नहीं'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
+  reach:
+    text: 'ST bus from Ratnagiri to Purnagad'
+    textMr: 'रत्नागिरीहून पूर्णगडला एसटी'
+    textHi: 'रत्नागिरी से पूर्णगड तक एसटी'
 water:
   - at: 'top'
     has: false

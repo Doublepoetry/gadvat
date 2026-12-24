@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'One cistern below the citadel, all year'
+    textMr: 'बालेकिल्ल्याखाली एका टाक्यात बारमाही'
+    textHi: 'बालेकिले के नीचे एक टंकी में साल भर'
+  stay:
+    text: 'Temple on top, but not in the rains'
+    textMr: 'गडावर देवळात, पावसाळा सोडून'
+    textHi: 'किले के मंदिर में, बरसात छोड़कर'
+  reach:
+    text: 'ST bus from Thane to Dudhanewadi'
+    textMr: 'ठाण्याहून दुधाणेवाडीला एसटी'
+    textHi: 'ठाणे से दुधाणेवाडी की एसटी'
 water:
   - at: 'top'
     text: 'One of the two pillared rock-cut cisterns below the citadel has drinking water all year.'

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Tanks on top, lake not for drinking'
+    textMr: 'गडावर टाकी, तलावाचे पाणी पिऊ नये'
+    textHi: 'गढ़ पर टंकियाँ, तालाब का पानी न पिएँ'
+  stay:
+    text: 'Large wada or temple on top'
+    textMr: 'गडावर वाड्यात किंवा मंदिरात'
+    textHi: 'गढ़ पर वाड़े या मंदिर में'
+  reach:
+    text: 'ST bus from Pali to Thakurwadi'
+    textMr: 'पालीहून ठाकूरवाडीला एसटी'
+    textHi: 'पाली से ठाकूरवाडी तक एसटी'
 water:
   - at: 'top'
     text: 'Three large tanks are 5 minutes from the wada; the middle one is the one to drink from in summer. Do not drink the lake water.'
@@ -106,7 +119,9 @@ walk:
       - { url: 'https://durgbharari.in/sudhagad/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Wikipedia says there are no cisterns on the way (Thakurwadi route); Trekshitiz Marathi lists a tank by the Pachhapur gate and two rock-cut tanks on the Dhondse route; a trip report says water is found at one point.'
+    text: "Wikipedia says there are no cisterns on the way up from Thakurwadi, while a trip report on Trek Raw says water is found at one point. Trekshitiz's Marathi page lists a tank by the Pachhapur gate and two rock-cut tanks on the Dhondse route."
+    textMr: 'विकिपीडिया म्हणते की ठाकूरवाडीच्या वाटेवर टाकी नाहीत, तर ट्रेक रॉवरील एका ट्रेकच्या वर्णनात एके ठिकाणी पाणी मिळाल्याचे आहे. ट्रेकक्षितिजचे मराठी पान पाच्छापूर दरवाजाजवळ एक टाके आणि धोंडसे वाटेवर दोन खोदीव टाकी सांगते.'
+    textHi: 'विकिपीडिया कहता है कि ठाकूरवाडी के रास्ते पर टंकियाँ नहीं हैं, जबकि ट्रेक रॉ के एक यात्रा वर्णन में एक जगह पानी मिलने की बात है. ट्रेकक्षितिज का मराठी पन्ना पाच्छापूर दरवाज़े के पास एक टंकी और धोंडसे के रास्ते पर दो खुदी हुई टंकियाँ बताता है.'
     sources:
       - { url: 'https://en.wikipedia.org/wiki/Sudhagad', checked: '2026-12-24' }
       - {

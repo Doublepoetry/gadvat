@@ -1,3 +1,16 @@
+short:
+  stay:
+    text: 'No stay at the fort, hotels in Nanded'
+    textMr: 'किल्ल्यावर नाही, नांदेडमध्ये हॉटेल्स'
+    textHi: 'किले पर नहीं, नांदेड़ में होटल'
+  access:
+    text: 'Gate open 9 am to 7 pm'
+    textMr: 'दरवाजा सकाळी 9 ते संध्याकाळी 7 उघडा'
+    textHi: 'दरवाज़ा सुबह 9 से शाम 7 तक खुला'
+  reach:
+    text: 'ST bus to Nanded, then a rickshaw'
+    textMr: 'नांदेडपर्यंत एसटी, पुढे रिक्षा'
+    textHi: 'नांदेड़ तक एसटी, फिर रिक्शा'
 months:
   best: [1, 12]
   sources:
@@ -73,7 +86,9 @@ walk:
       - { url: 'https://durgbharari.in/nanded/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says there is no drinkable water on the fort; Durgbharari (2020) says there is a drinking-water tap by the municipal tanks.'
+    text: 'Trekshitiz says there is no drinkable water on the fort. Durgbharari (2020) says there is a drinking water tap by the municipal tanks.'
+    textMr: 'ट्रेकक्षितिजनुसार किल्ल्यावर पिण्यायोग्य पाणी नाही. दुर्गभरारीनुसार (2020) पालिकेच्या टाक्यांजवळ पिण्याच्या पाण्याचा नळ आहे.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर पीने लायक पानी नहीं है. दुर्गभरारी (2020) के अनुसार नगरपालिका की टंकियों के पास पीने के पानी का नल है.'
     sources:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nanded', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/nanded/', checked: '2026-12-24' }

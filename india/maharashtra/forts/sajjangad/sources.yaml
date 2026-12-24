@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'On top all year'
+    textMr: 'गडावर बारमाही'
+    textHi: 'गढ़ पर साल भर'
+  stay:
+    text: 'Rooms and a dharamshala on top'
+    textMr: 'गडावर खोल्या आणि धर्मशाळा'
+    textHi: 'गढ़ पर कमरे और धर्मशाला'
+  reach:
+    text: 'Bus or rickshaw from Rajwada, Satara'
+    textMr: 'साताऱ्यात राजवाड्याहून बस किंवा रिक्षा'
+    textHi: 'सातारा के राजवाडा से बस या रिक्शा'
 water:
   - at: 'top'
     text: 'Drinking water is available on the fort all year; the Sonale pond opposite the dharamshala is used for drinking.'
@@ -85,12 +98,16 @@ walk:
       - { url: 'https://durgbharari.in/sajjangad/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'Night closing: Wikipedia says the fort is open 5 am to 9 pm with entry and exit restricted outside; Durgbharari says both gates close at 10 pm.'
+    text: 'Wikipedia says the fort is open 5 am to 9 pm, with entry and exit restricted outside those hours. Durgbharari says both gates close at 10 pm.'
+    textMr: 'विकिपीडिया म्हणते की गड पहाटे 5 ते रात्री 9 उघडा असतो आणि इतर वेळी ये-जा करण्यावर निर्बंध असतात. दुर्गभरारी म्हणते की दोन्ही दरवाजे रात्री 10 वाजता बंद होतात.'
+    textHi: 'विकिपीडिया कहता है कि गढ़ सुबह 5 से रात 9 बजे तक खुला रहता है और बाकी समय आने-जाने पर पाबंदी रहती है. दुर्गभरारी कहता है कि दोनों दरवाज़े रात 10 बजे बंद होते हैं.'
     sources:
       - { url: 'https://en.wikipedia.org/wiki/Sajjangad', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/sajjangad/', checked: '2026-12-24' }
   - about: 'reach'
-    text: 'Distance from Satara: Trekshitiz says Satara to Parali is 10 km, Wikipedia says the fort is exactly 18 km from Satara city.'
+    text: 'Trekshitiz says Satara to Parali is 10 km. Wikipedia says the fort is 18 km from Satara city.'
+    textMr: 'ट्रेकक्षितिज म्हणते की सातारा ते परळी 10 किमी आहे. विकिपीडिया म्हणते की गड सातारा शहरापासून 18 किमी आहे.'
+    textHi: 'ट्रेकक्षितिज कहता है कि सातारा से परळी 10 किमी है. विकिपीडिया कहता है कि गढ़ सातारा शहर से 18 किमी है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort',
@@ -111,7 +128,9 @@ checks:
         }
       - { url: 'https://en.wikipedia.org/wiki/Sajjangad', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Only Wikipedia (unsourced) says overnight accommodation for devotees is free of cost.'
+    text: 'Only Wikipedia says devotees can stay overnight free of cost, and it gives no source.'
+    textMr: 'भक्तांना रात्रीचा मुक्काम मोफत आहे असे फक्त विकिपीडिया म्हणते, आणि त्याला संदर्भ दिलेला नाही.'
+    textHi: 'भक्तों के लिए रात का ठहरना मुफ़्त है, ऐसा केवल विकिपीडिया कहता है, और उसका कोई संदर्भ नहीं दिया है.'
     sources:
       - { url: 'https://en.wikipedia.org/wiki/Sajjangad', checked: '2026-12-24' }
 notFound: ['water way', 'rope', 'guide', 'food base', 'stay base', 'station', 'airport', 'signal']

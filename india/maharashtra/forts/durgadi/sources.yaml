@@ -1,3 +1,12 @@
+short:
+  access:
+    text: 'Back of the fort closed to visitors'
+    textMr: 'किल्ल्याचा मागचा भाग पर्यटकांना बंद'
+    textHi: 'किले का पिछला हिस्सा पर्यटकों को बंद'
+  reach:
+    text: 'Bus from near Kalyan station'
+    textMr: 'कल्याण स्थानकाजवळून बस'
+    textHi: 'कल्याण स्टेशन के पास से बस'
 months:
   best: [1, 12]
   sources:

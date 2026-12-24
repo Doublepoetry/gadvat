@@ -1,3 +1,12 @@
+short:
+  access:
+    text: 'No public entry, view from outside only'
+    textMr: 'आत प्रवेश नाही, फक्त बाहेरून पाहता येतो'
+    textHi: 'अंदर प्रवेश नहीं, सिर्फ़ बाहर से देखें'
+  reach:
+    text: 'BEST bus 271 from Malad West to Madh'
+    textMr: 'मालाड पश्चिमेहून मढला बेस्ट बस 271'
+    textHi: 'मालाड पश्चिम से मढ की बेस्ट बस 271'
 months:
   best: [1, 12]
   sources:

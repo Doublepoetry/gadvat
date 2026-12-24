@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking water on the fort'
+    textMr: 'गडावर पिण्याचे पाणी मिळते'
+    textHi: 'किले पर पीने का पानी मिलता है'
+  stay:
+    text: 'Only a shed on top, room for 4 to 6'
+    textMr: 'गडावर फक्त एक शेड, 4 ते 6 जण'
+    textHi: 'किले पर सिर्फ़ एक शेड, 4 से 6 लोग'
+  reach:
+    text: 'Bus from Vaduj to Bhushangad'
+    textMr: 'वडूजहून भूषणगडला बस'
+    textHi: 'वडूज से भूषणगड तक बस'
 water:
   - at: 'top'
     text: 'There is drinking water on the fort.'

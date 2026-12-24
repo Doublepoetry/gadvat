@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Freshwater wells on the fort'
+    textMr: 'गडावर गोड्या पाण्याच्या विहिरी'
+    textHi: 'किले पर मीठे पानी के कुएँ'
+  stay:
+    text: 'No place to stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
+  reach:
+    text: 'ST bus to Arnala, then only by boat'
+    textMr: 'अर्नाळ्यापर्यंत एसटी, पुढे फक्त बोट'
+    textHi: 'अर्नाळा तक एसटी, आगे सिर्फ़ नाव'
 water:
   - at: 'top'
     text: 'The wells on the fort have fresh water.'
@@ -91,7 +104,9 @@ walk:
         }
 checks:
   - about: 'access'
-    text: 'Boat hours: the Marathi Trekshitiz page says 6 am to 7 pm; the English page and Durgbharari say 6 am to 12.30 pm and 4 pm to 7 pm. All undated.'
+    text: 'The Marathi Trekshitiz page says boats run from 6 am to 7 pm. Its English page and Durgbharari say 6 am to 12.30 pm and 4 pm to 7 pm. None of them gives a date.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार बोटी सकाळी 6 ते संध्याकाळी 7 चालतात. त्याच्या इंग्रजी पानानुसार आणि दुर्गभरारीनुसार सकाळी 6 ते दुपारी 12.30 आणि दुपारी 4 ते संध्याकाळी 7. कोणीही तारीख दिलेली नाही.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार नावें सुबह 6 से शाम 7 तक चलती हैं. उसके अंग्रेज़ी पन्ने और दुर्गभरारी के अनुसार सुबह 6 से दोपहर 12.30 और शाम 4 से 7 तक. किसी ने तारीख नहीं दी है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort',

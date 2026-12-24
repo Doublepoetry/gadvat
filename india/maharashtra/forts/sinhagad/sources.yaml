@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Tank on top all year'
+    textMr: 'गडावरील टाक्यात बारा महिने'
+    textHi: 'गढ़ के टाके में बारह महीने'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं'
+  access:
+    text: 'Closed on red alert days, vehicle fee'
+    textMr: 'रेड अलर्टला बंद, वाहनांना शुल्क'
+    textHi: 'रेड अलर्ट पर बंद, वाहनों का शुल्क'
+  reach:
+    text: 'Bus 50 from Swargate to Atkarwadi'
+    textMr: 'स्वारगेटहून आतकरवाडीला बस 50'
+    textHi: 'स्वारगेट से आतकरवाडी तक बस 50'
 water:
   - at: 'top'
     text: 'The Dev Tank on the fort gives drinking water all year.'
@@ -103,7 +120,9 @@ walk:
       - { url: 'https://marathitravel.com/sinhagad-fort/', checked: '2026-12-24' }
 checks:
   - about: 'reach'
-    text: 'Whether private vehicles may drive to the top: Trekshitiz and a January 2026 news report have them driving up; Durgbharari (2025) says forest rules now park them at the foot with electric buses to the Pune gate; a December 2026 page says the e-bus arrangement applies from time to time.'
+    text: 'Trekshitiz and a January 2026 news report have private vehicles driving to the top, while Durgbharari (2025) says forest rules now make them park at the foot, with electric buses to the Pune gate. Marathi Travel (December 2026) says the electric buses are used from time to time.'
+    textMr: 'ट्रेकक्षितिज आणि जानेवारी 2026 ची एक बातमी यांनुसार खाजगी वाहने वरपर्यंत जातात, तर दुर्गभरारी (2025) म्हणते की वन विभागाच्या नियमानुसार ती आता पायथ्याशी लावावी लागतात आणि पुणे दरवाजापर्यंत इलेक्ट्रिक बस आहेत. मराठी ट्रॅव्हल (डिसेंबर 2026) म्हणते की इलेक्ट्रिक बसची व्यवस्था वेळोवेळी असते.'
+    textHi: 'ट्रेकक्षितिज और जनवरी 2026 की एक खबर के अनुसार निजी वाहन ऊपर तक जाते हैं, जबकि दुर्गभरारी (2025) कहता है कि वन विभाग के नियम से अब वे नीचे खड़े करने होते हैं और पुणे दरवाज़े तक इलेक्ट्रिक बसें हैं. मराठी ट्रैवल (दिसंबर 2026) कहता है कि इलेक्ट्रिक बस की व्यवस्था समय-समय पर रहती है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sinhagad-fort',
@@ -112,7 +131,9 @@ checks:
       - { url: 'https://durgbharari.in/sinhagad/', checked: '2026-12-24' }
       - { url: 'https://marathitravel.com/sinhagad-fort/', checked: '2026-12-24' }
   - about: 'access'
-    text: "A travel page (modified 2026-12-08) says advance registration on the forest department's Kille Sinhagad app was decided in August 2026 and that entry is paused when crowded; it does not say whether registration is in force."
+    text: "Marathi Travel (December 2026) says advance registration on the forest department's Kille Sinhagad app was decided in August 2026, and that entry is paused when the fort is crowded. It does not say whether registration is in force."
+    textMr: 'मराठी ट्रॅव्हल (डिसेंबर 2026) म्हणते की वन विभागाच्या किल्ले सिंहगड अ‍ॅपवर पूर्वनोंदणीचा निर्णय ऑगस्ट 2026 मध्ये झाला, आणि गर्दी झाल्यास प्रवेश थांबवला जातो. नोंदणी लागू झाली आहे का हे त्यात सांगितलेले नाही.'
+    textHi: 'मराठी ट्रैवल (दिसंबर 2026) कहता है कि वन विभाग के किल्ले सिंहगड ऐप पर पहले से पंजीकरण का फैसला अगस्त 2026 में हुआ, और भीड़ होने पर प्रवेश रोका जाता है. पंजीकरण लागू है या नहीं, यह उसमें नहीं बताया है.'
     sources:
       - { url: 'https://marathitravel.com/sinhagad-fort/', checked: '2026-12-24' }
 notFound: ['water way', 'rope', 'guide', 'food base', 'stay base', 'station', 'airport', 'signal']

@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Lake water on top is drinkable'
+    textMr: 'गडावरील तलावाचे पाणी पिण्यायोग्य'
+    textHi: 'किले के तालाब का पानी पीने लायक'
+  stay:
+    text: 'No stay on top, book in Shahanur'
+    textMr: 'गडावर नाही, शहानुरला आगाऊ आरक्षण'
+    textHi: 'किले पर नहीं, शहानुर में पहले बुक करें'
+  access:
+    text: 'Shut Tuesdays, 8 am to 5 pm (2019 rules)'
+    textMr: 'मंगळवारी बंद, 8 ते 5 (2019 चे नियम)'
+    textHi: 'मंगलवार को बंद, 8 से 5 (2019 के नियम)'
+  reach:
+    text: 'Forest vehicle to the fort, for a fee'
+    textMr: 'शुल्क भरून वनखात्याचे वाहन गडापर्यंत'
+    textHi: 'शुल्क देकर वन विभाग का वाहन किले तक'
 water:
   - at: 'top'
     text: 'The water of the lake on the fort is drinkable.'
@@ -125,7 +142,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/narnala/', checked: '2026-12-24' }
   - about: 'access'
-    text: "Amounts: a tour operator's undated table (page modified October 2026) lists for the Narnala/Shahanoor gate vehicle entry 100, adult 40, child 15, safari and guide 300; the table is not confirmed by an official page."
+    text: 'Big Cats India, a tour operator, lists these rates for the Narnala gate, without a date: vehicle ₹100, adult ₹40, child ₹15, safari and guide ₹300. The table is muddled and no official page confirms it.'
+    textMr: 'बिग कॅट्स इंडिया या सहल कंपनीच्या पानावर नरनाळा गेटचे दर तारखेशिवाय दिले आहेत: वाहन ₹100, प्रौढ ₹40, मूल ₹15, सफारी व गाइड ₹300. तक्ता विस्कळीत आहे आणि अधिकृत पानावर त्याला दुजोरा नाही.'
+    textHi: 'टूर कंपनी बिग कैट्स इंडिया के पन्ने पर नरनाला गेट के दाम बिना तारीख़ के दिए हैं: वाहन ₹100, वयस्क ₹40, बच्चा ₹15, सफ़ारी और गाइड ₹300. तालिका गड़बड़ है और किसी आधिकारिक पन्ने से इसकी पुष्टि नहीं होती.'
     sources:
       - { url: 'https://bigcatsindia.com/melghat-tiger-reserve/', checked: '2026-12-24' }
 notFound: ['water way', 'rope', 'airport', 'signal']

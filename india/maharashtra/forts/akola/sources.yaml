@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No drinking water on the fort'
+    textMr: 'किल्ल्यावर पिण्याचे पाणी नाही'
+    textHi: 'किले पर पीने का पानी नहीं'
+  stay:
+    text: 'Hotels in Akola city'
+    textMr: 'अकोला शहरात हॉटेल'
+    textHi: 'अकोला शहर में होटल'
+  reach:
+    text: 'Bus or rickshaw from Akola station'
+    textMr: 'अकोला स्थानकावरून बस किंवा रिक्षा'
+    textHi: 'अकोला स्टेशन से बस या रिक्शा'
 water:
   - at: 'top'
     has: false

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Only one cistern on top, all year'
+    textMr: 'गडावर एकच टाके, वर्षभर पाणी'
+    textHi: 'किले पर एक ही टाँका, साल भर पानी'
+  stay:
+    text: 'Temple cave on top'
+    textMr: 'गडावर मंदिराच्या गुहेत'
+    textHi: 'किले पर मंदिर वाली गुफा में'
+  reach:
+    text: 'ST bus from Nashik to Aashewadi Phata'
+    textMr: 'नाशिकहून आशेवाडी फाट्यापर्यंत एसटी'
+    textHi: 'नाशिक से आशेवाडी फाटा तक एसटी'
 water:
   - at: 'top'
     text: "The underground cistern beside the temple cave holds drinking water all year; it is the fort's only drinking source."

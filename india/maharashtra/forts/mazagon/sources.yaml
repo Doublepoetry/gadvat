@@ -7,11 +7,15 @@ station:
       - { url: 'https://groups.google.com/g/indiantreepix/c/DRM64MzVXvE', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'Garden hours come only from one visitor review (6 to 11 am and 6 to 9 pm); a listing is said to give 5 to 11 am and 4 to 9 pm. No official page found.'
+    text: 'One visitor review on Sceneloc8 says the garden is open 6 to 11 am and 6 to 9 pm. Another listing is said to give 5 to 11 am and 4 to 9 pm, and no official page was found.'
+    textMr: 'सीनलोक8 वरील एका पर्यटकाच्या अभिप्रायानुसार बाग सकाळी 6 ते 11 आणि संध्याकाळी 6 ते रात्री 9 खुली असते. दुसऱ्या एका नोंदीत सकाळी 5 ते 11 आणि दुपारी 4 ते रात्री 9 अशी वेळ असल्याचे कळते; अधिकृत पान सापडले नाही.'
+    textHi: 'सीनलोक8 पर एक पर्यटक की समीक्षा के अनुसार बाग सुबह 6 से 11 और शाम 6 से रात 9 बजे तक खुला रहता है. एक दूसरी सूची में सुबह 5 से 11 और शाम 4 से रात 9 बजे का समय बताया जाता है; कोई आधिकारिक पन्ना नहीं मिला.'
     sources:
       - { url: 'https://sceneloc8.com/location/joseph-baptista-garden/', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Free entry to the garden is stated only in one visitor review; no official page found.'
+    text: 'Only one visitor review, on Sceneloc8, says entry to the garden is free. No official page was found.'
+    textMr: 'बागेत प्रवेश मोफत आहे असे फक्त सीनलोक8 वरील एका पर्यटकाच्या अभिप्रायात म्हटले आहे. अधिकृत पान सापडले नाही.'
+    textHi: 'बाग में प्रवेश मुफ़्त है, यह सिर्फ़ सीनलोक8 पर एक पर्यटक की समीक्षा में लिखा है. कोई आधिकारिक पन्ना नहीं मिला.'
     sources:
       - { url: 'https://sceneloc8.com/location/joseph-baptista-garden/', checked: '2026-12-24' }
 notFound: ['water', 'months', 'rope', 'guide', 'food', 'stay', 'reach', 'airport', 'signal', 'walk']

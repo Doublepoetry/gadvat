@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'None in the fort, get it in Revdanda'
+    textMr: 'किल्ल्यात नाही, रेवदंडा गावात मिळते'
+    textHi: 'किले में नहीं, रेवदंडा गाँव में मिलता है'
+  stay:
+    text: 'No stay in the fort, rooms in Revdanda'
+    textMr: 'किल्ल्यात नाही, रेवदंडा गावात सोय'
+    textHi: 'किले में नहीं, रेवदंडा गाँव में है'
+  reach:
+    text: 'Bus to Revdanda from Mumbai or Pune'
+    textMr: 'मुंबई, पुण्याहून रेवदंड्याला बस'
+    textHi: 'मुंबई, पुणे से रेवदंडा तक बस'
 water:
   - at: 'top'
     has: false

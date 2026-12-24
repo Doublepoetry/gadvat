@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking water tank near the big cave'
+    textMr: 'मोठ्या गुहेजवळ पिण्यायोग्य टाके'
+    textHi: 'बड़ी गुफा के पास पीने लायक टंकी'
+  stay:
+    text: 'Ashram on top, hotels in Neral'
+    textMr: 'गडावर आश्रम, नेरळला हॉटेल'
+    textHi: 'किले पर आश्रम, नेरळ में होटल'
+  reach:
+    text: 'ST bus on the Neral to Matheran road'
+    textMr: 'नेरळ माथेरान रस्त्याने एसटी'
+    textHi: 'नेरळ माथेरान सड़क से एसटी'
 water:
   - at: 'top'
     text: 'The tank by the ladder near the big cave has drinkable water, and there is a cold-water tank beside the Mahadev temple.'
@@ -104,7 +117,9 @@ walk:
       - { url: 'https://durgbharari.in/vikatgad/', checked: '2026-12-24' }
 checks:
   - about: 'stay'
-    text: 'How many can sleep in the caves: the Marathi Trekshitiz page and Durgbharari say the big cave holds about 50 (with rats at night); the English Trekshitiz page says disciples occupy the cave and about 10 fit in a cavern nearby'
+    text: 'The Marathi page of Trekshitiz and Durgbharari say the big cave sleeps about 50, with rats at night. The English page of Trekshitiz says disciples live in that cave and about 10 people fit in a smaller one nearby.'
+    textMr: 'ट्रेकक्षितिजचे मराठी पान आणि दुर्गभरारीनुसार मोठ्या गुहेत सुमारे 50 जण राहू शकतात, पण रात्री उंदीर असतात. ट्रेकक्षितिजच्या इंग्रजी पानानुसार त्या गुहेत शिष्य राहतात आणि जवळच्या कपारीत सुमारे 10 जण मावतात.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने और दुर्गभरारी के अनुसार बड़ी गुफा में लगभग 50 लोग ठहर सकते हैं, पर रात में चूहे होते हैं. ट्रेकक्षितिज के अंग्रेज़ी पन्ने के अनुसार उस गुफा में शिष्य रहते हैं और पास की खोह में लगभग 10 लोग आ सकते हैं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peb-fort',

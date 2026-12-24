@@ -1,3 +1,8 @@
+short:
+  stay:
+    text: 'No stay on top'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
 months:
   best: [7, 3]
   sources:
@@ -59,7 +64,9 @@ walk:
       - { url: 'https://durgbharari.in/chambhargad/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'The Marathi Trekshitiz page says the fort has drinkable water; the English page says the tank water is not fit to drink'
+    text: 'The Marathi page of Trekshitiz says there is drinking water on the fort. Its English page says the tank water is not fit to drink.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावर पिण्यायोग्य पाणी आहे. त्यांच्या इंग्रजी पानानुसार टाक्यातले पाणी पिण्यायोग्य नाही.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार किले पर पीने लायक पानी है. उसके अंग्रेज़ी पन्ने के अनुसार टंकी का पानी पीने लायक नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chambhargad-fort',

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No water on top'
+    textMr: 'गडावर पाणी नाही'
+    textHi: 'किले पर पानी नहीं'
+  stay:
+    text: 'Lodging in Velneshwar and Hedvi'
+    textMr: 'वेळणेश्वर आणि हेदवी येथे सोय'
+    textHi: 'वेलणेश्वर और हेदवी में व्यवस्था'
+  reach:
+    text: 'ST bus to Narvan, then rickshaw 6 km'
+    textMr: 'एसटीने नरवण, मग रिक्षाने 6 किमी'
+    textHi: 'एसटी से नरवण, फिर रिक्शा से 6 किमी'
 water:
   - at: 'top'
     has: false

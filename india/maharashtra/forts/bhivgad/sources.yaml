@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No stay on top, possible in Vadap'
+    textMr: 'गडावर नाही, वदप गावात सोय होऊ शकते'
+    textHi: 'किले पर नहीं, वदप गाँव में ठहरना संभव'
+  reach:
+    text: 'Taxi or rickshaw from Karjat to Vadap'
+    textMr: 'कर्जतहून वदपला टॅक्सी किंवा रिक्षा'
+    textHi: 'कर्जत से वदप तक टैक्सी या रिक्शा'
 months:
   best: [1, 12]
   sources:
@@ -76,7 +85,9 @@ walk:
         }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says the tanks hold water until January or February (English page: till January); Durgbharari says three cisterns hold water all year and only the underground cistern is drinkable; a blogger advises not to drink it.'
+    text: 'Trekshitiz says the tanks hold water until January or February (its English page says January). Durgbharari says three cisterns hold water all year, but only the underground one is drinkable. The blog Life of Aash advises not to drink it.'
+    textMr: 'ट्रेकक्षितिजनुसार टाक्यांत जानेवारी किंवा फेब्रुवारीपर्यंत पाणी असते (इंग्रजी पानावर जानेवारीपर्यंत). दुर्गभरारीनुसार तीन टाक्यांत वर्षभर पाणी असते, पण फक्त भूमिगत टाक्याचे पिण्यायोग्य आहे. लाइफ ऑफ आश ब्लॉग हे पाणी पिऊ नका असे सांगतो.'
+    textHi: 'ट्रेकक्षितिज के अनुसार टंकियों में जनवरी या फरवरी तक पानी रहता है (अंग्रेज़ी पन्ने पर जनवरी तक). दुर्गभरारी के अनुसार तीन टंकियों में साल भर पानी रहता है, पर सिर्फ़ भूमिगत टंकी का पीने लायक है. लाइफ ऑफ आश ब्लॉग यह पानी न पीने की सलाह देता है.'
     sources:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad', checked: '2026-12-24' }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=bhivgad', checked: '2026-12-24' }

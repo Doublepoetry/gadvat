@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'Cave and temple on top, 4 to 5 people'
+    textMr: 'गडावर गुहा आणि देऊळ, 4 ते 5 जण'
+    textHi: 'किले पर गुफा और मंदिर, 4 से 5 लोग'
+  reach:
+    text: 'Bus from Igatpuri or Ghoti to Kavnai'
+    textMr: 'इगतपुरी किंवा घोटीहून कावनईकडे बस'
+    textHi: 'इगतपुरी या घोटी से कावनई की बस'
 months:
   best: [7, 3]
   sources:
@@ -66,7 +75,9 @@ reach:
         }
 checks:
   - about: 'water'
-    text: 'The cistern on top is drinkable until March (Trekshitiz Marathi) or until April (Trekshitiz English); Mumbai Trekkers says the water on top is not potable at times.'
+    text: 'Trekshitiz says the cistern on top is drinkable until March on its Marathi page, and until April on its English page. Mumbai Trekkers says the water on top is sometimes not drinkable.'
+    textMr: 'गडावरील टाक्याचे पाणी ट्रेकक्षितिजच्या मराठी पानानुसार मार्चपर्यंत, तर इंग्रजी पानानुसार एप्रिलपर्यंत पिण्यायोग्य असते. मुंबई ट्रेकर्सनुसार गडावरील पाणी कधीकधी पिण्यायोग्य नसते.'
+    textHi: 'किले की टंकी का पानी ट्रेकक्षितिज के मराठी पेज के अनुसार मार्च तक और अंग्रेज़ी पेज के अनुसार अप्रैल तक पीने लायक रहता है. मुंबई ट्रेकर्स के अनुसार किले का पानी कभी-कभी पीने लायक नहीं होता.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kavnai-fort',

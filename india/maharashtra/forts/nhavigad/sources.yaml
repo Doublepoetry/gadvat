@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Only one drinkable tank, on the way up'
+    textMr: 'पिण्याचे एकच टाके, चढाईच्या वाटेवर'
+    textHi: 'पीने की एक ही टंकी, चढ़ाई के रास्ते पर'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
+  reach:
+    text: 'ST bus only as far as Bhilwadi'
+    textMr: 'एसटी फक्त भिलवाडीपर्यंत'
+    textHi: 'एसटी सिर्फ़ भिलवाडी तक'
 water:
   - at: 'way'
     text: 'On the ridge up, a rock-cut tank just past the Saptashrungi carving holds drinkable water, the only drinking source on the fort.'

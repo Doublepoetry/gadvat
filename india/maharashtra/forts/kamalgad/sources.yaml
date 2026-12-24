@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'None on top, spring tank on the way'
+    textMr: 'गडावर पाणी नाही, वाटेत झऱ्याचे टाके'
+    textHi: 'किले पर पानी नहीं, रास्ते में झरना'
+  stay:
+    text: 'No stay on top, temple on the plateau'
+    textMr: 'गडावर सोय नाही, माचीवर मंदिर'
+    textHi: 'किले पर व्यवस्था नहीं, माची पर मंदिर'
+  reach:
+    text: 'ST bus from Wai to Vasole'
+    textMr: 'वाईहून वासोळेला एसटी'
+    textHi: 'वाई से वासोळे की एसटी'
 water:
   - at: 'top'
     has: false
@@ -54,7 +67,7 @@ food:
           checked: '2026-12-24'
         }
 stay:
-  - at: 'top'
+  - at: 'way'
     text: 'There is nowhere to stay on the fort top; the Gorakhnath temple on the plateau below can be slept in.'
     textMr: 'गडमाथ्यावर राहण्याची सोय नाही; खालच्या माचीवरील गोरखनाथ मंदिरात राहता येते.'
     textHi: 'गढ़ के ऊपर ठहरने की व्यवस्था नहीं है; नीचे की माची के गोरखनाथ मंदिर में ठहर सकते हैं.'
@@ -63,7 +76,7 @@ stay:
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
           checked: '2026-12-24'
         }
-  - at: 'top'
+  - at: 'way'
     text: 'The villager living on the plateau below the fort can arrange a night stay and food for a charge.'
     textMr: 'गडाखालील माचीवर राहणारा गावकरी शुल्क घेऊन मुक्काम आणि जेवणाची व्यवस्था करू शकतो.'
     textHi: 'गढ़ के नीचे की माची पर रहने वाला ग्रामीण शुल्क लेकर रात रुकने और खाने का इंतज़ाम कर सकता है.'
@@ -150,7 +163,9 @@ walk:
         }
 checks:
   - about: 'stay'
-    text: 'Gorakhnath temple capacity: Trekshitiz says 5 to 6 people, Durgbharari says 10 to 12 in the temple and courtyard.'
+    text: 'Trekshitiz says the Gorakhnath temple holds 5 to 6 people. Durgbharari says 10 to 12 fit in the temple and its courtyard.'
+    textMr: 'ट्रेकक्षितिजनुसार गोरखनाथ मंदिरात 5 ते 6 जण राहू शकतात. दुर्गभरारीनुसार मंदिर आणि अंगणात मिळून 10 ते 12 जण राहू शकतात.'
+    textHi: 'ट्रेकक्षितिज के अनुसार गोरखनाथ मंदिर में 5 से 6 लोग ठहर सकते हैं. दुर्गभरारी के अनुसार मंदिर और आँगन में मिलाकर 10 से 12 लोग ठहर सकते हैं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',

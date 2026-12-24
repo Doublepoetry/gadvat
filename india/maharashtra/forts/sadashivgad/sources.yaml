@@ -1,3 +1,8 @@
+short:
+  water:
+    text: 'Temple well on top, drinkable all year'
+    textMr: 'मंदिराच्या विहिरीत वर्षभर पिण्याचे पाणी'
+    textHi: 'मंदिर के कुएँ में साल भर पीने का पानी'
 water:
   - at: 'top'
     text: 'The well in the courtyard of the Mahadev temple on the fort has drinking water all year.'
@@ -65,7 +70,9 @@ walk:
       - { url: 'https://durgbharari.in/sadashivgad/', checked: '2026-12-24' }
 checks:
   - about: 'stay'
-    text: 'The temple on the fort sleeps 25 on the Trekshitiz Marathi page, 10 to 12 on its English page, and 15 to 20 on Durgbharari.'
+    text: 'For the temple on the fort, the Marathi page of Trekshitiz says it sleeps 25 and its English page says 10 to 12. Durgbharari says 15 to 20.'
+    textMr: 'गडावरील मंदिरात ट्रेकक्षितिजच्या मराठी पानानुसार 25 जण राहू शकतात, तर इंग्रजी पानानुसार 10 ते 12. दुर्गभरारीनुसार 15 ते 20.'
+    textHi: 'किले के मंदिर में ट्रेकक्षितिज के मराठी पन्ने के अनुसार 25 लोग ठहर सकते हैं, और अंग्रेज़ी पन्ने के अनुसार 10 से 12. दुर्गभरारी के अनुसार 15 से 20.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sadashivgad-fort',

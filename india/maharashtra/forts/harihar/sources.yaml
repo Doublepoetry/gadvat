@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Drinking water on top all year'
+    textMr: 'गडावर बारमाही पिण्याचे पाणी'
+    textHi: 'किले पर साल भर पीने का पानी'
+  stay:
+    text: 'Building on top for 10 to 12 people'
+    textMr: 'गडावरील इमारतीत 10 ते 12 जण'
+    textHi: 'किले की इमारत में 10 से 12 लोग'
+  access:
+    text: 'May be shut, permit needed'
+    textMr: 'गड बंद असू शकतो, परवानगी लागते'
+    textHi: 'किला बंद हो सकता है, अनुमति ज़रूरी'
+  reach:
+    text: 'Bus from Igatpuri to Nirgudpada'
+    textMr: 'इगतपुरीहून निरगुडपाड्याला बस'
+    textHi: 'इगतपुरी से निरगुडपाडा की बस'
 water:
   - at: 'top'
     text: 'Tanks on the fort hold drinking water all year; the pond by the temple and one cistern near the two-room building are drinkable.'
@@ -139,7 +156,9 @@ checks:
           checked: '2026-12-24'
         }
   - about: 'access'
-    text: 'Forest department closed the fort to all visitors from 2026-08-20 until further order (fog, slippery steps). No report of reopening was found; it may have ended after the monsoon.'
+    text: 'Deshdoot and Lokmat say the forest department closed the fort to all visitors from 20 August 2026 until further orders, because of fog and slippery steps. No report of it reopening is known, though the closure may have ended after the monsoon.'
+    textMr: 'देशदूत आणि लोकमतनुसार धुके आणि निसरड्या पायऱ्यांमुळे वन विभागाने 20 ऑगस्ट 2026 पासून पुढील आदेशापर्यंत किल्ला सर्व पर्यटकांसाठी बंद केला. तो पुन्हा उघडल्याची बातमी मिळालेली नाही, पण पावसाळ्यानंतर बंदी संपली असू शकते.'
+    textHi: 'देशदूत और लोकमत के अनुसार कोहरे और फिसलन भरी सीढ़ियों के कारण वन विभाग ने 20 अगस्त 2026 से अगले आदेश तक किला सभी पर्यटकों के लिए बंद किया. इसके फिर खुलने की खबर नहीं मिली, पर बरसात के बाद रोक हट गई हो सकती है.'
     sources:
       - {
           url: 'https://www.lokmat.com/nashik/harihar-fort-closed-for-tourists-indefinitely-due-to-safety-concerns-a-a1001/',
@@ -150,7 +169,9 @@ checks:
           checked: '2026-12-24'
         }
   - about: 'access'
-    text: 'Free Press Journal (2026-07-17) speaks of official forest department fees without an amount; a 2024 trek guide says there is no entry fee.'
+    text: 'The Free Press Journal of 17 July 2026 speaks of official forest department fees but gives no amount. A 2024 trek guide on Mumbai Hikers says there is no entry fee.'
+    textMr: 'फ्री प्रेस जर्नलच्या 17 जुलै 2026 च्या बातमीत वन विभागाच्या अधिकृत शुल्काचा उल्लेख आहे, पण रक्कम दिलेली नाही. मुंबई हायकर्सच्या 2024 च्या ट्रेक माहितीनुसार प्रवेश शुल्क नाही.'
+    textHi: 'फ्री प्रेस जर्नल की 17 जुलाई 2026 की खबर में वन विभाग के आधिकारिक शुल्क का ज़िक्र है, पर रकम नहीं दी है. मुंबई हाइकर्स की 2024 की ट्रेक गाइड के अनुसार प्रवेश शुल्क नहीं है.'
     sources:
       - {
           url: 'https://www.freepressjournal.in/pune/nashik-forest-department-imposes-strict-curbs-at-harihar-fort-waterfalls-after-tourist-attack-near-bhavli-dam',

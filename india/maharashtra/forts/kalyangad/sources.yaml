@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Cave water on top, drinkable all year'
+    textMr: 'गडावरील भुयारात बारमाही पिण्याचे पाणी'
+    textHi: 'किले की सुरंग में साल भर पीने का पानी'
+  stay:
+    text: 'Large hall on top for 50 to 60 people'
+    textMr: 'गडावर मोठे सभागृह, 50 ते 60 जण'
+    textHi: 'किले पर बड़ा हॉल, 50 से 60 लोग'
+  access:
+    text: 'Gates shut after 5 pm'
+    textMr: 'संध्याकाळी 5 नंतर दरवाजे बंद'
+    textHi: 'शाम 5 बजे के बाद दरवाज़े बंद'
+  reach:
+    text: 'Bus from Satara to Nandgiri'
+    textMr: 'साताऱ्याहून नांदगिरीला बस'
+    textHi: 'सातारा से नांदगिरी की बस'
 water:
   - at: 'top'
     text: 'The water in the tunnel cave on the fort is drinkable and lasts all year; it is also pumped to a tank near the ashram.'

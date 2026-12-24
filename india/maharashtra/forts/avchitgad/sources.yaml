@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No place to stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
+  reach:
+    text: 'Bus from Roha to Pingalsai or Medha'
+    textMr: 'रोह्याहून पिंगळसई किंवा मेढ्याला बस'
+    textHi: 'रोहा से पिंगळसई या मेढा तक बस'
 food:
   - at: 'top'
     has: false
@@ -92,7 +101,9 @@ walk:
         }
 checks:
   - about: 'water'
-    text: 'Trekshitiz (Marathi) says a tank on the fort has drinking water all year and Wikipedia calls 6 small cisterns potable; Durgbharari says there is no potable water on the fort (one tank only after filtering) and a 2017 visitor found the tanks not drinkable.'
+    text: "Trekshitiz (Marathi page) says a tank on the fort has drinking water all year, and Wikipedia calls 6 small cisterns drinkable. Durgbharari says there is no drinking water, except in one tank after filtering. The blog Merwyn's Rucksack (2017) found the tanks not drinkable."
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावरील एका टाक्यात वर्षभर पिण्याचे पाणी असते, आणि विकिपीडियानुसार 6 लहान टाक्यांचे पाणी पिण्यायोग्य आहे. दुर्गभरारीनुसार गडावर पिण्याचे पाणी नाही, फक्त एका टाक्यातले गाळून पिता येते. मर्विन्स रकसॅक ब्लॉगला (2017) टाक्यांचे पाणी पिण्यायोग्य वाटले नाही.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार किले की एक टंकी में साल भर पीने का पानी रहता है, और विकिपीडिया के अनुसार 6 छोटी टंकियों का पानी पीने लायक है. दुर्गभरारी के अनुसार किले पर पीने का पानी नहीं है, सिर्फ़ एक टंकी का छानकर पी सकते हैं. मर्विन्स रकसैक ब्लॉग (2017) को टंकियों का पानी पीने लायक नहीं लगा.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
@@ -105,7 +116,9 @@ checks:
           checked: '2026-12-24'
         }
   - about: 'water'
-    text: "Wikipedia says the well ('Haud') where the Medha route starts has potable water; a 2017 visitor says the water in the two wells there is not drinkable."
+    text: "Wikipedia says the well where the Medha route starts has drinkable water. The blog Merwyn's Rucksack (2017) says the water in the two wells there is not drinkable."
+    textMr: 'विकिपीडियानुसार मेढ्याची वाट सुरू होते तिथल्या विहिरीचे पाणी पिण्यायोग्य आहे. मर्विन्स रकसॅक ब्लॉगनुसार (2017) तिथल्या दोन्ही विहिरींचे पाणी पिण्यायोग्य नाही.'
+    textHi: 'विकिपीडिया के अनुसार मेढा का रास्ता जहाँ शुरू होता है, वहाँ के कुएँ का पानी पीने लायक है. मर्विन्स रकसैक ब्लॉग (2017) के अनुसार वहाँ के दोनों कुओं का पानी पीने लायक नहीं है.'
     sources:
       - { url: 'https://en.wikipedia.org/wiki/Avchitgad', checked: '2026-12-24' }
       - {

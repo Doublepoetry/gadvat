@@ -1,3 +1,8 @@
+short:
+  reach:
+    text: 'Bus to Dugad phata in 2018, 4 km walk'
+    textMr: 'दुगाड फाट्याला 2018 मध्ये बस, 4 किमी चाल'
+    textHi: 'दुगाड फाटे तक 2018 में बस, 4 किमी पैदल'
 guide:
   needed: true
   text: 'From Mohili a guide is needed, because the path forks and trees and grass have grown over it.'
@@ -47,7 +52,9 @@ walk:
         }
 checks:
   - about: 'water'
-    text: 'Durgbharari says a spring below the gorge is the only drinking water on the fort, all year; a 2018 monsoon trip report drank from a cistern on top.'
+    text: 'Durgbharari says a spring below the gorge is the only drinking water on the fort, and it lasts all year. A 2018 monsoon trip report on the Travelnew blog says they drank from a cistern on top.'
+    textMr: 'दुर्गभरारीनुसार घळीखालचा झरा हेच गडावरील एकमेव पिण्याचे पाणी आहे आणि ते वर्षभर असते. ट्रॅव्हलन्यू ब्लॉगवरील 2018 च्या पावसाळी भटकंतीच्या लेखात माथ्यावरील टाक्याचे पाणी प्यायल्याचे लिहिले आहे.'
+    textHi: 'दुर्गभरारी के अनुसार घाटी के नीचे का झरना ही गढ़ पर पीने का एकमात्र पानी है और वह साल भर रहता है. ट्रैवलन्यू ब्लॉग के 2018 के बरसाती सफ़र के लेख में ऊपर की टंकी का पानी पीने की बात लिखी है.'
     sources:
       - { url: 'https://durgbharari.in/gumtara/', checked: '2026-12-24' }
       - {

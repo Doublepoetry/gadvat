@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No water on the fort'
+    textMr: 'किल्ल्यावर पाणी नाही'
+    textHi: 'किले पर पानी नहीं'
+  stay:
+    text: 'No stay on top, places in Velas'
+    textMr: 'किल्ल्यावर सोय नाही, वेळासमध्ये आहे'
+    textHi: 'किले पर नहीं, वेळास में ठहर सकते हैं'
+  reach:
+    text: 'Ferry from Bagmandala to Bankot'
+    textMr: 'बागमांडल्याहून बाणकोटला फेरीबोट'
+    textHi: 'बागमांडला से बाणकोट तक फेरी नाव'
 water:
   - at: 'top'
     has: false

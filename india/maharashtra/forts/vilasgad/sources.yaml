@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking water at the temple on top'
+    textMr: 'गडावरील मंदिरात पिण्याचे पाणी'
+    textHi: 'किले के मंदिर में पीने का पानी'
+  stay:
+    text: 'Temple on top, for 25 people'
+    textMr: 'गडावरील मंदिरात 25 जण'
+    textHi: 'किले के मंदिर में 25 लोग'
+  reach:
+    text: 'ST bus from Walwa, Islampur or Karad'
+    textMr: 'वाळवा, इस्लामपूर, कराडहून एसटी'
+    textHi: 'वाळवा, इस्लामपूर, कराड से एसटी'
 water:
   - at: 'top'
     text: 'There is drinking water on the fort; water from a cistern is pumped to the temple for drinking.'

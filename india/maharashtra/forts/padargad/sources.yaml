@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'None on top, well on way until January'
+    textMr: 'गडावर नाही, वाटेत विहीर जानेवारीपर्यंत'
+    textHi: 'ऊपर नहीं, रास्ते का कुआँ जनवरी तक'
+  stay:
+    text: 'Caves on top, a home in Khandas'
+    textMr: 'गडावर गुहा, खांडसमध्ये एका घरी'
+    textHi: 'किले पर गुफाएँ, खांडस में एक घर में'
+  reach:
+    text: 'ST bus from Karjat to Khandas'
+    textMr: 'कर्जतहून खांडसला एसटी'
+    textHi: 'कर्जत से खांडस तक एसटी'
 water:
   - at: 'way'
     text: 'The well in Ganesh ghat, on the way up from Khandas, has water until January or February.'
@@ -139,7 +152,9 @@ walk:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=padargad-fort', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'A forest-department order reported on 3 August 2024 shut the whole Khandas to Bhimashankar route, which the Padargad approach uses, until 30 September 2024. That order has ended; no page found confirms it repeats every monsoon.'
+    text: 'The Bridge Chronicle reported on 3 August 2024 that the forest department had shut the whole Khandas to Bhimashankar route, which leads to Padargad too, until 30 September 2024. That order has ended, and it is not confirmed that it returns every monsoon.'
+    textMr: 'द ब्रिज क्रॉनिकलने 3 ऑगस्ट 2024 रोजी दिलेल्या बातमीनुसार वन विभागाने खांडस-भीमाशंकर हा संपूर्ण मार्ग 30 सप्टेंबर 2024 पर्यंत बंद केला होता; पदरगडाची वाटही त्यावरूनच जाते. तो आदेश संपला आहे; दर पावसाळ्यात तो निघतो का, याची खात्री नाही.'
+    textHi: 'द ब्रिज क्रॉनिकल की 3 अगस्त 2024 की ख़बर के अनुसार वन विभाग ने खांडस से भीमाशंकर का पूरा रास्ता 30 सितंबर 2024 तक बंद किया था; पदरगड का रास्ता भी उसी से जाता है. वह आदेश ख़त्म हो चुका है; हर बरसात में ऐसा होता है या नहीं, इसकी पुष्टि नहीं है.'
     sources:
       - {
           url: 'https://www.thebridgechronicle.com/news/bhimashankar-trails-closed-for-tourism-until-september-30',
@@ -155,7 +170,9 @@ checks:
           checked: '2026-12-24'
         }
   - about: 'reach'
-    text: 'Trekshitiz puts Khandas about 14 km from Karjat; Durgbharari says 32 km from Karjat station.'
+    text: 'Trekshitiz says Khandas is about 14 km from Karjat. Durgbharari says it is 32 km from Karjat station.'
+    textMr: 'ट्रेकक्षितिजनुसार खांडस कर्जतपासून सुमारे 14 किमी आहे. दुर्गभरारीनुसार ते कर्जत स्थानकापासून 32 किमी आहे.'
+    textHi: 'ट्रेकक्षितिज के अनुसार खांडस कर्जत से लगभग 14 किमी है. दुर्गभरारी के अनुसार वह कर्जत स्टेशन से 32 किमी है.'
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=padargad-fort', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/padargad/', checked: '2026-12-24' }

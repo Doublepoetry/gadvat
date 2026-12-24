@@ -1,3 +1,8 @@
+short:
+  stay:
+    text: 'No stay on the fort or in the village'
+    textMr: 'गडावर किंवा गावात राहण्याची सोय नाही'
+    textHi: 'किले पर या गाँव में ठहरने की जगह नहीं'
 months:
   best: [1, 12]
   sources:
@@ -69,7 +74,9 @@ walk:
       - { url: 'https://durgbharari.in/thalner/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz Marathi says there is no water facility on the fort; Durgbharari says two wells on the fort still hold water (not said to be drinkable).'
+    text: 'Trekshitiz says there is no water on the fort. Durgbharari says two wells there still hold water, but not whether it is fit to drink.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावर पाण्याची सोय नाही. दुर्गभरारीनुसार गडावरील दोन विहिरींत अजून पाणी आहे, पण ते पिण्यायोग्य आहे का हे सांगितलेले नाही.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर पानी की व्यवस्था नहीं है. दुर्गभरारी के अनुसार वहाँ के दो कुओं में अब भी पानी है, पर वह पीने लायक है या नहीं, यह नहीं बताया.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Thalner-fort',

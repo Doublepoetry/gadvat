@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Water in tanks on top all year'
+    textMr: 'गडावरील टाक्यांत वर्षभर पाणी'
+    textHi: 'किले की टंकियों में साल भर पानी'
+  stay:
+    text: 'Vitthal temple in Dehri village'
+    textMr: 'देहरी गावातील विठ्ठल मंदिरात'
+    textHi: 'देहरी गाँव के विठ्ठल मंदिर में'
+  access:
+    text: 'Closed 4 July to 3 September in 2026'
+    textMr: '2026 मध्ये 4 जुलै ते 3 सप्टेंबर बंद'
+    textHi: '2026 में 4 जुलाई से 3 सितंबर तक बंद'
+  reach:
+    text: 'ST bus from Murbad to Dehri'
+    textMr: 'मुरबाडहून देहरीला एसटी'
+    textHi: 'मुरबाड से देहरी की एसटी'
 water:
   - at: 'top'
     text: 'Rock-cut cisterns on the fort hold water all year.'
@@ -130,7 +147,9 @@ checks:
         }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Gorakhgad', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'The cave on the fort holds 20 to 25 people on Trekshitiz and 50 on Durgbharari.'
+    text: 'Trekshitiz says the cave on the fort holds 20 to 25 people. Durgbharari says 50.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावरील गुहेत 20 ते 25 जण राहू शकतात. दुर्गभरारीनुसार 50 जण.'
+    textHi: 'ट्रेकक्षितिज के अनुसार गढ़ की गुफा में 20 से 25 लोग ठहर सकते हैं. दुर्गभरारी के अनुसार 50 लोग.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gorakhgad',
@@ -138,7 +157,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/gorakhgad/', checked: '2026-12-24' }
   - about: 'water'
-    text: 'Which tanks are drinkable: Trekshitiz says the three tanks near the cave; Durgbharari says the tank near the cave is not drinkable and one to its left is.'
+    text: 'Trekshitiz says the three tanks near the cave are drinkable. Durgbharari says the tank near the cave is not drinkable, but one to its left is.'
+    textMr: 'ट्रेकक्षितिजनुसार गुहेजवळच्या तीन टाक्यांचे पाणी पिण्यायोग्य आहे. दुर्गभरारीनुसार गुहेजवळच्या टाक्याचे पाणी पिण्यायोग्य नाही, पण त्याच्या डावीकडील एका टाक्याचे आहे.'
+    textHi: 'ट्रेकक्षितिज के अनुसार गुफा के पास की तीन टंकियों का पानी पीने लायक है. दुर्गभरारी के अनुसार गुफा के पास की टंकी का पानी पीने लायक नहीं, पर उसके बाईं ओर की एक टंकी का है.'
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Gorakhgad', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/gorakhgad/', checked: '2026-12-24' }

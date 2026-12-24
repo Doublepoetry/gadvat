@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No drinking water outside the monsoon'
+    textMr: 'पावसाळा सोडून पिण्याचे पाणी नाही'
+    textHi: 'बरसात के अलावा पीने का पानी नहीं'
+  stay:
+    text: 'Temple on top, for 10 to 12 people'
+    textMr: 'गडावरील मंदिरात 10 ते 12 जण'
+    textHi: 'किले के मंदिर में 10 से 12 लोग'
+  reach:
+    text: 'ST bus from Karad to Talbid'
+    textMr: 'कराडहून तळबीडला एसटी'
+    textHi: 'कराड से तळबीड तक एसटी'
 water:
   - at: 'top'
     has: false

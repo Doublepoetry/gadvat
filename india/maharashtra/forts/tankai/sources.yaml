@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No drinking water on top'
+    textMr: 'गडावर पाण्याची सोय नाही'
+    textHi: 'किले पर पीने का पानी नहीं'
+  stay:
+    text: 'No stay on top'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
+  reach:
+    text: 'ST bus to Ankai turn, then walk 1 km'
+    textMr: 'एसटीने अंकाई फाटा, मग 1 किमी चालत'
+    textHi: 'एसटी से अंकाई फाटा, फिर 1 किमी पैदल'
 water:
   - at: 'top'
     has: false

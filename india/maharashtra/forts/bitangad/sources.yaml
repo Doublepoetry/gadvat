@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No stay on top, temple in Bitangwadi'
+    textMr: 'किल्ल्यावर नाही, बितंगवाडीतील मंदिरात'
+    textHi: 'किले पर नहीं, बितंगवाडी के मंदिर में'
+  reach:
+    text: 'ST bus from Sinnar to Bitka, 3 a day'
+    textMr: 'सिन्नरहून बितकाला दिवसाला 3 एसटी'
+    textHi: 'सिन्नर से बितका तक दिन में 3 एसटी'
 food:
   - at: 'top'
     has: false
@@ -116,7 +125,9 @@ checks:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=bitangad-fort', checked: '2026-12-24' }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=bitangad-fort', checked: '2026-12-24' }
   - about: 'water'
-    text: 'Trekshitiz says there is no water on the fort; Durgbharari (2020) says none of the cisterns is potable but villagers hold back rainwater for drinking, which lasts only until January.'
+    text: 'Trekshitiz says there is no water on the fort. Durgbharari (2020) says no cistern is drinkable, but villagers hold back rainwater for drinking, which lasts only until January.'
+    textMr: 'ट्रेकक्षितिजनुसार किल्ल्यावर पाणी नाही. दुर्गभरारीनुसार (2020) एकाही टाक्याचे पाणी पिण्यायोग्य नाही, पण गावकरी पिण्यासाठी पावसाचे पाणी अडवून ठेवतात आणि ते जानेवारीपर्यंतच टिकते.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर पानी नहीं है. दुर्गभरारी (2020) के अनुसार किसी टंकी का पानी पीने लायक नहीं है, पर गाँव वाले पीने के लिए बारिश का पानी रोककर रखते हैं, जो जनवरी तक ही चलता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bitangad-fort',

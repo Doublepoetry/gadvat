@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Cistern by the entrance, all year'
+    textMr: 'प्रवेशद्वाराजवळ टाक्यात बारमाही'
+    textHi: 'प्रवेश द्वार के पास टंकी में साल भर'
+  stay:
+    text: 'Umbardi temple, or ask villagers in Jite'
+    textMr: 'उंबर्डीत मंदिर, जितेत गावकऱ्यांकडे'
+    textHi: 'उंबर्डी का मंदिर या जिते के गाँववाले'
+  reach:
+    text: 'Bus from Mangaon to Jite'
+    textMr: 'माणगावहून जितेला बस'
+    textHi: 'माणगाव से जिते की बस'
 water:
   - at: 'top'
     text: 'A perennial drinking-water cistern lies on the left just before the fort entrance.'
@@ -165,7 +178,9 @@ checks:
         }
       - { url: 'https://en.wikipedia.org/wiki/Kurdugad', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Trekshitiz English says a hollow on the fort can be used to stay; Trekshitiz Marathi says there is no place to stay on the fort.'
+    text: 'Trekshitiz in English says a hollow on the fort can be used to stay. Its Marathi page says there is no place to stay on the fort.'
+    textMr: 'ट्रेकक्षितिजच्या इंग्रजी पानानुसार गडावरील एका कपारीत राहता येते. त्याच्या मराठी पानानुसार गडावर राहण्याची सोय नाही.'
+    textHi: 'ट्रेकक्षितिज के अंग्रेज़ी पेज के अनुसार किले की एक खोह में रुक सकते हैं. उसके मराठी पेज के अनुसार किले पर ठहरने की जगह नहीं है.'
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Kurdugad-fort', checked: '2026-12-24' }
       - {

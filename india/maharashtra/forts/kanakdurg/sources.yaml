@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'No water on top, get it in Harnai'
+    textMr: 'गडावर पाणी नाही, हर्णै गावात मिळते'
+    textHi: 'किले पर पानी नहीं, हर्णै गाँव में है'
+  stay:
+    text: 'No stay on top, lodging in Harnai'
+    textMr: 'गडावर नाही, हर्णै गावात सोय'
+    textHi: 'किले पर नहीं, हर्णै गाँव में व्यवस्था'
 water:
   - at: 'top'
     has: false

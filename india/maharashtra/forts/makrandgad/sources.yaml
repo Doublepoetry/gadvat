@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'None to drink on top, fill at Ghonaspur'
+    textMr: 'गडावर नाही, घोणसपूर गावात भरून घ्या'
+    textHi: 'किले पर नहीं, घोणसपूर गाँव में भर लें'
+  stay:
+    text: 'Temple in Ghonaspur village'
+    textMr: 'घोणसपूर गावातील मंदिरात'
+    textHi: 'घोणसपूर गाँव के मंदिर में'
+  access:
+    text: 'Vegetarian village, no meat allowed'
+    textMr: 'घोणसपूर शाकाहारी, मांसाहारास मनाई'
+    textHi: 'घोणसपूर शाकाहारी, मांसाहार मना'
+  reach:
+    text: 'Mahabaleshwar ST bus towards Chaturbet'
+    textMr: 'महाबळेश्वरहून चतुर्बेटकडे एसटी'
+    textHi: 'महाबळेश्वर से चतुर्बेट की ओर एसटी'
 water:
   - at: 'top'
     has: false
@@ -42,7 +59,7 @@ food:
     sources:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
 stay:
-  - at: 'top'
+  - at: 'way'
     text: 'The Mallikarjun temple at Ghonaspur, on the machi, sleeps 20 people.'
     textMr: 'माचीवरील घोणसपूरच्या मल्लिकार्जुन मंदिरात 20 जणांची राहण्याची सोय होते.'
     textHi: 'माची पर घोणसपूर के मल्लिकार्जुन मंदिर में 20 लोग ठहर सकते हैं.'
@@ -105,7 +122,9 @@ walk:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
 checks:
   - about: 'reach'
-    text: 'Distances differ: Trekshitiz has Chaturbet 37 km from Mahabaleshwar and the track to Ghonaspur 4 km; Durgbharari has 31 km and 6 km.'
+    text: 'Trekshitiz puts Chaturbet 37 km from Mahabaleshwar and the track to Ghonaspur at 4 km. Durgbharari says 31 km and 6 km.'
+    textMr: 'ट्रेकक्षितिजनुसार चतुर्बेट महाबळेश्वरपासून 37 किमी आणि तिथून घोणसपूरचा कच्चा रस्ता 4 किमी आहे. दुर्गभरारीनुसार ही अंतरे 31 किमी आणि 6 किमी आहेत.'
+    textHi: 'ट्रेकक्षितिज के अनुसार चतुर्बेट महाबळेश्वर से 37 किमी है और वहाँ से घोणसपूर की कच्ची सड़क 4 किमी. दुर्गभरारी के अनुसार ये दूरियाँ 31 किमी और 6 किमी हैं.'
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Madhu', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/madhumakrandgad/', checked: '2026-12-24' }

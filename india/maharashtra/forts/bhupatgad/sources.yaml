@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No place to stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
+  reach:
+    text: 'Irregular ST bus from Jawhar to Zap'
+    textMr: 'जव्हारहून झापला एसटी, पण अनियमित'
+    textHi: 'जव्हार से झाप तक एसटी, पर अनियमित'
 months:
   best: [1, 12]
   sources:
@@ -74,7 +83,9 @@ walk:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=bhupatgad-fort', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says there is no drinking water on the fort; Durgbharari says one of the four rock-cut tanks has potable water'
+    text: 'Trekshitiz says there is no drinking water on the fort. Durgbharari says one of the four rock-cut tanks has drinkable water.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावर पिण्याचे पाणी नाही. दुर्गभरारीनुसार चार कातळकोरीव टाक्यांपैकी एकात पिण्यायोग्य पाणी आहे.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर पीने का पानी नहीं है. दुर्गभरारी के अनुसार चट्टान में खुदी चार टंकियों में से एक में पीने लायक पानी है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupatgad-fort',

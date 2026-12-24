@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking water from a cistern on top'
+    textMr: 'गडावर टाक्यात पिण्याचे पाणी'
+    textHi: 'किले पर टंकी में पीने का पानी'
+  stay:
+    text: 'Temple on the fort, sleeps 10'
+    textMr: 'गडावरील मंदिरात 10 जण'
+    textHi: 'किले के मंदिर में 10 लोग'
+  reach:
+    text: 'Bus only to Rethare Karkhana from Karad'
+    textMr: 'कराडहून रेठरे कारखान्यापर्यंतच बस'
+    textHi: 'कराड से रेठरे कारखाना तक ही बस'
 water:
   - at: 'top'
     text: 'There is drinking water on the fort, taken from a cistern.'
@@ -94,7 +107,9 @@ walk:
         }
 checks:
   - about: 'reach'
-    text: 'Driving to the top: Trekshitiz says a vehicle can go straight up by road; Durgbharari (2020) calls it an unpaved road with a paved one under construction; a 2017 Misalpav report says the track suits only motorbikes.'
+    text: 'Trekshitiz says a vehicle can drive straight up to the fort. Durgbharari (2020) says the road is unpaved, with a paved one being built, and a 2017 account on Misalpav says the track suits only motorbikes.'
+    textMr: 'ट्रेकक्षितिजनुसार वाहन रस्त्याने थेट गडावर जाते. दुर्गभरारीनुसार (2020) रस्ता कच्चा आहे आणि पक्क्या रस्त्याचे काम सुरू आहे; मिसळपाववरील 2017 च्या वर्णनानुसार ती वाट फक्त दुचाकीसाठी योग्य आहे.'
+    textHi: 'ट्रेकक्षितिज के अनुसार गाड़ी सड़क से सीधे किले पर जाती है. दुर्गभरारी (2020) के अनुसार सड़क कच्ची है और पक्की सड़क बन रही है; मिसळपाव के 2017 के विवरण के अनुसार वह रास्ता सिर्फ़ बाइक के लायक है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machindragad-fort',

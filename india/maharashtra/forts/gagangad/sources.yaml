@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Water available on the fort'
+    textMr: 'गडावर पाणी मिळते'
+    textHi: 'किले पर पानी मिलता है'
+  stay:
+    text: 'Possible in the bhakta niwas on top'
+    textMr: 'गडावरील भक्त निवासात राहता येऊ शकते'
+    textHi: 'किले के भक्त निवास में ठहरना संभव'
+  reach:
+    text: 'Regular bus, Kolhapur to Gaganbavda'
+    textMr: 'कोल्हापूरहून गगनबावड्याला नियमित बस'
+    textHi: 'कोल्हापुर से गगनबावडा नियमित बस'
 water:
   - at: 'top'
     text: 'Water is available on the fort.'
@@ -83,7 +96,9 @@ walk:
       - { url: 'https://durgbharari.in/gagangad/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'Trekshitiz and Durgbharari say the gates are open 5 am to 9 pm (shut 9 pm to 5 am); a 2017 Misalpav account says the math opens the fort only 9 am to 5 pm.'
+    text: 'Trekshitiz and Durgbharari say the gates are open from 5 am to 9 pm. A 2017 account on Misalpav says the math opens the fort only from 9 am to 5 pm.'
+    textMr: 'ट्रेकक्षितिज आणि दुर्गभरारीनुसार दरवाजे पहाटे 5 ते रात्री 9 उघडे असतात. मिसळपाववरील 2017 च्या लेखानुसार मठ सकाळी 9 ते संध्याकाळी 5 या वेळेतच गड उघडतो.'
+    textHi: 'ट्रेकक्षितिज और दुर्गभरारी के अनुसार दरवाज़े सुबह 5 से रात 9 बजे तक खुले रहते हैं. मिसळपाव के 2017 के लेख के अनुसार मठ सुबह 9 से शाम 5 बजे तक ही गढ़ खोलता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gagangad-fort',

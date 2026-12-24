@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No drinkable water on the fort'
+    textMr: 'किल्ल्यावर पिण्यायोग्य पाणी नाही'
+    textHi: 'किले पर पीने लायक पानी नहीं'
+  stay:
+    text: 'No stay on top, hotels in Mahur'
+    textMr: 'किल्ल्यावर नाही, माहूर गावात हॉटेल'
+    textHi: 'किले पर नहीं, माहूर गाँव में होटल'
+  reach:
+    text: 'Bus to Mahur from Kinwat or Nanded'
+    textMr: 'किनवट, नांदेडहून माहूरला बस'
+    textHi: 'किनवट, नांदेड से माहूर की बस'
 water:
   - at: 'top'
     has: false

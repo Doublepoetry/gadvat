@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'By the temple below the fort, all year'
+    textMr: 'गडाखालच्या मंदिराजवळ वर्षभर'
+    textHi: 'किले के नीचे मंदिर के पास साल भर'
+  stay:
+    text: 'No lodging near the fort'
+    textMr: 'किल्ल्याच्या परिसरात सोय नाही'
+    textHi: 'किले के आसपास ठहरने की सुविधा नहीं'
+  access:
+    text: 'Entry ₹10, temple shut from evening'
+    textMr: 'प्रवेश ₹10, मंदिर सायंकाळपासून बंद'
+    textHi: 'प्रवेश ₹10, मंदिर शाम से बंद'
+  reach:
+    text: 'ST bus to the foot of the fort'
+    textMr: 'किल्ल्याच्या पायथ्यापर्यंत एसटी'
+    textHi: 'किले की तलहटी तक एसटी'
 water:
   - at: 'base'
     text: 'The tank beside the old Vishnu temple, 5 minutes below the forest post, has drinking water all year.'

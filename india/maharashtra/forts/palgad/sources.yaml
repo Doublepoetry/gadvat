@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'No water on top, fill up in Kille Machi'
+    textMr: 'गडावर नाही, किल्ले माची गावात भरा'
+    textHi: 'किले पर नहीं, किल्ले माची गाँव में भरें'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
 water:
   - at: 'top'
     has: false

@@ -1,3 +1,12 @@
+short:
+  access:
+    text: 'No entry fee'
+    textMr: 'प्रवेश शुल्क नाही'
+    textHi: 'प्रवेश शुल्क नहीं'
+  reach:
+    text: 'Bus to Sewri depot, fort on east side'
+    textMr: 'शिवडी आगारापर्यंत बस, किल्ला पूर्वेला'
+    textHi: 'शिवड़ी डिपो तक बस, किला पूर्व की ओर'
 months:
   best: [1, 12]
   sources:
@@ -44,7 +53,9 @@ walk:
       - { url: 'https://durgbharari.in/shivdi/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'Only one page gives hours (6 am to 6 pm, a blog from 2010 updated 2025); search listings give other hours. No official page found.'
+    text: 'The blog Lemonicks (2010, updated 2025) says 6 am to 6 pm. Other listings give different hours, and no official hours were found.'
+    textMr: 'लेमनिक्स हा ब्लॉग (2010, 2025 मध्ये सुधारित) सकाळी 6 ते संध्याकाळी 6 म्हणतो. इतर ठिकाणी वेगळ्या वेळा दिल्या आहेत, आणि अधिकृत वेळ आढळली नाही.'
+    textHi: 'लेमनिक्स ब्लॉग (2010, 2025 में अपडेट) सुबह 6 से शाम 6 बजे कहता है. दूसरी जगहों पर अलग समय दिए हैं, और कोई आधिकारिक समय नहीं मिला.'
     sources:
       - { url: 'https://lemonicks.com/asia/india/mumbai/sewri-fort-mumbai/', checked: '2026-12-24' }
 notFound: ['water', 'rope', 'guide', 'food top', 'stay', 'airport', 'signal']

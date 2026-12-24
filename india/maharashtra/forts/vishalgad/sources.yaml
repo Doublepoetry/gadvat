@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking water tank by temple on top'
+    textMr: 'गडावर मंदिरासमोर पिण्यायोग्य टाके'
+    textHi: 'मंदिर के सामने टंकी में पीने का पानी'
+  stay:
+    text: 'School in Gajapur, 3 km away'
+    textMr: '3 किमीवरील गजापूरच्या शाळेत'
+    textHi: '3 किमी दूर गजापूर के विद्यालय में'
+  reach:
+    text: 'ST bus from Kolhapur to Vishalgad'
+    textMr: 'कोल्हापूरहून विशाळगडला एसटी'
+    textHi: 'कोल्हापुर से विशाळगड तक एसटी'
 water:
   - at: 'top'
     text: 'Water is available on the fort; the rock-cut tank in front of the Amruteshwar temple is drinkable.'
@@ -87,7 +100,9 @@ walk:
       - { url: 'https://durgbharari.in/vishalgad/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'After the July 2024 violence the fort was shut for about six months. A temporary order reported 2025-01-07 let visitors in from 10 am to 5 pm; a report of 2025-06-09 gives 9 am to 5 pm, with police checking every vehicle. No newer order was found, so the current hours are not known.'
+    text: 'Pudhari and Saamana report different hours after the violence of July 2024, when the fort was shut for about six months. A temporary order reported on 7 January 2025 gave 10 am to 5 pm; a report of 9 June 2025 gives 9 am to 5 pm, with police checking every vehicle. The hours today are not known.'
+    textMr: 'जुलै 2024 च्या हिंसाचारानंतर गड सुमारे सहा महिने बंद होता, आणि त्यानंतरच्या पुढारी आणि सामनाच्या बातम्यांत वेळा वेगळ्या आहेत. 7 जानेवारी 2025 च्या बातमीतील तात्पुरत्या आदेशानुसार सकाळी 10 ते संध्याकाळी 5, तर 9 जून 2025 च्या बातमीनुसार सकाळी 9 ते संध्याकाळी 5, आणि पोलीस प्रत्येक गाडी तपासतात. आजच्या वेळा माहीत नाहीत.'
+    textHi: 'जुलाई 2024 की हिंसा के बाद किला लगभग छह महीने बंद था, और उसके बाद की पुढारी और सामना की ख़बरों में समय अलग-अलग है. 7 जनवरी 2025 की ख़बर के अस्थायी आदेश में सुबह 10 से शाम 5, जबकि 9 जून 2025 की ख़बर में सुबह 9 से शाम 5, और पुलिस हर गाड़ी की जाँच करती है. आज का समय मालूम नहीं है.'
     sources:
       - {
           url: 'https://pudhari.news/maharashtra/kolhapur/vishalgad-fort-open-for-tourists-in-kolhapur',
@@ -98,7 +113,9 @@ checks:
           checked: '2026-12-24'
         }
   - about: 'stay'
-    text: 'Trekshitiz (undated) and Durgbharari list hotels and temples to stay in on the fort; the January 2025 reopening order allowed no one up after 5 pm and no overnight stay.'
+    text: 'Trekshitiz and Durgbharari name hotels and temples to stay in on the fort. The reopening order of January 2025, reported by Pudhari, let nobody up after 5 pm and allowed no night stay.'
+    textMr: 'ट्रेकक्षितिज आणि दुर्गभरारी गडावर राहण्यासाठी हॉटेल आणि मंदिरे सांगतात. पुढारीच्या बातमीनुसार जानेवारी 2025 मध्ये गड पुन्हा उघडण्याच्या आदेशात संध्याकाळी 5 नंतर वर जाण्यास आणि रात्री मुक्कामास मनाई होती.'
+    textHi: 'ट्रेकक्षितिज और दुर्गभरारी किले पर ठहरने के लिए होटल और मंदिर बताते हैं. पुढारी की ख़बर के अनुसार जनवरी 2025 में किला फिर खोलने के आदेश में शाम 5 बजे के बाद ऊपर जाना और रात में रुकना मना था.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',

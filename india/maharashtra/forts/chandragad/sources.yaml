@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Hand pump in Dhavale village'
+    textMr: 'ढवळे गावात हातपंप'
+    textHi: 'ढवळे गाँव में हैंडपंप'
+  stay:
+    text: 'No stay on top, temple or school below'
+    textMr: 'गडावर नाही, ढवळे गावात मंदिर किंवा शाळा'
+    textHi: 'किले पर नहीं, ढवळे के मंदिर या स्कूल में'
+  reach:
+    text: 'ST bus from Poladpur to Dhavale'
+    textMr: 'पोलादपूरहून ढवळेला एसटी'
+    textHi: 'पोलादपुर से ढवळे तक एसटी'
 water:
   - at: 'base'
     text: 'Dhavale village has a hand pump a little way from the school.'
@@ -95,7 +108,9 @@ walk:
       - { url: 'https://durgbharari.in/chandragad/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says one tank on the fort has drinkable water; Durgbharari says none of the ten cisterns is potable and to fill up in the village.'
+    text: 'Trekshitiz says one tank on the fort has drinkable water. Durgbharari says none of the ten cisterns is drinkable and tells trekkers to fill up in the village.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावरील एका टाक्यात पिण्यायोग्य पाणी आहे. दुर्गभरारीनुसार दहापैकी एकाही टाक्याचे पाणी पिण्यायोग्य नाही, आणि पाणी गावातूनच भरून घ्यावे.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले की एक टंकी में पीने लायक पानी है. दुर्गभरारी के अनुसार दस में से किसी टंकी का पानी पीने लायक नहीं है, और पानी गाँव से ही भरकर ले जाएँ.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chandragad(Dhavalgad)-fort',

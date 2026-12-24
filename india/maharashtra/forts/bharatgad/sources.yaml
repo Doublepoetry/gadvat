@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No drinking water on the fort'
+    textMr: 'गडावर पिण्याचे पाणी नाही'
+    textHi: 'किले पर पीने का पानी नहीं'
+  stay:
+    text: 'No stay on top, possible in Malvan'
+    textMr: 'गडावर नाही, मालवणमध्ये सोय होऊ शकते'
+    textHi: 'किले पर नहीं, मालवण में ठहरना संभव'
+  reach:
+    text: 'Bus from Malvan to Masure'
+    textMr: 'मालवणहून मसुरे गावाला बस'
+    textHi: 'मालवण से मसुरे गाँव तक बस'
 water:
   - at: 'top'
     has: false

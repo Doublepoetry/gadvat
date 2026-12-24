@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'One tank on top all year, little on way'
+    textMr: 'गडावर एका टाक्यात वर्षभर, वाटेत कमी'
+    textHi: 'किले की एक टंकी में साल भर, राह में कम'
+  stay:
+    text: 'No stay on top, many sleep on Salher'
+    textMr: 'गडावर नाही, बरेच जण साल्हेरवर राहतात'
+    textHi: 'किले पर नहीं, कई लोग साल्हेर रुकते हैं'
+  reach:
+    text: 'ST bus to Vaghambe'
+    textMr: 'वाघांबेपर्यंत एसटी'
+    textHi: 'वाघांबे तक एसटी'
 water:
   - at: 'top'
     text: 'A tank on the fort has drinking water all year; two rock-cut tanks beside the trail inside the gate are not drinkable.'

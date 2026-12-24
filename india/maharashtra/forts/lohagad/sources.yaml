@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'All year, only from the underground tank'
+    textMr: 'बारमाही, फक्त भुयारी टाक्यातले'
+    textHi: 'साल भर, सिर्फ़ भूमिगत टंकी का'
+  access:
+    text: 'Entry ₹25, foreigners ₹300'
+    textMr: 'प्रवेश ₹25, परदेशी पर्यटकांना ₹300'
+    textHi: 'प्रवेश ₹25, विदेशियों के लिए ₹300'
+  reach:
+    text: 'No ST bus, jeep from Lonavala'
+    textMr: 'एसटी नाही, लोणावळ्याहून जीप'
+    textHi: 'एसटी नहीं, लोणावळा से जीप'
 water:
   - at: 'top'
     text: 'Drinking water is there all year; the only drinkable source is the underground tank beside the octagonal pond.'
@@ -46,9 +59,9 @@ reach:
           checked: '2026-12-24'
         }
   - by: 'jeep'
-    text: 'Jeeps go from Lonavala to Lohagadwadi; the page gives the fare as Rs 1000.'
-    textMr: 'लोणावळ्याहून लोहगडवाडीपर्यंत जीपने जाता येते; पानावर भाडे 1000 रुपये दिले आहे.'
-    textHi: 'लोणावळा से लोहगडवाडी तक जीप से जा सकते हैं; पन्ने पर किराया 1000 रुपये बताया है.'
+    text: 'Jeeps go from Lonavala to Lohagadwadi; the fare is about Rs 1000.'
+    textMr: 'लोणावळ्याहून लोहगडवाडीपर्यंत जीपने जाता येते; भाडे सुमारे 1000 रुपये.'
+    textHi: 'लोणावळा से लोहगडवाडी तक जीप से जा सकते हैं; किराया लगभग 1000 रुपये.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
@@ -106,7 +119,9 @@ walk:
         }
 checks:
   - about: 'stay'
-    text: 'Trekshitiz says Laxmi Kothi sleeps 30 to 40 (Marathi) or 50 (English); Durgbharari (modified 2025-07-23) says the Archaeological Department now prohibits overnight stays.'
+    text: 'Trekshitiz says Laxmi Kothi sleeps 30 to 40 people on its Marathi page, and 50 on its English page. Durgbharari (July 2025) says the Archaeological Department now bans night stays.'
+    textMr: 'लक्ष्मी कोठीत ट्रेकक्षितिजच्या मराठी पानानुसार 30 ते 40, तर इंग्रजी पानानुसार 50 जण राहू शकतात. दुर्गभरारीनुसार (जुलै 2025) पुरातत्त्व खात्याने आता रात्रीच्या मुक्कामाला बंदी केली आहे.'
+    textHi: 'लक्ष्मी कोठी में ट्रेकक्षितिज के मराठी पेज के अनुसार 30 से 40 और अंग्रेज़ी पेज के अनुसार 50 लोग ठहर सकते हैं. दुर्गभरारी (जुलाई 2025) के अनुसार पुरातत्त्व विभाग ने अब रात में ठहरने पर रोक लगा दी है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
@@ -114,7 +129,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/lohgad/', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Old order that has ended: news of 2025-06-11 says the Pune collector put Lohagad under prohibitory orders until 31 August 2025 (monsoon crowd control). No current order found.'
+    text: 'News24 Pune (11 June 2025) says the Pune collector put Lohagad under prohibitory orders until 31 August 2025 to control monsoon crowds. That order has ended, and no current one was found.'
+    textMr: 'न्यूज24 पुणेनुसार (11 जून 2025) पावसाळी गर्दी आवरण्यासाठी पुणे जिल्हाधिकाऱ्यांनी लोहगडावर 31 ऑगस्ट 2025 पर्यंत प्रतिबंधात्मक आदेश लागू केले होते. त्या आदेशाची मुदत संपली आहे; सध्याचा आदेश आढळला नाही.'
+    textHi: 'न्यूज़24 पुणे (11 जून 2025) के अनुसार बरसात की भीड़ को काबू करने के लिए पुणे के कलेक्टर ने लोहगढ़ पर 31 अगस्त 2025 तक निषेधाज्ञा लगाई थी. उस आदेश की अवधि खत्म हो चुकी है; अभी का कोई आदेश नहीं मिला.'
     sources:
       - {
           url: 'https://news24pune.com/prohibitory-orders-on-tourist-spots-in-lonavala-area-till-august-31/',

@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'No drinking water in the fort'
+    textMr: 'किल्ल्यात पिण्याचे पाणी नाही'
+    textHi: 'किले में पीने का पानी नहीं'
+  stay:
+    text: 'Lodges in Udgir town'
+    textMr: 'उदगीर गावात लॉज'
+    textHi: 'उदगीर शहर में लॉज'
+  access:
+    text: '9 am to 5 pm, may need permission'
+    textMr: 'सकाळी 9 ते 5, परवानगी लागू शकते'
+    textHi: 'सुबह 9 से 5, अनुमति लग सकती है'
+  reach:
+    text: 'ST bus from Latur, Pune or Mumbai'
+    textMr: 'लातूर, पुणे, मुंबईहून एसटी'
+    textHi: 'लातूर, पुणे, मुंबई से एसटी'
 water:
   - at: 'top'
     has: false
@@ -108,7 +125,9 @@ walk:
       - { url: 'https://durgbharari.in/udgir/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'A 2017 blog says there is no entry fee; Trekshitiz (undated) says the staff ask visitors for money to let them in and to take photos.'
+    text: "The blog Merwyn's Rucksack (2017) says there is no entry fee. Trekshitiz says the staff ask visitors for money to let them in and to take photos."
+    textMr: 'मर्विन्स रकसॅक या ब्लॉगनुसार (2017) प्रवेश शुल्क नाही. ट्रेकक्षितिजनुसार तिथले कर्मचारी आत सोडण्यासाठी आणि फोटो काढण्यासाठी पैसे मागतात.'
+    textHi: 'मर्विन्स रकसैक ब्लॉग (2017) के अनुसार प्रवेश शुल्क नहीं है. ट्रेकक्षितिज के अनुसार वहाँ के कर्मचारी अंदर जाने देने और फ़ोटो लेने के लिए पैसे माँगते हैं.'
     sources:
       - {
           url: 'https://merwynsrucksack.blogspot.com/2017/11/udgir-fort-in-latur-district-in.html',
@@ -116,7 +135,9 @@ checks:
         }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Udgir-fort', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Trekshitiz (undated) reports a signboard saying a visit needs prior permission from the archaeology department; the 2017 blog and Durgbharari describe plain 9 to 5 opening and mention no permission.'
+    text: "Trekshitiz tells of a signboard saying you need permission from the archaeology department before a visit. The blog Merwyn's Rucksack (2017) and Durgbharari say it is open from 9 to 5 and mention no permission."
+    textMr: 'ट्रेकक्षितिजनुसार किल्ला पाहण्यासाठी पुरातत्त्व विभागाची पूर्वपरवानगी लागते असा फलक तिथे आहे. मर्विन्स रकसॅक ब्लॉग (2017) आणि दुर्गभरारी 9 ते 5 ही वेळ सांगतात, परवानगीचा उल्लेख करत नाहीत.'
+    textHi: 'ट्रेकक्षितिज के अनुसार वहाँ लगे सूचना पट पर लिखा है कि किला देखने के लिए पुरातत्व विभाग की पूर्व अनुमति चाहिए. मर्विन्स रकसैक ब्लॉग (2017) और दुर्गभरारी 9 से 5 का समय बताते हैं, अनुमति का ज़िक्र नहीं करते.'
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Udgir-fort', checked: '2026-12-24' }
       - {

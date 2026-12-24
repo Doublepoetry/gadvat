@@ -1,3 +1,8 @@
+short:
+  stay:
+    text: 'Heritage hotel inside the fort'
+    textMr: 'किल्ल्यातच हेरिटेज हॉटेल'
+    textHi: 'किले के अंदर हेरिटेज होटल'
 food:
   - at: 'top'
     text: 'The hotel in the fort has three restaurants: Payatha (Maharashtrian), Chhajja and the Aangan courtyard cafe.'
@@ -38,7 +43,9 @@ airport:
       - { url: 'https://www.fortjadhavgadh.com/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: "Trawell (undated listing) gives an entry fee of Rs 500 per person, redeemable at the hotel restaurant. The hotel's own site (2026) names no walk-in ticket: it offers overnight stays and a day picnic package, and says the Aai Museum is open to resort guests. Not confirmed."
+    text: "Trawell, in an undated listing, gives an entry fee of ₹500 per person that can be redeemed at the hotel restaurant. The hotel's own site in 2026 names no walk-in ticket: it offers overnight stays and a day picnic package, and says the Aai Museum is open to resort guests."
+    textMr: 'ट्रॅवेलवरील तारीख नसलेल्या माहितीनुसार प्रवेश शुल्क प्रतिव्यक्ती ₹500 असून ते हॉटेलच्या रेस्टॉरंटमध्ये वळते करता येते. हॉटेलच्या 2026 मधील संकेतस्थळावर नुसत्या प्रवेशाचे तिकीट दिलेले नाही: तिथे मुक्काम आणि एक दिवसाचे सहल पॅकेज आहे, आणि आई संग्रहालय रिसॉर्टच्या पाहुण्यांसाठी खुले असल्याचे म्हटले आहे.'
+    textHi: 'ट्रैवेल की बिना तारीख वाली जानकारी के अनुसार प्रवेश शुल्क प्रति व्यक्ति ₹500 है, जो होटल के रेस्टोरेंट में वापस इस्तेमाल हो सकता है. होटल की अपनी साइट पर 2026 में सिर्फ़ प्रवेश का टिकट नहीं दिया है: वहाँ रात ठहरने और दिन की पिकनिक का पैकेज है, और आई संग्रहालय रिसॉर्ट के मेहमानों के लिए खुला बताया है.'
     sources:
       - { url: 'https://www.trawell.in/maharashtra/pune/fort-jadhavgadh', checked: '2026-12-24' }
       - { url: 'https://www.fortjadhavgadh.com/', checked: '2026-12-24' }
@@ -47,7 +54,9 @@ checks:
           checked: '2026-12-24'
         }
   - about: 'access'
-    text: "Trawell (undated listing) gives visiting hours of 8 AM to 8 PM; the hotel's own site does not state visiting hours for people who are not staying."
+    text: "Trawell, in an undated listing, gives visiting hours of 8 am to 8 pm. The hotel's own site gives no visiting hours for people who are not staying there."
+    textMr: 'ट्रॅवेलवरील तारीख नसलेल्या माहितीनुसार भेटीची वेळ सकाळी 8 ते रात्री 8 आहे. हॉटेलच्या संकेतस्थळावर मुक्कामाला नसलेल्यांसाठी वेळ दिलेली नाही.'
+    textHi: 'ट्रैवेल की बिना तारीख वाली जानकारी के अनुसार घूमने का समय सुबह 8 से रात 8 बजे है. होटल की अपनी साइट पर वहाँ न ठहरने वालों के लिए कोई समय नहीं दिया है.'
     sources:
       - { url: 'https://www.trawell.in/maharashtra/pune/fort-jadhavgadh', checked: '2026-12-24' }
 notFound:

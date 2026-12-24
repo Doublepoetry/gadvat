@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'On top, main tank only until February'
+    textMr: 'गडावर, मुख्य टाके फेब्रुवारीपर्यंतच'
+    textHi: 'किले पर, मुख्य टाका फरवरी तक ही'
+  stay:
+    text: 'Temples on the machi, cave on top'
+    textMr: 'माचीवर मंदिरे, बालेकिल्ल्यावर गुहा'
+    textHi: 'माची पर मंदिर, बालेकिले पर गुफा'
+  reach:
+    text: 'ST bus to Mulherwadi'
+    textMr: 'मुल्हेरवाडीपर्यंत एसटी'
+    textHi: 'मुल्हेरवाडी तक एसटी'
 water:
   - at: 'top'
     text: 'Moti tank on the machi is the main drinking water source; its water lasts only until February.'

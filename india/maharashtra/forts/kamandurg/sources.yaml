@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Tanks on top only until January'
+    textMr: 'गडावरील टाक्यांत जानेवारीपर्यंतच'
+    textHi: 'किले की टंकियों में जनवरी तक ही'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'गडावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
+  reach:
+    text: 'Rickshaws from Naigaon to Kaman'
+    textMr: 'नायगावहून कामणगावला रिक्षा'
+    textHi: 'नायगाव से कामणगाव तक रिक्शा'
 water:
   - at: 'top'
     text: 'The tanks on the fort hold water only until January.'

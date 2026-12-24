@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'None on the climb, small pond on top'
+    textMr: 'वाटेत पाणी नाही, गडावर छोटे तळे'
+    textHi: 'रास्ते में पानी नहीं, ऊपर छोटा तालाब'
+  access:
+    text: 'No night stay, gates 8 am to 5 pm'
+    textMr: 'रात्री मुक्कामास मनाई, सकाळी 8 ते 5'
+    textHi: 'रात रुकना मना, सुबह 8 से शाम 5'
+  reach:
+    text: 'Hourly bus from Swargate to Velhe'
+    textMr: 'स्वारगेटहून वेल्हेला दर तासाला बस'
+    textHi: 'स्वारगेट से वेल्हे तक हर घंटे बस'
 water:
   - at: 'top'
     text: 'A small pond near Kothi Darwaja has drinking water.'
@@ -98,7 +111,9 @@ walk:
         }
 checks:
   - about: 'water'
-    text: 'The tank by the Mengai temple: the Marathi page and Durgbharari (Khokad tank, perennial spring) say water all year; the English page says enough in winter and most sources dry up in summer.'
+    text: 'For the tank by the Mengai temple, Trekshitiz in Marathi and Durgbharari say it has water all year. Trekshitiz in English says there is enough in winter, and most sources dry up in summer.'
+    textMr: 'मेंगाई मंदिराजवळच्या टाक्यात वर्षभर पाणी असते, असे ट्रेकक्षितिजचे मराठी पान आणि दुर्गभरारी सांगतात. ट्रेकक्षितिजच्या इंग्रजी पानानुसार हिवाळ्यात पुरेसे पाणी असते आणि उन्हाळ्यात बहुतेक पाणी आटते.'
+    textHi: 'मेंगाई मंदिर के पास की टंकी में साल भर पानी रहता है, ऐसा ट्रेकक्षितिज का मराठी पन्ना और दुर्गभरारी बताते हैं. ट्रेकक्षितिज के अंग्रेज़ी पन्ने के अनुसार सर्दियों में पानी काफ़ी होता है और गर्मियों में ज़्यादातर स्रोत सूख जाते हैं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Torna-fort',
@@ -107,7 +122,9 @@ checks:
       - { url: 'https://durgbharari.in/torna/', checked: '2026-12-24' }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Torna-fort', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Trekshitiz says 10 to 15 people can stay in the Mengai temple; Durgbharari (2025) and Wikipedia say overnight stays are prohibited.'
+    text: 'Trekshitiz says 10 to 15 people can stay in the Mengai temple. Durgbharari (2025) and Wikipedia say staying overnight is not allowed.'
+    textMr: 'ट्रेकक्षितिजनुसार मेंगाई मंदिरात 10 ते 15 जण राहू शकतात. दुर्गभरारी (2025) आणि विकिपीडियानुसार गडावर रात्री मुक्कामाला मनाई आहे.'
+    textHi: 'ट्रेकक्षितिज के अनुसार मेंगाई मंदिर में 10 से 15 लोग ठहर सकते हैं. दुर्गभरारी (2025) और विकिपीडिया के अनुसार रात में रुकना मना है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Torna-fort',
@@ -115,7 +132,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/torna/', checked: '2026-12-24' }
   - about: 'access'
-    text: 'News of 24 June 2025: Rajgad taluka banned trekking and entry to Torna from 22 June to 30 September 2025. That order has ended; whether it repeats each monsoon is not stated.'
+    text: 'My Pune Pulse reported on 24 June 2025 that trekking and entry to Torna were banned from 22 June to 30 September 2025. That order is over, and the report does not say if it comes back each monsoon.'
+    textMr: 'माय पुणे पल्सच्या 24 जून 2025 च्या बातमीनुसार 22 जून ते 30 सप्टेंबर 2025 या काळात तोरणावर ट्रेकिंग आणि प्रवेशाला बंदी होती. तो आदेश संपला आहे, आणि दर पावसाळ्यात तो पुन्हा लागतो का हे बातमीत नाही.'
+    textHi: 'माय पुणे पल्स की 24 जून 2025 की ख़बर के अनुसार 22 जून से 30 सितंबर 2025 तक तोरणा पर ट्रेकिंग और प्रवेश पर रोक थी. वह आदेश खत्म हो चुका है, और हर बरसात में दोबारा लगता है या नहीं, यह ख़बर में नहीं है.'
     sources:
       - {
           url: 'https://www.mypunepulse.com/tourism-ban-in-maharashtras-most-popular-taluka-for-3-months-forts-and-waterfalls-declared-no-entry-zone/',

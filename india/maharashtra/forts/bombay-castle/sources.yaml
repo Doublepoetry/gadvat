@@ -1,3 +1,8 @@
+short:
+  access:
+    text: 'Closed to the public, naval base'
+    textMr: 'लोकांसाठी बंद, नौदलाचा तळ'
+    textHi: 'जनता के लिए बंद, नौसेना का अड्डा'
 access:
   - kind: 'rule'
     text: 'The castle is inside the naval station INS Angre and is not open to the public.'

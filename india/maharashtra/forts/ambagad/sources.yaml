@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'No drinking water on top, well at foot'
+    textMr: 'गडावर पिण्याचे पाणी नाही, खाली विहीर'
+    textHi: 'किले पर पीने का पानी नहीं, नीचे कुआँ'
+  stay:
+    text: 'Hanuman temple at the foot'
+    textMr: 'पायथ्याच्या हनुमान मंदिरात'
+    textHi: 'तलहटी के हनुमान मंदिर में'
 water:
   - at: 'top'
     has: false
@@ -90,7 +99,9 @@ checks:
     sources:
       - { url: 'https://maharashtratourism.gov.in/fort/ambagar/', checked: '2026-12-24' }
   - about: 'reach'
-    text: 'Same state tourism page says state buses run frequently to the base of the hill; Durgbharari says without a private vehicle the stretch from Ambagad village is walked.'
+    text: 'Maharashtra Tourism says state buses run often to the foot of the hill. Durgbharari says that without your own vehicle you walk the stretch from Ambagad village.'
+    textMr: 'महाराष्ट्र पर्यटनानुसार डोंगराच्या पायथ्यापर्यंत एसटी बस वारंवार जातात. दुर्गभरारीनुसार खाजगी वाहन नसेल तर अंबागड गावापासून पुढे चालत जावे लागते.'
+    textHi: 'महाराष्ट्र पर्यटन के अनुसार पहाड़ी की तलहटी तक एसटी बसें अक्सर चलती हैं. दुर्गभरारी के अनुसार निजी वाहन न हो तो अंबागढ़ गाँव से आगे पैदल जाना पड़ता है.'
     sources:
       - { url: 'https://maharashtratourism.gov.in/fort/ambagar/', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/ambagad/', checked: '2026-12-24' }

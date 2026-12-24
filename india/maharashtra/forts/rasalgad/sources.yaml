@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'On top all year, village runs short'
+    textMr: 'गडावर बारमाही, गावात टंचाई'
+    textHi: 'गढ़ पर साल भर, गाँव में कमी'
+  stay:
+    text: 'Zolai Devi temple on top'
+    textMr: 'गडावर झोलाई देवीचे मंदिर'
+    textHi: 'गढ़ पर झोलाई देवी का मंदिर'
+  reach:
+    text: '2 or 3 buses a day, Khed to Wadi Peth'
+    textMr: 'खेडहून वाडी पेठला दिवसात 2 ते 3 बस'
+    textHi: 'खेड से वाडी पेठ, दिन में 2 से 3 बसें'
 water:
   - at: 'top'
     text: 'The Dev tank on the fort has drinking water all year.'
@@ -117,7 +130,9 @@ walk:
         }
 checks:
   - about: 'access'
-    text: 'Lokmat, 2 July 2022: the administration closed Rasalgad and Raghuveer Ghat to tourists for two months from 1 July after the road sank. No page says whether the ban is repeated each monsoon.'
+    text: 'Lokmat reported on 2 July 2022 that Rasalgad and Raghuveer Ghat were closed to tourists for two months from 1 July after the road sank. It is not known whether the ban returns each monsoon.'
+    textMr: 'लोकमतच्या 2 जुलै 2022 च्या बातमीनुसार रस्ता खचल्याने रसाळगड आणि रघुवीर घाट 1 जुलैपासून दोन महिने पर्यटकांसाठी बंद केले होते. ही बंदी दर पावसाळ्यात असते का हे कळत नाही.'
+    textHi: 'लोकमत की 2 जुलाई 2022 की खबर के अनुसार सड़क धँसने से रसालगढ़ और रघुवीर घाट 1 जुलाई से दो महीने पर्यटकों के लिए बंद किए गए थे. यह रोक हर बरसात में लगती है या नहीं, यह पता नहीं.'
     sources:
       - {
           url: 'https://www.lokmat.com/ratnagiri/raghuveer-ghat-rasalgad-closed-for-tourism-a746/',

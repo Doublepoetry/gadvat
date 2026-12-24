@@ -1,3 +1,8 @@
+short:
+  reach:
+    text: 'Bus to the Belapur fort stop'
+    textMr: 'बेलापूर किल्ला थांब्यापर्यंत बस'
+    textHi: 'बेलापुर किला स्टॉप तक बस'
 months:
   best: [1, 12]
   sources:
@@ -33,7 +38,9 @@ walk:
       - { url: 'https://durgbharari.in/belapur/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'A July 2021 report says the fort has been mostly out of bounds since restoration began in June 2019; an October 2026 guide finds no published hours or access rules. Current access is unclear.'
+    text: 'Citizen Matters (July 2021) says the fort has been mostly out of bounds since restoration began in June 2019. A Navimumbai.com guide (October 2026) found no published hours or entry rules. It is not clear whether visitors are let in now.'
+    textMr: 'सिटिझन मॅटर्सनुसार (जुलै 2021) जून 2019 मध्ये डागडुजी सुरू झाल्यापासून किल्ल्यात बहुतेक वेळा प्रवेश नाही. नवीमुंबई डॉट कॉमच्या माहितीनुसार (ऑक्टोबर 2026) वेळा किंवा प्रवेशाचे नियम कुठे जाहीर केलेले नाहीत. सध्या आत जाता येते का, हे स्पष्ट नाही.'
+    textHi: 'सिटिज़न मैटर्स (जुलाई 2021) के अनुसार जून 2019 में मरम्मत शुरू होने के बाद से किले में ज़्यादातर प्रवेश बंद है. नवीमुंबई डॉट कॉम की गाइड (अक्टूबर 2026) को समय या प्रवेश के नियम कहीं प्रकाशित नहीं मिले. अभी अंदर जा सकते हैं या नहीं, यह साफ़ नहीं है.'
     sources:
       - {
           url: 'https://citizenmatters.in/when-will-belapur-fort-be-restored/',

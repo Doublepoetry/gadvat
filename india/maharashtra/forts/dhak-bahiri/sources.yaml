@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking water in the cave and on top'
+    textMr: 'गुहेत आणि गडावर पिण्याचे पाणी'
+    textHi: 'गुफा में और किले पर पीने का पानी'
+  stay:
+    text: 'Bahiri cave, or temple at the start'
+    textMr: 'बहिरीची गुहा किंवा सुरुवातीचे मंदिर'
+    textHi: 'बहिरी की गुफा या शुरुआत का मंदिर'
+  reach:
+    text: 'Bus to Sandashi or Jambhivali'
+    textMr: 'सांडशी किंवा जांभिवलीपर्यंत बस'
+    textHi: 'सांडशी या जांभिवली तक बस'
 water:
   - at: 'top'
     text: 'There is cistern water for drinking in the Bahiri cave and on the fort top.'
@@ -128,7 +141,9 @@ walk:
       - { url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz Marathi says there is no drinking water anywhere on the way; Trekshitiz English lists small water ponds in the forest.'
+    text: 'The Marathi page of Trekshitiz says there is no drinking water anywhere on the way. Its English page mentions small ponds in the forest.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार वाटेत कुठेही पिण्याचे पाणी नाही. त्याच्याच इंग्रजी पानावर जंगलातील लहान पाणवठ्यांचा उल्लेख आहे.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार रास्ते में कहीं भी पीने का पानी नहीं है. उसी के अंग्रेज़ी पन्ने पर जंगल के छोटे पोखरों का ज़िक्र है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort',
@@ -151,7 +166,9 @@ checks:
           checked: '2026-12-24'
         }
   - about: 'access'
-    text: 'Local religious custom, not an official order, and the pages differ: a 2011 trek report says notice boards on the way say women are not allowed; a write-up updated 2021 says the priest only sometimes stops women from entering the cave.'
+    text: 'A 2011 trek report says notice boards on the way say women are not allowed. A write-up updated in 2021 says the priest only sometimes stops women from entering the cave. This is a local religious custom, not an official order.'
+    textMr: '2011 च्या एका ट्रेकच्या वर्णनानुसार वाटेतील फलकांवर महिलांना प्रवेश नाही असे लिहिले आहे. 2021 मध्ये अद्ययावत केलेल्या लेखानुसार पुजारी महिलांना गुहेत जाण्यापासून कधीकधीच अडवतात. ही स्थानिक धार्मिक प्रथा आहे, अधिकृत आदेश नाही.'
+    textHi: '2011 के एक ट्रेक वर्णन के अनुसार रास्ते के बोर्डों पर लिखा है कि महिलाओं को प्रवेश नहीं है. 2021 में अपडेट हुए एक लेख के अनुसार पुजारी महिलाओं को गुफा में जाने से कभी-कभी ही रोकते हैं. यह स्थानीय धार्मिक प्रथा है, सरकारी आदेश नहीं.'
     sources:
       - {
           url: 'https://www.lifeofaash.com/dhak-baheri-trek-by-aashish-chawla',

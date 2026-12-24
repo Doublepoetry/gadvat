@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'None on top, tank dry outside the rains'
+    textMr: 'पाणी नाही, पावसाळ्याबाहेर टाके कोरडे'
+    textHi: 'पानी नहीं, बरसात के बाद टाँका सूखा'
+  reach:
+    text: 'Rickshaw from Chiplun to the foot'
+    textMr: 'चिपळूणहून पायथ्यापर्यंत रिक्षा'
+    textHi: 'चिपळूण से तलहटी तक रिक्शा'
 water:
   - at: 'top'
     has: false
@@ -49,7 +58,9 @@ walk:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Gowalkot-fort', checked: '2026-12-24' }
 checks:
   - about: 'stay'
-    text: 'One page says there is no place to stay on the fort; the other says one can stay in the Redjai temple on the fort, which has no water.'
+    text: 'Of Trekshitiz and Durgbharari, one says there is no place to stay on the fort. The other says one can stay in the Redjai temple on the fort, which has no water.'
+    textMr: 'ट्रेकक्षितिज आणि दुर्गभरारी यांपैकी एकानुसार गडावर राहण्याची सोय नाही. दुसऱ्यानुसार गडावरील रेडजाई मंदिरात राहता येते, पण तिथे पाणी नाही.'
+    textHi: 'ट्रेकक्षितिज और दुर्गभरारी में से एक के अनुसार गढ़ पर ठहरने की व्यवस्था नहीं है. दूसरे के अनुसार गढ़ के रेडजाई मंदिर में ठहर सकते हैं, पर वहाँ पानी नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gowalkot-fort',
@@ -57,7 +68,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/gowalkot/', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Only one page speaks of it, and its wording is unclear: it says a stay "at the fort" must be in the Karanjeshwari temple at the foot.'
+    text: 'Only Durgbharari speaks of this, and its wording is unclear: it says a stay "at the fort" must be in the Karanjeshwari temple at the foot.'
+    textMr: 'याबद्दल फक्त दुर्गभरारीत लिहिले आहे आणि ते स्पष्ट नाही: "गडावर" मुक्काम पायथ्याच्या करंजेश्वरी मंदिरातच करावा लागतो, असे त्यात म्हटले आहे.'
+    textHi: 'इसके बारे में सिर्फ़ दुर्गभरारी में लिखा है और वह साफ़ नहीं है: उसमें कहा है कि "किले पर" ठहरना हो तो तलहटी के करंजेश्वरी मंदिर में ही ठहरना होगा.'
     sources:
       - { url: 'https://durgbharari.in/gowalkot/', checked: '2026-12-24' }
 notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'station', 'airport', 'signal']

@@ -1,3 +1,8 @@
+short:
+  water:
+    text: 'Tanks on top all year'
+    textMr: 'गडावरील टाक्यांत वर्षभर'
+    textHi: 'किले की टंकियों में साल भर'
 water:
   - at: 'top'
     text: 'The tanks opposite the Padmavati temple hold drinking water all year.'
@@ -38,7 +43,9 @@ walk:
       - { url: 'https://en.wikivoyage.org/wiki/Rajgad', checked: '2026-12-24' }
 checks:
   - about: 'stay'
-    text: 'The Padmavati temple sleeps 20 to 25 on one page and about 50 on the other'
+    text: 'Trekshitiz and Wikipedia differ on how many can sleep in the Padmavati temple. One says 20 to 25 people, the other about 50.'
+    textMr: 'पद्मावती मंदिरात किती जण राहू शकतात यावर ट्रेकक्षितिज आणि विकिपीडिया यांचे आकडे वेगळे आहेत. एक 20 ते 25 जण म्हणते, दुसरे सुमारे 50.'
+    textHi: 'पद्मावती मंदिर में कितने लोग ठहर सकते हैं, इस पर ट्रेकक्षितिज और विकिपीडिया के आँकड़े अलग हैं. एक 20 से 25 लोग कहता है, दूसरा लगभग 50.'
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Rajgad-fort', checked: '2026-12-24' }
       - { url: 'https://en.wikipedia.org/wiki/Rajgad_Fort', checked: '2026-12-24' }

@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Tank on the plateau by Tiwari Vasti'
+    textMr: 'पठारावर तिवारी वस्तीसमोरचे टाके'
+    textHi: 'पठार पर तिवारी बस्ती के सामने टाँका'
+  stay:
+    text: 'Hamlet homes for 4 to 5, or camp out'
+    textMr: 'वस्तीत 4 ते 5 जण, किंवा उघड्यावर'
+    textHi: 'बस्ती में 4 से 5 लोग, या खुले में'
+  reach:
+    text: 'ST bus from Vani to the Babapur pass'
+    textMr: 'वणीहून बाबापूर खिंडीपर्यंत एसटी'
+    textHi: 'वणी से बाबापूर खिंड तक एसटी'
 water:
   - at: 'way'
     text: 'A rock-cut tank on the plateau, in front of the Tiwari Vasti hamlet between the two forts, is the only drinkable water.'
@@ -122,7 +135,9 @@ checks:
       - { url: 'https://tripchilly.com/blog/ravlya-fort-trekking-explained', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/rawlya/', checked: '2026-12-24' }
   - about: 'water'
-    text: "Trekshitiz says water is available on the fort; Durgbharari says none of the tanks on Ravlya's top is drinkable and Wikipedia calls the cisterns dried up"
+    text: 'Trekshitiz says there is water on the fort. Durgbharari says none of the tanks on top of Ravlya is drinkable, and Wikipedia calls the cisterns dried up.'
+    textMr: 'ट्रेकक्षितिज म्हणते की गडावर पाणी आहे. दुर्गभरारी म्हणते की रवळ्याच्या माथ्यावरील एकाही टाक्यातले पाणी पिण्यायोग्य नाही, आणि विकिपीडिया टाकी कोरडी पडल्याचे सांगते.'
+    textHi: 'ट्रेकक्षितिज कहता है कि किले पर पानी है. दुर्गभरारी कहता है कि रवल्या के ऊपर की किसी भी टंकी का पानी पीने लायक नहीं, और विकिपीडिया टंकियों को सूखा बताता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rawlya-fort',

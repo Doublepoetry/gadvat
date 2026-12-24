@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'One well on top, water all year'
+    textMr: 'गडावर एकच विहीर, पाणी वर्षभर'
+    textHi: 'किले पर एक ही कुआँ, पानी साल भर'
+  stay:
+    text: 'No shelter on top, take a tent'
+    textMr: 'गडावर सोय नाही, तंबू न्या'
+    textHi: 'किले पर व्यवस्था नहीं, तंबू ले जाएँ'
+  reach:
+    text: 'Few ST buses to Gothavevadi, Shivapur'
+    textMr: 'गोठवेवाडी, शिवापूरला मोजक्याच एसटी'
+    textHi: 'गोठवेवाडी, शिवापूर के लिए कम एसटी'
 water:
   - at: 'top'
     text: 'The stone well on the fort has drinking water all year; it is the only reliable source.'

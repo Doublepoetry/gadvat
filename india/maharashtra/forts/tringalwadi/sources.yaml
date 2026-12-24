@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'One tank on top, all year'
+    textMr: 'गडावर एका टाक्यात बारमाही पाणी'
+    textHi: 'किले पर एक टंकी में साल भर पानी'
+  stay:
+    text: 'Large cave on top'
+    textMr: 'गडावर मोठी गुहा'
+    textHi: 'किले पर बड़ी गुफा'
+  reach:
+    text: 'Shared jeep from Igatpuri to Tringalwadi'
+    textMr: 'इगतपुरीहून त्रिंगलवाडीला जीप'
+    textHi: 'इगतपुरी से त्रिंगलवाडी तक जीप'
 water:
   - at: 'top'
     text: 'One cistern on the fort holds drinking water all year.'
@@ -119,7 +132,9 @@ walk:
         }
 checks:
   - about: 'stay'
-    text: 'The cave holds 15 people on Trekshitiz and 20 to 25 on Durgbharari'
+    text: 'Trekshitiz says the cave holds 15 people. Durgbharari says 20 to 25.'
+    textMr: 'ट्रेकक्षितिजनुसार गुहेत 15 जण राहू शकतात. दुर्गभरारीनुसार 20 ते 25.'
+    textHi: 'ट्रेकक्षितिज के अनुसार गुफा में 15 लोग ठहर सकते हैं. दुर्गभरारी के अनुसार 20 से 25.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',

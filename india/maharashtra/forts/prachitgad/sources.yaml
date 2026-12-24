@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'None on the way up from Shringarpur'
+    textMr: 'शृंगारपूरहून वर जाताना पाणी नाही'
+    textHi: 'शृंगारपुर से ऊपर जाते समय पानी नहीं'
+  stay:
+    text: 'Stay in Shringarpur, little room on top'
+    textMr: 'शृंगारपूरला सोय, गडावर फार कमी जागा'
+    textHi: 'शृंगारपुर में व्यवस्था, ऊपर जगह बहुत कम'
+  access:
+    text: 'Limits in tiger reserve, register first'
+    textMr: 'व्याघ्र प्रकल्पात निर्बंध, आधी नोंद करा'
+    textHi: 'बाघ अभयारण्य में रोक, पहले नाम लिखाएँ'
+  reach:
+    text: 'ST bus from Sangameshwar to Shringarpur'
+    textMr: 'संगमेश्वरहून शृंगारपूरला एसटी'
+    textHi: 'संगमेश्वर से शृंगारपुर तक एसटी'
 water:
   - at: 'way'
     has: false
@@ -144,7 +161,9 @@ walk:
       - { url: 'https://durgbharari.in/prachitgad/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz says the tanks hold water until March; Durgbharari says they give drinkable water all year.'
+    text: 'Trekshitiz says the tanks have water until March. Durgbharari says they have drinkable water all year.'
+    textMr: 'ट्रेकक्षितिजनुसार टाक्यांत मार्चपर्यंत पाणी असते. दुर्गभरारीनुसार त्यांत वर्षभर पिण्यायोग्य पाणी असते.'
+    textHi: 'ट्रेकक्षितिज के अनुसार टंकियों में मार्च तक पानी रहता है. दुर्गभरारी के अनुसार उनमें साल भर पीने लायक पानी रहता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort',
@@ -152,7 +171,9 @@ checks:
         }
       - { url: 'https://durgbharari.in/prachitgad/', checked: '2026-12-24' }
   - about: 'access'
-    text: 'Whether the fort itself is off limits: a Sakal report (published 2018-05-04) calls Prachitgad banned when reached from Bhairavgad; a 2017 Misalpav post and Pudhari say the fort is outside the tiger reserve and needs no permission. No dated forest department order found.'
+    text: 'A 2018 Sakal report says going to Prachitgad from Bhairavgad is banned. A 2017 Misalpav post and Pudhari say the fort is outside the tiger reserve and needs no permission; no dated forest department order was found.'
+    textMr: 'सकाळच्या 2018 च्या बातमीनुसार भैरवगडाकडून प्रचितगडावर जाण्यास बंदी आहे. मिसळपाववरील 2017 चा लेख आणि पुढारीनुसार गड व्याघ्र प्रकल्पाबाहेर आहे आणि परवानगी लागत नाही; वन विभागाचा तारीख असलेला आदेश सापडला नाही.'
+    textHi: 'सकाळ की 2018 की ख़बर के अनुसार भैरवगड की ओर से प्रचितगड जाने पर रोक है. मिसळपाव के 2017 के लेख और पुढारी के अनुसार किला बाघ अभयारण्य के बाहर है और अनुमति नहीं लगती; वन विभाग का तारीख़ वाला कोई आदेश नहीं मिला.'
     sources:
       - {
           url: 'https://www.esakal.com/paschim-maharashtra/kokan-coastal-line-unsafe-sahyadree-vyaghra-project-113838',

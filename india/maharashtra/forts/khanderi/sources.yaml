@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking-water tank on the fort'
+    textMr: 'किल्ल्यावर पिण्याच्या पाण्याचे टाके'
+    textHi: 'किले पर पीने के पानी की टंकी'
+  stay:
+    text: 'No stay on the fort, resorts in Alibag'
+    textMr: 'किल्ल्यावर नाही, अलिबाग व थळला सोय'
+    textHi: 'किले पर नहीं, अलिबाग और थळ में है'
+  reach:
+    text: 'ST bus from Alibag to Thal, then boat'
+    textMr: 'अलिबागहून थळला एसटी, पुढे बोट'
+    textHi: 'अलिबाग से थळ तक एसटी, फिर नाव'
 water:
   - at: 'top'
     text: 'Khanderi has a drinking-water tank.'
@@ -83,7 +96,9 @@ reach:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Khanderi-fort', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'A 2023 article says Mumbai Port Trust permission is required and the island is not open to tourists; a December 2025 news report says tourists come by boat from Thal and the Gateway of India with nobody controlling them. Trekshitiz mentions no permission.'
+    text: 'A 2023 article says Mumbai Port Trust permission is needed and the island is not open to tourists. A December 2025 news report says tourists come by boat from Thal and the Gateway of India with nobody controlling them, and Trekshitiz mentions no permission.'
+    textMr: '2023 च्या एका लेखानुसार मुंबई पोर्ट ट्रस्टची परवानगी लागते आणि बेट पर्यटकांसाठी खुले नाही. डिसेंबर 2025 च्या बातमीनुसार पर्यटक थळ आणि गेटवे ऑफ इंडियाहून बोटीने येतात व त्यांच्यावर कोणाचे नियंत्रण नाही; ट्रेकक्षितिजवर परवानगीचा उल्लेख नाही.'
+    textHi: '2023 के एक लेख के अनुसार मुंबई पोर्ट ट्रस्ट की अनुमति चाहिए और द्वीप पर्यटकों के लिए खुला नहीं है. दिसंबर 2025 की एक खबर के अनुसार पर्यटक थळ और गेटवे ऑफ इंडिया से नाव से आते हैं और उन पर किसी का नियंत्रण नहीं है; ट्रेकक्षितिज पर अनुमति का ज़िक्र नहीं है.'
     sources:
       - {
           url: 'https://www.knocksense.com/mumbai/explore-trails-of-history-by-the-arabian-sea-head-to-khanderi-from-mumbai-for-a-one-day-getaway',

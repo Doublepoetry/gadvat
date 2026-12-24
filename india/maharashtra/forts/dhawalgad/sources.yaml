@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'Drinking water on top, by the temple'
+    textMr: 'गडावर मंदिरासमोर पिण्याचे पाणी'
+    textHi: 'किले पर मंदिर के सामने पीने का पानी'
+  reach:
+    text: 'Bus from Saswad towards the fort'
+    textMr: 'सासवडहून किल्ल्याकडे बस'
+    textHi: 'सासवड से किले की ओर बस'
 water:
   - at: 'top'
     text: 'The cisterns in front of the Dhavleshwar temple hold water that is used for drinking; the rock-cut cistern near the gate is dry.'

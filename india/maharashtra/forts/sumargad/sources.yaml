@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'Only two clean tanks on top, all year'
+    textMr: 'गडावर फक्त दोन टाक्यांत, बारमाही'
+    textHi: 'गढ़ पर सिर्फ दो टंकियों में, साल भर'
+  stay:
+    text: 'No stay on top, temple at Wadi Beldar'
+    textMr: 'गडावर नाही, वाडी बेलदारच्या मंदिरात'
+    textHi: 'गढ़ पर नहीं, वाडी बेलदार के मंदिर में'
 water:
   - at: 'top'
     text: 'Drinking water is available on the fort all year; only two of its many rock-cut cisterns have clear drinkable water.'
@@ -71,7 +80,7 @@ stay:
     sources:
       - { url: 'https://durgbharari.in/sumargad/', checked: '2026-12-24' }
 reach:
-  - by: 'jeep'
+  - by: 'road'
     text: 'A dirt road fit for jeeps runs from Wadi Jaitapur to Wadi Beldar, up to where the Sumargad spur meets the road.'
     textMr: 'वाडी जैतापूर ते वाडी बेलदार जीप जाण्याजोगा कच्चा रस्ता आहे; सुमारगडाची सोंड रस्त्याला मिळते तिथपर्यंत जीप जाते.'
     textHi: 'वाडी जैतापूर से वाडी बेलदार तक जीप लायक कच्ची सड़क है; जहाँ सुमारगड की धार सड़क से मिलती है वहाँ तक जीप जाती है.'
@@ -107,7 +116,9 @@ walk:
       - { url: 'https://durgbharari.in/sumargad/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz English says a perennial water source is on the way; Trekshitiz Marathi says water is not easily found on the way.'
+    text: 'Trekshitiz differs between its own pages. The English one says there is a year-round water source on the way, the Marathi one says water is not easily found on the way.'
+    textMr: 'ट्रेकक्षितिजच्याच दोन पानांत फरक आहे. इंग्रजी पान म्हणते की वाटेत बारमाही पाणी आहे, मराठी पान म्हणते की वाटेत पाणी सहज मिळत नाही.'
+    textHi: 'ट्रेकक्षितिज के ही दो पन्नों में फर्क है. अंग्रेज़ी पन्ना कहता है कि रास्ते में साल भर पानी है, मराठी पन्ना कहता है कि रास्ते में पानी आसानी से नहीं मिलता.'
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Sumargad-fort', checked: '2026-12-24' }
       - {

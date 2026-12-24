@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No stay on top, villagers put you up'
+    textMr: 'गडावर नाही, गावकरी सोय करतात'
+    textHi: 'किले पर नहीं, गाँव वाले ठहराते हैं'
+  reach:
+    text: 'ST bus from Vani to Pimpri Achala'
+    textMr: 'वणीहून पिंपरी अचलाला एसटी'
+    textHi: 'वणी से पिंपरी अचला तक एसटी'
 months:
   best: [7, 2]
   sources:
@@ -71,7 +80,9 @@ reach:
         }
 checks:
   - about: 'water'
-    text: 'Trekshitiz Marathi and a June 2015 trek report say there is no drinkable water on the fort; Trekshitiz English says the cisterns hold water till the end of winter'
+    text: "The Marathi page of Trekshitiz and a June 2015 trek report on Yash Gaikwad's blog say there is no drinking water on the fort. The English page of Trekshitiz says the cisterns hold water till the end of winter."
+    textMr: 'ट्रेकक्षितिजचे मराठी पान आणि यश गायकवाड यांच्या ब्लॉगवरील जून 2015 च्या ट्रेकनुसार गडावर पिण्यायोग्य पाणी नाही. ट्रेकक्षितिजच्या इंग्रजी पानानुसार टाक्यांत हिवाळा संपेपर्यंत पाणी असते.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने और यश गायकवाड के ब्लॉग पर जून 2015 के ट्रेक के अनुसार किले पर पीने लायक पानी नहीं है. ट्रेकक्षितिज के अंग्रेज़ी पन्ने के अनुसार टंकियों में सर्दियों के अंत तक पानी रहता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Achala-fort',

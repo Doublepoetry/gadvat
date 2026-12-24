@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Water even in summer, but it smells bad'
+    textMr: 'उन्हाळ्यातही पाणी, पण कुबट वास'
+    textHi: 'गर्मी में भी पानी, पर बदबूदार'
+  stay:
+    text: 'Old store on top for 4 to 5, dirty caves'
+    textMr: 'गडावर दारुकोठारात 4-5 जण, गुहा अस्वच्छ'
+    textHi: 'बारूदखाने में 4-5 लोग, गुफाएँ गंदी'
+  reach:
+    text: 'Malegaon ST bus from Dhule to Laling'
+    textMr: 'धुळ्याहून मालेगाव एसटीने लळिंग'
+    textHi: 'धुळे से मालेगाव की एसटी, लळिंग उतरें'
 water:
   - at: 'top'
     text: 'A cistern near the entrance gate and three rock-cut cisterns on the way hold water even in summer, but the water smells bad.'

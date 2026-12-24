@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Drinking water from a lake, all year'
+    textMr: 'गडावरील तळ्यात वर्षभर पिण्याचे पाणी'
+    textHi: 'किले के तालाब में साल भर पीने का पानी'
+  stay:
+    text: 'Temple and cave on top'
+    textMr: 'गडावरील मंदिरात किंवा गुहेत'
+    textHi: 'किले के मंदिर या गुफा में'
+  reach:
+    text: 'ST bus to Anjaneri Phata, then walk'
+    textMr: 'अंजनेरी फाट्यापर्यंत एसटी, पुढे चालत'
+    textHi: 'अंजनेरी फाटा तक एसटी, आगे पैदल'
 water:
   - at: 'top'
     text: "The lake beyond the Anjani Mata temple, called Hanuman Tale or Indrakund, holds water all year and is the fort's drinking water."
@@ -93,7 +106,9 @@ walk:
       - { url: 'https://durgbharari.in/anjaneri/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz English says a tank near the temple has drinking water all year; Durgbharari (2020) says the tanks at the Anjani Mata temple are dry and the lake is the drinking water.'
+    text: 'Trekshitiz (English page) says a tank near the temple has drinking water all year. Durgbharari (2020) says the tanks at the Anjani Mata temple are dry and the drinking water comes from the lake.'
+    textMr: 'ट्रेकक्षितिजच्या इंग्रजी पानानुसार मंदिराजवळील टाक्यात वर्षभर पिण्याचे पाणी असते. दुर्गभरारीनुसार (2020) अंजनीमाता मंदिराजवळची टाकी कोरडी आहेत आणि पिण्याचे पाणी तलावातून मिळते.'
+    textHi: 'ट्रेकक्षितिज के अंग्रेज़ी पन्ने के अनुसार मंदिर के पास की टंकी में साल भर पीने का पानी रहता है. दुर्गभरारी (2020) के अनुसार अंजनीमाता मंदिर के पास की टंकियाँ सूखी हैं और पीने का पानी तालाब से मिलता है.'
     sources:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=anjaneri-fort', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/anjaneri/', checked: '2026-12-24' }
@@ -107,7 +122,9 @@ checks:
       - { url: 'https://durgbharari.in/anjaneri/', checked: '2026-12-24' }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=anjaneri-fort', checked: '2026-12-24' }
   - about: 'access'
-    text: 'News of 6-7 July 2026: the forest department shut Anjaneri fort and its surroundings to tourists until further orders after a red alert for rain. No page found saying the order was lifted; it may have ended with the monsoon.'
+    text: 'News of 6 and 7 July 2026 says the forest department shut the fort and its surroundings to tourists until further orders, after a red alert for rain. No news was found that the order was lifted, though it may have ended with the monsoon.'
+    textMr: '6 आणि 7 जुलै 2026 च्या बातम्यांनुसार पावसाच्या रेड अलर्टनंतर वनविभागाने किल्ला आणि परिसर पुढील आदेशापर्यंत पर्यटकांसाठी बंद केला. आदेश मागे घेतल्याची बातमी सापडली नाही, पण तो पावसाळ्यानंतर संपला असू शकतो.'
+    textHi: '6 और 7 जुलाई 2026 की खबरों के अनुसार बारिश के रेड अलर्ट के बाद वन विभाग ने किला और आसपास का इलाका अगले आदेश तक पर्यटकों के लिए बंद किया. आदेश हटने की खबर नहीं मिली, पर हो सकता है कि वह बरसात के बाद खत्म हो गया हो.'
     sources:
       - {
           url: 'https://deshdoot.com/brakes-put-on-tourist-rowdiness-for-safety-trekking-points-and-waterfalls-in-nashik-and-ahilyanagar-districts-closed-until-further-orders/',
@@ -118,7 +135,9 @@ checks:
           checked: '2026-12-24'
         }
   - about: 'access'
-    text: 'Only one undated travel page gives a fee (Rs 50 in total for entry and car parking); no forest department or news page found to confirm the amount.'
+    text: 'The travel site Travel Untraveled gives a fee of ₹50 in total for entry and car parking, with no date. No forest department or news page was found that confirms it.'
+    textMr: 'ट्रॅव्हल अनट्रॅव्हल्ड या संकेतस्थळावर प्रवेश आणि गाडी पार्किंगचे मिळून ₹50 शुल्क दिले आहे, पण तारीख नाही. वनविभागाच्या पानावर किंवा बातम्यांत याला दुजोरा मिळाला नाही.'
+    textHi: 'ट्रैवल अनट्रैवल्ड वेबसाइट पर प्रवेश और गाड़ी पार्किंग का कुल शुल्क ₹50 दिया है, पर तारीख नहीं है. वन विभाग के पन्ने या खबरों में इसकी पुष्टि नहीं मिली.'
     sources:
       - { url: 'https://traveluntraveled.com/destination/anjaneri-trek/', checked: '2026-12-24' }
 notFound: ['water way', 'rope', 'guide', 'stay base', 'station', 'airport', 'signal']

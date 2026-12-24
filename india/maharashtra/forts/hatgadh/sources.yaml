@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'None on top, hotels on Saputara road'
+    textMr: 'गडावर सोय नाही, सापुतारा रस्त्यावर हॉटेल'
+    textHi: 'किले पर नहीं, सापुतारा सड़क पर होटल'
+  access:
+    text: 'Closed after 6 pm, entry fee charged'
+    textMr: 'संध्याकाळी 6 नंतर बंद, प्रवेश शुल्क आहे'
+    textHi: 'शाम 6 के बाद बंद, प्रवेश शुल्क लगता है'
 months:
   best: [7, 3]
   sources:
@@ -17,9 +26,9 @@ access:
         }
       - { url: 'https://durgbharari.in/hatgad/', checked: '2026-12-24' }
   - kind: 'fee'
-    text: 'An entry fee is paid at the forest department post where the fort road leaves the Nashik-Saputara road; the pages give no amount.'
-    textMr: 'नाशिक-सापुतारा रस्त्यावरून गडाकडे जाणाऱ्या फाट्यावरील वन खात्याच्या चौकीवर प्रवेश शुल्क भरावे लागते; रक्कम दिलेली नाही.'
-    textHi: 'नाशिक-सापुतारा सड़क से गढ़ की ओर मुड़ने वाले रास्ते पर वन विभाग की चौकी पर प्रवेश शुल्क देना होता है; रकम नहीं दी गई है.'
+    text: 'An entry fee is paid at the forest department post where the fort road leaves the Nashik-Saputara road; the amount is not known.'
+    textMr: 'नाशिक-सापुतारा रस्त्यावरून गडाकडे जाणाऱ्या फाट्यावरील वन खात्याच्या चौकीवर प्रवेश शुल्क भरावे लागते; रक्कम माहीत नाही.'
+    textHi: 'नाशिक-सापुतारा सड़क से गढ़ की ओर मुड़ने वाले रास्ते पर वन विभाग की चौकी पर प्रवेश शुल्क देना होता है; रकम पता नहीं है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Hatgad-fort',
@@ -92,7 +101,9 @@ walk:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Hatgad-fort', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz Marathi and Durgbharari say no cistern on the fort has drinkable water; Trekshitiz English and Wikipedia say water is available all year.'
+    text: 'The Marathi page of Trekshitiz and Durgbharari say no cistern on the fort has drinkable water. The English page of Trekshitiz and Wikipedia say water is available all year.'
+    textMr: 'ट्रेकक्षितिजचे मराठी पान आणि दुर्गभरारीनुसार गडावरील एकाही टाक्याचे पाणी पिण्यायोग्य नाही. ट्रेकक्षितिजचे इंग्रजी पान आणि विकिपीडियानुसार वर्षभर पाणी मिळते.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने और दुर्गभरारी के अनुसार गढ़ की किसी भी टंकी का पानी पीने लायक नहीं है. ट्रेकक्षितिज के अंग्रेज़ी पन्ने और विकिपीडिया के अनुसार साल भर पानी मिलता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Hatgad-fort',

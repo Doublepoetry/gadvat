@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'None drinkable on top, pump at the foot'
+    textMr: 'किल्ल्यावर नाही, खालच्या वस्तीत हातपंप'
+    textHi: 'किले पर नहीं, नीचे बस्ती में हैंडपंप'
+  stay:
+    text: 'No stay on the fort'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
 water:
   - at: 'top'
     has: false

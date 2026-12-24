@@ -1,3 +1,12 @@
+short:
+  stay:
+    text: 'No stay in the fort, hotels in Vasai'
+    textMr: 'किल्ल्यात सोय नाही, वसईत हॉटेल'
+    textHi: 'किले में जगह नहीं, वसई में होटल'
+  reach:
+    text: 'Bus or rickshaw from Vasai station'
+    textMr: 'वसई स्टेशनहून बस किंवा रिक्षा'
+    textHi: 'वसई स्टेशन से बस या रिक्शा'
 months:
   best: [1, 12]
   sources:
@@ -78,7 +87,9 @@ walk:
         }
 checks:
   - about: 'water'
-    text: 'Trekshitiz Marathi says water is available in the fort; Trekshitiz English says it is not.'
+    text: 'The Marathi page of Trekshitiz says there is water in the fort. Its English page says there is none.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार किल्ल्यात पाणी मिळते. त्यांच्याच इंग्रजी पानानुसार मिळत नाही.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार किले में पानी मिलता है. उसी के अंग्रेज़ी पन्ने के अनुसार नहीं मिलता.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasai-fort',

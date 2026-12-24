@@ -1,3 +1,12 @@
+short:
+  water:
+    text: 'Tank and well on top all year'
+    textMr: 'गडावर तळे आणि विहीर, बारमाही'
+    textHi: 'किले पर तालाब और कुआँ, साल भर'
+  stay:
+    text: 'Ganesh temple on the fort'
+    textMr: 'गडावरील गणेश मंदिरात'
+    textHi: 'किले के गणेश मंदिर में'
 water:
   - at: 'top'
     text: 'There is water on the fort: a rock-cut tank behind the Ganesh temple holds water all year, and there is a perennial well.'

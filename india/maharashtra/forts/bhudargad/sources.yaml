@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Hand pump on top, wells not drinkable'
+    textMr: 'गडावर हातपंप, विहिरींचे पाणी पिऊ नये'
+    textHi: 'किले पर हैंडपंप, कुओं का पानी न पिएँ'
+  stay:
+    text: 'Temple on top, no lodges nearby'
+    textMr: 'गडावरील मंदिरात, जवळपास लॉज नाही'
+    textHi: 'किले के मंदिर में, आसपास लॉज नहीं'
+  reach:
+    text: 'ST bus to Peth Shivapur'
+    textMr: 'पेठशिवापूरपर्यंत एसटी'
+    textHi: 'पेठशिवापूर तक एसटी'
 water:
   - at: 'top'
     text: 'A hand pump behind the Bhairavnath temple gives drinking water; the wells and ponds on the fort are not fit to drink.'
@@ -34,9 +47,9 @@ food:
         }
 stay:
   - at: 'top'
-    text: 'The Bhairavnath temple on the fort is suitable for a night stay; one page also names the Shiva temple.'
-    textMr: 'गडावरील भैरवनाथ मंदिर मुक्कामासाठी योग्य आहे; एका पानावर शिवमंदिराचाही उल्लेख आहे.'
-    textHi: 'गढ़ का भैरवनाथ मंदिर रात रुकने के लिए ठीक है; एक पन्ने पर शिव मंदिर का भी ज़िक्र है.'
+    text: 'The Bhairavnath temple on the fort is suitable for a night stay; the Shiva temple may do too.'
+    textMr: 'गडावरील भैरवनाथ मंदिर मुक्कामासाठी योग्य आहे; शिवमंदिरातही सोय होऊ शकते.'
+    textHi: 'गढ़ का भैरवनाथ मंदिर रात रुकने के लिए ठीक है; शिव मंदिर में भी रुकना हो सकता है.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort',

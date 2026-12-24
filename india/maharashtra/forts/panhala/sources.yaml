@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Drinking water on the fort all year'
+    textMr: 'गडावर वर्षभर पिण्याचे पाणी'
+    textHi: 'किले पर साल भर पीने का पानी'
+  stay:
+    text: 'Lodges and hotels on the fort'
+    textMr: 'गडावर लॉज आणि निवासस्थाने'
+    textHi: 'किले पर लॉज और निवास'
+  access:
+    text: 'Passenger tax and vehicle tax'
+    textMr: 'प्रवासी कर आणि वाहन कर'
+    textHi: 'यात्री कर और वाहन कर'
+  reach:
+    text: 'ST bus from Kolhapur onto the fort'
+    textMr: 'कोल्हापूरहून थेट गडावर एसटी'
+    textHi: 'कोल्हापुर से सीधे किले पर एसटी'
 water:
   - at: 'top'
     text: 'Drinking water is available on the fort all year.'
@@ -18,9 +35,9 @@ months:
       }
 access:
   - kind: 'fee'
-    text: 'Panhala municipal council collects a passenger tax and a vehicle tax; the page gives no amounts.'
-    textMr: 'पन्हाळा नगरपरिषद प्रवासी कर आणि वाहन कर घेते; रक्कम पानावर दिलेली नाही.'
-    textHi: 'पन्हाळा नगरपरिषद यात्री कर और वाहन कर लेती है; रकम पन्ने पर नहीं दी गई है.'
+    text: 'Panhala municipal council collects a passenger tax and a vehicle tax; the amounts are not known.'
+    textMr: 'पन्हाळा नगरपरिषद प्रवासी कर आणि वाहन कर घेते; रक्कम माहीत नाही.'
+    textHi: 'पन्हाळा नगरपरिषद यात्री कर और वाहन कर लेती है; रकम पता नहीं है.'
     sources:
       - {
           url: 'https://www.navarashtra.com/maharashtra/panhala-housefull-due-to-consecutive-holidays-revenue-increase-in-panhala-municipal-council-1030651.html',

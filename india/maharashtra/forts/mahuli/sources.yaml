@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Tank at the main gate, pump in Mahuli'
+    textMr: 'महादरवाजाजवळ टाके, माहुलीत हातपंप'
+    textHi: 'महादरवाज़े पर टंकी, माहुली में हैंडपंप'
+  stay:
+    text: 'In Mahuli, on top except in the rains'
+    textMr: 'माहुली गावात, गडावर पावसाळा सोडून'
+    textHi: 'माहुली गाँव में, किले पर बरसात छोड़कर'
+  access:
+    text: 'Closed 4 Jul to 3 Sep in 2026, entry ₹20'
+    textMr: '2026 ला 4 जुलै-3 सप्टें. बंद, शुल्क ₹20'
+    textHi: '2026 में 4 जुलाई-3 सितं. बंद, शुल्क ₹20'
+  reach:
+    text: 'Rickshaw from Asangaon to Mahuli'
+    textMr: 'आसनगावहून माहुलीला रिक्षा'
+    textHi: 'आसनगाव से माहुली तक रिक्शा'
 water:
   - at: 'base'
     text: 'A hand pump in front of the Ganesh temple in Mahuli village gives drinking water.'

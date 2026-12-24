@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'None on top, tap at the school below'
+    textMr: 'गडावर नाही, पायथ्याच्या शाळेत नळ'
+    textHi: 'किले पर नहीं, नीचे स्कूल में नल'
+  stay:
+    text: 'No stay on top, school at the foot'
+    textMr: 'गडावर नाही, पायथ्याच्या शाळेत सोय'
+    textHi: 'किले पर नहीं, तलहटी के स्कूल में'
+  reach:
+    text: 'ST bus from Sinnar or Akole to Sonewadi'
+    textMr: 'सिन्नर, अकोलेहून सोनेवाडीला एसटी'
+    textHi: 'सिन्नर, अकोले से सोनेवाडी तक एसटी'
 water:
   - at: 'top'
     has: false
@@ -116,7 +129,9 @@ walk:
       - { url: 'https://durgbharari.in/songad/', checked: '2026-12-24' }
 checks:
   - about: 'reach'
-    text: 'Marathi page says a bus every hour, English page every 30 minutes'
+    text: 'The Marathi page of Trekshitiz says there is a bus every hour. Its English page says every 30 minutes.'
+    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार दर तासाला बस आहे. त्यांच्या इंग्रजी पानानुसार दर 30 मिनिटांनी.'
+    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार हर घंटे बस है. उसके अंग्रेज़ी पन्ने के अनुसार हर 30 मिनट में.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Songad-fort',

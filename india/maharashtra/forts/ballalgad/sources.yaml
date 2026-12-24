@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'None on top, hand pump at Kajali school'
+    textMr: 'गडावर नाही, काजळी शाळेजवळ हातपंप'
+    textHi: 'किले पर नहीं, काजळी स्कूल पर हैंडपंप'
+  stay:
+    text: 'No stay on top, maybe Kajali school'
+    textMr: 'गडावर नाही, काजळीच्या शाळेत कदाचित'
+    textHi: 'किले पर नहीं, शायद काजळी के स्कूल में'
+  reach:
+    text: 'Private jeep or van to Kajali turnoff'
+    textMr: 'काजळी फाट्यापर्यंत खाजगी जीप'
+    textHi: 'काजळी फाटा तक निजी जीप'
 water:
   - at: 'base'
     text: 'The hand pump in front of the school in Kajali gives drinking water; fill up there.'

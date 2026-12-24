@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'No water in the fort'
+    textMr: 'किल्ल्यात पाणी नाही'
+    textHi: 'किले में पानी नहीं'
+  stay:
+    text: 'No place to stay on the fort'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही'
+    textHi: 'किले पर ठहरने की जगह नहीं'
+  reach:
+    text: 'Bus from Shegaon to Balapur'
+    textMr: 'शेगावहून बाळापूरला बस'
+    textHi: 'शेगाव से बाळापूर तक बस'
 water:
   - at: 'top'
     has: false

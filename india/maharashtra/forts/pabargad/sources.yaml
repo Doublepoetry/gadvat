@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'Cave below the top ladder, all year'
+    textMr: 'वरच्या शिडीखालील गुहेत वर्षभर'
+    textHi: 'ऊपर की सीढ़ी के नीचे गुफा में साल भर'
+  stay:
+    text: 'Cave on top, temple in Guhire'
+    textMr: 'गडावर गुहा, गुहीरे गावात मंदिर'
+    textHi: 'किले पर गुफा, गुहीरे गाँव में मंदिर'
+  reach:
+    text: 'Bus to Guhire at the foot'
+    textMr: 'पायथ्याच्या गुहीरेपर्यंत बस'
+    textHi: 'तलहटी के गुहीरे तक बस'
 water:
   - at: 'top'
     text: 'A natural cave below the top ladder has drinking water all year; the two cisterns past the entry are not safe to drink.'
@@ -83,7 +96,9 @@ walk:
       - { url: 'https://durgbharari.in/pabargad/', checked: '2026-12-24' }
 checks:
   - about: 'access'
-    text: 'On 23 July 2026 the Nashik wildlife division kept all treks in the Kalsubai-Harishchandragad sanctuary shut for the monsoon, naming Pabargad (spelt पाभरगड); that order has likely ended and no later page was found.'
+    text: 'Nashik Calling reports that on 23 July 2026 the Nashik wildlife division kept all treks in the Kalsubai-Harishchandragad sanctuary, Pabargad among them, shut for the monsoon. That order has likely ended, and no later news was found.'
+    textMr: 'नाशिक कॉलिंगनुसार 23 जुलै 2026 रोजी नाशिक वन्यजीव विभागाने कळसुबाई-हरिश्चंद्रगड अभयारण्यातील सर्व ट्रेक पावसाळ्यासाठी बंद ठेवले, त्यात पाबरगडही होता. त्या आदेशाची मुदत बहुधा संपली आहे; नंतरची माहिती सापडली नाही.'
+    textHi: 'नाशिक कॉलिंग के अनुसार 23 जुलाई 2026 को नाशिक वन्यजीव विभाग ने कळसुबाई-हरिश्चंद्रगड अभयारण्य के सभी ट्रेक बरसात के लिए बंद रखे, जिनमें पाबरगड भी था. वह आदेश शायद ख़त्म हो चुका है; बाद की कोई जानकारी नहीं मिली.'
     sources:
       - { url: 'https://nashikcalling.com/nashik-district-news-24072026-1/', checked: '2026-12-24' }
 notFound: ['water way', 'rope', 'guide', 'station', 'airport', 'signal']

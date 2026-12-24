@@ -1,3 +1,8 @@
+short:
+  stay:
+    text: 'Places to stay in Talegaon'
+    textMr: 'राहण्याची सोय तळेगावात'
+    textHi: 'ठहरने की व्यवस्था तळेगाव में'
 months:
   best: [1, 12]
   sources:

@@ -45,7 +45,9 @@ walk:
       - { url: 'https://durgbharari.in/vardhangad/', checked: '2026-12-24' }
 checks:
   - about: 'water'
-    text: 'Trekshitiz: drinking water all year. Durgbharari: the cistern by the Shiva temple is potable and the main source. Wikipedia: the two ponds south of the temple are not potable. Possibly different tanks.'
+    text: 'Trekshitiz says there is drinking water all year. Durgbharari says the cistern by the Shiva temple is drinkable and the main source, while Wikipedia says the two ponds south of the temple are not fit to drink from. They may mean different tanks.'
+    textMr: 'ट्रेकक्षितिजनुसार वर्षभर पिण्याचे पाणी असते. दुर्गभरारीनुसार शिवमंदिराजवळचे टाके पिण्यायोग्य आणि पाण्याचा मुख्य स्रोत आहे, तर विकिपीडियानुसार मंदिराच्या दक्षिणेकडील दोन तळ्यांचे पाणी पिण्यायोग्य नाही. ही वेगवेगळी टाकी असू शकतात.'
+    textHi: 'ट्रेकक्षितिज के अनुसार साल भर पीने का पानी रहता है. दुर्गभरारी के अनुसार शिव मंदिर के पास की टंकी का पानी पीने लायक है और वही मुख्य स्रोत है, जबकि विकिपीडिया के अनुसार मंदिर के दक्षिण के दो तालाबों का पानी पीने लायक नहीं है. हो सकता है ये अलग-अलग टंकियाँ हों.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort',
@@ -54,7 +56,9 @@ checks:
       - { url: 'https://durgbharari.in/vardhangad/', checked: '2026-12-24' }
       - { url: 'https://en.wikipedia.org/wiki/Vardhangad_Fort', checked: '2026-12-24' }
   - about: 'stay'
-    text: 'Trekshitiz: no place to stay on the fort. Durgbharari: the Vardhani Mata temple hall takes 8 to 10 people, and the priest locks it at dusk if nobody is there.'
+    text: 'Trekshitiz says there is no place to stay on the fort. Durgbharari says the hall of the Vardhani Mata temple takes 8 to 10 people, and the priest locks it at dusk if nobody is there.'
+    textMr: 'ट्रेकक्षितिजनुसार गडावर राहण्याची सोय नाही. दुर्गभरारीनुसार वर्धनी माता मंदिराच्या सभामंडपात 8 ते 10 जण राहू शकतात, आणि कोणी नसेल तर पुजारी संध्याकाळी त्याला कुलूप लावतात.'
+    textHi: 'ट्रेकक्षितिज के अनुसार किले पर ठहरने की जगह नहीं है. दुर्गभरारी के अनुसार वर्धनी माता मंदिर के सभामंडप में 8 से 10 लोग ठहर सकते हैं, और कोई न हो तो पुजारी शाम को ताला लगा देते हैं.'
     sources:
       - {
           url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort',

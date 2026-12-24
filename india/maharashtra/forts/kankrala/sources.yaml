@@ -1,3 +1,16 @@
+short:
+  water:
+    text: 'None to drink on top, one tank on climb'
+    textMr: 'गडावर पिण्यायोग्य नाही, वाटेत एक टाके'
+    textHi: 'ऊपर पीने लायक नहीं, चढ़ाई में एक टंकी'
+  stay:
+    text: 'Temple outside Kankrala village'
+    textMr: 'कंक्राळा गावाबाहेरील मंदिरात'
+    textHi: 'कंक्राळा गाँव के बाहर मंदिर में'
+  reach:
+    text: 'ST bus from Malegaon to Kankrala'
+    textMr: 'मालेगावहून कंक्राळ्याला एसटी'
+    textHi: 'मालेगाव से कंक्राळा की एसटी'
 water:
   - at: 'way'
     text: 'The rock-cut cistern on the climb just before the ruined gate has drinkable water.'
@@ -90,7 +103,9 @@ walk:
       - { url: 'https://durgbharari.in/kankrala/', checked: '2026-12-24' }
 checks:
   - about: 'reach'
-    text: 'Distance from Malegaon differs: Durgbharari puts Kankrala village 20 km from Malegaon; Trekshitiz puts Karanjgavhan about 30 km from Malegaon and Kankrala 8 to 10 km beyond it.'
+    text: 'Durgbharari puts Kankrala village 20 km from Malegaon. Trekshitiz puts Karanjgavhan about 30 km from Malegaon, and Kankrala 8 to 10 km beyond it.'
+    textMr: 'दुर्गभरारीनुसार कंक्राळा गाव मालेगावपासून 20 किमी आहे. ट्रेकक्षितिजनुसार करंजगव्हाण मालेगावपासून सुमारे 30 किमी आणि कंक्राळा त्यापुढे 8 ते 10 किमी आहे.'
+    textHi: 'दुर्गभरारी के अनुसार कंक्राळा गाँव मालेगाव से 20 किमी है. ट्रेकक्षितिज के अनुसार करंजगव्हाण मालेगाव से लगभग 30 किमी है और कंक्राळा उससे 8 से 10 किमी आगे.'
     sources:
       - { url: 'https://durgbharari.in/kankrala/', checked: '2026-12-24' }
       - { url: 'https://trekshitiz.com/fort/index.php?slug=Kankrala-fort', checked: '2026-12-24' }

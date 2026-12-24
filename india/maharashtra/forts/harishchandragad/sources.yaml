@@ -1,3 +1,20 @@
+short:
+  water:
+    text: 'Plenty on top, the way can be dry'
+    textMr: 'गडावर भरपूर, वाटेत पाणी नसू शकते'
+    textHi: 'किले पर भरपूर, रास्ता सूखा हो सकता है'
+  stay:
+    text: 'Caves on top, tents for a fee'
+    textMr: 'गडावर गुहा, पैसे देऊन तंबू'
+    textHi: 'किले पर गुफाएँ, पैसे देकर तंबू'
+  access:
+    text: 'Entry fee was ₹30 at Pachnai'
+    textMr: 'पाचनईत प्रवेश शुल्क ₹30 होते'
+    textHi: 'पाचनई में प्रवेश शुल्क ₹30 था'
+  reach:
+    text: 'Bus from Rajur to Pachnai'
+    textMr: 'राजूरहून पाचनईला बस'
+    textHi: 'राजूर से पाचनई की बस'
 water:
   - at: 'top'
     text: 'Water is plentiful on the fort; the tanks by the caves and two cave tanks west of the Harishchandreshwar temple hold it.'
@@ -177,7 +194,9 @@ checks:
           checked: '2026-12-24'
         }
   - about: 'access'
-    text: 'Lokmat Times, 27 June 2025: the Forest Department banned trekking and visits to Harishchandragad till 10 August 2025, with entry shut from Pachnai. That order has ended; no 2026 order was found, and whether it repeats each monsoon is not confirmed.'
+    text: 'Lokmat Times of 27 June 2025 says the forest department banned trekking and visits until 10 August 2025, with entry shut from Pachnai. That order has ended; no 2026 order is known, and it is not confirmed whether the ban returns each monsoon.'
+    textMr: 'लोकमत टाइम्सच्या 27 जून 2025 च्या बातमीनुसार वन विभागाने 10 ऑगस्ट 2025 पर्यंत ट्रेकिंग आणि पर्यटनाला बंदी घातली होती, आणि पाचनईतून प्रवेश बंद होता. तो आदेश संपला आहे; 2026 चा आदेश आढळला नाही, आणि दर पावसाळ्यात बंदी येते का याची खात्री नाही.'
+    textHi: 'लोकमत टाइम्स की 27 जून 2025 की खबर के अनुसार वन विभाग ने 10 अगस्त 2025 तक ट्रेकिंग और घूमने पर रोक लगाई थी, और पाचनई से प्रवेश बंद था. वह आदेश खत्म हो चुका है; 2026 का कोई आदेश नहीं मिला, और हर बरसात में रोक लगती है या नहीं, यह पक्का नहीं है.'
     sources:
       - {
           url: 'https://www.lokmattimes.com/nashik/nashik-trekking-banned-at-harishchandragad-sandhan-valley-and-amk-forts-till-august-10-a519/',
