@@ -18,6 +18,9 @@ plan:
       name: 'Gateway'
     - kind: 'water'
       name: 'Water tanks'
+# the village the page starts this route from; the road head is 600 m from it, and OpenStreetMap maps Sakalyachiwadi 370 m off
+#   https://trekshitiz.com/marathi/fort/index.php?slug=kurdugad-fort: "जिते गावातून साधारणपणे २ ते २.३० तास चालल्यावर आपण चार सहा घरांच्या वाडी जवळ (कुर्डूपेठ) पोहोचतो."
+startNames: [['Sakalyachiwadi', 'Jite', 'जिते']]
 ---
 
 ## History

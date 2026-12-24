@@ -27,6 +27,16 @@ routeTimes:
     covers: 'one way'
     sources:
       - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
+  - from: 'Narivali'
+    hours: [4.5, 4.5]
+    covers: 'one way'
+    sources:
+      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
+# the route most trekkers take, from the village the bus reaches; OpenStreetMap spells it Nanvali
+#   https://durgbharari.in/siddhgad/: "Since public transport is available up to Narivali, most trekkers prefer this route."
+#   https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort: "जांबुर्डे गावाच्या पुढे ६ किलोमीटरवर असलेल्या नारिवली गावातून सिध्दगडवर जाण्याचा मार्ग आहे."
+keepRoutesAt: [[19.19203, 73.51005]]
+startNames: [['Nanvali', 'Narivali', 'नारिवली']]
 ---
 
 ## Short description

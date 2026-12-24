@@ -7,7 +7,10 @@ coordinates: [19.04995, 73.56836]
 locationAccuracy: 'close'
 # middle of the flat grassy top inside the ring of rock scarp, on Esri World Imagery; the highest ground within 250 m is off the fort
 summit: [19.04979, 73.56841]
-skipRoutesFrom: ['Bhimashankar']
+# the walk down from Bhimashankar that the pages describe
+#   https://trekshitiz.com/marathi/fort/index.php?slug=bhorgiri-fort: "भिमाशंकर ते भोरगिरी अंतर ८ किमी आहे. हा ३ तासाचा सोपा ट्रेक आहे."
+#   https://durgbharari.in/bhorgiri/: "The path leading down from the fort through this gate leads to Bhimashankar via Nigdale."
+keepRoutesAt: [[19.07112, 73.53664]]
 routes:
   # OSM's paths from the village up to the cave cut in the fort's rock, on Esri World Imagery
   - ways: ['way/1150673990', 'way/1150673989']

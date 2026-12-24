@@ -61,6 +61,9 @@ images:
     caption: 'Harihar2'
     captionMarathi: 'हरिहर2'
     captionHindi: 'हरिहर2'
+# the base village the pages name; the road head is 190 m from it, and OpenStreetMap maps Kotmachiwadi 310 m off
+#   https://trekshitiz.com/marathi/fort/index.php?slug=harihar-fort: "वाटेत असणारे निरगुडपाडा हे हरिहरच्या पायथ्याचे गाव आहे."
+startNames: [['Kotmachiwadi', 'Nirgudpada', 'निरगुडपाडा']]
 ---
 
 ## Short description

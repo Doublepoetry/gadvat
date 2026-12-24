@@ -178,6 +178,9 @@ images:
     caption: 'The Ghanchakkar plateau from Bhairavgad'
     captionMarathi: 'भैरवगडावरून दिसणारे घनचक्कर पठार'
     captionHindi: 'भैरवगढ़ से दिखता घनचक्कर पठार'
+# a second way up the page names, from Kumshet
+#   https://en.wikipedia.org/wiki/Ghanchakkar: "Alternatively climbers often use Kumshet village as a base"
+keepRoutesAt: [[19.45127, 73.73192]]
 ---
 
 ## Short description
