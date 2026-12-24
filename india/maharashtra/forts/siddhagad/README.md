@@ -4,11 +4,29 @@ name: 'Siddhagad'
 nameMarathi: 'सिद्धगड'
 nameHindi: 'सिद्धगढ़'
 locationAccuracy: 'approx'
+summit: [19.15981, 73.52139]
+# the height two sites give; the terrain model reads 800 m here
+#   https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort: "समुद्र सपाटीपासून उंची (फ़ूट) 3250"
+#   https://durgbharari.in/siddhgad/: "DISTRICT : THANE HEIGHT : 3215 FEET"
+summitHeight: 991
 type: 'Hill Fort'
 district: 'Thane'
 region: 'Konkan'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Siddhagad'
+# Durgbharari: "It takes about three hours to reach the machi from Narivali or Borwadi and an additional
+# hour and a half to ascend to the Balekilla", and "about three hours to reach the machi from Dhaptapada"
+routeTimes:
+  - from: 'Borwadi'
+    hours: [4.5, 4.5]
+    covers: 'one way'
+    sources:
+      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
+  - from: 'Dhaapadpaada'
+    hours: [4.5, 4.5]
+    covers: 'one way'
+    sources:
+      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
 ---
 
 ## Short description

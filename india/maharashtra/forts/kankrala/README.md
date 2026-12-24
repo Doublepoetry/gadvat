@@ -22,6 +22,16 @@ plan:
       name: 'Water tanks'
     - kind: 'structure'
       name: 'Plinths'
+# Trekshitiz: "वस्ती पासून किल्ल्यावर पोहोचण्यास अर्धा तास लागतो" (half an hour from the settlement at the foot)
+routeTimes:
+  - from: 'Kankrale'
+    hours: [0.5, 0.5]
+    covers: 'one way'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kankrala-fort',
+          checked: '2026-12-24'
+        }
 ---
 
 ## Short description

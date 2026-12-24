@@ -94,6 +94,18 @@ images:
     caption: 'The view down from the top'
     captionMarathi: 'माथ्यावरून खाली दिसणारे दृश्य'
     captionHindi: 'शिखर से नीचे दिखता नज़ारा'
+# "It takes an average of two hours to get to the top and the same to return" (ixigo), and "Khandala –
+# offbeat hiking route (about 2-3 hours one way)" (Adventure Pulse)
+routeTimes:
+  - route: 'Khandala'
+    hours: [2, 3]
+    covers: 'one way'
+    sources:
+      - {
+          url: 'https://www.ixigo.com/climbing-the-cobras-hood-dukes-nose-story-1105914',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://adventure-pulse.com/trek/dukes-nose-trek/', checked: '2026-12-24' }
 ---
 
 ## Short description

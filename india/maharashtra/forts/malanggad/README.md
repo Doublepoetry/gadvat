@@ -18,6 +18,17 @@ plan:
     - 'way/265619958'
     - 'way/265619979'
     - 'node/1067930909'
+# Trekshitiz: "Approximately 2 hours from the base"; the stages on its Marathi page add up to the same
+routeTimes:
+  - from: 'Haji Malangwadi'
+    hours: [2, 2]
+    covers: 'one way'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Malanggad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malanggad-fort',
+          checked: '2026-12-24'
+        }
 ---
 
 ## Short description

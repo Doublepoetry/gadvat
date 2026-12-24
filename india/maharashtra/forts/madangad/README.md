@@ -44,6 +44,19 @@ images:
     caption: 'Madangad Fort; Water cistern'
     captionMarathi: 'मदनगड किल्ला; पाण्याचे टाके'
     captionHindi: 'मदनगढ़ किला; पानी का कुंड'
+# Trekshitiz: three hours to the col and "खिंडीपासून गडमाथा गाठण्यासाठी २ तास लागतात" (two more to the top), and
+# "आंबेवाडीतून ७ ते ८ तास लागतात" in its time box. Durgbharari: "It takes 4 hours to reach the gorge". A roped
+# cliff is on the way
+routeTimes:
+  - from: 'Ambewadi'
+    hours: [5, 8]
+    covers: 'one way'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/madangad/', checked: '2026-12-24' }
 ---
 
 ## Short description

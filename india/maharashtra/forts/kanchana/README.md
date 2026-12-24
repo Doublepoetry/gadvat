@@ -4,6 +4,11 @@ name: 'Kanchana Fort'
 nameMarathi: 'कांचना'
 nameHindi: 'कांचना'
 locationAccuracy: 'approx'
+summit: [20.3732, 74.10931]
+# the height two sites give; the terrain model reads 1088 m here
+#   https://durgbharari.in/kanchana/: "The summit stands at 3,710 feet above sea level"
+#   https://trekshitiz.com/marathi/fort/index.php?slug=kanchan-fort: "समुद्र सपाटीपासून उंची (फ़ूट) 3772"
+summitHeight: 1150
 skipRoutesAt: [[20.37408, 74.14457]]
 type: 'Hill Fort'
 district: 'Nashik'

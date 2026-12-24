@@ -5,6 +5,11 @@ nameMarathi: 'राजगड'
 nameHindi: 'राजगढ़'
 coordinates: [18.246, 73.682]
 locationAccuracy: 'close'
+summit: [18.24576, 73.68217]
+# the height two sites give; the terrain model reads 1355 m here
+#   https://trekshitiz.com/fort/index.php?slug=Rajgad-fort: "This Citadel is highest of all as it stands 1394 meters above Mean Sea Level (M.S.L.)."
+#   https://durgbharari.in/rajgad/: "The Balekilla is situated at an elevation of 1394 meters above sea level."
+summitHeight: 1394
 type: 'Hill Fort'
 district: 'Pune'
 region: 'Western Maharashtra'

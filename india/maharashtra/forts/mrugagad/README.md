@@ -24,6 +24,16 @@ plan:
       name: 'Pond'
     - kind: 'structure'
       name: 'House remains'
+# Trekshitiz: "भेलिवमधून किल्ल्यावर जाण्यास १ तास पुरतो" (an hour is enough from Bheliv)
+routeTimes:
+  - from: 'Bheliv'
+    hours: [1, 1]
+    covers: 'one way'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mrugagad-fort',
+          checked: '2026-12-24'
+        }
 ---
 
 ## Short description

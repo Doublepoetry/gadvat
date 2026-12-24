@@ -5,6 +5,11 @@ nameMarathi: 'भिवगड'
 nameHindi: 'भिवगढ़'
 coordinates: [18.91494, 73.38365]
 locationAccuracy: 'approx'
+summit: [18.91522, 73.38365]
+# the height two sites give; the terrain model reads 214 m here
+#   https://durgbharari.in/bhivgad/: "The narrow-shaped fort is spread north-south and is 850 feet above sea level."
+#   https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad: "समुद्र सपाटीपासून उंची (फ़ूट) 825"
+summitHeight: 251
 skipRoutesFrom: ['Sondewadi', 'Thakurwadi']
 type: 'Hill Fort'
 district: 'Raigad'

@@ -29,6 +29,25 @@ plan:
       name: '10 cisterns'
     - kind: 'water'
       name: 'Weir and Gomukh'
+# Trekshitiz: "कुलंगवाडीतून ५ तास लागतात, आंबेवाडीतून ५ तास लागतात" (five hours from Kulangwadi, five from
+# Ambewadi): two hours to the plateau, two of rock-cut steps to the first gate
+routeTimes:
+  - from: 'Ambewadi'
+    hours: [5, 5]
+    covers: 'one way'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kulang-fort',
+          checked: '2026-12-24'
+        }
+  - from: 'Kurungwadi'
+    hours: [5, 5]
+    covers: 'one way'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kulang-fort',
+          checked: '2026-12-24'
+        }
 ---
 
 ## Short description

@@ -9,6 +9,18 @@ district: 'Satara'
 region: 'Western Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kenjalgad'
+# Trekshitiz: from Ghera Kenjal "It takes about half an hour to reach the top of the fort"; its Marathi page
+# gives "पाऊण तासात" (three quarters of an hour) from the hamlet
+routeTimes:
+  - from: 'Ghera Kenjal'
+    hours: [0.5, 0.75]
+    covers: 'one way'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
+          checked: '2026-12-24'
+        }
 ---
 
 ## Short description

@@ -4,6 +4,11 @@ name: 'Lingana'
 nameMarathi: 'लिंगाणा'
 nameHindi: 'लिंगाणा'
 locationAccuracy: 'approx'
+summit: [18.25279, 73.50164]
+# the height two sites give; the terrain model reads 741 m here
+#   https://durgbharari.in/lingana/: "The top of the pinnacle is 2969 feet above sea level and a saffron flag is hoisted on the "
+#   https://trekshitiz.com/fort/index.php?slug=lingana-fort: "It is about 2969 feet high"
+summitHeight: 905
 type: 'Hill Fort'
 district: 'Raigad'
 region: 'Konkan'

@@ -37,6 +37,16 @@ images:
     caption: 'Chandwad5'
     captionMarathi: 'चांदवड5'
     captionHindi: 'चांदवड5'
+# Trekshitiz: "पायथ्यापासून २ तास लागतात" (two hours from the foot). Durgbharari times only the part to the ladder
+routeTimes:
+  - from: 'Chandvad'
+    hours: [2, 2]
+    covers: 'one way'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort',
+          checked: '2026-12-24'
+        }
 ---
 
 ## Short description

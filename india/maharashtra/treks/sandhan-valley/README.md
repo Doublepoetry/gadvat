@@ -66,14 +66,18 @@ routes:
 # The guide's single long day: from Samrad through the gorge and the rope descent, out by Karoli Ghat.
 # Its facts table also says "5–7 hours (one-day trek)", tied to no exit; the 8 to 10 names this one
 routeTimes:
-  # The same gorge and rope descent as the loop, which the walking estimate would put at 2 h 40. The
-  # guide gives this route as about 14 km over 1 to 2 days, and no hours
+  # The same gorge and rope descent as the loop, which the walking estimate would put at 2 h 40.
+  # Ramblers India: "Descent Trek in Sandhan valley - 6 hours" and "Hike to Dehene from Karoli ghat - 2
+  # hours". A walker's account: "5-8 hours (depending on the number of people, and breaks) of downhill
+  # bouldering and rappelling, followed by 2 hours of flat walk"
   - route: 'Samrad to Dehene'
-    hours: 'none'
+    hours: [7, 10]
+    covers: 'whole route'
     sources:
+      - { url: 'https://www.ramblersindia.com/event-info/svt2024a', checked: '2026-12-24' }
       - {
-          url: 'https://www.guavatrips.com/adventure-travel/sandhan-valley-trek-guide-how-to-reach-what-to-expect',
-          checked: '2026-11-13'
+          url: 'https://sahyadriranger.blogspot.com/2014/05/sandhan-valley.html',
+          checked: '2026-12-24'
         }
   - route: 'Loop by Karoli Ghat'
     hours: [8, 10]
