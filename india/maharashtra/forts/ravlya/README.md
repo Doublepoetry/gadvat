@@ -16,7 +16,10 @@ wikidata: 'Q19812238'
 routeGrades:
   - grade: 'hard'
     sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rawlya-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rawlya-fort',
+          checked: '2026-12-24'
+        }
       - { url: 'https://durgbharari.in/rawlya/', checked: '2026-12-24' }
 ---
 

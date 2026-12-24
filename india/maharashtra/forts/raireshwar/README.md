@@ -21,7 +21,10 @@ routeGrades:
   - from: 'Pudchewadi'
     grade: 'moderate'
     sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raireshwar-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raireshwar-fort',
+          checked: '2026-12-24'
+        }
       - { url: 'https://durgbharari.in/raireshwar/', checked: '2026-12-24' }
 ---
 

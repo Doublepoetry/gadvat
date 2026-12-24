@@ -41,7 +41,10 @@ images:
 routeGrades:
   - grade: 'moderate'
     sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kavnai-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kavnai-fort',
+          checked: '2026-12-24'
+        }
       - { url: 'https://durgbharari.in/kavnai/', checked: '2026-12-24' }
 ---
 

@@ -28,7 +28,10 @@ plan:
 routeGrades:
   - grade: 'hard'
     sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort',
+          checked: '2026-12-24'
+        }
       - { url: 'https://durgbharari.in/dhakbhairi/', checked: '2026-12-24' }
 ---
 
