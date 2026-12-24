@@ -24,6 +24,9 @@ district: 'Nanded'
 region: 'Marathwada'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kandhar%20Fort'
+# the base village the pages name
+#   https://trekshitiz.com/marathi/fort/index.php?slug=kandhar-fort: "खंदकाच्या भिंतीत कंधार गावाच्या बाजूला एक उत्तराभिमुख उध्वस्त प्रवेशव्दार आहे"
+#   https://durgbharari.in/kandhar/: "From Nanded, several state transport and private vehicles are available to reach Kandhar."
 startNames: [['Navrangpura', 'Kandhar', 'कंधार']]
 ---
 

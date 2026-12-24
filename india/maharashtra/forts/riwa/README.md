@@ -33,6 +33,9 @@ images:
     caption: 'British era fort in Sion region of Mumbai'
     captionMarathi: 'मुंबईच्या शीव भागातील ब्रिटिशकालीन किल्ला'
     captionHindi: 'मुंबई के सायन क्षेत्र में ब्रिटिशकालीन किला'
+# the base village the pages name
+#   https://trekshitiz.com/marathi/fort/index.php?slug=kala: "काळा किल्ला मध्य रेल्वेच्या सायन स्टेशनच्या पश्चिमेस आहे."
+#   https://durgbharari.in/kala-killa/: "Kala Fort is located west of Sion station of Central Railway."
 startNames: [['Mumbai', 'Sion', 'सायन']]
 ---
 

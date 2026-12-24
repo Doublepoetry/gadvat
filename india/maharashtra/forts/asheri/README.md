@@ -47,6 +47,8 @@ images:
     alt: 'Asheri Fort'
     caption: ''
     captionMarathi: ''
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://durgbharari.in/asherigad/: "The only way to reach Asheri fort is through Khodkona village."
 startNames: [[null, 'Khodkona', 'खोडकोना']]
 ---
 

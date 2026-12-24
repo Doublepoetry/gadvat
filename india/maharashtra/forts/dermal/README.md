@@ -10,6 +10,9 @@ region: 'North Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Dermal_Fort'
 wikidata: 'Q20575323'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=dermal-fort: "टिंघरी गावातून किल्ल्यावर पोहोचण्यास २ ते २.३० तास लागतात."
+#   https://durgbharari.in/dermal/: "If you have a private vehicle, approaching via Tinghari village is more convenient."
 startNames: [[null, 'Tinghari', 'टिंघरी']]
 ---
 

@@ -10,6 +10,8 @@ region: 'North Maharashtra'
 altitude: 1225
 notable: false
 wikipediaLink: 'https://mr.wikipedia.org/wiki/%E0%A4%86%E0%A4%A1_%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/fort/index.php?slug=aad-fort: "It is an easy trek from the base village Aadwadi and usually takes about 30 mins."
 startNames: [[null, 'Aadwadi', 'आडवाडी']]
 ---
 

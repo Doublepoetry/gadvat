@@ -21,6 +21,9 @@ plan:
       name: 'Bastion'
     - kind: 'temple'
       name: 'Siddheshwar Temple'
+# the base village the pages name
+#   https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort: "भगवंतगड गावात उतरल्यावर डाव्या हाताच्या रस्त्याने ५ मिनीटे चालल्यावर आपण शाळेजवळ पोहचतो."
+#   https://durgbharari.in/bhagwantgad/: "The path behind the school in Bhagwantgad village takes you to the fort in 10 minutes."
 startNames: [['Masure', 'Bhagwantgad', 'भगवंतगड']]
 ---
 

@@ -56,6 +56,9 @@ images:
     alt: 'Tikona'
     caption: ''
     captionMarathi: ''
+# the base village the pages name
+#   https://trekshitiz.com/marathi/fort/index.php?slug=tikona-fort: "गडावर जाणारी मुख्य वाट ही तिकोनापेठ या गावातून जाते."
+#   https://durgbharari.in/tikona/: "Paths to the fort start from Gevhande and Tikona Peth."
 startNames: [['Shindewadi', 'Tikona Peth', 'तिकोनापेठ']]
 ---
 

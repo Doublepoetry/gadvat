@@ -34,6 +34,9 @@ plan:
       name: 'Lake'
     - kind: 'structure'
       name: 'Palace remains'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=kalyangad: "ही वाट पायथ्याच्या नांदगिरी (धुमाळवाडी) गावातून वर येते."
+#   https://trekshitiz.com/fort/index.php?slug=Kalyangad: "This way is from the base village of Nandgiri (Dhumalvadi)."
 startNames: [[null, 'Nandgiri', 'नांदगिरी']]
 ---
 

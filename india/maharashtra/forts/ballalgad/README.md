@@ -19,6 +19,8 @@ plan:
       name: 'Four bastions'
     - kind: 'water'
       name: 'Two reservoirs'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=ballalgad-fort: "काजळी हे बल्लाळगडाच्या पायथ्याचे गाव आहे."
 startNames: [[null, 'Kajali', 'काजळी']]
 ---
 

@@ -30,6 +30,9 @@ plan:
       name: 'South Gomukhi doorway'
     - kind: 'structure'
       name: 'Grinding wheel'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort: "तळबीड गावातून गडावर जाणार्‍या पायवाटेने गड माथ्यावर प्रवेश करतांना भग्न अवस्थेतील उत्तराभिमुख प्रवेशद्वार आहे."
+#   https://durgbharari.in/vasantgad/: "There are two paths to reach Vasantgad – one from Talbid and another from the village of Vasantgad itself."
 startNames: [[null, 'Talbid', 'तळबीड']]
 ---
 

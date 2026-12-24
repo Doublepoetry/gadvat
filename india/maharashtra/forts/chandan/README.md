@@ -42,6 +42,9 @@ images:
     caption: 'Chandan Fort'
     captionMarathi: 'चंदन किल्ला'
     captionHindi: 'चंदन किला'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort: "येथूनच एक वाट चंदन आणि वंदन यांच्या खिंडीत पोहोचते."
+#   https://durgbharari.in/chandan/: "A path leads to the fort from the valley of Belmachi village."
 startNames: [[null, 'Belmachi', 'बेलमाची']]
 ---
 

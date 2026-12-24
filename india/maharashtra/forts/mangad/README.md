@@ -31,6 +31,10 @@ plan:
       name: 'Mansion'
     - kind: 'temple'
       name: 'Ruined temple'
+# the base village the pages name
+#   https://trekshitiz.com/fort/index.php?slug=mangad-fort: "Mashidwadi is the base village for Mangad fort."
+#   https://trekshitiz.com/marathi/fort/index.php?slug=mangad-fort: "बोरवाडी मार्गे ३ किमी वरील मशिदवाडी या मानगडच्या पायथ्याच्या गावात जाता येते."
+#   https://durgbharari.in/mangad/: "Mangad fort is situated on a small hill behind Mashidwadi village."
 startNames: [['Manjurne', 'Mashidwadi', 'मशिदवाडी']]
 ---
 

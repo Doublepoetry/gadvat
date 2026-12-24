@@ -18,6 +18,9 @@ plan:
       name: 'Old structures'
     - kind: 'water'
       name: 'Water tanks'
+# the base village the pages name
+#   https://trekshitiz.com/marathi/fort/index.php?slug=chambhargad-fort: "महाड- पोलादपूर हायवे ओलांडून पायथ्याच्या चांभारखिंड गावात पोहोचावे."
+#   https://durgbharari.in/chambhargad/: "A path from the school at the edge of the village leads to the mountains."
 startNames: [['Mahad', 'Chambharkhind', 'चांभारखिंड']]
 ---
 

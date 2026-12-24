@@ -13,6 +13,9 @@ notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Pisola_fort'
 wikidata: 'Q51764657'
 commonsCategory: 'Pisola Fort'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://durgbharari.in/pisol/: "The base village of the fort is Wadi Pisol, from where private vehicles can reach up to a Hanuman temple"
+#   https://trekshitiz.com/marathi/fort/index.php?slug=pisol-fort: "पिसोळवाडी मधून किल्ल्याच्या दिशेला निघाल्यावर किल्ल्याच्या पायथ्याशी मारुतीचे मंदिर आहे."
 startNames: [[null, 'Wadi Pisol', 'वाडी पिसोळ']]
 ---
 

@@ -17,6 +17,9 @@ plan:
     - 'node/5458510154'
   paths:
     - 'way/1151914924'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort: "किकलीच्या जवळच बेलमाची नावाचे गाव आहे."
+#   https://durgbharari.in/vandan/: "At the base of Vandan fort lies the village of Belmachi"
 startNames: [[null, 'Belmachi', 'बेलमाची']]
 ---
 

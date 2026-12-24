@@ -12,6 +12,9 @@ region: 'North Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Dhunda_fort'
 wikidata: 'Q85756727'
+# the base village the pages name
+#   https://trekshitiz.com/marathi/fort/index.php?slug=dundha-fort: "दुंधा गावाच्या पुढे १ कि.मी वर दूंधेश्वर मंदीराला जाणारा कच्चा रस्ता आहे."
+#   https://durgbharari.in/dundha/: "Dundha is a village at the foot of the Dundha fort, 20 km from Satana via Deolane"
 startNames: [['Surane', 'Dundha', 'दुंधा']]
 ---
 

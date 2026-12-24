@@ -30,6 +30,9 @@ plan:
       name: 'Jamun Bag'
     - kind: 'gate'
       name: 'Kalyan Darwaja'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=mahuli-fort: "इथून ५ किमी अंतरावरील गडाच्या पायथ्याशी असणार्‍या माहुली या गावी पायी अथवा रिक्षाने जाता येते."
+#   https://durgbharari.in/mahuli/: "one has to reach Mahuli village at the foot of the fort from Asangaon on the Thane-Nashik highway"
 startNames: [[null, 'Mahuli', 'माहुली']]
 ---
 

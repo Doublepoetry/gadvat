@@ -15,6 +15,9 @@ plan:
   facts:
     - kind: 'temple'
       name: 'Shiva Temple'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=sadashivgad-fort: "ओगलेवाडी गावातील हजारमाची पासून गडावर जाण्यासाठी पायर्‍या बांधलेल्या आहेत."
+#   https://durgbharari.in/sadashivgad/: "From Karad, there is good transport connectivity to Oglewadi, the base village for the fort."
 startNames: [[null, 'Hajarmachi', 'हजारमाची']]
 ---
 

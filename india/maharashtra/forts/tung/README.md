@@ -52,6 +52,9 @@ images:
     caption: 'Colchicaceae (Colchicum family) » Iphigenia indica (L.) Kunth if-uh-juh-NY-uh -- the genus named for daughter of Clytemnestra and Agamemnon IN-dih-kuh or…'
     captionMarathi: 'Colchicaceae (कोल्चिकम कुळ) » Iphigenia indica (L.) Kunth if-uh-juh-NY-uh -- क्लायटेम्नेस्ट्रा आणि अ‍ॅगामेम्नॉन यांच्या मुलीच्या नावावरून ठेवलेली प्रजाती IN-dih-kuh किंवा…'
     captionHindi: 'Colchicaceae (कोल्चिकम कुल) » Iphigenia indica (L.) Kunth if-uh-juh-NY-uh -- क्लाइटेम्नेस्ट्रा और अगामेम्नन की बेटी के नाम पर रखा गया वंश IN-dih-kuh या…'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=tung-fort: "या गडावर जाणार्‍या सर्व वाटा पायथ्याच्या तुंगवाडीतूनच जातात."
+#   https://trekshitiz.com/fort/index.php?slug=Tung-fort: "All ways to the fort go from the base village Tungvadi."
 startNames: [[null, 'Tungwadi', 'तुंगवाडी']]
 ---
 

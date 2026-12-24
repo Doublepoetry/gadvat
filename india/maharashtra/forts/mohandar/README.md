@@ -22,6 +22,9 @@ plan:
       name: 'House remains'
     - kind: 'bastion'
       name: 'Bastion'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=mohandar: "सर्व वाटा या आश्रम शाळेपासुनच सुरु होतात"
+#   https://durgbharari.in/mohandar/: "The climb to the fort starts from the school in Mohandari village."
 startNames: [[null, 'Mohandari', 'मोहनदरी']]
 ---
 

@@ -42,6 +42,9 @@ images:
     caption: 'Sion Fort Panorama view'
     captionMarathi: 'शीव किल्ल्याचे विहंगम दृश्य'
     captionHindi: 'शीव किले का विहंगम दृश्य'
+# the base village the pages name
+#   https://trekshitiz.com/fort/index.php?slug=Sion: "We have to go to Sion east from Sion station."
+#   https://en.wikipedia.org/wiki/Sion_Hillock_Fort: "The hillock is situated 500 metres from the Sion railway station"
 startNames: [['Mumbai', 'Sion', 'सायन']]
 ---
 

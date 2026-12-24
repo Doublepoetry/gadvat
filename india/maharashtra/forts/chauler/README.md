@@ -11,6 +11,8 @@ region: 'North Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Chauler_Fort'
 wikidata: 'Q13117230'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=chaulher-fort: "वाडी चौल्हेर हे पायथ्याचे गाव."
 startNames: [[null, 'Wadi Chaulher', 'वाडी चौल्हेर']]
 ---
 

@@ -38,6 +38,9 @@ images:
     caption: 'Ghosale4'
     captionMarathi: 'घोसाळे 4'
     captionHindi: 'घोसाले 4'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/fort/index.php?slug=ghosalgad-fort: "On this route, Ghosale which is the base village is 10 kms from Roha."
+#   https://trekshitiz.com/marathi/fort/index.php?slug=ghosalgad-fort: "घोसाळा गावातून गडावर जाताना तटबंदी लागते."
 startNames: [[null, 'Ghosale', 'घोसाळे']]
 ---
 

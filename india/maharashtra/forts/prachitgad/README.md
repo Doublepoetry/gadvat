@@ -12,6 +12,9 @@ checkFlag: 'Pin falls in Ratnagiri district, listed as Sangli'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Prachitgad'
 wikidata: 'Q19809121'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort: "शृंगारपूर हे किल्ल्याच्या पायथ्याचे गाव आहे."
+#   https://durgbharari.in/prachitgad/: "the only viable route to the fort is from the Konkan side, starting from the village of Shringarpur"
 startNames: [[null, 'Shringarpur', 'शृंगारपूर']]
 ---
 

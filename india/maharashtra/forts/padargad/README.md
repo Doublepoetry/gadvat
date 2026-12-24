@@ -21,6 +21,9 @@ plan:
       name: 'Platforms'
     - kind: 'other'
       name: 'Two pinnacles'
+# the base village the pages name
+#   https://trekshitiz.com/marathi/fort/index.php?slug=padargad-fort: "खांडस गावातून पदरगडावर जाण्यास ३ ते ४ तास लागतात. उतरण्यासही तेवढाच वेळ लागतो."
+#   https://durgbharari.in/padargad/: "Khandas is located at the base of the fort and is used to reach Padargad."
 startNames: [['Kadhewadi', 'Khandas', 'खांडस']]
 ---
 

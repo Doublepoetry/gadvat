@@ -33,6 +33,9 @@ images:
     caption: 'Top of Narayangad'
     captionMarathi: 'नारायणगडाचा माथा'
     captionHindi: 'नारायणगढ़ की चोटी'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=narayangad: "मुकाईदेवी मंदिरापासून किल्ला चढण्यास ३० मिनिटे लागतात."
+#   https://en.wikipedia.org/wiki/Narayangad: "Near Narayangad is a small village named Gadachiwadi."
 startNames: [[null, 'Gadachiwadi', 'गडाची वाडी']]
 ---
 

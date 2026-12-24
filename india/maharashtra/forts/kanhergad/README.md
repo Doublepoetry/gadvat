@@ -25,6 +25,9 @@ plan:
       name: 'Cave'
     - kind: 'structure'
       name: 'Mansion remains'
+# the base village the pages name
+#   https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad: "सादडविहीर गावातून किल्ल्यावर जाण्यास ठळक वाट आहे. या गावातून खिंड गाठण्यास अर्धा तास लागतो."
+#   https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad: "या गावातून २ किमी अंतरावर असणार्‍या ‘सादड विहीर’ या गावात यावे."
 startNames: [['Athambe', 'Sadadvihir', 'सादडविहीर']]
 ---
 

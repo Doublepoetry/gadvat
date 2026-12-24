@@ -12,6 +12,9 @@ notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Patta_Fort'
 wikidata: 'Q14917566'
 commonsCategory: 'Patta Fort'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=patta-fort: "पट्टावाडी हे किल्ल्याच्या पायथ्याचे गाव आहे"
+#   https://durgbharari.in/pattagad/: "There is a paved road from Pattawadi to the base of the fort."
 startNames: [[null, 'Pattawadi', 'पट्टावाडी']]
 ---
 

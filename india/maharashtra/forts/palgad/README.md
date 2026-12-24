@@ -10,6 +10,9 @@ district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Palgad'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=palgad-fort: "किल्लेमाची या पालगडच्या पायथ्याशी असलेल्या गावात पोहोचल्यावर गावातूनच एक डांबरी रस्ता गडाकडे जातो."
+#   https://durgbharari.in/palgad/: "From the Killemachi Kadamwadi road, one can directly reach the base of the fort."
 startNames: [[null, 'Killemachi', 'किल्लेमाची']]
 ---
 

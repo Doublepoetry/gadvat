@@ -38,6 +38,9 @@ images:
     caption: 'Fort Bhushangad, Maharashtra, India'
     captionMarathi: 'भूषणगड किल्ला, महाराष्ट्र, भारत'
     captionHindi: 'भूषणगढ़ किला, महाराष्ट्र, भारत'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=bhushangad-fort: "भूषणगडवाडीतून पायर्‍यांची वाट गडावर जाते."
+#   https://durgbharari.in/bhushangad/: "from this village, an unpaved road takes you directly to the steps leading to the fort"
 startNames: [[null, 'Bhushangadwadi', 'भूषणगडवाडी']]
 ---
 

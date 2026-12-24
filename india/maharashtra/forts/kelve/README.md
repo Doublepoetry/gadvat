@@ -17,6 +17,8 @@ plan:
       name: 'Two entrances'
     - kind: 'bastion'
       name: '4 triangular bastions'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=kelve: "केळवे शितलादेवी मंदीरापासून चालत १० मिनीटे लागतात."
 startNames: [[null, 'Kelve', 'केळवे']]
 ---
 

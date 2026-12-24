@@ -11,6 +11,9 @@ district: 'Nagpur'
 region: 'Vidarbha'
 builtByOrEra: 'Walls by Raghuji Bhonsle'
 notable: false
+# the base village the pages name
+#   https://trekshitiz.com/marathi/fort/index.php?slug=ramtek-fort: "रामटेक गावातून बांधीव पायर्‍यांच्या मार्गाने १ तासात राममंदिरापर्यंत जाता येते."
+#   https://durgbharari.in/ramtek/: "The motor road from Ramtek encircles the hill and reaches a parking area near the newly built Kalidas Memorial"
 startNames: [['Pipriyapeth (R)', 'Ramtek', 'रामटेक']]
 ---
 

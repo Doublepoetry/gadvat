@@ -14,6 +14,9 @@ plan:
   outline: 'way/1217178858'
   paths:
     - 'way/1151923345'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=santoshgad-fort: "ताथवडे किल्ल्याच्या पायथ्याचे गाव आहे."
+#   https://durgbharari.in/santoshgad/: "A simple trail from the village leads to the fort in about half an hour."
 startNames: [[null, 'Tathavade', 'ताथवडे']]
 ---
 

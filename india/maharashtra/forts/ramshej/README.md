@@ -33,6 +33,9 @@ plan:
       name: 'Gupt Darwaja'
     - kind: 'structure'
       name: 'House remains'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://durgbharari.in/ramshej/: "On the road from Nashik to Peth, about 15 km from Nashik, lies a village named Aashewadi at the base of Ramshej Fort."
+#   https://trekshitiz.com/marathi/fort/index.php?slug=ramshej-fort: "किल्ला डाव्या बाजूला ठेवून वळसा घालून जाणारी वाट गावाच्या मागच्या बाजूने किल्ल्यावर जाते."
 startNames: [[null, 'Aashewadi', 'आशेवाडी']]
 ---
 

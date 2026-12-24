@@ -17,6 +17,9 @@ plan:
       name: 'Water tank'
     - kind: 'water'
       name: 'Cistern'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/fort/index.php?slug=kaldurg-fort: "Taking ST to Manore, we get down at Waghoba temple. The small way to the right of the temple takes us to the fort."
+#   https://durgbharari.in/kaldurg/: "but we cross the 400 feet high hill up to Waghoba gorge by car."
 startNames: [[null, 'Waghoba Khind', 'वाघोबा खिंड']]
 ---
 

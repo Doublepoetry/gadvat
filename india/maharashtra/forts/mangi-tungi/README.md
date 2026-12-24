@@ -10,6 +10,9 @@ district: 'Nashik'
 region: 'North Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mangi-Tungi'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort: "भिलवाडी हे मांगीतुंगीच्या पायथ्याचे गाव आहे."
+#   https://durgbharari.in/mangi/: "The Mangi-Tungi peaks are located in Satana Taluka and can be accessed via the base village of Bhilwad."
 startNames: [[null, 'Bhilwad', 'भिलवाड']]
 ---
 

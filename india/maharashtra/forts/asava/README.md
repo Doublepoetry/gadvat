@@ -10,6 +10,9 @@ district: 'Palghar'
 region: 'Konkan'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Asava%20Fort'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/fort/index.php?slug=asawa-fort: "The road is alongside the compound wall of the factory at 850 metres leads to the Baripada village; the base village of the fort."
+#   https://durgbharari.in/asawa/: "At the beginning of the village, an unpaved road is seen on the right leading to the fort."
 startNames: [[null, 'Baripada', 'बारीपाडा']]
 ---
 

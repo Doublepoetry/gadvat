@@ -42,6 +42,10 @@ plan:
     - 'way/1151186469'
     - 'way/158629511'
     - 'way/871713450'
+# the base village the pages name
+#   https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort: "वासोटा किल्ल्यावर जाण्यासाठी वापरली जाणारी सर्वात प्रचलित वाट मेट इंदवलीहून आहे."
+#   https://durgbharari.in/vasota/: "From Met Indavli, a well-defined trail takes about 2.5 hours to reach the fort."
+#   https://durgbharari.in/vasota/: "one from Bamnoli in Satara district on the plateau and another from Choravane near Chiplun in Konkan."
 startNames: [['Tambi', 'Met Indavli', 'मेट इंदवली']]
 ---
 

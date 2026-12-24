@@ -24,6 +24,9 @@ plan:
       name: 'House remains'
     - kind: 'structure'
       name: 'Watch tower'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/fort/index.php?slug=takmak-fort: "3 to 4 hours from Sakwar Village"
+#   https://durgbharari.in/takmakgad/: "Its southern spur descends toward the village, and the route to the fort runs along this spur."
 startNames: [[null, 'Sakwar', 'सकवार']]
 ---
 

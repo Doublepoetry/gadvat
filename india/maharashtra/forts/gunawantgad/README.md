@@ -19,6 +19,9 @@ plan:
     - 'way/1150729971'
     - 'way/1150729970'
     - 'way/1150729972'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=gunawantgad-fort: "गुणवंतगडाच्या पायथ्याचे गाव मोरगिरी आहे."
+#   https://durgbharari.in/gunvantgad/: "there is a rough path going to the fort behind Bhairavanath temple in the village."
 startNames: [[null, 'Morgiri', 'मोरगिरी']]
 ---
 

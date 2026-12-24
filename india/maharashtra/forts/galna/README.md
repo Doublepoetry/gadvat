@@ -12,6 +12,9 @@ notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Galna_Fort'
 wikidata: 'Q21076421'
 commonsCategory: 'Galna fort'
+# the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+#   https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort: "गाळणा गावातून १० मिनिटे लागतात."
+#   https://durgbharari.in/galana/: "Galna is the village at the foot of the fort."
 startNames: [[null, 'Galna', 'गाळणा']]
 ---
 

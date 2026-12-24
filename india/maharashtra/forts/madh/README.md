@@ -29,6 +29,9 @@ images:
     caption: 'Madh Fort from Versova side'
     captionMarathi: 'वेसाव्याच्या बाजूने दिसणारा मढ किल्ला'
     captionHindi: 'वर्सोवा की ओर से दिखता मढ किला'
+# the base village the pages name
+#   https://durgbharari.in/madh-vesova/: "From Malad West, BEST bus number 271 takes you 15 km to Madh village."
+#   https://trekshitiz.com/fort/index.php?slug=Madh: "From there, we reach the back side of the fort walking towards Killeshwar temple."
 startNames: [['Sunder Wadi', 'Madh', 'मढ']]
 ---
 

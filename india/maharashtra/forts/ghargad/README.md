@@ -26,6 +26,9 @@ routeGrades:
     sources:
       - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
       - { url: 'https://durgbharari.in/gadgada/', checked: '2026-12-24' }
+# the base village the pages name
+#   https://trekshitiz.com/marathi/fort/index.php?slug=gadgada: "गडगड सांगवी गावातून गडमाथा गाठण्यास २ ते ३ तास लागतात."
+#   https://durgbharari.in/gadgada/: "It takes 2 to 3 hours to reach the top of the fort from Gadgad Sangvi village."
 startNames: [['Dahigaon', 'Gadgad Sangvi', 'गडगड सांगवी']]
 ---
 
