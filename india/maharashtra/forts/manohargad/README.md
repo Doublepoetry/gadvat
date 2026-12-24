@@ -14,6 +14,9 @@ notable: false
 #   https://durgbharari.in/manohargad/: "Though the original builders of the fort are unknown, it came under Adilshahi rule after the Bahamani era."
 builtByOrEra: 'Pre-Shivaji period; builder unknown'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Manohargad'
+plan:
+  # OSM's one named thing here is the fort's own ruins node, on open ground at the pin with nothing under it on Esri World Imagery
+  features: []
 ---
 
 ## Short description

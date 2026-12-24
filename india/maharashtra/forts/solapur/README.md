@@ -16,7 +16,7 @@ wikipediaLink: 'https://en.wikipedia.org/wiki/Solapur_Bhuikot_Killa'
 wikidata: 'Q4902107'
 commonsCategory: 'Solapur Bhuikot Killa'
 plan:
-  outline: 'way/134016348'
+  outline: 'way/20000000645' # our trace, in shared/patch.osc
   sources:
     - title: 'Plan of the attack on Sholapore'
       year: '1880?'

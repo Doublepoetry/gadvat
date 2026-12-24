@@ -14,6 +14,9 @@ notable: false
 #   https://web.archive.org/web/2012/http://cultural.maharashtra.gov.in/english/gazetteer/RATNAGIRI/places_Harnai.html: "According to another account they were built in 1700 by Khairat Khan, the Habshi of Janjira"
 builtByOrEra: 'Early 18th century; accounts differ on who'
 wikipediaLink: 'https://mr.wikipedia.org/wiki/%E0%A4%95%E0%A4%A8%E0%A4%95%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%97'
+plan:
+  # OSM's one named thing here is a peak node named for another fort (Fatehdurg), on bare ground with nothing under it on Esri World Imagery
+  features: []
 ---
 
 ## Short description

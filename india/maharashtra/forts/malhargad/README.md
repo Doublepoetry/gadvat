@@ -16,7 +16,7 @@ wikipediaLink: 'https://en.wikipedia.org/wiki/Malhargad'
 wikidata: 'Q19810929'
 commonsCategory: 'Malhargad'
 plan:
-  outline: 'way/823068911'
+  outline: 'way/20000000612' # our trace, in shared/patch.osc
   paths:
     - 'way/1092259062'
     - 'way/1092594674'

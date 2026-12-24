@@ -20,6 +20,9 @@ wikidata: 'Q19809121'
 #   https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort: "शृंगारपूर हे किल्ल्याच्या पायथ्याचे गाव आहे."
 #   https://durgbharari.in/prachitgad/: "the only viable route to the fort is from the Konkan side, starting from the village of Shringarpur"
 startNames: [[null, 'Shringarpur', 'शृंगारपूर']]
+plan:
+  # OSM's one named thing here is the fort's own ruins node, misspelt, on open grass 50 m off the pin with nothing under it on Esri World Imagery
+  features: []
 ---
 
 ## Short description

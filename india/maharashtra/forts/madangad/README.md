@@ -15,6 +15,8 @@ wikipediaLink: 'https://en.wikipedia.org/wiki/Madangad_Fort'
 wikidata: 'Q6726455'
 commonsCategory: 'Madangad'
 plan:
+  # OSM's one named thing here is a peak node 'Madan' on bare rock 85 m west of the pin, with nothing there on Esri World Imagery
+  features: []
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort'
   facts:
     - kind: 'water'
