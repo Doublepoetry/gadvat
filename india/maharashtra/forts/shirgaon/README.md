@@ -16,6 +16,7 @@ wikipediaLink: 'https://en.wikipedia.org/wiki/Shirgaon_Fort'
 wikidata: 'Q6493909'
 commonsCategory: 'Shirgaon Fort'
 plan:
+  outline: 'way/204932906' # the walls and bastions, mapped in OpenStreetMap as ruins
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Shirgaon-fort'
   facts:
     - kind: 'bastion'

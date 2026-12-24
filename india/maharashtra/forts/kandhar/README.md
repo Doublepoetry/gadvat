@@ -28,6 +28,8 @@ wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kandhar%20Fort'
 #   https://trekshitiz.com/marathi/fort/index.php?slug=kandhar-fort: "खंदकाच्या भिंतीत कंधार गावाच्या बाजूला एक उत्तराभिमुख उध्वस्त प्रवेशव्दार आहे"
 #   https://durgbharari.in/kandhar/: "From Nanded, several state transport and private vehicles are available to reach Kandhar."
 startNames: [['Navrangpura', 'Kandhar', 'कंधार']]
+plan:
+  outline: 'way/20000000461' # our trace, in shared/patch.osc
 ---
 
 ## Short description

@@ -11,6 +11,7 @@ region: 'North Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Laling%20fort'
 plan:
+  outline: 'way/20000000490' # our trace, in shared/patch.osc
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Laling-fort'
   facts:
     - kind: 'cave'

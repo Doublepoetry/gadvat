@@ -12,6 +12,7 @@ region: 'North Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Palashi%20Fort'
 plan:
+  outline: 'way/20000000553' # our trace, in shared/patch.osc
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Palashi%20Fort-fort'
   facts:
     - kind: 'bastion'

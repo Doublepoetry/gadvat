@@ -14,6 +14,8 @@ region: 'North Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kharda/Shivpattan%20Fort'
 wikidata: 'Q97142727'
+plan:
+  outline: 'way/253969709' # the square of walls, mapped in OpenStreetMap as ruins
 ---
 
 ## Short description

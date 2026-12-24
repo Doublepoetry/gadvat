@@ -17,6 +17,7 @@ wikipediaLink: 'https://en.wikipedia.org/wiki/Arnala_fort'
 wikidata: 'Q3778583'
 commonsCategory: 'Fort Arnala'
 plan:
+  outline: 'way/122375460' # OpenStreetMap's city wall
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort'
   facts:
     - kind: 'bastion'

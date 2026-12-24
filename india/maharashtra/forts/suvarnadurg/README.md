@@ -37,6 +37,8 @@ images:
     caption: 'This Suwarnadurg fort is located on an island not far off from the mainland, near Harnai'
     captionMarathi: 'हा सुवर्णदुर्ग किल्ला हर्णैजवळ, किनाऱ्यापासून जवळच एका बेटावर आहे'
     captionHindi: 'यह सुवर्णदुर्ग किला हर्णै के पास, मुख्य भूमि से थोड़ी ही दूरी पर एक द्वीप पर स्थित है'
+plan:
+  outline: 'way/20000000589' # our trace, in shared/patch.osc
 ---
 
 ## Short description

@@ -17,6 +17,7 @@ wikipediaLink: 'https://en.wikipedia.org/wiki/Malegaon_Fort'
 wikidata: 'Q38251139'
 commonsCategory: 'Malegaon Fort'
 plan:
+  outline: 'way/20000000527' # our trace, in shared/patch.osc
   sources:
     - title: 'Plan of the fort of Malligaum'
       year: '1825'

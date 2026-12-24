@@ -11,6 +11,8 @@ district: 'Buldhana'
 region: 'Vidarbha'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Gondhanapur'
+plan:
+  outline: 'way/20000000436' # our trace, in shared/patch.osc
 ---
 
 ## Short description

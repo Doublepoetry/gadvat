@@ -13,6 +13,8 @@ builtByOrEra: 'Gond kings'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Ballarpur_Fort'
 wikidata: 'Q85745061'
+plan:
+  outline: 'way/20000000423' # our trace, in shared/patch.osc
 ---
 
 ## Short description
