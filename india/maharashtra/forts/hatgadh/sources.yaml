@@ -1,0 +1,104 @@
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Hatgad-fort',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'hours'
+    text: 'The fort is closed after 6 pm; the fourth gate has a grille door.'
+    textMr: 'संध्याकाळी 6 नंतर गड बंद केला जातो; चौथ्या दरवाजाला जाळीचे दार आहे.'
+    textHi: 'शाम 6 बजे के बाद गढ़ बंद कर दिया जाता है; चौथे दरवाज़े पर जालीदार फाटक है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Hatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/hatgad/', checked: '2026-12-24' }
+  - kind: 'fee'
+    text: 'An entry fee is paid at the forest department post where the fort road leaves the Nashik-Saputara road; the pages give no amount.'
+    textMr: 'नाशिक-सापुतारा रस्त्यावरून गडाकडे जाणाऱ्या फाट्यावरील वन खात्याच्या चौकीवर प्रवेश शुल्क भरावे लागते; रक्कम दिलेली नाही.'
+    textHi: 'नाशिक-सापुतारा सड़क से गढ़ की ओर मुड़ने वाले रास्ते पर वन विभाग की चौकी पर प्रवेश शुल्क देना होता है; रकम नहीं दी गई है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Hatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/hatgad/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort; bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही; स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है; अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Hatgad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Hatgad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'There are hotels on the climb of the Nashik-Saputara road just past the Hatgad village turn.'
+    textMr: 'नाशिक-सापुतारा रस्त्यावर हातगड गावाच्या फाट्यापुढील चढणीवर हॉटेले आहेत.'
+    textHi: 'नाशिक-सापुतारा सड़क पर हातगड गाँव के मोड़ के आगे की चढ़ाई पर होटल हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Hatgad-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'On the Nashik-Saputara road, Borgaon fork is 74 km from Nashik; Hatgadwadi is 4 km further towards Saputara.'
+    textMr: 'नाशिक-सापुतारा रस्त्यावर नाशिकपासून 74 किमीवर बोरगाव फाटा आहे; तिथून सापुताऱ्याकडे 4 किमीवर हातगडवाडी आहे.'
+    textHi: 'नाशिक-सापुतारा सड़क पर नाशिक से 74 किमी पर बोरगाव फाटा है; वहाँ से सापुतारा की ओर 4 किमी पर हातगडवाडी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Hatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/hatgad/', checked: '2026-12-24' }
+  - by: 'road'
+    text: "A private vehicle can drive up to the fort's entrance gate."
+    textMr: 'खाजगी वाहनाने थेट गडाच्या प्रवेशद्वारापर्यंत जाता येते.'
+    textHi: 'निजी वाहन से सीधे गढ़ के प्रवेश द्वार तक जा सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Hatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Hatgadh_Fort', checked: '2026-12-24' }
+walk:
+  - hours: [0.75, 0.75]
+    covers: 'one way'
+    text: 'Hatgadwadi to the top by the steps, about 45 minutes.'
+    textMr: 'हातगडवाडी ते गडमाथा, पायऱ्यांच्या वाटेने सुमारे 45 मिनिटे.'
+    textHi: 'हातगडवाडी से गढ़ के ऊपर तक, सीढ़ियों के रास्ते लगभग 45 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Hatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Hatgad-fort', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz Marathi and Durgbharari say no cistern on the fort has drinkable water; Trekshitiz English and Wikipedia say water is available all year.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Hatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/hatgad/', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Hatgad-fort', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Hatgadh_Fort', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'food base', 'station', 'airport', 'signal']

@@ -1,0 +1,74 @@
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vijaydurg-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'base'
+    text: 'The village has eating places for meals.'
+    textMr: 'गावात जेवणासाठी हॉटेल आहेत.'
+    textHi: 'गाँव में खाने के लिए होटल हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vijaydurg-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay in the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vijaydurg-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Vijaydurg village has places to stay.'
+    textMr: 'विजयदुर्ग गावात राहण्याची सोय आहे.'
+    textHi: 'विजयदुर्ग गाँव में ठहरने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vijaydurg-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'Leave the Mumbai to Goa highway at Talere; Vijaydurg is 52 to 55 km from the turn.'
+    textMr: 'मुंबई-गोवा महामार्ग तळेरे फाट्यावर सोडावा; तिथून विजयदुर्ग 52 ते 55 किमी आहे.'
+    textHi: 'मुंबई-गोवा राजमार्ग तळेरे फाटे पर छोड़ें; वहाँ से विजयदुर्ग 52 से 55 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vijaydurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/vijaydurg/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'ST buses run direct to Vijaydurg from Devgad and Kankavli.'
+    textMr: 'देवगड आणि कणकवलीहून विजयदुर्गला थेट एसटी बस जातात.'
+    textHi: 'देवगड और कणकवली से विजयदुर्ग के लिए सीधी एसटी बसें जाती हैं.'
+    sources:
+      - { url: 'https://www.oocities.org/trekforts/f_vijaydurg.html', checked: '2026-12-24' }
+station:
+  - text: 'Vaibhavwadi on the Konkan Railway, 67 km from Vijaydurg.'
+    textMr: 'कोकण रेल्वेवरील वैभववाडी स्थानक, विजयदुर्गपासून 67 किमी.'
+    textHi: 'कोंकण रेलवे का वैभववाडी स्टेशन, विजयदुर्ग से 67 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vijaydurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Vijaydurg-fort', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz says there is no drinking water in the fort; Durgbharari describes wells, one of them sweet-water, without saying it is usable today.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vijaydurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/vijaydurg/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'access', 'food top', 'airport', 'signal', 'walk']

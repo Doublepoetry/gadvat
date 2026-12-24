@@ -1,0 +1,104 @@
+water:
+  - at: 'top'
+    text: "Water on the fort lasts only until February; the large tank's water is drinkable after filtering."
+    textMr: 'गडावर फेब्रुवारी महिन्यापर्यंतच पाणी असते; मोठ्या टाक्यातील पाणी गाळून पिता येते.'
+    textHi: 'गढ़ पर फरवरी महीने तक ही पानी रहता है; बड़ी टंकी का पानी छानकर पिया जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=asawa-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=asawa-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/asawa/', checked: '2026-12-24' }
+guide:
+  needed: true
+  text: 'The little-used footpath down from the caves on the east side should be taken only with a guide; otherwise go back the way you came.'
+  textMr: 'पूर्वेकडील गुहांपासून खाली उतरणारी पायवाट फारशी वापरात नाही; वाटाड्या सोबत असेल तरच तिने उतरावे, नाहीतर आल्या वाटेने परतावे.'
+  textHi: 'पूरब की गुफाओं से नीचे उतरने वाली पगडंडी कम चलती है; गाइड साथ हो तभी उससे उतरें, नहीं तो आए रास्ते से लौटें.'
+  sources:
+    - { url: 'https://durgbharari.in/asawa/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food is available on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=asawa-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'Leave the Mumbai to Ahmedabad highway at the Chilhar fork for Boisar; at Varangade the Baripada road runs along the Viraj factory wall.'
+    textMr: 'मुंबई-अहमदाबाद महामार्ग चिल्हार फाट्यावर सोडून बोईसरकडे जावे; वारंगडे येथे विराज फॅक्टरीच्या भिंतीलगतचा रस्ता बारीपाड्याला जातो.'
+    textHi: 'मुंबई-अहमदाबाद राजमार्ग चिल्हार फाटे पर छोड़कर बोईसर की ओर जाएँ; वारंगडे में विराज फैक्टरी की दीवार से लगी सड़क बारीपाडा जाती है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=asawa-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=asawa-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Six-seater autos go from near Boisar station to the Viraj factory at Varangade.'
+    textMr: 'बोईसर स्थानकाजवळून वारंगडे येथील विराज फॅक्टरीपर्यंत सहा आसनी रिक्षा जातात.'
+    textHi: 'बोईसर स्टेशन के पास से वारंगडे की विराज फैक्टरी तक छह सीट वाले रिक्शा जाते हैं.'
+    sources:
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2023/07/11/asawa-fort-trek-boisar/',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'Buses from the depot near Boisar station go to Varangade; confirm with the conductor before boarding.'
+    textMr: 'बोईसर स्थानकाजवळील आगारातून वारंगडेसाठी बस मिळते; चढण्यापूर्वी वाहकाकडे खात्री करावी.'
+    textHi: 'बोईसर स्टेशन के पास के डिपो से वारंगडे के लिए बस मिलती है; चढ़ने से पहले कंडक्टर से पक्का कर लें.'
+    sources:
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2023/07/11/asawa-fort-trek-boisar/',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Boisar on the Western Railway; Baripada is 7 km from the station.'
+    textMr: 'पश्चिम रेल्वेवरील बोईसर; स्थानकापासून बारीपाडा 7 किमी.'
+    textHi: 'पश्चिम रेलवे का बोईसर; स्टेशन से बारीपाडा 7 किमी.'
+    sources:
+      - { url: 'https://durgbharari.in/asawa/', checked: '2026-12-24' }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2023/07/11/asawa-fort-trek-boisar/',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [1, 1.5]
+    covers: 'one way'
+    text: 'From Baripada to the top, 1 to 1.5 hours; a small stream is crossed at the start in the rains.'
+    textMr: 'बारीपाडा येथून गडावर 1 ते 1.5 तास लागतात; पावसाळ्यात सुरुवातीला एक छोटा ओहळ ओलांडावा लागतो.'
+    textHi: 'बारीपाडा से गढ़ तक 1 से 1.5 घंटे लगते हैं; बरसात में शुरुआत में एक छोटा नाला पार करना पड़ता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=asawa-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=asawa-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/asawa/', checked: '2026-12-24' }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2023/07/11/asawa-fort-trek-boisar/',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'months'
+    text: 'Marathi page says June to March, English page says July to March'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=asawa-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=asawa-fort', checked: '2026-12-24' }
+  - about: 'stay'
+    text: 'Trekshitiz says no stay on the fort; Durgbharari says 5 to 6 people can stay in the small cave below the gate if necessary'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=asawa-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/asawa/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'access', 'food base', 'stay base', 'airport', 'signal']

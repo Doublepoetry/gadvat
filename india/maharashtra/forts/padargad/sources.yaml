@@ -1,0 +1,162 @@
+water:
+  - at: 'way'
+    text: 'The well in Ganesh ghat, on the way up from Khandas, has water until January or February.'
+    textMr: 'खांडसहून वर जाताना गणेश घाटातील विहिरीला जानेवारी-फेब्रुवारीपर्यंत पाणी असते.'
+    textHi: 'खांडस से ऊपर जाते समय गणेश घाट के कुएँ में जनवरी-फरवरी तक पानी रहता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=padargad-fort', checked: '2026-12-24' }
+  - at: 'top'
+    has: false
+    text: 'There is no drinking water on the fort; all its tanks are dry or silted.'
+    textMr: 'गडावर पिण्याचे पाणी नाही; सर्व टाकी कोरडी किंवा बुजलेली आहेत.'
+    textHi: 'गढ़ पर पीने का पानी नहीं है; सभी टंकियाँ सूखी या भरी हुई हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/padargad/', checked: '2026-12-24' }
+rope:
+  needed: true
+  text: 'The chimney needs chimney-climbing technique and the 15 ft rock patch above it needs a rope; carry 100 ft and 30 ft ropes.'
+  textMr: 'चिमणीच्या बोळात चिमणी क्लाइंबिंग तंत्र लागते आणि त्यावरील 15 फुटी कातळटप्प्यावर दोर लागतो; 100 आणि 30 फुटी दोर सोबत न्यावेत.'
+  textHi: 'चिमनी की दरार में चिमनी क्लाइंबिंग तकनीक चाहिए और उसके ऊपर 15 फुट की चट्टान पर रस्सी चाहिए; 100 और 30 फुट की रस्सियाँ साथ ले जाएँ.'
+  sources:
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=padargad-fort', checked: '2026-12-24' }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=padargad-fort', checked: '2026-12-24' }
+    - { url: 'https://durgbharari.in/padargad/', checked: '2026-12-24' }
+guide:
+  needed: true
+  text: 'New trekkers should not climb without an experienced guide; Khandas has guides who know the rock patches.'
+  textMr: 'नवख्या ट्रेकरनी अनुभवी वाटाड्याशिवाय गड चढू नये; खांडस गावात कातळटप्प्याची माहिती असलेले वाटाडे आहेत.'
+  textHi: 'नए ट्रेकर अनुभवी गाइड के बिना गढ़ न चढ़ें; खांडस गाँव में चट्टान वाले हिस्से जानने वाले गाइड हैं.'
+  sources:
+    - { url: 'https://durgbharari.in/padargad/', checked: '2026-12-24' }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=padargad-fort', checked: '2026-12-24' }
+    - {
+        url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/21/tungi-to-padargad-trek/',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=padargad-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'A villager in Khandas arranges meals for trekkers.'
+    textMr: 'खांडसमध्ये एक गावकरी ट्रेकरसाठी जेवणाची सोय करतो.'
+    textHi: 'खांडस में एक गाँववाला ट्रेकरों के लिए खाने का इंतज़ाम करता है.'
+    sources:
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/21/tungi-to-padargad-trek/',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'The caves on the fort can be slept in; the largest holds 8 to 10 people on an uneven floor.'
+    textMr: 'गडावरील गुहांत राहता येते; सर्वात मोठ्या गुहेत 8 ते 10 जण राहू शकतात, पण जमीन सपाट नाही.'
+    textHi: 'गढ़ की गुफाओं में ठहरा जा सकता है; सबसे बड़ी गुफा में 8 से 10 लोग रह सकते हैं, पर फर्श समतल नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/padargad/', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'A villager in Khandas puts trekkers up for the night.'
+    textMr: 'खांडसमध्ये एका गावकऱ्याच्या घरी ट्रेकर रात्री राहू शकतात.'
+    textHi: 'खांडस में एक गाँववाले के घर ट्रेकर रात को ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/21/tungi-to-padargad-trek/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/21/tungi-to-padargad-trek/',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'State buses run from Karjat to Khandas.'
+    textMr: 'कर्जतहून खांडसला एसटी बस आहे.'
+    textHi: 'कर्जत से खांडस के लिए एसटी बस है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/padargad/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'Any Murbad bus stops at Kashele, from where shared taxis go to Khandas.'
+    textMr: 'मुरबाडकडे जाणारी कोणतीही एसटी बस कशेळेला थांबते; तिथून खांडससाठी शेअर टॅक्सी मिळते.'
+    textHi: 'मुरबाड जाने वाली कोई भी एसटी बस कशेळे रुकती है; वहाँ से खांडस के लिए शेयर टैक्सी मिलती है.'
+    sources:
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/21/tungi-to-padargad-trek/',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Shared taxis from Kashele to Khandas cost Rs 30 a seat; six-seater rickshaws can be hired from Karjat station to Khandas.'
+    textMr: 'कशेळेहून खांडसला शेअर टॅक्सी माणशी 30 रुपये घेते; कर्जत स्थानकापासून खांडसपर्यंत सहा आसनी रिक्षा ठरवता येते.'
+    textHi: 'कशेळे से खांडस की शेयर टैक्सी प्रति सीट 30 रुपये लेती है; कर्जत स्टेशन से खांडस तक छह सीट वाला रिक्शा किया जा सकता है.'
+    sources:
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/21/tungi-to-padargad-trek/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/21/tungi-to-padargad-trek/',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Karjat is the station trekkers use.'
+    textMr: 'ट्रेकर कर्जत रेल्वे स्थानक वापरतात.'
+    textHi: 'ट्रेकर कर्जत रेलवे स्टेशन इस्तेमाल करते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=padargad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/21/tungi-to-padargad-trek/',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [3, 4]
+    covers: 'one way'
+    text: 'Khandas to the fort takes 3 to 4 hours by the Ganesh ghat path, and as long to come down.'
+    textMr: 'खांडस गावातून गणेश घाटाच्या वाटेने पदरगडावर जाण्यास 3 ते 4 तास लागतात; उतरण्यासही तेवढाच वेळ लागतो.'
+    textHi: 'खांडस गाँव से गणेश घाट के रास्ते पदरगड तक 3 से 4 घंटे लगते हैं; उतरने में भी उतना ही समय लगता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=padargad-fort', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'A forest-department order reported on 3 August 2024 shut the whole Khandas to Bhimashankar route, which the Padargad approach uses, until 30 September 2024. That order has ended; no page found confirms it repeats every monsoon.'
+    sources:
+      - {
+          url: 'https://www.thebridgechronicle.com/news/bhimashankar-trails-closed-for-tourism-until-september-30',
+          checked: '2026-12-24'
+        }
+  - about: 'months'
+    text: 'Trekshitiz and Durgbharari say to avoid the monsoon and the two months after it; a March 2026 blog gives November to February as the ideal time, which overlaps the months the others rule out.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=padargad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/padargad/', checked: '2026-12-24' }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/21/tungi-to-padargad-trek/',
+          checked: '2026-12-24'
+        }
+  - about: 'reach'
+    text: 'Trekshitiz puts Khandas about 14 km from Karjat; Durgbharari says 32 km from Karjat station.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=padargad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/padargad/', checked: '2026-12-24' }
+notFound: ['airport', 'signal']

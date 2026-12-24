@@ -1,0 +1,90 @@
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Paranda-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'base'
+    text: 'Food is available in Paranda town.'
+    textMr: 'परांडा गावात जेवणाची सोय आहे.'
+    textHi: 'परांडा गाँव में खाने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Paranda-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'base'
+    text: 'Places to stay are available in Paranda town.'
+    textMr: 'परांडा गावात राहाण्याची सोय आहे.'
+    textHi: 'परांडा गाँव में ठहरने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Paranda-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'Buses run from Kurduwadi station to Paranda every half hour.'
+    textMr: 'कुर्डूवाडी स्थानकाहून परांड्याला दर अर्ध्या तासाला बस आहे.'
+    textHi: 'कुर्डूवाडी स्टेशन से परांडा के लिए हर आधे घंटे में बस है.'
+    sources:
+      - { url: 'https://durgbharari.in/paranda/', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Paranda-fort', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'Many ST buses come from Solapur through Barshi, and the Pune to Bhoom bus also goes to Paranda.'
+    textMr: 'सोलापूरहून बार्शीमार्गे अनेक एसटी बस येतात, आणि पुणे-भूम बसही परांड्याला जाते.'
+    textHi: 'सोलापूर से बार्शी होकर कई एसटी बसें आती हैं, और पुणे-भूम बस भी परांडा जाती है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Paranda-fort', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Paranda-fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'The fort is inside Paranda town, 27 km from Barshi.'
+    textMr: 'किल्ला परांडा गावातच आहे; बार्शीपासून 27 किमी.'
+    textHi: 'किला परांडा गाँव के अंदर ही है; बार्शी से 27 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Paranda-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Paranda-fort', checked: '2026-12-24' }
+station:
+  - text: 'Kurduwadi on the Mumbai to Solapur line is 22 km away; Barshi on the Mumbai to Latur line is 27 km away.'
+    textMr: 'मुंबई-सोलापूर मार्गावरील कुर्डूवाडी स्थानक 22 किमीवर; मुंबई-लातूर मार्गावरील बार्शी स्थानक 27 किमीवर.'
+    textHi: 'मुंबई-सोलापूर लाइन का कुर्डूवाडी स्टेशन 22 किमी दूर; मुंबई-लातूर लाइन का बार्शी स्टेशन 27 किमी दूर.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Paranda-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Paranda-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.08, 0.08]
+    covers: 'one way'
+    text: 'The fort is a five minute walk from Paranda ST stand.'
+    textMr: 'परांडा एसटी स्थानकापासून किल्ला पायी 5 मिनिटांवर आहे.'
+    textHi: 'परांडा एसटी अड्डे से किला पैदल 5 मिनट पर है.'
+    sources:
+      - { url: 'https://durgbharari.in/paranda/', checked: '2026-12-24' }
+  - hours: [2, 2]
+    covers: 'whole route'
+    text: 'Walking round the whole fort takes about 2 hours.'
+    textMr: 'संपूर्ण किल्ला फिरण्यास सुमारे 2 तास लागतात.'
+    textHi: 'पूरा किला घूमने में लगभग 2 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/paranda/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz Marathi says there is no water in the fort; Durgbharari describes wells inside with plenty of water (not said to be drinkable).'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Paranda-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/paranda/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'access', 'food top', 'stay top', 'airport', 'signal']

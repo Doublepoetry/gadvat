@@ -1,0 +1,30 @@
+access:
+  - kind: 'rule'
+    text: 'The fort stands on private land.'
+    textMr: 'किल्ला खाजगी मालकीच्या जागेत आहे.'
+    textHi: 'किला निजी ज़मीन पर है.'
+    sources:
+      - { url: 'https://durgbharari.in/virathan/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'State transport buses and private rickshaws run from Saphale to Virathan.'
+    textMr: 'सफाळेहून विराथनला एसटी बस आणि खाजगी रिक्षा मिळतात.'
+    textHi: 'सफाळे से विराथन के लिए एसटी बसें और निजी रिक्शा मिलती हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/virathan/', checked: '2026-12-24' }
+station:
+  - text: 'The station is Saphale on the Western Railway; the fort is about 5 km from it.'
+    textMr: 'पश्चिम रेल्वेवरील सफाळे हे स्थानक; तिथून किल्ला सुमारे 5 किमीवर आहे.'
+    textHi: 'पश्चिम रेलवे का सफाळे स्टेशन; वहाँ से किला लगभग 5 किमी पर है.'
+    sources:
+      - { url: 'https://durgbharari.in/virathan/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/virathan/', checked: '2026-12-24' }
+walk:
+  - hours: [0.17, 0.17]
+    covers: 'one way'
+    text: 'The climb up the hillock near Vitthal Wadi in Virathan Budruk takes about 10 minutes.'
+    textMr: 'विराथन बुद्रुकच्या विठ्ठलवाडीजवळची टेकडी चढायला सुमारे 10 मिनिटे लागतात.'
+    textHi: 'विराथन बुद्रुक की विठ्ठलवाडी के पास की टेकरी चढ़ने में लगभग 10 मिनट लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/virathan/', checked: '2026-12-24' }
+notFound: ['water', 'months', 'rope', 'guide', 'food', 'stay', 'airport', 'signal']

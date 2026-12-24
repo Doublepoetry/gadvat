@@ -1,0 +1,94 @@
+water:
+  - at: 'base'
+    text: 'The tank beside the old Vishnu temple, 5 minutes below the forest post, has drinking water all year.'
+    textMr: 'वनचौकीपासून 5 मिनिटे खाली असलेल्या प्राचीन विष्णू मंदिराशेजारच्या कुंडात वर्षभर पिण्याचे पाणी असते.'
+    textHi: 'वन चौकी से 5 मिनट नीचे प्राचीन विष्णू मंदिर के पास के कुंड में साल भर पीने का पानी रहता है.'
+    sources:
+      - { url: 'https://durgbharari.in/manikgad-c/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/manikgad-c/', checked: '2026-12-24' }
+      - {
+          url: 'https://pilgrimdata.in/temple/vishnu-temple-manikgad-jivati-distt-chandrapur/',
+          checked: '2026-12-24'
+        }
+  - at: 'top'
+    text: 'A small well inside the large square well on the fort holds water all year.'
+    textMr: 'गडावरील मोठ्या चौकोनी विहिरीच्या आतील छोट्या विहिरीत वर्षभर पाणी असते.'
+    textHi: 'गढ़ के बड़े चौकोर कुएँ के भीतर के छोटे कुएँ में साल भर पानी रहता है.'
+    sources:
+      - { url: 'https://durgbharari.in/manikgad-c/', checked: '2026-12-24' }
+access:
+  - kind: 'fee'
+    text: 'The Forest Department charges an entry fee of 10 rupees per person at its post.'
+    textMr: 'वनविभाग आपल्या चौकीवर प्रत्येकी 10 रुपये प्रवेश शुल्क घेतो.'
+    textHi: 'वन विभाग अपनी चौकी पर प्रति व्यक्ति 10 रुपये प्रवेश शुल्क लेता है.'
+    sources:
+      - { url: 'https://durgbharari.in/manikgad-c/', checked: '2026-12-24' }
+      - {
+          url: 'https://pilgrimdata.in/temple/vishnu-temple-manikgad-jivati-distt-chandrapur/',
+          checked: '2026-12-24'
+        }
+  - kind: 'rule'
+    text: 'The Vishnu temple below the fort admits no one in the evening or at night, as this is forest land with wild animals.'
+    textMr: 'हा वनविभागाचा परिसर असून जंगली प्राण्यांचा वावर असल्याने किल्ल्याखालील विष्णू मंदिरात सायंकाळी किंवा रात्री प्रवेश दिला जात नाही.'
+    textHi: 'यह वन क्षेत्र है और जंगली जानवर घूमते हैं, इसलिए किले के नीचे के विष्णू मंदिर में शाम या रात को प्रवेश नहीं मिलता.'
+    sources:
+      - {
+          url: 'https://pilgrimdata.in/temple/vishnu-temple-manikgad-jivati-distt-chandrapur/',
+          checked: '2026-12-24'
+        }
+food:
+  - at: 'base'
+    has: false
+    text: 'There is no place for breakfast or snacks in the area around the fort.'
+    textMr: 'किल्ल्याच्या परिसरात न्याहारीची सोय नाही.'
+    textHi: 'किले के आसपास नाश्ते की सुविधा नहीं है.'
+    sources:
+      - {
+          url: 'https://pilgrimdata.in/temple/vishnu-temple-manikgad-jivati-distt-chandrapur/',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'base'
+    has: false
+    text: 'There is no lodging in the area around the fort.'
+    textMr: 'किल्ल्याच्या परिसरात निवासाची सोय नाही.'
+    textHi: 'किले के आसपास ठहरने की सुविधा नहीं है.'
+    sources:
+      - {
+          url: 'https://pilgrimdata.in/temple/vishnu-temple-manikgad-jivati-distt-chandrapur/',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'State transport buses run from Chandrapur, Gadchandur and Jivati to the foot of the fort.'
+    textMr: 'चंद्रपूर, गडचांदूर आणि जिवती येथून किल्ल्याच्या पायथ्यापर्यंत एसटी बस आहे.'
+    textHi: 'चंद्रपूर, गडचांदूर और जिवती से किले की तलहटी तक एसटी बस मिलती है.'
+    sources:
+      - {
+          url: 'https://pilgrimdata.in/temple/vishnu-temple-manikgad-jivati-distt-chandrapur/',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'The fort is 11 km from Gadchandur on the road to Jivati and 8 km from Jivati; private vehicles reach the parking near the fort.'
+    textMr: 'किल्ला गडचांदूर-जिवती रस्त्यावर गडचांदूरपासून 11 किमी आणि जिवतीपासून 8 किमी आहे; खाजगी वाहने किल्ल्याजवळच्या वाहनतळापर्यंत जातात.'
+    textHi: 'किला गडचांदूर-जिवती सड़क पर गडचांदूर से 11 किमी और जिवती से 8 किमी है; निजी वाहन किले के पास की पार्किंग तक जाते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/manikgad-c/', checked: '2026-12-24' }
+      - {
+          url: 'https://pilgrimdata.in/temple/vishnu-temple-manikgad-jivati-distt-chandrapur/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://pilgrimdata.in/temple/vishnu-temple-manikgad-jivati-distt-chandrapur/',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [3, 3]
+    covers: 'whole route'
+    text: 'From the Forest Department post a dirt path reaches the north gate in 5 minutes; going round the fort takes about 3 hours.'
+    textMr: 'वनविभागाच्या चौकीपासून कच्च्या वाटेने 5 मिनिटांत उत्तर दरवाजा येतो; गडफेरीला सुमारे 3 तास लागतात.'
+    textHi: 'वन विभाग की चौकी से कच्चे रास्ते से 5 मिनट में उत्तरी दरवाज़ा आता है; किले का चक्कर लगाने में लगभग 3 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/manikgad-c/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/manikgad-c/', checked: '2026-12-24' }
+notFound: ['months', 'rope', 'guide', 'food top', 'stay top', 'station', 'airport', 'signal']

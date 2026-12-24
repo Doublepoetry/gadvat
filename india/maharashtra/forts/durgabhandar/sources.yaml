@@ -1,0 +1,72 @@
+water:
+  - at: 'top'
+    text: 'Of the two rock-cut cisterns on top of Durgabhandar, one has drinkable water.'
+    textMr: 'दुर्गभांडारच्या माथ्यावरील दोन खोदीव टाक्यांपैकी एकात पिण्यायोग्य पाणी आहे.'
+    textHi: 'दुर्गभांडार के ऊपर की दो खुदी हुई टंकियों में से एक में पीने लायक पानी है.'
+    sources:
+      - { url: 'https://durgbharari.in/durgbhandar/', checked: '2026-12-24' }
+  - at: 'way'
+    text: 'Drinkable water is available beside the Shiv Jata temple on Brahmagiri, where the path to Durgabhandar starts.'
+    textMr: 'ब्रह्मगिरीवरील शिव जटा मंदिराजवळ पिण्याचे पाणी मिळते; तिथूनच दुर्गभांडारची वाट सुरू होते.'
+    textHi: 'ब्रह्मगिरी के शिव जटा मंदिर के पास पीने का पानी मिलता है; वहीं से दुर्गभांडार का रास्ता शुरू होता है.'
+    sources:
+      - {
+          url: 'https://www.thefreebird.net/treks/brahmagiri-bhandardurg-trek-blog',
+          checked: '2026-12-24'
+        }
+food:
+  - at: 'base'
+    text: 'Meals are available in Trimbakeshwar.'
+    textMr: 'जेवणाची सोय त्र्यंबकेश्वर गावात आहे.'
+    textHi: 'भोजन की व्यवस्था त्र्यंबकेश्वर गाँव में है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=trimbakgad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'base'
+    text: 'Trimbakeshwar, the base village, has dharmashalas and hotels.'
+    textMr: 'पायथ्याच्या त्र्यंबकेश्वर गावात धर्मशाळा आणि हॉटेल आहेत.'
+    textHi: 'तलहटी के त्र्यंबकेश्वर गाँव में धर्मशालाएँ और होटल हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=trimbakgad-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [1.5, 1.5]
+    covers: 'one way'
+    text: 'Trimbakeshwar temple to the top of Brahmagiri, 1.5 hours; Durgabhandar lies beyond it.'
+    textMr: 'त्र्यंबकेश्वर मंदिरापासून ब्रह्मगिरीच्या माथ्यावर, 1.5 तास; दुर्गभांडार त्याच्या पुढे आहे.'
+    textHi: 'त्र्यंबकेश्वर मंदिर से ब्रह्मगिरी के ऊपर तक, 1.5 घंटे; दुर्गभांडार उसके आगे है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=trimbakgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/durgbhandar/', checked: '2026-12-24' }
+  - hours: [0.33, 0.33]
+    covers: 'one way'
+    text: 'From the temples on top of Brahmagiri to the rock-cut stairs of Durgabhandar, 20 minutes.'
+    textMr: 'ब्रह्मगिरीच्या माथ्यावरील मंदिरांपासून दुर्गभांडारच्या खोदीव पायऱ्यांपर्यंत, 20 मिनिटे.'
+    textHi: 'ब्रह्मगिरी के ऊपर के मंदिरों से दुर्गभांडार की खुदी हुई सीढ़ियों तक, 20 मिनट.'
+    sources:
+      - {
+          url: 'https://www.thefreebird.net/treks/brahmagiri-bhandardurg-trek-blog',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'access'
+    text: "News of 6 July 2026: the forest department shut Brahmagiri and the other tourist spots in its Nashik, Trimbakeshwar and Igatpuri limits 'until further orders' on a red alert for rain. No page found saying when it was lifted; a weather order of this kind may have ended."
+    sources:
+      - {
+          url: 'https://prahaar.in/2026/07/06/all-tourist-spots-including-anjaneri-and-brahmagiri-are-closed-until-further-orders/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.lokmat.com/nashik/meteorological-department-warns-of-cloudburst-forest-department-bans-tourist-spots-in-trimbakeshwar-a-a653/',
+          checked: '2026-12-24'
+        }
+notFound:
+  ['months', 'rope', 'guide', 'food top', 'stay top', 'reach', 'station', 'airport', 'signal']

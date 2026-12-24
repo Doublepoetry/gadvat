@@ -1,0 +1,85 @@
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupatgad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'base'
+    text: 'Meals can be had in Jawhar.'
+    textMr: 'जव्हारमध्ये जेवणाची सोय होऊ शकते.'
+    textHi: 'जव्हार में खाने की व्यवस्था हो सकती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhupatgad-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गड पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhupatgad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'ST buses from Jawhar depot towards Zap stop at Zap village, where the path to the fort starts.'
+    textMr: 'जव्हार आगारातून झापकडे जाणारी एसटी बस झाप गावात थांबते; तिथून गडाची वाट सुरू होते.'
+    textHi: 'जव्हार आगार से झाप की ओर जाने वाली एसटी बस झाप गाँव में रुकती है; वहाँ से गड का रास्ता शुरू होता है.'
+    sources:
+      - { url: 'https://www.pleasantpalghar.com/places/bhupatgad-fort/6', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'ST bus service in this area is irregular.'
+    textMr: 'या भागात एसटी बससेवा अनियमित आहे.'
+    textHi: 'इस इलाके में एसटी बस सेवा अनियमित है.'
+    sources:
+      - { url: 'https://durgbharari.in/bhupatgad/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'From Jawhar it is 17 km to the Zap fork; the straight road reaches Chinchwadi 1 km on.'
+    textMr: 'जव्हारपासून झाप फाटा 17 किमी; सरळ जाणारा रस्ता 1 किमीवर चिंचवाडीत पोहोचतो.'
+    textHi: 'जव्हार से झाप फाटा 17 किमी; सीधी सड़क 1 किमी आगे चिंचवाडी पहुँचती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupatgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupatgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'An unpaved road runs from Chinchwadi to the foot of the fort; a private vehicle can use it.'
+    textMr: 'चिंचवाडीपासून गडाच्या पायथ्यापर्यंत कच्चा रस्ता आहे; खाजगी वाहन तिथपर्यंत जाऊ शकते.'
+    textHi: 'चिंचवाडी से गड के पायथे तक कच्ची सड़क है; निजी वाहन वहाँ तक जा सकता है.'
+    sources:
+      - { url: 'https://durgbharari.in/bhupatgad/', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'Chinchwadi to the foot of the fort is half an hour, and the climb to the top another half hour.'
+    textMr: 'चिंचवाडी ते गडाचा पायथा अर्धा तास, आणि पुढे गडमाथ्यापर्यंत चढाई अर्धा तास.'
+    textHi: 'चिंचवाडी से गड के पायथे तक आधा घंटा, और आगे गडमाथे तक चढ़ाई आधा घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhupatgad-fort', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz says there is no drinking water on the fort; Durgbharari says one of the four rock-cut tanks has potable water'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/bhupatgad/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food top', 'stay base', 'station', 'airport', 'signal']

@@ -1,0 +1,21 @@
+reach:
+  - by: 'road'
+    text: 'Pimpalgaon Raja village is 14 km from Khamgaon.'
+    textMr: 'पिंपळगाव राजा गाव खामगावपासून 14 किमी आहे.'
+    textHi: 'पिंपळगाव राजा गाँव खामगाव से 14 किमी है.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Pimpalgaon_Raja', checked: '2026-12-24' }
+notFound:
+  [
+    'water',
+    'months',
+    'rope',
+    'guide',
+    'access',
+    'food',
+    'stay',
+    'station',
+    'airport',
+    'signal',
+    'walk'
+  ]

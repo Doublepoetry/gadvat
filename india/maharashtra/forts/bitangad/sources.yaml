@@ -1,0 +1,126 @@
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bitangad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Meals are available in Bitangwadi village if asked for.'
+    textMr: 'बितंगवाडी गावात सांगितल्यास जेवणाची सोय होते.'
+    textHi: 'बितंगवाडी गाँव में कहने पर खाना मिल जाता है.'
+    sources:
+      - { url: 'https://durgbharari.in/bitangad/', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bitangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/bitangad/', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'The Hanuman temple in Bitangwadi takes up to 30 people.'
+    textMr: 'बितंगवाडीतील हनुमान मंदिरात 30 जणांपर्यंत राहता येते.'
+    textHi: 'बितंगवाडी के हनुमान मंदिर में 30 लोगों तक ठहर सकते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/bitangad/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bitangad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'A stay may be possible in the Jatayu temple at Taked, about 15 km from Bitangwadi.'
+    textMr: 'बितंगवाडीपासून सुमारे 15 किमीवरील टाकेद गावातील जटायूच्या देवळात राहण्याची सोय होऊ शकते.'
+    textHi: 'बितंगवाडी से लगभग 15 किमी दूर टाकेद गाँव के जटायु मंदिर में ठहरने की व्यवस्था हो सकती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bitangad-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'Three state buses a day run from Sinnar to Bitka.'
+    textMr: 'सिन्नर ते बितका दिवसातून 3 एसटी बस आहेत.'
+    textHi: 'सिन्नर से बितका के लिए दिन में 3 एसटी बसें हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bitangad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Jeeps run between Taked and Khirvire; get off at Ekdara and walk 1 to 1.5 hours to the base of Bitangad.'
+    textMr: 'टाकेद-खिरवीरे चालणाऱ्या जीपने एकदऱ्याला उतरून बितनगडाच्या पायथ्याशी चालत जायला 1 ते 1.5 तास लागतात.'
+    textHi: 'टाकेद-खिरवीरे चलने वाली जीप से एकदरा उतरकर बितनगड की तलहटी तक पैदल 1 से 1.5 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bitangad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'From Taked on the Ghoti to Bhandardara road, climb the Mhaisghat to Ekdara; Bitka (Bitangwadi) is 5 km from Ekdara.'
+    textMr: 'घोटी-भंडारदरा रस्त्यावरील टाकेदहून म्हैसघाट चढून एकदरा गाठावे; एकदरा ते बितका (बितंगवाडी) 5 किमी आहे.'
+    textHi: 'घोटी-भंडारदरा सड़क के टाकेद से म्हैसघाट चढ़कर एकदरा पहुँचें; एकदरा से बितका (बितंगवाडी) 5 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bitangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/bitangad/', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1.5]
+    covers: 'one way'
+    text: 'Bitangwadi (Bitka) to the top, 1 to 1.5 hours; the upper part is more than 100 narrow rock-cut steps.'
+    textMr: 'बितंगवाडी (बितका) ते गडमाथा 1 ते 1.5 तास; वरच्या भागात कातळात कोरलेल्या 100 हून अधिक अरुंद पायऱ्या आहेत.'
+    textHi: 'बितंगवाडी (बितका) से गढ़ के ऊपर तक 1 से 1.5 घंटे; ऊपरी हिस्से में चट्टान में कटी 100 से ज़्यादा सँकरी सीढ़ियाँ हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bitangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/bitangad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/bitangad/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bitangad-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'rope'
+    text: 'Trekshitiz advises carrying a rope as a precaution on the narrow rock-cut steps (Marathi: keep a rope; English: a rope might be useful). Durgbharari (2020) says the fort is not difficult to climb, and a March 2026 write-up says railings now run all the way up the steps. No page says a rope is required.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bitangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bitangad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/bitangad/', checked: '2026-12-24' }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/22/dubere-aad-patta-aundha-bitangad/',
+          checked: '2026-12-24'
+        }
+  - about: 'months'
+    text: 'Trekshitiz Marathi gives July to March as the best time; Trekshitiz English gives November to February and says to avoid the monsoon because the steps get slippery.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bitangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bitangad-fort', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bitangad-fort', checked: '2026-12-24' }
+  - about: 'water'
+    text: 'Trekshitiz says there is no water on the fort; Durgbharari (2020) says none of the cisterns is potable but villagers hold back rainwater for drinking, which lasts only until January.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bitangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/bitangad/', checked: '2026-12-24' }
+notFound: ['water way', 'guide', 'access', 'station', 'airport', 'signal']

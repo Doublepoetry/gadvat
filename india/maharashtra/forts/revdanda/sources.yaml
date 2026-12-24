@@ -1,0 +1,84 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'No water inside the fort; it is available in Revdanda village.'
+    textMr: 'किल्ल्यात पाण्याची सोय नाही; रेवदंडा गावात पाणी मिळते.'
+    textHi: 'किले में पानी की व्यवस्था नहीं; रेवदंडा गाँव में पानी मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Revdanda-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Drinking water is available in Revdanda village.'
+    textMr: 'रेवदंडा गावात पिण्याचे पाणी मिळते.'
+    textHi: 'रेवदंडा गाँव में पीने का पानी मिलता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Revdanda-fort', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Revdanda-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food inside the fort.'
+    textMr: 'किल्ल्यात जेवणाची सोय नाही.'
+    textHi: 'किले में खाने की व्यवस्था नहीं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Revdanda-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Food is available in Revdanda village.'
+    textMr: 'रेवदंडा गावात जेवणाची सोय आहे.'
+    textHi: 'रेवदंडा गाँव में खाना मिलता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Revdanda-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'No place to stay inside the fort.'
+    textMr: 'किल्ल्यात राहण्याची सोय नाही.'
+    textHi: 'किले में ठहरने की व्यवस्था नहीं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Revdanda-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Accommodation is available in Revdanda village.'
+    textMr: 'रेवदंडा गावात राहण्याची सोय आहे.'
+    textHi: 'रेवदंडा गाँव में ठहरने की व्यवस्था है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Revdanda-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Direct buses run from Mumbai and Pune to Revdanda; the round of the fort starts at the Revdanda bus stand.'
+    textMr: 'मुंबई आणि पुण्याहून रेवदंड्याला थेट बस आहेत; किल्ल्याची फेरी रेवदंडा बस स्थानकापासून सुरू होते.'
+    textHi: 'मुंबई और पुणे से रेवदंडा के लिए सीधी बसें हैं; किले का फेरा रेवदंडा बस स्थानक से शुरू होता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Revdanda-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Revdanda-fort', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'Revdanda is 20 km from Alibag and is reached from there by bus or rickshaw.'
+    textMr: 'रेवदंडा अलिबागपासून 20 किमी आहे; तिथून बस किंवा रिक्षाने जाता येते.'
+    textHi: 'रेवदंडा अलीबाग से 20 किमी है; वहाँ से बस या रिक्शा से पहुँचते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/revdanda/', checked: '2026-12-24' }
+walk:
+  - hours: [2, 2]
+    covers: 'whole route'
+    text: 'A full round of the fort takes about 2 hours.'
+    textMr: 'किल्ल्याची पूर्ण फेरी करायला सुमारे 2 तास लागतात.'
+    textHi: 'किले का पूरा फेरा लगभग 2 घंटे का है.'
+    sources:
+      - { url: 'https://durgbharari.in/revdanda/', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'access', 'station', 'airport', 'signal']

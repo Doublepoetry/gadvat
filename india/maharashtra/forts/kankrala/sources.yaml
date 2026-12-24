@@ -1,0 +1,97 @@
+water:
+  - at: 'way'
+    text: 'The rock-cut cistern on the climb just before the ruined gate has drinkable water.'
+    textMr: 'चढणीवर उद्ध्वस्त प्रवेशद्वाराच्या अलीकडे कातळात कोरलेल्या टाक्याचे पाणी पिण्यायोग्य आहे.'
+    textHi: 'चढ़ाई पर टूटे प्रवेश द्वार से पहले चट्टान में खुदी टंकी का पानी पीने लायक है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kankrala-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kankrala-fort', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Kankrala', checked: '2026-12-24' }
+  - at: 'top'
+    has: false
+    text: 'The five cisterns near the cliff edge on top do not have drinkable water.'
+    textMr: 'गडमाथ्यावर कड्याजवळील पाच टाक्यांचे पाणी पिण्यायोग्य नाही.'
+    textHi: 'गढ़ के ऊपर कगार के पास की पाँच टंकियों का पानी पीने लायक नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kankrala-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kankrala/', checked: '2026-12-24' }
+months:
+  best: [7, 2]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kankrala-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kankrala-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'base'
+    text: 'The Hinglaj Mata temple outside Kankrala village can hold 30 people.'
+    textMr: 'कंक्राळा गावाबाहेरील हिंगलाज माता मंदिरात 30 जण राहू शकतात.'
+    textHi: 'कंक्राळा गाँव के बाहर हिंगलाज माता मंदिर में 30 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kankrala-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'jeep'
+    text: 'Jeeps run from Malegaon to Karanjgavhan, and some go on to Kankrala village.'
+    textMr: 'मालेगावहून करंजगव्हाणपर्यंत जीप मिळतात; काही गाड्या थेट कंक्राळा गावापर्यंत जातात.'
+    textHi: 'मालेगाव से करंजगव्हाण तक जीप मिलती हैं; कुछ गाड़ियाँ सीधे कंक्राळा गाँव तक जाती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kankrala-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kankrala-fort', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'A state bus runs from Malegaon to Kankrala village.'
+    textMr: 'मालेगावहून कंक्राळा गावासाठी एसटी बस आहे.'
+    textHi: 'मालेगाव से कंक्राळा गाँव के लिए राज्य परिवहन की बस है.'
+    sources:
+      - { url: 'https://durgbharari.in/kankrala/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'A private vehicle can drive on a dirt road past Kankrala village to the few houses at the foot of the fort.'
+    textMr: 'खाजगी वाहनाने कच्च्या रस्त्याने कंक्राळा गावापुढे गडाच्या पायथ्याच्या घरांपर्यंत जाता येते.'
+    textHi: 'निजी वाहन से कच्चे रास्ते पर कंक्राळा गाँव के आगे गढ़ की तलहटी के घरों तक जा सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kankrala-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kankrala/', checked: '2026-12-24' }
+walk:
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'From the houses at the foot of the fort to the fort, about half an hour.'
+    textMr: 'पायथ्याच्या वस्तीपासून गडावर, सुमारे अर्धा तास.'
+    textHi: 'तलहटी की बस्ती से गढ़ तक, लगभग आधा घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kankrala-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kankrala/', checked: '2026-12-24' }
+checks:
+  - about: 'reach'
+    text: 'Distance from Malegaon differs: Durgbharari puts Kankrala village 20 km from Malegaon; Trekshitiz puts Karanjgavhan about 30 km from Malegaon and Kankrala 8 to 10 km beyond it.'
+    sources:
+      - { url: 'https://durgbharari.in/kankrala/', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kankrala-fort', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'access', 'food base', 'stay top', 'station', 'airport', 'signal']

@@ -1,0 +1,39 @@
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahim', checked: '2026-12-24' }
+station:
+  - text: 'Mahim station on the Western Railway, west side.'
+    textMr: 'पश्चिम रेल्वेवरील माहीम स्थानक, पश्चिम बाजू.'
+    textHi: 'पश्चिम रेलवे का माहीम स्टेशन, पश्चिम की ओर.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahim', checked: '2026-12-24' }
+walk:
+  - hours: [0.17, 0.17]
+    covers: 'one way'
+    text: 'About 10 minutes on foot from Mahim station (west) along Mori Road towards the Mahim shore.'
+    textMr: 'माहीम स्थानकाच्या पश्चिमेकडून मोरी रोडने माहीम समुद्रकिनाऱ्याकडे चालत सुमारे 10 मिनिटे.'
+    textHi: 'माहीम स्टेशन के पश्चिम से मोरी रोड होकर माहीम समुद्र तट की ओर पैदल लगभग 10 मिनट.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahim', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'Durgbharari (2020) says slums make it impossible to go inside; Free Press Journal (2026-06-19) says the slums are largely cleared and a restoration expected to take two years was agreed. No page says whether visitors can enter now.'
+    sources:
+      - { url: 'https://durgbharari.in/mahim/', checked: '2026-12-24' }
+      - {
+          url: 'https://www.freepressjournal.in/mumbai/mumbai-heritage-revival-bmc-customs-sign-mou-to-restore-800-year-old-mahim-fort-at-20-crore-cost',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.freepressjournal.in/mumbai/mumbai-heritage-revival-bmc-customs-sign-mou-to-restore-800-year-old-mahim-fort-at-20-crore-cost',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: 'No fee is stated anywhere; Free Press Journal (2026-06-19) says the municipal corporation is considering an entry fee after restoration.'
+    sources:
+      - {
+          url: 'https://www.freepressjournal.in/mumbai/mumbai-heritage-revival-bmc-customs-sign-mou-to-restore-800-year-old-mahim-fort-at-20-crore-cost',
+          checked: '2026-12-24'
+        }
+notFound: ['water', 'rope', 'guide', 'food', 'stay', 'reach', 'airport', 'signal']

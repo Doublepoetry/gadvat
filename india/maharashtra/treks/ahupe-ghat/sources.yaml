@@ -1,0 +1,164 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no water source on the plateau at the top of the pass.'
+    textMr: 'घाटमाथ्यावरील पठारावर पाण्याची सोय नाही.'
+    textHi: 'घाट के ऊपर के पठार पर पानी की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekologue.wordpress.com/431-2/trek-to-ahupe-ghat-second-monsoon-trek-2013/',
+          checked: '2026-12-24'
+        }
+food:
+  - at: 'base'
+    text: 'Meals can be ordered ahead at village houses at Khopivali.'
+    textMr: 'खोपिवली येथे गावातील घरांत आधी सांगून जेवण मिळते.'
+    textHi: 'खोपिवली में गाँव के घरों में पहले से कहकर खाना मिलता है.'
+    sources:
+      - {
+          url: 'https://westernghatstreks.blogspot.com/2026/07/ahupe-ghat-waterfall-trek-map-route.html',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://packandhike.wordpress.com/2015/07/14/trek-to-ahupe-ghat/',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'Trekkers have stayed the night in a village house in Ahupe, about 20 minutes beyond the top of the pass.'
+    textMr: 'घाटमाथ्यापासून सुमारे 20 मिनिटांवरील आहुपे गावात ट्रेकर्सनी गावातील घरात मुक्काम केला आहे.'
+    textHi: 'घाट के ऊपर से लगभग 20 मिनट आगे आहुपे गाँव में ट्रेकर गाँव के घर में रात रुके हैं.'
+    sources:
+      - {
+          url: 'https://packandhike.wordpress.com/2015/07/14/trek-to-ahupe-ghat/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://packandhike.wordpress.com/2015/07/14/trek-to-ahupe-ghat/',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'State buses run from Kalyan to Murbad; there is no Sunday bus from Khopivali, and the last bus from Dehri to Murbad leaves at 7 pm.'
+    textMr: 'कल्याणहून मुरबाडला एसटी बस आहेत; रविवारी खोपिवलीहून बस नसते आणि देहरीहून मुरबाडची शेवटची बस संध्याकाळी 7 वाजता सुटते.'
+    textHi: 'कल्याण से मुरबाड के लिए एसटी बसें हैं; रविवार को खोपिवली से बस नहीं होती और देहरी से मुरबाड की आख़िरी बस शाम 7 बजे छूटती है.'
+    sources:
+      - {
+          url: 'https://www.tumblr.com/travelnew/692638900169080832/wanderlust-of-ahupe-ghat',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.tumblr.com/travelnew/692638900169080832/wanderlust-of-ahupe-ghat',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekologue.wordpress.com/431-2/trek-to-ahupe-ghat-second-monsoon-trek-2013/',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Shared jeeps run from Murbad to Mhasa and from Mhasa to Khopivali.'
+    textMr: 'मुरबाडहून म्हसा आणि म्हसाहून खोपिवलीपर्यंत शेअर जीप मिळतात.'
+    textHi: 'मुरबाड से म्हसा और म्हसा से खोपिवली तक शेयर जीप मिलती हैं.'
+    sources:
+      - {
+          url: 'https://www.tumblr.com/travelnew/692638900169080832/wanderlust-of-ahupe-ghat',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://packandhike.wordpress.com/2015/07/14/trek-to-ahupe-ghat/',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Khopivali is reached from Kalyan by Murbad and Dehri.'
+    textMr: 'खोपिवलीला कल्याणहून मुरबाड आणि देहरीमार्गे जाता येते.'
+    textHi: 'खोपिवली कल्याण से मुरबाड और देहरी होकर पहुँचा जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Trekkers come by train to Kalyan.'
+    textMr: 'ट्रेकर्स रेल्वेने कल्याणला येतात.'
+    textHi: 'ट्रेकर रेल से कल्याण आते हैं.'
+    sources:
+      - {
+          url: 'https://www.tumblr.com/travelnew/692638900169080832/wanderlust-of-ahupe-ghat',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://packandhike.wordpress.com/2015/07/14/trek-to-ahupe-ghat/',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [3, 4]
+    covers: 'one way'
+    text: 'Khopivali to the top of the pass, 3 to 4 hours; the climb is steep and crosses streams.'
+    textMr: 'खोपिवलीहून घाटमाथ्यापर्यंत 3 ते 4 तास; चढ तीव्र आहे आणि वाटेत ओढे ओलांडावे लागतात.'
+    textHi: 'खोपिवली से घाट के ऊपर तक 3 से 4 घंटे; चढ़ाई तीखी है और रास्ते में नाले पार करने पड़ते हैं.'
+    sources:
+      - {
+          url: 'https://www.tumblr.com/travelnew/692638900169080832/wanderlust-of-ahupe-ghat',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekologue.wordpress.com/431-2/trek-to-ahupe-ghat-second-monsoon-trek-2013/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://packandhike.wordpress.com/2015/07/14/trek-to-ahupe-ghat/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://westernghatstreks.blogspot.com/2026/07/ahupe-ghat-waterfall-trek-map-route.html',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'months'
+    text: 'One blog gives the best season as post monsoon, another calls it ideal in the monsoon; the place file found the same split among operators.'
+    sources:
+      - {
+          url: 'https://packandhike.wordpress.com/2015/07/14/trek-to-ahupe-ghat/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekologue.wordpress.com/431-2/trek-to-ahupe-ghat-second-monsoon-trek-2013/',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: 'In 2024 the Wildlife Department closed the path to Chondi Waterfall in Khopivali, with other sanctuary trails, until 30 September (news of 3 August 2024); the Ahupe Ghat path itself is not named, and nothing newer was found.'
+    sources:
+      - {
+          url: 'https://www.thebridgechronicle.com/news/bhimashankar-trails-closed-for-tourism-until-september-30',
+          checked: '2026-12-24'
+        }
+  - about: 'water'
+    text: 'One blogger photographed a waterhole on the climb but was not sure it was drinkable; no page names a reliable source on the way.'
+    sources:
+      - {
+          url: 'https://www.tumblr.com/travelnew/692638900169080832/wanderlust-of-ahupe-ghat',
+          checked: '2026-12-24'
+        }
+  - about: 'guide'
+    text: 'One blogger says hiring a guide is beneficial; no page says a guide is needed.'
+    sources:
+      - {
+          url: 'https://www.tumblr.com/travelnew/692638900169080832/wanderlust-of-ahupe-ghat',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: 'A page says: A July 2026 order during heavy rain barred entering fast water, standing under falls, filming at risky spots and alcohol at Ahupe.'
+    sources:
+      - {
+          url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/',
+          checked: '2026-12-24'
+        }
+notFound: ['rope', 'food top', 'stay base', 'airport', 'signal']

@@ -1,0 +1,55 @@
+water:
+  - at: 'top'
+    text: 'The lake of more than 12 acres inside the fort holds water all year.'
+    textMr: 'किल्ल्यातील 12 एकरांहून मोठ्या तलावात वर्षभर पाणी असते.'
+    textHi: 'किले के भीतर 12 एकड़ से बड़े तालाब में साल भर पानी रहता है.'
+    sources:
+      - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }
+      - { url: 'https://www.gadchirolikar.in/2022/03/blog-post_19.html', checked: '2026-12-24' }
+months:
+  best: [11, 5]
+  sources:
+    - { url: 'https://www.gadchirolikar.in/2022/03/blog-post_19.html', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'Korchi has no lodging; the page suggests a night halt at Kurkheda.'
+    textMr: 'कोरची येथे राहण्याची सोय नाही; कुरखेडा येथे मुक्काम करावा असे पान सुचवते.'
+    textHi: 'कोरची में ठहरने की सुविधा नहीं; पन्ना कुरखेडा में रात रुकने का सुझाव देता है.'
+    sources:
+      - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'Motazaliya at the foot is 42 km from Korchi and 98 km from Gadchiroli via Dhanora; the paved road ends at a river outside the village.'
+    textMr: 'पायथ्याचे मोटाझलीया गाव कोरचीपासून 42 किमी व गडचिरोलीपासून धानोरा मार्गे 98 किमी आहे; पक्का रस्ता गावाबाहेरील नदीपाशी संपतो.'
+    textHi: 'तलहटी का मोटाझलीया गाँव कोरची से 42 किमी और गडचिरोली से धानोरा होकर 98 किमी है; पक्की सड़क गाँव के बाहर नदी पर खत्म होती है.'
+    sources:
+      - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'This area has hardly any public transport; the page calls a private vehicle essential.'
+    textMr: 'या भागात सार्वजनिक वाहन मिळणे कठीण आहे; खाजगी वाहन गरजेचे असल्याचे पान सांगते.'
+    textHi: 'इस इलाके में सार्वजनिक वाहन मिलना कठिन है; पन्ने के अनुसार निजी वाहन ज़रूरी है.'
+    sources:
+      - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'Jeeps once went halfway up the track beyond the river; it has eroded to a footpath.'
+    textMr: 'पूर्वी नदीपलीकडील कच्च्या रस्त्याने जीप अर्ध्यापर्यंत जात असे; आता तो खचून पायवाट झाला आहे.'
+    textHi: 'पहले नदी के पार के कच्चे रास्ते पर जीप आधे तक जाती थी; अब वह कटकर पगडंडी रह गया है.'
+    sources:
+      - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: "From the village, about 1 hour through dense forest to the fort's outer wall."
+    textMr: 'गावापासून घनदाट जंगलातून किल्ल्याच्या बाहेरील तटापर्यंत सुमारे 1 तास.'
+    textHi: 'गाँव से घने जंगल के रास्ते किले की बाहरी दीवार तक लगभग 1 घंटा.'
+    sources:
+      - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }
+checks:
+  - about: 'guide'
+    text: 'Durgbharari says a guide is not strictly necessary but advises a local one because the remains are hard to find; neither a clear yes nor no.'
+    sources:
+      - { url: 'https://durgbharari.in/tipagad/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'access', 'food', 'stay top', 'station', 'airport', 'signal']

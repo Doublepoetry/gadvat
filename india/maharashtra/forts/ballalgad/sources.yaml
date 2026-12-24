@@ -1,0 +1,111 @@
+water:
+  - at: 'base'
+    text: 'The hand pump in front of the school in Kajali gives drinking water; fill up there.'
+    textMr: 'काजळी गावातील शाळेसमोरच्या हातपंपाचे पाणी पिण्यायोग्य आहे; तिथे पाणी भरून घ्यावे.'
+    textHi: 'काजळी गाँव के स्कूल के सामने के हैंडपंप का पानी पीने लायक है; वहीं पानी भर लें.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ballalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/ballalgad/', checked: '2026-12-24' }
+  - at: 'top'
+    has: false
+    text: 'There is no drinking water on the fort.'
+    textMr: 'गडावर पिण्याचे पाणी नाही.'
+    textHi: 'गढ़ पर पीने का पानी नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ballalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/ballalgad/', checked: '2026-12-24' }
+months:
+  best: [9, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ballalgad-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=ballalgad-fort', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=ballalgad-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Meals are at the eating places on the Mumbai-Ahmedabad highway.'
+    textMr: 'जेवण मुंबई-अहमदाबाद महामार्गावरील हॉटेलांत मिळते.'
+    textHi: 'खाना मुंबई-अहमदाबाद राजमार्ग के होटलों में मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ballalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=ballalgad-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ballalgad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'A stay may be possible in the school in Kajali village.'
+    textMr: 'काजळी गावातील शाळेत राहण्याची सोय होऊ शकेल.'
+    textHi: 'काजळी गाँव के स्कूल में ठहरना हो सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ballalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=ballalgad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'jeep'
+    text: 'Private jeeps and vans outside the station drop you at the Kajali turnoff; the school is a 5 minute walk.'
+    textMr: 'स्टेशनबाहेर मिळणाऱ्या खाजगी जीप किंवा ओमनीने काजळी फाट्यावर उतरावे; तिथून शाळा चालत 5 मिनिटांवर आहे.'
+    textHi: 'स्टेशन के बाहर मिलने वाली निजी जीप या ओमनी से काजळी फाटा पर उतरें; वहाँ से स्कूल पैदल 5 मिनट पर है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ballalgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Kajali is on the Mumbai-Ahmedabad highway beyond Talasari, about 149 km from Mumbai; no board on the highway marks the turnoff.'
+    textMr: 'काजळी मुंबई-अहमदाबाद महामार्गावर तलासरीच्या पुढे, मुंबईपासून सुमारे 149 किमीवर आहे; महामार्गावर गावाचा फलक नाही.'
+    textHi: 'काजळी मुंबई-अहमदाबाद राजमार्ग पर तलासरी के आगे, मुंबई से लगभग 149 किमी पर है; राजमार्ग पर गाँव का बोर्ड नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ballalgad-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'The pages name Achhad, Bhilad and Sanjan as the stations to get off at; the English page adds Talasari.'
+    textMr: 'पाने अच्छाड, भिलाड आणि संजाण ही उतरण्याची स्थानके सांगतात; इंग्रजी पान तलासरीही सांगते.'
+    textHi: 'पन्ने अच्छाड, भिलाड और संजाण को उतरने के स्टेशन बताते हैं; अंग्रेज़ी पन्ना तलासरी भी बताता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ballalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=ballalgad-fort', checked: '2026-12-24' }
+walk:
+  - hours: [0.17, 0.25]
+    covers: 'one way'
+    text: 'From the school in Kajali, a steep worn path on the left reaches the top in 10 to 15 minutes.'
+    textMr: 'काजळी गावातील शाळेपासून डावीकडील मळलेल्या खड्या पायवाटेने 10 ते 15 मिनिटांत गडावर पोहोचता येते.'
+    textHi: 'काजळी गाँव के स्कूल से बाईं ओर की खड़ी पगडंडी से 10 से 15 मिनट में गढ़ पर पहुँचते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ballalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=ballalgad-fort', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'access', 'airport', 'signal']

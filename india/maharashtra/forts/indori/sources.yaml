@@ -1,0 +1,43 @@
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=induri', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    text: 'Food is available in Talegaon.'
+    textMr: 'खाण्याची सोय तळेगावात आहे.'
+    textHi: 'खाने की व्यवस्था तळेगाव में है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=induri', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'Places to stay are in Talegaon.'
+    textMr: 'राहण्याची सोय तळेगावात आहे.'
+    textHi: 'ठहरने की व्यवस्था तळेगाव में है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=induri', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'On the Talegaon to Chakan road, 3 km from Talegaon, two bridges cross the Indrayani; the left one leads into Induri village, and the fort shows from the bridge.'
+    textMr: 'तळेगाव-चाकण रस्त्यावर तळेगावपासून 3 किमीवर इंद्रायणीवर दोन पूल आहेत; डावीकडचा पूल इंदुरी गावात जातो आणि पुलावरूनच किल्ला दिसतो.'
+    textHi: 'तळेगाव-चाकण सड़क पर तळेगाव से 3 किमी पर इंद्रायणी पर दो पुल हैं; बायाँ पुल इंदुरी गाँव में जाता है और पुल से ही किला दिखता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=induri', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/induri/', checked: '2026-12-24' }
+station:
+  - text: 'Suburban trains on the Lonavala to Pune line stop at Ghorawadi, 4 km away, and at Talegaon Dabhade, 4.8 km away.'
+    textMr: 'तळेगाव दाभाडे स्थानक 4.8 किमीवर आणि घोरावाडी 4 किमीवर आहे; दोन्ही ठिकाणी लोणावळा-पुणे लोकल थांबतात.'
+    textHi: 'तळेगाव दाभाडे स्टेशन 4.8 किमी पर और घोरावाडी 4 किमी पर है; दोनों पर लोणावळा-पुणे लोकल रुकती हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Indori_fort', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=induri', checked: '2026-12-24' }
+walk:
+  - hours: [0.08, 0.08]
+    covers: 'one way'
+    text: 'From Induri village to the fort gate, 5 minutes: follow the road along the wall to its end and turn into the lane on the left.'
+    textMr: 'इंदुरी गावातून किल्ल्याच्या दरवाजापर्यंत 5 मिनिटे: तटबंदीच्या कडेने जाणाऱ्या रस्त्याने तटबंदी संपेपर्यंत जावे आणि डावीकडच्या गल्लीत वळावे.'
+    textHi: 'इंदुरी गाँव से किले के दरवाज़े तक 5 मिनट: परकोटे के किनारे की सड़क से परकोटे के अंत तक जाएँ और बाईं गली में मुड़ें.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=induri', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=induri', checked: '2026-12-24' }
+notFound: ['water', 'rope', 'guide', 'access', 'food top', 'stay top', 'airport', 'signal']

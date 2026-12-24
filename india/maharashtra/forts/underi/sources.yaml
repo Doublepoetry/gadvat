@@ -1,0 +1,84 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no drinking water on the fort; the three rainwater cisterns are not fit to drink from.'
+    textMr: 'किल्ल्यावर पिण्याचे पाणी नाही; पावसाचे पाणी साठवणाऱ्या तीन टाक्यांतील पाणी पिण्यायोग्य नाही.'
+    textHi: 'किले पर पीने का पानी नहीं है; बारिश का पानी जमा करने वाली तीन टंकियों का पानी पीने लायक नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Underi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/underi/', checked: '2026-12-24' }
+months:
+  best: [10, 5]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Underi-fort',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'permit'
+    text: 'The fort is held by the Mumbai Port Trust, and its written permission is needed to go onto it.'
+    textMr: 'किल्ला मुंबई पोर्ट ट्रस्टच्या ताब्यात आहे; त्यावर जाण्यासाठी त्यांची लेखी परवानगी लागते.'
+    textHi: 'किला मुंबई पोर्ट ट्रस्ट के कब्ज़े में है; उस पर जाने के लिए उनकी लिखित अनुमति लगती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Underi-fort',
+          checked: '2026-12-24'
+        }
+food:
+  - at: 'top'
+    text: 'There is nothing to eat on the fort; visitors bring their own food.'
+    textMr: 'किल्ल्यावर जेवणाची सोय नाही; स्वतःचे अन्न सोबत न्यावे.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं है; अपना खाना साथ ले जाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Underi-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Alibag and Thal have restaurants.'
+    textMr: 'अलिबाग आणि थळ येथे उपाहारगृहे आहेत.'
+    textHi: 'अलिबाग और थळ में भोजनालय हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Underi-fort', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'Alibag and Thal have resorts.'
+    textMr: 'अलिबाग आणि थळ येथे राहण्यासाठी रिसॉर्ट आहेत.'
+    textHi: 'अलिबाग और थळ में ठहरने के लिए रिसॉर्ट हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Underi-fort', checked: '2026-12-24' }
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Underi-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'State transport buses run regularly between Alibag and Thal.'
+    textMr: 'अलिबाग आणि थळ दरम्यान एसटी बस नियमित धावतात.'
+    textHi: 'अलिबाग और थळ के बीच एसटी बसें नियमित चलती हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Underi-fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'The turn for Thal is 4 km from Alibag on the Alibag to Revas road.'
+    textMr: 'अलिबाग-रेवस रस्त्यावर अलिबागपासून 4 किमीवर थळचा फाटा आहे.'
+    textHi: 'अलिबाग-रेवस सड़क पर अलिबाग से 4 किमी पर थळ का मोड़ है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Underi-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/underi/', checked: '2026-12-24' }
+  - by: 'boat'
+    text: "Fishermen's small boats are hired at Thal beach; Underi has no jetty, so a boat can land only at low tide."
+    textMr: 'थळच्या किनाऱ्यावर कोळ्यांची लहान होडी ठरवावी लागते; उंदेरीला धक्का नाही, त्यामुळे फक्त ओहोटीच्या वेळी उतरता येते.'
+    textHi: 'थळ के किनारे मछुआरों की छोटी नाव किराये पर लेनी होती है; उंदेरी पर घाट नहीं है, इसलिए केवल भाटे के समय उतरा जा सकता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Underi-fort', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Underi-fort', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'station', 'airport', 'signal', 'walk']

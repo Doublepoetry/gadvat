@@ -1,0 +1,132 @@
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Medha village has no food or water for visitors; both are found on the main road.'
+    textMr: 'मेढा गावात जेवण किंवा पाण्याची सोय नाही; दोन्ही मुख्य रस्त्यावर मिळतात.'
+    textHi: 'मेढा गाँव में खाने या पानी की व्यवस्था नहीं है; दोनों मुख्य सड़क पर मिलते हैं.'
+    sources:
+      - {
+          url: 'https://merwynsrucksack.blogspot.com/2017/12/avchitgad-fort-near-roha-in-raigad.html',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Avchitgad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Buses from Roha go to Pingalsai, Medha and Padam.'
+    textMr: 'रोह्याहून पिंगळसई, मेढा आणि पडम या गावांना बस जातात.'
+    textHi: 'रोहा से पिंगळसई, मेढा और पडम गाँवों के लिए बसें जाती हैं.'
+    sources:
+      - {
+          url: 'https://myweekendodysseys.blogspot.com/2013/10/avchitgad-simple-trek-in-dense-forest.html',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Shared tum-tums run from Roha to Pingalsai, Medha and Padam.'
+    textMr: 'रोह्याहून पिंगळसई, मेढा आणि पडमला शेअर टमटम मिळतात.'
+    textHi: 'रोहा से पिंगळसई, मेढा और पडम के लिए शेयर टमटम मिलती हैं.'
+    sources:
+      - {
+          url: 'https://myweekendodysseys.blogspot.com/2013/10/avchitgad-simple-trek-in-dense-forest.html',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Medha lies on the Roha to Nagothane road, on the way from Mumbai shortly before Roha.'
+    textMr: 'मेढा गाव रोहा-नागोठणे रस्त्यावर, मुंबईहून येताना रोह्याच्या थोडे अलीकडे आहे.'
+    textHi: 'मेढा गाँव रोहा-नागोठणे सड़क पर, मुंबई से आते हुए रोहा से थोड़ा पहले है.'
+    sources:
+      - {
+          url: 'https://myweekendodysseys.blogspot.com/2013/10/avchitgad-simple-trek-in-dense-forest.html',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Roha and Nidi are the nearest railway stations.'
+    textMr: 'रोहा आणि निडी ही जवळची रेल्वे स्थानके आहेत.'
+    textHi: 'रोहा और निडी सबसे नज़दीकी रेलवे स्टेशन हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Avchitgad', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'From Medha to the fort, about 1 hour.'
+    textMr: 'मेढा गावातून गडावर सुमारे 1 तास.'
+    textHi: 'मेढा गाँव से गढ़ तक लगभग 1 घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Avchitgad', checked: '2026-12-24' }
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'From Padam to the south gate of the fort, about 2 hours.'
+    textMr: 'पडम गावातून गडाच्या दक्षिण दरवाजापर्यंत सुमारे 2 तास.'
+    textHi: 'पडम गाँव से गढ़ के दक्षिण दरवाज़े तक लगभग 2 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz (Marathi) says a tank on the fort has drinking water all year and Wikipedia calls 6 small cisterns potable; Durgbharari says there is no potable water on the fort (one tank only after filtering) and a 2017 visitor found the tanks not drinkable.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/avchitgad/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Avchitgad', checked: '2026-12-24' }
+      - {
+          url: 'https://merwynsrucksack.blogspot.com/2017/12/avchitgad-fort-near-roha-in-raigad.html',
+          checked: '2026-12-24'
+        }
+  - about: 'water'
+    text: "Wikipedia says the well ('Haud') where the Medha route starts has potable water; a 2017 visitor says the water in the two wells there is not drinkable."
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Avchitgad', checked: '2026-12-24' }
+      - {
+          url: 'https://merwynsrucksack.blogspot.com/2017/12/avchitgad-fort-near-roha-in-raigad.html',
+          checked: '2026-12-24'
+        }
+  - about: 'months'
+    text: 'Trekshitiz Marathi says any time except the four monsoon months; its English page calls it a best monsoon trek.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Avchitgad-fort', checked: '2026-12-24' }
+  - about: 'walk'
+    text: "Pingalsai to the fort: Trekshitiz (both languages) says 1 hour, Wikipedia says 2 hours; Durgbharari has 'about two hours' to the gorge below the fort without a clear start."
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Avchitgad', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/avchitgad/', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'access', 'stay base', 'airport', 'signal']

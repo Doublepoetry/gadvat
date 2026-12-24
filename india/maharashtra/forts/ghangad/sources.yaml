@@ -1,0 +1,132 @@
+guide:
+  needed: false
+  sources:
+    - { url: 'https://www.onacheaptrip.com/ghangad-fort-trek/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghangad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Villagers in Ekole provide local food.'
+    textMr: 'एकोले गावातील लोक स्थानिक जेवण देतात.'
+    textHi: 'एकोले गाँव के लोग स्थानीय भोजन देते हैं.'
+    sources:
+      - { url: 'https://www.onacheaptrip.com/ghangad-fort-trek/', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'Villagers in Ekole offer homestay and camping, booked on arrival.'
+    textMr: 'एकोले गावातील लोक घरगुती मुक्काम आणि तंबूची सोय देतात; ती तिथे पोहोचल्यावर ठरवता येते.'
+    textHi: 'एकोले गाँव के लोग घर में ठहरने और तंबू की सुविधा देते हैं; वहाँ पहुँचकर तय की जा सकती है.'
+    sources:
+      - { url: 'https://www.onacheaptrip.com/ghangad-fort-trek/', checked: '2026-12-24' }
+  - at: 'top'
+    text: 'The Garjai temple on the way up can be used for a night stay, but it has no water.'
+    textMr: 'वाटेवरील गारजाई मंदिरात रात्री मुक्काम करता येतो, पण तिथे पाण्याची सोय नाही.'
+    textHi: 'रास्ते के गारजाई मंदिर में रात को ठहरा जा सकता है, पर वहाँ पानी की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://durgbharari.in/ghangad/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Ghangad', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'ST buses run from Lonavala to Bhamburde, about 32 km; Ekole is a 15 to 25 minute walk from Bhamburde.'
+    textMr: 'लोणावळ्याहून भांबुर्डेला एसटी बस जाते, सुमारे 32 किमी; भांबुर्डेहून एकोले चालत 15 ते 25 मिनिटे.'
+    textHi: 'लोणावळा से भांबुर्डे के लिए एसटी बस जाती है, लगभग 32 किमी; भांबुर्डे से एकोले पैदल 15 से 25 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://www.onacheaptrip.com/ghangad-fort-trek/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'In 2019 buses left Lonavala for Bhamburde at 9.00 am and 12.30 pm, and the last bus back left Bhamburde at 2.30 pm.'
+    textMr: '2019 मध्ये लोणावळ्याहून भांबुर्डेला सकाळी 9.00 आणि दुपारी 12.30 ला बस होत्या, आणि भांबुर्डेहून शेवटची परतीची बस दुपारी 2.30 ला होती.'
+    textHi: '2019 में लोणावळा से भांबुर्डे के लिए सुबह 9.00 और दोपहर 12.30 की बसें थीं, और भांबुर्डे से आख़िरी वापसी बस दोपहर 2.30 की थी.'
+    sources:
+      - { url: 'https://www.onacheaptrip.com/ghangad-fort-trek/', checked: '2026-12-24' }
+      - { url: 'https://www.onacheaptrip.com/ghangad-fort-trek/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'From Lonavala go past Bhushi Dam and INS Shivaji to Peth Shahapur (20 km), turn right for Bhamburde (12 km, rough tar), then right again 3 km to Ekole.'
+    textMr: 'लोणावळ्याहून भूशी डॅम, आय.एन.एस. शिवाजीमार्गे पेठशहापूर (20 किमी), तिथून उजवीकडे भांबुर्डे (12 किमी, खडबडीत रस्ता), मग उजवीकडे 3 किमीवर एकोले.'
+    textHi: 'लोणावळा से भूशी डैम, आई.एन.एस. शिवाजी होकर पेठशहापूर (20 किमी), वहाँ से दाएँ भांबुर्डे (12 किमी, खराब सड़क), फिर दाएँ 3 किमी पर एकोले.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghangad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghangad-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Lonavala is the railway station trekkers use, about 35 km from the fort.'
+    textMr: 'ट्रेकर्स लोणावळा रेल्वे स्थानक वापरतात; ते किल्ल्यापासून सुमारे 35 किमी आहे.'
+    textHi: 'ट्रेकर लोणावळा रेलवे स्टेशन का उपयोग करते हैं; वह किले से लगभग 35 किमी है.'
+    sources:
+      - { url: 'https://www.onacheaptrip.com/ghangad-fort-trek/', checked: '2026-12-24' }
+walk:
+  - hours: [0.5, 1]
+    covers: 'one way'
+    text: 'From Ekole to the fort, half an hour to an hour; the blasted 15 ft rock step beside the gate is climbed by a fixed iron ladder.'
+    textMr: 'एकोलेहून किल्ल्यावर अर्धा ते एक तास; दरवाजाजवळचा सुरुंगाने उडवलेला 15 फुटी कातळटप्पा लोखंडी शिडीने चढावा लागतो.'
+    textHi: 'एकोले से किले तक आधे से एक घंटा; दरवाज़े के पास का बारूद से उड़ाया गया 15 फुट का चट्टानी हिस्सा लोहे की सीढ़ी से चढ़ना होता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ghangad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/ghangad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/ghangad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/ghangad/', checked: '2026-12-24' }
+  - hours: [1.5, 1.5]
+    covers: 'whole route'
+    text: 'Walking around the whole fort takes an hour and a half; the small top alone takes half an hour.'
+    textMr: 'संपूर्ण किल्ला फिरायला दीड तास लागतो; फक्त लहान माथा पाहायला अर्धा तास.'
+    textHi: 'पूरा किला घूमने में डेढ़ घंटा लगता है; केवल छोटी चोटी देखने में आधा घंटा.'
+    sources:
+      - { url: 'https://durgbharari.in/ghangad/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz Marathi, Durgbharari and Wikipedia say the cistern at the ladder has drinking water (the last two: all year); the older Trekshitiz English page says no water is available on the fort.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/ghangad/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Ghangad', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ghangad-fort', checked: '2026-12-24' }
+  - about: 'rope'
+    text: 'The older Trekshitiz English page advises carrying a long rope for the 15 ft patch; Durgbharari and a 2019 write-up say an iron ladder now stands there and iron ropes are fixed on the next patch. No rope is asked for on the newer pages.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ghangad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/ghangad/', checked: '2026-12-24' }
+      - { url: 'https://www.onacheaptrip.com/ghangad-fort-trek/', checked: '2026-12-24' }
+  - about: 'stay'
+    text: 'Capacity and place differ: Trekshitiz Marathi says 4 to 5 in the cave and 10 in the Garjai temple; Trekshitiz English says no stay on the fort and about 20 in the temple; Durgbharari says the two caves at the gate hold 8 to 10; a 2019 write-up says there is no stay option on the fort.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ghangad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/ghangad/', checked: '2026-12-24' }
+      - { url: 'https://www.onacheaptrip.com/ghangad-fort-trek/', checked: '2026-12-24' }
+  - about: 'months'
+    text: 'Trekshitiz English gives September to April and the Marathi page says to avoid the monsoon because the path is slippery; Wikipedia says the fort is approachable in all seasons; a 2019 write-up prefers October to February.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ghangad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Ghangad', checked: '2026-12-24' }
+      - { url: 'https://www.onacheaptrip.com/ghangad-fort-trek/', checked: '2026-12-24' }
+notFound: ['water way', 'access', 'airport', 'signal']

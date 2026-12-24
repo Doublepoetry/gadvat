@@ -1,0 +1,129 @@
+water:
+  - at: 'way'
+    text: 'The streams on the way up hold water until December.'
+    textMr: 'चढाईच्या वाटेवरील ओढ्यांत डिसेंबरपर्यंत पाणी मिळते.'
+    textHi: 'चढ़ाई के रास्ते के नालों में दिसंबर तक पानी मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kulang-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'top'
+    text: 'The fort has tanks with water all year; the group of ten cisterns is drinkable, the 2-3 near the caves are not.'
+    textMr: 'गडावर बारमाही पाण्याची टाकी आहेत; दहा टाक्यांच्या समूहातील पाणी पिण्यायोग्य आहे, गुहांजवळच्या 2-3 टाक्यांतील नाही.'
+    textHi: 'गढ़ पर साल भर पानी की टंकियाँ हैं; दस टंकियों के समूह का पानी पीने योग्य है, गुफाओं के पास की 2-3 टंकियों का नहीं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kulang-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kulang/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/kulang/', checked: '2026-12-24' }
+rope:
+  needed: false
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kulang-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://durgbharari.in/kulang/', checked: '2026-12-24' }
+guide:
+  needed: true
+  text: 'A guide is needed for this trek: the footpaths through the forest below the fort confuse newcomers.'
+  textMr: 'या ट्रेकसाठी वाटाड्या घ्यावा: गडाखालच्या जंगलातील पायवाटा नवख्यांना चुकवतात.'
+  textHi: 'इस ट्रेक के लिए गाइड लें: गढ़ के नीचे जंगल की पगडंडियाँ नए लोगों को भटका देती हैं.'
+  sources:
+    - { url: 'https://durgbharari.in/kulang/', checked: '2026-12-24' }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Kulang-fort', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    text: 'Trekkers bring packed food or cook their own on the fort.'
+    textMr: 'जेवणाची सोय स्वतः करावी लागते: डबा किंवा शिधा सोबत न्यावा.'
+    textHi: 'खाने का इंतज़ाम खुद करना पड़ता है: डिब्बा या राशन साथ ले जाएँ.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kulang-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kulang-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'There are caves on the fort to sleep in.'
+    textMr: 'गडावर राहण्यासाठी गुहा आहेत.'
+    textHi: 'गढ़ पर ठहरने के लिए गुफाएँ हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kulang-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kulang/', checked: '2026-12-24' }
+reach:
+  - by: 'jeep'
+    text: 'Private jeeps and autos run from Ghoti to Kalsuthe village, 10 km.'
+    textMr: 'घोटीहून 10 किमीवरील कळसुथे गावापर्यंत खाजगी जीप आणि ऑटो मिळतात.'
+    textHi: 'घोटी से 10 किमी दूर कळसुथे गाँव तक निजी जीप और ऑटो मिलते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kulang-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'ST buses run from Ghoti to Ambewadi; the ride takes about an hour.'
+    textMr: 'घोटीहून आंबेवाडीसाठी एसटी बस आहे; प्रवासाला सुमारे एक तास लागतो.'
+    textHi: 'घोटी से आंबेवाडी के लिए एसटी बस है; सफ़र में लगभग एक घंटा लगता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kulang-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kulang-fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Ghoti, the nearest town, is 9 km east of Igatpuri on NH3.'
+    textMr: 'घोटी हे जवळचे शहर इगतपुरीच्या पूर्वेला 9 किमीवर मुंबई-आग्रा महामार्गावर आहे.'
+    textHi: 'घोटी सबसे पास का शहर है, इगतपुरी से 9 किमी पूर्व में मुंबई-आगरा राजमार्ग पर.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kulang-fort', checked: '2026-12-24' }
+checks:
+  - about: 'months'
+    text: 'Trekshitiz Marathi gives the best season as all year (and says to avoid the monsoon); the English page gives only "Avoid monsoons".'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kulang-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kulang-fort', checked: '2026-12-24' }
+  - about: 'stay'
+    text: 'Cave capacity: Trekshitiz says 30 to 40 people, Wikipedia says up to 100.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kulang-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Kulang_Fort', checked: '2026-12-24' }
+  - about: 'walk'
+    text: 'Trekshitiz says 5 hours from Kulangwadi or Ambewadi; Wikipedia says two to three hours from the base village.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kulang-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Kulang_Fort', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'June 2025 news: the Forest Department banned trekking to the Alang, Madan and Kulang forts until 10 August 2025. That order has ended; no later order was found.'
+    sources:
+      - {
+          url: 'https://www.lokmattimes.com/nashik/nashik-trekking-banned-at-harishchandragad-sandhan-valley-and-amk-forts-till-august-10-a519/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.mypunepulse.com/entry-banned-at-popular-maharashtra-trekking-spots-till-august-10-check-details/',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: 'Lokmat Times (June 2025) says the Forest Department collects entry fees in the sanctuary but gives no amount or collection point.'
+    sources:
+      - {
+          url: 'https://www.lokmattimes.com/nashik/nashik-trekking-banned-at-harishchandragad-sandhan-valley-and-amk-forts-till-august-10-a519/',
+          checked: '2026-12-24'
+        }
+notFound: ['food base', 'stay base', 'station', 'airport', 'signal']

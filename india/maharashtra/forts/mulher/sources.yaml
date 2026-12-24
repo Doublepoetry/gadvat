@@ -1,0 +1,102 @@
+water:
+  - at: 'top'
+    text: 'Moti tank on the machi is the main drinking water source; its water lasts only until February.'
+    textMr: 'माचीवरील मोती टाके हा पिण्याच्या पाण्याचा मुख्य स्रोत आहे; हे पाणी फेब्रुवारीपर्यंतच मिळते.'
+    textHi: 'माची का मोती टाका पीने के पानी का मुख्य स्रोत है; यह पानी फरवरी तक ही मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mulher-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/mulher/', checked: '2026-12-24' }
+  - at: 'top'
+    text: 'On the citadel, one of the nine rock-cut cisterns in a row beside the palace ruin holds drinkable water.'
+    textMr: 'बालेकिल्ल्यावर वाड्याच्या अवशेषांशेजारी ओळीने खोदलेल्या नऊ टाक्यांपैकी एकात पिण्यायोग्य पाणी आहे.'
+    textHi: 'बालेकिले पर महल के खंडहर के पास कतार में कटी नौ टंकियों में से एक में पीने योग्य पानी है.'
+    sources:
+      - { url: 'https://durgbharari.in/mulher/', checked: '2026-12-24' }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mulher-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    text: 'Food on the fort has to be arranged by yourself.'
+    textMr: 'गडावर जेवणाची सोय स्वतः करावी लागते.'
+    textHi: 'गढ़ पर खाने का इंतज़ाम खुद करना पड़ता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mulher-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    text: 'One can sleep in the Someshwar and Ganesh temples on the machi and in the cave on the citadel.'
+    textMr: 'मुल्हेरमाचीवरील सोमेश्वर आणि गणेश मंदिरात आणि बालेकिल्ल्यावरील गुहेत राहता येते.'
+    textHi: 'मुल्हेरमाची के सोमेश्वर और गणेश मंदिर में और बालेकिले की गुफा में ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mulher-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mulher-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'ST buses run from Taharabad to Mulherwadi, 7.5 km.'
+    textMr: 'ताहाराबादहून 7.5 किमीवरील मुल्हेरवाडीला एसटी बस मिळते.'
+    textHi: 'ताहाराबाद से 7.5 किमी दूर मुल्हेरवाडी के लिए एसटी बस मिलती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hargad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Jeeps run from Taharabad to Mulherwadi, 7.5 km.'
+    textMr: 'ताहाराबादहून 7.5 किमीवरील मुल्हेरवाडीला जीप मिळतात.'
+    textHi: 'ताहाराबाद से 7.5 किमी दूर मुल्हेरवाडी के लिए जीप मिलती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hargad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Come by Nashik, Satana and Taharabad to Mulher village; a private vehicle can go on from the village to the foot of the fort.'
+    textMr: 'नाशिक, सटाणा, ताहाराबाद मार्गे मुल्हेर गाव गाठावे; गावापासून किल्ल्याच्या पायथ्यापर्यंत खाजगी वाहन जाते.'
+    textHi: 'नाशिक, सटाणा, ताहाराबाद होकर मुल्हेर गाँव पहुँचें; गाँव से किले की तलहटी तक निजी वाहन जाता है.'
+    sources:
+      - { url: 'https://durgbharari.in/mulher/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/mulher/', checked: '2026-12-24' }
+walk:
+  - hours: [1.5, 2]
+    covers: 'one way'
+    text: 'Mulher village by the straight path through three ruined gates to the Ganesh temple on the machi, 1.5 to 2 hours.'
+    textMr: 'मुल्हेर गावातून सरळ वाटेने तीन ढासळलेल्या दरवाजांतून माचीवरील गणेश मंदिरापर्यंत दीड ते 2 तास.'
+    textHi: 'मुल्हेर गाँव से सीधे रास्ते से तीन ढहे दरवाज़ों से होकर माची के गणेश मंदिर तक डेढ़ से 2 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mulher-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mulher-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mulher-fort', checked: '2026-12-24' }
+  - hours: [0.75, 0.75]
+    covers: 'one way'
+    text: 'From the Someshwar temple on the machi a steep climb of 45 minutes reaches the saddle between the Mulher citadel and Moragad.'
+    textMr: 'माचीवरील सोमेश्वर मंदिरापासून 45 मिनिटांच्या खड्या चढाईने मुल्हेर बालेकिल्ला आणि मोरागड यांमधील खिंड गाठता येते.'
+    textHi: 'माची के सोमेश्वर मंदिर से 45 मिनट की खड़ी चढ़ाई से मुल्हेर बालेकिले और मोरागड के बीच की खिंड पहुँचते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/mulher/', checked: '2026-12-24' }
+checks:
+  - about: 'walk'
+    text: 'The longer route by the Mulher-Hargad col: Trekshitiz says 3 hours from the village (against 1.5 to 2 direct); Durgbharari says it adds only about 30 minutes.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mulher-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/mulher/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

@@ -1,0 +1,103 @@
+water:
+  - at: 'top'
+    text: 'A cistern near the entrance gate and three rock-cut cisterns on the way hold water even in summer, but the water smells bad.'
+    textMr: 'प्रवेशद्वाराजवळचे टाके व वाटेवरील तीन खोदीव टाक्यांत उन्हाळ्यातही पाणी असते, पण पाण्याला कुबट वास येतो.'
+    textHi: 'प्रवेशद्वार के पास की टंकी और रास्ते की तीन खुदी टंकियों में गर्मी में भी पानी रहता है, पर पानी से बदबू आती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Laling-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/laling/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/laling/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Laling-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Laling-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Laling-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    text: 'The ammunition store on the fort sleeps 4 to 5 people.'
+    textMr: 'गडावरील दारुकोठारात 4 ते 5 जण राहू शकतात.'
+    textHi: 'गढ़ के बारूदखाने में 4 से 5 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Laling-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'top'
+    text: 'Caves near the entrance gate sleep about 10 people, but they are very dirty.'
+    textMr: 'प्रवेशद्वाराजवळच्या गुहांमध्ये सुमारे 10 जण राहू शकतात, पण त्या फार अस्वच्छ आहेत.'
+    textHi: 'प्रवेशद्वार के पास की गुफाओं में लगभग 10 लोग ठहर सकते हैं, पर वे बहुत गंदी हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Laling-fort', checked: '2026-12-24' }
+  - at: 'top'
+    text: 'The small Lalitmata temple on the fort sleeps two people.'
+    textMr: 'गडावरील ललितामातेच्या लहान मंदिरात दोन जण राहू शकतात.'
+    textHi: 'गढ़ के ललितामाता के छोटे मंदिर में दो लोग ठहर सकते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/laling/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Any ST bus from Dhule towards Malegaon goes to Laling village.'
+    textMr: 'धुळ्याहून मालेगावकडे जाणारी कोणतीही एसटी लळिंग गावात जाते.'
+    textHi: 'धुळे से मालेगाव की ओर जाने वाली कोई भी एसटी बस लळिंग गाँव जाती है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Laling-fort', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'Rickshaws run from Dhule to Laling village.'
+    textMr: 'धुळ्याहून रिक्षेने लळिंग गावात जाता येते.'
+    textHi: 'धुळे से रिक्शा से लळिंग गाँव जा सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Laling-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Laling village is on the Dhule to Malegaon road, 8 km from Dhule, beside the Mumbai-Agra highway.'
+    textMr: 'लळिंग गाव धुळे-मालेगाव रस्त्यावर धुळ्यापासून 8 किमीवर, मुंबई-आग्रा महामार्गाला लागून आहे.'
+    textHi: 'लळिंग गाँव धुळे-मालेगाव सड़क पर धुळे से 8 किमी, मुंबई-आग्रा राजमार्ग से लगा हुआ है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Laling-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/laling/', checked: '2026-12-24' }
+station:
+  - text: 'Dhule is the nearest railway station, linked to Chalisgaon junction.'
+    textMr: 'धुळे हे जवळचे रेल्वे स्थानक आहे; ते चाळीसगाव जंक्शनला जोडलेले आहे.'
+    textHi: 'धुळे सबसे पास का रेलवे स्टेशन है; यह चाळीसगाव जंक्शन से जुड़ा है.'
+    sources:
+      - { url: 'https://dhule.gov.in/en/tourist-place/laling-fort/', checked: '2026-12-24' }
+airport:
+  - text: 'The district site names Chikkalthana airport at Aurangabad, about 146 km from Dhule city.'
+    textMr: 'जिल्हा संकेतस्थळ औरंगाबादचे चिकलठाणा विमानतळ सांगते; ते धुळे शहरापासून सुमारे 146 किमी.'
+    textHi: 'ज़िला वेबसाइट औरंगाबाद का चिकलठाणा हवाई अड्डा बताती है; वह धुळे शहर से लगभग 146 किमी है.'
+    sources:
+      - { url: 'https://dhule.gov.in/en/tourist-place/laling-fort/', checked: '2026-12-24' }
+walk:
+  - hours: [0.75, 0.75]
+    covers: 'one way'
+    text: 'Laling village to the fort, about 45 minutes.'
+    textMr: 'लळिंग गावातून गडावर सुमारे 45 मिनिटे.'
+    textHi: 'लळिंग गाँव से गढ़ तक लगभग 45 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Laling-fort',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'signal']

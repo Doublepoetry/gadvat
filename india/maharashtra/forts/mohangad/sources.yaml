@@ -1,0 +1,94 @@
+water:
+  - at: 'top'
+    text: 'Of the three rock-cut tanks just below the temple on top, one holds drinkable water.'
+    textMr: 'माथ्यावरील मंदिराच्या थोडे खाली असलेल्या कातळात कोरलेल्या तीन टाक्यांपैकी एका टाक्यातील पाणी पिण्यायोग्य आहे.'
+    textHi: 'चोटी के मंदिर से थोड़ा नीचे चट्टान में खुदी तीन टंकियों में से एक का पानी पीने लायक है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mohangad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/mohangad/', checked: '2026-12-24' }
+  - at: 'way'
+    has: false
+    text: 'The Janani Devi temple on the hill behind Durgadi village has no water source.'
+    textMr: 'दुर्गाडी गावामागील टेकडीवरच्या जननी देवीच्या मंदिरापाशी पाण्याचा स्रोत नाही.'
+    textHi: 'दुर्गाडी गाँव के पीछे की पहाड़ी पर जननी देवी मंदिर के पास पानी का कोई स्रोत नहीं है.'
+    sources:
+      - { url: 'https://durgbharari.in/mohangad/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mohangad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mohangad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'The Janani temple on the fort sleeps 3 to 4 people.'
+    textMr: 'किल्ल्यावरील जननी मंदिरात 3 ते 4 जण राहू शकतात.'
+    textHi: 'किले के जननी मंदिर में 3 से 4 लोग रह सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mohangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mohangad-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: "The new Janani Devi temple on the hill behind Durgadi village, 1.5 km up a dirt road, is fit for a night's stay."
+    textMr: 'दुर्गाडी गावामागील टेकडीवरचे, कच्च्या रस्त्याने 1.5 किमीवर असलेले नवे जननी देवीचे मंदिर मुक्कामासाठी योग्य आहे.'
+    textHi: 'दुर्गाडी गाँव के पीछे की पहाड़ी पर, कच्ची सड़क से 1.5 किमी दूर नया जननी देवी मंदिर रात रुकने लायक है.'
+    sources:
+      - { url: 'https://durgbharari.in/mohangad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/mohangad/', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'On the Bhor to Mahad road in Varandha Ghat, the Shirgaon/Durgadi turnoff is 30 km from Bhor on the left, or 10 km up the ghat from Mahad on the right.'
+    textMr: 'वरंधा घाटातील भोर-महाड रस्त्यावर शिरगाव/दुर्गाडी फाटा भोरपासून 30 किमीवर डावीकडे, तर महाडकडून घाट चढताना 10 किमीवर उजवीकडे लागतो.'
+    textHi: 'वरंधा घाट की भोर-महाड सड़क पर शिरगाव/दुर्गाडी का मोड़ भोर से 30 किमी पर बाईं ओर, और महाड की ओर से घाट चढ़ते हुए 10 किमी पर दाईं ओर आता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mohangad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mohangad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Durgadi, at the foot, is 4.5 km from Shirgaon and 102 km from Pune through Bhor; the Bhor to Varandha Ghat road is in poor condition.'
+    textMr: 'पायथ्याचे दुर्गाडी शिरगावपासून 4.5 किमी आणि भोरमार्गे पुण्यापासून 102 किमी आहे; भोर ते वरंधा घाट रस्ता खराब आहे.'
+    textHi: 'तलहटी का दुर्गाडी शिरगाव से 4.5 किमी और भोर होकर पुणे से 102 किमी है; भोर से वरंधा घाट की सड़क खराब है.'
+    sources:
+      - { url: 'https://durgbharari.in/mohangad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/mohangad/', checked: '2026-12-24' }
+walk:
+  - hours: [1.5, 2]
+    covers: 'one way'
+    text: 'From the foot to the Janani temple on top, 1.5 to 2 hours; the last stretch is narrow rock-cut steps and footholds along the cliff edge.'
+    textMr: 'पायथ्यापासून माथ्यावरील जननी मंदिरापर्यंत 1.5 ते 2 तास; शेवटचा टप्पा कड्याच्या काठाने जाणाऱ्या अरुंद कोरीव पायऱ्या व खोबण्यांचा आहे.'
+    textHi: 'तलहटी से चोटी के जननी मंदिर तक 1.5 से 2 घंटे; आख़िरी हिस्सा खड़ी चट्टान के किनारे की तंग खुदी सीढ़ियों और खाँचों का है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mohangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/mohangad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/mohangad/', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'Order that has ended: news of 2026-07-07 says the Pune collector closed the Varandha Ghat road (the approach to Shirgaon/Durgadi) until 31 August 2026 for landslide risk. It is a road closure, not a ban on the fort; no current order found.'
+    sources:
+      - {
+          url: 'https://www.lokmat.com/pune/varandha-ghat-road-closed-till-august-31-orders-from-district-collector-a-a1008/',
+          checked: '2026-12-24'
+        }
+notFound: ['rope', 'guide', 'food base', 'station', 'airport', 'signal']

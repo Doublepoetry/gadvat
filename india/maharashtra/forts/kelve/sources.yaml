@@ -1,0 +1,105 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no water at the fort.'
+    textMr: 'गडावर पाण्याची सोय नाही.'
+    textHi: 'गड पर पानी की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kelve-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Water is available in Kelve village.'
+    textMr: 'केळवे गावात पाणी मिळते.'
+    textHi: 'केळवे गाँव में पानी मिलता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=kelve-fort', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kelve-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food at the fort.'
+    textMr: 'गडावर जेवणाची व्यवस्था नाही.'
+    textHi: 'गड पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kelve-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Meals are available in Kelve village.'
+    textMr: 'केळवे गावात जेवणाची व्यवस्था आहे.'
+    textHi: 'केळवे गाँव में खाने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kelve-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=kelve-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay at the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गड पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kelve-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Kelve village has many resorts and hotels.'
+    textMr: 'केळवे गावात अनेक रिसॉर्ट आणि हॉटेल आहेत.'
+    textHi: 'केळवे गाँव में कई रिसॉर्ट और होटल हैं.'
+    sources:
+      - { url: 'https://www.pleasantpalghar.com/places/kelwe-kadliwah/36', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kelve-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'jeep'
+    text: 'Six-seater rickshaws run from Kelve station to Kelve village.'
+    textMr: 'केळवे स्थानकापासून केळवे गावात 6 आसनी रिक्षा जातात.'
+    textHi: 'केळवे स्टेशन से केळवे गाँव तक 6 सीटों वाले रिक्शा जाते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kelve-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'Buses and rickshaws for Kelve leave Palghar bus stand at regular intervals.'
+    textMr: 'पालघर बस स्थानकातून केळवेसाठी ठराविक अंतराने बस आणि रिक्षा मिळतात.'
+    textHi: 'पालघर बस अड्डे से केळवे के लिए नियमित अंतर पर बस और रिक्शा मिलते हैं.'
+    sources:
+      - { url: 'https://www.pleasantpalghar.com/places/kelwe-kadliwah/36', checked: '2026-12-24' }
+station:
+  - text: 'Visitors get off at Kelve station.'
+    textMr: 'केळवे स्थानकात उतरावे.'
+    textHi: 'केळवे स्टेशन पर उतरें.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kelve-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kelve/', checked: '2026-12-24' }
+walk:
+  - hours: [0.08, 0.17]
+    covers: 'one way'
+    text: 'From the Shitaladevi temple in Kelve the fort is a 5 to 10 minute walk north through the casuarina grove.'
+    textMr: 'केळवे शितलादेवी मंदिरापासून सुरूच्या बनातून उत्तरेकडे 5 ते 10 मिनिटे चालल्यावर किल्ला येतो.'
+    textHi: 'केळवे शितलादेवी मंदिर से सुरू के वन से उत्तर की ओर 5 से 10 मिनट चलने पर किला आता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kelve-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kelve/', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'access', 'airport', 'signal']

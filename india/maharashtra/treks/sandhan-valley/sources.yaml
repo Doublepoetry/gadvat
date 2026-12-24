@@ -1,0 +1,132 @@
+water:
+  - at: 'base'
+    text: 'Samrad village has clean drinking water from a nearby well.'
+    textMr: 'साम्रद गावात जवळच्या विहिरीचे स्वच्छ पिण्याचे पाणी मिळते.'
+    textHi: 'साम्रद गाँव में पास के कुएँ का साफ पीने का पानी मिलता है.'
+    sources:
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    text: 'Samrad has no shops or eateries; village homes cook meals for trekkers on request.'
+    textMr: 'साम्रदमध्ये दुकान किंवा खानावळ नाही; गावातील घरांत सांगून जेवण मिळते.'
+    textHi: 'साम्रद में दुकान या भोजनालय नहीं; गाँव के घरों में कहने पर खाना मिलता है.'
+    sources:
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'Samrad has no hotels; villagers offer homestays, or trekkers camp in their own tents.'
+    textMr: 'साम्रदमध्ये हॉटेल नाही; गावकरी घरात राहण्याची सोय करतात, किंवा ट्रेकर स्वतःच्या तंबूत राहतात.'
+    textHi: 'साम्रद में होटल नहीं; गाँव वाले घरों में ठहराते हैं, या ट्रेकर अपने तंबू में रहते हैं.'
+    sources:
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+  - at: 'top'
+    text: 'There is ample space to camp around the pond below the rappel descent.'
+    textMr: 'रॅपलिंगच्या उतारानंतरच्या तळ्याभोवती तंबू लावण्यास भरपूर जागा आहे.'
+    textHi: 'रैपलिंग की उतराई के बाद के तालाब के आसपास तंबू लगाने की काफी जगह है.'
+    sources:
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'From Mumbai drive by Kasara, Igatpuri and Bhandardara to Samrad; from Pune by Narayangaon, Sangamner and Bhandardara.'
+    textMr: 'मुंबईहून कसारा, इगतपुरी, भंडारदरामार्गे साम्रदला जावे; पुण्याहून नारायणगाव, संगमनेर, भंडारदरामार्गे.'
+    textHi: 'मुंबई से कसारा, इगतपुरी, भंडारदरा होकर साम्रद जाएँ; पुणे से नारायणगाव, संगमनेर, भंडारदरा होकर.'
+    sources:
+      - {
+          url: 'https://www.guavatrips.com/adventure-travel/sandhan-valley-trek-guide-how-to-reach-what-to-expect',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.guavatrips.com/adventure-travel/sandhan-valley-trek-guide-how-to-reach-what-to-expect',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Taxis and jeeps run from Igatpuri to Samrad, about 60 km.'
+    textMr: 'इगतपुरीहून साम्रदला टॅक्सी व जीप मिळतात, अंतर सुमारे 60 किमी.'
+    textHi: 'इगतपुरी से साम्रद के लिए टैक्सी और जीप मिलती हैं, दूरी लगभग 60 किमी.'
+    sources:
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'From Dehene, at the far end of the crossing, state transport buses go to Asangaon railway station.'
+    textMr: 'क्रॉसिंगच्या शेवटी असलेल्या डेहणे गावातून आसनगाव रेल्वे स्थानकासाठी एसटी बस मिळतात.'
+    textHi: 'क्रॉसिंग के आखिर के डेहणे गाँव से आसनगाव रेलवे स्टेशन के लिए एसटी बसें मिलती हैं.'
+    sources:
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+station:
+  - text: 'Igatpuri is the railhead for Samrad; Mumbai trains towards Nashik halt there.'
+    textMr: 'साम्रदसाठी इगतपुरी हे रेल्वे स्थानक आहे; मुंबईहून नाशिककडे जाणाऱ्या गाड्या तिथे थांबतात.'
+    textHi: 'साम्रद के लिए इगतपुरी रेलवे स्टेशन है; मुंबई से नाशिक की ओर जाने वाली गाड़ियाँ वहाँ रुकती हैं.'
+    sources:
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+walk:
+  - hours: [4, 4]
+    covers: 'there and back'
+    text: 'Samrad to the far end of the gorge and back takes 4 hours at an easy pace, wading two ponds on the way.'
+    textMr: 'साम्रदहून दरीच्या शेवटच्या टोकापर्यंत जाऊन परत येण्यास सावकाश 4 तास लागतात; वाटेत दोन डोह पार करावे लागतात.'
+    textHi: 'साम्रद से घाटी के आखिरी सिरे तक जाकर लौटने में आराम से 4 घंटे लगते हैं; रास्ते में दो कुंड पार करने होते हैं.'
+    sources:
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+  - hours: [4, 5]
+    covers: 'one way'
+    text: 'Samrad down through the gorge and the rappels to the pond takes 4 to 5 hours.'
+    textMr: 'साम्रदहून दरी व रॅपलिंगचे टप्पे उतरून तळ्यापर्यंत 4 ते 5 तास लागतात.'
+    textHi: 'साम्रद से घाटी और रैपलिंग के हिस्से उतरकर तालाब तक 4 से 5 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+  - hours: [4, 5]
+    covers: 'one way'
+    text: 'From the pond back up to Samrad takes another 4 to 5 hours.'
+    textMr: 'तळ्यापासून परत साम्रदला येण्यास आणखी 4 ते 5 तास लागतात.'
+    textHi: 'तालाब से वापस साम्रद पहुँचने में और 4 से 5 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'Guavatrips (September 2026) says there is no fixed government entry fee and that Samrad parking is charged; Tripadvisor reviews and an aggregator are said to speak of a per-head and per-vehicle fee at the sanctuary check post.'
+    sources:
+      - {
+          url: 'https://www.guavatrips.com/adventure-travel/sandhan-valley-trek-guide-how-to-reach-what-to-expect',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: 'Guavatrips says only that permissions may be needed in some seasons; no official page found.'
+    sources:
+      - {
+          url: 'https://www.guavatrips.com/adventure-travel/sandhan-valley-trek-guide-how-to-reach-what-to-expect',
+          checked: '2026-12-24'
+        }
+  - about: 'rope'
+    text: 'A page says: Rappelling gear is needed for the three rock drops below the far end of the gorge; no rope is needed inside the gorge itself.'
+    sources:
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+  - about: 'guide'
+    text: 'A page says: The trail from Samrad to the gorge entrance is hard to find without local help; the descent to the pond should be done under professional guidance.'
+    sources:
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+      - { url: 'https://travelfreak.me/sandhan-valley/', checked: '2026-12-24' }
+  - about: 'months'
+    text: 'A page says: October to March.'
+    sources:
+      - { url: 'https://maharashtratourism.gov.in/adventure-tourism/', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'A page says: The Forest Department shuts the valley in the monsoon; the orders of 2022, 2024, 2025 and 2026 each set their own dates.'
+    sources:
+      - {
+          url: 'https://saamtv.esakal.com/maharashtra/ahmednagar-news-entry-ban-for-tourists-at-sandan-vally-for-four-months-rds84',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.lokmat.com/nashik/sandan-valley-closed-for-5-months-restrictions-imposed-by-wildlife-department-in-kalsubai-sanctuary-a642/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.mypunepulse.com/entry-banned-at-popular-maharashtra-trekking-spots-till-august-10-check-details/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://deshdoot.com/brakes-put-on-tourist-rowdiness-for-safety-trekking-points-and-waterfalls-in-nashik-and-ahilyanagar-districts-closed-until-further-orders/',
+          checked: '2026-12-24'
+        }
+notFound: ['water top', 'food top', 'airport', 'signal']

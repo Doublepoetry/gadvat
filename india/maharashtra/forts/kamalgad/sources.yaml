@@ -1,0 +1,171 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no water on the fort top.'
+    textMr: 'गडमाथ्यावर पाण्याची सोय नाही.'
+    textHi: 'गढ़ के ऊपर पानी की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'way'
+    text: 'A small tank fed by a perennial spring lies left of the path, 5 to 10 minutes beyond the Gorakhnath temple below the fort.'
+    textMr: 'गडाखालील गोरखनाथ मंदिरापुढे 5 ते 10 मिनिटांवर वाटेच्या डावीकडे बारमाही झऱ्याचे छोटे टाके आहे.'
+    textHi: 'गढ़ के नीचे गोरखनाथ मंदिर से 5 से 10 मिनट आगे रास्ते के बाईं ओर बारहमासी झरने की छोटी टंकी है.'
+    sources:
+      - { url: 'https://durgbharari.in/kamalgad/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
+          checked: '2026-12-24'
+        }
+months:
+  best: [10, 5]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
+        checked: '2026-12-24'
+      }
+guide:
+  needed: true
+  text: 'On the Akoshi route the way is easy to lose, so take a guide from the Dhangar settlement.'
+  textMr: 'आकोशी मार्गावर वाट चुकण्याची शक्यता असल्याने धनगरवाडीतून वाटाड्या घ्यावा.'
+  textHi: 'आकोशी वाले रास्ते पर भटकने की आशंका है, इसलिए धनगरवाडी से गाइड लें.'
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'base'
+    text: 'Bhor and Wai have good hotels, both to stay and to eat.'
+    textMr: 'भोर आणि वाई येथे राहण्या-जेवणासाठी चांगली हॉटेल आहेत.'
+    textHi: 'भोर और वाई में ठहरने और खाने के लिए अच्छे होटल हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Kamalgad', checked: '2026-12-24' }
+  - at: 'top'
+    has: false
+    text: 'No food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'There is nowhere to stay on the fort top; the Gorakhnath temple on the plateau below can be slept in.'
+    textMr: 'गडमाथ्यावर राहण्याची सोय नाही; खालच्या माचीवरील गोरखनाथ मंदिरात राहता येते.'
+    textHi: 'गढ़ के ऊपर ठहरने की व्यवस्था नहीं है; नीचे की माची के गोरखनाथ मंदिर में ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'top'
+    text: 'The villager living on the plateau below the fort can arrange a night stay and food for a charge.'
+    textMr: 'गडाखालील माचीवर राहणारा गावकरी शुल्क घेऊन मुक्काम आणि जेवणाची व्यवस्था करू शकतो.'
+    textHi: 'गढ़ के नीचे की माची पर रहने वाला ग्रामीण शुल्क लेकर रात रुकने और खाने का इंतज़ाम कर सकता है.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Kamalgad', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Bhor and Wai have good hotels, both to stay and to eat.'
+    textMr: 'भोर आणि वाई येथे राहण्या-जेवणासाठी चांगली हॉटेल आहेत.'
+    textHi: 'भोर और वाई में ठहरने और खाने के लिए अच्छे होटल हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Kamalgad', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'State buses from Wai reach Asare, Ranola and Vasole in the Valki valley in about an hour.'
+    textMr: 'वाईहून एसटीने वाळकी खोऱ्यातील असरे, रानोला, वासोळे या गावांत तासाभरात पोहोचता येते.'
+    textHi: 'वाई से एसटी बस से वाळकी घाटी के असरे, रानोला, वासोळे गाँव लगभग एक घंटे में पहुँचते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'A state bus leaves Wai for Nandavane village at 9.30 in the morning.'
+    textMr: 'वाईहून नांदवणे गावासाठी सकाळी 9.30 वाजता एसटी बस आहे.'
+    textHi: 'वाई से नांदवणे गाँव के लिए सुबह 9.30 बजे एसटी बस है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Between Wai and Vasole the road is very bad for 30 km; Pune, Bhor, Korle, Raireshwar, Vasole is a good road of about 100 km.'
+    textMr: 'वाई ते वासोळे हा 30 किमी रस्ता फार खराब आहे; पुणे, भोर, कोर्ले, रायरेश्वर, वासोळे हा सुमारे 100 किमीचा रस्ता चांगला आहे.'
+    textHi: 'वाई से वासोळे की 30 किमी सड़क बहुत खराब है; पुणे, भोर, कोर्ले, रायरेश्वर, वासोळे वाली लगभग 100 किमी की सड़क अच्छी है.'
+    sources:
+      - { url: 'https://durgbharari.in/kamalgad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/kamalgad/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'From Tupewadi a dirt road runs about half a kilometre past the school to the foot of the hill, which a private vehicle can reach.'
+    textMr: 'तुपेवाडीतून शाळेजवळून सुमारे अर्धा किमी कच्चा रस्ता डोंगराच्या पायथ्यापर्यंत जातो; खाजगी वाहन तिथपर्यंत जाते.'
+    textHi: 'तुपेवाडी से स्कूल के पास से लगभग आधा किमी कच्चा रास्ता पहाड़ी की तलहटी तक जाता है; निजी वाहन वहाँ तक जाता है.'
+    sources:
+      - { url: 'https://durgbharari.in/kamalgad/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Akoshi, the base village on the south side, is 35 km from Wai.'
+    textMr: 'दक्षिणेकडील पायथ्याचे आकोशी गाव वाईपासून 35 किमी आहे.'
+    textHi: 'दक्षिण की ओर तलहटी का आकोशी गाँव वाई से 35 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [2, 2.5]
+    covers: 'one way'
+    text: 'From Tupewadi, up the spur to the plateau and the Dhangar settlement, then an iron ladder on the last stretch: 2 to 2.5 hours.'
+    textMr: 'तुपेवाडीतून सोंडेने माची आणि धनगरवाडीपर्यंत, आणि शेवटच्या टप्प्यात लोखंडी शिडीने गडावर: 2 ते 2.5 तास.'
+    textHi: 'तुपेवाडी से धार चढ़कर माची और धनगरवाडी तक, फिर आख़िरी हिस्से में लोहे की सीढ़ी से गढ़ पर: 2 से 2.5 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kamalgad/', checked: '2026-12-24' }
+  - hours: [3, 3.5]
+    covers: 'one way'
+    text: 'From Vasole by the easier, longer path past the Gorakhnath temple: 3 to 3.5 hours.'
+    textMr: 'वासोळ्याहून गोरखनाथ मंदिरामार्गे सोप्या पण लांबच्या वाटेने: 3 ते 3.5 तास.'
+    textHi: 'वासोळे से गोरखनाथ मंदिर होकर आसान पर लंबे रास्ते से: 3 से 3.5 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [2, 2.5]
+    covers: 'one way'
+    text: 'From Nandavane village up the hill behind the settlement: 2 to 2.5 hours.'
+    textMr: 'नांदवणे गावातून वस्तीमागील पहाडावरून: 2 ते 2.5 तास.'
+    textHi: 'नांदवणे गाँव से बस्ती के पीछे की पहाड़ी से: 2 से 2.5 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'stay'
+    text: 'Gorakhnath temple capacity: Trekshitiz says 5 to 6 people, Durgbharari says 10 to 12 in the temple and courtyard.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kamalgad/', checked: '2026-12-24' }
+  - about: 'walk'
+    text: 'Akoshi route: the Trekshitiz route text says 1.5 to 1.75 hours to the ladder, its duration line says 2.5 hours.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamalgad-fort',
+          checked: '2026-12-24'
+        }
+notFound: ['rope', 'access', 'station', 'airport', 'signal']

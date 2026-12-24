@@ -1,0 +1,57 @@
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Durgadi', checked: '2026-12-24' }
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Durgadi', checked: '2026-12-24' }
+access:
+  - kind: 'closure'
+    text: 'On Bakri Eid in 2026 Hindu devotees were barred from the Durga temple inside the fort while Eid prayers were held.'
+    textMr: '2026 च्या बकरी ईदला ईदच्या नमाजावेळी किल्ल्यातील दुर्गा मंदिरात हिंदू भाविकांना प्रवेश बंद होता.'
+    textHi: '2026 की बकरी ईद पर ईद की नमाज़ के समय किले के दुर्गा मंदिर में हिंदू श्रद्धालुओं का प्रवेश बंद था.'
+    sources:
+      - {
+          url: 'https://english.bombaysamachar.com/india-news/bakri-eid-2026-kalyan-durgadi-fort-shiv-sena-protest/',
+          checked: '2026-12-24'
+        }
+  - kind: 'rule'
+    text: 'The back of the fort beyond the watchtower and the steps to the dargah behind the temple are barred to visitors.'
+    textMr: 'टेहळणी बुरुजापलीकडील किल्ल्याचा मागचा भाग आणि मंदिरामागील दर्ग्याकडे जाणाऱ्या पायऱ्या पर्यटकांसाठी बंद आहेत.'
+    textHi: 'निगरानी बुर्ज के आगे किले का पिछला हिस्सा और मंदिर के पीछे दरगाह की सीढ़ियाँ आगंतुकों के लिए बंद हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/durgadi/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/durgadi/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Buses from near Kalyan railway station reach the fort in about 15 minutes.'
+    textMr: 'कल्याण रेल्वे स्थानकाजवळून बसने सुमारे 15 मिनिटांत किल्ल्यावर पोहोचता येते.'
+    textHi: 'कल्याण रेलवे स्टेशन के पास से बस द्वारा लगभग 15 मिनट में किले पहुँचा जा सकता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Durgadi', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'A rickshaw from Kalyan station takes about 10 minutes.'
+    textMr: 'कल्याण स्थानकातून रिक्षाने सुमारे 10 मिनिटे लागतात.'
+    textHi: 'कल्याण स्टेशन से रिक्शा से लगभग 10 मिनट लगते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Durgadi', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'The fort is in Kalyan West; the Mumbai-Agra road and the Kalyan creek are both close by.'
+    textMr: 'किल्ला कल्याण पश्चिमेत, कल्याण खाडी आणि मुंबई-आग्रा रस्त्याजवळ आहे.'
+    textHi: 'किला कल्याण पश्चिम में, कल्याण खाड़ी और मुंबई-आगरा सड़क के पास है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Durgadi', checked: '2026-12-24' }
+station:
+  - text: 'Kalyan is the railway station; the fort is 10 to 15 minutes from it.'
+    textMr: 'कल्याण हे रेल्वे स्थानक; किल्ला तिथून 10 ते 15 मिनिटांवर आहे.'
+    textHi: 'कल्याण रेलवे स्टेशन है; किला वहाँ से 10 से 15 मिनट पर है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Durgadi', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/durgadi/', checked: '2026-12-24' }
+walk:
+  - hours: [0.5, 0.5]
+    covers: 'whole route'
+    text: 'The fort and what lies around it can be seen in half an hour.'
+    textMr: 'किल्ला आणि परिसर पाहण्यास अर्धा तास पुरतो.'
+    textHi: 'किला और आसपास का परिसर देखने के लिए आधा घंटा काफ़ी है.'
+    sources:
+      - { url: 'https://durgbharari.in/durgadi/', checked: '2026-12-24' }
+notFound: ['water', 'rope', 'guide', 'food', 'stay', 'airport', 'signal']

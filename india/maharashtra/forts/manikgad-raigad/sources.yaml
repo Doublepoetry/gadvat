@@ -1,0 +1,116 @@
+water:
+  - at: 'top'
+    text: 'One of four tanks in a row on top has drinking water; in summer the level drops and a short cord is needed to draw it.'
+    textMr: 'गडावरील सलग चार टाक्यांपैकी एकात पिण्याचे पाणी आहे; उन्हाळ्यात पाणी खाली जाते आणि काढण्यासाठी छोटी दोरी लागते.'
+    textHi: 'गढ़ पर एक कतार की चार टंकियों में से एक में पीने का पानी है; गर्मी में पानी नीचे चला जाता है और निकालने के लिए छोटी रस्सी चाहिए.'
+    sources:
+      - { url: 'https://durgbharari.in/manikgad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/manikgad/', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=manikgad-fort', checked: '2026-12-24' }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manikgad-fort',
+        checked: '2026-12-24'
+      }
+guide:
+  needed: true
+  text: 'A village guide is advised on a first visit; the forest trail has many confusing side tracks.'
+  textMr: 'पहिल्यांदा जाणाऱ्यांनी गावातील वाटाड्या घेणे चांगले; जंगलातील वाटेला अनेक फाटे आहेत.'
+  textHi: 'पहली बार जाने वालों के लिए गाँव का गाइड लेना अच्छा है; जंगल के रास्ते में कई पगडंडियाँ निकलती हैं.'
+  sources:
+    - { url: 'https://durgbharari.in/manikgad/', checked: '2026-12-24' }
+    - { url: 'https://www.thefreebird.net/treks/manikgad-trek', checked: '2026-12-24' }
+    - { url: 'https://www.lifeofaash.com/manikgad-trek', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=manikgad-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Vashivali has shops and eateries on the highway; there are none further on at Thakurwadi or Dhangarwadi.'
+    textMr: 'वाशिवलीत महामार्गावर दुकाने आणि हॉटेले आहेत; पुढे ठाकूरवाडी किंवा धनगरवाडीत नाहीत.'
+    textHi: 'वाशिवली में राजमार्ग पर दुकानें और होटल हैं; आगे ठाकूरवाडी या धनगरवाडी में नहीं हैं.'
+    sources:
+      - { url: 'https://www.thefreebird.net/treks/manikgad-trek', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Vadgaon has a general store, and food can be arranged in the village.'
+    textMr: 'वडगावात किराणा दुकान आहे आणि गावात जेवणाची सोय होऊ शकते.'
+    textHi: 'वडगाव में किराने की दुकान है और गाँव में खाने का इंतज़ाम हो सकता है.'
+    sources:
+      - { url: 'https://www.lifeofaash.com/manikgad-trek', checked: '2026-12-24' }
+      - { url: 'https://www.lifeofaash.com/manikgad-trek', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is nowhere to stay on the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manikgad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'A stay can be arranged in Vadgaon.'
+    textMr: 'वडगावात राहण्याची सोय होऊ शकते.'
+    textHi: 'वडगाव में ठहरने का इंतज़ाम हो सकता है.'
+    sources:
+      - { url: 'https://www.lifeofaash.com/manikgad-trek', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Buses run from Panvel to Vashivali every half hour.'
+    textMr: 'पनवेल-वाशिवली बस दर अर्ध्या तासाने आहे.'
+    textHi: 'पनवेल-वाशिवली बस हर आधे घंटे में है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=manikgad-fort', checked: '2026-12-24' }
+      - { url: 'https://www.thefreebird.net/treks/manikgad-trek', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'Six-seat rickshaws go straight to Vadavali from Dand phata and Savala phata on the old Mumbai-Pune highway.'
+    textMr: 'जुन्या मुंबई-पुणे महामार्गावरील दांड फाटा आणि सावळा फाटा येथून 6 आसनी रिक्षा थेट वडवलीपर्यंत जातात.'
+    textHi: 'पुराने मुंबई-पुणे राजमार्ग के दांड फाटा और सावळा फाटा से 6 सीट वाले रिक्शा सीधे वडवली तक जाते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=manikgad-fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'From Panvel take the old Mumbai-Pune highway, Savala phata, Rasayani, Patalganga MIDC and Vashivali to Vadgaon, 20 km.'
+    textMr: 'पनवेलहून जुना मुंबई-पुणे महामार्ग, सावळा फाटा, रसायनी, पाताळगंगा एमआयडीसी, वाशिवली या मार्गे वडगाव 20 किमी आहे.'
+    textHi: 'पनवेल से पुराना मुंबई-पुणे राजमार्ग, सावळा फाटा, रसायनी, पाताळगंगा एमआयडीसी, वाशिवली होकर वडगाव 20 किमी है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=manikgad-fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'A 1 km dirt road from Savane reaches Modimal hamlet by the Jambhivali dam; private vehicles can use it except in the monsoon.'
+    textMr: 'सावणे गावातून 1 किमीचा कच्चा रस्ता जांभिवली धरणाशेजारील मोदीमाळ वाडीत जातो; पावसाळा सोडून खाजगी वाहन तिथपर्यंत जाते.'
+    textHi: 'सावणे गाँव से 1 किमी का कच्चा रास्ता जांभिवली बाँध के पास की मोदीमाळ वाडी तक जाता है; बरसात छोड़कर निजी वाहन वहाँ तक जाता है.'
+    sources:
+      - { url: 'https://durgbharari.in/manikgad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/manikgad/', checked: '2026-12-24' }
+station:
+  - text: 'Panvel is the station used from Mumbai and Karjat from Pune.'
+    textMr: 'मुंबईहून पनवेल आणि पुण्याहून कर्जत हे रेल्वे स्थानक वापरतात.'
+    textHi: 'मुंबई से पनवेल और पुणे से कर्जत रेलवे स्टेशन इस्तेमाल होता है.'
+    sources:
+      - { url: 'https://www.thefreebird.net/treks/manikgad-trek', checked: '2026-12-24' }
+walk:
+  - hours: [2.5, 3]
+    covers: 'one way'
+    text: 'Vadgaon to the fort takes 2.5 to 3 hours, by Thakarwadi and a long plateau, then round the fort.'
+    textMr: 'वडगावातून ठाकरवाडी आणि लांब पठार पार करून, किल्ल्याला वळसा घालून गडावर जाण्यास 2.5 ते 3 तास लागतात.'
+    textHi: 'वडगाव से ठाकरवाडी और लंबा पठार पार कर, किले का चक्कर लगाकर ऊपर पहुँचने में 2.5 से 3 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manikgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=manikgad-fort', checked: '2026-12-24' }
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'Modimal hamlet to the top of the fort takes 2 hours.'
+    textMr: 'मोदीमाळ वाडीतून किल्ल्याच्या माथ्यावर जाण्यास 2 तास लागतात.'
+    textHi: 'मोदीमाळ वाडी से किले के ऊपर तक 2 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/manikgad/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'access', 'airport', 'signal']

@@ -1,0 +1,43 @@
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Belapur', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Buses run to Belapur from Dombivli, Thane, Kalyan and Mumbai; get off at the Belapur fort stop.'
+    textMr: 'डोंबिवली, ठाणे, कल्याण आणि मुंबईहून बेलापूरला बस आहेत; बेलापूर किल्ला थांब्यावर उतरावे.'
+    textHi: 'डोंबिवली, ठाणे, कल्याण और मुंबई से बेलापुर के लिए बसें हैं; बेलापुर किला स्टॉप पर उतरें.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Belapur', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Belapur', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'The bastion stands at the Palm Beach Road junction, opposite the Navi Mumbai municipal office, on the Belapur to Uran road.'
+    textMr: 'बेलापूर-उरण रस्त्यावर पाम बीच रोड चौकात, नवी मुंबई महापालिका कार्यालयासमोर बुरूज उभा आहे.'
+    textHi: 'बेलापुर-उरण सड़क पर पाम बीच रोड चौक में, नवी मुंबई महानगरपालिका कार्यालय के सामने बुर्ज खड़ा है.'
+    sources:
+      - { url: 'https://durgbharari.in/belapur/', checked: '2026-12-24' }
+walk:
+  - hours: [0.1, 0.1]
+    covers: 'one way'
+    text: 'The fort is about 5 minutes from Belapur village.'
+    textMr: 'बेलापूर गावातून किल्ला सुमारे 5 मिनिटांवर आहे.'
+    textHi: 'बेलापुर गाँव से किला लगभग 5 मिनट पर है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Belapur', checked: '2026-12-24' }
+  - hours: [1.5, 1.5]
+    covers: 'whole route'
+    text: 'Walking round the whole area and the fort takes about an hour and a half.'
+    textMr: 'संपूर्ण परिसर आणि किल्ला फिरून पाहण्यास सुमारे दीड तास लागतो.'
+    textHi: 'पूरा परिसर और किला घूमकर देखने में लगभग डेढ़ घंटा लगता है.'
+    sources:
+      - { url: 'https://durgbharari.in/belapur/', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'A July 2021 report says the fort has been mostly out of bounds since restoration began in June 2019; an October 2026 guide finds no published hours or access rules. Current access is unclear.'
+    sources:
+      - {
+          url: 'https://citizenmatters.in/when-will-belapur-fort-be-restored/',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://navimumbai.com/belapur-fort-guide/', checked: '2026-12-24' }
+notFound: ['water', 'rope', 'guide', 'food', 'stay', 'station', 'airport', 'signal']

@@ -1,0 +1,104 @@
+months:
+  best: [6, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    has: false
+    text: 'No food in the village either.'
+    textMr: 'गावातही जेवणाची सोय नाही.'
+    textHi: 'गाँव में भी खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'Nashik to Harsul state buses stop at Vaghera phata; the village is about 700 m from there.'
+    textMr: 'नाशिक-हरसूल एसटीने वाघेरा फाट्यावर उतरावे; तिथून वाघेरा गाव सुमारे 700 मीटर.'
+    textHi: 'नाशिक-हरसूल एसटी बस से वाघेरा फाटे पर उतरें; वहाँ से वाघेरा गाँव लगभग 700 मीटर.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'A private vehicle can go right up to Rajvihirwadi, the village nearest the foot.'
+    textMr: 'खाजगी वाहनाने थेट पायथ्याजवळच्या राजविहीरवाडीपर्यंत जाता येते.'
+    textHi: 'निजी वाहन से सीधे गढ़ के नीचे के पास की राजविहीरवाडी तक जा सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/vaghera/', checked: '2026-12-24' }
+walk:
+  - hours: [0.75, 1]
+    covers: 'one way'
+    text: 'From Rajvihirwadi up the spur to the top, 45 minutes to 1 hour, with a short rock scramble at the end.'
+    textMr: 'राजविहीरवाडीतून सोंडेने गडमाथ्यापर्यंत 45 मिनिटे ते 1 तास; शेवटी थोडे कातळ चढावे लागते.'
+    textHi: 'राजविहीरवाडी से धार के रास्ते गढ़ के ऊपर तक 45 मिनट से 1 घंटा; अंत में थोड़ी चट्टान चढ़नी पड़ती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/vaghera/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/vaghera/', checked: '2026-12-24' }
+  - hours: [1.2, 1.2]
+    covers: 'one way'
+    text: 'From Vaghera village along the ridge by the dam, about 1 hour to the machi and 10 minutes more to the foot of the summit rock.'
+    textMr: 'वाघेरा गावातून धरणाजवळच्या डोंगरधारेने माचीपर्यंत सुमारे 1 तास, पुढे गडमाथ्याच्या कातळापर्यंत 10 मिनिटे.'
+    textHi: 'वाघेरा गाँव से बाँध के पास की धार से माची तक लगभग 1 घंटा, आगे चोटी की चट्टान तक 10 मिनट.'
+    sources:
+      - {
+          url: 'https://chalaphirayala.blogspot.com/2010/01/blog-post_8222.html',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://chalaphirayala.blogspot.com/2010/01/blog-post_8222.html',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz says there is drinkable water on the fort, Durgbharari says only the first cistern on the Rajvihirwadi spur is drinkable, a 2010 Sakal write-up says there is no water on the fort'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/vaghera/', checked: '2026-12-24' }
+      - {
+          url: 'https://chalaphirayala.blogspot.com/2010/01/blog-post_8222.html',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'access', 'stay base', 'station', 'airport', 'signal']

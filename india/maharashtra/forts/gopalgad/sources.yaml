@@ -1,0 +1,99 @@
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gopalgad-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Gopalgad-fort', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gopalgad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Anjanvel and Guhagar have meals.'
+    textMr: 'अंजनवेल व गुहागर येथे जेवणाची सोय होते.'
+    textHi: 'अंजनवेल और गुहागर में खाने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gopalgad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gopalgad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Anjanvel and Guhagar have places to stay.'
+    textMr: 'अंजनवेल व गुहागर येथे राहण्याची सोय आहे.'
+    textHi: 'अंजनवेल और गुहागर में ठहरने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gopalgad-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'Gopalgad is in Anjanvel village near Guhagar; a vehicle can go up to the plateau beside the fort.'
+    textMr: 'गोपाळगड गुहागरजवळील अंजनवेल गावात आहे; किल्ल्याजवळील पठारापर्यंत गाडी जाते.'
+    textHi: 'गोपाळगड गुहागर के पास अंजनवेल गाँव में है; किले के पास के पठार तक गाड़ी जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gopalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/gopalgad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/gopalgad/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'ST buses go to Anjanvel, and the fort is a walk up from the village.'
+    textMr: 'अंजनवेलला एसटी बस जाते; गावातून किल्ल्यावर चालत जावे लागते.'
+    textHi: 'अंजनवेल तक एसटी बस जाती है; गाँव से किले तक पैदल जाना होता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Gopalgad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gopalgad-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'walk'
+    text: 'Walk from Anjanvel village to the fort: three quarters of an hour on one page, half an hour on the other.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gopalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/gopalgad/', checked: '2026-12-24' }
+  - about: 'water'
+    text: 'One page says there is no drinking water on the fort; the other says a rock-cut stepped well outside the sea-side door has drinkable water.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gopalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/gopalgad/', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'Not an official closure: news of late May 2026 says land holders named on the land record told tourists they own the fort and turned them away. The fort is a state protected monument and the government takeover was still pending then.'
+    sources:
+      - {
+          url: 'https://guhagarnews.com/dispute-over-ownership-of-gopalgad-again/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.esakal.com/kokan/ratnagiri-gopalgad-fort-ownership-dispute-government-takeover-demand-historic-fort-heritage-conservation-maharashtra-bam92',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'station', 'airport', 'signal']

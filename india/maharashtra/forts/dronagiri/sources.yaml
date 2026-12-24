@@ -1,0 +1,114 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no drinking water on the fort; the tank water is not potable.'
+    textMr: 'किल्ल्यावर पिण्याचे पाणी नाही; टाक्यांतील पाणी पिण्यायोग्य नाही.'
+    textHi: 'किले पर पीने का पानी नहीं है; टंकियों का पानी पीने लायक नहीं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dronagiri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/dronagiri/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dronagiri-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://en.wikipedia.org/wiki/Dronagiri_Fort', checked: '2026-12-24' }
+access:
+  - kind: 'rule'
+    text: 'Photographing the ONGC plant from the fort is not allowed.'
+    textMr: 'गडावरून ओएनजीसी प्रकल्पाचे फोटो काढण्यास मनाई आहे.'
+    textHi: 'किले से ओएनजीसी संयंत्र की तस्वीरें लेना मना है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dronagiri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Dronagiri_Fort', checked: '2026-12-24' }
+  - kind: 'rule'
+    text: 'Night halts on the fort are restricted.'
+    textMr: 'गडावर रात्री मुक्काम करण्यावर निर्बंध आहेत.'
+    textHi: 'किले पर रात में रुकने पर पाबंदी है.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Dronagiri_Fort', checked: '2026-12-24' }
+  - kind: 'rule'
+    text: 'Enter your name at the police post on the fort before looking around.'
+    textMr: 'गडावरील पोलिस चौकीत आपल्या नावाची नोंद करून गड पाहावा.'
+    textHi: 'किले की पुलिस चौकी में अपना नाम दर्ज करके किला देखें.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dronagiri-fort',
+          checked: '2026-12-24'
+        }
+food:
+  - at: 'base'
+    text: 'Food is available in Uran.'
+    textMr: 'उरण गावात जेवणाची सोय आहे.'
+    textHi: 'उरण में खाने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dronagiri-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dronagiri-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'ST buses leave for Uran every hour from Mumbai, Thane and Panvel; the hill faces the Uran ST stand.'
+    textMr: 'मुंबई, ठाणे, पनवेल येथून दर तासाला उरणसाठी एसटी बस आहेत; द्रोणागिरी डोंगर उरण एसटी स्थानकासमोरच आहे.'
+    textHi: 'मुंबई, ठाणे और पनवेल से हर घंटे उरण के लिए एसटी बसें हैं; द्रोणागिरी पहाड़ी उरण एसटी स्टैंड के सामने ही है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dronagiri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/dronagiri/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Uran is 30 km from Panvel by road.'
+    textMr: 'उरण पनवेलपासून रस्त्याने 30 किमी आहे.'
+    textHi: 'उरण पनवेल से सड़क से 30 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dronagiri-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.75, 1]
+    covers: 'one way'
+    text: "From the huts at the foot near Daur Nagar, 5 to 10 minutes' walk from Uran ST stand, to the fort: 45 minutes to 1 hour."
+    textMr: 'उरण एसटी स्थानकापासून 5 ते 10 मिनिटांवर डाऊर नगरजवळच्या पायथ्याच्या झोपड्यांपासून किल्ल्यावर: 45 मिनिटे ते 1 तास.'
+    textHi: 'उरण एसटी स्टैंड से 5 से 10 मिनट दूर डाऊर नगर के पास तल की झोपड़ियों से किले तक: 45 मिनट से 1 घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dronagiri-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dronagiri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/dronagiri/', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: "Wikipedia's Uran article says entry to the fort has been banned for security reasons (no date); Wikipedia's fort article lists it as open to the public and Trekshitiz describes visitors signing in at the police post. An ONGC warning board stands at the fence on the path. Needs a current local check."
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Uran', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Dronagiri_Fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dronagiri-fort',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'food top', 'stay base', 'station', 'airport', 'signal']

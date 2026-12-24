@@ -1,0 +1,127 @@
+water:
+  - at: 'way'
+    text: 'A spring beside the tank at the Valmiki ashram runs all year and is drinkable.'
+    textMr: 'वाल्मिकी आश्रमाजवळील टाक्यापाशी बारमाही झरा आहे; त्याचे पाणी पिण्यायोग्य आहे.'
+    textHi: 'वाल्मीकि आश्रम के पास टंकी के बगल में बारहमासी झरना है; उसका पानी पीने लायक है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ajoba-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/aajoba/', checked: '2026-12-24' }
+  - at: 'top'
+    has: false
+    text: 'The rock-cut tanks in front of the cradle cave are dry.'
+    textMr: 'पाळण्याच्या गुहेसमोरील खोदीव टाकी कोरडी आहेत.'
+    textHi: 'पालने की गुफा के सामने की खुदी हुई टंकियाँ सूखी हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/aajoba/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ajoba-fort',
+        checked: '2026-12-24'
+      }
+rope:
+  needed: true
+  text: 'The path to the top of the pinnacle above the cradle cave is dangerous without climbing technique and equipment.'
+  textMr: 'पाळण्याच्या गुहेवरील सुळक्याच्या माथ्यावर जाणारी वाट गिर्यारोहणाचे तंत्र आणि साधने नसताना धोकादायक आहे.'
+  textHi: 'पालने की गुफा के ऊपर की चोटी पर जाने वाला रास्ता पर्वतारोहण की तकनीक और साधनों के बिना खतरनाक है.'
+  sources:
+    - { url: 'https://durgbharari.in/aajoba/', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    has: false
+    text: 'No food is available at the ashram: bring your own supplies.'
+    textMr: 'आश्रमात जेवणाची सोय नाही: जेवणाचे साहित्य स्वतः आणावे.'
+    textHi: 'आश्रम में खाने की व्यवस्था नहीं: खाने का सामान खुद लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ajoba-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ajoba-fort', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'The Valmiki ashram at the foot of the mountain shelters about 20 people.'
+    textMr: 'डोंगराच्या पायथ्याशी वाल्मिकी आश्रमात सुमारे 20 जण राहू शकतात.'
+    textHi: 'पहाड़ की तलहटी में वाल्मीकि आश्रम में लगभग 20 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ajoba-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ajoba-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/aajoba/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Buses run the 30 km from Shahapur to Dolkhamb.'
+    textMr: 'शहापूरहून डोळखांबपर्यंत 30 किमी बसने जाता येते.'
+    textHi: 'शहापुर से डोळखांब तक 30 किमी बस से जाते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ajoba-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Jeeps cover the 12 km from Dolkhamb to Dehene.'
+    textMr: 'डोळखांबहून डेहणेपर्यंत 12 किमी जीपने जाता येते.'
+    textHi: 'डोळखांब से डेहणे तक 12 किमी जीप से जाते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ajoba-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Dehene is 89 km from Kalyan by Murbad and Tokawade.'
+    textMr: 'कल्याण-मुरबाड-टोकवडे मार्गे डेहणे 89 किमी आहे.'
+    textHi: 'कल्याण-मुरबाड-टोकवडे होकर डेहणे 89 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ajoba-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Asangaon, 35 minutes by local train from Kalyan; Shahapur is 3 km on by rickshaw or bus.'
+    textMr: 'आसनगाव, कल्याणहून लोकल ट्रेनने 35 मिनिटे; तिथून शहापूर रिक्षा किंवा बसने 3 किमी.'
+    textHi: 'आसनगाव, कल्याण से लोकल ट्रेन से 35 मिनट; वहाँ से शहापुर रिक्शा या बस से 3 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ajoba-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [1, 1.5]
+    covers: 'one way'
+    text: "From the Valmiki ashram up the water gully to Sita's cradle, 1 to 1.5 hours; the cave path and steps have iron railings."
+    textMr: 'वाल्मिकी आश्रमापासून पाण्याच्या वाटेने सीतेच्या पाळण्यापर्यंत 1 ते 1.5 तास; गुहेच्या वाटेवर आणि पायऱ्यांवर लोखंडी कठडे आहेत.'
+    textHi: 'वाल्मीकि आश्रम से पानी के रास्ते सीता के पालने तक 1 से 1.5 घंटे; गुफा के रास्ते और सीढ़ियों पर लोहे की रेलिंग हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ajoba-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/aajoba/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/aajoba/', checked: '2026-12-24' }
+  - hours: [4, 4]
+    covers: 'whole route'
+    text: 'Going round the whole place takes about 4 hours.'
+    textMr: 'संपूर्ण ठिकाण फिरून पाहायला सुमारे 4 तास लागतात.'
+    textHi: 'पूरी जगह घूमकर देखने में लगभग 4 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/aajoba/', checked: '2026-12-24' }
+checks:
+  - about: 'walk'
+    text: 'Dehene to the Valmiki ashram: Trekshitiz says half an hour; Durgbharari says an hour for about 4 km, and a 2011 group blog took an hour.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ajoba-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/aajoba/', checked: '2026-12-24' }
+      - {
+          url: 'https://nav-justanyrandomtopic.blogspot.com/2011/06/trek-ajoba-mountain-valmiki-ashram.html',
+          checked: '2026-12-24'
+        }
+notFound: ['guide', 'access', 'food top', 'stay top', 'airport', 'signal']

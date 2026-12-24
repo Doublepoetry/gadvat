@@ -1,0 +1,102 @@
+water:
+  - at: 'top'
+    text: "The underground cistern beside the temple cave holds drinking water all year; it is the fort's only drinking source."
+    textMr: 'मंदिराच्या गुहेशेजारील भूमिगत टाक्यात वर्षभर पिण्याचे पाणी असते; गडावर पिण्याच्या पाण्याचा हा एकमेव स्रोत आहे.'
+    textHi: 'मंदिर वाली गुफा के पास के भूमिगत टाँके में साल भर पीने का पानी रहता है; किले पर पीने के पानी का यही एक स्रोत है.'
+    sources:
+      - { url: 'https://durgbharari.in/ramshej/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/ramshej/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ramshej-fort',
+          checked: '2026-12-24'
+        }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे जेवण सोबत आणावे.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ramshej-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=ramshej-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    text: 'The temple cave on the fort can be slept in.'
+    textMr: 'गडावरील मंदिराच्या गुहेत मुक्काम करता येतो.'
+    textHi: 'किले पर मंदिर वाली गुफा में ठहरा जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ramshej-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/ramshej/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: "Take a Peth ST bus from Nashik's Thakkar Bazar CBS stand and get down at Aashewadi Phata; the village is a few minutes' walk."
+    textMr: 'नाशिकच्या ठक्कर बाजार सीबीएस स्थानकावरून पेठकडे जाणारी एसटी पकडून आशेवाडी फाट्यावर उतरावे; गाव काही मिनिटांच्या चालीवर आहे.'
+    textHi: 'नाशिक के ठक्कर बाजार सीबीएस अड्डे से पेठ जाने वाली एसटी लेकर आशेवाडी फाटा पर उतरें; गाँव कुछ मिनट पैदल है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ramshej-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=ramshej-fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: "Private vehicles go to the car park at the fort's foot: pass the Aashewadi turn and take the road through a large arch on the right."
+    textMr: 'खासगी वाहनाने गडाच्या पायथ्याच्या वाहनतळापर्यंत जाता येते: आशेवाडी फाट्याच्या थोडे पुढे उजवीकडील भव्य कमानीतून जाणारा रस्ता घ्यावा.'
+    textHi: 'निजी वाहन से किले की तलहटी की पार्किंग तक जा सकते हैं: आशेवाडी फाटा से थोड़ा आगे दाईं ओर बड़ी कमान से जाने वाली सड़क लें.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ramshej-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ramshej-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'From Nashik railway station a local bus goes to the old CBS stand, where the Peth buses are caught.'
+    textMr: 'नाशिक रेल्वे स्थानकावरून लोकल बसने जुन्या सीबीएस स्थानकावर जाता येते; तिथून पेठची बस मिळते.'
+    textHi: 'नाशिक रेलवे स्टेशन से लोकल बस द्वारा पुराने सीबीएस अड्डे जा सकते हैं; वहाँ से पेठ की बस मिलती है.'
+    sources:
+      - {
+          url: 'https://wanderingmaharashtratravel.wordpress.com/2019/12/19/ramshej-the-undefeatable-one/',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'The climb from Aashewadi village to the fort takes 1 hour.'
+    textMr: 'आशेवाडी गावातून गडावर पोहोचण्यास 1 तास लागतो.'
+    textHi: 'आशेवाडी गाँव से किले तक चढ़ने में 1 घंटा लगता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ramshej-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=ramshej-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/ramshej/', checked: '2026-12-24' }
+  - hours: [3, 3]
+    covers: 'whole route'
+    text: 'A full tour of the fort starting from Aashewadi takes about 3 hours.'
+    textMr: 'आशेवाडीहून निघून संपूर्ण गड पाहण्यास सुमारे 3 तास लागतात.'
+    textHi: 'आशेवाडी से चलकर पूरा किला देखने में लगभग 3 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/ramshej/', checked: '2026-12-24' }
+      - {
+          url: 'https://wanderingmaharashtratravel.wordpress.com/2019/12/19/ramshej-the-undefeatable-one/',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'months'
+    text: 'Trekshitiz Marathi gives July to March as the best season; the English page says all the year'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ramshej-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=ramshej-fort', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'airport', 'signal']

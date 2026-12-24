@@ -1,0 +1,151 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no drinking water on the fort; its cisterns are silted and dry.'
+    textMr: 'गडावर पिण्याच्या पाण्याची सोय नाही; टाकी गाळाने भरून कोरडी पडली आहेत.'
+    textHi: 'गढ़ पर पीने के पानी की व्यवस्था नहीं; टंकियाँ गाद से भरकर सूखी पड़ी हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shivgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/shivgad/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Shivgad', checked: '2026-12-24' }
+access:
+  - kind: 'closure'
+    closed: [6, 10]
+    text: 'Dajipur sanctuary, which the fort lies in, is closed from June to October every year.'
+    textMr: 'किल्ला ज्या दाजीपूर अभयारण्यात आहे ते दरवर्षी जून ते ऑक्टोबर बंद असते.'
+    textHi: 'किला जिस दाजीपूर अभयारण्य में है वह हर साल जून से अक्टूबर तक बंद रहता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shivgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/shivgad/', checked: '2026-12-24' }
+      - { url: 'https://radhanagariwildlifesanctuary.in/', checked: '2026-12-24' }
+  - kind: 'hours'
+    text: 'Entry to the sanctuary is allowed from 9 AM to 2:30 PM; on request, visitors to the fort may be let in until 4 PM.'
+    textMr: 'अभयारण्यात प्रवेश सकाळी 9 ते दुपारी 2:30 पर्यंत मिळतो; किल्ल्यासाठी विनंती केल्यास दुपारी 4 पर्यंत परवानगी मिळू शकते.'
+    textHi: 'अभयारण्य में प्रवेश सुबह 9 से दोपहर 2:30 बजे तक मिलता है; किले के लिए अनुरोध करने पर शाम 4 बजे तक अनुमति मिल सकती है.'
+    sources:
+      - { url: 'https://durgbharari.in/shivgad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/shivgad/', checked: '2026-12-24' }
+  - kind: 'fee'
+    text: 'The fort is reached only after paying the sanctuary entry fee; private vehicles pay an extra fee to drive to the Ugvai plateau.'
+    textMr: 'अभयारण्याचे प्रवेश शुल्क भरल्यावरच किल्ल्यावर जाता येते; उगवाई पठारापर्यंत खाजगी वाहन नेण्यासाठी वेगळे शुल्क आहे.'
+    textHi: 'अभयारण्य का प्रवेश शुल्क देने के बाद ही किले तक जा सकते हैं; उगवाई पठार तक निजी वाहन ले जाने का अलग शुल्क है.'
+    sources:
+      - { url: 'https://durgbharari.in/shivgad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/shivgad/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shivgad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Meals can be had in Dajipur village.'
+    textMr: 'जेवणाची सोय दाजीपूर गावात होऊ शकते.'
+    textHi: 'खाने की व्यवस्था दाजीपूर गाँव में हो सकती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shivgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=shivgad-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shivgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Shivgad', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Stay is available at Dajipur, inside the sanctuary.'
+    textMr: 'दाजीपूर येथे अभयारण्यात राहण्याची सोय आहे.'
+    textHi: 'दाजीपूर में अभयारण्य के भीतर ठहरने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shivgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=shivgad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'ST buses from Kolhapur to Malvan, Kudal, Kankavli and Vengurle reach Dajipur in about 2.5 hours.'
+    textMr: 'कोल्हापूरहून मालवण, कुडाळ, कणकवली व वेंगुर्ले येथे जाणाऱ्या एसटी बसने सुमारे 2.5 तासात दाजीपूरला पोहोचता येते.'
+    textHi: 'कोल्हापुर से मालवण, कुडाळ, कणकवली और वेंगुर्ले जाने वाली एसटी बसें लगभग 2.5 घंटे में दाजीपूर पहुँचाती हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=shivgad-fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'A dirt track from the sanctuary gate to the Ugvai plateau, in front of the fort, can be driven in a private vehicle.'
+    textMr: 'अभयारण्याच्या प्रवेशद्वारापासून किल्ल्यासमोरील उगवाई पठारापर्यंत कच्च्या रस्त्याने खाजगी वाहन जाते.'
+    textHi: 'अभयारण्य के प्रवेश द्वार से किले के सामने के उगवाई पठार तक कच्चे रास्ते पर निजी वाहन जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shivgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/shivgad/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Gadgesakhal, the base village on the Konkan side, is 6 km from Fonda at the foot of Fonda ghat.'
+    textMr: 'कोकण बाजूचे पायथ्याचे गाव गडगेसखल फोंडा घाटाच्या पायथ्याशी, फोंड्यापासून 6 किमीवर आहे.'
+    textHi: 'कोकण की ओर का आधार गाँव गडगेसखल फोंडा घाट के नीचे, फोंडा से 6 किमी पर है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=shivgad-fort', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1.25]
+    covers: 'one way'
+    text: 'From the Dajipur sanctuary gate, about an hour on foot along the track, then a 15 minute trail across a small valley to the fort.'
+    textMr: 'दाजीपूर अभयारण्याच्या प्रवेशद्वारापासून कच्च्या रस्त्याने चालत सुमारे 1 तास, मग छोटी दरी ओलांडून 15 मिनिटांची वाट किल्ल्यावर जाते.'
+    textHi: 'दाजीपूर अभयारण्य के प्रवेश द्वार से कच्चे रास्ते पर पैदल लगभग 1 घंटा, फिर छोटी घाटी पार कर 15 मिनट की पगडंडी किले तक जाती है.'
+    sources:
+      - { url: 'https://durgbharari.in/shivgad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/shivgad/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shivgad-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'From Gadgesakhal village the route enters the fort below the south bastion in 2 hours.'
+    textMr: 'गडगेसखल गावातून दक्षिण बुरुजाच्या खालून 2 तासात गडावर प्रवेश करता येतो.'
+    textHi: 'गडगेसखल गाँव से दक्षिण बुर्ज के नीचे से 2 घंटे में गढ़ में प्रवेश होता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shivgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Shivgad', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: "Sanctuary entry fee: Trekshitiz (undated) says Rs 20 a person at the gate; the sanctuary's own site lists Rs 100 for adults and Rs 50 for children 6-12."
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shivgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://radhanagariwildlifesanctuary.in/', checked: '2026-12-24' }
+  - about: 'months'
+    text: 'The Trekshitiz season line says all year except the four monsoon months, but the same page says the sanctuary is shut June to October, so October is in doubt.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shivgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shivgad-fort',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'station', 'airport', 'signal']

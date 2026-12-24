@@ -1,0 +1,28 @@
+access:
+  - kind: 'rule'
+    text: 'The citadel in the centre of the city is used as a prison, so visitors cannot go in.'
+    textMr: 'शहराच्या मध्यभागी असलेला बालेकिल्ला कारागृह म्हणून वापरात असल्याने आत जाता येत नाही.'
+    textHi: 'शहर के बीच का बालेकिल्ला जेल के रूप में इस्तेमाल होता है, इसलिए अंदर नहीं जा सकते.'
+    sources:
+      - { url: 'https://durgbharari.in/chandrapur/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Buses run to Chandrapur from Nagpur and from Wardha.'
+    textMr: 'नागपूर आणि वर्धा येथून चंद्रपूरसाठी बस मिळतात.'
+    textHi: 'नागपूर और वर्धा से चंद्रपूर के लिए बसें मिलती हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/chandrapur/', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'A hired auto rickshaw with a local driver covers the whole fort and city in about four hours; on foot it takes a full day.'
+    textMr: 'स्थानिक चालकासह भाड्याची रिक्षा केल्यास संपूर्ण किल्ला आणि शहर सुमारे 4 तासांत पाहता येते; पायी पूर्ण दिवस लागतो.'
+    textHi: 'स्थानीय चालक वाला किराये का ऑटो रिक्शा लेने पर पूरा किला और शहर लगभग 4 घंटे में देखा जा सकता है; पैदल पूरा दिन लगता है.'
+    sources:
+      - { url: 'https://durgbharari.in/chandrapur/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/chandrapur/', checked: '2026-12-24' }
+station:
+  - text: "Chandrapur's railway and bus stations are about half a kilometre from Jatpura Gate, a good place to start the round of the fort."
+    textMr: 'चंद्रपूरचे रेल्वे आणि बस स्थानक जटपुरा गेटपासून सुमारे अर्धा किमी आहे; किल्ल्याची फेरी येथून सुरू करणे सोयीचे.'
+    textHi: 'चंद्रपूर का रेलवे और बस स्टेशन जटपुरा गेट से लगभग आधा किमी है; किले का चक्कर यहीं से शुरू करना ठीक रहता है.'
+    sources:
+      - { url: 'https://durgbharari.in/chandrapur/', checked: '2026-12-24' }
+notFound: ['water', 'months', 'rope', 'guide', 'food', 'stay', 'airport', 'signal', 'walk']

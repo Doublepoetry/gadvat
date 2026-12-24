@@ -1,0 +1,121 @@
+water:
+  - at: 'top'
+    text: 'The fort has sweet-water wells with drinking water.'
+    textMr: 'किल्ल्यावर गोड्या पाण्याच्या विहिरी आहेत; पिण्याचे पाणी मिळते.'
+    textHi: 'किले पर मीठे पानी के कुएँ हैं; पीने का पानी मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://dwiep.ncscm.res.in/Island/IslandDetails/INMH053', checked: '2026-12-24' }
+months:
+  best: [10, 5]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort', checked: '2026-12-24' }
+access:
+  - kind: 'closure'
+    closed: [5, 8]
+    text: 'Passenger boats to the fort stop every monsoon; the 2026 Maritime Board order ran from 26 May to 31 August.'
+    textMr: 'किल्ल्याची प्रवासी होडी वाहतूक दर पावसाळ्यात बंद असते; 2026 चा सागरी मंडळाचा आदेश 26 मे ते 31 ऑगस्ट होता.'
+    textHi: 'किले की यात्री नाव सेवा हर बरसात में बंद रहती है; 2026 का सागरी मंडल का आदेश 26 मई से 31 अगस्त तक था.'
+    sources:
+      - { url: 'https://thodkyaat.com/malvan-tourism-closed-from-may-26/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Sindhudurg_Fort', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food is available on the fort.'
+    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Meals are available in Malvan town.'
+    textMr: 'मालवण शहरात जेवणाची सोय आहे.'
+    textHi: 'मालवण शहर में खाने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Malvan town has hotels and homestays.'
+    textMr: 'मालवण शहरात हॉटेल आणि होम स्टे आहेत.'
+    textHi: 'मालवण शहर में होटल और होम स्टे हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'boat'
+    text: 'Boats from Malvan jetty reach the fort in about 15 minutes.'
+    textMr: 'मालवण जेटीवरून बोटीने सुमारे 15 मिनिटांत किल्ल्यावर पोहोचता येते.'
+    textHi: 'मालवण जेटी से नाव से लगभग 15 मिनट में किले पर पहुँचते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort', checked: '2026-12-24' }
+  - by: 'boat'
+    text: 'The same boat comes back an hour after it drops visitors at the fort.'
+    textMr: 'किल्ल्यावर सोडल्यानंतर एक तासाने तीच बोट परत न्यायला येते.'
+    textHi: 'किले पर छोड़ने के एक घंटे बाद वही नाव वापस लेने आती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'ST and private buses run to Malvan from Mumbai and Pune.'
+    textMr: 'मुंबई आणि पुण्याहून एसटी आणि खाजगी बस मालवणला जातात.'
+    textHi: 'मुंबई और पुणे से एसटी और निजी बसें मालवण जाती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Kudal or Sindhudurg on the Konkan Railway; rickshaws and ST buses go on to Malvan.'
+    textMr: 'कोकण रेल्वेवरील कुडाळ किंवा सिंधुदुर्ग स्थानक; तिथून रिक्षा किंवा एसटीने मालवणला जाता येते.'
+    textHi: 'कोंकण रेलवे का कुडाळ या सिंधुदुर्ग स्टेशन; वहाँ से रिक्शा या एसटी से मालवण जाते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'Boat fare: the government island database (undated) says Rs 50 for Indians and Rs 200 for foreigners; a travel guide says about Rs 70 to 100 for the round trip.'
+    sources:
+      - { url: 'https://dwiep.ncscm.res.in/Island/IslandDetails/INMH053', checked: '2026-12-24' }
+      - { url: 'https://visitmykonkan.com/attractions/sindhudurg-fort', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'Boat hours: the island database says 8 am to 5.30 pm, the travel guide 9 am to 5 pm. Both undated.'
+    sources:
+      - { url: 'https://dwiep.ncscm.res.in/Island/IslandDetails/INMH053', checked: '2026-12-24' }
+      - { url: 'https://visitmykonkan.com/attractions/sindhudurg-fort', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'airport', 'signal', 'walk']

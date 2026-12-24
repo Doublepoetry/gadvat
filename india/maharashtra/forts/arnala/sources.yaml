@@ -1,0 +1,102 @@
+water:
+  - at: 'top'
+    text: 'The wells on the fort have fresh water.'
+    textMr: 'गडावर गोड्या पाण्याच्या विहिरी आहेत.'
+    textHi: 'गढ़ पर मीठे पानी के कुएँ हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort', checked: '2026-12-24' }
+      - { url: 'https://palghar.gov.in/en/tourist-place/arnala-fort/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food is available on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://palghar.gov.in/en/tourist-place/arnala-fort/', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'ST buses and municipal buses run from Virar to Arnala.'
+    textMr: 'विरारहून अर्नाळ्यासाठी एसटी बस आणि पालिकेच्या बस आहेत.'
+    textHi: 'विरार से अर्नाळा के लिए एसटी बसें और नगरपालिका की बसें हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'Auto-rickshaws run from Virar station to Arnala village.'
+    textMr: 'विरार स्थानकाहून अर्नाळा गावासाठी रिक्षा मिळतात.'
+    textHi: 'विरार स्टेशन से अर्नाळा गाँव के लिए रिक्शा मिलते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/arnala/', checked: '2026-12-24' }
+  - by: 'boat'
+    text: 'The fort is reached only by boat from the Arnala shore; the crossing takes 5 to 10 minutes.'
+    textMr: 'किल्ल्यावर अर्नाळा किनाऱ्यावरून फक्त बोटीनेच जाता येते; बोटीने 5 ते 10 मिनिटे लागतात.'
+    textHi: 'किले तक अर्नाळा के किनारे से केवल नाव से ही जा सकते हैं; नाव से 5 से 10 मिनट लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort', checked: '2026-12-24' }
+  - by: 'boat'
+    text: 'The island has no jetty, so people walk between the boat and the shore.'
+    textMr: 'बेटावर जेटी नाही, त्यामुळे बोट आणि किनारा यांमध्ये चालत जावे लागते.'
+    textHi: 'टापू पर जेटी नहीं है, इसलिए नाव और किनारे के बीच पैदल चलना पड़ता है.'
+    sources:
+      - { url: 'https://durgbharari.in/arnala/', checked: '2026-12-24' }
+station:
+  - text: 'Virar on the Western Railway; Arnala is about 10 km from the station.'
+    textMr: 'पश्चिम रेल्वेवरील विरार; स्थानकापासून अर्नाळा सुमारे 10 किमी.'
+    textHi: 'पश्चिम रेलवे का विरार; स्टेशन से अर्नाळा लगभग 10 किमी.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort', checked: '2026-12-24' }
+      - { url: 'https://palghar.gov.in/en/tourist-place/arnala-fort/', checked: '2026-12-24' }
+walk:
+  - hours: [0.17, 0.17]
+    covers: 'one way'
+    text: 'From Arnala village to the jetty, 10 minutes on foot.'
+    textMr: 'अर्नाळा गावातून जेटीपर्यंत चालत 10 मिनिटे लागतात.'
+    textHi: 'अर्नाळा गाँव से जेटी तक पैदल 10 मिनट लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'access'
+    text: 'Boat hours: the Marathi Trekshitiz page says 6 am to 7 pm; the English page and Durgbharari say 6 am to 12.30 pm and 4 pm to 7 pm. All undated.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/arnala/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'food base', 'stay base', 'airport', 'signal']

@@ -1,0 +1,84 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no drinking water on the fort.'
+    textMr: 'किल्ल्यावर पिण्याचे पाणी नाही.'
+    textHi: 'किले पर पीने का पानी नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ghodbunder',
+          checked: '2026-12-24'
+        }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ghodbunder',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ghodbunder',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'Take a Thane to Mira Bhayandar or Borivali bus to Ghodbunder phata, then a rickshaw or municipal bus to Ghodbunder village.'
+    textMr: 'ठाण्याहून मीरा भाईंदर किंवा बोरीवलीच्या बसने घोडबंदर फाट्यावर उतरावे; तिथून रिक्षाने किंवा महापालिकेच्या बसने घोडबंदर गावात जावे.'
+    textHi: 'ठाणे से मीरा भाईंदर या बोरीवली की बस से घोडबंदर फाटे पर उतरें; वहाँ से रिक्शा या महानगरपालिका की बस से घोडबंदर गाँव जाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ghodbunder',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'Buses run to Ghodbunder village from Borivali and from Mira Road railway station.'
+    textMr: 'बोरीवली आणि मीरा रोड रेल्वे स्थानकावरून घोडबंदर गावासाठी बस आहेत.'
+    textHi: 'बोरीवली और मीरा रोड रेलवे स्टेशन से घोडबंदर गाँव के लिए बसें हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/ghodbunder/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'A private vehicle can drive right up to the fort; from the Western Express Highway take the left fork after the Dahisar toll flyover to its end.'
+    textMr: 'खाजगी वाहन थेट किल्ल्यापर्यंत जाते; पश्चिम द्रुतगती मार्गावर दहिसर टोल नाक्याच्या उड्डाणपुलानंतरच्या फाट्यावर डावीकडे शेवटपर्यंत जावे.'
+    textHi: 'निजी वाहन सीधे किले तक जाता है; पश्चिमी एक्सप्रेस राजमार्ग पर दहिसर टोल नाके के फ्लाईओवर के बाद के मोड़ पर बाएँ आख़िर तक जाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ghodbunder',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/ghodbunder/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/ghodbunder/', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1]
+    covers: 'whole route'
+    text: 'One hour is enough to walk round the whole fort.'
+    textMr: 'संपूर्ण किल्ला फिरून पाहण्यास एक तास पुरतो.'
+    textHi: 'पूरा किला घूमकर देखने के लिए एक घंटा काफ़ी है.'
+    sources:
+      - { url: 'https://durgbharari.in/ghodbunder/', checked: '2026-12-24' }
+checks:
+  - about: 'walk'
+    text: 'Ghodbunder village to the fort: 15 minutes on the Marathi Trekshitiz page, about 45 minutes on its English page, 5 minutes on Durgbharari.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ghodbunder',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ghodbunder', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/ghodbunder/', checked: '2026-12-24' }
+  - about: 'stay'
+    text: 'Trekshitiz says there is no stay on the fort; Durgbharari says an old building in the fort was converted into MTDC tourist accommodation.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ghodbunder',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/ghodbunder/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

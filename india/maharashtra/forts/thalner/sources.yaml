@@ -1,0 +1,87 @@
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Thalner-fort',
+        checked: '2026-12-24'
+      }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Thalner-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    has: false
+    text: 'There is no place to stay in Thalner village.'
+    textMr: 'थाळनेर गावात राहण्याची सोय नाही.'
+    textHi: 'थाळनेर गाँव में ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Thalner-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'Thalner village is 48 km from Dhule, in Shirpur taluka on the bank of the Tapi river.'
+    textMr: 'थाळनेर गाव धुळ्यापासून 48 किमीवर, शिरपूर तालुक्यात तापी नदीच्या काठी आहे.'
+    textHi: 'थाळनेर गाँव धुळे से 48 किमी, शिरपूर तालुका में तापी नदी के किनारे है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Thalner-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://dhule.gov.in/en/tourist-place/thalner-fort/', checked: '2026-12-24' }
+station:
+  - text: 'Dhule is the nearest railway station, linked to Chalisgaon junction.'
+    textMr: 'धुळे हे जवळचे रेल्वे स्थानक आहे; ते चाळीसगाव जंक्शनला जोडलेले आहे.'
+    textHi: 'धुळे सबसे पास का रेलवे स्टेशन है; यह चाळीसगाव जंक्शन से जुड़ा है.'
+    sources:
+      - { url: 'https://dhule.gov.in/en/tourist-place/thalner-fort/', checked: '2026-12-24' }
+airport:
+  - text: 'The district site names Chikkalthana airport at Aurangabad, about 146 km from Dhule city.'
+    textMr: 'जिल्हा संकेतस्थळ औरंगाबादचे चिकलठाणा विमानतळ सांगते; ते धुळे शहरापासून सुमारे 146 किमी.'
+    textHi: 'ज़िला वेबसाइट औरंगाबाद का चिकलठाणा हवाई अड्डा बताती है; वह धुळे शहर से लगभग 146 किमी है.'
+    sources:
+      - { url: 'https://dhule.gov.in/en/tourist-place/thalner-fort/', checked: '2026-12-24' }
+walk:
+  - hours: [0.08, 0.08]
+    covers: 'one way'
+    text: 'The fort is about 5 minutes from the village.'
+    textMr: 'गावातून किल्ला सुमारे 5 मिनिटांवर आहे.'
+    textHi: 'गाँव से किला लगभग 5 मिनट पर है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Thalner-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [1, 1]
+    covers: 'whole route'
+    text: 'Walking round the whole fort takes about 1 hour.'
+    textMr: 'संपूर्ण किल्ला फिरण्यास सुमारे 1 तास लागतो.'
+    textHi: 'पूरा किला घूमने में लगभग 1 घंटा लगता है.'
+    sources:
+      - { url: 'https://durgbharari.in/thalner/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz Marathi says there is no water facility on the fort; Durgbharari says two wells on the fort still hold water (not said to be drinkable).'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Thalner-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/thalner/', checked: '2026-12-24' }
+  - about: 'food'
+    text: 'Trekshitiz English lists Food as not available without saying fort or village; the Marathi food line repeats the stay sentence, so which place has no food is unclear.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Thalner-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Thalner-fort',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'signal']

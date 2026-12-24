@@ -1,0 +1,123 @@
+water:
+  - at: 'base'
+    text: 'Water is available in Alibag.'
+    textMr: 'पाण्याची सोय अलिबागमध्ये आहे.'
+    textHi: 'पानी की व्यवस्था अलिबाग में है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
+          checked: '2026-12-24'
+        }
+months:
+  best: [10, 5]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'fee'
+    text: 'An entry fee is paid to the Archaeological Department at the fort; the page gives no amount.'
+    textMr: 'किल्ला पाहण्यासाठी पुरातत्त्व खात्याला प्रवेश शुल्क द्यावे लागते; पानावर रक्कम दिलेली नाही.'
+    textHi: 'किला देखने के लिए पुरातत्व विभाग को प्रवेश शुल्क देना पड़ता है; पन्ने पर रकम नहीं दी गई.'
+    sources:
+      - { url: 'https://durgbharari.in/kulaba/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food in the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'किले में खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Food is available in Alibag.'
+    textMr: 'जेवणाची सोय अलिबागमध्ये आहे.'
+    textHi: 'खाने की व्यवस्था अलिबाग में है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay in the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'किले में ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Stay is available in Alibag.'
+    textMr: 'राहण्याची सोय अलिबागमध्ये आहे.'
+    textHi: 'ठहरने की व्यवस्था अलिबाग में है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'The fort is reached on foot from Alibag beach at low tide.'
+    textMr: 'ओहोटीच्या वेळी अलिबागच्या समुद्रकिनाऱ्यावरून किल्ल्यात चालत जाता येते.'
+    textHi: 'भाटे के समय अलिबाग के समुद्र तट से किले तक पैदल जाया जाता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Colaba-fort', checked: '2026-12-24' }
+  - by: 'boat'
+    text: 'When the tide is high, the fort can only be reached by boat.'
+    textMr: 'भरतीच्या वेळी किल्ल्यावर बोटीनेच जावे लागते.'
+    textHi: 'ज्वार के समय किले तक नाव से ही जाना पड़ता है.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Kolaba_Fort', checked: '2026-12-24' }
+  - by: 'boat'
+    text: 'From Mumbai a boat goes to Mandwa, and the same ticket covers the ride on to Alibag ST stand.'
+    textMr: 'मुंबईहून बोटीने मांडव्याला जाता येते; त्याच तिकिटात अलिबाग एसटी स्थानकापर्यंत सोडतात.'
+    textHi: 'मुंबई से नाव मांडवा जाती है; उसी टिकट में अलिबाग एसटी स्टैंड तक छोड़ते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'Direct buses run from Mumbai and Pune to Alibag.'
+    textMr: 'मुंबई आणि पुण्याहून अलिबागला थेट बस आहेत.'
+    textHi: 'मुंबई और पुणे से अलिबाग के लिए सीधी बसें हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/kulaba/', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'Rickshaws run from Alibag ST stand to the shore.'
+    textMr: 'अलिबाग एसटी स्थानकातून किनाऱ्यावर जाण्यासाठी रिक्षा मिळतात.'
+    textHi: 'अलिबाग एसटी स्टैंड से किनारे तक रिक्शा मिलते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.25, 0.25]
+    covers: 'one way'
+    text: 'From Alibag beach to the fort at low tide, 15 minutes on foot.'
+    textMr: 'ओहोटीच्या वेळी अलिबागच्या किनाऱ्यावरून किल्ल्यात चालत 15 मिनिटे.'
+    textHi: 'भाटे के समय अलिबाग के किनारे से किले तक पैदल 15 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz says there is no water in the fort; Durgbharari and Wikipedia describe freshwater wells inside it.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kulaba/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Kolaba_Fort', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'station', 'airport', 'signal']

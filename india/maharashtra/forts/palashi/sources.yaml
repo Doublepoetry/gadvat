@@ -1,0 +1,64 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no water arrangement in the fort.'
+    textMr: 'किल्ल्यात पाण्याची सोय नाही.'
+    textHi: 'किले में पानी की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    text: 'Meals are available at Takli Dhokeshwar.'
+    textMr: 'टाकळी ढोकेश्वरला जेवणाची सोय होते.'
+    textHi: 'टाकळी ढोकेश्वर में खाना मिलता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Palashi', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'A road from Takli Dhokeshwar on the Kalyan to Nagar road runs through Vasunde and Khadakwadi to Palashi; the fort is beside it.'
+    textMr: 'कल्याण-नगर रस्त्यावरील टाकळी ढोकेश्वरहून वासुंदे, खडकवाडीमार्गे रस्ता पळशीला जातो; किल्ला रस्त्याला लागून आहे.'
+    textHi: 'कल्याण-नगर सड़क के टाकळी ढोकेश्वर से वासुंदे, खडकवाडी होकर सड़क पळशी जाती है; किला सड़क से लगा है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/palshi/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'From Pune the route is Shirur, Parner, Takli Dhokeshwar and Palashi, 133 km.'
+    textMr: 'पुण्याहून शिरूर, पारनेर, टाकळी ढोकेश्वर, पळशी असा 133 किमीचा मार्ग आहे.'
+    textHi: 'पुणे से शिरूर, पारनेर, टाकळी ढोकेश्वर, पळशी होकर 133 किमी का रास्ता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi', checked: '2026-12-24' }
+checks:
+  - about: 'stay'
+    text: 'Trekshitiz says there is no stay in the fort and Pilgrim Data says no accommodation nearby; Durgbharari says food and lodging can be arranged at the temples in the village inside the fort.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi', checked: '2026-12-24' }
+      - {
+          url: 'https://pilgrimdata.in/temple/vitthal-mandir-palashi-parner-distt-ahmednagar/',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/palshi/', checked: '2026-12-24' }
+  - about: 'reach'
+    text: "Only one page mentions a bus, Parner to Palashi, and it names the operator as GSRTC (Gujarat's); no MSRTC page found."
+    sources:
+      - {
+          url: 'https://pilgrimdata.in/temple/vitthal-mandir-palashi-parner-distt-ahmednagar/',
+          checked: '2026-12-24'
+        }
+notFound:
+  [
+    'water way',
+    'rope',
+    'guide',
+    'access',
+    'food top',
+    'stay top',
+    'station',
+    'airport',
+    'signal',
+    'walk'
+  ]

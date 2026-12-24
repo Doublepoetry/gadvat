@@ -1,0 +1,94 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no drinking water in the fort.'
+    textMr: 'किल्ल्यात पिण्याच्या पाण्याची सोय नाही.'
+    textHi: 'किले में पीने के पानी की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naldurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Naldurg-fort', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naldurg-fort',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'fee'
+    text: 'Entry costs 20 rupees for adults and 10 rupees for children aged 6 to 12.'
+    textMr: 'प्रवेश शुल्क प्रौढांसाठी 20 रुपये आणि 6 ते 12 वयाच्या मुलांसाठी 10 रुपये आहे.'
+    textHi: 'प्रवेश शुल्क वयस्कों के लिए 20 रुपये और 6 से 12 साल के बच्चों के लिए 10 रुपये है.'
+    sources:
+      - { url: 'https://durgbharari.in/naldurg/', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    text: 'Naldurg town has restaurants.'
+    textMr: 'नळदुर्ग गावात जेवणासाठी हॉटेल्स आहेत.'
+    textHi: 'नळदुर्ग गाँव में खाने के लिए होटल हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naldurg-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay in the fort.'
+    textMr: 'किल्ल्यात राहण्याची सोय नाही.'
+    textHi: 'किले में ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Naldurg-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Naldurg town has rest houses.'
+    textMr: 'नळदुर्ग गावात राहण्यासाठी विश्रामगृहे आहेत.'
+    textHi: 'नळदुर्ग गाँव में ठहरने के लिए विश्रामगृह हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Naldurg-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'ST buses leave Solapur for Naldurg every half hour.'
+    textMr: 'सोलापूरहून दर अर्ध्या तासाला नळदुर्गला एसटी आहे.'
+    textHi: 'सोलापूर से हर आधे घंटे में नळदुर्ग के लिए एसटी बस है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naldurg-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'The fort is in Naldurg town on the Solapur to Hyderabad road, 50 km from Solapur and 35 km from Tuljapur.'
+    textMr: 'किल्ला सोलापूर-हैदराबाद रस्त्यावर नळदुर्ग गावात आहे; सोलापूरपासून 50 किमी, तुळजापूरपासून 35 किमी.'
+    textHi: 'किला सोलापूर-हैदराबाद सड़क पर नळदुर्ग गाँव में है; सोलापूर से 50 किमी, तुळजापूर से 35 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naldurg-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naldurg-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Solapur is the nearest railway station.'
+    textMr: 'सोलापूर हे जवळचे रेल्वे स्थानक आहे.'
+    textHi: 'सोलापूर सबसे पास का रेलवे स्टेशन है.'
+    sources:
+      - { url: 'https://durgbharari.in/naldurg/', checked: '2026-12-24' }
+walk:
+  - hours: [0.17, 0.17]
+    covers: 'one way'
+    text: 'The main gate is 1 km from Naldurg bus stand, about 10 minutes on foot.'
+    textMr: 'मुख्य दरवाजा नळदुर्ग बस स्थानकापासून 1 किमी, पायी सुमारे 10 मिनिटे.'
+    textHi: 'मुख्य दरवाज़ा नळदुर्ग बस अड्डे से 1 किमी, पैदल लगभग 10 मिनट.'
+    sources:
+      - { url: 'https://durgbharari.in/naldurg/', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'Opening hours: Trekshitiz says 9 am to 5 pm, Durgbharari (2020) says 9 am to 6 pm.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Naldurg-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/naldurg/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'food top', 'airport', 'signal']

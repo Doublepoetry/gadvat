@@ -1,0 +1,145 @@
+water:
+  - at: 'top'
+    text: 'Rock-cut cisterns on the fort hold water all year.'
+    textMr: 'गडावर कातळात खोदलेल्या टाक्यांत वर्षभर पाणी असते.'
+    textHi: 'गढ़ पर चट्टान में खुदी टंकियों में साल भर पानी रहता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gorakhgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Gorakhgad', checked: '2026-12-24' }
+access:
+  - kind: 'closure'
+    text: 'In 2026 a police order barred visitors from Gorakhgad from 4 July to 3 September.'
+    textMr: '2026 मध्ये पोलिसांच्या आदेशाने 4 जुलै ते 3 सप्टेंबर गोरखगडावर पर्यटकांना बंदी होती.'
+    textHi: '2026 में पुलिस के आदेश से 4 जुलाई से 3 सितंबर तक गोरखगड पर पर्यटकों के जाने पर रोक थी.'
+    sources:
+      - {
+          url: 'https://pudhari.news/maharashtra/thane/monsoon-safety-alert-thane-closes-waterfalls-dams-riverbanks-to-tourists-until-september-3-rg84',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://pudhari.news/maharashtra/thane/monsoon-safety-alert-thane-closes-waterfalls-dams-riverbanks-to-tourists-until-september-3-rg84',
+          checked: '2026-12-24'
+        }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gorakhgad',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'base'
+    text: "The Vitthal temple in Dehri village can be used for a night's stay."
+    textMr: 'देहरी गावातील विठ्ठल मंदिरात मुक्काम करता येतो.'
+    textHi: 'देहरी गाँव के विठ्ठल मंदिर में रात रुका जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gorakhgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/gorakhgad/', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'From Mumbai come to Murbad through Kalyan, from Pune through Karjat; from Murbad go by Mhasa to Dehri.'
+    textMr: 'मुंबईहून कल्याण मार्गे, तर पुण्याहून कर्जत मार्गे मुरबाडला यावे; मुरबाडहून म्हसा मार्गे देहरी गाठावे.'
+    textHi: 'मुंबई से कल्याण होकर और पुणे से कर्जत होकर मुरबाड आएँ; मुरबाड से म्हसा होकर देहरी पहुँचें.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gorakhgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/gorakhgad/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'ST buses run from Murbad to Dehri, the village at the foot of the fort.'
+    textMr: 'मुरबाडहून पायथ्याच्या देहरी गावापर्यंत एसटी बस आहेत.'
+    textHi: 'मुरबाड से तलहटी के देहरी गाँव तक एसटी बसें हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/gorakhgad/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gorakhgad',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Private jeeps run from Murbad to Dehri.'
+    textMr: 'मुरबाडहून देहरीपर्यंत खाजगी जीप मिळतात.'
+    textHi: 'मुरबाड से देहरी तक निजी जीपें मिलती हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/gorakhgad/', checked: '2026-12-24' }
+walk:
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'From Dehri, by the path behind the Vitthal temple, about 2 hours to the fort.'
+    textMr: 'देहरीहून विठ्ठल मंदिरामागच्या वाटेने गडावर सुमारे 2 तास.'
+    textHi: 'देहरी से विठ्ठल मंदिर के पीछे के रास्ते से गढ़ तक लगभग 2 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gorakhgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Gorakhgad', checked: '2026-12-24' }
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'From Khopivli, 2 km before Dehri, a well-trodden path past an ashram reaches the fort in about 2 hours.'
+    textMr: 'देहरीच्या अलीकडे 2 किमीवरील खोपिवलीहून आश्रमाजवळून जाणाऱ्या मळलेल्या वाटेने गडावर सुमारे 2 तास.'
+    textHi: 'देहरी से 2 किमी पहले खोपिवली से आश्रम के पास से जाती पगडंडी से गढ़ तक लगभग 2 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gorakhgad',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gorakhgad',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gorakhgad',
+          checked: '2026-12-24'
+        }
+  - hours: [3, 3]
+    covers: 'one way'
+    text: 'From Siddhagad, through dense forest and up a vertical rock stretch, about 3 hours to Gorakhgad.'
+    textMr: 'सिद्धगडावरून घनदाट जंगलातून आणि उभ्या कातळातील वाटेने गोरखगडावर सुमारे 3 तास.'
+    textHi: 'सिद्धगड से घने जंगल और खड़ी चट्टान के रास्ते से गोरखगड तक लगभग 3 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gorakhgad',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gorakhgad',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gorakhgad',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'months'
+    text: 'Trekshitiz Marathi says all year except the four monsoon months; its English page says all year and calls it a good monsoon trek.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gorakhgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Gorakhgad', checked: '2026-12-24' }
+  - about: 'stay'
+    text: 'The cave on the fort holds 20 to 25 people on Trekshitiz and 50 on Durgbharari.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gorakhgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/gorakhgad/', checked: '2026-12-24' }
+  - about: 'water'
+    text: 'Which tanks are drinkable: Trekshitiz says the three tanks near the cave; Durgbharari says the tank near the cave is not drinkable and one to its left is.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Gorakhgad', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/gorakhgad/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'food base', 'station', 'airport', 'signal']

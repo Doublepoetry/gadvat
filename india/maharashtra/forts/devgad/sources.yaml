@@ -1,0 +1,85 @@
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=devgad', checked: '2026-12-24' }
+access:
+  - kind: 'hours'
+    text: 'The lighthouse and port office area in the fort opens from 4 pm to 5 pm; other times need a request and a government ID card.'
+    textMr: 'किल्ल्यातील दीपगृह व बंदर कार्यालयाचा भाग दुपारी 4 ते 5 खुला असतो; इतर वेळी विनंती व सरकारी ओळखपत्र लागते.'
+    textHi: 'किले का दीपगृह और बंदरगाह कार्यालय वाला हिस्सा शाम 4 से 5 बजे खुलता है; अन्य समय अनुरोध और सरकारी पहचान पत्र चाहिए.'
+    sources:
+      - { url: 'https://durgbharari.in/devgad/', checked: '2026-12-24' }
+  - kind: 'rule'
+    text: 'Photography is prohibited in the lighthouse and port office area.'
+    textMr: 'दीपगृह व बंदर कार्यालयाच्या भागात छायाचित्रण करण्यास मनाई आहे.'
+    textHi: 'दीपगृह और बंदरगाह कार्यालय वाले हिस्से में फोटो खींचना मना है.'
+    sources:
+      - { url: 'https://durgbharari.in/devgad/', checked: '2026-12-24' }
+  - kind: 'fee'
+    text: 'A nominal fee is charged to enter the lighthouse and port office area.'
+    textMr: 'दीपगृह व बंदर कार्यालयाच्या भागात जाण्यासाठी नाममात्र शुल्क आहे.'
+    textHi: 'दीपगृह और बंदरगाह कार्यालय वाले हिस्से में जाने के लिए नाममात्र शुल्क है.'
+    sources:
+      - { url: 'https://durgbharari.in/devgad/', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    text: 'Devgad town has hotels for meals.'
+    textMr: 'देवगडमध्ये जेवणासाठी हॉटेल्स आहेत.'
+    textHi: 'देवगड में खाने के लिए होटल हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=devgad', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'Devgad town has hotels to stay in.'
+    textMr: 'देवगडमध्ये राहण्यासाठी हॉटेल्स आहेत.'
+    textHi: 'देवगड में ठहरने के लिए होटल हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=devgad', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Direct buses run to Devgad from Mumbai, Pune, Thane and Kolhapur.'
+    textMr: 'मुंबई, पुणे, ठाणे व कोल्हापूरहून देवगडला थेट बस सेवा आहे.'
+    textHi: 'मुंबई, पुणे, ठाणे और कोल्हापुर से देवगड के लिए सीधी बस सेवा है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=devgad', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/devgad/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'From Nandgaon on the Mumbai to Goa highway, ST buses and six-seat rickshaws go to Devgad.'
+    textMr: 'मुंबई-गोवा महामार्गावरील नांदगावहून एसटी आणि 6 आसनी रिक्षांनी देवगडला जाता येते.'
+    textHi: 'मुंबई-गोवा राजमार्ग के नांदगाव से एसटी बस और 6 सीट वाली रिक्शा देवगड जाती हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=devgad', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'A rickshaw can be had near Devgad ST stand up to the fort; the return has to be walked.'
+    textMr: 'देवगड एसटी स्थानकाजवळून किल्ल्यापर्यंत रिक्षा मिळते; परत येताना चालत यावे लागते.'
+    textHi: 'देवगड एसटी स्थानक के पास से किले तक रिक्शा मिलती है; लौटते समय पैदल आना पड़ता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=devgad', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Devgad is 40 km from the Nandgaon fork on the Mumbai to Goa highway; a vehicle can go up to the citadel gate.'
+    textMr: 'मुंबई-गोवा महामार्गावरील नांदगाव फाट्यापासून देवगड 40 किमी आहे; वाहन थेट बालेकिल्ल्याच्या दारात जाते.'
+    textHi: 'मुंबई-गोवा राजमार्ग के नांदगाव मोड़ से देवगड 40 किमी है; वाहन सीधे बालेकिल्ले के दरवाज़े तक जाता है.'
+    sources:
+      - { url: 'https://durgbharari.in/devgad/', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=devgad', checked: '2026-12-24' }
+station:
+  - text: 'Nandgaon is the nearest Konkan Railway station; ST buses and six-seat rickshaws go from there to Devgad.'
+    textMr: 'देवगडसाठी कोकण रेल्वेचे जवळचे स्टेशन नांदगाव; पुढचा प्रवास एसटी किंवा 6 आसनी रिक्षाने होतो.'
+    textHi: 'कोकण रेलवे पर नांदगाव पास का स्टेशन है; वहाँ से एसटी बस और 6 सीट वाली रिक्शा देवगड जाती हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=devgad', checked: '2026-12-24' }
+walk:
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'Devgad ST stand to the citadel on foot, 30 minutes.'
+    textMr: 'देवगड एसटी स्थानक ते बालेकिल्ला चालत 30 मिनिटे.'
+    textHi: 'देवगड एसटी स्थानक से बालेकिल्ले तक पैदल 30 मिनट.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=devgad', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz says there is no drinking water in the fort; Durgbharari says the well near the port office is still in use (it does not say for drinking).'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=devgad', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/devgad/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'food top', 'stay top', 'airport', 'signal']

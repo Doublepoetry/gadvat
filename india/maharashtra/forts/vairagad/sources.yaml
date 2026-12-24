@@ -1,0 +1,32 @@
+water:
+  - at: 'top'
+    text: 'A deep round well inside a square tank in the fort, covered with stone slabs, still holds drinkable water.'
+    textMr: 'किल्ल्यातील चौकोनी हौदात असलेल्या, दगडी लाद्यांनी झाकलेल्या खोल गोल विहिरीचे पाणी आजही पिण्यायोग्य आहे.'
+    textHi: 'किले के चौकोर हौद के भीतर पत्थर की पट्टियों से ढके गहरे गोल कुएँ का पानी आज भी पीने योग्य है.'
+    sources:
+      - { url: 'https://durgbharari.in/भटकंती/दुर्ग/वैरागड/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/भटकंती/दुर्ग/वैरागड/', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'Vairagad village is 15 km from Armori and 40 km from Gadchiroli; the way to the fort entrance passes through the settlement.'
+    textMr: 'वैरागड गाव आरमोरीपासून 15 किमी व गडचिरोलीपासून 40 किमी आहे; किल्ल्याच्या प्रवेशमार्गाकडे वस्ती पार करून जावे लागते.'
+    textHi: 'वैरागड गाँव आरमोरी से 15 किमी और गडचिरोली से 40 किमी है; किले के प्रवेश मार्ग तक बस्ती पार करके जाना होता है.'
+    sources:
+      - { url: 'https://durgbharari.in/भटकंती/दुर्ग/वैरागड/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/भटकंती/दुर्ग/वैरागड/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'The fort is 180 km from Nagpur and 80 km from Chandrapur.'
+    textMr: 'किल्ला नागपूरपासून 180 किमी व चंद्रपूरपासून 80 किमी आहे.'
+    textHi: 'किला नागपुर से 180 किमी और चंद्रपुर से 80 किमी है.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Vairagad_Fort', checked: '2026-12-24' }
+walk:
+  - hours: [1.5, 1.5]
+    covers: 'whole route'
+    text: 'About 1.5 hours is enough to see the whole fort.'
+    textMr: 'संपूर्ण किल्ला पाहण्यास सुमारे 1.5 तास पुरतात.'
+    textHi: 'पूरा किला देखने के लिए लगभग 1.5 घंटे काफ़ी हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/भटकंती/दुर्ग/वैरागड/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'months', 'rope', 'guide', 'access', 'food', 'stay', 'station', 'airport', 'signal']

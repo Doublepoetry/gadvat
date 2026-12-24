@@ -1,0 +1,133 @@
+water:
+  - at: 'way'
+    text: 'A rock-cut tank on the plateau, in front of the Tiwari Vasti hamlet between the two forts, is the only drinkable water.'
+    textMr: 'दोन गडांमधील पठारावर तिवारी वस्तीसमोर कातळात कोरलेले टाके आहे; पिण्याचे पाणी फक्त इथेच मिळते.'
+    textHi: 'दोनों किलों के बीच पठार पर तिवारी बस्ती के सामने चट्टान में खुदा टाँका है; पीने का पानी सिर्फ़ यहीं मिलता है.'
+    sources:
+      - { url: 'https://durgbharari.in/rawlya/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/rawlya/', checked: '2026-12-24' }
+months:
+  best: [9, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rawlya-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=rawlya-fort', checked: '2026-12-24' }
+guide:
+  needed: true
+  text: "Take a guide from the village: the paths to both forts are broken and the plateau's many cattle trails make it easy to go wrong."
+  textMr: 'गावातून वाटाड्या घ्यावा: दोन्ही गडांच्या वाटा मोडलेल्या आहेत आणि पठारावरील अनेक ढोरवाटांमुळे चुकण्याचा संभव आहे.'
+  textHi: 'गाँव से मार्गदर्शक लें: दोनों किलों के रास्ते टूटे हैं और पठार पर मवेशियों की कई पगडंडियों से भटकने का डर रहता है.'
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rawlya-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://durgbharari.in/rawlya/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort or plateau: bring your own.'
+    textMr: 'गडावर व पठारावर जेवणाची सोय नाही: स्वतःचे जेवण सोबत आणावे.'
+    textHi: 'किले और पठार पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rawlya-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=rawlya---jawlya-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'The houses of the hamlet on the plateau take 4 to 5 people, or camp in the open.'
+    textMr: 'पठारावरील वस्तीतील घरांत 4 ते 5 जणांना राहता येते, किंवा उघड्यावर मुक्काम करता येतो.'
+    textHi: 'पठार की बस्ती के घरों में 4 से 5 लोग ठहर सकते हैं, या खुले में डेरा डाल सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rawlya-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=rawlya-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'ST buses from Vani on the Babapur-Mulane-Kalwan road reach the pass 3 km past Babapur in half an hour.'
+    textMr: 'वणीहून बाबापूर-मुळाणे-कळवण रस्त्यावरील एसटीने बाबापूरच्या पुढे 3 किमीवरील खिंडीत अर्ध्या तासात पोहोचता येते.'
+    textHi: 'वणी से बाबापूर-मुळाणे-कळवण सड़क की एसटी से बाबापूर के 3 किमी आगे की खिंड तक आधे घंटे में पहुँचते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rawlya-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rawlya-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Vani is 40 km from Nashik and the Babapur pass 9 km from Vani; the forest department has a shelter and parking in the pass.'
+    textMr: 'नाशिकहून वणी 40 किमी व वणीहून बाबापूर खिंड 9 किमी; खिंडीत वन विभागाचा निवारा व वाहनतळ आहे.'
+    textHi: 'नाशिक से वणी 40 किमी और वणी से बाबापूर खिंड 9 किमी; खिंड में वन विभाग का विश्राम-शेड और पार्किंग है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rawlya-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/rawlya/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/rawlya/', checked: '2026-12-24' }
+walk:
+  - hours: [1.75, 2]
+    covers: 'one way'
+    text: 'From the Babapur pass the plateau is 1 hour up the right-hand ridge; the hamlet between the forts is 45 minutes further.'
+    textMr: 'बाबापूर खिंडीतून उजव्या सोंडेने पठारावर पोहोचण्यास 1 तास लागतो; दोन गडांमधील वस्ती आणखी 45 मिनिटांवर आहे.'
+    textHi: 'बाबापूर खिंड से दाईं धार चढ़कर पठार तक 1 घंटा लगता है; दोनों किलों के बीच की बस्ती 45 मिनट और आगे है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=rawlya-fort', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=rawlya-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/rawlya/', checked: '2026-12-24' }
+  - hours: [1.75, 2]
+    covers: 'one way'
+    text: 'From Jambhulpada village the plateau is 45 minutes and the top of Ravlya 1 hour more.'
+    textMr: 'जांभूळपाडा गावातून पठार पाऊण तास आणि पठारापासून रवळ्याचा माथा आणखी 1 तास.'
+    textHi: 'जांभूळपाडा गाँव से पठार पौन घंटा और पठार से रवळ्या की चोटी 1 घंटा और.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rawlya-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rawlya-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [7, 8]
+    covers: 'there and back'
+    text: 'Seeing both Ravlya and Javlya, with the descent, takes 7 to 8 hours.'
+    textMr: 'रवळ्या व जवळ्या दोन्ही गड पाहून खाली उतरण्यास 7 ते 8 तास लागतात.'
+    textHi: 'रवळ्या और जवळ्या दोनों किले देखकर नीचे उतरने में 7 से 8 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/rawlya/', checked: '2026-12-24' }
+checks:
+  - about: 'rope'
+    text: 'Trekshitiz Marathi says the rock step above the V-shaped gully needs a rope and climbing gear, and a 2011 party turned back there for want of a rope; an undated operator page says an iron ladder now stands on the rock patch; Durgbharari speaks only of narrow footholds'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rawlya-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://parthlawate.blogspot.com/2011/01/amazing-new-years-trek-2011.html',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://tripchilly.com/blog/ravlya-fort-trekking-explained', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/rawlya/', checked: '2026-12-24' }
+  - about: 'water'
+    text: "Trekshitiz says water is available on the fort; Durgbharari says none of the tanks on Ravlya's top is drinkable and Wikipedia calls the cisterns dried up"
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rawlya-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/rawlya/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Ravlya_Fort', checked: '2026-12-24' }
+notFound: ['access', 'food base', 'stay base', 'station', 'airport', 'signal']

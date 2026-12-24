@@ -1,0 +1,87 @@
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kavnai-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort; bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही; स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है; अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kavnai-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kavnai-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    text: 'The cave near the gate and the temple on the fort hold 4 to 5 people.'
+    textMr: 'गडावर दरवाजाजवळील गुहा आणि देऊळ यांत 4 ते 5 जण राहू शकतात.'
+    textHi: 'गढ़ पर दरवाज़े के पास की गुफा और मंदिर में 4 से 5 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kavnai-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kavnai-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Buses run from Igatpuri or Ghoti towards Kavnai village.'
+    textMr: 'इगतपुरी किंवा घोटीहून कावनई गावाकडे बस जाते.'
+    textHi: 'इगतपुरी या घोटी से कावनई गाँव की ओर बस जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kavnai-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: "The Igatpuri to Upper Vaitarna bus stops at Waki junction, an hour's walk from Kavnai village."
+    textMr: 'इगतपुरीहून अप्पर वैतरणाला जाणारी बस वाकी फाट्यावर थांबते; तिथून कावनई गाव एक तासाच्या चालीवर आहे.'
+    textHi: 'इगतपुरी से अप्पर वैतरणा जाने वाली बस वाकी फाटे पर रुकती है; वहाँ से कावनई गाँव एक घंटे की पैदल दूरी पर है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kavnai-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kavnai-fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Leave the Mumbai-Nashik highway at the Kavnai fork about 4 km past Ghoti; Waki is 3 km on and Kavnai village 4 km beyond by paved road.'
+    textMr: 'मुंबई-नाशिक महामार्ग घोटीपुढे सुमारे 4 किमीवरील कावनई फाट्यावर सोडावा; 3 किमीवर वाकी आणि तिथून पक्क्या रस्त्याने 4 किमीवर कावनई गाव आहे.'
+    textHi: 'मुंबई-नाशिक राजमार्ग घोटी से लगभग 4 किमी आगे कावनई फाटे पर छोड़ें; 3 किमी पर वाकी और वहाँ से पक्की सड़क से 4 किमी पर कावनई गाँव है.'
+    sources:
+      - { url: 'https://durgbharari.in/kavnai/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/kavnai/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'A private vehicle can go right up to the Maruti temple in Kavnai, where the path starts.'
+    textMr: 'खाजगी वाहनाने थेट कावनई गावातील मारुती मंदिरापर्यंत जाता येते; तिथूनच वाट सुरू होते.'
+    textHi: 'निजी वाहन से सीधे कावनई गाँव के मारुति मंदिर तक जा सकते हैं; वहीं से रास्ता शुरू होता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kavnai-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'water'
+    text: 'The cistern on top is drinkable until March (Trekshitiz Marathi) or until April (Trekshitiz English); Mumbai Trekkers says the water on top is not potable at times.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kavnai-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kavnai-fort', checked: '2026-12-24' }
+      - { url: 'https://www.mumbaitrekkers.com/archive-1/kavnai', checked: '2026-12-24' }
+  - about: 'walk'
+    text: 'Kavnai village to the top: Trekshitiz says 1 hour; Durgbharari and Mumbai Trekkers say an hour and a half one way.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kavnai-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kavnai/', checked: '2026-12-24' }
+      - { url: 'https://www.mumbaitrekkers.com/archive-1/kavnai', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

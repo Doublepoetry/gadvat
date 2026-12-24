@@ -1,0 +1,31 @@
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kala', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'Kala Killa lane turns right off the Sion-Bandra Link Road near the ONGC building, west of Sion station; the fort is at the end of it.'
+    textMr: 'सायन स्थानकाच्या पश्चिमेस सायन-बांद्रा लिंक रोडवर ओएनजीसी इमारतीजवळ उजव्या हातास काळाकिल्ला गल्ली लागते; गल्लीच्या टोकाला किल्ला आहे.'
+    textHi: 'सायन स्टेशन के पश्चिम में सायन-बांद्रा लिंक रोड पर ओएनजीसी इमारत के पास दाईं ओर काला किला गली है; गली के छोर पर किला है.'
+    sources:
+      - { url: 'https://durgbharari.in/kala-killa/', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kala', checked: '2026-12-24' }
+station:
+  - text: 'Sion station on the Central Railway; the fort is to its west.'
+    textMr: 'मध्य रेल्वेचे सायन स्थानक; किल्ला त्याच्या पश्चिमेस आहे.'
+    textHi: 'मध्य रेलवे का सायन स्टेशन; किला उसके पश्चिम में है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kala', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/kala-killa/', checked: '2026-12-24' }
+walk:
+  - hours: [0.17, 0.17]
+    covers: 'one way'
+    text: 'About 10 minutes on foot from Sion station to Kala Killa lane; the fort has no way in and an 8 ft wall has to be climbed to enter.'
+    textMr: 'सायन स्थानकापासून काळाकिल्ला गल्लीपर्यंत चालत सुमारे 10 मिनिटे; किल्ल्यात जायला वाट नाही, 8 फूट भिंत चढून जावे लागते.'
+    textHi: 'सायन स्टेशन से काला किला गली तक पैदल लगभग 10 मिनट; किले में जाने का रास्ता नहीं है, 8 फुट की दीवार चढ़कर जाना पड़ता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kala', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kala', checked: '2026-12-24' }
+      - { url: 'https://www.mtdc.co.in/forts/kala-killa/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/kala-killa/', checked: '2026-12-24' }
+notFound: ['water', 'rope', 'guide', 'access', 'food', 'stay', 'airport', 'signal']

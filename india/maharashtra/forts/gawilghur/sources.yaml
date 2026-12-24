@@ -1,0 +1,141 @@
+months:
+  best: [11, 2]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gavilgad-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Gavilgad-fort', checked: '2026-12-24' }
+access:
+  - kind: 'fee'
+    text: 'The Archaeology Department charges an entry fee of Rs 25 a person.'
+    textMr: 'पुरातत्व खाते प्रतिव्यक्ती 25 रुपये प्रवेश शुल्क घेते.'
+    textHi: 'पुरातत्व विभाग प्रति व्यक्ति 25 रुपये प्रवेश शुल्क लेता है.'
+    sources:
+      - { url: 'https://durgbharari.in/gavilgad/', checked: '2026-12-24' }
+  - kind: 'hours'
+    text: 'The fort is open from sunrise to sunset.'
+    textMr: 'किल्ला सूर्योदय ते सूर्यास्त या वेळेत पाहता येतो.'
+    textHi: 'किला सूर्योदय से सूर्यास्त तक देखा जा सकता है.'
+    sources:
+      - { url: 'https://durgbharari.in/gavilgad/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर भोजन की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gavilgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/gavilgad/', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Food is available in Chikhaldara.'
+    textMr: 'चिखलदऱ्यात जेवणाची सोय आहे.'
+    textHi: 'चिखलदरा में भोजन की व्यवस्था है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Gavilgad-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is nowhere to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gavilgad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Stay is available in Chikhaldara.'
+    textMr: 'चिखलदऱ्यात निवासाची सोय आहे.'
+    textHi: 'चिखलदरा में ठहरने की व्यवस्था है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Gavilgad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Buses run from Amravati bus stand to Paratwada, 50 km, every 10 to 15 minutes.'
+    textMr: 'अमरावती बस स्थानकातून 50 किमीवरील परतवाड्याला दर 10 ते 15 मिनिटांनी बस आहेत.'
+    textHi: 'अमरावती बस स्टैंड से 50 किमी दूर परतवाडा के लिए हर 10 से 15 मिनट में बसें हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gavilgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/gavilgad/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gavilgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'From Paratwada state minibuses leave for Chikhaldara, 35 km, every half hour.'
+    textMr: 'परतवाड्याहून 35 किमीवरील चिखलदऱ्याला दर अर्ध्या तासाला एसटीच्या मिनी बस आहेत.'
+    textHi: 'परतवाडा से 35 किमी दूर चिखलदरा के लिए हर आधे घंटे में एसटी की मिनी बसें हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gavilgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/gavilgad/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gavilgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'A direct bus from Amravati bus stand to Chikhaldara leaves every 2 hours.'
+    textMr: 'अमरावती बस स्थानकातून चिखलदऱ्याला दर 2 तासांनी थेट बस आहे.'
+    textHi: 'अमरावती बस स्टैंड से चिखलदरा के लिए हर 2 घंटे में सीधी बस है.'
+    sources:
+      - { url: 'https://durgbharari.in/gavilgad/', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'Jeeps also run from Paratwada to Chikhaldara.'
+    textMr: 'परतवाड्याहून चिखलदऱ्याला जीपही मिळतात.'
+    textHi: 'परतवाडा से चिखलदरा के लिए जीपें भी मिलती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gavilgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'A vehicle can be driven from Chikhaldara right up to the fort.'
+    textMr: 'चिखलदऱ्याहून थेट किल्ल्यापर्यंत वाहनाने जाता येते.'
+    textHi: 'चिखलदरा से सीधे किले तक वाहन से जाया जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gavilgad-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Badnera on the Mumbai to Nagpur line is the railhead; go on to Amravati, which trains also reach directly.'
+    textMr: 'मुंबई-नागपूर मार्गावरील बडनेरा गाठून पुढे अमरावतीला जावे; रेल्वेने थेट अमरावतीलाही जाता येते.'
+    textHi: 'मुंबई-नागपुर मार्ग के बडनेरा पहुँचकर आगे अमरावती जाएँ; रेल से सीधे अमरावती भी जाया जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gavilgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Gavilgad-fort', checked: '2026-12-24' }
+walk:
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'Chikhaldara to the gate of the outer fort is a half-hour walk.'
+    textMr: 'चिखलदऱ्याहून परकोटाच्या प्रवेशद्वारापर्यंत चालत अर्धा तास लागतो.'
+    textHi: 'चिखलदरा से परकोट के प्रवेशद्वार तक पैदल आधा घंटा लगता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gavilgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/gavilgad/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz says the water of the lake on the fort is drinkable; Durgbharari says there is no drinkable water on the fort.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gavilgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/gavilgad/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'airport', 'signal']

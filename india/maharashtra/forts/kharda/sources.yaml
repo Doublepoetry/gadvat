@@ -1,0 +1,88 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no drinking water in the fort; its one stepwell is used for restoration work.'
+    textMr: 'किल्ल्यात पिण्याचे पाणी नाही; एकमेव बारवेचे पाणी जीर्णोद्धाराच्या कामासाठी वापरले जाते.'
+    textHi: 'किले में पीने का पानी नहीं; एकमात्र बावड़ी का पानी जीर्णोद्धार के काम में लिया जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kharda-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kharda/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kharda-fort',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'rule'
+    text: 'The entrance has an iron gate that the local guard keeps locked; visitors may have to find him in the village.'
+    textMr: 'प्रवेशद्वारावर लोखंडी दरवाजा असून स्थानिक रखवालदार तो कुलूपबंद ठेवतो; त्याला गावात शोधावे लागू शकते.'
+    textHi: 'प्रवेशद्वार पर लोहे का दरवाज़ा है जिसे स्थानीय चौकीदार ताला लगाकर रखता है; उसे गाँव में ढूँढना पड़ सकता है.'
+    sources:
+      - { url: 'https://durgbharari.in/kharda/', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    text: 'Eateries in Kharda village serve breakfast and meals.'
+    textMr: 'खर्डा गावातील हॉटेलांत नाश्ता व जेवण मिळते.'
+    textHi: 'खर्डा गाँव के होटलों में नाश्ता और खाना मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kharda-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'base'
+    has: false
+    text: 'There are no hotels to stay at in Kharda village.'
+    textMr: 'खर्डा गावात राहण्यासाठी हॉटेल नाहीत.'
+    textHi: 'खर्डा गाँव में ठहरने के लिए होटल नहीं हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kharda-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'State transport buses run to Kharda from Mumbai, Kalyan, Pune and Nagar.'
+    textMr: 'मुंबई, कल्याण, पुणे, नगर येथून खर्ड्याला एसटी बस येतात.'
+    textHi: 'मुंबई, कल्याण, पुणे, नगर से खर्डा के लिए एसटी बसें आती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kharda-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Vehicles can drive up to the main gate, where the moat has been filled in.'
+    textMr: 'मुख्य दरवाजाजवळ खंदक बुजवलेला असल्याने वाहन थेट दरवाजापर्यंत जाते.'
+    textHi: 'मुख्य दरवाज़े के पास खाई भर दी गई है, इसलिए गाड़ी सीधे दरवाज़े तक जाती है.'
+    sources:
+      - { url: 'https://durgbharari.in/kharda/', checked: '2026-12-24' }
+station:
+  - text: 'Kurduwadi on the Mumbai-Solapur line is 72 km from Kharda; Barshi on the Mumbai-Latur line is 52 km.'
+    textMr: 'मुंबई-सोलापूर मार्गावरील कुर्डूवाडी खर्ड्यापासून 72 किमी; मुंबई-लातूर मार्गावरील बार्शी 52 किमी.'
+    textHi: 'मुंबई-सोलापुर मार्ग का कुर्डूवाडी खर्डा से 72 किमी; मुंबई-लातूर मार्ग का बार्शी 52 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kharda-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kharda-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.17, 0.17]
+    covers: 'one way'
+    text: 'The fort is 10 minutes from Kharda village.'
+    textMr: 'खर्डा गावातून किल्ला 10 मिनिटांवर आहे.'
+    textHi: 'खर्डा गाँव से किला 10 मिनट की दूरी पर है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kharda-fort',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'food top', 'stay top', 'airport', 'signal']

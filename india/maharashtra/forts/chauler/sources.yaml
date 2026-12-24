@@ -1,0 +1,83 @@
+water:
+  - at: 'top'
+    text: 'The water in the Moti tank on the fort is fit to drink; the tank beside it is mossy and not drinkable.'
+    textMr: 'गडावरील मोती टाक्यातील पाणी पिण्यास योग्य आहे; शेजारच्या टाक्यातील पाणी शेवाळलेले असून पिण्यायोग्य नाही.'
+    textHi: 'गढ़ पर मोती टाके का पानी पीने लायक है; बगल की टंकी का पानी काई वाला है और पीने लायक नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chaulher-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/chaulher/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/chaulher/', checked: '2026-12-24' }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chaulher-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort; bring your own.'
+    textMr: 'गडावर जेवणाची व्यवस्था नाही; स्वतःचे जेवण सोबत आणावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है; अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chaulher-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chaulher-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'From Satana take the state bus to Tilwan; Wadi Chaulher, the base village, is 20 to 30 minutes from Tilwan.'
+    textMr: 'सटाण्याहून तिळवणला जाणारी एसटी पकडावी; पायथ्याचे वाडी चौल्हेर गाव तिळवणपासून 20 ते 30 मिनिटांवर आहे.'
+    textHi: 'सटाणा से तिळवण जाने वाली एसटी लें; तलहटी का वाडी चौल्हेर गाँव तिळवण से 20 से 30 मिनट पर है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chaulher-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/chaulher/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Satana is 95 km from Nashik; a private car can go on a dirt road from Wadi Chaulher to the spur of the hill next to the fort.'
+    textMr: 'सटाणा नाशिकपासून 95 किमी आहे; खाजगी गाडी वाडी चौल्हेरहून कच्च्या रस्त्याने किल्ल्यालगतच्या डोंगराच्या सोंडेपर्यंत जाते.'
+    textHi: 'सटाणा नासिक से 95 किमी है; निजी गाड़ी वाडी चौल्हेर से कच्ची सड़क से किले से लगी पहाड़ी की धार तक जाती है.'
+    sources:
+      - { url: 'https://durgbharari.in/chaulher/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chaulher-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [1.5, 2]
+    covers: 'one way'
+    text: 'Wadi Chaulher to the top along the spur, 1.5 to 2 hours.'
+    textMr: 'वाडी चौल्हेरहून डोंगरसोंडेवरून गडमाथ्यापर्यंत 1.5 ते 2 तास.'
+    textHi: 'वाडी चौल्हेर से पहाड़ी की धार पर चलकर गढ़ के ऊपर तक 1.5 से 2 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chaulher-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/chaulher/', checked: '2026-12-24' }
+  - hours: [2, 2]
+    covers: 'whole route'
+    text: 'Walking around the whole fort on top takes 2 hours.'
+    textMr: 'वर संपूर्ण गड फिरून पाहायला 2 तास लागतात.'
+    textHi: 'ऊपर पूरा गढ़ घूमकर देखने में 2 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/chaulher/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

@@ -1,0 +1,135 @@
+months:
+  best: [9, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mrugagad-fort',
+        checked: '2026-12-24'
+      }
+guide:
+  needed: true
+  text: 'A guide from Bheliv is advised for novice trekkers; some sections are tricky.'
+  textMr: 'नवख्या ट्रेकरना भेलिवमधून वाटाड्या घेण्याचा सल्ला आहे; काही भाग अवघड आहेत.'
+  textHi: 'नए ट्रेकरों को भेलिव से गाइड लेने की सलाह है; कुछ हिस्से कठिन हैं.'
+  sources:
+    - { url: 'https://bijoor.me/trek-to-mrugagad-fort/', checked: '2026-12-24' }
+    - {
+        url: 'https://maharashtrafortsexplore.wordpress.com/2026/06/28/mrugagad-fort-and-gokundi-waterfall/',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=mrugagad-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Parli and Jambhulpada have shops and eateries.'
+    textMr: 'परळी आणि जांभुळपाड्यात दुकाने आणि हॉटेले आहेत.'
+    textHi: 'परळी और जांभुळपाडा में दुकानें और होटल हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Mrugagad', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'A family with a shop at the entrance of Bheliv cooks meals for trekkers.'
+    textMr: 'भेलिव गावाच्या सुरुवातीला दुकान असलेले एक कुटुंब ट्रेकरसाठी जेवण बनवते.'
+    textHi: 'भेलिव गाँव के शुरू में दुकान वाला एक परिवार ट्रेकरों के लिए खाना बनाता है.'
+    sources:
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/06/28/mrugagad-fort-and-gokundi-waterfall/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/06/28/mrugagad-fort-and-gokundi-waterfall/',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is nowhere to stay on the fort.'
+    textMr: 'मृगगडावर राहण्याची सोय नाही.'
+    textHi: 'मृगगड पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mrugagad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Trekkers can stay the night at a family home in Bheliv.'
+    textMr: 'भेलिवमध्ये एका कुटुंबाच्या घरी ट्रेकर रात्री राहू शकतात.'
+    textHi: 'भेलिव में एक परिवार के घर ट्रेकर रात को ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/06/28/mrugagad-fort-and-gokundi-waterfall/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/06/28/mrugagad-fort-and-gokundi-waterfall/',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'jeep'
+    text: 'Share rickshaws go from Khopoli station to Lonavla phata, six-seaters from there to Parali, and six-seaters from Parali to Bheliv.'
+    textMr: 'खोपोली स्थानकापासून लोणावळा फाट्यापर्यंत शेअर रिक्षा, तिथून परळीपर्यंत आणि परळीहून भेलिवपर्यंत सहा आसनी रिक्षा मिळतात.'
+    textHi: 'खोपोली स्टेशन से लोणावळा फाटा तक शेयर रिक्शा, वहाँ से परळी तक और परळी से भेलिव तक छह सीट वाले रिक्शा मिलते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=mrugagad-fort', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'Regular buses run from Khopoli and Pali to Jambhulpada, the town before Bheliv.'
+    textMr: 'खोपोली आणि पालीहून भेलिवआधीच्या जांभुळपाड्यापर्यंत नियमित बस आहेत.'
+    textHi: 'खोपोली और पाली से भेलिव से पहले के जांभुळपाडा तक नियमित बसें हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Mrugagad', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Past Parli on the Khopoli to Pali road, cross the Amba bridge and turn left for Jambhulpada; Bheliv is 12 km on.'
+    textMr: 'खोपोली-पाली रस्त्यावर परळीनंतर अंबा नदीचा पूल ओलांडून डावीकडे जांभुळपाड्याकडे वळावे; तिथून भेलिव 12 किमी आहे.'
+    textHi: 'खोपोली-पाली सड़क पर परळी के बाद अंबा नदी का पुल पार कर बाएँ जांभुळपाडा की ओर मुड़ें; वहाँ से भेलिव 12 किमी है.'
+    sources:
+      - { url: 'https://durgbharari.in/mruggad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/mruggad/', checked: '2026-12-24' }
+station:
+  - text: 'Khopoli is the station trekkers use.'
+    textMr: 'ट्रेकर खोपोली रेल्वे स्थानक वापरतात.'
+    textHi: 'ट्रेकर खोपोली रेलवे स्टेशन इस्तेमाल करते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=mrugagad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/06/28/mrugagad-fort-and-gokundi-waterfall/',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'Bheliv to the top takes 1 hour, through forest and a gorge with a short rock climb where a rope and wire are fixed.'
+    textMr: 'भेलिवमधून गडावर जाण्यास 1 तास लागतो; वाट जंगलातून आणि खिंडीतून जाते, तिथे थोडी कातळचढाई आहे आणि दोर व तार लावलेली आहे.'
+    textHi: 'भेलिव से गढ़ तक 1 घंटा लगता है; रास्ता जंगल और घाटी से जाता है, वहाँ थोड़ी चट्टान चढ़नी पड़ती है और रस्सी व तार लगे हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mrugagad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/mruggad/', checked: '2026-12-24' }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/06/28/mrugagad-fort-and-gokundi-waterfall/',
+          checked: '2026-12-24'
+        }
+  - hours: [2.5, 3]
+    covers: 'whole route'
+    text: 'From Bheliv, climbing the fort, seeing it and returning takes 2.5 to 3 hours.'
+    textMr: 'भेलिवहून गड चढून, पाहून परत येण्यास 2.5 ते 3 तास लागतात.'
+    textHi: 'भेलिव से गढ़ चढ़कर, देखकर लौटने में 2.5 से 3 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/mruggad/', checked: '2026-12-24' }
+      - { url: 'https://bijoor.me/trek-to-mrugagad-fort/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz Marathi says there are drinking-water tanks that are empty in summer; Trekshitiz English, Durgbharari (2025) and Wikipedia say there is no water on the fort and the cisterns are dry.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mrugagad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/mruggad/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Mrugagad', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=mrugagad-fort', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'access', 'airport', 'signal']

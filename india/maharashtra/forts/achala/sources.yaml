@@ -1,0 +1,97 @@
+months:
+  best: [7, 2]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Achala-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Achala-fort', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Achala-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Villagers in the base village arrange meals at a reasonable cost.'
+    textMr: 'पायथ्याच्या गावातील गावकरी माफक दरात जेवणाची सोय करतात.'
+    textHi: 'नीचे के गाँव के लोग उचित दाम पर खाने की व्यवस्था करते हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Achala_Fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Achala-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Achala-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Villagers in the base village arrange a night stay at a reasonable cost; Vani has hotels.'
+    textMr: 'पायथ्याच्या गावातील गावकरी माफक दरात मुक्कामाची सोय करतात; वणीला हॉटेल आहेत.'
+    textHi: 'नीचे के गाँव के लोग उचित दाम पर रात ठहरने की व्यवस्था करते हैं; वणी में होटल हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Achala_Fort', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Achala_Fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: "From Vani take a state bus (the Surgana bus) to Pimpri Achala, about 12 km; Dagad Pimpri is half an hour's walk from there."
+    textMr: 'वणीहून एसटीने (सुरगाणा बस) पिंपरी अचला, सुमारे 12 किमी; तिथून दगड पिंपरी चालत अर्धा तास.'
+    textHi: 'वणी से एसटी बस (सुरगाणा बस) से पिंपरी अचला, लगभग 12 किमी; वहाँ से दगड पिंपरी पैदल आधा घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Achala-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Achala-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://yash-gaikwad.blogspot.com/2015/06/nasik-range-trek-day-i-fort-achala-fort.html',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'A private vehicle can go right up to Dagad Pimpri, the base village.'
+    textMr: 'खाजगी वाहनाने थेट पायथ्याच्या दगड पिंपरी गावात जाता येते.'
+    textHi: 'निजी वाहन से सीधे नीचे के गाँव दगड पिंपरी तक जा सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Achala-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz Marathi and a June 2015 trek report say there is no drinkable water on the fort; Trekshitiz English says the cisterns hold water till the end of winter'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Achala-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://yash-gaikwad.blogspot.com/2015/06/nasik-range-trek-day-i-fort-achala-fort.html',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Achala-fort', checked: '2026-12-24' }
+  - about: 'walk'
+    text: 'Dagad Pimpri to the top: 1.5 hours on Trekshitiz Marathi, 2.5 hours from the base village on Trekshitiz English, 2 hours in a 2015 trek report'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Achala-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Achala-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://yash-gaikwad.blogspot.com/2015/06/nasik-range-trek-day-i-fort-achala-fort.html',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'access', 'station', 'airport', 'signal']

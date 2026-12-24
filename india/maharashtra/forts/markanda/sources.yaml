@@ -1,0 +1,101 @@
+water:
+  - at: 'way'
+    text: 'Ramkund on the machi, the plateau below the citadel, has drinking water all year.'
+    textMr: 'बालेकिल्ल्याखालील माचीवरील रामकुंडात वर्षभर पिण्याचे पाणी असते.'
+    textHi: 'बालेकिले के नीचे माची के रामकुंड में साल भर पीने का पानी रहता है.'
+    sources:
+      - { url: 'https://durgbharari.in/markandeya/', checked: '2026-12-24' }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=markandeya-fort',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'closure'
+    text: 'The Rishi Panchami fair on the hill has been banned four years running, last on 15 September 2026, over worn iron ladders and slippery paths.'
+    textMr: 'जीर्ण लोखंडी शिड्या आणि निसरड्या पायवाटांमुळे पर्वतावरील ऋषीपंचमी यात्रेवर सलग चार वर्षे बंदी आहे; शेवटची 15 सप्टेंबर 2026 रोजी.'
+    textHi: 'जर्जर लोहे की सीढ़ियों और फिसलन भरी पगडंडियों के कारण पर्वत की ऋषिपंचमी यात्रा पर लगातार चार साल से रोक है; पिछली 15 सितंबर 2026 को.'
+    sources:
+      - {
+          url: 'https://www.esakal.com/uttar-maharashtra/nashik/todays-latest-marathi-news-vni26b06180-txt-disttdy1-20260914123514',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.esakal.com/uttar-maharashtra/nashik/todays-latest-marathi-news-vni26b06182-txt-sintdy1-20260915013930',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.esakal.com/uttar-maharashtra/nashik/todays-latest-marathi-news-vni26b06180-txt-disttdy1-20260914123514',
+          checked: '2026-12-24'
+        }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort; bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही; स्वतःचे जेवण सोबत न्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं; अपना खाना साथ ले जाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=markandeya-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Markandeya-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/markandeya/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'ST buses and private vehicles go up to the Mulane pass, 2 km above Babapur village.'
+    textMr: 'बाबापूर गावापासून 2 किमी वरील मुळाणे खिंडीपर्यंत एसटीने किंवा खाजगी वाहनाने जाता येते.'
+    textHi: 'बाबापूर गाँव से 2 किमी ऊपर मुळाणे खिंड तक एसटी या निजी वाहन से जा सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=markandeya-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Markandeya-fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Vani is 40 km from Nashik on the Saputara road; Babapur is 9 km on along the Kalwan road, and the pass has forest department parking.'
+    textMr: 'नाशिक-सापुतारा रस्त्यावर नाशिकपासून 40 किमीवर वणी; कळवण रस्त्यावर 9 किमीवर बाबापूर, आणि खिंडीत वन विभागाचे वाहनतळ आहे.'
+    textHi: 'नाशिक-सापुतारा रोड पर नाशिक से 40 किमी पर वणी; कळवण रोड पर 9 किमी आगे बाबापूर, और खिंड में वन विभाग की पार्किंग है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=markandeya-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=markandeya-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/markandeya/', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'Mulane pass to the fort, 1 hour; the path is built steps with iron railings and an iron ladder on the hard stretch below the machi.'
+    textMr: 'मुळाणे खिंडीतून गडावर 1 तास; वाट बांधीव पायऱ्यांची असून लोखंडी कठडे आणि माचीखालच्या अवघड टप्प्यावर लोखंडी शिडी आहे.'
+    textHi: 'मुळाणे खिंड से गढ़ तक 1 घंटा; रास्ता बनी हुई सीढ़ियों का है, लोहे की रेलिंग और माची के नीचे कठिन हिस्से पर लोहे की सीढ़ी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=markandeya-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Markandeya-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/markandeya/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Kamandalu Tirth on the citadel: Trekshitiz says it holds drinking water all year; Durgbharari (2024) says it is silted and drinkable only in the rains.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=markandeya-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/markandeya/', checked: '2026-12-24' }
+  - about: 'stay'
+    text: 'Trekshitiz says there is nowhere to stay on the fort; Durgbharari says one can stay in the ashram on the machi.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=markandeya-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/markandeya/', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'food base', 'stay base', 'station', 'airport', 'signal']

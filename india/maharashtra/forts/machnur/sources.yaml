@@ -1,0 +1,73 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no water in the fort.'
+    textMr: 'गडावर पाण्याची सोय नाही.'
+    textHi: 'किले में पानी की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort',
+          checked: '2026-12-24'
+        }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'Visitors have to arrange their own food.'
+    textMr: 'जेवणाची सोय स्वतः करावी लागते.'
+    textHi: 'खाने की व्यवस्था खुद करनी पड़ती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay in the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'किले में ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'Machnur is on the Solapur to Pandharpur road, 43 km from Solapur and 21 km from Pandharpur.'
+    textMr: 'माचणूर सोलापूर-पंढरपूर रस्त्यावर सोलापूरपासून 43 किमी आणि पंढरपूरपासून 21 किमी आहे.'
+    textHi: 'माचणूर सोलापुर-पंढरपुर सड़क पर सोलापुर से 43 किमी और पंढरपुर से 21 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Machnur-fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'The road into the village passes the Siddheshwar temple first and ends at the fort.'
+    textMr: 'गावात जाणाऱ्या रस्त्यावर आधी सिध्देश्वर मंदिर लागते आणि रस्ता संपतो तिथे किल्ला आहे.'
+    textHi: 'गाँव में जाने वाली सड़क पर पहले सिध्देश्वर मंदिर आता है और जहाँ सड़क खत्म होती है वहाँ किला है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort',
+          checked: '2026-12-24'
+        }
+notFound:
+  [
+    'water way',
+    'rope',
+    'guide',
+    'access',
+    'food base',
+    'stay base',
+    'station',
+    'airport',
+    'signal',
+    'walk'
+  ]

@@ -1,0 +1,106 @@
+water:
+  - at: 'top'
+    text: 'There is drinking water on the fort, taken from a cistern.'
+    textMr: 'गडावर पिण्याचे पाणी आहे; ते एका टाक्यातून घेतले जाते.'
+    textHi: 'किले पर पीने का पानी है; वह एक टंकी से लिया जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machindragad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/machhindragad/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machindragad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort; bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही; स्वतः करावी.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं है; अपना इंतज़ाम खुद करें.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machindragad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'The temple on the fort can sleep 10 people.'
+    textMr: 'गडावरील मंदिरात 10 जणांची राहण्याची सोय होऊ शकते.'
+    textHi: 'किले के मंदिर में 10 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machindragad-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'Yede Machindragad village is 17 km from Karad on the Karad to Palus road, or 23 km from the highway through Wathar and Rethare.'
+    textMr: 'येडे मच्छिंद्रगड गाव कराड - पळूस रस्त्यावर कराडपासून 17 किमी, किंवा महामार्गावरून वाठार - रेठरे मार्गे 23 किमी आहे.'
+    textHi: 'येडे मच्छिंद्रगड गाँव कराड - पलूस सड़क पर कराड से 17 किमी, या राजमार्ग से वाठार - रेठरे होकर 23 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machindragad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machindragad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Beradmachi village, the other base, is 15 km from Islampur.'
+    textMr: 'बेरडमाची हे दुसरे पायथ्याचे गाव इस्लामपूरपासून 15 किमी आहे.'
+    textHi: 'बेरडमाची, दूसरा आधार गाँव, इस्लामपुर से 15 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machindragad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'Take a bus from Karad to Rethare Karkhana, then a private vehicle to the foot of the fort.'
+    textMr: 'कराडहून बसने रेठरे कारखाना येथे उतरावे आणि तिथून खाजगी वाहनाने गडाच्या पायथ्याशी जावे.'
+    textHi: 'कराड से बस से रेठरे कारखाना उतरें और वहाँ से निजी वाहन से किले के नीचे तक जाएँ.'
+    sources:
+      - { url: 'https://mr.wikipedia.org/wiki/मच्छिंद्रगड', checked: '2026-12-24' }
+walk:
+  - hours: [0.5, 1]
+    covers: 'one way'
+    text: 'The stepped path from Yede Machindragad village takes half an hour to an hour.'
+    textMr: 'येडे मच्छिंद्रगड गावातून पायऱ्यांच्या वाटेने अर्धा ते एक तास लागतो.'
+    textHi: 'येडे मच्छिंद्रगड गाँव से सीढ़ियों के रास्ते आधा से एक घंटा लगता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machindragad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machindragad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/machhindragad/', checked: '2026-12-24' }
+  - hours: [1, 1.5]
+    covers: 'one way'
+    text: 'The stepped path from Beradmachi village takes 1 to 1.5 hours.'
+    textMr: 'बेरडमाची गावातून पायऱ्यांच्या वाटेने 1 ते 1.5 तास लागतात.'
+    textHi: 'बेरडमाची गाँव से सीढ़ियों के रास्ते 1 से 1.5 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machindragad-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'reach'
+    text: 'Driving to the top: Trekshitiz says a vehicle can go straight up by road; Durgbharari (2020) calls it an unpaved road with a paved one under construction; a 2017 Misalpav report says the track suits only motorbikes.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machindragad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/machhindragad/', checked: '2026-12-24' }
+      - { url: 'https://www.misalpav.com/tourism/41356', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

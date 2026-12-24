@@ -1,0 +1,86 @@
+months:
+  best: [6, 2]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    text: 'Food is available at Thangaon and Sinnar.'
+    textMr: 'जेवणाची सोय ठाणगाव आणि सिन्नर येथे आहे.'
+    textHi: 'खाने की व्यवस्था ठाणगाव और सिन्नर में है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'The cave on the fort holds about 20 people.'
+    textMr: 'गडावरील गुहेत सुमारे 20 जण राहू शकतात.'
+    textHi: 'गढ़ पर की गुफा में लगभग 20 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=aad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Five state buses a day run from Sinnar to Aadwadi.'
+    textMr: 'सिन्नरहून आडवाडीला दिवसातून 5 एसटी बस आहेत.'
+    textHi: 'सिन्नर से आडवाडी के लिए दिन में 5 एसटी बसें हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Private shared jeeps run from Sinnar to Thangaon, and a jeep goes on from Thangaon to Aadwadi.'
+    textMr: 'सिन्नर ते ठाणगाव खाजगी जीप (वडाप) धावतात; ठाणगावहून जीपने आडवाडी गाठता येते.'
+    textHi: 'सिन्नर से ठाणगाव तक निजी जीप चलती हैं; ठाणगाव से जीप से आडवाडी पहुँचा जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'From Ghoti take the Ghoti to Sinnar road to Harsul, then the road to Thangaon; a rough road from Aadwadi reaches the Hanuman temple at the foot.'
+    textMr: 'घोटीहून घोटी-सिन्नर रस्त्याने हरसूल, तिथून ठाणगाव; आडवाडीतून कच्चा रस्ता पायथ्याच्या हनुमान मंदिरापर्यंत जातो.'
+    textHi: 'घोटी से घोटी-सिन्नर सड़क से हरसूल, वहाँ से ठाणगाव; आडवाडी से कच्ची सड़क नीचे के हनुमान मंदिर तक जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'From upper Aadwadi (Varchi Aadwadi) the steep short path takes about 30 minutes.'
+    textMr: 'वरच्या आडवाडीतून चढणीची जवळची वाट सुमारे 30 मिनिटांची आहे.'
+    textHi: 'ऊपरी आडवाडी से खड़ी, छोटी राह लगभग 30 मिनट की है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=aad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/aad-fort/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz Marathi says there is no drinking water on the fort; Trekshitiz English says water is available in the tanks and Durgbharari names drinking water tanks beside the cave'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=aad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/aad-fort/', checked: '2026-12-24' }
+  - about: 'walk'
+    text: 'Aadwadi village route: Trekshitiz gives 30 minutes from the Hanuman temple at the foot to the top (1 hour from the village); Durgbharari gives an hour from the Hanuman temple'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/aad-fort/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food top', 'stay base', 'station', 'airport', 'signal']

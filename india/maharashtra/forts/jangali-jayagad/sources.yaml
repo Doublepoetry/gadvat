@@ -1,0 +1,121 @@
+water:
+  - at: 'way'
+    text: 'A spring about half an hour up the forest trail has water only until January or February.'
+    textMr: 'जंगलातील वाटेवर साधारण अर्ध्या तासावर असलेल्या झऱ्यात जानेवारी-फेब्रुवारीपर्यंतच पाणी असते.'
+    textHi: 'जंगल के रास्ते पर लगभग आधे घंटे बाद मिलने वाले झरने में जनवरी-फ़रवरी तक ही पानी रहता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jangli', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Jangli', checked: '2026-12-24' }
+  - at: 'top'
+    has: false
+    text: 'There is no water on the fort; fill bottles in Navja village.'
+    textMr: 'गडावर पाणी नाही; नवजा गावातूनच बाटल्या भरून घ्याव्यात.'
+    textHi: 'गढ़ पर पानी नहीं है; नवजा गाँव से ही बोतलें भर लें.'
+    sources:
+      - { url: 'https://durgbharari.in/jungli-jaigad/', checked: '2026-12-24' }
+      - { url: 'https://www.misalpav.com/tourism/42281', checked: '2026-12-24' }
+months:
+  best: [11, 5]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jangli', checked: '2026-12-24' }
+guide:
+  needed: true
+  text: 'A local guide from Navja is needed: the forest trail forks, has no signboards, and the forest check post does not let trekkers through without one.'
+  textMr: 'नवजा गावातून स्थानिक वाटाड्या घेणे आवश्यक आहे: दाट जंगलातील वाटेला फाटे फुटतात, फलक नाहीत, आणि वाटाड्याशिवाय वन चौकीवरून पुढे सोडत नाहीत.'
+  textHi: 'नवजा गाँव से स्थानीय गाइड लेना ज़रूरी है: घने जंगल का रास्ता कई जगह बँटता है, कोई बोर्ड नहीं है, और गाइड के बिना वन चौकी से आगे नहीं जाने देते.'
+  sources:
+    - { url: 'https://durgbharari.in/jungli-jaigad/', checked: '2026-12-24' }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Jangli', checked: '2026-12-24' }
+    - { url: 'https://en.wikipedia.org/wiki/Jangali_Jayagad', checked: '2026-12-24' }
+access:
+  - kind: 'permit'
+    text: 'Entry permission from the forest office at Koynanagar is needed before the trek; the check post beyond Navja turns back anyone without it.'
+    textMr: 'ट्रेकपूर्वी कोयनानगर येथील वन कार्यालयाची परवानगी घ्यावी लागते; नवजापुढील चौकीवरून परवानगीशिवाय पुढे सोडत नाहीत.'
+    textHi: 'ट्रेक से पहले कोयनानगर के वन कार्यालय की अनुमति लेनी पड़ती है; नवजा के आगे की चौकी से बिना अनुमति आगे नहीं जाने देते.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Jangali_Jayagad', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jangli', checked: '2026-12-24' }
+      - { url: 'https://www.misalpav.com/tourism/50552', checked: '2026-12-24' }
+  - kind: 'fee'
+    text: 'A Forest Department fee has to be paid for the trek.'
+    textMr: 'ट्रेकसाठी वन विभागाचे शुल्क भरावे लागते.'
+    textHi: 'ट्रेक के लिए वन विभाग का शुल्क देना पड़ता है.'
+    sources:
+      - { url: 'https://durgbharari.in/jungli-jaigad/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jangli', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Meals are available in Koynanagar.'
+    textMr: 'जेवणाची सोय कोयनानगरमध्ये आहे.'
+    textHi: 'खाने की व्यवस्था कोयनानगर में है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jangli', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Jangli', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is nowhere to stay on the fort and camping is not allowed.'
+    textMr: 'गडावर राहण्याची सोय नाही आणि कॅम्पिंगला परवानगी नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है और कैंपिंग की अनुमति नहीं है.'
+    sources:
+      - { url: 'https://www.misalpav.com/tourism/42281', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jangli', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Lodging is in Koynanagar; the school in Navja village can also be used for a night.'
+    textMr: 'राहण्याची सोय कोयनानगरमध्ये आहे; नवजा गावातील शाळेतही मुक्काम करता येतो.'
+    textHi: 'ठहरने की व्यवस्था कोयनानगर में है; नवजा गाँव के स्कूल में भी रात रुक सकते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jangli', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Jangli', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Buses run from Koynanagar to Navja village about every hour.'
+    textMr: 'कोयनानगरहून नवजा गावाला साधारण दर तासाला बस आहे.'
+    textHi: 'कोयनानगर से नवजा गाँव के लिए लगभग हर घंटे बस है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jangli', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'Private jeeps also run from Koynanagar to Navja.'
+    textMr: 'कोयनानगरहून नवजाला खाजगी जीपही जातात.'
+    textHi: 'कोयनानगर से नवजा के लिए निजी जीपें भी जाती हैं.'
+    sources:
+      - { url: 'https://www.misalpav.com/tourism/42281', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/jungli-jaigad/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Koynanagar is 43 km from Chiplun on the Chiplun, Patan, Karad road; a private vehicle can go past Navja up to the dirt track where the climb starts.'
+    textMr: 'चिपळूण-पाटण-कराड रस्त्यावर चिपळूणपासून कोयनानगर 43 किमी आहे; खाजगी वाहन नवजापुढे चढाई सुरू होणाऱ्या कच्च्या रस्त्यापर्यंत जाते.'
+    textHi: 'चिपळूण-पाटण-कराड सड़क पर चिपळूण से कोयनानगर 43 किमी है; निजी वाहन नवजा के आगे चढ़ाई शुरू होने वाले कच्चे रास्ते तक जाता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jangli', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jangli', checked: '2026-12-24' }
+walk:
+  - hours: [1.25, 1.25]
+    covers: 'one way'
+    text: 'From the start of the trail on the road beyond Navja to the fort takes about 1 hour 15 minutes.'
+    textMr: 'नवजापुढील रस्त्यावरील वाटेच्या सुरुवातीपासून गडावर जाण्यास सुमारे 1 तास 15 मिनिटे लागतात.'
+    textHi: 'नवजा के आगे सड़क पर रास्ते की शुरुआत से गढ़ तक लगभग 1 घंटा 15 मिनट लगते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jangli', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Jangli', checked: '2026-12-24' }
+  - hours: [3, 3.5]
+    covers: 'there and back'
+    text: 'The round trip from the base, with half an hour on the fort, takes 3 to 3.5 hours.'
+    textMr: 'पायथ्यापासून जाऊन-येऊन, गडावरील अर्ध्या तासासह, 3 ते 3.5 तास लागतात.'
+    textHi: 'तलहटी से जाकर लौटने में, गढ़ पर आधे घंटे समेत, 3 से 3.5 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/jungli-jaigad/', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'Is the fort open at all? A 2018 write-up (later note) and a 2022 commenter say entry is fully shut and no permission is given (red zone; surge well visible from the fort). A May 2022 trek went with permission, and Durgbharari (modified Aug 2025) says it can be done with fee and guide. No official order found.'
+    sources:
+      - { url: 'https://www.misalpav.com/tourism/42281', checked: '2026-12-24' }
+      - { url: 'https://www.misalpav.com/tourism/50552', checked: '2026-12-24' }
+      - { url: 'https://www.misalpav.com/tourism/50552', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/jungli-jaigad/', checked: '2026-12-24' }
+notFound: ['rope', 'station', 'airport', 'signal']

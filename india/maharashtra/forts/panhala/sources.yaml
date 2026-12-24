@@ -1,0 +1,75 @@
+water:
+  - at: 'top'
+    text: 'Drinking water is available on the fort all year.'
+    textMr: 'किल्ल्यावर बारा महिने पिण्याच्या पाण्याची सोय आहे.'
+    textHi: 'किले पर बारहों महीने पीने के पानी की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Panhalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Panhalgad-fort', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Panhalgad-fort',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'fee'
+    text: 'Panhala municipal council collects a passenger tax and a vehicle tax; the page gives no amounts.'
+    textMr: 'पन्हाळा नगरपरिषद प्रवासी कर आणि वाहन कर घेते; रक्कम पानावर दिलेली नाही.'
+    textHi: 'पन्हाळा नगरपरिषद यात्री कर और वाहन कर लेती है; रकम पन्ने पर नहीं दी गई है.'
+    sources:
+      - {
+          url: 'https://www.navarashtra.com/maharashtra/panhala-housefull-due-to-consecutive-holidays-revenue-increase-in-panhala-municipal-council-1030651.html',
+          checked: '2026-12-24'
+        }
+food:
+  - at: 'top'
+    text: 'Many eateries stand around Tabak garden, Andhar Bav and Ambarkhana, with more in Panhala village on the fort.'
+    textMr: 'तबक उद्यान, अंधार बाव आणि अंबरखाना परिसरात भरपूर खाण्याची ठिकाणे आहेत; पन्हाळा गावात आणखी आहेत.'
+    textHi: 'तबक उद्यान, अंधार बाव और अंबरखाना के आसपास खाने की बहुत जगहें हैं; पन्हाळा गाँव में और भी हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Panhalgad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'There are lodgings and hotels to stay in on the fort.'
+    textMr: 'किल्ल्यावर राहण्यासाठी निवासस्थाने आणि लॉज आहेत.'
+    textHi: 'किले पर ठहरने के लिए निवास और लॉज हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Panhalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/panhala/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'State transport buses from Kolhapur city go straight onto the fort, entering by the Char Darwaja side.'
+    textMr: 'कोल्हापूर शहरातून एसटी बस थेट किल्ल्यावर जाते; ही वाट चार दरवाजामार्गे गडात येते.'
+    textHi: 'कोल्हापुर शहर से एसटी बस सीधे किले पर जाती है; यह रास्ता चार दरवाजा से गढ़ में आता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Panhalgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Panhalgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'A motor road runs from Kolhapur right onto the fort; the drive takes about 1 hour.'
+    textMr: 'कोल्हापूरहून गाडीरस्ता थेट किल्ल्यावर जातो; गाडीने सुमारे 1 तास लागतो.'
+    textHi: 'कोल्हापुर से गाड़ी का रास्ता सीधे किले पर जाता है; गाड़ी से लगभग 1 घंटा लगता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Panhalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Panhalgad-fort', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'food base', 'stay base', 'station', 'airport', 'signal', 'walk']

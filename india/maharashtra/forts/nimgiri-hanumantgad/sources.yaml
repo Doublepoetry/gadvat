@@ -1,0 +1,115 @@
+water:
+  - at: 'top'
+    text: 'Of the rock-cut tanks on top of Nimgiri, one holds water fit to drink; Durgbharari says to filter it.'
+    textMr: 'निमगिरीच्या माथ्यावरील कातळकोरीव टाक्यांपैकी एका टाक्यातील पाणी पिण्यायोग्य आहे; दुर्गभरारीनुसार ते गाळून घ्यावे.'
+    textHi: 'निमगिरी की चोटी की चट्टान में खुदी टंकियों में से एक का पानी पीने लायक है; दुर्गभरारी के अनुसार उसे छानकर पिएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nimgiri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/nimgiri/', checked: '2026-12-24' }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nimgiri-fort',
+        checked: '2026-12-24'
+      }
+rope:
+  needed: true
+  text: 'The direct line of broken rock-cut steps from the caves can be climbed only with a rope; the winding path below reaches the pass in 15 minutes.'
+  textMr: 'गुहांपासून जाणाऱ्या तुटलेल्या कातळकोरीव पायऱ्यांच्या थेट वाटेने फक्त दोर सोबत असल्यासच जाता येते; तिच्या खालची वळणावळणाची वाट 15 मिनिटांत दोन्ही किल्ल्यांमधील खिंडीत पोहोचते.'
+  textHi: 'गुफाओं से जाने वाली टूटी, चट्टान में खुदी सीढ़ियों के सीधे रास्ते से केवल रस्सी साथ होने पर ही जाया जा सकता है; उसके नीचे का घुमावदार रास्ता 15 मिनट में दोनों किलों के बीच के दर्रे में पहुँचता है.'
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nimgiri-fort',
+        checked: '2026-12-24'
+      }
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nimgiri-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Nimgiri-fort', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food is available; visitors arrange their own.'
+    textMr: 'जेवणाची सोय नाही; ती आपणच करावी लागते.'
+    textHi: 'खाने की व्यवस्था नहीं है; खुद करनी पड़ती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nimgiri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Nimgiri-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    text: 'A cave on Nimgiri sleeps about 6 people.'
+    textMr: 'निमगिरीवरील गुहेत सुमारे 6 जण राहू शकतात.'
+    textHi: 'निमगिरी की गुफा में लगभग 6 लोग रह सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nimgiri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/nimgiri/', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'The Kalubai temple near the base village sleeps about 10 people.'
+    textMr: 'पायथ्याच्या गावाजवळील काळुबाई मंदिरात सुमारे 10 जण राहू शकतात.'
+    textHi: 'तलहटी के गाँव के पास काळुबाई मंदिर में लगभग 10 लोग रह सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nimgiri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/nimgiri/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'The ST bus from Junnar comes as far as Nimgiri village, 1 km short; the rest to Khandipada is on foot.'
+    textMr: 'जुन्नरहून एसटी बस 1 किमी अलीकडच्या निमगिरी गावापर्यंत येते; तिथून खांडीपाड्यापर्यंत चालत जावे लागते.'
+    textHi: 'जुन्नर से एसटी बस 1 किमी पहले के निमगिरी गाँव तक आती है; वहाँ से खांडीपाडा तक पैदल जाना पड़ता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nimgiri-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Past Malshej Ghat and Velkhind, turn right at Pargaon through Borwadi and Madh; Khandipada is 7 km on and a private vehicle reaches it.'
+    textMr: 'माळशेज घाट व वेळखिंड ओलांडल्यावर पारगावहून उजवीकडे बोरवाडी-मढमार्गे जावे; खांडीपाडा 7 किमीवर असून तिथपर्यंत खाजगी वाहन जाते.'
+    textHi: 'माळशेज घाट और वेळखिंड पार करके पारगाव से दाईं ओर बोरवाडी-मढ होकर जाएँ; खांडीपाडा 7 किमी पर है और वहाँ तक निजी गाड़ी जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nimgiri-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nimgiri-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'From Junnar, Khandichi Wadi is 25 km out on the Manikdoh dam to Ghatghar road, 10 km past Hadsar village.'
+    textMr: 'जुन्नरहून माणिकडोह धरण-घाटघर रस्त्यावर खांडीची वाडी 25 किमीवर, हडसर गावापुढे 10 किमीवर आहे.'
+    textHi: 'जुन्नर से माणिकडोह बाँध-घाटघर सड़क पर खांडीची वाडी 25 किमी पर, हडसर गाँव से 10 किमी आगे है.'
+    sources:
+      - { url: 'https://durgbharari.in/hanumantgad/', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'From Khandipada to the top of Nimgiri, about 1 hour.'
+    textMr: 'खांडीपाड्यापासून निमगिरीच्या माथ्यापर्यंत सुमारे 1 तास.'
+    textHi: 'खांडीपाडा से निमगिरी की चोटी तक लगभग 1 घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nimgiri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Nimgiri-fort', checked: '2026-12-24' }
+  - hours: [4, 4]
+    covers: 'whole route'
+    text: 'Seeing both forts, starting from the base, takes about 4 hours.'
+    textMr: 'पायथ्यापासून निघून दोन्ही किल्ले पाहण्यास सुमारे 4 तास लागतात.'
+    textHi: 'तलहटी से चलकर दोनों किले देखने में लगभग 4 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/hanumantgad/', checked: '2026-12-24' }
+notFound: ['water way', 'guide', 'access', 'food base', 'station', 'airport', 'signal']

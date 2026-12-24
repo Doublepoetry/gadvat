@@ -1,0 +1,111 @@
+water:
+  - at: 'top'
+    text: 'Water is available on the fort; the rock-cut tank in front of the Amruteshwar temple is drinkable.'
+    textMr: 'गडावर पाण्याची व्यवस्था आहे; अमृतेश्वर मंदिरासमोरील खडकात खोदलेल्या टाक्याचे पाणी पिण्यायोग्य आहे.'
+    textHi: 'गढ़ पर पानी की व्यवस्था है; अमृतेश्वर मंदिर के सामने चट्टान में खुदी टंकी का पानी पीने लायक है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/vishalgad/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    text: 'Food is available on the fort.'
+    textMr: 'गडावर जेवणाची व्यवस्था आहे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/vishalgad/', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'Those not staying on the fort can be put up in the school at Gajapur (3 km) or at Pandharpani (15 km).'
+    textMr: 'गडावर न राहणाऱ्यांची सोय गजापूर (3 किमी) येथील शाळेत किंवा पांढरपाणी (15 किमी) येथे होऊ शकते.'
+    textHi: 'गढ़ पर न रुकने वालों की व्यवस्था गजापूर (3 किमी) के विद्यालय में या पांढरपाणी (15 किमी) में हो सकती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'Many state transport buses run from Kolhapur bus stand to Vishalgad; buses also come from Malkapur by Gajapur to the foot.'
+    textMr: 'कोल्हापूर बस स्थानकातून विशाळगडला भरपूर एसटी बस आहेत; मलकापूरहून गजापूरमार्गेही बस पायथ्याशी येते.'
+    textHi: 'कोल्हापुर बस अड्डे से विशाळगड के लिए बहुत एसटी बसें हैं; मलकापूर से गजापूर होकर भी बस तलहटी तक आती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/vishalgad/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Kolhapur to Vishalgad is 80 km: by Malkapur, Pandharpani (Pavankhind), Bhattali and Gajapur, or by Malkapur, Amba and Gajapur.'
+    textMr: 'कोल्हापूर ते विशाळगड 80 किमी: मलकापूर, पांढरपाणी (पावनखिंड), भाततळी, गजापूरमार्गे किंवा मलकापूर, अंबा, गजापूरमार्गे.'
+    textHi: 'कोल्हापुर से विशाळगड 80 किमी: मलकापूर, पांढरपाणी (पावनखिंड), भाततळी, गजापूर होकर या मलकापूर, अंबा, गजापूर होकर.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.25, 0.5]
+    covers: 'one way'
+    text: 'From the parking area at the foot to the fort, 15 to 30 minutes; the straight way climbs fixed ladders, the path to the right winds to the main gate.'
+    textMr: 'पायथ्याच्या वाहनतळापासून गडावर 15 ते 30 मिनिटे; सरळ वाट बसवलेल्या शिड्यांनी चढते, उजवीकडची वाट वळसा घेऊन मुख्य दरवाजाकडे जाते.'
+    textHi: 'तलहटी के वाहन स्थल से गढ़ पर 15 से 30 मिनट; सीधा रास्ता लगी हुई सीढ़ियों से चढ़ता है, दाईं ओर का रास्ता घूमकर मुख्य दरवाजे तक जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/vishalgad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/vishalgad/', checked: '2026-12-24' }
+  - hours: [2.5, 2.5]
+    covers: 'one way'
+    text: 'From Machal village in the Konkan up through the Konkan Darwaja, a longer and steeper climb of about 2.5 hours.'
+    textMr: 'कोकणातील माचाळ गावातून कोकण दरवाजामार्गे, लांब आणि जास्त चढाची वाट, सुमारे 2.5 तास.'
+    textHi: 'कोंकण के माचाळ गाँव से कोंकण दरवाजे होकर, लंबा और ज़्यादा खड़ा रास्ता, लगभग 2.5 घंटे.'
+    sources:
+      - { url: 'https://durgbharari.in/vishalgad/', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'After the July 2024 violence the fort was shut for about six months. A temporary order reported 2025-01-07 let visitors in from 10 am to 5 pm; a report of 2025-06-09 gives 9 am to 5 pm, with police checking every vehicle. No newer order was found, so the current hours are not known.'
+    sources:
+      - {
+          url: 'https://pudhari.news/maharashtra/kolhapur/vishalgad-fort-open-for-tourists-in-kolhapur',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.saamana.com/crowd-of-tourists-and-devotees-at-vishalgad-fort/',
+          checked: '2026-12-24'
+        }
+  - about: 'stay'
+    text: 'Trekshitiz (undated) and Durgbharari list hotels and temples to stay in on the fort; the January 2025 reopening order allowed no one up after 5 pm and no overnight stay.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://pudhari.news/maharashtra/kolhapur/vishalgad-fort-open-for-tourists-in-kolhapur',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'food base', 'station', 'airport', 'signal']

@@ -1,0 +1,91 @@
+water:
+  - at: 'base'
+    text: 'A hand pump behind the Waghoba temple in the pass gives water before the climb.'
+    textMr: 'वाघोबा खिंडीतील वाघोबा मंदिरामागे हातपंप आहे; चढाईपूर्वी तिथे पाणी मिळते.'
+    textHi: 'वाघोबा खिंड के वाघोबा मंदिर के पीछे हैंडपंप है; चढ़ाई से पहले वहाँ पानी मिलता है.'
+    sources:
+      - { url: 'https://durgbharari.in/kaldurg/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    text: 'Trekkers have to bring their own food.'
+    textMr: 'जेवणाची सोय स्वतःच करावी लागते.'
+    textHi: 'खाने की व्यवस्था खुद करनी पड़ती है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=kaldurg-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=kaldurg-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'From Palghar take a bus going to Manor and get off at the Waghoba temple stop in Waghoba Khind.'
+    textMr: 'पालघरहून मनोरला जाणाऱ्या बसने वाघोबा खिंडीतील वाघोबा देवळाच्या थांब्यावर उतरावे.'
+    textHi: 'पालघर से मनोर जाने वाली बस से वाघोबा खिंड के वाघोबा मंदिर के स्टॉप पर उतरें.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=kaldurg-fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Waghoba Khind is on the Palghar-Manor road, 7 km from Palghar station and 14 km from Manor on the Mumbai-Ahmedabad highway.'
+    textMr: 'वाघोबा खिंड पालघर-मनोर रस्त्यावर आहे: पालघर स्थानकापासून 7 किमी, मुंबई-अहमदाबाद महामार्गावरील मनोरपासून 14 किमी.'
+    textHi: 'वाघोबा खिंड पालघर-मनोर सड़क पर है: पालघर स्टेशन से 7 किमी, मुंबई-अहमदाबाद राजमार्ग के मनोर से 14 किमी.'
+    sources:
+      - { url: 'https://durgbharari.in/kaldurg/', checked: '2026-12-24' }
+station:
+  - text: 'Palghar on the Western Railway is the station for Kaldurg.'
+    textMr: 'काळदुर्गसाठी पश्चिम रेल्वेवरील पालघर हे स्थानक आहे.'
+    textHi: 'काळदुर्ग के लिए पश्चिम रेलवे का पालघर स्टेशन है.'
+    sources:
+      - { url: 'https://durgbharari.in/kaldurg/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [1.5, 2]
+    covers: 'one way'
+    text: 'Waghoba Khind to the top of the fort, 1.5 to 2 hours.'
+    textMr: 'वाघोबा खिंड ते गडमाथा, 1.5 ते 2 तास.'
+    textHi: 'वाघोबा खिंड से गडमाथा, 1.5 से 2 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kaldurg/', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=kaldurg-fort', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz says a tank on the fort has drinking water all year; Durgbharari says there is no water on the fort and the cistern water is not drinkable'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kaldurg/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/kaldurg/', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'News of 15 July 2026: the Palghar sub-divisional magistrate banned entry to the waterfall at Waghoba Khind from 15 to 31 July 2026. The order has ended and names the waterfall, not the fort path; a similar monsoon order may be issued again.'
+    sources:
+      - {
+          url: 'https://pudhari.news/maharashtra/palghar/palghar-imposes-tourist-ban-at-waterfalls-and-dam-during-monsoon-sb97',
+          checked: '2026-12-24'
+        }
+notFound: ['rope', 'guide', 'food base', 'stay base', 'airport', 'signal']

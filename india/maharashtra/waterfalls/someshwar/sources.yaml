@@ -1,0 +1,19 @@
+months:
+  best: [6, 9]
+  sources:
+    - {
+        url: 'https://prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states/maharashtra/itineraries/nashik-city-itinerary.html',
+        checked: '2026-12-24'
+      }
+reach:
+  - by: 'road'
+    text: 'The falls are near Gangapur, 9 km from Nashik Central Bus Station and 2 km from the Someshwar temple.'
+    textMr: 'धबधबा गंगापूरजवळ आहे; नाशिक मध्यवर्ती बसस्थानकापासून 9 किमी आणि सोमेश्वर मंदिरापासून 2 किमी.'
+    textHi: 'झरना गंगापुर के पास है; नासिक केंद्रीय बस अड्डे से 9 किमी और सोमेश्वर मंदिर से 2 किमी.'
+    sources:
+      - {
+          url: 'https://prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states/maharashtra/itineraries/nashik-city-itinerary.html',
+          checked: '2026-12-24'
+        }
+notFound:
+  ['water', 'rope', 'guide', 'access', 'food', 'stay', 'station', 'airport', 'signal', 'walk']

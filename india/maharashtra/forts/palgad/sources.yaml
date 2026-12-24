@@ -1,0 +1,102 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no water on the fort; its tank is dry.'
+    textMr: 'गडावर पाण्याची सोय नाही; गडावरील टाके कोरडे आहे.'
+    textHi: 'गढ़ पर पानी नहीं है; गढ़ की टंकी सूखी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Palgad-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Water is available in Kille Machi village at the foot of the fort.'
+    textMr: 'गडाच्या पायथ्याच्या किल्ले माची गावात पाण्याची सोय आहे.'
+    textHi: 'गढ़ की तलहटी के किल्ले माची गाँव में पानी मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palgad-fort',
+          checked: '2026-12-24'
+        }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palgad-fort',
+        checked: '2026-12-24'
+      }
+guide:
+  needed: true
+  text: 'A local guide or exact directions are advised when climbing from Palgad village through the dense forest on the western side.'
+  textMr: 'पालगड गावातून पश्चिमेकडील दाट जंगलातून चढताना स्थानिक वाटाड्या घेण्याचा किंवा वाट नीट विचारून घेण्याचा सल्ला आहे.'
+  textHi: 'पालगड गाँव से पश्चिम के घने जंगल से चढ़ते समय स्थानीय मार्गदर्शक लेने या रास्ता ठीक से पूछ लेने की सलाह है.'
+  sources:
+    - { url: 'https://www.konkankatta.in/2017/12/palgad-fort.html', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Palgad-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://www.konkankatta.in/2017/12/palgad-fort.html', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'Palgad village is 21 km from Dapoli on the Dapoli-Khed road, and a road goes on up to Palgad Machi.'
+    textMr: 'पालगड गाव दापोली-खेड रस्त्यावर दापोलीपासून 21 किमीवर आहे; पुढे पालगड माचीपर्यंत गाडीरस्ता आहे.'
+    textHi: 'पालगड गाँव दापोली-खेड सड़क पर दापोली से 21 किमी दूर है; आगे पालगड माची तक सड़क जाती है.'
+    sources:
+      - { url: 'https://www.mtdc.co.in/forts/palgad-fort/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'A turn-off on the Khed-Mandangad road leads to Kille Machi village at the foot of the fort in 30 to 45 minutes.'
+    textMr: 'खेड-मंडणगड रस्त्यावरील फाट्यावरून अर्ध्या ते पाऊण तासात गडाच्या पायथ्याच्या किल्ले माची गावात पोहोचता येते.'
+    textHi: 'खेड-मंडणगड सड़क के मोड़ से आधे से पौन घंटे में गढ़ की तलहटी के किल्ले माची गाँव पहुँचा जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palgad-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Khed is the nearest railway station.'
+    textMr: 'खेड हे सर्वात जवळचे रेल्वे स्थानक आहे.'
+    textHi: 'खेड सबसे नज़दीकी रेलवे स्टेशन है.'
+    sources:
+      - { url: 'https://www.konkankatta.in/2017/12/palgad-fort.html', checked: '2026-12-24' }
+airport:
+  - text: 'Mumbai is the nearest airport.'
+    textMr: 'मुंबई हे सर्वात जवळचे विमानतळ आहे.'
+    textHi: 'मुंबई सबसे नज़दीकी हवाई अड्डा है.'
+    sources:
+      - { url: 'https://www.konkankatta.in/2017/12/palgad-fort.html', checked: '2026-12-24' }
+checks:
+  - about: 'walk'
+    text: 'Trekshitiz Marathi: 10 minutes from Kille Machi village, 30 minutes from Palgad Machi. Durgbharari: half an hour from the Hanuman temple at Killemachi. MTDC: half an hour from Palgad Machi, one hour from Palgad village.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/palgad/', checked: '2026-12-24' }
+      - { url: 'https://www.mtdc.co.in/forts/palgad-fort/', checked: '2026-12-24' }
+notFound: ['rope', 'access', 'food base', 'stay base', 'signal']

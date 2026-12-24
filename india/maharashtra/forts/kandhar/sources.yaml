@@ -1,0 +1,144 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no drinkable water in the fort.'
+    textMr: 'किल्ल्यावर पिण्यायोग्य पाणी नाही.'
+    textHi: 'किले पर पीने लायक पानी नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kandhar-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'In 2017 food and water were available outside the fort.'
+    textMr: '2017 मध्ये किल्ल्याबाहेर खाणे आणि पाणी मिळत होते.'
+    textHi: '2017 में किले के बाहर खाना और पानी मिलता था.'
+    sources:
+      - {
+          url: 'https://merwynsrucksack.blogspot.com/2017/11/kandhar-fort-in-nanded-district-in.html',
+          checked: '2026-12-24'
+        }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kandhar-fort',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'fee'
+    text: 'In 2017 there was no entry fee.'
+    textMr: '2017 मध्ये प्रवेश शुल्क नव्हते.'
+    textHi: '2017 में प्रवेश शुल्क नहीं था.'
+    sources:
+      - {
+          url: 'https://merwynsrucksack.blogspot.com/2017/11/kandhar-fort-in-nanded-district-in.html',
+          checked: '2026-12-24'
+        }
+  - kind: 'rule'
+    text: 'In 2017 visitors had to sign a register at the entrance.'
+    textMr: '2017 मध्ये प्रवेशद्वारावर नोंदवहीत नोंद करावी लागत होती.'
+    textHi: '2017 में प्रवेश द्वार पर रजिस्टर में नाम दर्ज करना पड़ता था.'
+    sources:
+      - {
+          url: 'https://socialmaharaj.com/2017/06/15/kandhar-fort-nanded-exploring-unexplored/',
+          checked: '2026-12-24'
+        }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food in the fort.'
+    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kandhar-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Kandhar village has eateries.'
+    textMr: 'कंधार गावात हॉटेल आहेत.'
+    textHi: 'कंधार गाँव में भोजनालय हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kandhar-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay in the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kandhar-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Nanded has many hotels.'
+    textMr: 'नांदेडमध्ये अनेक हॉटेल आहेत.'
+    textHi: 'नांदेड में कई होटल हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kandhar-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'Direct buses run from Nanded to Kandhar by way of Loha, 57 km.'
+    textMr: 'नांदेडहून कंधारला लोहा मार्गे थेट बस आहे, अंतर 57 किमी.'
+    textHi: 'नांदेड से कंधार के लिए लोहा होकर सीधी बस है, दूरी 57 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kandhar-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kandhar-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'From Loha many state transport buses and private vehicles cover the 12 km to Kandhar; Pune to Nanded buses pass Loha.'
+    textMr: 'लोहा येथून कंधारपर्यंतच्या 12 किमीसाठी अनेक एसटी आणि खाजगी गाड्या आहेत; पुणे-नांदेड बस लोहा मार्गे जातात.'
+    textHi: 'लोहा से कंधार तक के 12 किमी के लिए कई एसटी और निजी गाड़ियाँ हैं; पुणे-नांदेड बसें लोहा होकर जाती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kandhar-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kandhar-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Nanded is the railhead; from Mumbai the Nandigram and Devgiri Express go there.'
+    textMr: 'नांदेड हे जवळचे रेल्वे स्थानक; मुंबईहून नंदिग्राम आणि देवगिरी एक्सप्रेस तिथे जातात.'
+    textHi: 'नांदेड पास का रेलवे स्टेशन है; मुंबई से नंदिग्राम और देवगिरी एक्सप्रेस वहाँ जाती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kandhar-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'access'
+    text: 'Gate hours differ: Durgbharari says 9:30 am to 5 pm, a November 2017 blog 9 am to 5 pm, a June 2017 blog open till 6 pm.'
+    sources:
+      - { url: 'https://durgbharari.in/kandhar/', checked: '2026-12-24' }
+      - {
+          url: 'https://merwynsrucksack.blogspot.com/2017/11/kandhar-fort-in-nanded-district-in.html',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://socialmaharaj.com/2017/06/15/kandhar-fort-nanded-exploring-unexplored/',
+          checked: '2026-12-24'
+        }
+  - about: 'walk'
+    text: 'Trekshitiz says the fort is 5 minutes from the village; Durgbharari puts it 4 km from Kandhar town.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kandhar-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kandhar/', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'airport', 'signal']

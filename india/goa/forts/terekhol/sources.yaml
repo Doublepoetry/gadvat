@@ -1,0 +1,120 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no water arrangement for visitors on the fort.'
+    textMr: 'गडावर पाण्याची सोय नाही.'
+    textHi: 'गढ़ पर पानी की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Terekhol',
+          checked: '2026-12-24'
+        }
+access:
+  - kind: 'hours'
+    text: 'The fort is open to the public every day from 9 am to 7 pm.'
+    textMr: 'किल्ला दररोज सकाळी 9 ते संध्याकाळी 7 पर्यंत सर्वांसाठी खुला असतो.'
+    textHi: 'किला रोज़ सुबह 9 से शाम 7 बजे तक सबके लिए खुला रहता है.'
+    sources:
+      - { url: 'https://goa-tourism.com/fort-tiracol', checked: '2026-12-24' }
+  - kind: 'hours'
+    text: 'The church is open to the public only for the Sunday mass at 9 am, apart from certain occasions.'
+    textMr: 'चर्च फक्त रविवारी सकाळी 9 च्या प्रार्थनेसाठी आणि काही खास प्रसंगी सर्वांसाठी उघडते.'
+    textHi: 'चर्च केवल रविवार सुबह 9 बजे की प्रार्थना और कुछ खास मौकों पर सबके लिए खुलता है.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Fort_Tiracol', checked: '2026-12-24' }
+  - kind: 'rule'
+    text: 'The hotel rooms along the seaward wall and the church stay closed to visitors.'
+    textMr: 'समुद्राकडील तटालगतच्या हॉटेलच्या खोल्या आणि चर्च पर्यटकांसाठी बंद असतात.'
+    textHi: 'समुद्र की ओर की दीवार से लगे होटल के कमरे और चर्च पर्यटकों के लिए बंद रहते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/terekhol/', checked: '2026-12-24' }
+  - kind: 'rule'
+    text: 'The inside of the fort is seen with the permission of the hotel.'
+    textMr: 'किल्ला आतून हॉटेलच्या परवानगीने पाहता येतो.'
+    textHi: 'किला अंदर से होटल की अनुमति से देखा जा सकता है.'
+    sources:
+      - { url: 'https://durgbharari.in/terekhol/', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    text: 'Meals are available in Aravali village, 8 km away.'
+    textMr: '8 किमीवरील आरवली गावात जेवणाची सोय होते.'
+    textHi: '8 किमी दूर आरवली गाँव में खाने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Terekhol',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Terekhol', checked: '2026-12-24' }
+  - at: 'top'
+    text: 'Visitors can have lunch at the restaurant of the hotel in the fort.'
+    textMr: 'किल्ल्यातील हॉटेलच्या उपाहारगृहात पर्यटकांना दुपारचे जेवण घेता येते.'
+    textHi: 'किले के होटल के भोजनालय में पर्यटक दोपहर का खाना खा सकते हैं.'
+    sources:
+      - { url: 'https://goa-tourism.com/fort-tiracol', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    text: 'The fort has been turned into a luxury hotel.'
+    textMr: 'किल्ल्याचे आलिशान हॉटेल झाले आहे.'
+    textHi: 'किले को आलीशान होटल बना दिया गया है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Terekhol', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Fort_Tiracol', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Aravali village, 8 km away, has places to stay.'
+    textMr: '8 किमीवरील आरवली गावात राहण्याची सोय होते.'
+    textHi: '8 किमी दूर आरवली गाँव में ठहरने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Terekhol',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Terekhol', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Buses run from Malvan to Vengurle and from Vengurle on to Terekhol village.'
+    textMr: 'मालवणहून वेंगुर्ले आणि वेंगुर्ल्याहून तेरेखोल गावात बसने जाता येते.'
+    textHi: 'मालवण से वेंगुर्ले और वेंगुर्ले से तेरेखोल गाँव तक बस से जा सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Terekhol',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Terekhol', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Terekhol village is on the Malvan to Panaji coastal highway, 60 km from Malvan and 40 km from Panaji.'
+    textMr: 'तेरेखोल गाव मालवण-पणजी सागरी महामार्गावर आहे; मालवणपासून 60 किमी, पणजीपासून 40 किमी.'
+    textHi: 'तेरेखोल गाँव मालवण-पणजी सागरी राजमार्ग पर है; मालवण से 60 किमी, पणजी से 40 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Terekhol',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Terekhol', checked: '2026-12-24' }
+  - by: 'boat'
+    text: 'From the Goa side, take a taxi from Panaji to Keri (Querim) and the ferry across to Terekhol.'
+    textMr: 'गोव्याच्या बाजूने पणजीहून टॅक्सीने केरी गाठावे आणि तिथून फेरीबोटीने तेरेखोलला जावे.'
+    textHi: 'गोवा की ओर से पणजी से टैक्सी से केरी पहुँचें और वहाँ से फेरी से तेरेखोल जाएँ.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Terekhol', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Fort_Tiracol', checked: '2026-12-24' }
+walk:
+  - hours: [0.08, 0.08]
+    covers: 'one way'
+    text: 'From Terekhol village to the fort, 5 minutes.'
+    textMr: 'तेरेखोल गावातून किल्ल्यावर 5 मिनिटे लागतात.'
+    textHi: 'तेरेखोल गाँव से किले तक 5 मिनट लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Terekhol',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'months'
+    text: 'Marathi page says all year, English page says October to June'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Terekhol',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Terekhol', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'station', 'airport', 'signal']

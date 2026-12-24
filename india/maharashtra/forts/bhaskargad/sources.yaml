@@ -1,0 +1,115 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no drinking water on the fort.'
+    textMr: 'गडावर पिण्याच्या पाण्याची सोय नाही.'
+    textHi: 'गढ़ पर पीने के पानी की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhaskargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Bhaskargad', checked: '2026-12-24' }
+  - at: 'way'
+    has: false
+    text: 'There is no water on the route.'
+    textMr: 'वाटेत पाणी नाही.'
+    textHi: 'रास्ते में पानी नहीं है.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Bhaskargad', checked: '2026-12-24' }
+guide:
+  needed: true
+  text: 'Few trekkers come, so the path is not clear; first-timers should take a villager who knows the way.'
+  textMr: 'इथे फार कमी ट्रेकर्स येतात, त्यामुळे वाट स्पष्ट नाही; नवख्यांनी गावातील माहीतगार माणूस सोबत घ्यावा.'
+  textHi: 'यहाँ बहुत कम ट्रेकर आते हैं, इसलिए रास्ता साफ़ नहीं है; नए लोग गाँव का जानकार आदमी साथ लें.'
+  sources:
+    - { url: 'https://durgbharari.in/basgad/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhaskargad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhaskargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Bhaskargad', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'A stay can be arranged in Nirgudpada, at the school if the villagers are told in advance.'
+    textMr: 'निरगुडपाड्यात राहण्याची सोय होऊ शकते; गावकऱ्यांना आधी कळवल्यास शाळेत राहता येते.'
+    textHi: 'निरगुडपाडा में ठहरने की व्यवस्था हो सकती है; गाँववालों को पहले बताने पर स्कूल में रुक सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhaskargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/basgad/', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'There are hotels at Igatpuri and Ghoti.'
+    textMr: 'इगतपुरी आणि घोटी येथे हॉटेल्स आहेत.'
+    textHi: 'इगतपुरी और घोटी में होटल हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Bhaskargad', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'From Igatpuri take a bus towards Trimbakeshwar; Nirgudpada, the base village, is on the way.'
+    textMr: 'इगतपुरीहून त्र्यंबकेश्वरकडे जाणारी बस पकडावी; पायथ्याचे निरगुडपाडा गाव वाटेत आहे.'
+    textHi: 'इगतपुरी से त्र्यंबकेश्वर की ओर जाने वाली बस लें; तलहटी का निरगुडपाडा गाँव रास्ते में है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhaskargad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Nirgudpada is on the Khodala to Trimbakeshwar road, 20 km from Trimbakeshwar.'
+    textMr: 'निरगुडपाडा खोडाळा-त्र्यंबकेश्वर मार्गावर, त्र्यंबकेश्वरपासून 20 किमीवर आहे.'
+    textHi: 'निरगुडपाडा खोडाळा-त्र्यंबकेश्वर मार्ग पर, त्र्यंबकेश्वर से 20 किमी पर है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhaskargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhaskargad-fort', checked: '2026-12-24' }
+walk:
+  - hours: [2, 2.5]
+    covers: 'one way'
+    text: 'Nirgudpada village to the top of the fort, 2 to 2.5 hours.'
+    textMr: 'निरगुडपाडा गावातून गडमाथ्यापर्यंत 2 ते 2.5 तास.'
+    textHi: 'निरगुडपाडा गाँव से गढ़ के ऊपर तक 2 से 2.5 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhaskargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/basgad/', checked: '2026-12-24' }
+checks:
+  - about: 'months'
+    text: 'Trekshitiz Marathi gives July to March; Trekshitiz English gives throughout the year.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhaskargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhaskargad-fort', checked: '2026-12-24' }
+  - about: 'food'
+    text: 'Trekshitiz says there is no food in the village; Durgbharari (2021) says a meal can be had in Nirgudpada if the villagers are told in advance.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhaskargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/basgad/', checked: '2026-12-24' }
+notFound: ['rope', 'access', 'station', 'airport', 'signal']

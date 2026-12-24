@@ -1,0 +1,125 @@
+water:
+  - at: 'top'
+    text: 'The rock-cut tanks on top, in one of the caves, hold drinking water all year.'
+    textMr: 'गडमाथ्यावरील एका गुहेतील खोदीव टाक्यांत पिण्याचे पाणी बारमाही असते.'
+    textHi: 'गढ़ के ऊपर एक गुफा की खुदी हुई टंकियों में पीने का पानी साल भर रहता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aundha-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/aundha/', checked: '2026-12-24' }
+months:
+  best: [7, 2]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aundha-fort',
+        checked: '2026-12-24'
+      }
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aundha-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort; bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही; स्वतःचे जेवण सोबत आणावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है; अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aundha-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort; those going on to Patta sleep in the cave on Patta fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही; पुढे पट्टा किल्ल्याला जाणारे पट्टा किल्ल्यावरील गुहेत मुक्काम करतात.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है; आगे पट्टा किले जाने वाले पट्टा किले की गुफा में रुकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aundha-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aundha-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'It is possible to stay in Aundhawadi.'
+    textMr: 'औंढावाडीत राहता येते.'
+    textHi: 'औंढावाडी में ठहरा जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aundha-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'From Igatpuri bus stand a state bus towards Bhagur reaches Kadva Colony naka in about 1.5 hours; Ninavi is a 45 minute walk over the Kadva dam.'
+    textMr: 'इगतपुरी बस स्थानकावरून भगूरकडे जाणारी एसटी सुमारे दीड तासात कडवा कॉलनी नाक्यावर पोहोचते; तिथून कडवा धरणावरून निनावी 45 मिनिटे चालत.'
+    textHi: 'इगतपुरी बस स्टैंड से भगूर की ओर जाने वाली एसटी लगभग डेढ़ घंटे में कडवा कॉलनी नाका पहुँचती है; वहाँ से कडवा बाँध पर से निनावी 45 मिनट पैदल.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aundha-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aundha-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'From the Taked turn-off on the Ghoti to Bhandardara road it is 9 km to the Konkanwadi fork and 9 km more on windmill dirt roads to the fort.'
+    textMr: 'घोटी-भंडारदरा रस्त्यावरील टाकेद फाट्यापासून कोकणवाडी फाटा 9 किमी आणि तिथून पवनचक्क्यांच्या कच्च्या रस्त्यांनी किल्ला आणखी 9 किमी.'
+    textHi: 'घोटी-भंडारदरा सड़क के टाकेद फाटे से कोकणवाडी फाटा 9 किमी और वहाँ से पवनचक्कियों की कच्ची सड़कों से किला 9 किमी और.'
+    sources:
+      - { url: 'https://durgbharari.in/aundha/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'A proper road reaches the Ekdare windmills; beyond it a rough windmill service road lets a high-clearance vehicle drive up to the base of the pinnacle.'
+    textMr: 'एकदरे पवनचक्क्यांपर्यंत चांगला रस्ता आहे; पुढे पवनचक्क्यांच्या खराब रस्त्याने उंच गाडी सुळक्याच्या पायथ्यापर्यंत जाऊ शकते.'
+    textHi: 'एकदरे पवनचक्कियों तक ठीक सड़क है; आगे पवनचक्कियों की खराब सड़क से ऊँची गाड़ी सुळके की तलहटी तक जा सकती है.'
+    sources:
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/22/dubere-aad-patta-aundha-bitangad/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/22/dubere-aad-patta-aundha-bitangad/',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'Ninavi village to the top, about 2 hours, ending with a short rock climb.'
+    textMr: 'निनावी गावातून गडमाथ्यापर्यंत सुमारे 2 तास; शेवटी थोडे प्रस्तरारोहण आहे.'
+    textHi: 'निनावी गाँव से गढ़ के ऊपर तक लगभग 2 घंटे; अंत में थोड़ी चट्टान चढ़ाई है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aundha-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aundha-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'By the path from Patta fort, about 2 hours.'
+    textMr: 'पट्टा किल्ल्याकडून येणाऱ्या वाटेने सुमारे 2 तास.'
+    textHi: 'पट्टा किले की ओर से आने वाले रास्ते से लगभग 2 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aundha-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'rope'
+    text: 'No page says a rope is required. Trekshitiz speaks of a short rock climb at the end; Durgbharari (2021) and a March 2026 write-up describe a 40 to 50 ft steep rock stage climbed on a fixed chain, and the 2026 write-up says carrying a climbing rope adds safety.'
+    sources:
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/22/dubere-aad-patta-aundha-bitangad/',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/aundha/', checked: '2026-12-24' }
+notFound: ['water way', 'guide', 'access', 'food base', 'station', 'airport', 'signal']

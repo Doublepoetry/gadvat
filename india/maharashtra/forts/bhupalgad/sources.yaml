@@ -1,0 +1,78 @@
+water:
+  - at: 'top'
+    text: 'A cistern on the fort holds drinking water all year.'
+    textMr: 'गडावर बारमाही पिण्याच्या पाण्याचे टाके आहे.'
+    textHi: 'किले पर साल भर पीने के पानी की टंकी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhupalgad', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort; bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही; स्वतः करावी.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं है; अपना इंतज़ाम खुद करें.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhupalgad', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'From Karad go 42 km to Vita, 22 km on to Khanapur and 12 km to the Palshi turn; a car reaches the Mahadev temple on the fort.'
+    textMr: 'कराडहून 42 किमी विटा, पुढे 22 किमी खानापूर आणि 12 किमी पळशी फाटा; गडावरील महादेव मंदिरापर्यंत गाडी जाते.'
+    textHi: 'कराड से 42 किमी विटा, आगे 22 किमी खानापुर और 12 किमी पलशी मोड़; किले के महादेव मंदिर तक गाड़ी जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhupalgad', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhupalgad', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'ST buses run from Vita straight to Banurgad, and one bus a day comes direct from Tasgaon.'
+    textMr: 'विटा येथून थेट बाणूरगडावर एसटी बस आहेत, आणि तासगावहून दिवसातून एकदा थेट एसटी आहे.'
+    textHi: 'विटा से सीधे बाणूरगढ़ के लिए एसटी बसें हैं, और तासगाँव से दिन में एक सीधी एसटी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.5, 0.75]
+    covers: 'one way'
+    text: 'From Banur village the walk up to the fort takes half to three quarters of an hour.'
+    textMr: 'बाणूर गावातून किल्ल्यावर चालत जाण्यास अर्धा ते पाऊण तास लागतो.'
+    textHi: 'बाणूर गाँव से किले तक पैदल आधा से पौन घंटा लगता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'stay'
+    text: 'The Marathi Trekshitiz page says one can stay in the Mahadev temple precinct on the fort; the English page says accommodation is nil.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhupalgad', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

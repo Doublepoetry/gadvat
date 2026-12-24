@@ -1,0 +1,54 @@
+food:
+  - at: 'top'
+    text: 'The hotel in the fort has three restaurants: Payatha (Maharashtrian), Chhajja and the Aangan courtyard cafe.'
+    textMr: 'किल्ल्यातील हॉटेलमध्ये तीन उपाहारगृहे आहेत: पायथा (मराठी जेवण), छज्जा आणि आंगण.'
+    textHi: 'किले के होटल में तीन भोजनालय हैं: पायथा (महाराष्ट्रीय भोजन), छज्जा और आंगन.'
+    sources:
+      - {
+          url: 'https://www.fortjadhavgadh.com/blogs/heritage-resort-near-pune-guide/',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'The fort is run as a heritage hotel with 58 rooms inside its walls; check-in is from 1 pm.'
+    textMr: 'किल्ला हेरिटेज हॉटेल म्हणून चालवला जातो; तटाच्या आत 58 खोल्या आहेत आणि प्रवेश दुपारी 1 पासून.'
+    textHi: 'किला हेरिटेज होटल के रूप में चलता है; दीवारों के भीतर 58 कमरे हैं और प्रवेश दोपहर 1 बजे से.'
+    sources:
+      - { url: 'https://www.fortjadhavgadh.com/', checked: '2026-12-24' }
+      - {
+          url: 'https://www.fortjadhavgadh.com/blogs/heritage-resort-near-pune-guide/',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: "The fort is at Jadhavwadi on the Hadapsar to Saswad road, 27.3 km from Pune, about an hour's drive."
+    textMr: 'किल्ला हडपसर-सासवड रस्त्यावर जाधववाडी येथे आहे, पुण्यापासून 27.3 किमी, गाडीने सुमारे एक तास.'
+    textHi: 'किला हडपसर-सासवड सड़क पर जाधववाडी में है, पुणे से 27.3 किमी, गाड़ी से लगभग एक घंटा.'
+    sources:
+      - { url: 'https://www.fortjadhavgadh.com/', checked: '2026-12-24' }
+      - {
+          url: 'https://www.fortjadhavgadh.com/blogs/heritage-resort-near-pune-guide/',
+          checked: '2026-12-24'
+        }
+airport:
+  - text: 'Pune Airport is 30.9 km from the fort.'
+    textMr: 'पुणे विमानतळ किल्ल्यापासून 30.9 किमी आहे.'
+    textHi: 'पुणे हवाई अड्डा किले से 30.9 किमी है.'
+    sources:
+      - { url: 'https://www.fortjadhavgadh.com/', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: "Trawell (undated listing) gives an entry fee of Rs 500 per person, redeemable at the hotel restaurant. The hotel's own site (2026) names no walk-in ticket: it offers overnight stays and a day picnic package, and says the Aai Museum is open to resort guests. Not confirmed."
+    sources:
+      - { url: 'https://www.trawell.in/maharashtra/pune/fort-jadhavgadh', checked: '2026-12-24' }
+      - { url: 'https://www.fortjadhavgadh.com/', checked: '2026-12-24' }
+      - {
+          url: 'https://www.fortjadhavgadh.com/blogs/heritage-resort-near-pune-guide/',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: "Trawell (undated listing) gives visiting hours of 8 AM to 8 PM; the hotel's own site does not state visiting hours for people who are not staying."
+    sources:
+      - { url: 'https://www.trawell.in/maharashtra/pune/fort-jadhavgadh', checked: '2026-12-24' }
+notFound:
+  ['water', 'months', 'rope', 'guide', 'food base', 'stay base', 'station', 'signal', 'walk']

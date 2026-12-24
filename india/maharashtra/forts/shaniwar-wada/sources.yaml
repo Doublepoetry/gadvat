@@ -1,0 +1,25 @@
+station:
+  - text: 'The nearest metro station is PMC Bhavan on the Aqua Line, about 460 m away; Kasba Peth on the Purple Line is about 490 m away.'
+    textMr: 'सर्वात जवळचे मेट्रो स्थानक ॲक्वा मार्गावरील पीएमसी भवन, सुमारे 460 मी; पर्पल मार्गावरील कसबा पेठ सुमारे 490 मी.'
+    textHi: 'सबसे पास का मेट्रो स्टेशन एक्वा लाइन का पीएमसी भवन है, लगभग 460 मी; पर्पल लाइन का कसबा पेठ लगभग 490 मी.'
+    sources:
+      - { url: 'https://metrodost.com/pune/places/shaniwar-wada/', checked: '2026-12-24' }
+      - { url: 'https://metrodost.com/pune/places/shaniwar-wada/', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'Opening hours differ between pages and no official ASI page was found: 8:00 AM to 6:30 PM daily on one, 9:00 AM to 5:30 PM daily on the other. Both are aggregator pages.'
+    sources:
+      - {
+          url: 'https://theopenhandbook.com/shaniwar-wada-information-35-questions-answered-complete-faq/',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://audiala.com/en/india/pune/shaniwar-wada', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'Two aggregator pages give 25 rupees for Indian adults and 300 for foreigners, but neither is an official source, older pages give 5 and 125, and a search listing mentions 20 rupees online; no ASI page confirms any of them. The evening light and sound show is ticketed separately, with prices that differ by page.'
+    sources:
+      - {
+          url: 'https://theopenhandbook.com/shaniwar-wada-information-35-questions-answered-complete-faq/',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://audiala.com/en/india/pune/shaniwar-wada', checked: '2026-12-24' }
+notFound: ['water', 'months', 'rope', 'guide', 'food', 'stay', 'reach', 'airport', 'signal', 'walk']

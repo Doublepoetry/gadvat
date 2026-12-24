@@ -1,0 +1,84 @@
+water:
+  - at: 'top'
+    text: 'There is drinking water on the fort; water from a cistern is pumped to the temple for drinking.'
+    textMr: 'गडावर पिण्याचे पाणी आहे; एका टाक्याचे पाणी पंपाने मंदिरात पिण्यासाठी नेले जाते.'
+    textHi: 'किले पर पीने का पानी है; एक टंकी का पानी पंप से मंदिर में पीने के लिए जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vilasgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/vilasgad/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vilasgad', checked: '2026-12-24' }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=vilasgad', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort; bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही; स्वतः करावी.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं है; अपना इंतज़ाम खुद करें.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vilasgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=vilasgad', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    text: 'The temple on the fort can sleep 25 people.'
+    textMr: 'गडावरील मंदिरात 25 जणांची राहण्याची सोय होते.'
+    textHi: 'किले के मंदिर में 25 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vilasgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=vilasgad', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'On the Mumbai to Kolhapur highway turn off after Peth Naka and Kameri; Yedenipani is 3 km in and the steps 4 km beyond.'
+    textMr: 'मुंबई - कोल्हापूर महामार्गावर पेठ नाका आणि कामेरीनंतर फाटा आहे; येडेनिपाणी 3 किमी आणि पुढे 4 किमीवर पायऱ्या आहेत.'
+    textHi: 'मुंबई - कोल्हापुर राजमार्ग पर पेठ नाका और कामेरी के बाद मोड़ है; येडेनिपाणी 3 किमी और आगे 4 किमी पर सीढ़ियाँ हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vilasgad',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vilasgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=vilasgad', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'ST buses are available from Walwa, Islampur and Karad.'
+    textMr: 'वाळवा, इस्लामपूर आणि कराड येथून एसटी बस आहेत.'
+    textHi: 'वाळवा, इस्लामपूर और कराड से एसटी बसें मिलती हैं.'
+    sources:
+      - {
+          url: 'https://pilgrimdata.in/temple/mallikarjuna-temple-vilasgad-yede-nipani-tal-walwa-dist-sangli/',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.75, 0.75]
+    covers: 'one way'
+    text: 'The built steps from the foot of the hill reach the fort in about 45 minutes.'
+    textMr: 'पायथ्यापासून बांधलेल्या पायऱ्यांनी किल्ल्यावर पोहोचण्यास सुमारे 45 मिनिटे लागतात.'
+    textHi: 'नीचे से बनी सीढ़ियों से किले तक पहुँचने में लगभग 45 मिनट लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vilasgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=vilasgad', checked: '2026-12-24' }
+  - hours: [3, 3]
+    covers: 'whole route'
+    text: 'Seeing the whole fort from the base to the summit and back takes about three hours.'
+    textMr: 'पायथ्यापासून माथ्यापर्यंत संपूर्ण गड पाहून परत येण्यास सुमारे 3 तास लागतात.'
+    textHi: 'नीचे से चोटी तक पूरा किला देखकर लौटने में लगभग 3 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/vilasgad/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

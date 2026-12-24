@@ -1,0 +1,80 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'No drinking water on the fort; the cisterns are badly kept.'
+    textMr: 'गडावर पिण्याचे पाणी नाही; टाकी वाईट अवस्थेत आहेत.'
+    textHi: 'गढ़ पर पीने का पानी नहीं; टंकियाँ बुरी हालत में हैं.'
+    sources:
+      - {
+          url: 'https://safarnama4.home.blog/2019/07/28/songiri-mackennas-gold-of-the-sayhadri-ranges/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://safarnama4.home.blog/2019/07/28/songiri-mackennas-gold-of-the-sayhadri-ranges/',
+          checked: '2026-12-24'
+        }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://safarnama4.home.blog/2019/07/28/songiri-mackennas-gold-of-the-sayhadri-ranges/',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'base'
+    text: 'Tea and vada pav shops are in the village 1 km outside Palasdari station.'
+    textMr: 'पळसदरी स्थानकाबाहेर 1 किमीवरील गावात चहा आणि वडापावची दुकाने आहेत.'
+    textHi: 'पळसदरी स्टेशन से 1 किमी बाहर के गाँव में चाय और वड़ा पाव की दुकानें हैं.'
+    sources:
+      - {
+          url: 'https://safarnama4.home.blog/2019/07/28/songiri-mackennas-gold-of-the-sayhadri-ranges/',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'No place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं.'
+    sources:
+      - {
+          url: 'https://safarnama4.home.blog/2019/07/28/songiri-mackennas-gold-of-the-sayhadri-ranges/',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'jeep'
+    text: 'Private rickshaws run from Karjat station (east side) to Nevali, the base village, 7 km away.'
+    textMr: 'कर्जत रेल्वे स्थानकाच्या पूर्व बाजूने पायथ्याच्या नेवाली गावापर्यंत खाजगी रिक्षा आहेत; अंतर 7 किमी.'
+    textHi: 'कर्जत रेलवे स्टेशन के पूर्व की ओर से पायथे के नेवाली गाँव तक निजी रिक्शा हैं; दूरी 7 किमी.'
+    sources:
+      - { url: 'https://durgbharari.in/songiri-aavlas/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/songiri-aavlas/', checked: '2026-12-24' }
+station:
+  - text: 'Palasdari and Jamrung, the stations after Karjat, are where the two routes start.'
+    textMr: 'कर्जतपुढील पळसदरी आणि जामरुंग या रेल्वे स्थानकांतून दोन वाटा आहेत.'
+    textHi: 'कर्जत के आगे के पळसदरी और जामरुंग रेलवे स्टेशनों से दो रास्ते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/songiri-aavlas/', checked: '2026-12-24' }
+      - {
+          url: 'https://safarnama4.home.blog/2019/07/28/songiri-mackennas-gold-of-the-sayhadri-ranges/',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'Nevali village to the notch where the fort is entered, about 1 hour.'
+    textMr: 'नेवाली गावातून किल्ल्याच्या खाचेपर्यंत, सुमारे 1 तास.'
+    textHi: 'नेवाली गाँव से किले की खाँच तक, लगभग 1 घंटा.'
+    sources:
+      - { url: 'https://durgbharari.in/songiri-aavlas/', checked: '2026-12-24' }
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'From the village near Palasdari station to the top, about 2 hours.'
+    textMr: 'पळसदरी स्थानकाजवळच्या गावातून माथ्यापर्यंत, सुमारे 2 तास.'
+    textHi: 'पळसदरी स्टेशन के पास के गाँव से चोटी तक, लगभग 2 घंटे.'
+    sources:
+      - {
+          url: 'https://safarnama4.home.blog/2019/07/28/songiri-mackennas-gold-of-the-sayhadri-ranges/',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'access', 'food top', 'stay base', 'airport', 'signal']

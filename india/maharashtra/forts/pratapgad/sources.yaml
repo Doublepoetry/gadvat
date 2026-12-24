@@ -1,0 +1,106 @@
+water:
+  - at: 'top'
+    text: 'Drinking water is available on the fort all year.'
+    textMr: 'गडावर बारमाही पिण्याचे पाणी मिळते.'
+    textHi: 'गढ़ पर साल भर पीने का पानी मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pratapgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Pratapgad-fort', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Pratapgad-fort', checked: '2026-12-24' }
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pratapgad-fort',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'closure'
+    text: "The site at the foot of the fort with Afzal Khan's tomb has been closed to the public for about 25 years (news of 19 December 2026)."
+    textMr: 'गडाच्या पायथ्याशी अफझलखानाची कबर असलेली जागा सुमारे 25 वर्षांपासून लोकांसाठी बंद आहे (19 डिसेंबर 2026 ची बातमी).'
+    textHi: 'गढ़ के नीचे अफ़ज़ल ख़ान की कब्र वाली जगह लगभग 25 साल से आम लोगों के लिए बंद है (19 दिसंबर 2026 की ख़बर).'
+    sources:
+      - {
+          url: 'https://www.marathi-unlimited.in/2026/12/pratapgad-shivpratap-shilp-shambhuraj-desai-ashwasan/',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://www.go2india.in/maharashtra/pratapgad.php', checked: '2026-12-24' }
+  - kind: 'fee'
+    text: 'There is no entry fee at the fort.'
+    textMr: 'गडावर प्रवेश शुल्क नाही.'
+    textHi: 'गढ़ पर प्रवेश शुल्क नहीं है.'
+    sources:
+      - { url: 'https://www.go2india.in/maharashtra/pratapgad.php', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    text: 'There are several restaurants on the fort.'
+    textMr: 'गडावर जेवणासाठी अनेक उपाहारगृहे आहेत.'
+    textHi: 'गढ़ पर खाने के लिए कई भोजनालय हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pratapgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Pratapgad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'From Mahabaleshwar the foot of the fort is 40 minutes by private vehicle; from Poladpur on the Mumbai to Goa highway the road climbs the Ambenali ghat.'
+    textMr: 'महाबळेश्वरहून खाजगी वाहनाने 40 मिनिटांत गडाच्या पायथ्याशी पोहोचता येते; मुंबई-गोवा महामार्गावरील पोलादपूरहून आंबेनळी घाटाने रस्ता येतो.'
+    textHi: 'महाबळेश्वर से निजी वाहन से 40 मिनट में गढ़ के नीचे पहुँचते हैं; मुंबई-गोवा राजमार्ग के पोलादपूर से सड़क आंबेनळी घाट चढ़कर आती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pratapgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pratapgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'Buses run from Mahabaleshwar to the foot of the fort; MSRTC runs a regular service.'
+    textMr: 'महाबळेश्वरहून गडाच्या पायथ्यापर्यंत बस जाते; एसटी महामंडळाची नियमित सेवा आहे.'
+    textHi: 'महाबळेश्वर से गढ़ के नीचे तक बस जाती है; राज्य परिवहन की नियमित सेवा है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pratapgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Pratapgad', checked: '2026-12-24' }
+walk:
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'From the car park the walk up takes half an hour.'
+    textMr: 'वाहनतळापासून वर जाण्यास अर्धा तास लागतो.'
+    textHi: 'गाड़ी अड्डे से ऊपर जाने में आधा घंटा लगता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pratapgad-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'stay'
+    text: 'Trekshitiz says a government rest house on the fort takes 25 to 30 people with booking; go2india says there is no lodging on the fort.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Pratapgad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pratapgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://www.go2india.in/maharashtra/pratapgad.php', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'Opening hours: Durgbharari says the main gate shuts after sunset and opens before sunrise; go2india says entry is 7:30 AM to 5:30 PM. Neither is dated.'
+    sources:
+      - { url: 'https://durgbharari.in/pratapgad/', checked: '2026-12-24' }
+      - { url: 'https://www.go2india.in/maharashtra/pratapgad.php', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'Guide fee: go2india gives about Rs 1000 from the guide office at the parking area, undated (page lines date to 2016); no second source.'
+    sources:
+      - { url: 'https://www.go2india.in/maharashtra/pratapgad.php', checked: '2026-12-24' }
+  - about: 'station'
+    text: 'Only the district site template names Satara station and Pune airport; not used.'
+    sources:
+      - { url: 'https://www.satara.gov.in/en/tourist-place/pratapgad/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'food base', 'stay base', 'airport', 'signal']

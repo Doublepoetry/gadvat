@@ -1,0 +1,94 @@
+water:
+  - at: 'top'
+    text: 'The rock-cut tanks on the fort hold drinking water.'
+    textMr: 'गडावरील टाक्यांत पिण्याचे पाणी आहे.'
+    textHi: 'गढ़ की टंकियों में पीने का पानी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhorgiri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhorgiri-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/bhorgiri/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhorgiri-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे जेवण सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhorgiri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhorgiri-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    text: 'The Koteshwar temple and the cave on the fort can sleep 10 people.'
+    textMr: 'कोटेश्वर मंदिरात आणि किल्ल्यावरील गुहेत 10 जणांची राहण्याची सोय होऊ शकते.'
+    textHi: 'कोटेश्वर मंदिर और किले की गुफा में 10 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhorgiri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhorgiri-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'A Borivali-Bhorgiri bus arrives at 10 am and a Kalyan-Bhorgiri bus at 2 pm, both via Rajgurunagar; each turns back after 15 minutes.'
+    textMr: 'बोरीवली-भोरगिरी बस सकाळी 10 वाजता आणि कल्याण-भोरगिरी बस दुपारी 2 वाजता पोहोचते, दोन्ही राजगुरुनगरमार्गे; 15 मिनिटे थांबून परत जातात.'
+    textHi: 'बोरीवली-भोरगिरी बस सुबह 10 बजे और कल्याण-भोरगिरी बस दोपहर 2 बजे पहुँचती है, दोनों राजगुरुनगर होकर; 15 मिनट रुककर लौट जाती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhorgiri-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhorgiri-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Buses and jeeps run from Rajgurunagar to Wada; from Wada to Bhorgiri a jeep has to be hired.'
+    textMr: 'राजगुरुनगरहून वाड्याला बस आणि जीप मिळतात; वाडा ते भोरगिरी स्पेशल जीप करावी लागते.'
+    textHi: 'राजगुरुनगर से वाडा तक बसें और जीपें मिलती हैं; वाडा से भोरगिरी के लिए जीप किराये पर करनी पड़ती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhorgiri-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'The road runs Rajgurunagar, Chas, Wada, Dehane, Shirgaon, Bhorgiri.'
+    textMr: 'रस्ता राजगुरुनगर, चास, वाडा, डेहेणे, शिरगाव, भोरगिरी असा आहे.'
+    textHi: 'सड़क राजगुरुनगर, चास, वाडा, डेहेणे, शिरगाव, भोरगिरी होकर जाती है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhorgiri-fort', checked: '2026-12-24' }
+walk:
+  - hours: [3, 3]
+    covers: 'one way'
+    text: 'Bhimashankar to Bhorgiri, 8 km, an easy walk of 3 hours.'
+    textMr: 'भिमाशंकर ते भोरगिरी, 8 किमी, 3 तासांचा सोपा ट्रेक.'
+    textHi: 'भिमाशंकर से भोरगिरी, 8 किमी, 3 घंटे का आसान ट्रेक.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhorgiri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhorgiri-fort', checked: '2026-12-24' }
+checks:
+  - about: 'walk'
+    text: 'Village to the fort: Trekshitiz says 10 minutes from the village; Durgbharari says half an hour from the village to the base of the fort.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhorgiri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/bhorgiri/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

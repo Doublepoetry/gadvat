@@ -1,0 +1,84 @@
+water:
+  - at: 'top'
+    text: 'There is drinking water on the fort.'
+    textMr: 'गडावर पिण्याच्या पाण्याची सोय आहे.'
+    textHi: 'गढ़ पर पीने के पानी की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhushangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Bhushangad-fort', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhushangad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort: bring your own, or tell the Harnai Devi temple priests ahead and they arrange it.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न आणावे, किंवा हरणाई देवीच्या पुजाऱ्यांना आधी सांगितल्यास ते व्यवस्था करतात.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना लाएँ, या हरणाई देवी के पुजारियों को पहले बता दें तो वे इंतज़ाम करते हैं.'
+    sources:
+      - { url: 'https://www.misalpav.com/tourism/43227', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhushangad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'The shed in front of the Harnai Devi temple is the only shelter; it sleeps 4 to 6 people and the temple is locked at night.'
+    textMr: 'हरणाई देवीच्या मंदिरासमोरील शेड हाच एकमेव निवारा; त्यात 4 ते 6 जण झोपू शकतात आणि मंदिर रात्री कुलूपबंद असते.'
+    textHi: 'हरणाई देवी के मंदिर के सामने का शेड ही अकेला ठिकाना है; उसमें 4 से 6 लोग सो सकते हैं और मंदिर रात में बंद रहता है.'
+    sources:
+      - { url: 'https://www.misalpav.com/tourism/43227', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/bhushangad/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhushangad-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'Buses run to Bhushangad from Vaduj, a large village on the Dahiwadi to Karad road.'
+    textMr: 'दहीवडी-कराड मार्गावरील वडूज या मोठ्या गावातून भूषणगडला बस आहेत.'
+    textHi: 'दहीवडी-कराड मार्ग के बड़े गाँव वडूज से भूषणगड के लिए बसें हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhushangad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'At Pusesavali, 20 km from Vaduj on the Dahiwadi to Karad road, turn right; the 5 km road to the foot of the fort is half unpaved.'
+    textMr: 'दहीवडी-कराड मार्गावर वडूजपासून 20 किमीवरील पुसेसावळी गावात उजवीकडे वळावे; पायथ्यापर्यंतच्या 5 किमी रस्त्यापैकी अर्धा कच्चा आहे.'
+    textHi: 'दहीवडी-कराड मार्ग पर वडूज से 20 किमी दूर पुसेसावळी गाँव में दाएँ मुड़ें; तलहटी तक की 5 किमी सड़क आधी कच्ची है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhushangad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'The other road, Dahiwadi, Vaduj, Umbarde Phata, Shirsewadi, Holichegaon, Bhushangad, is in bad shape and easy to lose.'
+    textMr: 'दहीवडी, वडूज, उंबर्डेफाटा, शिरसेवाडी, होळीचेगाव, भूषणगड हा दुसरा रस्ता खराब आहे आणि चुकण्याची शक्यता जास्त आहे.'
+    textHi: 'दहीवडी, वडूज, उंबर्डेफाटा, शिरसेवाडी, होळीचेगाव, भूषणगड वाली दूसरी सड़क खराब है और रास्ता भटकने की आशंका ज़्यादा है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhushangad-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'From Bhushangadwadi the stepped path, about 500 steps, reaches the fort in 30 minutes.'
+    textMr: 'भूषणगडवाडीतून सुमारे 500 पायऱ्यांची वाट 30 मिनिटांत गडावर पोहोचते.'
+    textHi: 'भूषणगडवाडी से लगभग 500 सीढ़ियों का रास्ता 30 मिनट में गढ़ पर पहुँचता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhushangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://www.misalpav.com/tourism/43227', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

@@ -1,0 +1,105 @@
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajdher-fort',
+        checked: '2026-12-24'
+      }
+guide:
+  needed: true
+  text: 'A guide from the village is needed for the traverse from Rajdher to Koldher.'
+  textMr: 'राजधेर ते कोळधेर या ट्रेकसाठी गावातून वाटाड्या घेणे आवश्यक आहे.'
+  textHi: 'राजधेर से कोळधेर के ट्रेक के लिए गाँव से मार्गदर्शक लेना ज़रूरी है.'
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajdher-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'base'
+    text: 'Food can be arranged in Rajdherwadi; villagers provide it for a charge.'
+    textMr: 'राजधेरवाडीत जेवणाची सोय होते; गावकरी मोबदला घेऊन जेवण देतात.'
+    textHi: 'राजधेरवाडी में खाने की व्यवस्था हो जाती है; गाँव वाले पैसे लेकर खाना देते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajdher-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Rajdher_fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    text: 'A cave on the fort sleeps 10 people.'
+    textMr: 'किल्ल्यावरील गुहेत 10 जणांची राहण्याची सोय होते.'
+    textHi: 'किले की गुफा में 10 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajdher-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=rajdher-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Trekkers usually sleep at the temple in Rajdherwadi; villagers arrange the stay for a charge, and Chandwad has hotels.'
+    textMr: 'ट्रेकर्स सहसा राजधेरवाडीतील मंदिरात मुक्काम करतात; गावकरी मोबदला घेऊन सोय करतात, आणि चांदवडमध्ये हॉटेले आहेत.'
+    textHi: 'ट्रेकर अक्सर राजधेरवाडी के मंदिर में रुकते हैं; गाँव वाले पैसे लेकर व्यवस्था करते हैं, और चांदवड में होटल हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Rajdher_fort', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Rajdher_fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'ST buses run from Chandwad to Rajdherwadi; the Nashik-Chandwad-Rajdherwadi night-halt bus reaches the village at 7 pm.'
+    textMr: 'चांदवडहून राजधेरवाडीला एसटी आहे; नाशिक-चांदवड-राजधेरवाडी मुक्कामाची बस रात्री 7 वाजता गावात पोहोचते.'
+    textHi: 'चांदवड से राजधेरवाडी के लिए एसटी है; नाशिक-चांदवड-राजधेरवाडी रात्रि-ठहराव बस शाम 7 बजे गाँव पहुँचती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajdher-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajdher-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Chandwad is 64 km from Nashik and 24 km from Manmad; Rajdherwadi is 11 km from Chandwad.'
+    textMr: 'चांदवड नाशिकपासून 64 किमी व मनमाडपासून 24 किमी; राजधेरवाडी चांदवडपासून 11 किमी.'
+    textHi: 'चांदवड नाशिक से 64 किमी और मनमाड से 24 किमी; राजधेरवाडी चांदवड से 11 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajdher-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Rajdher_fort', checked: '2026-12-24' }
+walk:
+  - hours: [1.5, 2]
+    covers: 'one way'
+    text: 'Rajdherwadi to the rock face takes 1.5 to 2 hours on a shadeless path; a 40 ft iron ladder replaces the broken steps there.'
+    textMr: 'राजधेरवाडीहून कातळकड्यापर्यंत सावली नसलेल्या वाटेने 1.5 ते 2 तास लागतात; तिथे तुटलेल्या पायऱ्यांच्या जागी 40 फुटी लोखंडी शिडी आहे.'
+    textHi: 'राजधेरवाडी से चट्टान तक बिना छाँव के रास्ते से 1.5 से 2 घंटे लगते हैं; वहाँ टूटी सीढ़ियों की जगह 40 फुट की लोहे की सीढ़ी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajdher-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/rajdher/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/rajdher/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Rajdher_fort', checked: '2026-12-24' }
+  - hours: [10, 12]
+    covers: 'whole route'
+    text: 'The Rajdher to Koldher trek, ending back at Rajdherwadi, takes 10 to 12 hours.'
+    textMr: 'राजधेर - कोळधेर - राजधेरवाडी या ट्रेकला साधारण 10 ते 12 तास लागतात.'
+    textHi: 'राजधेर - कोळधेर - राजधेरवाडी ट्रेक में लगभग 10 से 12 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajdher-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz Marathi and Wikipedia say the fort has drinking water all year; the Trekshitiz English page lists Water: None'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajdher-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Rajdher_fort', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=rajdher-fort', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'access', 'food top', 'station', 'airport', 'signal']

@@ -1,0 +1,162 @@
+water:
+  - at: 'way'
+    text: "On the route from Aundha fort there is a water tank on the path just below Patta's wall."
+    textMr: 'औंढा किल्ल्याकडून येणाऱ्या वाटेवर पट्ट्याच्या तटबंदीखाली वाटेतच एक पाण्याचे टाके लागते.'
+    textHi: 'औंढा किले की ओर से आने वाले रास्ते पर पट्टा की तटबंदी के नीचे रास्ते में ही पानी का एक टाँका मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=patta-fort',
+          checked: '2026-12-24'
+        }
+guide:
+  needed: false
+  sources:
+    - {
+        url: 'https://hungrylittlepai.wordpress.com/2020/02/24/vishramgad-trek/',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'fee'
+    text: 'The forest department post at the end of the road takes an entry fee of Rs 5 a person.'
+    textMr: 'रस्त्याच्या शेवटी असलेल्या वन खात्याच्या चौकीवर प्रत्येकी 5 रुपये प्रवेश शुल्क घेतले जाते.'
+    textHi: 'सड़क के अंत में वन विभाग की चौकी पर प्रति व्यक्ति 5 रुपये प्रवेश शुल्क लिया जाता है.'
+    sources:
+      - { url: 'https://durgbharari.in/pattagad/', checked: '2026-12-24' }
+      - {
+          url: 'https://hungrylittlepai.wordpress.com/2020/02/24/vishramgad-trek/',
+          checked: '2026-12-24'
+        }
+  - kind: 'rule'
+    text: 'Visitors register their name and address at the forest department post before going up.'
+    textMr: 'वर जाण्यापूर्वी वन खात्याच्या चौकीवर नाव व पत्ता नोंदवावा लागतो.'
+    textHi: 'ऊपर जाने से पहले वन विभाग की चौकी पर नाम और पता दर्ज कराना होता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=patta-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/pattagad/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food is arranged: bring or cook your own.'
+    textMr: 'जेवणाची सोय नाही: स्वतःचे जेवण आणावे किंवा स्वतः करावे.'
+    textHi: 'खाने की व्यवस्था नहीं: अपना खाना लाएँ या खुद बनाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=patta-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'The shed in front of the caves on the fort sleeps 25 people.'
+    textMr: 'किल्ल्यावरील गुहेसमोरील शेडमध्ये 25 जणांची राहण्याची सोय होते.'
+    textHi: 'किले पर गुफा के सामने के शेड में 25 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=patta-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/pattagad/', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Stay is possible in Pattawadi village.'
+    textMr: 'पट्टावाडीत राहण्याची सोय होते.'
+    textHi: 'पट्टावाडी गाँव में ठहरने की व्यवस्था हो जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=patta-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'For the Aundha fort route, take the Igatpuri to Bhagur bus to Kadwa Colony and go on to Ninavi village.'
+    textMr: 'औंढा किल्ल्यामार्गे जाण्यासाठी इगतपुरी-भगूर बसने कडवा कॉलनी गाठावी व तिथून निनावी गावात यावे.'
+    textHi: 'औंढा किले के रास्ते के लिए इगतपुरी-भगूर बस से कडवा कॉलनी पहुँचें और वहाँ से निनावी गाँव आएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=patta-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Jeeps run from Taked to Kokanwadi, about 45 minutes; Pattawadi is half an hour beyond Kokanwadi.'
+    textMr: 'टाकेदहून कोकणवाडीपर्यंत जीपसेवा आहे, सुमारे पाऊण तास; कोकणवाडी ते पट्टावाडी अर्धा तास.'
+    textHi: 'टाकेद से कोकणवाडी तक जीप सेवा है, लगभग पौन घंटा; कोकणवाडी से पट्टावाडी आधा घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=patta-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=patta-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: "From Ghoti go to Taked; the Kokanwadi fork is 9 km on, Pattawadi 8 km more, and a paved road runs to the fort's foot."
+    textMr: 'घोटीहून टाकेद गाठावे; तिथून कोकणवाडी फाटा 9 किमी, पुढे पट्टावाडी 8 किमी; पट्टावाडीतून पायथ्यापर्यंत पक्का रस्ता आहे.'
+    textHi: 'घोटी से टाकेद पहुँचें; वहाँ से कोकणवाडी फाटा 9 किमी, आगे पट्टावाडी 8 किमी; पट्टावाडी से तलहटी तक पक्की सड़क है.'
+    sources:
+      - { url: 'https://durgbharari.in/pattagad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/pattagad/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=patta-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'A 2015 trekking group came by local train to Kasara and took a pre-booked private jeep to Pattawadi.'
+    textMr: '2015 मधील एक ट्रेकिंग गट लोकलने कसारा स्थानकावर आला व आधी ठरवलेल्या खासगी जीपने पट्टावाडीला गेला.'
+    textHi: '2015 में एक ट्रेकिंग दल लोकल से कसारा स्टेशन आया और पहले से तय निजी जीप से पट्टावाडी गया.'
+    sources:
+      - {
+          url: 'https://chawlaaashish.blogspot.com/2015/07/patta-fort-aka-vishramgad-fort-trek.html',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.5, 1]
+    covers: 'one way'
+    text: 'From the end of the road at Pattawadi to the top takes half an hour to an hour, mostly on built steps.'
+    textMr: 'पट्टावाडीतील रस्त्याच्या टोकापासून माथ्यापर्यंत अर्धा ते एक तास लागतो; बहुतेक वाट बांधीव पायऱ्यांची आहे.'
+    textHi: 'पट्टावाडी में सड़क के छोर से ऊपर तक आधा से एक घंटा लगता है; ज़्यादातर रास्ता बनी हुई सीढ़ियों का है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=patta-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://hungrylittlepai.wordpress.com/2020/02/24/vishramgad-trek/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://hungrylittlepai.wordpress.com/2020/02/24/vishramgad-trek/',
+          checked: '2026-12-24'
+        }
+  - hours: [3, 3]
+    covers: 'one way'
+    text: 'The route by way of Aundha fort takes 3 hours.'
+    textMr: 'औंढा किल्ल्यामार्गे 3 तास लागतात.'
+    textHi: 'औंढा किले के रास्ते से 3 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=patta-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [4, 4]
+    covers: 'whole route'
+    text: 'Walking round the whole fort on top takes 4 hours.'
+    textMr: 'गडावरील संपूर्ण गडफेरीला 4 तास लागतात.'
+    textHi: 'ऊपर पूरे किले का चक्कर लगाने में 4 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/pattagad/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: "Trekshitiz and Durgbharari say the fort's cisterns hold drinking water (Trekshitiz: all year); a 2020 trip report says there is no water on top"
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=patta-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/pattagad/', checked: '2026-12-24' }
+      - {
+          url: 'https://hungrylittlepai.wordpress.com/2020/02/24/vishramgad-trek/',
+          checked: '2026-12-24'
+        }
+notFound: ['months', 'rope', 'food base', 'airport', 'signal']

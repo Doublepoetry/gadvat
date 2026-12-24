@@ -1,0 +1,58 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no water supply inside the fort.'
+    textMr: 'किल्ल्यात पाण्याची सोय नाही.'
+    textHi: 'किले में पानी की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=balapur', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=balapur', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food inside the fort.'
+    textMr: 'किल्ल्यात जेवणाची सोय नाही.'
+    textHi: 'किले में भोजन की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=balapur', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is nowhere to stay on the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=balapur', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Buses to Akola through Balapur leave Shegaon every half hour and take half an hour.'
+    textMr: 'शेगावहून दर अर्ध्या तासाला बाळापूर मार्गे अकोल्याला जाणाऱ्या बस सुटतात; अर्धा तास लागतो.'
+    textHi: 'शेगाव से हर आधे घंटे में बाळापूर होकर अकोला जाने वाली बसें निकलती हैं; आधा घंटा लगता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=balapur', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'Six-seater rickshaws also run from Shegaon to Balapur.'
+    textMr: 'शेगावहून 6 आसनी रिक्षानेही बाळापूरला जाता येते.'
+    textHi: 'शेगाव से 6 सीटों वाले रिक्शा से भी बाळापूर जाया जा सकता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=balapur', checked: '2026-12-24' }
+station:
+  - text: 'Shegaon is the nearest railway station for Balapur, 19 km away.'
+    textMr: 'बाळापूरसाठी शेगाव हे जवळचे रेल्वे स्थानक आहे, 19 किमीवर.'
+    textHi: 'बाळापूर के लिए शेगाव सबसे पास का रेलवे स्टेशन है, 19 किमी दूर.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=balapur', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/balapur/', checked: '2026-12-24' }
+walk:
+  - hours: [0.17, 0.17]
+    covers: 'one way'
+    text: 'From the Balapur bus stand the road along the Man river reaches the river-side gate in 10 minutes.'
+    textMr: 'बाळापूर बस स्थानकापासून मन नदीकाठच्या रस्त्याने नदीकडील प्रवेशद्वारापर्यंत 10 मिनिटे लागतात.'
+    textHi: 'बाळापूर बस स्टैंड से मन नदी के किनारे की सड़क से नदी की ओर के प्रवेशद्वार तक 10 मिनट लगते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=balapur', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/balapur/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'airport', 'signal']

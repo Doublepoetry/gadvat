@@ -1,0 +1,59 @@
+months:
+  best: [7, 11]
+  sources:
+    - { url: 'https://en.wikipedia.org/wiki/Thoseghar_Waterfalls', checked: '2026-12-24' }
+    - { url: 'https://shepherdtraveller.com/thoseghar-waterfall-in-satara/', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    text: 'A few snack stalls stand near the waterfall gate.'
+    textMr: 'धबधब्याच्या प्रवेशद्वाराजवळ खाण्याचे काही स्टॉल आहेत.'
+    textHi: 'झरने के प्रवेश द्वार के पास नाश्ते के कुछ ठेले हैं.'
+    sources:
+      - {
+          url: 'https://shepherdtraveller.com/thoseghar-waterfall-in-satara/',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'Buses and rickshaws run from Satara.'
+    textMr: 'साताऱ्याहून बस आणि रिक्षा मिळतात.'
+    textHi: 'सातारा से बस और रिक्शा मिलते हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Thoseghar_Waterfalls', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Vehicles are left at the parking lot at Chalkewadi, and a paved road leads 0.5 km down to the view of the falls.'
+    textMr: 'वाहने चाळकेवाडी येथील वाहनतळावर लावतात; तिथून पक्क्या रस्त्याने 0.5 किमी खाली धबधब्याचे दृश्य दिसते.'
+    textHi: 'गाड़ियाँ चाळकेवाडी की पार्किंग में खड़ी होती हैं; वहाँ से पक्के रास्ते से 0.5 किमी नीचे झरना दिखता है.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Thoseghar_Waterfalls', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'Entry fee: Rs 5 a person, taken by the local forest management committee, on a 2019/2020 page; Rs 30 on a 2021 blog (modified 2026). No official current figure found.'
+    sources:
+      - {
+          url: 'https://www.discovermh.com/thoseghar-waterfall-info-in-marathi/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://shepherdtraveller.com/thoseghar-waterfall-in-satara/',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: 'Opening hours of 9 am to 6 pm come from one 2021 blog only; no second page was found that confirms them.'
+    sources:
+      - {
+          url: 'https://shepherdtraveller.com/thoseghar-waterfall-in-satara/',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: 'Dated order that has ended: from 20 June to 19 August 2025 the Satara collector barred entering fast water, going onto the fall or sitting under it. Not known whether it repeats each monsoon.'
+    sources:
+      - { url: 'https://www.krishnakath.page/2025/06/blog-post_43.html', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'News of 2026-08-09: after a red alert the falls were shut to visitors until further orders; no page found saying when that was lifted.'
+    sources:
+      - {
+          url: 'https://thodkyaat.com/maharashtra-tourist-spots-closed-due-rain/',
+          checked: '2026-12-24'
+        }
+notFound: ['water', 'rope', 'guide', 'food top', 'stay', 'station', 'airport', 'signal', 'walk']

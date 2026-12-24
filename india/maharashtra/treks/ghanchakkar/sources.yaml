@@ -1,0 +1,97 @@
+water:
+  - at: 'base'
+    text: 'Water has to be filled in Shirpunje Wadi village; the blog found no source on the route after it.'
+    textMr: 'पाणी शिरपुंजे वाडी गावातच भरून घ्यावे लागते; ब्लॉगनुसार पुढे वाटेत पाण्याचा स्रोत नाही.'
+    textHi: 'पानी शिरपुंजे वाडी गाँव में ही भरना पड़ता है; ब्लॉग के अनुसार आगे रास्ते में पानी का स्रोत नहीं है.'
+    sources:
+      - {
+          url: 'https://ratangadbhandardaratrek.blogspot.com/2012/02/ghanchakkar1532-meters.html',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'Ghanchakkar and Muda have no shelter of any kind.'
+    textMr: 'घनचक्कर आणि मुडा येथे कोणताही निवारा नाही.'
+    textHi: 'घनचक्कर और मुडा पर किसी तरह का आश्रय नहीं है.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Ghanchakkar', checked: '2026-12-24' }
+      - {
+          url: 'https://ratangadbhandardaratrek.blogspot.com/2012/02/ghanchakkar1532-meters.html',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'The Akole to Kumshet state bus leaves Rajur about 9:15 to 9:30 am and stops at Shirpunje Ashramshala.'
+    textMr: 'अकोले-कुमशेत एसटी राजूरहून सकाळी सुमारे 9:15 ते 9:30 ला सुटते आणि शिरपुंजे आश्रमशाळेजवळ थांबते.'
+    textHi: 'अकोले-कुमशेत एसटी बस राजूर से सुबह लगभग 9:15 से 9:30 बजे निकलती है और शिरपुंजे आश्रमशाला पर रुकती है.'
+    sources:
+      - {
+          url: 'https://ontheedgeofsahyadris.blogspot.com/2012/02/useful-maps-for-treks.html',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://ratangadbhandardaratrek.blogspot.com/2012/02/ghanchakkar1532-meters.html',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'From Shirpunje Ashramshala it is a 2 km walk to Shirpunje Budruk and 2 km more to Shirpunje Wadi.'
+    textMr: 'शिरपुंजे आश्रमशाळेपासून शिरपुंजे बुद्रुक 2 किमी चालत आणि तिथून शिरपुंजे वाडी आणखी 2 किमी.'
+    textHi: 'शिरपुंजे आश्रमशाला से शिरपुंजे बुद्रुक 2 किमी पैदल और वहाँ से शिरपुंजे वाडी 2 किमी और.'
+    sources:
+      - {
+          url: 'https://ontheedgeofsahyadris.blogspot.com/2012/02/useful-maps-for-treks.html',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Public buses are few here; jeeps run between Rajur and Kumshet, Pachnai or Ambit.'
+    textMr: 'या भागात एसटी कमी आहेत; राजूर ते कुमशेत, पाचनई किंवा अंबित अशा जीप चालतात.'
+    textHi: 'इस इलाके में बसें कम हैं; राजूर से कुमशेत, पाचनई या अंबित के बीच जीपें चलती हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Ghanchakkar', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Shirpunje village is 22 km from Rajur, on the north side of the mountain.'
+    textMr: 'शिरपुंजे गाव राजूरपासून 22 किमीवर, डोंगराच्या उत्तरेला आहे.'
+    textHi: 'शिरपुंजे गाँव राजूर से 22 किमी दूर, पहाड़ के उत्तर में है.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Ghanchakkar', checked: '2026-12-24' }
+walk:
+  - hours: [2.5, 2.5]
+    covers: 'one way'
+    text: 'Shirpunje village to the Ghanchakkar peak takes about 2.5 hours.'
+    textMr: 'शिरपुंजे गावातून घनचक्कर शिखरावर जाण्यास सुमारे 2.5 तास लागतात.'
+    textHi: 'शिरपुंजे गाँव से घनचक्कर शिखर तक लगभग 2.5 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Ghanchakkar', checked: '2026-12-24' }
+  - hours: [4, 4]
+    covers: 'one way'
+    text: 'From Kumshet the way goes over the Katrabai col and Muda to the peak and takes about 4 hours.'
+    textMr: 'कुमशेतहून कात्राबाई खिंड आणि मुडा मार्गे शिखरावर जाण्यास सुमारे 4 तास लागतात.'
+    textHi: 'कुमशेत से कात्राबाई खिंड और मुडा होकर शिखर तक लगभग 4 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Ghanchakkar', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Ghanchakkar', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Wikipedia says one small source holds water in the colder months until summer; the 2012 blog says there is no potable water source on Ghanchakkar and Muda.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Ghanchakkar', checked: '2026-12-24' }
+      - {
+          url: 'https://ratangadbhandardaratrek.blogspot.com/2012/02/ghanchakkar1532-meters.html',
+          checked: '2026-12-24'
+        }
+  - about: 'months'
+    text: "The 2012 blog says only 'two months of winter' without naming them and that it cannot be trekked in the rains; the place file already records three other pages that disagree. No months set."
+    sources:
+      - {
+          url: 'https://ratangadbhandardaratrek.blogspot.com/2012/02/ghanchakkar1532-meters.html',
+          checked: '2026-12-24'
+        }
+  - about: 'guide'
+    text: 'A page says: A local guide is advised because the routes on the mountain are very confusing.'
+    sources:
+      - {
+          url: 'https://ratangadbhandardaratrek.blogspot.com/2012/02/ghanchakkar1532-meters.html',
+          checked: '2026-12-24'
+        }
+notFound: ['rope', 'access', 'food', 'stay base', 'station', 'airport', 'signal']

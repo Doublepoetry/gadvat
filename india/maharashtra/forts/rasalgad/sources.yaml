@@ -1,0 +1,126 @@
+water:
+  - at: 'top'
+    text: 'The Dev tank on the fort has drinking water all year.'
+    textMr: 'गडावरील देव टाक्यात बारमाही पिण्याचे पाणी असते.'
+    textHi: 'गढ़ की देव टंकी में साल भर पीने का पानी रहता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rasalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rasalgad-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Wadi Peth, the base village, runs short of water after December.'
+    textMr: 'पायथ्याच्या वाडी पेठ गावात डिसेंबरनंतर पाण्याची कमतरता जाणवते.'
+    textHi: 'तलहटी के वाडी पेठ गाँव में दिसंबर के बाद पानी की कमी रहती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rasalgad-fort',
+          checked: '2026-12-24'
+        }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rasalgad-fort',
+        checked: '2026-12-24'
+      }
+guide:
+  needed: true
+  text: 'Take a guide on the traverse from Mahipatgad via Sumargad: the forest is dense and the path is easily lost.'
+  textMr: 'महिपतगडावरून सुमारगड मार्गे येताना वाटाड्या बरोबर घ्यावा: जंगल दाट असून वाट चुकण्याचा संभव आहे.'
+  textHi: 'महिपतगड से सुमारगड होकर आते समय मार्गदर्शक साथ लें: जंगल घना है और रास्ता भटकने का डर रहता है.'
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rasalgad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rasalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rasalgad-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Meals can be arranged in Wadi Peth below the fort.'
+    textMr: 'गडाखाली वाडी पेठमध्ये जेवणाची सोय होते.'
+    textHi: 'गढ़ के नीचे वाडी पेठ में खाने की व्यवस्था हो जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rasalgad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'Trekkers can stay in the Zolai Devi temple on the fort.'
+    textMr: 'गडावरील झोलाई देवीच्या मंदिरात मुक्काम करता येतो.'
+    textHi: 'गढ़ पर झोलाई देवी के मंदिर में ठहरा जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rasalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rasalgad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/rasalgad/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Two or three buses a day run from Khed to Wadi Peth, the base village.'
+    textMr: 'खेडहून पायथ्याच्या वाडी पेठ गावाला दिवसातून 2 ते 3 बस जातात.'
+    textHi: 'खेड से तलहटी के वाडी पेठ गाँव के लिए दिन में 2 से 3 बसें जाती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rasalgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'A paved road from Bharana Naka at Khed on the Mumbai-Goa highway, 18 km, lets you drive to the steps of the fort.'
+    textMr: 'मुंबई-गोवा महामार्गावरील खेडच्या भरणे नाक्यापासून 18 किमीचा पक्का रस्ता गडाच्या पायऱ्यांपर्यंत जातो.'
+    textHi: 'मुंबई-गोवा राजमार्ग पर खेड के भरणे नाके से 18 किमी की पक्की सड़क गढ़ की सीढ़ियों तक जाती है.'
+    sources:
+      - { url: 'https://durgbharari.in/rasalgad/', checked: '2026-12-24' }
+signal:
+  - text: 'A 2016 trek report found mobile signal across the whole Mahipatgad, Sumargad and Rasalgad area.'
+    textMr: '2016 च्या एका ट्रेक वृत्तांतानुसार महिपतगड, सुमारगड आणि रसाळगड या संपूर्ण भागात मोबाईलला रेंज मिळाली.'
+    textHi: '2016 के एक ट्रेक वृत्तांत के अनुसार महिपतगड, सुमारगड और रसाळगड के पूरे इलाके में मोबाइल सिग्नल मिला.'
+    sources:
+      - {
+          url: 'https://www.tripoto.com/maharashtra/trips/mahipat-sumar-rasal-forts-adventurous-trio-in-konkan-maharashtra-india-57ea03de3fb9a',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.33, 0.33]
+    covers: 'one way'
+    text: 'From Wadi Peth the stepped path reaches the top in 20 minutes.'
+    textMr: 'वाडी पेठमधून पायऱ्यांच्या वाटेने 20 मिनिटांत गडावर पोहोचता येते.'
+    textHi: 'वाडी पेठ से सीढ़ियों के रास्ते 20 मिनट में गढ़ पर पहुँचा जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rasalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/rasalgad/', checked: '2026-12-24' }
+  - hours: [8, 8]
+    covers: 'one way'
+    text: 'The traverse from Mahipatgad via Sumargad takes about 8 hours through dense forest.'
+    textMr: 'महिपतगडावरून सुमारगड मार्गे रसाळगड गाठायला दाट जंगलातून सुमारे 8 तास लागतात.'
+    textHi: 'महिपतगड से सुमारगड होकर रसाळगड पहुँचने में घने जंगल से करीब 8 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rasalgad-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'access'
+    text: 'Lokmat, 2 July 2022: the administration closed Rasalgad and Raghuveer Ghat to tourists for two months from 1 July after the road sank. No page says whether the ban is repeated each monsoon.'
+    sources:
+      - {
+          url: 'https://www.lokmat.com/ratnagiri/raghuveer-ghat-rasalgad-closed-for-tourism-a746/',
+          checked: '2026-12-24'
+        }
+notFound: ['rope', 'stay base', 'station', 'airport']

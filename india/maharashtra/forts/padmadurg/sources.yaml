@@ -1,0 +1,106 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no drinking water on the fort; the rainwater tanks are not potable.'
+    textMr: 'गडावर पिण्याचे पाणी नाही; पावसाच्या पाण्याच्या टाक्यांतील पाणी पिण्यायोग्य नाही.'
+    textHi: 'गढ़ पर पीने का पानी नहीं है; बारिश के पानी की टंकियों का पानी पीने लायक नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padmadurg',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/padmadurg/', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Drinking water is available in Murud.'
+    textMr: 'मुरुडमध्ये पिण्याचे पाणी मिळते.'
+    textHi: 'मुरुड में पीने का पानी मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padmadurg',
+          checked: '2026-12-24'
+        }
+months:
+  best: [10, 5]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padmadurg', checked: '2026-12-24' }
+access:
+  - kind: 'permit'
+    text: 'Permission is needed to visit: one page names the Navy, another Customs or the Navy.'
+    textMr: 'किल्ल्यावर जाण्यासाठी परवानगी लागते: एका पानानुसार नौदलाची, दुसऱ्यानुसार कस्टम्स किंवा नौदलाची.'
+    textHi: 'किले पर जाने के लिए अनुमति चाहिए: एक पन्ने के अनुसार नौसेना की, दूसरे के अनुसार कस्टम्स या नौसेना की.'
+    sources:
+      - { url: 'https://alibagonline.com/places/kasa-padmadurg/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Padmadurg', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padmadurg',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Food is available in Murud.'
+    textMr: 'मुरुडमध्ये जेवणाची सोय आहे.'
+    textHi: 'मुरुड में खाने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padmadurg',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is nowhere to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padmadurg',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Stay is available in Murud.'
+    textMr: 'मुरुडमध्ये राहण्याची सोय आहे.'
+    textHi: 'मुरुड में ठहरने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padmadurg',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'boat'
+    text: 'Hire a private fishing boat at the creek past Murud or at Ekdara; fix it a day ahead, and it sails only in fair sea and weather.'
+    textMr: 'मुरुडपुढील खाडीत किंवा एकदरा येथे कोळ्यांची खाजगी होडी ठरवावी; ती आदल्या दिवशी ठरवावी आणि समुद्र व हवामान अनुकूल असेल तरच जाते.'
+    textHi: 'मुरुड के आगे की खाड़ी या एकदरा में मछुआरों की निजी नाव तय करें; एक दिन पहले तय करें, और वह समुद्र व मौसम ठीक होने पर ही जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padmadurg',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/padmadurg/', checked: '2026-12-24' }
+      - { url: 'https://alibagonline.com/places/kasa-padmadurg/', checked: '2026-12-24' }
+  - by: 'boat'
+    text: 'The boat from Murud or Ekdara takes 20 to 30 minutes and carries about 20 people.'
+    textMr: 'मुरुड किंवा एकदरा येथून होडीने 20 ते 30 मिनिटे लागतात; एका होडीत साधारण 20 जण बसतात.'
+    textHi: 'मुरुड या एकदरा से नाव से 20 से 30 मिनट लगते हैं; एक नाव में लगभग 20 लोग बैठते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/padmadurg/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padmadurg',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padmadurg',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Murud is reached by the road from Alibag through Revdanda; Ekdara is on the Murud to Rajapuri road.'
+    textMr: 'अलिबाग-रेवदंडा रस्त्याने मुरुडला पोहोचता येते; एकदरा मुरुड-राजापुरी रस्त्यावर आहे.'
+    textHi: 'अलिबाग-रेवदंडा सड़क से मुरुड पहुँचा जाता है; एकदरा मुरुड-राजापुरी सड़क पर है.'
+    sources:
+      - { url: 'https://durgbharari.in/padmadurg/', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'station', 'airport', 'signal', 'walk']

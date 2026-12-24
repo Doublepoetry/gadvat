@@ -1,0 +1,148 @@
+water:
+  - at: 'way'
+    has: false
+    text: 'There is no drinkable water on the way up; fill bottles in the base village or at the big statue below Mangi.'
+    textMr: 'वाटेवर पिण्यायोग्य पाणी नाही; पायथ्याच्या गावात किंवा मांगीखालील मोठ्या मूर्तीपाशी बाटल्या भरून घ्याव्यात.'
+    textHi: 'रास्ते में पीने योग्य पानी नहीं है; तलहटी के गाँव में या मांगी के नीचे बड़ी मूर्ति के पास बोतलें भर लें.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/mangi/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=Mangi-Tungi-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'top'
+    has: false
+    text: 'The pinnacles have no drinkable water; the cisterns on Mangi are not potable.'
+    textMr: 'सुळक्यांवर पिण्यायोग्य पाणी नाही; मांगीवरील टाक्यांतील पाणी पिण्यायोग्य नाही.'
+    textHi: 'सुळकों पर पीने योग्य पानी नहीं है; मांगी की टंकियों का पानी पीने योग्य नहीं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/mangi/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'fee'
+    text: 'The Jain trust runs 4x4 vehicles up the rough road to the big statue for Rs 100 a person; private vehicles are not allowed on it.'
+    textMr: 'जैन ट्रस्टच्या जीप कच्च्या रस्त्याने मोठ्या मूर्तीपर्यंत माणशी 100 रुपयांत नेतात; खाजगी वाहनांना या रस्त्यावर परवानगी नाही.'
+    textHi: 'जैन ट्रस्ट की जीपें कच्चे रास्ते से बड़ी मूर्ति तक प्रति व्यक्ति 100 रुपये में ले जाती हैं; निजी वाहनों को इस रास्ते पर अनुमति नहीं.'
+    sources:
+      - { url: 'https://durgbharari.in/mangi/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/mangi/', checked: '2026-12-24' }
+      - {
+          url: 'https://nomadsofindia.com/trekking-destinations/mangi-tungi-complete-guide/',
+          checked: '2026-12-24'
+        }
+food:
+  - at: 'base'
+    text: 'Meals are available in Bhilwadi village; the Jain dharamshala serves them.'
+    textMr: 'भिलवाडी गावात जेवणाची सोय होते; जैन धर्मशाळेत जेवण मिळते.'
+    textHi: 'भिलवाडी गाँव में भोजन की व्यवस्था है; जैन धर्मशाला में भोजन मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/mangi/', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'The dharamshala in the base village sleeps 10 to 15 people.'
+    textMr: 'पायथ्याच्या गावातील धर्मशाळेत 10 ते 15 जणांची राहण्याची सोय होते.'
+    textHi: 'तलहटी के गाँव की धर्मशाला में 10 से 15 लोगों के ठहरने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=Mangi-Tungi-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'ST and other buses run from Taharabad to Bhilwadi, the base village.'
+    textMr: 'ताहाराबादहून पायथ्याच्या भिलवाडी गावापर्यंत एसटी आणि इतर बस आहेत.'
+    textHi: 'ताहाराबाद से तलहटी के भिलवाडी गाँव तक एसटी और दूसरी बसें हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=Mangi-Tungi-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Shared rickshaws run from Taharabad to Bhilwad, half an hour on foot from Mangi-Tungi; to go all the way a whole rickshaw must be hired.'
+    textMr: 'ताहाराबाद ते भिलवड सीटप्रमाणे रिक्षा चालतात, तिथून मांगीतुंगी चालत अर्धा तास; थेट जाण्यासाठी पूर्ण रिक्षा भाड्याने घ्यावी लागते.'
+    textHi: 'ताहाराबाद से भिलवड तक सीट के हिसाब से रिक्शा चलते हैं, वहाँ से मांगीतुंगी पैदल आधा घंटा; सीधे जाने के लिए पूरा रिक्शा किराये पर लेना पड़ता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'From Nashik go by Satana to Taharabad (113 km); 7 km on along the Pimpalner road a left turn leads through Bhilwad to the base.'
+    textMr: 'नाशिकहून सटाणा मार्गे ताहाराबाद (113 किमी); पिंपळनेर रस्त्यावर 7 किमीवर डावीकडचा रस्ता भिलवड मार्गे पायथ्याशी जातो.'
+    textHi: 'नाशिक से सटाणा होकर ताहाराबाद (113 किमी); पिंपळनेर रोड पर 7 किमी बाद बायाँ रास्ता भिलवड होकर तलहटी तक जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'From the foot of the hill up about 2000 steps to the arch where the Mangi and Tungi paths part, 2 hours; Mangi is 30 minutes beyond.'
+    textMr: 'पायथ्यापासून सुमारे 2000 पायऱ्या चढून मांगी आणि तुंगीच्या वाटा फुटतात त्या कमानीपर्यंत 2 तास; तिथून मांगी 30 मिनिटे.'
+    textHi: 'तलहटी से लगभग 2000 सीढ़ियाँ चढ़कर उस मेहराब तक 2 घंटे, जहाँ मांगी और तुंगी के रास्ते अलग होते हैं; वहाँ से मांगी 30 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/mangi/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/mangi/', checked: '2026-12-24' }
+  - hours: [6, 6]
+    covers: 'whole route'
+    text: 'Both pinnacles on foot from the base and back down, about 6 hours.'
+    textMr: 'पायथ्यापासून चालत दोन्ही सुळके पाहून परत खाली, सुमारे 6 तास.'
+    textHi: 'तलहटी से पैदल दोनों सुळके देखकर वापस नीचे, लगभग 6 घंटे.'
+    sources:
+      - { url: 'https://durgbharari.in/mangi/', checked: '2026-12-24' }
+checks:
+  - about: 'walk'
+    text: 'Arch to the Tungi caves: Trekshitiz gives 10 minutes on the ridge plus 15 up the steps; Durgbharari gives 15 minutes plus about 300 steps in 30 minutes.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/tungi/', checked: '2026-12-24' }
+  - about: 'station'
+    text: 'Trekshitiz names "Neelmora" railway station for arrivals from Gujarat (through Ahwa to Taharabad); no station of that spelling could be confirmed, likely Bilimora.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort',
+          checked: '2026-12-24'
+        }
+notFound: ['rope', 'guide', 'food top', 'stay top', 'airport', 'signal']

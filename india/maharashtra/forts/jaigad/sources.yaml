@@ -1,0 +1,94 @@
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jaigad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'base'
+    text: 'Meals are available in Jaigad village.'
+    textMr: 'जयगड गावात जेवणाची सोय होते.'
+    textHi: 'जयगड गाँव में खाने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jaigad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Jaigad-fort', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'Places to stay are in Pawas, Ganpatipule and Ratnagiri.'
+    textMr: 'राहण्याची सोय पावस, गणपतीपुळे आणि रत्नागिरीत आहे.'
+    textHi: 'ठहरने की व्यवस्था पावस, गणपतीपुळे और रत्नागिरी में है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jaigad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Jaigad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'Jaigad is reached by road from Ratnagiri through Ganpatipule.'
+    textMr: 'रत्नागिरीहून गणपतीपुळे मार्गे रस्त्याने जयगडला जाता येते.'
+    textHi: 'रत्नागिरी से गणपतीपुळे होकर सड़क से जयगड पहुँचा जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jaigad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/jaigad/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Coming by the Mumbai-Goa highway, turn off at Nivali, beyond Sangameshwar; from there it is 44 km to Jaigad.'
+    textMr: 'मुंबई-गोवा महामार्गावर संगमेश्वरनंतर निवळी येथील फाट्याने जयगड 44 किमी आहे.'
+    textHi: 'मुंबई-गोवा राजमार्ग पर संगमेश्वर के बाद निवळी के मोड़ से जयगड 44 किमी है.'
+    sources:
+      - { url: 'https://durgbharari.in/jaigad/', checked: '2026-12-24' }
+  - by: 'boat'
+    text: 'A ferry that carries vehicles crosses the creek between Jaigad and Tavsal; it does not run at night or in bad weather.'
+    textMr: 'जयगड ते तवसाळ खाडीतून वाहने नेणारी फेरीबोट चालते; रात्री आणि खराब हवामानात ती बंद असते.'
+    textHi: 'जयगड और तवसाळ के बीच खाड़ी में गाड़ियाँ ले जाने वाली फेरी नाव चलती है; रात में और खराब मौसम में वह बंद रहती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jaigad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://ratnagirikhabardar.com/news/121076/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'ST buses run to Jaigad from Ratnagiri and Ganpatipule.'
+    textMr: 'रत्नागिरी आणि गणपतीपुळेहून जयगडला एसटी बस आहेत.'
+    textHi: 'रत्नागिरी और गणपतीपुळे से जयगड के लिए एसटी बसें हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Jaigad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jaigad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'An overnight ST bus between Borivali and Jaigad started on 26 February 2026.'
+    textMr: 'बोरीवली ते जयगड रातराणी एसटी बस 26 फेब्रुवारी 2026 पासून सुरू झाली.'
+    textHi: 'बोरीवली से जयगड की रात की एसटी बस 26 फरवरी 2026 से शुरू हुई.'
+    sources:
+      - { url: 'https://ratnagirikhabardar.com/news/100314/', checked: '2026-12-24' }
+walk:
+  - hours: [0.17, 0.17]
+    covers: 'one way'
+    text: 'The fort is 10 minutes from Jaigad village.'
+    textMr: 'जयगड गावातून किल्ल्यापर्यंत 10 मिनिटे लागतात.'
+    textHi: 'जयगड गाँव से किले तक 10 मिनट लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jaigad-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'water'
+    text: 'One page says there is no water on the fort; the other says two masonry wells in the citadel hold drinking water all year but have nothing to draw it with.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jaigad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/jaigad/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food top', 'stay top', 'station', 'airport', 'signal']

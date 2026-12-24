@@ -1,0 +1,119 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no drinkable water on the fort; the pillared cistern holds water but it is not fit to drink.'
+    textMr: 'गडावर पिण्यायोग्य पाणी नाही; खांबटाक्यात पाणी आहे पण ते पिण्यायोग्य नाही.'
+    textHi: 'गढ़ पर पीने लायक पानी नहीं है; खंभों वाली टंकी में पानी है पर वह पीने लायक नहीं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/madhumakrandgad/', checked: '2026-12-24' }
+  - at: 'way'
+    text: 'Drinking water is available in Ghonaspur village, below the final climb.'
+    textMr: 'शेवटच्या चढाईआधी घोणसपूर गावात पिण्याचे पाणी मिळते.'
+    textHi: 'आख़िरी चढ़ाई से पहले घोणसपूर गाँव में पीने का पानी मिलता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Madhu', checked: '2026-12-24' }
+months:
+  best: [10, 5]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Madhu', checked: '2026-12-24' }
+rope:
+  needed: true
+  text: 'The broken, unused path from the pillared cistern on to Madhugad needs mountaineering gear and ropes.'
+  textMr: 'खांबटाक्यापासून मधुगडाकडे जाणारी तुटलेली, वापरात नसलेली वाट गिर्यारोहण साहित्य आणि दोर यांशिवाय चढता येत नाही.'
+  textHi: 'खंभों वाली टंकी से मधुगड की ओर जाने वाला टूटा, बिना इस्तेमाल का रास्ता पर्वतारोहण के सामान और रस्सियों के बिना नहीं चढ़ा जा सकता.'
+  sources:
+    - { url: 'https://durgbharari.in/madhumakrandgad/', checked: '2026-12-24' }
+access:
+  - kind: 'rule'
+    text: 'No meat is allowed in Ghonaspur, a strictly vegetarian village.'
+    textMr: 'घोणसपूर गाव पूर्ण शाकाहारी आहे; तिथे मांसाहारास परवानगी नाही.'
+    textHi: 'घोणसपूर गाँव पूरी तरह शाकाहारी है; वहाँ मांसाहार की अनुमति नहीं है.'
+    sources:
+      - { url: 'https://durgbharari.in/madhumakrandgad/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची व्यवस्था नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    text: 'The Mallikarjun temple at Ghonaspur, on the machi, sleeps 20 people.'
+    textMr: 'माचीवरील घोणसपूरच्या मल्लिकार्जुन मंदिरात 20 जणांची राहण्याची सोय होते.'
+    textHi: 'माची पर घोणसपूर के मल्लिकार्जुन मंदिर में 20 लोग ठहर सकते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Madhu', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'Turn left 15 km from Mahabaleshwar on the Poladpur road, at the arch for Ramvardayini temple and Par; that road runs to Chaturbet and Hatlot.'
+    textMr: 'महाबळेश्वर-पोलादपूर रस्त्यावर महाबळेश्वरपासून 15 किमीवर रामवरदायिनी मंदिर, पार अशी कमान असलेल्या डाव्या रस्त्याने चतुर्बेट आणि हातलोटला जाता येते.'
+    textHi: 'महाबळेश्वर-पोलादपूर सड़क पर महाबळेश्वर से 15 किमी पर रामवरदायिनी मंदिर, पार लिखी कमान वाली बाईं सड़क चतुर्बेट और हातलोट जाती है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/madhumakrandgad/', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: "A rough track from Chaturbet goes up to Ghonaspur, the village on the fort's machi; a jeep or motorbike can drive it."
+    textMr: 'चतुर्बेटहून घोणसपूर या माचीवरील गावापर्यंत कच्चा रस्ता आहे; त्यावरून जीप किंवा दुचाकी जाऊ शकते.'
+    textHi: 'चतुर्बेट से माची पर बसे घोणसपूर गाँव तक कच्ची सड़क है; उस पर जीप या दुपहिया जा सकती है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/madhumakrandgad/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'ST buses from Mahabaleshwar toward Chaturbet: to Dudhgaon at 14:30 and 17:00, to Kharoshi at 15:00 and to Valan at 18:00.'
+    textMr: 'महाबळेश्वरहून चतुर्बेटकडे एसटी बस: दुधगाव 14:30 आणि 17:00, खरोशी 15:00, वाळण 18:00.'
+    textHi: 'महाबळेश्वर से चतुर्बेट की ओर एसटी बसें: दुधगाव 14:30 और 17:00, खरोशी 15:00, वाळण 18:00.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Madhu', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Madhu', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'The Mahabaleshwar to Hatlot ST bus leaves at 5 pm, halts overnight at Hatlot and returns to Mahabaleshwar at 7 am.'
+    textMr: 'महाबळेश्वर-हातलोट एसटी संध्याकाळी 5 वाजता सुटते, रात्री हातलोटला थांबते आणि सकाळी 7 वाजता महाबळेश्वरला परत जाते.'
+    textHi: 'महाबळेश्वर-हातलोट एसटी शाम 5 बजे छूटती है, रात को हातलोट में रुकती है और सुबह 7 बजे महाबळेश्वर लौटती है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
+walk:
+  - hours: [1.5, 2]
+    covers: 'one way'
+    text: 'From Hatlot the forest path takes one and a half to two hours to the Mallikarjun temple in Ghonaspur.'
+    textMr: 'हातलोटहून जंगलातील वाटेने घोणसपूरच्या मल्लिकार्जुन मंदिरापर्यंत दीड ते दोन तास लागतात.'
+    textHi: 'हातलोट से जंगल के रास्ते घोणसपूर के मल्लिकार्जुन मंदिर तक डेढ़ से दो घंटे लगते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/madhumakrandgad/', checked: '2026-12-24' }
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'From the bus stop at the Ghonaspur turn it is a two hour walk along the track to Ghonaspur village.'
+    textMr: 'एसटीने घोणसपूर फाट्यावर उतरून रस्त्याने चालत घोणसपूर गावात जाण्यास 2 तास लागतात.'
+    textHi: 'एसटी से घोणसपूर फाटे पर उतरकर सड़क से पैदल घोणसपूर गाँव पहुँचने में 2 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
+  - hours: [0.5, 0.75]
+    covers: 'one way'
+    text: 'From the Mallikarjun temple in Ghonaspur the climb to the top takes half an hour to 45 minutes.'
+    textMr: 'घोणसपूरच्या मल्लिकार्जुन मंदिरापासून गडमाथ्यावर जाण्यास अर्धा ते पाऊण तास लागतो.'
+    textHi: 'घोणसपूर के मल्लिकार्जुन मंदिर से गढ़ के शिखर तक आधे से पौन घंटा लगता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madhu', checked: '2026-12-24' }
+checks:
+  - about: 'reach'
+    text: 'Distances differ: Trekshitiz has Chaturbet 37 km from Mahabaleshwar and the track to Ghonaspur 4 km; Durgbharari has 31 km and 6 km.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Madhu', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/madhumakrandgad/', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Madhu', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/madhumakrandgad/', checked: '2026-12-24' }
+  - about: 'food'
+    text: 'Only Wikipedia (unsourced section) says Ghonaspur villagers arrange stay and food for a charge; Trekshitiz lists food as nil.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Makrandgad', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Madhu', checked: '2026-12-24' }
+notFound: ['guide', 'stay base', 'station', 'airport', 'signal']

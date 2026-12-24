@@ -1,0 +1,88 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no water on the fort; it has no cistern or well inside, and the cistern in front of the gate is dry.'
+    textMr: 'किल्ल्यावर पाणी नाही; आत टाके किंवा विहीर नाही आणि दरवाजासमोरील टाके कोरडे आहे.'
+    textHi: 'किले पर पानी नहीं है; अंदर कोई टंकी या कुआँ नहीं है और दरवाज़े के सामने की टंकी सूखी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Purnagad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Purnagad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/purnagad/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Purnagad-fort', checked: '2026-12-24' }
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Purnagad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'base'
+    has: false
+    text: 'There is no arrangement for meals in Purnagad village.'
+    textMr: 'पूर्णगड गावात जेवणाची व्यवस्था नाही.'
+    textHi: 'पूर्णगड गाँव में खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Purnagad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Purnagad-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'किल्ल्यावर राहण्याची व्यवस्था नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Purnagad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Purnagad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'State transport buses run from Ratnagiri to Purnagad village, 25 km away.'
+    textMr: 'रत्नागिरीहून 25 किमीवरील पूर्णगड गावात एसटी बस जाते.'
+    textHi: 'रत्नागिरी से 25 किमी दूर पूर्णगड गाँव तक एसटी बस जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Purnagad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Purnagad is 25 km from Ratnagiri and 8 km from Pavas by road.'
+    textMr: 'पूर्णगड रत्नागिरीपासून 25 किमी आणि पावसपासून 8 किमीवर आहे.'
+    textHi: 'पूर्णगड रत्नागिरी से 25 किमी और पावस से 8 किमी दूर है.'
+    sources:
+      - { url: 'https://durgbharari.in/purnagad/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'In November 2026 the road to the fort was potholed and broken up, and hard going for two- and four-wheelers.'
+    textMr: 'नोव्हेंबर 2026 मध्ये किल्ल्याकडे जाणारा रस्ता खड्डेमय आणि उखडलेला होता; दुचाकी व चारचाकींना कसरत करावी लागत होती.'
+    textHi: 'नवंबर 2026 में किले की ओर जाने वाली सड़क गड्ढों से भरी और उखड़ी हुई थी; दुपहिया और चारपहिया वाहनों को मुश्किल होती थी.'
+    sources:
+      - { url: 'https://ratnagirikhabardar.com/news/122742/', checked: '2026-12-24' }
+      - { url: 'https://ratnagirikhabardar.com/news/122742/', checked: '2026-12-24' }
+walk:
+  - hours: [0.17, 0.17]
+    covers: 'one way'
+    text: 'From Purnagad village the stepped path reaches the fort in 10 minutes.'
+    textMr: 'पूर्णगड गावातून पायऱ्यांच्या वाटेने 10 मिनिटांत किल्ल्यावर पोहोचता येते.'
+    textHi: 'पूर्णगड गाँव से सीढ़ियों के रास्ते 10 मिनट में किले पर पहुँचा जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Purnagad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Purnagad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/purnagad/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'access', 'stay base', 'station', 'airport', 'signal']

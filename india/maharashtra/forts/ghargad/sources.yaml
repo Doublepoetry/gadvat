@@ -1,0 +1,94 @@
+water:
+  - at: 'top'
+    text: 'The tanks near the entrance gate on top hold drinkable water all 12 months.'
+    textMr: 'गडावरील प्रवेशद्वाराजवळील टाक्यांत 12 महिने पिण्यायोग्य पाणी असते.'
+    textHi: 'गढ़ के प्रवेशद्वार के पास की टंकियों में 12 महीने पीने लायक पानी रहता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/gadgada/', checked: '2026-12-24' }
+months:
+  best: [10, 5]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+rope:
+  needed: true
+  text: 'Two rock patches below the top, about 15-20 ft and 20-25 ft, need a rope and climbing gear; the way down is by rappel.'
+  textMr: 'माथ्याखालील दोन कातळटप्प्यांना (सुमारे 15-20 फूट आणि 20-25 फूट) दोर आणि गिर्यारोहण साहित्य लागते; उतरताना रॅपलिंग करावे लागते.'
+  textHi: 'चोटी के नीचे की दो चट्टानी चढ़ाइयों (लगभग 15-20 फुट और 20-25 फुट) पर रस्सी और पर्वतारोहण का सामान चाहिए; उतरना रैपलिंग से होता है.'
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+    - { url: 'https://durgbharari.in/gadgada/', checked: '2026-12-24' }
+    - { url: 'https://durgbharari.in/gadgada/', checked: '2026-12-24' }
+    - { url: 'https://durgbharari.in/gadgada/', checked: '2026-12-24' }
+guide:
+  needed: true
+  text: 'Guides in Gadgad Sangvi know the rock patches in detail; the page says to take their help.'
+  textMr: 'गडगड सांगवी गावात कातळटप्प्यांची पूर्ण माहिती असलेले वाटाडे आहेत; त्यांची मदत घ्यावी असे पान सांगते.'
+  textHi: 'गडगड सांगवी गाँव में चट्टानी चढ़ाइयों की पूरी जानकारी वाले गाइड हैं; पन्ना उनकी मदद लेने को कहता है.'
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    text: 'Bring your own food, or eat at the dhabas on the Mumbai-Nashik highway, 6 km from Gadgad Sangvi.'
+    textMr: 'जेवण स्वतः आणावे, किंवा गडगड सांगवीपासून 6 किमीवरील मुंबई-नाशिक महामार्गावरील धाब्यांवर जेवावे.'
+    textHi: 'खाना खुद लाएँ, या गडगड सांगवी से 6 किमी दूर मुंबई-नाशिक राजमार्ग के ढाबों पर खाएँ.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'The verandah of the school in Gadgad Sangvi sleeps 10.'
+    textMr: 'गडगड सांगवी गावातील शाळेच्या पडवीत 10 जण राहू शकतात.'
+    textHi: 'गडगड सांगवी गाँव के स्कूल के बरामदे में 10 लोग ठहर सकते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'The Hanuman temple halfway up the hill sleeps 10.'
+    textMr: 'किल्ल्याच्या अर्ध्या उंचीवरील हनुमान मंदिरात 10 जण राहू शकतात.'
+    textHi: 'किले की आधी ऊँचाई पर के हनुमान मंदिर में 10 लोग ठहर सकते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'There are hotels at Ghoti, 16 km from Gadgad Sangvi.'
+    textMr: 'गडगड सांगवीपासून 16 किमीवरील घोटी येथे हॉटेल आहेत.'
+    textHi: 'गडगड सांगवी से 16 किमी दूर घोटी में होटल हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Ghargad', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'ST buses run every hour from Nashik to Wadivhare; none goes on to Gadgad Sangvi, a 4 km walk.'
+    textMr: 'नाशिकहून वाडीव्हीरेला दर तासाला एसटी बस आहे; गडगड सांगवीला एसटी जात नाही, 4 किमी चालावे लागते.'
+    textHi: 'नाशिक से वाडीव्हीरे के लिए हर घंटे एसटी बस है; गडगड सांगवी तक बस नहीं जाती, 4 किमी पैदल चलना पड़ता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/gadgada/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'The Vaitarna turn-off is 18 km before Nashik on the Mumbai-Nashik highway; Wadivhare is 2 km in and a vehicle can go on to Gadgad Sangvi.'
+    textMr: 'मुंबई-नाशिक महामार्गावर नाशिकच्या अलीकडे 18 किमीवर वैतरणा फाटा; तिथून 2 किमीवर वाडीव्हीरे, आणि गाडी पुढे गडगड सांगवीपर्यंत जाते.'
+    textHi: 'मुंबई-नाशिक राजमार्ग पर नाशिक से 18 किमी पहले वैतरणा फाटा; वहाँ से 2 किमी पर वाडीव्हीरे, और गाड़ी आगे गडगड सांगवी तक जाती है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz (both languages) says the well near the Hanuman temple has water all year; Durgbharari says that well no longer exists and villagers have built a pond in its place.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/gadgada/', checked: '2026-12-24' }
+  - about: 'walk'
+    text: 'Trekshitiz and Durgbharari say 2 to 3 hours from Gadgad Sangvi to the top; Wikipedia says about an hour to the entrance gate.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gadgada', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/gadgada/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Ghargad', checked: '2026-12-24' }
+notFound: ['access', 'stay top', 'station', 'airport', 'signal']

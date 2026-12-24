@@ -1,0 +1,104 @@
+water:
+  - at: 'top'
+    text: 'A cistern right in front as you come up through the gate has drinking water all year.'
+    textMr: 'प्रवेशद्वारातून वर आल्यावर समोरच बारमाही पिण्याच्या पाण्याचे टाके आहे.'
+    textHi: 'प्रवेशद्वार से ऊपर आते ही सामने बारह महीने पीने के पानी का टांका है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hadsar-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Hadsar-fort', checked: '2026-12-24' }
+  - at: 'way'
+    text: 'There is a well where the climb leaves Hadsar village, and two rock-cut water cisterns are passed on the way up.'
+    textMr: 'हडसर गावातून चढ सुरू होतो तिथे एक विहीर आहे, आणि वाटेत कातळात खोदलेली पाण्याची दोन टाकी लागतात.'
+    textHi: 'हडसर गाँव से जहाँ चढ़ाई शुरू होती है वहाँ एक कुआँ है, और रास्ते में चट्टान में खुदे पानी के दो टांके मिलते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hadsar-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hadsar-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Hadsar-fort', checked: '2026-12-24' }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hadsar-fort',
+        checked: '2026-12-24'
+      }
+rope:
+  needed: true
+  text: 'On the second route, which has a 20 ft rock climb, go with experts who bring ropes and climbing gear; the main gate route is easy.'
+  textMr: 'दुसऱ्या वाटेवर 20 फुटी कातळचढाई आहे; तिथे गिर्यारोहण साहित्य आणि दोर असलेल्या तज्ज्ञांची मदत घ्यावी; मुख्य दरवाजाची वाट सोपी आहे.'
+  textHi: 'दूसरे रास्ते पर 20 फुट की चट्टानी चढ़ाई है; वहाँ पर्वतारोहण साधन और रस्सी वाले जानकारों की मदद लेनी चाहिए; मुख्य दरवाज़े का रास्ता आसान है.'
+  sources:
+    - { url: 'https://en.wikipedia.org/wiki/Hadsar', checked: '2026-12-24' }
+    - { url: 'https://en.wikipedia.org/wiki/Hadsar', checked: '2026-12-24' }
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hadsar-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort: bring your own.'
+    textMr: 'किल्ल्यावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hadsar-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Hadsar-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    text: 'The Mahadev temple on the fort holds 4 to 5 people, but rainwater collects inside it in the monsoon.'
+    textMr: 'गडावरील महादेवाच्या मंदिरात 4 ते 5 जण राहू शकतात, पण पावसाळ्यात मंदिरात पाणी साठते.'
+    textHi: 'गढ़ के महादेव मंदिर में 4 से 5 लोग रह सकते हैं, पर बरसात में मंदिर में पानी भर जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hadsar-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/hadsar/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Any bus from Junnar towards Nimgiri, Rajur, Kewada or Anjanawale reaches Hadsar village, in about 45 minutes.'
+    textMr: 'जुन्नरहून निमगिरी, राजूर, केवाडा किंवा अंजनावळेकडे जाणारी कोणतीही बस सुमारे 45 मिनिटांत हडसर गावी पोहोचवते.'
+    textHi: 'जुन्नर से निमगिरी, राजूर, केवाडा या अंजनावळे की ओर जाने वाली कोई भी बस लगभग 45 मिनट में हडसर गाँव पहुँचाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hadsar-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/hadsar/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Hadsar village is 13 km north-west of Junnar.'
+    textMr: 'हडसर गाव जुन्नरच्या वायव्येस 13 किमीवर आहे.'
+    textHi: 'हडसर गाँव जुन्नर के उत्तर-पश्चिम में 13 किमी पर है.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Hadsar', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'From Hadsar village to the fort, 1 hour.'
+    textMr: 'हडसर गावातून गडावर जाण्यास 1 तास.'
+    textHi: 'हडसर गाँव से गढ़ तक 1 घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hadsar-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/hadsar/', checked: '2026-12-24' }
+  - hours: [2.5, 2.5]
+    covers: 'whole route'
+    text: 'Walking around the whole fort takes two and a half hours.'
+    textMr: 'संपूर्ण किल्ला फिरायला अडीच तास लागतात.'
+    textHi: 'पूरा किला घूमने में ढाई घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/hadsar/', checked: '2026-12-24' }
+notFound: ['guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

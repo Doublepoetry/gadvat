@@ -1,0 +1,95 @@
+water:
+  - at: 'top'
+    text: 'There is drinking water on the fort.'
+    textMr: 'किल्ल्यावर पिण्याचे पाणी आहे.'
+    textHi: 'किले पर पीने का पानी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sitabuldi',
+          checked: '2026-12-24'
+        }
+access:
+  - kind: 'rule'
+    text: 'The Army holds the fort; visitors are let in only on 26 January, 1 May and 15 August.'
+    textMr: 'किल्ला लष्कराच्या ताब्यात आहे; पर्यटकांना फक्त 26 जानेवारी, 1 मे आणि 15 ऑगस्ट या दिवशीच प्रवेश मिळतो.'
+    textHi: 'किला सेना के पास है; पर्यटकों को केवल 26 जनवरी, 1 मई और 15 अगस्त को ही प्रवेश मिलता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sitabuldi', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sitabuldi', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/sitabardi/', checked: '2026-12-24' }
+  - kind: 'permit'
+    text: 'Identity proof is checked at the entry; in January 2026 entry was by the Army Recruiting Office gate opposite the railway station.'
+    textMr: 'प्रवेशावेळी ओळखपत्र तपासले जाते; जानेवारी 2026 मध्ये प्रवेश रेल्वे स्थानकासमोरील लष्कर भरती कार्यालयाच्या दारातून होता.'
+    textHi: 'प्रवेश पर पहचान पत्र जाँचा जाता है; जनवरी 2026 में प्रवेश रेलवे स्टेशन के सामने सेना भर्ती कार्यालय के द्वार से था.'
+    sources:
+      - {
+          url: 'https://www.nagpurtoday.in/nagpurs-sitabuldi-fort-to-remain-open-for-public-on-january-26/01211450',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/sitabardi/', checked: '2026-12-24' }
+  - kind: 'rule'
+    text: 'Mobile phones and cameras are not allowed inside the fort.'
+    textMr: 'किल्ल्याच्या आत मोबाईल फोन आणि कॅमेरा नेण्यास मनाई आहे.'
+    textHi: 'किले के अंदर मोबाइल फ़ोन और कैमरा ले जाना मना है.'
+    sources:
+      - { url: 'https://durgbharari.in/sitabardi/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sitabuldi',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sitabuldi',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'On the open days buses and rickshaws run to the fort from Nagpur railway station.'
+    textMr: 'खुल्या दिवशी नागपूर रेल्वे स्थानकापासून किल्ल्यापर्यंत बस आणि रिक्षा मिळतात.'
+    textHi: 'खुले दिनों में नागपुर रेलवे स्टेशन से किले तक बस और रिक्शा मिलते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/sitabardi/', checked: '2026-12-24' }
+station:
+  - text: 'The fort is close to Nagpur railway station.'
+    textMr: 'किल्ला नागपूर रेल्वे स्थानकापासून जवळ आहे.'
+    textHi: 'किला नागपुर रेलवे स्टेशन के पास है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sitabuldi',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sitabuldi', checked: '2026-12-24' }
+walk:
+  - hours: [2, 2]
+    covers: 'whole route'
+    text: 'Seeing the fort from the foot of the hill takes about two hours.'
+    textMr: 'पायथ्यापासून किल्ला पाहायला सुमारे 2 तास लागतात.'
+    textHi: 'नीचे से किला देखने में लगभग 2 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/sitabardi/', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'Hours on the open days: Trekshitiz says 9 am to 3 pm, the January 2026 press release said 9 am to 4 pm.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sitabuldi',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.nagpurtoday.in/nagpurs-sitabuldi-fort-to-remain-open-for-public-on-january-26/01211450',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'months', 'rope', 'guide', 'food base', 'stay base', 'airport', 'signal']

@@ -1,0 +1,26 @@
+access:
+  - kind: 'closure'
+    text: 'Vajragad and the Bhairavkhind saddle are held by the Indian Army and entry is fully banned; visitors cannot go up.'
+    textMr: 'वज्रगड आणि भैरवखिंड भारतीय सैन्याच्या ताब्यात असून तिथे जाण्यास पूर्ण बंदी आहे; पर्यटकांना वर जाता येत नाही.'
+    textHi: 'वज्रगड और भैरवखिंड भारतीय सेना के कब्ज़े में हैं और वहाँ जाना पूरी तरह मना है; पर्यटक ऊपर नहीं जा सकते.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Purandar-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/purandar/', checked: '2026-12-24' }
+      - { url: 'https://withsakhi.com/blog/purandar-fort-trek-guide/', checked: '2026-12-24' }
+notFound:
+  [
+    'water',
+    'months',
+    'rope',
+    'guide',
+    'food',
+    'stay',
+    'reach',
+    'station',
+    'airport',
+    'signal',
+    'walk'
+  ]

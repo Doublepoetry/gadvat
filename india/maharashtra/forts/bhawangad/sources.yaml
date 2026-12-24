@@ -1,0 +1,100 @@
+water:
+  - at: 'top'
+    text: 'The rock-cut tank in front of the citadel gate has drinking water all year.'
+    textMr: 'बालेकिल्ल्याच्या दरवाजासमोरील खोदीव टाक्यात बाराही महिने पिण्याचे पाणी असते.'
+    textHi: 'बालेकिल्ले के दरवाज़े के सामने की खुदी टंकी में बारहों महीने पीने का पानी रहता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhavangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/bhavangad/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhavangad-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Bhavangad-fort', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food is available on the fort.'
+    textMr: 'गडावर जेवणाची व्यवस्था नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhavangad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Kelve and Saphale have restaurants.'
+    textMr: 'केळवे आणि सफाळे येथे उपाहारगृहे आहेत.'
+    textHi: 'केळवे और सफाळे में भोजनालय हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Bhavangad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhavangad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'The Bhavangadeshwar temple on the fort can be used for a stay.'
+    textMr: 'गडावरील भवानगडेश्वर मंदिरात राहता येते.'
+    textHi: 'गढ़ के भवानगडेश्वर मंदिर में ठहरा जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhavangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Bhavangad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'From Saphale station take a Dativare bus to the Madhukarnagar stop; the fort is 1.5 km from there.'
+    textMr: 'सफाळे स्थानकातून दातिवरे बसने मधुकरनगर थांब्यावर उतरावे; तिथून भवानगड 1.5 किमी.'
+    textHi: 'सफाळे स्टेशन से दातिवरे की बस से मधुकरनगर पर उतरें; वहाँ से भवानगढ़ 1.5 किमी.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Bhavangad-fort', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'Six-seater rickshaws run from Saphale to Madhukarnagar and from Kelve station to Kelve village.'
+    textMr: 'सफाळेहून मधुकरनगरला आणि केळवे स्थानकाहून केळवे गावात सहा आसनी रिक्षा जातात.'
+    textHi: 'सफाळे से मधुकरनगर और केळवे स्टेशन से केळवे गाँव तक छह सीट वाले रिक्शा जाते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Bhavangad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhavangad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'From the square in Kelve village the left road crosses the Danda creek and passes Danda and Khatali to the fort, 3 km.'
+    textMr: 'केळवे गावातील चौकातून डावीकडचा रस्ता दांडा खाडी ओलांडून दांडा, खटाली मार्गे भवानगडाला जातो; अंतर 3 किमी.'
+    textHi: 'केळवे गाँव के चौक से बाईं सड़क दांडा खाड़ी पार कर दांडा, खटाली होकर भवानगढ़ जाती है; दूरी 3 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhavangad-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Kelve and Saphale on the Western Railway are equally far from the fort.'
+    textMr: 'पश्चिम रेल्वेवरील केळवे आणि सफाळे ही स्थानके भवानगडापासून सारख्याच अंतरावर आहेत.'
+    textHi: 'पश्चिम रेलवे के केळवे और सफाळे स्टेशन भवानगढ़ से बराबर दूरी पर हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhavangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Bhavangad-fort', checked: '2026-12-24' }
+walk:
+  - hours: [0.08, 0.08]
+    covers: 'one way'
+    text: 'From the main road up the unpaved track to the fort gate, 5 minutes.'
+    textMr: 'मुख्य रस्त्यावरून कच्च्या रस्त्याने गडाच्या दरवाजापर्यंत 5 मिनिटे लागतात.'
+    textHi: 'मुख्य सड़क से कच्चे रास्ते से गढ़ के दरवाज़े तक 5 मिनट लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/bhavangad/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhavangad-fort',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'access', 'stay base', 'airport', 'signal']

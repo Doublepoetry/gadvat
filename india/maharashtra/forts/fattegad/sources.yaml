@@ -1,0 +1,84 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no water in the fort.'
+    textMr: 'किल्ल्यात पाण्याची सोय नाही.'
+    textHi: 'किले में पानी की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Fattegad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Water is available in Harne village.'
+    textMr: 'हर्णे गावात पाणी मिळते.'
+    textHi: 'हर्णे गाँव में पानी मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Fattegad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Fattegad-fort', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food in the fort.'
+    textMr: 'किल्ल्यात जेवणाची सोय नाही.'
+    textHi: 'किले में खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Fattegad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Harne village has meals.'
+    textMr: 'हर्णे गावात जेवणाची सोय आहे.'
+    textHi: 'हर्णे गाँव में खाने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Fattegad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Fattegad-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay in the fort.'
+    textMr: 'किल्ल्यात राहण्याची सोय नाही.'
+    textHi: 'किले में ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Fattegad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Harne village has places to stay.'
+    textMr: 'हर्णे गावात राहण्याची सोय आहे.'
+    textHi: 'हर्णे गाँव में ठहरने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Fattegad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Fattegad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'From Mumbai go through Dapoli to Murud Harne; the Koli settlement on the rise by the Harne shore lies inside the fort.'
+    textMr: 'मुंबईहून दापोली मार्गे मुरुड हर्णेला जावे; हर्णेच्या किनाऱ्यावरील उंचवट्यावरची कोळी वस्ती किल्ल्यातच आहे.'
+    textHi: 'मुंबई से दापोली होकर मुरुड हर्णे जाएँ; हर्णे के किनारे टीले पर बसी कोळी बस्ती किले के भीतर ही है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Fattegad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Fattegad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'The fort is within walking distance of Harne town, and a wide motorable road leads to its entrance.'
+    textMr: 'किल्ला हर्णे गावातून चालत जाण्याच्या अंतरावर आहे आणि त्याच्या प्रवेशापर्यंत रुंद गाडीरस्ता आहे.'
+    textHi: 'किला हर्णे गाँव से पैदल दूरी पर है और उसके प्रवेश तक चौड़ी गाड़ी की सड़क है.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Fattegad', checked: '2026-12-24' }
+notFound: ['months', 'rope', 'guide', 'access', 'station', 'airport', 'signal', 'walk']

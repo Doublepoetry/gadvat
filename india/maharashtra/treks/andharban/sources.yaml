@@ -1,0 +1,127 @@
+food:
+  - at: 'top'
+    text: 'There are next to no food facilities along the trail; food for the whole walk has to be carried.'
+    textMr: 'वाटेवर खाण्याची सोय जवळजवळ नाही; संपूर्ण वाटचालीसाठी अन्न सोबत न्यावे लागते.'
+    textHi: 'रास्ते में खाने की व्यवस्था लगभग नहीं है; पूरी यात्रा के लिए खाना साथ ले जाना होता है.'
+    sources:
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'The start near Pimpri village is 70 to 75 km from central Pune, a 2 to 3 hour drive through Mulshi.'
+    textMr: 'पिंप्री गावाजवळील सुरुवात पुण्याच्या मध्यापासून 70 ते 75 किमी आहे; मुळशीमार्गे गाडीने 2 ते 3 तास.'
+    textHi: 'पिंप्री गाँव के पास की शुरुआत पुणे के केंद्र से 70 से 75 किमी है; मुळशी होकर गाड़ी से 2 से 3 घंटे.'
+    sources:
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'The start at Pimpri and the end at Bhira Dam are about 22 km apart by road, and taxis or shared transport there are scarce.'
+    textMr: 'पिंप्री येथील सुरुवात आणि भिरा धरणाजवळील शेवट यांत रस्त्याने सुमारे 22 किमी अंतर आहे आणि तिथे टॅक्सी किंवा शेअर वाहने फारशी मिळत नाहीत.'
+    textHi: 'पिंप्री की शुरुआत और भिरा बाँध के पास का अंत सड़क से लगभग 22 किमी दूर हैं और वहाँ टैक्सी या शेयर वाहन कम मिलते हैं.'
+    sources:
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go',
+          checked: '2026-12-24'
+        }
+signal:
+  - text: 'Mobile network coverage in the area is limited.'
+    textMr: 'या भागात मोबाइल नेटवर्क मर्यादित आहे.'
+    textHi: 'इस इलाके में मोबाइल नेटवर्क सीमित है.'
+    sources:
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [4, 7]
+    covers: 'whole route'
+    text: 'The 13 km from Pimpri village to the Bhira Dam backwaters takes between 4 and 7 hours.'
+    textMr: 'पिंप्री गाव ते भिरा धरणाच्या जलाशयापर्यंतच्या 13 किमीला 4 ते 7 तास लागतात.'
+    textHi: 'पिंप्री गाँव से भिरा बाँध के जलाशय तक के 13 किमी में 4 से 7 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'months'
+    text: 'A page says: July to December.'
+    sources:
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go',
+          checked: '2026-12-24'
+        }
+  - about: 'guide'
+    text: 'A page says: A trained local guide appointed by the Forest Department is compulsory for every visitor on the whole trail.'
+    sources:
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.mypunepulse.com/pune-andharban-trek-kundalika-valley-welcome-visitors-again-online-booking-made-mandatory/',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: 'A page says: A forest entry permit must be booked online in advance; there is no booking at the gate and entry is capped at 700 trekkers a day.'
+    sources:
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: 'A page says: Carry a printed booking receipt and a matching government photo ID; trekkers must be at least 16 years old.'
+    sources:
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: 'A page says: Entry is allowed only from 6 am to 11.30 am, and everyone must be out by 4.30 pm.'
+    sources:
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.mypunepulse.com/pune-andharban-trek-kundalika-valley-welcome-visitors-again-online-booking-made-mandatory/',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: 'A page says: The trail is closed on Mondays.'
+    sources:
+      - {
+          url: 'https://www.mypunepulse.com/pune-andharban-trek-kundalika-valley-welcome-visitors-again-online-booking-made-mandatory/',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: 'A page says: The 2026 season opened on 15 August 2026; the Forest Department may shut the trail for a time during heavy rain.'
+    sources:
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/planning-the-andharban-trek-heres-what-to-know-before-you-go',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: 'A page says: A refundable deposit of Rs 50 is taken for each plastic item carried in, returned when the item is brought back out.'
+    sources:
+      - {
+          url: 'https://www.mypunepulse.com/pune-andharban-trek-kundalika-valley-welcome-visitors-again-online-booking-made-mandatory/',
+          checked: '2026-12-24'
+        }
+notFound: ['water', 'rope', 'food base', 'stay', 'station', 'airport']

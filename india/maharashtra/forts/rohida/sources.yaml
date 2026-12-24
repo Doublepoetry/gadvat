@@ -1,0 +1,113 @@
+water:
+  - at: 'top'
+    text: 'Drinking water is available on the fort all year; of its eight tanks only the stepped underground one is drinkable.'
+    textMr: 'गडावर पिण्याचे पाणी बारमाही मिळते; आठ टाक्यांपैकी फक्त पायऱ्या असलेल्या भुयारी टाक्याचे पाणी पिण्यायोग्य आहे.'
+    textHi: 'गढ़ पर पीने का पानी साल भर मिलता है; आठ टाकों में से सिर्फ़ सीढ़ियों वाले भूमिगत टाके का पानी पीने लायक है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rohida-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rohida-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/rohida/', checked: '2026-12-24' }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rohida-fort',
+        checked: '2026-12-24'
+      }
+stay:
+  - at: 'top'
+    text: '5 to 7 people can sleep in the Rohidmalla temple on the fort, but not in the monsoon.'
+    textMr: 'गडावरील रोहीडमल्लच्या मंदिरात 5 ते 7 जण राहू शकतात, पण पावसाळ्यात मंदिरात राहता येत नाही.'
+    textHi: 'गढ़ के रोहीडमल्ल मंदिर में 5 से 7 लोग ठहर सकते हैं, पर बरसात में मंदिर में ठहरा नहीं जा सकता.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rohida-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rohida-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/rohida/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'ST buses run from Bhor to Bajarwadi, the base village.'
+    textMr: 'भोरहून पायथ्याच्या बाजारवाडी गावापर्यंत एसटी बस आहे.'
+    textHi: 'भोर से पायथे के बाजारवाडी गाँव तक एसटी बस है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rohida-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rohida-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/rohida/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'For the Ambawade route, ST buses run from Bhor to Ambawade, and a Pune, Bhor, Panval, Ambawade bus also runs.'
+    textMr: 'अंबवडे मार्गासाठी भोर ते अंबवडे एसटी आहे; पुणे-भोर-पानवळ-अंबवडे बसही आहे.'
+    textHi: 'अंबवडे मार्ग के लिए भोर से अंबवडे एसटी है; पुणे-भोर-पानवळ-अंबवडे बस भी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rohida-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Bajarwadi is 7 to 10 km south of Bhor, and Bhor is about 50 km from Pune.'
+    textMr: 'बाजारवाडी भोरच्या दक्षिणेस 7 ते 10 किमी आहे आणि भोर पुण्यापासून सुमारे 50 किमी आहे.'
+    textHi: 'बाजारवाडी भोर के दक्षिण में 7 से 10 किमी है और भोर पुणे से लगभग 50 किमी है.'
+    sources:
+      - { url: 'https://durgbharari.in/rohida/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/rohida/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rohida-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.75, 1]
+    covers: 'one way'
+    text: 'From behind the Bajarwadi school a clear path reaches the first gate in 45 minutes to 1 hour.'
+    textMr: 'बाजारवाडीच्या शाळेमागून ठळक पायवाटेने पाऊण ते एक तासात गडाच्या पहिल्या दरवाजापाशी पोहोचता येते.'
+    textHi: 'बाजारवाडी के स्कूल के पीछे से साफ़ पगडंडी से 45 मिनट से 1 घंटे में गढ़ के पहले दरवाज़े तक पहुँचते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rohida-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/rohida/', checked: '2026-12-24' }
+      - {
+          url: 'https://www.esakal.com/pune/rohideshwar-vichitragad-fort-fortification-collapse-pjp78',
+          checked: '2026-12-24'
+        }
+  - hours: [2.5, 2.5]
+    covers: 'one way'
+    text: 'From Ambawade, up the ridge east of the village, about 2.5 hours; this route is long and slippery.'
+    textMr: 'अंबवडे गावाच्या पूर्वेकडील दांडावरून सुमारे अडीच तास; ही वाट लांबची आणि निसरडी आहे.'
+    textHi: 'अंबवडे गाँव के पूर्व की धार से लगभग ढाई घंटे; यह रास्ता लंबा और फिसलन भरा है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rohida-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rohida-fort', checked: '2026-12-24' }
+checks:
+  - about: 'food'
+    text: 'Trekshitiz says Food: Nil / arrange your own; Wikipedia says the Bajarwadi fort restoration committee arranges stay and food at a cost; Durgbharari (2025) says the caretaker sometimes arranges meals at festivals.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rohida-fort', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Rohida_fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/rohida/', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'Old news. June 2021: Bhor taluka banned tourism on the fort during Covid. August 2023: the rampart by the main gate collapsed in rain and rubble blocked the footpath; the gram panchayat asked visitors to take care. No page says whether the path was cleared.'
+    sources:
+      - {
+          url: 'https://www.lokmat.com/pune/big-decision-bhor-administration-tourism-ban-raireshwar-rohideshwar-forts-avoid-congestion-a727/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://pudhari.news/ramparts-near-rohideshwar-fort-entrance-collapsed',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.esakal.com/pune/rohideshwar-vichitragad-fort-fortification-collapse-pjp78',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'food base', 'stay base', 'station', 'airport', 'signal']

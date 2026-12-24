@@ -1,0 +1,95 @@
+water:
+  - at: 'way'
+    text: 'A cistern on the plateau in front of the Tiwari settlement has drinking water all year.'
+    textMr: 'पठारावर तिवारी वस्तीसमोरील टाक्यात वर्षभर पिण्याचे पाणी असते.'
+    textHi: 'पठार पर तिवारी बस्ती के सामने की टंकी में साल भर पीने का पानी रहता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jawlya-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/jawalya/', checked: '2026-12-24' }
+months:
+  best: [9, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jawlya-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort; bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही; स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है; अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jawlya-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'The houses of the Tiwari settlement on the plateau below the fort take 4 to 5 people, or one can camp in the open.'
+    textMr: 'गडाखालच्या पठारावरील तिवारी वस्तीतील घरांत 4 ते 5 जण राहू शकतात किंवा उघड्यावर मुक्काम करता येतो.'
+    textHi: 'गढ़ के नीचे पठार पर तिवारी बस्ती के घरों में 4 से 5 लोग ठहर सकते हैं या खुले में डेरा डाल सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jawlya-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Jawlya-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/jawalya/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'A state bus from Vani reaches the pass 3 km beyond Babapur in half an hour.'
+    textMr: 'वणीहून एसटीने बाबापूरच्या पुढे 3 किमीवरील खिंडीत अर्ध्या तासात पोहोचता येते.'
+    textHi: 'वणी से राज्य परिवहन की बस बाबापूर से 3 किमी आगे की खिंड तक आधे घंटे में पहुँचाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jawlya-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jawlya-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'The forest department has a tourist shelter and parking at the pass where the climb starts.'
+    textMr: 'चढाई जिथून सुरू होते त्या खिंडीत वन विभागाने पर्यटक निवारा आणि वाहनतळ केला आहे.'
+    textHi: 'जहाँ से चढ़ाई शुरू होती है उस खिंड में वन विभाग ने पर्यटक आश्रय और पार्किंग बनाई है.'
+    sources:
+      - { url: 'https://durgbharari.in/jawalya/', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'From the pass beyond Babapur up to the plateau, about 1 hour.'
+    textMr: 'बाबापूरपुढील खिंडीतून पठारावर, सुमारे 1 तास.'
+    textHi: 'बाबापूर के आगे की खिंड से पठार तक, लगभग 1 घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jawlya-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/jawalya/', checked: '2026-12-24' }
+checks:
+  - about: 'rope'
+    text: "The two sites name the twin hills the other way round. Durgbharari's Javlya has a 20 ft cliff where the bolted rope must be used; Trekshitiz's Javlya is climbed by rock-cut steps to a gate, and it puts the rope cliff on Rawlya."
+    sources:
+      - { url: 'https://durgbharari.in/jawalya/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jawlya-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rawlya-fort',
+          checked: '2026-12-24'
+        }
+  - about: 'water'
+    text: 'Trekshitiz says no cistern on its Javlya is drinkable; Durgbharari says one cistern near the gate of its Javlya is. The sites may be describing different hills.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jawlya-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/jawalya/', checked: '2026-12-24' }
+notFound: ['guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

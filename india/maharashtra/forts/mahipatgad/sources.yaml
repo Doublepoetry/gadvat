@@ -1,0 +1,151 @@
+water:
+  - at: 'top'
+    text: 'The well near the Pareshwar temple on the fort has water all year.'
+    textMr: 'गडावरील पारेश्वर मंदिराजवळच्या विहिरीत बारमाही पाणी असते.'
+    textHi: 'गढ़ पर पारेश्वर मंदिर के पास के कुएँ में साल भर पानी रहता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahipatgad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/mahipatgad/', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Wadi Beldar, the base hamlet, runs short of water from December.'
+    textMr: 'पायथ्याच्या वाडी बेलदार गावात डिसेंबरपासून पाण्याची कमतरता भासते.'
+    textHi: 'तलहटी के वाडी बेलदार गाँव में दिसंबर से पानी की कमी रहती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipatgad-fort',
+          checked: '2026-12-24'
+        }
+months:
+  best: [10, 5]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipatgad-fort',
+        checked: '2026-12-24'
+      }
+guide:
+  needed: true
+  text: 'Do not explore the fort top without a local guide: the forest is dense and leopards and bears move in the area.'
+  textMr: 'वाटाड्याशिवाय गडमाथा फिरू नये: जंगल घनदाट आहे आणि या भागात बिबट्या व अस्वलांचा वावर आहे.'
+  textHi: 'स्थानीय मार्गदर्शक के बिना गढ़ का ऊपरी भाग न घूमें: जंगल घना है और इस इलाके में तेंदुए और भालू घूमते हैं.'
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipatgad-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://durgbharari.in/mahipatgad/', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    text: 'Meals and tea are available in Wadi Beldar, a hamlet of 10 to 12 houses.'
+    textMr: '10 ते 12 घरांच्या वाडी बेलदार वस्तीत जेवण आणि चहा मिळतो.'
+    textHi: '10 से 12 घरों की वाडी बेलदार बस्ती में खाना और चाय मिलती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/mahipatgad/', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'Trekkers can stay overnight in the Maruti temple at Wadi Beldar.'
+    textMr: 'वाडी बेलदार येथील मारुती मंदिरात रात्री मुक्काम करता येतो.'
+    textHi: 'वाडी बेलदार के मारुति मंदिर में रात को ठहरा जा सकता है.'
+    sources:
+      - { url: 'https://durgbharari.in/mahipatgad/', checked: '2026-12-24' }
+  - at: 'top'
+    text: 'The Pareshwar temple on the fort holds 20 to 30 people.'
+    textMr: 'गडावरील पारेश्वर मंदिरात 20 ते 30 जण राहू शकतात.'
+    textHi: 'गढ़ पर पारेश्वर मंदिर में 20 से 30 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahipatgad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Buses run from Khed to Wadi Jaitapur and from Khed to Dahiwali, which is about 1 hour away.'
+    textMr: 'खेडहून वाडी जैतापूर आणि दहिवली येथे बस जातात; खेड ते दहिवली सुमारे 1 तास लागतो.'
+    textHi: 'खेड से वाडी जैतापूर और दहिवली के लिए बसें जाती हैं; खेड से दहिवली करीब 1 घंटा लगता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahipatgad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipatgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'An unpaved road built in 2019 lets a jeep go from Wadi Jaitapur up to Wadi Beldar at the foot of the fort.'
+    textMr: '2019 मध्ये झालेल्या कच्च्या रस्त्याने जीप वाडी जैतापूरहून गडाच्या पायथ्याच्या वाडी बेलदारपर्यंत जाते.'
+    textHi: '2019 में बनी कच्ची सड़क से जीप वाडी जैतापूर से गढ़ की तलहटी के वाडी बेलदार तक जाती है.'
+    sources:
+      - { url: 'https://durgbharari.in/mahipatgad/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Private vehicles go from Khed via Wadi Jaitapur to Wadi Beldar; a 50-seat bus cannot climb beyond Wadi Jaitapur.'
+    textMr: 'खाजगी वाहन खेडहून वाडी जैतापूर मार्गे वाडी बेलदारपर्यंत जाते; 50 आसनी बस वाडी जैतापूरच्या पुढे चढू शकत नाही.'
+    textHi: 'निजी वाहन खेड से वाडी जैतापूर होकर वाडी बेलदार तक जाता है; 50 सीट की बस वाडी जैतापूर से आगे नहीं चढ़ सकती.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipatgad-fort',
+          checked: '2026-12-24'
+        }
+signal:
+  - text: 'A 2016 trek report found mobile signal across the whole Mahipatgad, Sumargad and Rasalgad area.'
+    textMr: '2016 च्या एका ट्रेक वृत्तांतानुसार महिपतगड, सुमारगड आणि रसाळगड या संपूर्ण भागात मोबाईलला रेंज मिळाली.'
+    textHi: '2016 के एक ट्रेक वृत्तांत के अनुसार महिपतगड, सुमारगड और रसाळगड के पूरे इलाके में मोबाइल सिग्नल मिला.'
+    sources:
+      - {
+          url: 'https://www.tripoto.com/maharashtra/trips/mahipat-sumar-rasal-forts-adventurous-trio-in-konkan-maharashtra-india-57ea03de3fb9a',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [4, 4]
+    covers: 'one way'
+    text: 'From Dahiwali village the worn path crosses two passes and reaches the fort top in 4 hours.'
+    textMr: 'दहिवली गावातून मळलेली वाट दोन खिंडी पार करून 4 तासांत गडमाथ्यावर पोहोचते.'
+    textHi: 'दहिवली गाँव से पगडंडी दो दर्रे पार करके 4 घंटे में गढ़ के ऊपर पहुँचती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahipatgad-fort', checked: '2026-12-24' }
+  - hours: [2, 3]
+    covers: 'one way'
+    text: 'On foot, Wadi Jaitapur to Wadi Beldar takes 2 to 3 hours.'
+    textMr: 'वाडी जैतापूर ते वाडी बेलदार चालत 2 ते 3 तास लागतात.'
+    textHi: 'वाडी जैतापूर से वाडी बेलदार पैदल 2 से 3 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahipatgad-fort', checked: '2026-12-24' }
+  - hours: [7, 8]
+    covers: 'one way'
+    text: 'From Rasalgad via Sumargad the fort is 7 to 8 hours away through thick forest where the path is easily lost.'
+    textMr: 'रसाळगडावरून सुमारगड मार्गे गड 7 ते 8 तासांवर आहे; दाट जंगलात वाट चुकण्याचा संभव आहे.'
+    textHi: 'रसाळगड से सुमारगड होकर गढ़ 7 से 8 घंटे दूर है; घने जंगल में रास्ता भटकने का डर रहता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahipatgad-fort', checked: '2026-12-24' }
+checks:
+  - about: 'walk'
+    text: 'Wadi Beldar to the top: Trekshitiz Marathi says 20 to 25 minutes; Trekshitiz English, Durgbharari and a 2016 trip report say one hour.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipatgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/mahipatgad/', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahipatgad-fort', checked: '2026-12-24' }
+  - about: 'food'
+    text: 'Trekshitiz English says "Food: Nil" without saying where; the Marathi page and Durgbharari say meals are available at Wadi Beldar. No page speaks of food on the top.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahipatgad-fort', checked: '2026-12-24' }
+notFound: ['rope', 'access', 'station', 'airport']

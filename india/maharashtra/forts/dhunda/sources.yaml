@@ -1,0 +1,87 @@
+water:
+  - at: 'top'
+    text: 'Drinking water is on the fort all year; of the two Devatake cisterns one is drinkable, the other mossy.'
+    textMr: 'गडावर बारमाही पिण्याचे पाणी आहे; देवटाके या दोन टाक्यांपैकी एकाचे पाणी पिण्यायोग्य, दुसऱ्यात शेवाळ.'
+    textHi: 'गढ़ पर साल भर पीने का पानी है; देवटाके की दो टंकियों में से एक का पानी पीने लायक है, दूसरी में काई.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dundha-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=dundha-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/dundha/', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'A hexagonal well behind the Dundheshwar temple at the foot gives drinking water.'
+    textMr: 'पायथ्याच्या दुंधेश्वर मंदिरामागील षटकोनी विहिरीचे पाणी पिण्यासाठी वापरतात.'
+    textHi: 'तलहटी के दुंधेश्वर मंदिर के पीछे के षट्कोणी कुएँ का पानी पीने के काम आता है.'
+    sources:
+      - { url: 'https://durgbharari.in/dundha/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dundha-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dundha-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=dundha-fort', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'The Dundheshwar temple and its ashram at the foot can take 10 to 15 people.'
+    textMr: 'पायथ्याचे दुंधेश्वर मंदिर आणि आश्रमात 10 ते 15 जण राहू शकतात.'
+    textHi: 'तलहटी के दुंधेश्वर मंदिर और आश्रम में 10 से 15 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dundha-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/dundha/', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'From Saundane junction, 3 km from Satana on the Malegaon road, Dundha is 20 km through Ajmer Saundane and Talwade.'
+    textMr: 'सटाणा-मालेगाव रस्त्यावर सटाण्यापासून 3 किमीवरील सौंदाणे फाट्याहून अजमेर सौंदाणे-तळवडे मार्गे दुंधा 20 किमी.'
+    textHi: 'सटाणा-मालेगाव सड़क पर सटाणा से 3 किमी दूर सौंदाणे फाटे से अजमेर सौंदाणे-तळवडे होकर दुंधा 20 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dundha-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'From Lakhmapur on the Satana-Malegaon road, 17 km from Satana and 22 km from Malegaon, the fort is 7 km.'
+    textMr: 'सटाणा-मालेगाव रस्त्यावरील लखमापूरहून (सटाण्यापासून 17, मालेगावपासून 22 किमी) किल्ला 7 किमी.'
+    textHi: 'सटाणा-मालेगाव सड़क के लखमापूर से (सटाणा से 17, मालेगाव से 22 किमी) किला 7 किमी.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=dundha-fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'An unpaved road beyond Dundha village leads to the Dundheshwar temple at the foot of the fort.'
+    textMr: 'दुंधा गावाच्या पुढे कच्चा रस्ता गडाच्या पायथ्याच्या दुंधेश्वर मंदिरापर्यंत जातो.'
+    textHi: 'दुंधा गाँव से आगे कच्ची सड़क गढ़ की तलहटी के दुंधेश्वर मंदिर तक जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dundha-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/dundha/', checked: '2026-12-24' }
+walk:
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'From the foot of the fort to the top, about 30 minutes.'
+    textMr: 'गडाच्या पायथ्यापासून माथ्यावर, सुमारे 30 मिनिटे.'
+    textHi: 'गढ़ की तलहटी से ऊपर तक, लगभग 30 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dundha-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/dundha/', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'access', 'food base', 'stay top', 'station', 'airport', 'signal']

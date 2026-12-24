@@ -1,0 +1,17 @@
+station:
+  - text: "Dockyard Road on the Harbour line; the hilltop garden on the fort's site is about 7 minutes' walk behind the station's east side."
+    textMr: 'हार्बर मार्गावरील डॉकयार्ड रोड स्थानक; किल्ल्याच्या जागेवरील टेकडीवरची बाग स्थानकाच्या पूर्व बाजूच्या मागे चालत सुमारे 7 मिनिटांवर आहे.'
+    textHi: 'हार्बर लाइन का डॉकयार्ड रोड स्टेशन; किले की जगह पर बना पहाड़ी का बाग़ स्टेशन के पूर्वी हिस्से के पीछे पैदल लगभग 7 मिनट पर है.'
+    sources:
+      - { url: 'https://durgbharari.in/mazgaon/', checked: '2026-12-24' }
+      - { url: 'https://groups.google.com/g/indiantreepix/c/DRM64MzVXvE', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'Garden hours come only from one visitor review (6 to 11 am and 6 to 9 pm); a listing is said to give 5 to 11 am and 4 to 9 pm. No official page found.'
+    sources:
+      - { url: 'https://sceneloc8.com/location/joseph-baptista-garden/', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'Free entry to the garden is stated only in one visitor review; no official page found.'
+    sources:
+      - { url: 'https://sceneloc8.com/location/joseph-baptista-garden/', checked: '2026-12-24' }
+notFound: ['water', 'months', 'rope', 'guide', 'food', 'stay', 'reach', 'airport', 'signal', 'walk']

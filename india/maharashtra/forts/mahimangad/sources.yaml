@@ -1,0 +1,121 @@
+water:
+  - at: 'way'
+    text: 'Of the three rock-cut cisterns below the ramparts on the way up from Mahimangad village, one holds drinkable water.'
+    textMr: 'महिमानगड गावातून चढताना तटाखालील खडकात खोदलेल्या तीन टाक्यांपैकी एका टाक्यात पिण्यायोग्य पाणी आहे.'
+    textHi: 'महिमानगड गाँव से चढ़ते समय परकोटे के नीचे चट्टान में खुदी तीन टंकियों में से एक में पीने लायक पानी है.'
+    sources:
+      - { url: 'https://durgbharari.in/mahimangad/', checked: '2026-12-24' }
+  - at: 'top'
+    text: 'Water is available on the fort in a renovated cistern.'
+    textMr: 'गडावर दुरुस्त केलेल्या टाक्यात पाणी मिळते.'
+    textHi: 'गढ़ पर मरम्मत की गई टंकी में पानी मिलता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahimangad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahimangad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'top'
+    text: 'The large rock-cut cistern on the slope past the Hanuman temple holds water that is not drinkable.'
+    textMr: 'हनुमान मंदिरापुढील उतारावरच्या खडकात खोदलेल्या मोठ्या टाक्यातील पाणी पिण्यायोग्य नाही.'
+    textHi: 'हनुमान मंदिर के आगे ढलान पर चट्टान में खुदी बड़ी टंकी का पानी पीने लायक नहीं है.'
+    sources:
+      - { url: 'https://durgbharari.in/mahimangad/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahimangad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Meals are available in Dahiwadi and Gondavale, and at restaurants along the Satara to Pandharpur highway.'
+    textMr: 'दहीवडी आणि गोंदवले गावात, तसेच सातारा-पंढरपूर महामार्गावरील उपाहारगृहांत जेवण मिळते.'
+    textHi: 'दहीवडी और गोंदवले गाँव में, और सातारा-पंढरपूर राजमार्ग के भोजनालयों में खाना मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahimangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahimangad-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is nowhere to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahimangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahimangad-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'The school in Mahimangad village can be used for a night stay.'
+    textMr: 'महिमानगड गावातील शाळेत राहण्याची सोय होऊ शकते.'
+    textHi: 'महिमानगड गाँव के विद्यालय में ठहरने की व्यवस्था हो सकती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahimangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahimangad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'The turn for Mahimangad village is on the Satara to Pandharpur road, 12 km past Pusegaon and 7 km before Dahiwadi.'
+    textMr: 'महिमानगड गावाचा फाटा सातारा-पंढरपूर रस्त्यावर पुसेगावच्या पुढे 12 किमी आणि दहीवडीच्या अलीकडे 7 किमी वर आहे.'
+    textHi: 'महिमानगड गाँव का मोड़ सातारा-पंढरपूर सड़क पर पुसेगाव से 12 किमी आगे और दहीवडी से 7 किमी पहले है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahimangad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'Satara buses running via Phaltan and Dahiwadi, and Satara to Pandharpur buses via Pusegaon, stop at the Mahimangad turn.'
+    textMr: 'फलटण-दहीवडी मार्गे सातारा जाणाऱ्या आणि सातारा-पुसेगाव मार्गे पंढरपूर जाणाऱ्या गाड्या महिमानगड फाट्यावर थांबतात.'
+    textHi: 'फलटण-दहीवडी होकर सातारा जाने वाली और सातारा से पुसेगाव होकर पंढरपूर जाने वाली बसें महिमानगड फाटे पर रुकती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahimangad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'A rickshaw from Dahiwadi reaches Shindi Budruk, 5.5 km away, where a second footpath to the fort starts.'
+    textMr: 'दहीवडीहून रिक्षाने 5.5 किमीवरील शिंदी बद्रुक गावात जाता येते; तिथून गडाची दुसरी पायवाट सुरू होते.'
+    textHi: 'दहीवडी से रिक्शा 5.5 किमी दूर शिंदी बद्रुक गाँव तक जाता है; वहाँ से गढ़ की दूसरी पगडंडी शुरू होती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahimangad-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'From the turn it is a 20 minute walk to Mahimangad village, and from the village about half an hour up to the fort.'
+    textMr: 'फाट्यावरून महिमानगड गावात चालत 20 मिनिटे, आणि गावातून गडावर सुमारे अर्धा तास लागतो.'
+    textHi: 'फाटे से महिमानगड गाँव तक पैदल 20 मिनट, और गाँव से गढ़ तक लगभग आधा घंटा लगता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahimangad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahimangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahimangad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/mahimangad/', checked: '2026-12-24' }
+checks:
+  - about: 'months'
+    text: 'Trekshitiz Marathi says July to March, Trekshitiz English says all the year.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahimangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahimangad-fort', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'access', 'station', 'airport', 'signal']

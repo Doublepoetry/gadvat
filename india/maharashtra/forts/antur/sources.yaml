@@ -1,0 +1,130 @@
+water:
+  - at: 'top'
+    text: 'There are tanks with drinking water on the fort; of the rock-cut tanks by the path, only one is fit to drink.'
+    textMr: 'गडावर पिण्याच्या पाण्याची टाकी आहेत; वाटेलगतच्या कातळकोरीव टाक्यांपैकी फक्त एकाचे पाणी पिण्यायोग्य आहे.'
+    textHi: 'गढ़ पर पीने के पानी की टंकियाँ हैं; रास्ते के पास की चट्टान में खुदी टंकियों में से केवल एक का पानी पीने लायक है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Antoor-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Antoor-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/antur/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Antoor-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort; bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही; स्वतःचे जेवण सोबत आणावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है; अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Antoor-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: '10 to 15 people can stay in the mosque on the fort.'
+    textMr: 'किल्ल्यावरील मशिदीत 10 ते 15 जण राहू शकतात.'
+    textHi: 'किले की मस्जिद में 10 से 15 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Antoor-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Antoor-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'State transport buses run from Kannad to Nagapur, 20 km; public transport goes no further than Nagapur.'
+    textMr: 'कन्नडहून 20 किमीवरील नागापूरपर्यंत एसटी बस मिळते; सार्वजनिक वाहतूक नागापूरच्या पुढे नाही.'
+    textHi: 'कन्नड से 20 किमी दूर नागापूर तक एसटी बस मिलती है; सार्वजनिक परिवहन नागापूर से आगे नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Antoor-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/antur/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'A bus runs from Chalisgaon to Nagad; beyond it buses are hard to get, so a private vehicle to Gopewadi is easier.'
+    textMr: 'चाळीसगाव ते नागद बस आहे; पुढे बस मिळणे कठीण असल्याने गोपेवाडीपर्यंत खाजगी वाहन सोयीचे.'
+    textHi: 'चाळीसगाव से नागद तक बस है; आगे बस मिलना कठिन है, इसलिए गोपेवाडी तक निजी वाहन सुविधाजनक है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Antoor-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Jeeps run from Kannad to Nagapur, 20 km.'
+    textMr: 'कन्नडहून 20 किमीवरील नागापूरला जीप मिळतात.'
+    textHi: 'कन्नड से 20 किमी दूर नागापूर के लिए जीप मिलती हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Antoor-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Antoor-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: "Outside the monsoon a vehicle can drive the Forest Department's rough road from Nagapur right up to the fort."
+    textMr: 'पावसाळा सोडून इतर वेळी वनखात्याच्या कच्च्या रस्त्याने नागापूरहून वाहन थेट किल्ल्यापर्यंत जाते.'
+    textHi: 'बरसात को छोड़कर बाकी समय वन विभाग की कच्ची सड़क से नागापूर से वाहन सीधे किले तक जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Antoor-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://marathwadatourism.com/antur-fort/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Nagapur is 92 km from Chhatrapati Sambhajinagar by way of Verul and Kannad, about 2.5 hours.'
+    textMr: 'नागापूर छत्रपती संभाजीनगरपासून वेरूळ-कन्नडमार्गे 92 किमी, सुमारे 2.5 तास.'
+    textHi: 'नागापूर छत्रपति संभाजीनगर से वेरूळ-कन्नड होकर 92 किमी, लगभग 2.5 घंटे.'
+    sources:
+      - { url: 'https://durgbharari.in/antur/', checked: '2026-12-24' }
+walk:
+  - hours: [2, 2.5]
+    covers: 'one way'
+    text: "On foot from Nagapur through Kolapur to the fort's first gate takes 2 to 2.5 hours."
+    textMr: 'नागापूरहून कोलापूरमार्गे चालत किल्ल्याच्या पहिल्या दरवाजापर्यंत 2 ते 2.5 तास लागतात.'
+    textHi: 'नागापूर से कोलापूर होकर पैदल किले के पहले दरवाज़े तक 2 से 2.5 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Antoor-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Antoor-fort', checked: '2026-12-24' }
+  - hours: [3, 3]
+    covers: 'one way'
+    text: 'The climb from Gopewadi to the fort takes 3 hours.'
+    textMr: 'गोपेवाडीतून चढून किल्ल्यावर जायला 3 तास लागतात.'
+    textHi: 'गोपेवाडी से चढ़कर किले तक 3 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Antoor-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Antoor-fort', checked: '2026-12-24' }
+  - hours: [1, 1.5]
+    covers: 'one way'
+    text: 'From the Maruti temple in Kaldari village a path with steps reaches the fort in 1 to 1.5 hours.'
+    textMr: 'काळदरी गावातील मारुती मंदिराजवळून पायऱ्यांची वाट 1 ते 1.5 तासांत किल्ल्यावर जाते.'
+    textHi: 'काळदरी गाँव के मारुती मंदिर के पास से सीढ़ियों वाला रास्ता 1 से 1.5 घंटे में किले पर पहुँचता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Antoor-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Antoor-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Antoor-fort',
+          checked: '2026-12-24'
+        }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

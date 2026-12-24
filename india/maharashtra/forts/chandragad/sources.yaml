@@ -1,0 +1,105 @@
+water:
+  - at: 'base'
+    text: 'Dhavale village has a hand pump a little way from the school.'
+    textMr: 'ढवळे गावात शाळेपासून थोड्या अंतरावर हातपंप आहे.'
+    textHi: 'ढवळे गाँव में स्कूल से कुछ दूरी पर हैंडपंप है.'
+    sources:
+      - { url: 'https://durgbharari.in/chandragad/', checked: '2026-12-24' }
+months:
+  best: [9, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chandragad(Dhavalgad)-fort',
+        checked: '2026-12-24'
+      }
+guide:
+  needed: true
+  text: 'A local guide from Dhavale is advised as far as the start of the main forest path if you do not know the way.'
+  textMr: 'वाट माहीत नसल्यास जंगलातील मुख्य वाट सुरू होईपर्यंत ढवळे गावातील वाटाड्या सोबत घेण्याचा सल्ला आहे.'
+  textHi: 'रास्ता मालूम न हो तो जंगल का मुख्य रास्ता शुरू होने तक ढवळे गाँव का मार्गदर्शक साथ लेने की सलाह है.'
+  sources:
+    - { url: 'https://durgbharari.in/chandragad/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chandragad(Dhavalgad)-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Villagers in Dhavale give meals for a charge; settle the price beforehand.'
+    textMr: 'ढवळे गावात गावकरी पैसे घेऊन जेवण देतात; दर आधी ठरवावा.'
+    textHi: 'ढवळे गाँव में गाँववाले पैसे लेकर खाना देते हैं; दाम पहले तय कर लें.'
+    sources:
+      - { url: 'https://durgbharari.in/chandragad/', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chandragad(Dhavalgad)-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'In Dhavale you can stay the night in the village, its temple or the school.'
+    textMr: 'ढवळे गावात, गावातील मंदिरात किंवा शाळेत रात्री राहता येते.'
+    textHi: 'ढवळे गाँव में, गाँव के मंदिर या स्कूल में रात को ठहरा जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chandragad(Dhavalgad)-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/chandragad/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'ST buses run from Poladpur to Umrath and to Dhavale; an evening bus to Dhavale halts there overnight and returns in the morning.'
+    textMr: 'पोलादपूरहून उमरठ आणि ढवळेसाठी एसटी बस आहेत; संध्याकाळची ढवळे बस रात्री गावात थांबून सकाळी परत जाते.'
+    textHi: 'पोलादपुर से उमरठ और ढवळे के लिए एसटी बसें हैं; शाम की ढवळे बस रात को गाँव में रुककर सुबह लौटती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chandragad(Dhavalgad)-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/chandragad/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'From Poladpur go 16 km to Umrath, then take the right fork for 7 km of rough tar road to Dhavale.'
+    textMr: 'पोलादपूरहून 16 किमी वर उमरठ; तिथून उजव्या फाट्याने खडबडीत डांबरी रस्त्याने 7 किमी वर ढवळे.'
+    textHi: 'पोलादपुर से 16 किमी पर उमरठ; वहाँ से दाएँ फाटे से ऊबड़-खाबड़ डामर सड़क पर 7 किमी पर ढवळे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chandragad(Dhavalgad)-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chandragad(Dhavalgad)-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'Dhavale village to the fort, about 2 hours.'
+    textMr: 'ढवळे गावातून चंद्रगडावर, सुमारे 2 तास.'
+    textHi: 'ढवळे गाँव से चंद्रगड तक, लगभग 2 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chandragad(Dhavalgad)-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/chandragad/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz says one tank on the fort has drinkable water; Durgbharari says none of the ten cisterns is potable and to fill up in the village.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chandragad(Dhavalgad)-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/chandragad/', checked: '2026-12-24' }
+notFound: ['rope', 'access', 'station', 'airport', 'signal']

@@ -1,0 +1,124 @@
+water:
+  - at: 'top'
+    text: 'A small pond near Kothi Darwaja has drinking water.'
+    textMr: 'कोठी दरवाजाजवळच्या छोट्या तळ्यात पिण्याचे पाणी आहे.'
+    textHi: 'कोठी दरवाज़े के पास के छोटे तालाब में पीने का पानी है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Torna-fort', checked: '2026-12-24' }
+  - at: 'way'
+    has: false
+    text: 'There is no water on the climb from Velhe.'
+    textMr: 'वेल्हेहून चढताना वाटेत पाणी नाही.'
+    textHi: 'वेल्हे से चढ़ते समय रास्ते में पानी नहीं है.'
+    sources:
+      - { url: 'https://durgbharari.in/torna/', checked: '2026-12-24' }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Torna-fort',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'hours'
+    text: 'Night stays on the fort are not allowed: the gates close at 5 pm and open again at 8 am.'
+    textMr: 'गडावर रात्री मुक्काम करण्यास मनाई आहे: दरवाजे संध्याकाळी 5 वाजता बंद होतात आणि सकाळी 8 वाजता उघडतात.'
+    textHi: 'गढ़ पर रात में रुकना मना है: दरवाज़े शाम 5 बजे बंद होते हैं और सुबह 8 बजे खुलते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/torna/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Torna_Fort', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Torna-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'Buses leave Swargate bus stand in Pune for Velhe every hour.'
+    textMr: 'पुण्याच्या स्वारगेट बस स्थानकातून वेल्हेसाठी दर तासाला बस सुटते.'
+    textHi: 'पुणे के स्वारगेट बस अड्डे से वेल्हे के लिए हर घंटे बस छूटती है.'
+    sources:
+      - { url: 'https://durgbharari.in/torna/', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'Jeeps run from Nasrapur to Velhe.'
+    textMr: 'नसरापूरहून वेल्हेला जाण्यासाठी जीप मिळतात.'
+    textHi: 'नसरापूर से वेल्हे के लिए जीप मिलती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Torna-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Turn off the Mumbai to Bangalore highway at Nasrapur, 36 km past Pune; Velhe is 29 km from there.'
+    textMr: 'मुंबई-बंगलोर महामार्ग पुण्यापुढे 36 किमीवर नसरापूर फाट्याला सोडावा; तिथून वेल्हे 29 किमी.'
+    textHi: 'मुंबई-बंगलोर राजमार्ग पुणे से 36 किमी आगे नसरापूर फाटे पर छोड़ें; वहाँ से वेल्हे 29 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Torna-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Torna-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'A motor road now climbs from Velhe to a small plateau below the fort; private vehicles can go that far, saving about half an hour.'
+    textMr: 'वेल्हेहून गडाखालच्या छोट्या पठारापर्यंत आता गाडीरस्ता आहे; खाजगी वाहने तिथपर्यंत जातात आणि सुमारे अर्धा तास वाचतो.'
+    textHi: 'वेल्हे से गढ़ के नीचे के छोटे पठार तक अब गाड़ी का रास्ता है; निजी वाहन वहाँ तक जाते हैं और लगभग आधा घंटा बचता है.'
+    sources:
+      - { url: 'https://durgbharari.in/torna/', checked: '2026-12-24' }
+walk:
+  - hours: [2, 2.5]
+    covers: 'one way'
+    text: 'Velhe to the fort takes 2 to 2.5 hours; from the plateau where the road ends, about 2 hours.'
+    textMr: 'वेल्हेहून गडावर जायला 2 ते 2.5 तास लागतात; रस्ता संपतो त्या पठारावरून सुमारे 2 तास.'
+    textHi: 'वेल्हे से गढ़ तक 2 से 2.5 घंटे लगते हैं; जहाँ सड़क खत्म होती है उस पठार से लगभग 2 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Torna-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Torna-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/torna/', checked: '2026-12-24' }
+  - hours: [6, 8]
+    covers: 'one way'
+    text: 'Coming over the ridge from Rajgad to Torna takes 6 to 8 hours.'
+    textMr: 'राजगडहून डोंगरधारेने तोरण्यावर यायला 6 ते 8 तास लागतात.'
+    textHi: 'राजगड से पहाड़ी धार के रास्ते तोरणा आने में 6 से 8 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Torna-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'water'
+    text: 'The tank by the Mengai temple: the Marathi page and Durgbharari (Khokad tank, perennial spring) say water all year; the English page says enough in winter and most sources dry up in summer.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Torna-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/torna/', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Torna-fort', checked: '2026-12-24' }
+  - about: 'stay'
+    text: 'Trekshitiz says 10 to 15 people can stay in the Mengai temple; Durgbharari (2025) and Wikipedia say overnight stays are prohibited.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Torna-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/torna/', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'News of 24 June 2025: Rajgad taluka banned trekking and entry to Torna from 22 June to 30 September 2025. That order has ended; whether it repeats each monsoon is not stated.'
+    sources:
+      - {
+          url: 'https://www.mypunepulse.com/tourism-ban-in-maharashtras-most-popular-taluka-for-3-months-forts-and-waterfalls-declared-no-entry-zone/',
+          checked: '2026-12-24'
+        }
+notFound: ['rope', 'guide', 'food base', 'stay base', 'station', 'airport', 'signal']

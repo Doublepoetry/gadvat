@@ -1,0 +1,88 @@
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: '30 to 40 people can stay in the dargah on the fort.'
+    textMr: 'गडावरील दर्ग्यात 30 ते 40 जण राहू शकतात.'
+    textHi: 'गढ़ की दरगाह में 30 से 40 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/chandan/', checked: '2026-12-24' }
+  - at: 'base'
+    has: false
+    text: 'The area around the fort has no good hotel or resort.'
+    textMr: 'गडाजवळ चांगली हॉटेल किंवा रिसॉर्ट नाहीत.'
+    textHi: 'गढ़ के पास अच्छे होटल या रिसॉर्ट नहीं हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Chandan_Fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'State buses run to Kikali from both Wai and Satara; Belmachi village is close to Kikali.'
+    textMr: 'वाई आणि सातारा या दोन्ही ठिकाणांहून किकलीला एसटी बस आहेत; बेलमाची गाव किकलीजवळच आहे.'
+    textHi: 'वाई और सातारा दोनों जगहों से किकली के लिए एसटी बसें हैं; बेलमाची गाँव किकली के पास ही है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=Chandan-Vandan-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Leave the Pune to Satara road at Bhuinj for Kikali; Belmachi, at the foot of the fort, is about 100 km from Pune this way.'
+    textMr: 'पुणे-सातारा मार्ग भुईंज येथे सोडून किकलीकडे जावे; गडाच्या पायथ्याचे बेलमाची या मार्गाने पुण्यापासून सुमारे 100 किमी आहे.'
+    textHi: 'पुणे-सातारा मार्ग भुईंज पर छोड़कर किकली की ओर जाएँ; गढ़ की तलहटी का बेलमाची इस रास्ते से पुणे से लगभग 100 किमी है.'
+    sources:
+      - { url: 'https://durgbharari.in/chandan/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=Chandan-Vandan-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'From the Ibrahimpur (Banwadi) side the stepped path takes about 1 hour from the base to the ruined gate.'
+    textMr: 'इब्राहिमपूर (बनवडी) बाजूने पायऱ्यांच्या वाटेने पायथ्यापासून पडक्या दरवाजापर्यंत सुमारे 1 तास लागतो.'
+    textHi: 'इब्राहिमपुर (बनवडी) की ओर से सीढ़ियों वाले रास्ते से तलहटी से टूटे दरवाज़े तक लगभग 1 घंटा लगता है.'
+    sources:
+      - { url: 'https://durgbharari.in/chandan/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Chandan_Fort', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz: drinking water only in the monsoon, otherwise none. Durgbharari: the well behind the dargah holds drinking water from the monsoon till March. Wikipedia: no good potable water.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/chandan/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Chandan_Fort', checked: '2026-12-24' }
+  - about: 'walk'
+    text: 'From Belmachi: Trekshitiz says 2.5 to 3 hours; Durgbharari says 1 hour to the col plus half an hour, 1.5 hours in all.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/chandan/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'station', 'airport', 'signal']

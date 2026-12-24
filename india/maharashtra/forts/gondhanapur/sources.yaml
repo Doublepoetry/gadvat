@@ -1,0 +1,80 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no water supply on the fort.'
+    textMr: 'गडावर पाण्याची सोय नाही.'
+    textHi: 'गढ़ पर पानी की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gondhanpur',
+          checked: '2026-12-24'
+        }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gondhanpur',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'base'
+    text: 'Shegaon town has many places to eat.'
+    textMr: 'शेगाव शहरात जेवणासाठी अनेक हॉटेले आहेत.'
+    textHi: 'शेगाव शहर में खाने के लिए कई होटल हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gondhanpur',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'base'
+    text: 'The nearest stay is in Shegaon.'
+    textMr: 'राहण्याची सोय शेगाव येथे आहे.'
+    textHi: 'ठहरने की व्यवस्था शेगाव में है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gondhanpur',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'From Khamgaon, 7 km away, state buses and rickshaws go to Gondhanapur.'
+    textMr: '7 किमीवरील खामगावहून एसटी बस किंवा रिक्षाने गोंधनापूरला जाता येते.'
+    textHi: '7 किमी दूर खामगाव से एसटी बस या रिक्शा से गोंधनापूर जाया जा सकता है.'
+    sources:
+      - { url: 'https://durgbharari.in/gondhanapur/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'A private vehicle from Shegaon covers the 25 km to Gondhanapur.'
+    textMr: 'शेगावहून खाजगी वाहनाने 25 किमीवरील गोंधनापूरला जाता येते.'
+    textHi: 'शेगाव से निजी वाहन से 25 किमी दूर गोंधनापूर जाया जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gondhanpur',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Shegaon station on the Mumbai to Nagpur line is 25 km from Gondhanapur.'
+    textMr: 'मुंबई-नागपूर लोहमार्गावरील शेगाव स्थानक गोंधनापूरपासून 25 किमीवर आहे.'
+    textHi: 'मुंबई-नागपुर रेलमार्ग का शेगाव स्टेशन गोंधनापूर से 25 किमी दूर है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gondhanpur',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gondhanpur',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.08, 0.08]
+    covers: 'one way'
+    text: 'From the bus stop in the village it is a five-minute walk to the east gate of the outer fort.'
+    textMr: 'गावातील बस थांब्यापासून बाहेरील कोटाच्या पूर्वेकडील दरवाजापर्यंत 5 मिनिटे चालावे लागते.'
+    textHi: 'गाँव के बस स्टॉप से बाहरी कोट के पूर्वी दरवाज़े तक 5 मिनट पैदल चलना होता है.'
+    sources:
+      - { url: 'https://durgbharari.in/gondhanapur/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gondhanpur',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'access', 'food top', 'stay top', 'airport', 'signal']

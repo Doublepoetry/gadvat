@@ -1,0 +1,101 @@
+water:
+  - at: 'top'
+    text: 'The rock-cut cave right of the second gate and the cave on the left near the gorge hold drinking water.'
+    textMr: 'दुसऱ्या दरवाजाच्या उजवीकडील कातळातील गुहेत आणि खिंडीजवळ डावीकडच्या गुहेत पिण्याच्या पाण्याचे टाके आहे.'
+    textHi: 'दूसरे दरवाज़े के दाईं ओर की चट्टान की गुफा में और घाटी के पास बाईं गुफा में पीने के पानी का टाँका है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pisol-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=pisol-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/pisol/', checked: '2026-12-24' }
+  - at: 'way'
+    text: 'Two rock-cut water tanks lie on the trail a little above the Maruti idol; the pages do not say if it is drinkable.'
+    textMr: 'मारुतीच्या मूर्तीपासून थोडे वर वाटेवर कातळात कोरलेली दोन पाण्याची टाकी आहेत; पाणी पिण्यायोग्य आहे का ते सांगितलेले नाही.'
+    textHi: 'मारुति की मूर्ति से थोड़ा ऊपर रास्ते पर चट्टान में खुदी पानी की दो टंकियाँ हैं; पानी पीने लायक है या नहीं, यह नहीं बताया गया.'
+    sources:
+      - { url: 'https://durgbharari.in/pisol/', checked: '2026-12-24' }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pisol-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food is available: bring your own.'
+    textMr: 'जेवणाची सोय नाही: स्वतःचे जेवण सोबत आणावे.'
+    textHi: 'खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=pisol-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pisol-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'The rock-cut caves right of the second gate sleep 5 to 10 people.'
+    textMr: 'दुसऱ्या दरवाजाच्या उजवीकडील कातळातील गुहांमध्ये 5 ते 10 जणांना राहता येते.'
+    textHi: 'दूसरे दरवाज़े के दाईं ओर की चट्टान की गुफाओं में 5 से 10 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pisol-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=pisol-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'ST buses run from Taharabad to Jaykheda, 8 km on the Malegaon road; Wadi Pisol is 5 km beyond Jaykheda.'
+    textMr: 'ताहराबादहून मालेगाव रस्त्यावरील 8 किमीवरच्या जायखेड्याला एसटी मिळते; जायखेड्यापासून वाडी पिसोळ 5 किमी.'
+    textHi: 'ताहराबाद से मालेगाव रोड पर 8 किमी दूर जायखेडा के लिए एसटी मिलती है; जायखेडा से वाडी पिसोळ 5 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pisol-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pisol-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/pisol/', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'Six-seater shared vehicles run from Taharabad to Jaykheda and from Jaykheda to Wadi Pisol; if none comes, walk the 5 km.'
+    textMr: 'ताहराबादहून जायखेडा व जायखेड्याहून वाडी पिसोळपर्यंत सहा आसनी गाड्या मिळतात; गाडी न मिळाल्यास 5 किमी चालावे लागते.'
+    textHi: 'ताहराबाद से जायखेडा और जायखेडा से वाडी पिसोळ तक छह सीटों वाली गाड़ियाँ मिलती हैं; गाड़ी न मिले तो 5 किमी पैदल चलना पड़ता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pisol-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=pisol-fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Taharabad is 105 km from Nashik through Satana; private vehicles can drive past Wadi Pisol to the Maruti temple at the foot.'
+    textMr: 'नाशिकहून सटाणामार्गे ताहराबाद 105 किमी; खासगी वाहनाने वाडी पिसोळच्या पुढे पायथ्याच्या मारुती मंदिरापर्यंत जाता येते.'
+    textHi: 'नाशिक से सटाणा होकर ताहराबाद 105 किमी; निजी वाहन से वाडी पिसोळ के आगे तलहटी के मारुति मंदिर तक जा सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pisol-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pisol-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/pisol/', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'From the Maruti temple at the foot to the fort plateau takes about an hour; the first gate comes after 45 minutes.'
+    textMr: 'पायथ्याच्या मारुती मंदिरापासून गडाच्या पठारावर पोहोचण्यास सुमारे 1 तास लागतो; पहिला दरवाजा पाऊण तासात येतो.'
+    textHi: 'तलहटी के मारुति मंदिर से किले के पठार तक लगभग 1 घंटा लगता है; पहला दरवाज़ा पौन घंटे में आता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pisol-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/pisol/', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=pisol-fort', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

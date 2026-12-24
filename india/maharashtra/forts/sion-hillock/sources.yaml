@@ -1,0 +1,43 @@
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sion', checked: '2026-12-24' }
+access:
+  - kind: 'fee'
+    text: 'Entry is free.'
+    textMr: 'प्रवेश विनामूल्य आहे.'
+    textHi: 'प्रवेश निःशुल्क है.'
+    sources:
+      - { url: 'https://nandinireviews.blogspot.com/2026/06/', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'Nehru Garden lies at the foot; stairways climb to the fort from both the north and the south side.'
+    textMr: 'पायथ्याशी नेहरू उद्यान आहे; उत्तर आणि दक्षिण अशा दोन्ही बाजूंनी किल्ल्यावर जाण्यासाठी पायऱ्या आहेत.'
+    textHi: 'नीचे नेहरू उद्यान है; उत्तर और दक्षिण दोनों ओर से किले पर जाने की सीढ़ियाँ हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/shiv-sion/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/shiv-sion/', checked: '2026-12-24' }
+station:
+  - text: 'Sion station on the Central line is the station for the fort; leave on the east side.'
+    textMr: 'मध्य रेल्वेचे शीव (सायन) स्थानक किल्ल्यासाठी जवळचे आहे; पूर्व बाजूला उतरावे.'
+    textHi: 'मध्य रेलवे का शीव (सायन) स्टेशन किले के लिए है; पूर्व की ओर उतरें.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sion', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/shiv-sion/', checked: '2026-12-24' }
+walk:
+  - hours: [0.08, 0.08]
+    covers: 'one way'
+    text: 'From the east side of Sion station it is about a 5 minute walk, across the highway, to the foot of the fort.'
+    textMr: 'शीव (सायन) स्थानकाच्या पूर्व बाजूपासून महामार्ग ओलांडून किल्ल्याच्या पायथ्यापर्यंत सुमारे 5 मिनिटे चालावे लागते.'
+    textHi: 'शीव (सायन) स्टेशन की पूर्व ओर से राजमार्ग पार करके किले के नीचे तक लगभग 5 मिनट पैदल.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sion', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sion', checked: '2026-12-24' }
+      - { url: 'https://nandinireviews.blogspot.com/2026/06/', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'A June 2026 visitor blog found the fort shut from 12 to 3 pm, open in the morning and from 3 pm to about 8 pm; search listings give other hours. No official page found.'
+    sources:
+      - { url: 'https://nandinireviews.blogspot.com/2026/06/', checked: '2026-12-24' }
+      - { url: 'https://nandinireviews.blogspot.com/2026/06/', checked: '2026-12-24' }
+notFound: ['water', 'rope', 'guide', 'food', 'stay', 'airport', 'signal']

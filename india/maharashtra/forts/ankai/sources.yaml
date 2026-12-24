@@ -1,0 +1,104 @@
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ankai-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'base'
+    text: 'Meals are available on the Manmad to Aurangabad highway.'
+    textMr: 'मनमाड-औरंगाबाद महामार्गावर जेवणाची सोय होते.'
+    textHi: 'मनमाड-औरंगाबाद राजमार्ग पर खाना मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ankai-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Ankai_Fort', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'There are hotels in Manmad.'
+    textMr: 'मनमाडमध्ये हॉटेल्स आहेत.'
+    textHi: 'मनमाड में होटल हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Ankai_Fort', checked: '2026-12-24' }
+  - at: 'top'
+    has: false
+    text: 'There is no arrangement to stay on the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ankai-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'From Manmad take a state bus towards Yeola or Aurangabad, get off at the Ankai village turn-off and walk 1 km to the base.'
+    textMr: 'मनमाडहून येवला किंवा औरंगाबादकडे जाणाऱ्या एसटीने अंकाई गावाच्या फाट्यावर उतरून 1 किमी चालत पायथ्याशी जाता येते.'
+    textHi: 'मनमाड से येवला या औरंगाबाद की ओर जाने वाली एसटी से अंकाई गाँव के फाटे पर उतरकर 1 किमी पैदल तलहटी तक पहुँचा जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ankai-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Ankai village is 10 km from Manmad on the Manmad to Aurangabad road; a private vehicle can go from the village school to the base.'
+    textMr: 'मनमाड-औरंगाबाद रस्त्यावर मनमाडपासून 10 किमीवर अंकाई गाव आहे; गावातील शाळेजवळून पायथ्यापर्यंत खाजगी वाहन जाते.'
+    textHi: 'मनमाड-औरंगाबाद सड़क पर मनमाड से 10 किमी पर अंकाई गाँव है; गाँव के स्कूल के पास से तलहटी तक निजी वाहन जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ankai-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Ankai Killa station is 2 km from the fort but only passenger trains stop there; Manmad junction is 10 km from Ankai village.'
+    textMr: 'अंकाई किल्ला स्थानक किल्ल्यापासून 2 किमीवर आहे, पण तिथे फक्त पॅसेंजर गाड्या थांबतात; मनमाड जंक्शन अंकाई गावापासून 10 किमी आहे.'
+    textHi: 'अंकाई किल्ला स्टेशन किले से 2 किमी पर है, पर वहाँ केवल पैसेंजर गाड़ियाँ रुकती हैं; मनमाड जंक्शन अंकाई गाँव से 10 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ankai-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/ankai/', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'From the base of the fort to the top, about 1 hour.'
+    textMr: 'किल्ल्याच्या पायथ्यापासून वर पोहोचायला सुमारे 1 तास.'
+    textHi: 'किले की तलहटी से ऊपर पहुँचने में लगभग 1 घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ankai-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'From Ankai village up the stepped path to the entrance gate of the fort, about half an hour.'
+    textMr: 'अंकाई गावातून पायऱ्यांच्या वाटेने किल्ल्याच्या प्रवेशद्वारापर्यंत सुमारे अर्धा तास.'
+    textHi: 'अंकाई गाँव से सीढ़ियों के रास्ते किले के प्रवेश द्वार तक लगभग आधा घंटा.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Ankai_Fort', checked: '2026-12-24' }
+  - hours: [2, 2]
+    covers: 'whole route'
+    text: 'A round of the whole of Ankai fort takes about 2 hours.'
+    textMr: 'संपूर्ण अंकाई किल्ला फिरून पाहायला सुमारे 2 तास लागतात.'
+    textHi: 'पूरा अंकाई किला घूमकर देखने में लगभग 2 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/ankai/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz says there is no water on the fort; Durgbharari (2020) says a rock-cut tank near the Agastya cave is used for drinking on the fort.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ankai-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/ankai/', checked: '2026-12-24' }
+  - about: 'water'
+    text: 'Trekshitiz lists no water at all; Durgbharari (2020) says the pillared tank in a small cave by the ramparts in the col below Ankai has drinkable water.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=ankai-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/ankai/', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'access', 'food top', 'airport', 'signal']

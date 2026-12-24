@@ -1,0 +1,91 @@
+water:
+  - at: 'top'
+    text: 'The fort has many rock-cut cisterns; the one on the north-east side has drinkable water.'
+    textMr: 'गडावर कातळात कोरलेली अनेक टाकी आहेत; ईशान्य बाजूच्या टाक्यातील पाणी पिण्यायोग्य आहे.'
+    textHi: 'गढ़ पर चट्टान में कटी कई टंकियाँ हैं; उत्तर-पूर्व की टंकी का पानी पीने योग्य है.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Surgad', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=surgad-fort',
+          checked: '2026-12-24'
+        }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=surgad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'base'
+    has: false
+    text: 'No food in Gherasurgad; there are many eating places in Kolad and on the Mumbai to Goa highway.'
+    textMr: 'घेरासुरगडमध्ये जेवणाची सोय नाही; कोलाडमध्ये आणि मुंबई-गोवा महामार्गावर भरपूर भोजनालये आहेत.'
+    textHi: 'घेरासुरगड में खाने की व्यवस्था नहीं; कोलाड में और मुंबई-गोवा राजमार्ग पर बहुत से भोजनालय हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=surgad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'No place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=surgad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'The Hanuman temple in Gherasurgad village can be used to rest at night.'
+    textMr: 'घेरासुरगड गावातील हनुमान मंदिरात रात्री विश्रांती घेता येते.'
+    textHi: 'घेरासुरगड गाँव के हनुमान मंदिर में रात को आराम किया जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=surgad-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'Turn left at Khamb, 13 km past Nagothane on the Mumbai to Goa road; the road goes via Vaijanath to Gherasurgad at the foot.'
+    textMr: 'मुंबई-गोवा मार्गावर नागोठण्यापुढे 13 किमीवरील खांब गावातून डावीकडे वळावे; रस्ता वैजनाथमार्गे पायथ्याच्या घेरासुरगड गावात जातो.'
+    textHi: 'मुंबई-गोवा मार्ग पर नागोठणे से 13 किमी आगे खांब गाँव से बाएँ मुड़ें; सड़क वैजनाथ होकर पायथे के घेरासुरगड गाँव जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=surgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=surgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'From Pune come by the Tamhini ghat to Kolad; Khamb is 7.5 km from Kolad.'
+    textMr: 'पुण्याहून ताम्हिणी घाटमार्गे कोलाड गाठावे; कोलाडहून खांब 7.5 किमी आहे.'
+    textHi: 'पुणे से ताम्हिणी घाट होकर कोलाड पहुँचें; कोलाड से खांब 7.5 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=surgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'The road from Khamb to Gherasurgad is paved; without your own vehicle that stretch is walked.'
+    textMr: 'खांब ते घेरासुरगड पक्का रस्ता आहे; स्वतःचे वाहन नसल्यास हे अंतर चालत जावे लागते.'
+    textHi: 'खांब से घेरासुरगड तक पक्की सड़क है; अपनी गाड़ी न हो तो यह दूरी पैदल तय करनी पड़ती है.'
+    sources:
+      - { url: 'https://durgbharari.in/surgad/', checked: '2026-12-24' }
+walk:
+  - hours: [1.5, 1.5]
+    covers: 'one way'
+    text: 'Gherasurgad village to the fort, about 1.5 hours; the gate at the head of the gorge is about 1 hour from the village.'
+    textMr: 'घेरासुरगड गावातून गडावर सुमारे 1.5 तास; घळीच्या वरचा दरवाजा गावातून सुमारे 1 तासावर.'
+    textHi: 'घेरासुरगड गाँव से गढ़ तक लगभग 1.5 घंटे; घळी के ऊपर का दरवाज़ा गाँव से लगभग 1 घंटे पर.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=surgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/surgad/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'access', 'food top', 'station', 'airport', 'signal']

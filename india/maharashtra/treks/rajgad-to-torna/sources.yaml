@@ -1,0 +1,120 @@
+water:
+  - at: 'way'
+    has: false
+    text: "There is no water on the ridge between Rajgad and Torna, and none on Torna's Budhla machi."
+    textMr: 'राजगड आणि तोरणा यांमधील डोंगरधारेवर पाणी नाही; तोरण्याच्या बुधला माचीवरही नाही.'
+    textHi: 'राजगड और तोरणा के बीच की पहाड़ी धार पर पानी नहीं है; तोरणा की बुधला माची पर भी नहीं.'
+    sources:
+      - {
+          url: 'https://www.tripoto.com/maharashtra/trips/this-range-trek-in-maharashtra-will-give-you-a-real-feel-of-rustic-western-ghats-5c6c456faf1fc',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://www.oocities.org/trekforts/f_rajtor.html', checked: '2026-12-24' }
+  - at: 'top'
+    text: 'On Rajgad, drinking water is on Padmavati machi.'
+    textMr: 'राजगडावर पद्मावती माचीवर पिण्याचे पाणी आहे.'
+    textHi: 'राजगड पर पद्मावती माची पर पीने का पानी है.'
+    sources:
+      - { url: 'https://www.oocities.org/trekforts/f_rajtor.html', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    text: 'On Rajgad villagers bring meals up to the fort to order; there is no food on Torna.'
+    textMr: 'राजगडावर गावकरी मागणीनुसार जेवण गडावर आणून देतात; तोरण्यावर जेवणाची सोय नाही.'
+    textHi: 'राजगड पर गाँववाले माँगने पर खाना गढ़ पर ले आते हैं; तोरणा पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://www.oocities.org/trekforts/f_rajtor.html', checked: '2026-12-24' }
+      - { url: 'https://www.oocities.org/trekforts/f_rajtor.html', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Food is available in Gunjavane, Vajeghar and Velhe villages.'
+    textMr: 'गुंजवणे, वाजेघर आणि वेल्हे गावांत जेवण मिळते.'
+    textHi: 'गुंजवणे, वाजेघर और वेल्हे गाँवों में खाना मिलता है.'
+    sources:
+      - { url: 'https://www.oocities.org/trekforts/f_rajtor.html', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    text: 'On Rajgad, trekkers stay in the Padmavati temple or the tourist rest house on Padmavati machi.'
+    textMr: 'राजगडावर पद्मावती मंदिरात किंवा पद्मावती माचीवरील पर्यटक निवासात मुक्काम करता येतो.'
+    textHi: 'राजगड पर पद्मावती मंदिर में या पद्मावती माची के पर्यटक निवास में ठहरा जा सकता है.'
+    sources:
+      - { url: 'https://www.oocities.org/trekforts/f_rajtor.html', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'A state bus from Swargate in Pune goes to Gunjavane, where the walk starts.'
+    textMr: 'पुण्याच्या स्वारगेटहून एसटी बस गुंजवणेला जाते; तिथून वाट सुरू होते.'
+    textHi: 'पुणे के स्वारगेट से एसटी बस गुंजवणे जाती है; वहीं से रास्ता शुरू होता है.'
+    sources:
+      - {
+          url: 'https://www.tripoto.com/maharashtra/trips/this-range-trek-in-maharashtra-will-give-you-a-real-feel-of-rustic-western-ghats-5c6c456faf1fc',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'From Velhe, where the walk ends, buses run every hour to Swargate in Pune.'
+    textMr: 'वाट जिथे संपते त्या वेल्हेहून पुण्याच्या स्वारगेटसाठी दर तासाला बस आहे.'
+    textHi: 'जहाँ रास्ता खत्म होता है उस वेल्हे से पुणे के स्वारगेट के लिए हर घंटे बस है.'
+    sources:
+      - { url: 'https://durgbharari.in/torna/', checked: '2026-12-24' }
+walk:
+  - hours: [2, 3]
+    covers: 'one way'
+    text: 'Gunjavane up to Padmavati machi on Rajgad takes 2 to 3 hours.'
+    textMr: 'गुंजवणेहून राजगडाच्या पद्मावती माचीवर जायला 2 ते 3 तास लागतात.'
+    textHi: 'गुंजवणे से राजगड की पद्मावती माची तक 2 से 3 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://www.tripoto.com/maharashtra/trips/this-range-trek-in-maharashtra-will-give-you-a-real-feel-of-rustic-western-ghats-5c6c456faf1fc',
+          checked: '2026-12-24'
+        }
+  - hours: [5, 6]
+    covers: 'one way'
+    text: "The ridge from Rajgad's Sanjivani machi to the foot of Torna's Budhla machi takes 5 to 6 hours, crossing a tar road in a gap midway."
+    textMr: 'राजगडाच्या संजीवनी माचीपासून तोरण्याच्या बुधला माचीच्या पायथ्यापर्यंत डोंगरधारेने 5 ते 6 तास लागतात; मध्ये खिंडीत डांबरी रस्ता ओलांडावा लागतो.'
+    textHi: 'राजगड की संजीवनी माची से तोरणा की बुधला माची के नीचे तक पहाड़ी धार से 5 से 6 घंटे लगते हैं; बीच में दर्रे में पक्की सड़क पार करनी होती है.'
+    sources:
+      - {
+          url: 'https://www.tripoto.com/maharashtra/trips/this-range-trek-in-maharashtra-will-give-you-a-real-feel-of-rustic-western-ghats-5c6c456faf1fc',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://www.oocities.org/trekforts/f_rajtor.html', checked: '2026-12-24' }
+      - {
+          url: 'https://www.tripoto.com/maharashtra/trips/this-range-trek-in-maharashtra-will-give-you-a-real-feel-of-rustic-western-ghats-5c6c456faf1fc',
+          checked: '2026-12-24'
+        }
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'The descent from Torna to Velhe takes about 2 hours.'
+    textMr: 'तोरण्यावरून वेल्हेला उतरायला सुमारे 2 तास लागतात.'
+    textHi: 'तोरणा से वेल्हे उतरने में लगभग 2 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://www.oocities.org/trekforts/f_rajtor.html', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: "Water on Torna at the end of the walk: the 2006 page says two tanks on the citadel have drinking water; a trekker in late December 2017 found only a silty pit. Torna's own pages also disagree on summer water."
+    sources:
+      - { url: 'https://www.oocities.org/trekforts/f_rajtor.html', checked: '2026-12-24' }
+      - {
+          url: 'https://forksonmyroad.wordpress.com/2018/01/14/magnolious-range-trek-from-royal-rajgad-to-the-mighty-torna/',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: "News of 23-24 June 2025: Rajgad and Torna were closed to trekkers from 22 June to 30 September 2025 by the sub-divisional officer's order. Ended; whether it repeats each monsoon is not stated."
+    sources:
+      - {
+          url: 'https://www.punekarnews.in/pune-tourism-banned-at-rajgad-torna-forts-madhe-ghat-and-dam-areas-until-september-30-due-to-heavy-rainfall-risk/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.mypunepulse.com/tourism-ban-in-maharashtras-most-popular-taluka-for-3-months-forts-and-waterfalls-declared-no-entry-zone/',
+          checked: '2026-12-24'
+        }
+  - about: 'months'
+    text: 'A page says: July to February.'
+    sources:
+      - {
+          url: 'https://www.tripoto.com/maharashtra/trips/this-range-trek-in-maharashtra-will-give-you-a-real-feel-of-rustic-western-ghats-5c6c456faf1fc',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: 'A page says: On Torna, where the walk ends, night stays are not allowed: the gates close at 5 pm and open at 8 am.'
+    sources:
+      - { url: 'https://durgbharari.in/torna/', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'stay base', 'station', 'airport', 'signal']

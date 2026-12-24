@@ -1,0 +1,107 @@
+water:
+  - at: 'top'
+    text: 'Drinking water is available on the fort.'
+    textMr: 'गडावर पिण्याचे पाणी मिळते.'
+    textHi: 'गढ़ पर पीने का पानी मिलता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mangad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mangad-fort',
+          checked: '2026-12-24'
+        }
+food:
+  - at: 'base'
+    text: 'Food is available in Mangaon.'
+    textMr: 'माणगावमध्ये जेवणाची सोय आहे.'
+    textHi: 'माणगाव में खाने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mangad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'top'
+    has: false
+    text: 'There is no food stall on the fort.'
+    textMr: 'गडावर खाण्याचे दुकान नाही.'
+    textHi: 'गढ़ पर खाने की कोई दुकान नहीं है.'
+    sources:
+      - {
+          url: 'https://pritskulkarni.blogspot.com/2015/06/quick-offbeat-trek-to-mangad-fort.html',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'The Vinzai temple on the plateau below the gate is a good place to stay.'
+    textMr: 'दरवाजाखालील पठारावरील विंझाई देवीचे मंदिर मुक्कामासाठी योग्य आहे.'
+    textHi: 'दरवाज़े के नीचे पठार पर विंझाई देवी का मंदिर ठहरने के लिए ठीक है.'
+    sources:
+      - { url: 'https://durgbharari.in/mangad/', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mangad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'From Mangaon it is 10 km to Nizampur, 4 km on to Borwadi and 3 km more to Mashidwadi, 17 km in all.'
+    textMr: 'माणगावहून निजामपूर 10 किमी, पुढे बोरवाडी 4 किमी व मशिदवाडी आणखी 3 किमी; एकूण 17 किमी.'
+    textHi: 'माणगाव से निजामपूर 10 किमी, आगे बोरवाडी 4 किमी और मशिदवाडी 3 किमी और; कुल 17 किमी.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mangad-fort', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mangad-fort', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'Buses run from Mangaon to Nizampur; ST buses reach Mangaon from Mumbai Central, Dadar and Thane.'
+    textMr: 'माणगावहून निजामपूरला बस जातात; मुंबई सेंट्रल, दादर व ठाण्याहून माणगावला एसटी बस आहेत.'
+    textHi: 'माणगाव से निजामपूर तक बसें जाती हैं; मुंबई सेंट्रल, दादर और ठाणे से माणगाव के लिए एसटी बसें हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mangad-fort', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Mangad_Fort', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'Auto-rickshaws run from Mangaon to Nizampur and on from Nizampur to the base village.'
+    textMr: 'माणगावहून निजामपूरपर्यंत आणि निजामपूरहून पायथ्याच्या गावापर्यंत रिक्षा मिळतात.'
+    textHi: 'माणगाव से निजामपूर तक और निजामपूर से तलहटी के गाँव तक रिक्शा मिलते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mangad-fort', checked: '2026-12-24' }
+station:
+  - text: 'Mangaon on the Konkan Railway: the Diva to Madgaon passenger leaves Diva at 6 am and reaches Mangaon at 10 am.'
+    textMr: 'कोकण रेल्वेवरील माणगाव: दिवा-मडगाव पॅसेंजर दिव्याहून सकाळी 6 ला सुटून 10 वाजता माणगावला पोहोचते.'
+    textHi: 'कोंकण रेलवे का माणगाव: दिवा-मडगाव पैसेंजर दिवा से सुबह 6 बजे चलकर 10 बजे माणगाव पहुँचती है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mangad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mangad-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.75, 0.75]
+    covers: 'one way'
+    text: 'Mashidwadi to the fort, 45 minutes.'
+    textMr: 'मशिदवाडीतून गडावर 45 मिनिटे.'
+    textHi: 'मशिदवाडी से गढ़ तक 45 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mangad-fort', checked: '2026-12-24' }
+  - hours: [0.25, 0.33]
+    covers: 'one way'
+    text: 'Mashidwadi to the col by a wide footpath, 15 to 20 minutes; rock-cut steps behind the Vinzai temple lead on to the gate.'
+    textMr: 'मशिदवाडीतून रुंद पायवाटेने खिंडीपर्यंत 15 ते 20 मिनिटे; विंझाई मंदिरामागील कातळात कोरलेल्या पायऱ्या दरवाजापर्यंत जातात.'
+    textHi: 'मशिदवाडी से चौड़ी पगडंडी से खिंड तक 15 से 20 मिनट; विंझाई मंदिर के पीछे चट्टान में कटी सीढ़ियाँ दरवाज़े तक जाती हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/mangad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/mangad/', checked: '2026-12-24' }
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'Borwadi to the fort, 1 hour.'
+    textMr: 'बोरवाडीतून गडावर 1 तास.'
+    textHi: 'बोरवाडी से गढ़ तक 1 घंटा.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Mangad_Fort', checked: '2026-12-24' }
+checks:
+  - about: 'months'
+    text: 'Trekshitiz Marathi says all year; Wikipedia says winter and the rainy season.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Mangad_Fort', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'access', 'stay base', 'airport', 'signal']

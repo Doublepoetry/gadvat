@@ -1,0 +1,104 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no drinking water arrangement on the fort.'
+    textMr: 'किल्ल्यावर पाण्याची सोय नाही.'
+    textHi: 'किले पर पानी की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tankai-fort',
+          checked: '2026-12-24'
+        }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tankai-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'base'
+    text: 'Food is available on the Manmad to Aurangabad highway.'
+    textMr: 'मनमाड-औरंगाबाद महामार्गावर जेवणाची सोय होते.'
+    textHi: 'मनमाड-औरंगाबाद राजमार्ग पर खाने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tankai-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tankai-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'Take an ST bus from Manmad towards Yeola or Aurangabad, get down at the Ankai village turn and walk 1 km to the foot.'
+    textMr: 'मनमाडहून येवला किंवा औरंगाबादकडे जाणाऱ्या एसटीने अंकाई गावाच्या फाट्यावर उतरून 1 किमी चालत पायथ्याशी जाता येते.'
+    textHi: 'मनमाड से येवला या औरंगाबाद की ओर जाने वाली एसटी से अंकाई गाँव के फाटे पर उतरकर 1 किमी पैदल तलहटी तक जा सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tankai-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'In June 2024 a rickshaw from Manmad ST depot to Ankai village took half an hour and cost Rs 250 one way.'
+    textMr: 'जून 2024 मध्ये मनमाड एसटी आगारापासून अंकाई गावापर्यंत रिक्षाला अर्धा तास लागला व एका बाजूचे भाडे 250 रुपये होते.'
+    textHi: 'जून 2024 में मनमाड एसटी डिपो से अंकाई गाँव तक रिक्शा को आधा घंटा लगा और एक तरफ़ का किराया 250 रुपये था.'
+    sources:
+      - {
+          url: 'https://www.tumblr.com/travelnew/754779056953868288/ankai-tankai-trek',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.tumblr.com/travelnew/754779056953868288/ankai-tankai-trek',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Ankai village is 10 km from Manmad on the Aurangabad road; private vehicles go past the village school to the foot of the fort.'
+    textMr: 'अंकाई गाव मनमाड-औरंगाबाद रस्त्यावर मनमाडपासून 10 किमीवर आहे; गावातील शाळेजवळून खासगी वाहनाने किल्ल्याच्या पायथ्यापर्यंत जाता येते.'
+    textHi: 'अंकाई गाँव मनमाड-औरंगाबाद सड़क पर मनमाड से 10 किमी है; गाँव के स्कूल के पास से निजी वाहन किले की तलहटी तक जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tankai-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Manmad Junction is 10 km away; Ankai Killa station is 2 km from the fort but only passenger trains stop there.'
+    textMr: 'मनमाड जंक्शन 10 किमीवर आहे; अंकाई किल्ला स्थानक किल्ल्यापासून 2 किमीवर आहे, पण तिथे फक्त पॅसेंजर गाड्या थांबतात.'
+    textHi: 'मनमाड जंक्शन 10 किमी दूर है; अंकाई किल्ला स्टेशन किले से 2 किमी है, पर वहाँ सिर्फ़ पैसेंजर गाड़ियाँ रुकती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tankai-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.tumblr.com/travelnew/754779056953868288/ankai-tankai-trek',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/tankai/', checked: '2026-12-24' }
+walk:
+  - hours: [0.75, 0.75]
+    covers: 'one way'
+    text: 'From Ankai village to Tankai fort takes 45 minutes.'
+    textMr: 'अंकाई गावातून टंकाई किल्ल्यावर जाण्यास पाऊण तास लागतो.'
+    textHi: 'अंकाई गाँव से टंकाई किले तक पौन घंटा लगता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tankai-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [2, 2]
+    covers: 'whole route'
+    text: 'Seeing the whole of Tankai fort takes about 2 hours.'
+    textMr: 'संपूर्ण टंकाई किल्ला पाहण्यास सुमारे 2 तास लागतात.'
+    textHi: 'पूरा टंकाई किला देखने में लगभग 2 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/tankai/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'access', 'food top', 'stay base', 'airport', 'signal']

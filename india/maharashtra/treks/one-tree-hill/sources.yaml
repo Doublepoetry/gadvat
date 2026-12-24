@@ -1,0 +1,80 @@
+water:
+  - at: 'way'
+    text: 'There is a well near the first plateau, and a small stream on the Shivaji ladder stretch near the top was still flowing in December.'
+    textMr: 'पहिल्या पठाराजवळ एक विहीर आहे, आणि माथ्याजवळ शिवाजी शिडीच्या भागातील लहान झरा डिसेंबरमध्येही वाहत होता.'
+    textHi: 'पहले पठार के पास एक कुआँ है, और चोटी के पास शिवाजी सीढ़ी वाले हिस्से का छोटा झरना दिसंबर में भी बह रहा था.'
+    sources:
+      - {
+          url: 'https://mountaintamers.blogspot.com/2015/03/trek-to-matheran-karjat-to-panvel.html',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://www.thefreebird.net/treks/one-tree-hill-point-trek', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Water is available in the base village, Ambewadi.'
+    textMr: 'पायथ्याच्या आंबेवाडी गावात पाणी मिळते.'
+    textHi: 'तलहटी के आंबेवाडी गाँव में पानी मिलता है.'
+    sources:
+      - { url: 'https://www.mumbaitrekkers.com/event-page/one-tree-hill', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    text: 'A house at One Tree Hill Point runs a shop with food, tea and drinks all year.'
+    textMr: 'वन ट्री हिल पॉइंटवर एका घरात दुकान आहे; तिथे वर्षभर जेवण, चहा आणि पेये मिळतात.'
+    textHi: 'वन ट्री हिल पॉइंट पर एक घर में दुकान है; वहाँ साल भर खाना, चाय और पेय मिलते हैं.'
+    sources:
+      - { url: 'https://www.thefreebird.net/treks/one-tree-hill-point-trek', checked: '2026-12-24' }
+      - { url: 'https://www.mumbaitrekkers.com/event-page/one-tree-hill', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Ambewadi has a few shops; on the trail there is nothing except some makeshift stalls on monsoon weekends.'
+    textMr: 'आंबेवाडीत काही दुकाने आहेत; वाटेवर पावसाळ्यातील शनिवार-रविवारच्या काही तात्पुरत्या टपऱ्या सोडल्यास काहीही मिळत नाही.'
+    textHi: 'आंबेवाडी में कुछ दुकानें हैं; रास्ते पर बरसात के सप्ताहांत की कुछ अस्थायी दुकानों के सिवा कुछ नहीं मिलता.'
+    sources:
+      - { url: 'https://www.thefreebird.net/treks/one-tree-hill-point-trek', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'No bus goes from Karjat to Ambewadi; state buses from Karjat towards Chowk or Panvel stop at Borgaon Phata.'
+    textMr: 'कर्जतहून आंबेवाडीला थेट बस नाही; कर्जतहून चौक किंवा पनवेलकडे जाणाऱ्या एसटी बस बोरगाव फाट्यावर थांबतात.'
+    textHi: 'कर्जत से आंबेवाडी के लिए सीधी बस नहीं है; कर्जत से चौक या पनवेल की ओर जाने वाली एसटी बसें बोरगाव फाटे पर रुकती हैं.'
+    sources:
+      - { url: 'https://www.thefreebird.net/treks/one-tree-hill-point-trek', checked: '2026-12-24' }
+      - {
+          url: 'https://mountaintamers.blogspot.com/2015/03/trek-to-matheran-karjat-to-panvel.html',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Shared vans run hourly from Borgaon Phata to Ambewadi for Rs 40 a seat; a rickshaw from Karjat station to Ambewadi costs about Rs 350 to 400.'
+    textMr: 'बोरगाव फाट्यापासून आंबेवाडीला दर तासाला शेअर व्हॅन जातात, प्रति सीट 40 रुपये; कर्जत स्टेशनहून आंबेवाडीपर्यंत रिक्षा सुमारे 350 ते 400 रुपये घेते.'
+    textHi: 'बोरगाव फाटे से आंबेवाडी के लिए हर घंटे शेयर वैन चलती हैं, प्रति सीट 40 रुपये; कर्जत स्टेशन से आंबेवाडी तक रिक्शा लगभग 350 से 400 रुपये लेता है.'
+    sources:
+      - { url: 'https://www.thefreebird.net/treks/one-tree-hill-point-trek', checked: '2026-12-24' }
+      - { url: 'https://www.thefreebird.net/treks/one-tree-hill-point-trek', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Ambewadi is about 45 minutes by road from Karjat station; the road from Borgaon Phata runs 6.5 km beside the Morbe dam.'
+    textMr: 'आंबेवाडी कर्जत स्टेशनपासून रस्त्याने सुमारे 45 मिनिटांवर आहे; बोरगाव फाट्यापासूनचा 6.5 किमीचा रस्ता मोरबे धरणाच्या कडेने जातो.'
+    textHi: 'आंबेवाडी कर्जत स्टेशन से सड़क से लगभग 45 मिनट दूर है; बोरगाव फाटे से 6.5 किमी की सड़क मोरबे बाँध के किनारे चलती है.'
+    sources:
+      - { url: 'https://www.thefreebird.net/treks/one-tree-hill-point-trek', checked: '2026-12-24' }
+      - { url: 'https://www.thefreebird.net/treks/one-tree-hill-point-trek', checked: '2026-12-24' }
+station:
+  - text: 'Trekkers use Karjat railway station.'
+    textMr: 'ट्रेकर्स कर्जत रेल्वे स्थानक वापरतात.'
+    textHi: 'ट्रेकर कर्जत रेलवे स्टेशन का उपयोग करते हैं.'
+    sources:
+      - { url: 'https://www.thefreebird.net/treks/one-tree-hill-point-trek', checked: '2026-12-24' }
+      - {
+          url: 'https://mountaintamers.blogspot.com/2015/03/trek-to-matheran-karjat-to-panvel.html',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [2.5, 3]
+    covers: 'one way'
+    text: 'From Ambewadi to One Tree Hill Point, 2.5 to 3 hours.'
+    textMr: 'आंबेवाडीपासून वन ट्री हिल पॉइंटपर्यंत 2.5 ते 3 तास.'
+    textHi: 'आंबेवाडी से वन ट्री हिल पॉइंट तक 2.5 से 3 घंटे.'
+    sources:
+      - { url: 'https://www.thefreebird.net/treks/one-tree-hill-point-trek', checked: '2026-12-24' }
+      - { url: 'https://www.mumbaitrekkers.com/event-page/one-tree-hill', checked: '2026-12-24' }
+      - {
+          url: 'https://www.treksandtrails.org/tours/one-tree-hill-point-trek-matheran',
+          checked: '2026-12-24'
+        }
+notFound: ['water top', 'months', 'rope', 'guide', 'access', 'stay', 'airport', 'signal']

@@ -1,0 +1,85 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no drinking water on the fort.'
+    textMr: 'किल्ल्यावर पिण्याचे पाणी नाही.'
+    textHi: 'किले पर पीने का पानी नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=birwadi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=birwadi-fort', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=birwadi-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=birwadi-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=birwadi-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'The temple at Birwadi village, at the foot of the fort, can sleep 20 people.'
+    textMr: 'गडाच्या पायथ्याशी बिरवाडी गावातील मंदिरात 20 जणांची राहण्याची सोय होते.'
+    textHi: 'किले के तल पर बिरवाडी गाँव के मंदिर में 20 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=birwadi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/birwadi/', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'Chanera is on the Roha to Murud road, 18 km from Roha; Birwadi village is a short way off it.'
+    textMr: 'चणेरा गाव रोहा-मुरुड मार्गावर, रोह्यापासून 18 किमी वर आहे; बिरवाडी गाव तिथून जवळच आहे.'
+    textHi: 'चणेरा गाँव रोहा-मुरुड मार्ग पर, रोहा से 18 किमी दूर है; बिरवाडी गाँव वहाँ से पास ही है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=birwadi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/birwadi/', checked: '2026-12-24' }
+walk:
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'Birwadi village to the fort by the footpath, about half an hour.'
+    textMr: 'बिरवाडी गावातून पायवाटेने किल्ल्यावर, सुमारे अर्धा तास.'
+    textHi: 'बिरवाडी गाँव से पगडंडी से किले तक, लगभग आधा घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=birwadi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=birwadi-fort', checked: '2026-12-24' }
+checks:
+  - about: 'reach'
+    text: 'Chanera to Birwadi village is 1.5 km on the Trekshitiz Marathi page, 5 km on its English page and 2 km on Durgbharari; Chanera to Murud is 20 km (Marathi) against 5 km (English).'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=birwadi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=birwadi-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/birwadi/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'station', 'airport', 'signal']

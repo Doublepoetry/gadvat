@@ -1,0 +1,102 @@
+water:
+  - at: 'top'
+    text: 'The machi has a drinking water tank and a hand pump with water all year.'
+    textMr: 'माचीवर पिण्याच्या पाण्याची टाकी आणि हातपंप आहे; पाणी वर्षभर असते.'
+    textHi: 'माची पर पीने के पानी की टंकी और हैंडपंप है; पानी साल भर रहता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=varugad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/varugad/', checked: '2026-12-24' }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=varugad-fort',
+        checked: '2026-12-24'
+      }
+stay:
+  - at: 'top'
+    text: 'The dharamshala behind the Bhairavnath temple on the machi sleeps 25.'
+    textMr: 'माचीवरील भैरवनाथ मंदिरामागील धर्मशाळेत 25 जणांची राहण्याची सोय होते.'
+    textHi: 'माची पर भैरवनाथ मंदिर के पीछे की धर्मशाला में 25 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=varugad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Varugad-fort', checked: '2026-12-24' }
+  - at: 'top'
+    text: 'On new moon nights people gather at the temple all night and the dharamshala has no room.'
+    textMr: 'अमावास्येच्या रात्री लोक मंदिरात रात्रभर जमतात आणि धर्मशाळेत जागा नसते.'
+    textHi: 'अमावस्या की रात लोग मंदिर में रात भर जुटते हैं और धर्मशाला में जगह नहीं रहती.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=varugad-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'State buses run from Phaltan to Girvi; Jadhavwada, the base village, is 5 km from Girvi.'
+    textMr: 'फलटणहून गिरवीला एसटी बस आहे; पायथ्याचे गाव जाधववाडा गिरवीपासून 5 किमी आहे.'
+    textHi: 'फलटण से गिरवी के लिए एसटी बस है; तलहटी का गाँव जाधववाडा गिरवी से 5 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=varugad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'A direct state bus on the Mumbai, Pune, Phaltan route goes up to the Varugad machi.'
+    textMr: 'मुंबई-पुणे-फलटण मार्गावरील थेट एसटी बस वारुगड माचीपर्यंत जाते.'
+    textHi: 'मुंबई-पुणे-फलटण मार्ग की सीधी एसटी बस वारुगड माची तक जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=varugad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/varugad/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'From the Mograle turn, 20 km from Phaltan on the Dahiwadi road, a rough motorable road runs 15 km by Tondali to Ghodewadi on the machi.'
+    textMr: 'फलटण-दहिवडी रस्त्यावर फलटणपासून 20 किमीवरील मोगराळे फाट्यावरून कच्चा गाडीरस्ता तोंडली मार्गे 15 किमीवर माचीवरील घोडेवाडीत जातो.'
+    textHi: 'फलटण-दहिवडी सड़क पर फलटण से 20 किमी दूर मोगराळे मोड़ से कच्ची गाड़ी-सड़क तोंडली होकर 15 किमी में माची के घोडेवाडी पहुँचती है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Varugad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=varugad-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'Jadhavwada to the machi, about 2 hours.'
+    textMr: 'जाधववाडा ते माची, सुमारे 2 तास.'
+    textHi: 'जाधववाडा से माची, लगभग 2 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=varugad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Varugad-fort', checked: '2026-12-24' }
+  - hours: [0.33, 0.33]
+    covers: 'one way'
+    text: 'From the machi up to the citadel, about 20 minutes.'
+    textMr: 'माचीतून बालेकिल्ल्यावर, सुमारे 20 मिनिटे.'
+    textHi: 'माची से बालेकिल्ले तक, लगभग 20 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=varugad-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'food'
+    text: 'Trekshitiz Marathi: no food on the fort. Trekshitiz English: locals can arrange food. Durgbharari: meals can be arranged at the temple if told in advance.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=varugad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Varugad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/varugad/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

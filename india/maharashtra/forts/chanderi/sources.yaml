@@ -1,0 +1,88 @@
+months:
+  best: [10, 5]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
+        checked: '2026-12-24'
+      }
+rope:
+  needed: true
+  text: 'Rope and climbing gear are needed above the cave: for the climb to the top and a 30 to 40 ft descent above a gorge.'
+  textMr: 'गुहेच्या पुढे दोर आणि गिर्यारोहण साहित्य लागते: माथ्याकडील चढाईसाठी आणि दरीवरील 30 ते 40 फूट उतरणीसाठी.'
+  textHi: 'गुफा के आगे रस्सी और पर्वतारोहण के उपकरण चाहिए: शिखर की चढ़ाई के लिए और खाई के ऊपर 30 से 40 फुट की उतराई के लिए.'
+  sources:
+    - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
+    - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Chanderi-fort', checked: '2026-12-24' }
+guide:
+  needed: true
+  text: 'A guide is advised for first-time trekkers on the climb from Chincholi to the cave.'
+  textMr: 'चिंचोलीहून गुहेपर्यंतच्या चढाईसाठी नवख्या ट्रेकर्सनी वाटाड्या नेण्याचा सल्ला दिला जातो.'
+  textHi: 'चिंचोली से गुफा तक की चढ़ाई के लिए नए ट्रेकरों को मार्गदर्शक साथ लेने की सलाह दी जाती है.'
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort; bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही; स्वतःचे जेवण सोबत आणावे.'
+    textHi: 'गढ़ पर भोजन की व्यवस्था नहीं; अपना भोजन साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Chanderi-fort', checked: '2026-12-24' }
+reach:
+  - by: 'jeep'
+    text: 'Rickshaws run to Chinchavli from Badlapur station, 11 km, and from Vangani station, 8 km.'
+    textMr: 'बदलापूर स्थानकापासून 11 किमी आणि वांगणी स्थानकापासून 8 किमीवरील चिंचवलीला रिक्षा मिळतात.'
+    textHi: 'बदलापूर स्थानक से 11 किमी और वांगणी स्थानक से 8 किमी दूर चिंचवली के लिए रिक्शा मिलते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
+station:
+  - text: 'Trekkers get off at Vangani station on the Mumbai to Karjat line, or at Badlapur station.'
+    textMr: 'ट्रेकर्स मुंबई-कर्जत लोहमार्गावरील वांगणी स्थानकावर किंवा बदलापूर स्थानकावर उतरतात.'
+    textHi: 'ट्रेकर मुंबई-कर्जत रेलमार्ग के वांगणी स्थानक पर या बदलापूर स्थानक पर उतरते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'The cistern near the cave: Trekshitiz says water only until the end of October, Durgbharari until February. Durgbharari adds cisterns higher up with water all year, beyond the roped stretch.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
+  - about: 'stay'
+    text: 'The cave holds 8 to 10 people on Trekshitiz and 30 to 40 on Durgbharari.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
+  - about: 'walk'
+    text: 'From the base village: Trekshitiz says 1.5 hours from Chincholi, Durgbharari 2.5 hours from Chinchavli to the cave.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
+  - about: 'access'
+    text: "News of 4 July 2024: the Thane collector's monsoon order banned tourists from Chanderi gad among Ambernath spots. No page found saying whether it is in force now or repeats every year."
+    sources:
+      - {
+          url: 'https://www.navarashtra.com/latest-news/ban-on-monsoon-tourist-spots-in-thane-district-orders-of-collectors-562376.html',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'food base', 'stay base', 'airport', 'signal']

@@ -1,0 +1,80 @@
+water:
+  - at: 'top'
+    text: 'The well in the courtyard of the Mahadev temple on the fort has drinking water all year.'
+    textMr: 'गडावरील महादेव मंदिराच्या आवारातील विहिरीत वर्षभर पिण्याचे पाणी असते.'
+    textHi: 'गढ़ पर महादेव मंदिर के आँगन के कुएँ में साल भर पीने का पानी रहता है.'
+    sources:
+      - { url: 'https://durgbharari.in/sadashivgad/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sadashivgad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'top'
+    text: 'The large square well to the left of the top of the steps has water, but it is not fit to drink.'
+    textMr: 'पायऱ्या संपल्यावर डावीकडच्या मोठ्या चौकोनी विहिरीत पाणी आहे, पण ते पिण्यायोग्य नाही.'
+    textHi: 'सीढ़ियाँ खत्म होने पर बाईं ओर के बड़े चौकोर कुएँ में पानी है, पर वह पीने लायक नहीं है.'
+    sources:
+      - { url: 'https://durgbharari.in/sadashivgad/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sadashivgad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sadashivgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=Sadashivgad-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'Oglewadi, the base village, is 4 km from Karad; a paved road reaches the foot of the steps at Hajarmachi.'
+    textMr: 'पायथ्याचे गाव ओगलेवाडी कराडपासून 4 किमी आहे; हजारमाची येथील पायऱ्यांपर्यंत पक्का रस्ता आहे.'
+    textHi: 'तलहटी का गाँव ओगलेवाडी कराड से 4 किमी है; हजारमाची की सीढ़ियों तक पक्की सड़क है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sadashivgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sadashivgad-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.75, 1]
+    covers: 'one way'
+    text: 'Hajarmachi to the top by about 1,000 built steps, 45 minutes to 1 hour.'
+    textMr: 'हजारमाची ते गडमाथा, सुमारे 1000 बांधीव पायऱ्यांनी 45 मिनिटे ते 1 तास.'
+    textHi: 'हजारमाची से गढ़ के ऊपर तक, लगभग 1000 बनी हुई सीढ़ियों से 45 मिनट से 1 घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sadashivgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/sadashivgad/', checked: '2026-12-24' }
+checks:
+  - about: 'stay'
+    text: 'The temple on the fort sleeps 25 on the Trekshitiz Marathi page, 10 to 12 on its English page, and 15 to 20 on Durgbharari.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sadashivgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=Sadashivgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/sadashivgad/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

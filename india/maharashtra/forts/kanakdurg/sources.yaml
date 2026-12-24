@@ -1,0 +1,97 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no water on the fort; its cisterns are filled with rubbish.'
+    textMr: 'किल्ल्यावर पाण्याची सोय नाही; टाकी कचऱ्याने भरली आहेत.'
+    textHi: 'किले पर पानी की व्यवस्था नहीं है; टंकियाँ कचरे से भरी हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanakdurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kanakdurg/', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Water is available in Harnai village.'
+    textMr: 'हर्णै गावात पाण्याची सोय आहे.'
+    textHi: 'हर्णै गाँव में पानी मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanakdurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=kanakdurg-fort', checked: '2026-12-24' }
+months:
+  best: [10, 5]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanakdurg-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanakdurg-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Meals are available in Harnai village and at Dapoli.'
+    textMr: 'हर्णै गावात आणि दापोली येथे जेवणाची सोय आहे.'
+    textHi: 'हर्णै गाँव और दापोली में खाने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanakdurg-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is nowhere to stay on the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanakdurg-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Lodging is available in Harnai village and at Dapoli.'
+    textMr: 'हर्णै गावात आणि दापोली येथे राहण्याची सोय आहे.'
+    textHi: 'हर्णै गाँव और दापोली में ठहरने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanakdurg-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'Harnai is 15 km from Dapoli; the fort stands on the Harnai shore and a road from the village crosses a stone bridge to it.'
+    textMr: 'हर्णै दापोलीपासून 15 किमी आहे; किल्ला हर्णैच्या किनाऱ्यावर असून गावातून रस्ता दगडी पुलावरून तिथे जातो.'
+    textHi: 'हर्णै दापोली से 15 किमी है; किला हर्णै के किनारे पर है और गाँव से सड़क पत्थर के पुल से वहाँ जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanakdurg-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanakdurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kanakdurg/', checked: '2026-12-24' }
+walk:
+  - hours: [0.08, 0.08]
+    covers: 'one way'
+    text: 'Five minutes from Harnai village; steps beside the black stone bastion lead to the top.'
+    textMr: 'हर्णै गावातून 5 मिनिटे; काळ्या दगडी बुरुजाशेजारील पायऱ्यांनी वर जाता येते.'
+    textHi: 'हर्णै गाँव से 5 मिनट; काले पत्थर के बुर्ज के पास की सीढ़ियों से ऊपर जाते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanakdurg-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kanakdurg/', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'access', 'station', 'airport', 'signal']

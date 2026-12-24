@@ -1,0 +1,52 @@
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bandra', checked: '2026-12-24' }
+access:
+  - kind: 'hours'
+    text: 'Open from 6 to 10 in the morning and from 4 to 6 in the evening, every day.'
+    textMr: 'दररोज सकाळी 6 ते 10 आणि संध्याकाळी 4 ते 6 या वेळेत खुला.'
+    textHi: 'रोज़ सुबह 6 से 10 और शाम 4 से 6 बजे तक खुला.'
+    sources:
+      - {
+          url: 'https://www.40kmph.com/maharashtra/what-is-the-opening-closing-time-of-bandra-fort/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://mumbaitourism.travel/castella-de-aguada-bandra-fort-mumbai',
+          checked: '2026-12-24'
+        }
+  - kind: 'fee'
+    text: 'There is no entry fee.'
+    textMr: 'प्रवेश शुल्क नाही.'
+    textHi: 'प्रवेश शुल्क नहीं है.'
+    sources:
+      - {
+          url: 'https://mumbaitourism.travel/castella-de-aguada-bandra-fort-mumbai',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: "From the west side of Bandra station a BEST bus or rickshaw goes to Bandra Band Stand; the fort is just past the Taj Land's End hotel."
+    textMr: 'बांद्रा स्थानकाच्या पश्चिमेकडून बेस्ट बसने किंवा रिक्षाने बांद्रा बॅण्ड स्टँडला जावे; ताज लॅण्ड्स एंड हॉटेलच्या पुढे किल्ला आहे.'
+    textHi: 'बांद्रा स्टेशन के पश्चिम से बेस्ट बस या रिक्शा से बांद्रा बैंड स्टैंड जाएँ; ताज लैंड्स एंड होटल के आगे किला है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bandra', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bandra', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/bandra/', checked: '2026-12-24' }
+station:
+  - text: 'Bandra station on the Western Railway.'
+    textMr: 'पश्चिम रेल्वेचे बांद्रा स्थानक.'
+    textHi: 'पश्चिम रेलवे का बांद्रा स्टेशन.'
+    sources:
+      - { url: 'https://durgbharari.in/bandra/', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bandra', checked: '2026-12-24' }
+walk:
+  - hours: [0.17, 0.17]
+    covers: 'one way'
+    text: 'About 10 minutes on foot from Band Stand to the fort.'
+    textMr: 'बॅण्ड स्टँडपासून किल्ल्यापर्यंत चालत सुमारे 10 मिनिटे.'
+    textHi: 'बैंड स्टैंड से किले तक पैदल लगभग 10 मिनट.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Bandra', checked: '2026-12-24' }
+notFound: ['water', 'rope', 'guide', 'food', 'stay', 'airport', 'signal']

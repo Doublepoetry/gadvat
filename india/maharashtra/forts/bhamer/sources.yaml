@@ -1,0 +1,90 @@
+water:
+  - at: 'base'
+    text: 'A large old well supplies Bhamer village; in the four or five summer months only one well in the village has water.'
+    textMr: 'भामेर गावाला एका मोठ्या जुन्या विहिरीचे पाणी मिळते; उन्हाळ्याच्या चार-पाच महिन्यांत गावातील एकाच विहिरीत पाणी असते.'
+    textHi: 'भामेर गाँव को एक बड़े पुराने कुएँ से पानी मिलता है; गर्मी के चार-पाँच महीनों में गाँव के एक ही कुएँ में पानी रहता है.'
+    sources:
+      - { url: 'https://durgbharari.in/bhamergad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/bhamergad/', checked: '2026-12-24' }
+months:
+  best: [10, 5]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhamer-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhamer-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'About 10 people can sleep in the open in the rock-cut notch on the fort.'
+    textMr: 'गडावरील खाचेत सुमारे 10 जण उघड्यावर झोपू शकतात.'
+    textHi: 'गढ़ की खाँच में लगभग 10 लोग खुले में सो सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhamer-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'On the Dhule to Surat highway, 3 km before Sakri, take the turn towards Nandurbar; Bhamer village is 7 km along it.'
+    textMr: 'धुळे-सुरत महामार्गावर साक्रीच्या 3 किमी अलिकडे नंदूरबारकडे जाणारा फाटा घ्यावा; तिथून भामेर गाव 7 किमी.'
+    textHi: 'धुळे-सूरत राजमार्ग पर साक्री से 3 किमी पहले नंदूरबार की ओर मुड़ें; वहाँ से भामेर गाँव 7 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhamer-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Dhule is the nearest railway station, linked to Chalisgaon junction.'
+    textMr: 'धुळे हे जवळचे रेल्वे स्थानक आहे; ते चाळीसगाव जंक्शनला जोडलेले आहे.'
+    textHi: 'धुळे सबसे पास का रेलवे स्टेशन है; यह चाळीसगाव जंक्शन से जुड़ा है.'
+    sources:
+      - { url: 'https://dhule.gov.in/en/tourist-place/bhamer-fort/', checked: '2026-12-24' }
+airport:
+  - text: 'The district site names Chikkalthana airport at Aurangabad, about 146 km from Dhule city.'
+    textMr: 'जिल्हा संकेतस्थळ औरंगाबादचे चिकलठाणा विमानतळ सांगते; ते धुळे शहरापासून सुमारे 146 किमी.'
+    textHi: 'ज़िला वेबसाइट औरंगाबाद का चिकलठाणा हवाई अड्डा बताती है; वह धुळे शहर से लगभग 146 किमी है.'
+    sources:
+      - { url: 'https://dhule.gov.in/en/tourist-place/bhamer-fort/', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'The climb takes about 1 hour; a rock patch has to be crossed to reach the top.'
+    textMr: 'गड चढण्यास सुमारे 1 तास लागतो; माथ्यावर पोहोचण्यासाठी एक कातळटप्पा पार करावा लागतो.'
+    textHi: 'गढ़ चढ़ने में लगभग 1 घंटा लगता है; ऊपर पहुँचने के लिए एक चट्टानी हिस्सा पार करना पड़ता है.'
+    sources:
+      - { url: 'https://durgbharari.in/bhamergad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/bhamergad/', checked: '2026-12-24' }
+  - hours: [4, 5]
+    covers: 'whole route'
+    text: 'Seeing the whole fort and the sights in the village takes 4 to 5 hours.'
+    textMr: 'संपूर्ण गड व गावातील ठिकाणे पाहण्यास 4 ते 5 तास लागतात.'
+    textHi: 'पूरा गढ़ और गाँव की जगहें देखने में 4 से 5 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhamer-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/bhamergad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/bhamergad/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz Marathi says there is no drinking water on the fort; Durgbharari says some cave tanks hold clean water; Wikipedia (old gazetteer text) says several cisterns of good water.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhamer-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/bhamergad/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Bhamer_Dhule', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'access', 'food base', 'stay base', 'signal']

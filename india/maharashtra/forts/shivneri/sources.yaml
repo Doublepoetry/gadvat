@@ -1,0 +1,102 @@
+water:
+  - at: 'top'
+    text: 'The Ganga and Jamuna tanks on the fort hold drinking water all year.'
+    textMr: 'गडावरील गंगा व जमुना या टाक्यांमध्ये बारमाही पिण्याचे पाणी असते.'
+    textHi: 'गढ़ के गंगा और जमुना टाकों में साल भर पीने का पानी रहता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Shivneri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/shivneri/', checked: '2026-12-24' }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Shivneri-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort; arrange your own.'
+    textMr: 'गडावर जेवणाची सोय नाही; ती स्वतः करावी.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है; खुद करनी होगी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Shivneri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/shivneri/', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Food is available in Junnar.'
+    textMr: 'जेवण जुन्नरमध्ये मिळते.'
+    textHi: 'खाना जुन्नर में मिलता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Shivneri-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    text: 'The verandah behind Shivkunj on the fort sleeps 10 to 12 people.'
+    textMr: 'गडावरील शिवकुंजाच्या मागील व्हरांड्यात 10 ते 12 जण राहू शकतात.'
+    textHi: 'गढ़ पर शिवकुंज के पीछे के बरामदे में 10 से 12 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Shivneri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/shivneri/', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'From the Shivaji statue in Junnar a tarred road leads to the steps of the fort; the fort is 2 km by road from the Junnar bus stand.'
+    textMr: 'जुन्नरमधील शिवपुतळ्यापासून डांबरी रस्ता गडाच्या पायऱ्यांपाशी जातो; जुन्नर बस स्थानकापासून गड रस्त्याने 2 किमी आहे.'
+    textHi: 'जुन्नर के शिवपुतले से डामर की सड़क गढ़ की सीढ़ियों तक जाती है; जुन्नर बस स्थानक से गढ़ सड़क से 2 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Shivneri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Shivneri-fort', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1.5]
+    covers: 'one way'
+    text: 'From Junnar by the seven-gates route, 1 to 1.5 hours to the top.'
+    textMr: 'जुन्नरहून सात दरवाज्यांच्या वाटेने गडावर 1 ते 1.5 तास.'
+    textHi: 'जुन्नर से सात दरवाज़ों के रास्ते गढ़ पर 1 से 1.5 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Shivneri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Shivneri-fort', checked: '2026-12-24' }
+  - hours: [0.75, 0.75]
+    covers: 'one way'
+    text: 'By the chain route, from the temple 1 km from the Shivaji statue, about 45 minutes; this route is a little difficult.'
+    textMr: 'साखळीच्या वाटेने, शिवपुतळ्यापासून 1 किमीवरील मंदिरापासून, सुमारे पाऊण तास; ही वाट थोडी अवघड आहे.'
+    textHi: 'साखळी के रास्ते, शिवपुतले से 1 किमी पर के मंदिर से, लगभग 45 मिनट; यह रास्ता थोड़ा कठिन है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Shivneri-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'rope'
+    text: 'Chain route only. Trekshitiz says the rock wall is climbed with a fixed chain and cut steps; Durgbharari (2025) says chains were attached previously; Wikipedia says trekkers with proper climbing equipment can try it. The seven-gates route is called easy.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Shivneri-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/shivneri/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Shivneri_Fort', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'Past closures, both ended. July 2024: the forest department barred tourists until 31 July after a rock and part of the rampart fell near Ganesh Darwaja. April 2025: the fort was shut until 2 pm one day after bees attacked visitors, the fifth such attack.'
+    sources:
+      - {
+          url: 'https://pudhari.news/maharashtra/pune/gates-of-shivneri-fort-are-closed-for-tourists',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.prahaar.in/2025/04/21/bees-attack-tourists-at-shivneri-fort-for-the-fifth-time/',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'guide', 'stay base', 'station', 'airport', 'signal']

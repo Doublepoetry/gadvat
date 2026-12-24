@@ -1,0 +1,145 @@
+water:
+  - at: 'top'
+    text: 'Rock-cut cisterns on top hold drinking water all year, one at Kala Buruj; others are hidden in the forest and some are not drinkable.'
+    textMr: 'गडावर खोदीव टाक्यांत वर्षभर पिण्याचे पाणी असते, एक काळा बुरुजाजवळ; इतर टाकी जंगलात लपलेली आहेत आणि काहींचे पाणी पिण्यायोग्य नाही.'
+    textHi: 'गढ़ पर खुदी टंकियों में साल भर पीने का पानी रहता है, एक काला बुर्ज के पास; बाकी जंगल में छिपी हैं और कुछ का पानी पीने लायक नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prabalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/prabalgad/', checked: '2026-12-24' }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2019/08/27/prabalgad-kalavantin-trek-in-fireflies-festival/',
+          checked: '2026-12-24'
+        }
+months:
+  best: [9, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prabalgad-fort',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'fee'
+    text: 'A checkpost just above Thakurwadi takes Rs 50 a person and enters trekkers in a register.'
+    textMr: 'ठाकुरवाडीच्या थोडे वर असलेल्या चेकपोस्टवर माणशी 50 रुपये घेतले जातात आणि नोंदवहीत नोंद होते.'
+    textHi: 'ठाकुरवाडी से थोड़ा ऊपर की चेकपोस्ट पर प्रति व्यक्ति 50 रुपये लिए जाते हैं और रजिस्टर में नाम दर्ज होता है.'
+    sources:
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2019/08/27/prabalgad-kalavantin-trek-in-fireflies-festival/',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+      - {
+          url: 'https://muddietrails.com/blog/everything-about-kalavantin-durg-trek/',
+          checked: '2026-12-24'
+        }
+food:
+  - at: 'base'
+    text: 'Food is available at Prabalmachi village on the plateau below the fort.'
+    textMr: 'गडाखालील पठारावरील प्रबळमाची गावात जेवणाची सोय आहे.'
+    textHi: 'गढ़ के नीचे पठार पर प्रबळमाची गाँव में खाने की व्यवस्था है.'
+    sources:
+      - { url: 'https://durgbharari.in/prabalgad/', checked: '2026-12-24' }
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=prabalgad-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is nowhere to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prabalgad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Lodging is available at Prabalmachi village on the plateau below the fort.'
+    textMr: 'गडाखालील पठारावरील प्रबळमाची गावात राहण्याची सोय आहे.'
+    textHi: 'गढ़ के नीचे पठार पर प्रबळमाची गाँव में ठहरने की व्यवस्था है.'
+    sources:
+      - { url: 'https://durgbharari.in/prabalgad/', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'The school in Shedung village can sleep 25 to 30 people.'
+    textMr: 'शेडुंग गावातील शाळेच्या कट्ट्यावर 25 ते 30 जण झोपू शकतात.'
+    textHi: 'शेडुंग गाँव के स्कूल के चबूतरे पर 25 से 30 लोग सो सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prabalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=prabalgad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'State buses run from Panvel depot to Thakurwadi, the last stop, in 30 to 40 minutes.'
+    textMr: 'पनवेल आगारातून ठाकुरवाडीला एसटी बस जाते; ठाकुरवाडी शेवटचा थांबा असून 30 ते 40 मिनिटे लागतात.'
+    textHi: 'पनवेल डिपो से ठाकुरवाडी के लिए एसटी बस जाती है; ठाकुरवाडी आखिरी स्टॉप है और 30 से 40 मिनट लगते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=prabalgad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2019/08/27/prabalgad-kalavantin-trek-in-fireflies-festival/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2019/08/27/prabalgad-kalavantin-trek-in-fireflies-festival/',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Six-seater rickshaws can be hired from Panvel to Thakurwadi.'
+    textMr: 'पनवेलहून ठाकुरवाडीला सहा आसनी रिक्षा मिळते.'
+    textHi: 'पनवेल से ठाकुरवाडी के लिए छह सीट वाला रिक्शा मिलता है.'
+    sources:
+      - { url: 'https://durgbharari.in/prabalgad/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Turn off the old Mumbai-Pune highway at Shedung; Thakurwadi at the foot of the fort is about 14 km from Panvel.'
+    textMr: 'जुन्या मुंबई-पुणे महामार्गावर शेडुंग येथे वळावे; पायथ्याची ठाकुरवाडी पनवेलपासून सुमारे 14 किमी आहे.'
+    textHi: 'पुराने मुंबई-पुणे राजमार्ग पर शेडुंग से मुड़ें; तलहटी की ठाकुरवाडी पनवेल से लगभग 14 किमी है.'
+    sources:
+      - { url: 'https://durgbharari.in/prabalgad/', checked: '2026-12-24' }
+station:
+  - text: 'Panvel is the station trekkers use.'
+    textMr: 'ट्रेकर पनवेल रेल्वे स्थानक वापरतात.'
+    textHi: 'ट्रेकर पनवेल रेलवे स्टेशन इस्तेमाल करते हैं.'
+    sources:
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2019/08/27/prabalgad-kalavantin-trek-in-fireflies-festival/',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+walk:
+  - hours: [3, 4]
+    covers: 'one way'
+    text: 'From the base to the top of the fort takes 3 to 4 hours, by Prabalmachi and a gully.'
+    textMr: 'पायथ्यापासून प्रबळमाची आणि घळीतून गडमाथ्यावर जाण्यास 3 ते 4 तास लागतात.'
+    textHi: 'तलहटी से प्रबळमाची और घाटी होकर गढ़ के ऊपर पहुँचने में 3 से 4 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prabalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=prabalgad-fort', checked: '2026-12-24' }
+checks:
+  - about: 'walk'
+    text: 'Thakurwadi to Prabalmachi: Trekshitiz says 1 hour, Adventure Pulse 60 to 90 minutes, Durgbharari one and a half hours, a 2019 blog roughly 2 hours.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=prabalgad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/prabalgad/', checked: '2026-12-24' }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2019/08/27/prabalgad-kalavantin-trek-in-fireflies-festival/',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: "A trek operator's page (2024, modified December 2025) says the local government bans the Kalavantin trek in the monsoon because of crowding, with no order or dates; no official notice was found, and it is not clear that Prabalgad itself is covered."
+    sources:
+      - {
+          url: 'https://muddietrails.com/blog/everything-about-kalavantin-durg-trek/',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'airport', 'signal']

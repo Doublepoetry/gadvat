@@ -1,0 +1,184 @@
+water:
+  - at: 'top'
+    text: 'A perennial drinking-water cistern lies on the left just before the fort entrance.'
+    textMr: 'गडाच्या प्रवेशद्वाराआधी डावीकडे बारमाही पिण्याच्या पाण्याचे टाके आहे.'
+    textHi: 'गढ़ के प्रवेशद्वार से पहले बाईं ओर बारहमासी पीने के पानी की टंकी है.'
+    sources:
+      - { url: 'https://durgbharari.in/kurdugad/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kurdugad-fort',
+          checked: '2026-12-24'
+        }
+rope:
+  needed: true
+  text: 'Carrying a 40 ft rope is advised; the page does not say for which stretch.'
+  textMr: '40 फुटी दोर सोबत बाळगण्याचा सल्ला आहे; कोणत्या टप्प्यासाठी ते पानावर दिलेले नाही.'
+  textHi: '40 फुट की रस्सी साथ रखने की सलाह है; किस हिस्से के लिए, यह पन्ने पर नहीं लिखा.'
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kurdugad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'base'
+    text: 'Villagers in Pethwadi and Jite arrange food for a charge.'
+    textMr: 'पेठवाडी व जिते येथील गावकरी शुल्क घेऊन जेवणाची सोय करतात.'
+    textHi: 'पेठवाडी और जिते के गाँववाले शुल्क लेकर खाने की व्यवस्था करते हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Kurdugad', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Dhamanvohal has only a small shop; home-made food can be had in the village.'
+    textMr: 'धामणव्होळमध्ये फक्त एक छोटे दुकान आहे; गावात घरगुती जेवण मिळू शकते.'
+    textHi: 'धामणव्होळ में केवल एक छोटी दुकान है; गाँव में घर का खाना मिल सकता है.'
+    sources:
+      - {
+          url: 'https://punetrekss.blogspot.com/2022/09/kurdugad-fort-trek-2021.html',
+          checked: '2026-12-24'
+        }
+  - at: 'top'
+    text: 'Make your own food arrangements.'
+    textMr: 'जेवणाची सोय स्वतः करावी.'
+    textHi: 'खाने की व्यवस्था खुद करें.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kurdugad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kurdugad-fort', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'The temple in Umbardi sleeps 10 people.'
+    textMr: 'उंबर्डी गावातील मंदिरात 10 जणांची राहण्याची सोय आहे.'
+    textHi: 'उंबर्डी गाँव के मंदिर में 10 लोगों के ठहरने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kurdugad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Villagers in Pethwadi and Jite arrange a night stay for a charge.'
+    textMr: 'पेठवाडी व जिते येथील गावकरी शुल्क घेऊन मुक्कामाची सोय करतात.'
+    textHi: 'पेठवाडी और जिते के गाँववाले शुल्क लेकर रात ठहरने की व्यवस्था करते हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Kurdugad', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'From Kolad take the Tamhini road, turn right at Varchiwadi and go via Bagad, Tasgaon, Kandalgaon and Bamanwadi to Jite.'
+    textMr: 'कोलाडहून ताम्हणी रस्त्याने वरचीवाडी येथे उजवीकडे वळून बागड, तासगाव, कांदळगाव, बामणवाडी मार्गे जिते गावात जावे.'
+    textHi: 'कोलाड से ताम्हणी सड़क पर वरचीवाडी में दाएँ मुड़कर बागड, तासगाव, कांदळगाव, बामणवाडी होकर जिते गाँव पहुँचें.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kurdugad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kurdugad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Umbardi is 3 km beyond Jite.'
+    textMr: 'जिते गावाच्या पुढे 3 किमीवर उंबर्डी गाव आहे.'
+    textHi: 'जिते गाँव से 3 किमी आगे उंबर्डी गाँव है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kurdugad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Dhamanvohal is about 80 km from Pune via Pirangut, Temghar and the Lavasa dam bridge; the road is lonely after Lavasa.'
+    textMr: 'धामणव्होळ पुण्याहून पिरंगुट, टेमघर, लवासा धरणाच्या पुलामार्गे सुमारे 80 किमी; लवासानंतर रस्ता निर्जन आहे.'
+    textHi: 'धामणव्होळ पुणे से पिरंगुट, टेमघर, लवासा बाँध के पुल होकर लगभग 80 किमी; लवासा के बाद सड़क सुनसान है.'
+    sources:
+      - {
+          url: 'https://punetrekss.blogspot.com/2022/09/kurdugad-fort-trek-2021.html',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://punetrekss.blogspot.com/2022/09/kurdugad-fort-trek-2021.html',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://punetrekss.blogspot.com/2022/09/kurdugad-fort-trek-2021.html',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'From Mangaon a bus goes to Jite.'
+    textMr: 'माणगावहून जिते गावासाठी बस आहे.'
+    textHi: 'माणगाव से जिते गाँव के लिए बस है.'
+    sources:
+      - {
+          url: 'https://www.konkankatta.in/2017/08/kurdugad-fort-raigad.html',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [1, 1.5]
+    covers: 'one way'
+    text: 'Umbardi to Kurdupeth on the machi by a steep path that follows the electricity poles, 1 to 1.5 hours.'
+    textMr: 'उंबर्डीहून विजेच्या खांबांच्या बाजूने जाणाऱ्या खड्या चढाच्या वाटेने माचीवरील कुर्डूपेठेत 1 ते 1.5 तास.'
+    textHi: 'उंबर्डी से बिजली के खंभों के साथ जाती खड़ी चढ़ाई से माची पर कुर्डूपेठ तक 1 से 1.5 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kurdugad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kurdugad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kurdugad/', checked: '2026-12-24' }
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'Kurdupeth (Pethwadi) to the fort gate, 30 minutes.'
+    textMr: 'कुर्डूपेठ (पेठवाडी) येथून गडाच्या प्रवेशद्वारापर्यंत 30 मिनिटे.'
+    textHi: 'कुर्डूपेठ (पेठवाडी) से गढ़ के प्रवेशद्वार तक 30 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kurdugad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kurdugad-fort', checked: '2026-12-24' }
+  - hours: [3, 3]
+    covers: 'one way'
+    text: 'Dhamanvohal to the top of the fort, descending by Lingya ghat, 3 hours.'
+    textMr: 'धामणव्होळहून लिंग्या घाटाने उतरून गडमाथ्यापर्यंत 3 तास.'
+    textHi: 'धामणव्होळ से लिंग्या घाट से उतरकर गढ़ की चोटी तक 3 घंटे.'
+    sources:
+      - {
+          url: 'https://punetrekss.blogspot.com/2022/09/kurdugad-fort-trek-2021.html',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://punetrekss.blogspot.com/2022/09/kurdugad-fort-trek-2021.html',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'walk'
+    text: 'Jite to Kurdupeth: Trekshitiz Marathi says 2 to 2.5 hours; a 2017 page and Wikipedia say 1.5 hours.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kurdugad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.konkankatta.in/2017/08/kurdugad-fort-raigad.html',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Kurdugad', checked: '2026-12-24' }
+  - about: 'stay'
+    text: 'Trekshitiz English says a hollow on the fort can be used to stay; Trekshitiz Marathi says there is no place to stay on the fort.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kurdugad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kurdugad-fort',
+          checked: '2026-12-24'
+        }
+  - about: 'months'
+    text: 'Trekshitiz English says October to February, Trekshitiz Marathi September to March, Wikipedia November to February.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kurdugad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kurdugad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Kurdugad', checked: '2026-12-24' }
+notFound: ['water way', 'guide', 'access', 'station', 'airport', 'signal']

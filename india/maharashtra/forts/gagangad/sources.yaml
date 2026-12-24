@@ -1,0 +1,94 @@
+water:
+  - at: 'top'
+    text: 'Water is available on the fort.'
+    textMr: 'गडावर पाण्याची सोय आहे.'
+    textHi: 'गढ़ पर पानी की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gagangad-fort',
+          checked: '2026-12-24'
+        }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gagangad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    text: 'A prasad meal is available on the fort.'
+    textMr: 'गडावर प्रसादाचे जेवण मिळते.'
+    textHi: 'गढ़ पर प्रसाद का भोजन मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gagangad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'Stay is possible in the bhakta niwas on the fort.'
+    textMr: 'गडावरील भक्त निवासात राहण्याची सोय होऊ शकते.'
+    textHi: 'गढ़ के भक्त निवास में ठहरने की व्यवस्था हो सकती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gagangad-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'Regular buses run from Kolhapur to Gaganbavda, 55 km; buses from the Konkan to Kolhapur also halt at Gaganbavda stand.'
+    textMr: 'कोल्हापूरहून 55 किमीवरील गगनबावड्याला नियमित बससेवा आहे; कोकणातून कोल्हापूरला जाणाऱ्या बसही गगनबावडा स्थानकात थांबतात.'
+    textHi: 'कोल्हापुर से 55 किमी दूर गगनबावडा के लिए नियमित बस सेवा है; कोकण से कोल्हापुर जाने वाली बसें भी गगनबावडा स्थानक पर रुकती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gagangad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gagangad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: "A 2 km paved road from Gaganbavda takes vehicles to about half the fort's height; steps from there reach the fort in 10 minutes."
+    textMr: 'गगनबावड्याहून 2 किमीचा पक्का रस्ता गाडीने गडाच्या सुमारे अर्ध्या उंचीपर्यंत जातो; तिथून पायऱ्यांनी 10 मिनिटांत गडावर पोहोचता येते.'
+    textHi: 'गगनबावडा से 2 किमी की पक्की सड़क गाड़ी से गढ़ की लगभग आधी ऊँचाई तक जाती है; वहाँ से सीढ़ियों से 10 मिनट में गढ़ पहुँचते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gagangad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gagangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/gagangad/', checked: '2026-12-24' }
+walk:
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'On foot from Gaganbavda bus stand to the fort, 30 minutes.'
+    textMr: 'गगनबावडा एसटी स्थानकातून गडावर चालत 30 मिनिटे.'
+    textHi: 'गगनबावडा एसटी स्थानक से गढ़ तक पैदल 30 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gagangad-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [1.5, 1.5]
+    covers: 'whole route'
+    text: 'A round of the fort needs at least 1.5 hours.'
+    textMr: 'गडफेरीस किमान 1.5 तास लागतात.'
+    textHi: 'गढ़ का चक्कर लगाने में कम से कम 1.5 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/gagangad/', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'Trekshitiz and Durgbharari say the gates are open 5 am to 9 pm (shut 9 pm to 5 am); a 2017 Misalpav account says the math opens the fort only 9 am to 5 pm.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gagangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/gagangad/', checked: '2026-12-24' }
+      - { url: 'https://www.misalpav.com/tourism/39934', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'food base', 'stay base', 'station', 'airport', 'signal']

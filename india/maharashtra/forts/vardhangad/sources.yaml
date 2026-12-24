@@ -1,0 +1,65 @@
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Vardhangad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'Vardhangad village is 30 km from Satara on the Satara to Pandharpur road.'
+    textMr: 'वर्धनगड गाव सातारा-पंढरपूर रस्त्यावर साताऱ्यापासून 30 किमी आहे.'
+    textHi: 'वर्धनगड गाँव सातारा-पंढरपुर सड़क पर सातारा से 30 किमी है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Vardhangad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/vardhangad/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'From Phaltan, Pusegaon is 41 km by Molghat and Vardhangad village is 7 km further.'
+    textMr: 'फलटणहून मोळघाट मार्गे पुसेगाव 41 किमी आणि तिथून वर्धनगड गाव 7 किमी आहे.'
+    textHi: 'फलटण से मोळघाट होकर पुसेगाव 41 किमी और वहाँ से वर्धनगड गाँव 7 किमी है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Vardhangad-fort', checked: '2026-12-24' }
+walk:
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'Vardhangad village to the fort gate by a broad path, about half an hour.'
+    textMr: 'वर्धनगड गावातून प्रशस्त वाटेने गडाच्या दरवाजापर्यंत सुमारे अर्धा तास.'
+    textHi: 'वर्धनगड गाँव से चौड़े रास्ते से गढ़ के दरवाज़े तक लगभग आधा घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/vardhangad/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz: drinking water all year. Durgbharari: the cistern by the Shiva temple is potable and the main source. Wikipedia: the two ponds south of the temple are not potable. Possibly different tanks.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/vardhangad/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Vardhangad_Fort', checked: '2026-12-24' }
+  - about: 'stay'
+    text: 'Trekshitiz: no place to stay on the fort. Durgbharari: the Vardhani Mata temple hall takes 8 to 10 people, and the priest locks it at dusk if nobody is there.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/vardhangad/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

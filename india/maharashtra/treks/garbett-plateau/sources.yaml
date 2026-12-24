@@ -1,0 +1,85 @@
+water:
+  - at: 'way'
+    text: 'Sagachiwadi hamlet is the last place for water on the way up.'
+    textMr: 'वर जाताना सागाचीवाडी ही पाणी मिळण्याची शेवटची जागा आहे.'
+    textHi: 'ऊपर जाते समय सागाचीवाडी पानी मिलने की आख़िरी जगह है.'
+    sources:
+      - { url: 'https://withsakhi.com/blog/garbett-plateau-trek-guide/', checked: '2026-12-24' }
+  - at: 'top'
+    has: false
+    text: 'There is no water on the plateau.'
+    textMr: 'पठारावर पाणी नाही.'
+    textHi: 'पठार पर पानी नहीं है.'
+    sources:
+      - { url: 'https://www.treksandtrails.org/tours/garbett-plateau-trek', checked: '2026-12-24' }
+      - { url: 'https://withsakhi.com/blog/garbett-plateau-trek-guide/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'Nothing to eat or drink is available between Sagachiwadi and Matheran.'
+    textMr: 'सागाचीवाडी ते माथेरान दरम्यान खाण्यापिण्याचे काहीही मिळत नाही.'
+    textHi: 'सागाचीवाडी से माथेरान के बीच खाने-पीने का कुछ नहीं मिलता.'
+    sources:
+      - { url: 'https://withsakhi.com/blog/garbett-plateau-trek-guide/', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    text: 'In the dry months some groups pitch tents on the plateau, which is exposed to strong wind and has neither shelter nor water.'
+    textMr: 'काही गट कोरड्या महिन्यांत पठारावर तंबूत मुक्काम करतात; पठार उघडे आणि खूप वाऱ्याचे आहे, तिथे निवारा किंवा पाणी नाही.'
+    textHi: 'कुछ समूह सूखे महीनों में पठार पर तंबू में रुकते हैं; पठार खुला और बहुत हवादार है, वहाँ न आश्रय है न पानी.'
+    sources:
+      - { url: 'https://withsakhi.com/blog/garbett-plateau-trek-guide/', checked: '2026-12-24' }
+reach:
+  - by: 'jeep'
+    text: 'From Dasturi Naka in Matheran a shared taxi goes down to Neral station.'
+    textMr: 'माथेरानच्या दस्तुरी नाक्यावरून शेअर टॅक्सी खाली नेरळ स्थानकापर्यंत जाते.'
+    textHi: 'माथेरान के दस्तुरी नाके से शेयर टैक्सी नीचे नेरळ स्टेशन तक जाती है.'
+    sources:
+      - { url: 'https://withsakhi.com/blog/garbett-plateau-trek-guide/', checked: '2026-12-24' }
+      - {
+          url: 'https://nomadsofindia.com/trekking-destinations/garbett-plateau-complete-guide/',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'The walk starts at Bhivpuri Road station on the Central line; those who go on to Matheran return from Neral station.'
+    textMr: 'चाल मध्य रेल्वेच्या भिवपुरी रोड स्थानकापासून सुरू होते; माथेरानला पुढे जाणारे नेरळ स्थानकावरून परततात.'
+    textHi: 'पैदल रास्ता मध्य रेलवे के भिवपुरी रोड स्टेशन से शुरू होता है; माथेरान तक आगे जाने वाले नेरळ स्टेशन से लौटते हैं.'
+    sources:
+      - { url: 'https://withsakhi.com/blog/garbett-plateau-trek-guide/', checked: '2026-12-24' }
+      - { url: 'https://www.treksandtrails.org/tours/garbett-plateau-trek', checked: '2026-12-24' }
+walk:
+  - hours: [3.5, 5]
+    covers: 'one way'
+    text: 'From Bhivpuri Road station through Diksal and Sagachiwadi to the plateau, 3.5 to 5 hours; Garbett Point is about 1 hour further.'
+    textMr: 'भिवपुरी रोड स्थानकापासून डिकसळ आणि सागाचीवाडीमार्गे पठारापर्यंत 3.5 ते 5 तास; गारबेट पॉइंट आणखी सुमारे 1 तास पुढे आहे.'
+    textHi: 'भिवपुरी रोड स्टेशन से डिकसल और सागाचीवाडी होकर पठार तक 3.5 से 5 घंटे; गारबेट पॉइंट लगभग 1 घंटा और आगे है.'
+    sources:
+      - { url: 'https://withsakhi.com/blog/garbett-plateau-trek-guide/', checked: '2026-12-24' }
+      - { url: 'https://www.treksandtrails.org/tours/garbett-plateau-trek', checked: '2026-12-24' }
+      - { url: 'https://www.treksandtrails.org/tours/garbett-plateau-trek', checked: '2026-12-24' }
+checks:
+  - about: 'months'
+    text: 'One guide gives July to September as the best time; another gives June to September for green and October to February for views; an operator runs it June to September by day and October to May by night'
+    sources:
+      - {
+          url: 'https://nomadsofindia.com/trekking-destinations/garbett-plateau-complete-guide/',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://withsakhi.com/blog/garbett-plateau-trek-guide/', checked: '2026-12-24' }
+      - { url: 'https://www.treksandtrails.org/tours/garbett-plateau-trek', checked: '2026-12-24' }
+  - about: 'guide'
+    text: 'A 2022-23 guide says the trail is marked and no local guide is needed; a November 2026 guide says the painted arrows are inconsistent, the trail is confusing in mist and a local guide is worth having'
+    sources:
+      - {
+          url: 'https://nomadsofindia.com/trekking-destinations/garbett-plateau-complete-guide/',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://withsakhi.com/blog/garbett-plateau-trek-guide/', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'A page says: Matheran charges an entry fee at Dasturi Naka, in cash, for those who walk out through the hill station.'
+    sources:
+      - { url: 'https://withsakhi.com/blog/garbett-plateau-trek-guide/', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'A page says: No permit is reported for the usual walking route.'
+    sources:
+      - { url: 'https://withsakhi.com/blog/garbett-plateau-trek-guide/', checked: '2026-12-24' }
+notFound: ['rope', 'food base', 'stay base', 'airport', 'signal']

@@ -1,0 +1,105 @@
+water:
+  - at: 'top'
+    text: 'The fort has water tanks all year; drink from the cistern cut in the rock by the Kalyan gate, not from the open tanks near the store house.'
+    textMr: 'गडावर बारमाही पाण्याची टाकी आहेत; कल्याण दरवाजाजवळच्या खोदीव टाक्याचे पाणी पिण्यायोग्य आहे, कोठाराजवळच्या उघड्या टाक्यांचे नाही.'
+    textHi: 'गढ़ पर बारह महीने पानी के टांके हैं; कल्याण दरवाज़े के पास के खुदे टांके का पानी पीने योग्य है, कोठार के पास के खुले टांकों का नहीं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jivdhan-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Jivdhan', checked: '2026-12-24' }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jivdhan-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jivdhan-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Jivdhan-fort', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'Trekkers stay in the cave at Naneghat or in the base village.'
+    textMr: 'ट्रेकर्स नाणेघाटाच्या गुहेत किंवा पायथ्याच्या गावात मुक्काम करतात.'
+    textHi: 'ट्रेकर नाणेघाट की गुफा में या तलहटी के गाँव में ठहरते हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Jivdhan-fort', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'The base is Ghatghar village, reached through Junnar; a vehicle can go to the foot of the fort, and Naneghat is 5 km from Ghatghar.'
+    textMr: 'पायथ्याचे गाव घाटघर असून तिथे जुन्नरमार्गे जाता येते; गाडी किल्ल्याच्या पायथ्यापर्यंत जाते आणि घाटघरपासून नाणेघाट 5 किमी आहे.'
+    textHi: 'तलहटी का गाँव घाटघर है, जहाँ जुन्नर होकर पहुँचते हैं; गाड़ी किले की तलहटी तक जाती है और घाटघर से नाणेघाट 5 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jivdhan-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/jivdhan/', checked: '2026-12-24' }
+walk:
+  - hours: [1.5, 1.5]
+    covers: 'one way'
+    text: 'From the Naneghat plateau by the Kalyan gate, 1.5 hours; the blasted stretch of rock steps in the gully is crossed on holds cut in the rock.'
+    textMr: 'नाणेघाटाच्या पठारावरून कल्याण दरवाजामार्गे 1.5 तास; घळीतील सुरुंगाने तुटलेला पायऱ्यांचा भाग कातळातील खोबण्यांच्या आधाराने पार करावा लागतो.'
+    textHi: 'नाणेघाट के पठार से कल्याण दरवाज़े होकर 1.5 घंटे; घाटी की बारूद से टूटी सीढ़ियों का हिस्सा चट्टान में बने खाँचों के सहारे पार करना होता है.'
+    sources:
+      - { url: 'https://durgbharari.in/jivdhan/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/jivdhan/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jivdhan-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [2, 2]
+    covers: 'whole route'
+    text: 'Walking around the whole fort takes two hours.'
+    textMr: 'संपूर्ण किल्ला फिरायला दोन तास लागतात.'
+    textHi: 'पूरा किला घूमने में दो घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/jivdhan/', checked: '2026-12-24' }
+checks:
+  - about: 'rope'
+    text: 'No page says outright that a rope is needed. Durgbharari says both ways need a bit of rock climbing, and that the broken stretch on the Naneghat (Kalyan gate) side is crossed on cut holds or else with the help of locals and their climbing equipment; on the Ghatghar side the forest department has fixed iron ladders.'
+    sources:
+      - { url: 'https://durgbharari.in/jivdhan/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/jivdhan/', checked: '2026-12-24' }
+  - about: 'walk'
+    text: 'Ghatghar route: Trekshitiz Marathi says 2 hours from Ghatghar village; Trekshitiz English says 2 hours 45 minutes without naming the route.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jivdhan-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Jivdhan-fort', checked: '2026-12-24' }
+  - about: 'stay'
+    text: 'Trekshitiz Marathi says there is nowhere to stay on the fort; Trekshitiz English says one can stay in the Kothi (store house), though mice are a problem.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jivdhan-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Jivdhan-fort', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'Only a general Outlook Traveller article (April 2024) says there is no entry fee; no trek page or official page confirms it either way.'
+    sources:
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/india/offbeat-alert-all-about-the-jivdhan-fort-of-the-western-ghats',
+          checked: '2026-12-24'
+        }
+  - about: 'access'
+    text: 'Only a general Outlook Traveller article (April 2024) gives timings of 6 am to 6 pm; no official source found.'
+    sources:
+      - {
+          url: 'https://www.outlooktraveller.com/destinations/india/offbeat-alert-all-about-the-jivdhan-fort-of-the-western-ghats',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'guide', 'food base', 'station', 'airport', 'signal']

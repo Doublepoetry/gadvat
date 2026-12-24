@@ -1,0 +1,15 @@
+reach:
+  - by: 'road'
+    text: "Enter by the St George's Hospital gate, take the road on the right before the hospital entrance, then turn left to the old stone walls."
+    textMr: 'सेंट जॉर्ज रुग्णालयाच्या फाटकातून आत जाऊन, रुग्णालयाच्या प्रवेशद्वाराआधी उजवीकडचा रस्ता घ्यावा आणि डावीकडे वळल्यावर जुन्या दगडी भिंती दिसतात.'
+    textHi: 'सेंट जॉर्ज अस्पताल के फाटक से भीतर जाकर, अस्पताल के प्रवेश द्वार से पहले दाईं ओर का रास्ता लें और बाएँ मुड़ने पर पुरानी पत्थर की दीवारें मिलती हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/saint-george-fort/', checked: '2026-12-24' }
+station:
+  - text: "St George's Hospital, where the remnant stands, is next to Chhatrapati Shivaji Terminus."
+    textMr: 'किल्ल्याचा अवशेष असलेले सेंट जॉर्ज रुग्णालय छत्रपती शिवाजी टर्मिनसच्या शेजारी आहे.'
+    textHi: 'किले का अवशेष जिस सेंट जॉर्ज अस्पताल में है, वह छत्रपति शिवाजी टर्मिनस के बगल में है.'
+    sources:
+      - { url: 'https://durgbharari.in/saint-george-fort/', checked: '2026-12-24' }
+notFound:
+  ['water', 'months', 'rope', 'guide', 'access', 'food', 'stay', 'airport', 'signal', 'walk']

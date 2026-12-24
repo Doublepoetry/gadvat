@@ -1,0 +1,100 @@
+months:
+  best: [7, 2]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad', checked: '2026-12-24' }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food is available: bring your own.'
+    textMr: 'जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Staying in the school at Vihir village may be possible.'
+    textMr: 'विहिर गावातील शाळेत राहण्याची सोय होऊ शकते.'
+    textHi: 'विहिर गाँव के स्कूल में ठहरने की व्यवस्था हो सकती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'For Vihir, reach Otur by the Malshej ghat road, then Brahmangaon 16 km, Kotul 16 km and Vihir 16 km.'
+    textMr: 'विहिरसाठी माळशेज घाटमार्गे ओतूर गाठावे; पुढे ब्राम्हणगाव 16 किमी, कोतूळ 16 किमी, विहिर 16 किमी.'
+    textHi: 'विहिर के लिए माळशेज घाट से ओतूर पहुँचें; आगे ब्राम्हणगाव 16 किमी, कोतूळ 16 किमी, विहिर 16 किमी.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'For Fofsandi, take the Malshej ghat road to Khireshwar; the turn-off to Fofsandi is beyond Khireshwar.'
+    textMr: 'फोफसंडीसाठी माळशेज घाटमार्गे खिरेश्वर गाठावे; खिरेश्वरच्या पुढे फोफसंडीचा फाटा आहे.'
+    textHi: 'फोफसंडी के लिए माळशेज घाट से खिरेश्वर पहुँचें; खिरेश्वर के आगे फोफसंडी का मोड़ है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
+          checked: '2026-12-24'
+        }
+  - by: 'bus'
+    text: 'State transport bus service in this area is limited.'
+    textMr: 'या भागात एसटीची सेवा मर्यादित आहे.'
+    textHi: 'इस इलाके में एसटी बस सेवा सीमित है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad', checked: '2026-12-24' }
+walk:
+  - hours: [1.5, 2]
+    covers: 'one way'
+    text: 'Vihir village to the top takes 1.5 to 2 hours.'
+    textMr: 'विहिर गावातून गडावर जाण्यास 1.5 ते 2 तास लागतात.'
+    textHi: 'विहिर गाँव से गढ़ पर पहुँचने में 1.5 से 2 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kunjargad/', checked: '2026-12-24' }
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'Fofsandi village to the top takes 2 hours.'
+    textMr: 'फोफसंडी गावातून गडावर जाण्यास 2 तास लागतात.'
+    textHi: 'फोफसंडी गाँव से गढ़ पर पहुँचने में 2 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz says drinking water is available all year; Durgbharari says five tanks are dry and one tank in a crevice holds drinkable water only until April-May.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kunjargad/', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'On 23 July 2026 the Nashik wildlife division kept all treks in the Kalsubai-Harishchandragad sanctuary shut for the monsoon, naming Kunjargad; that order has likely ended and no later page was found.'
+    sources:
+      - { url: 'https://nashikcalling.com/nashik-district-news-24072026-1/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'food base', 'station', 'airport', 'signal']

@@ -1,0 +1,120 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no drinking water on the fort.'
+    textMr: 'गडावर पिण्याचे पाणी नाही.'
+    textHi: 'गढ़ पर पीने का पानी नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gunawantgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/gunvantgad/', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'The Bhairavnath temple at the foot in Morgiri has a water tank.'
+    textMr: 'मोरगिरीत पायथ्याच्या भैरवनाथ मंदिरात पाण्याची टाकी आहे.'
+    textHi: 'मोरगिरी में तलहटी के भैरवनाथ मंदिर में पानी की टंकी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gunawantgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=Gunawantgad-fort',
+          checked: '2026-12-24'
+        }
+months:
+  best: [10, 3]
+  sources:
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Gunawantgad-fort', checked: '2026-12-24' }
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gunawantgad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'base'
+    text: 'Meals can be had at an eatery in Morgiri village.'
+    textMr: 'मोरगिरी गावातील हॉटेलात जेवणाची सोय होते.'
+    textHi: 'मोरगिरी गाँव के होटल में खाना मिल जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gunawantgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=Gunawantgad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gunawantgad-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'Many state buses run from Patan to Morgiri.'
+    textMr: 'पाटणहून मोरगिरीला भरपूर एसटी बस आहेत.'
+    textHi: 'पाटण से मोरगिरी के लिए बहुत सी एसटी बसें हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gunawantgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=Gunawantgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Private jeeps run from Patan to Morgiri.'
+    textMr: 'पाटणहून मोरगिरीला खाजगी जीप मिळतात.'
+    textHi: 'पाटण से मोरगिरी के लिए निजी जीपें मिलती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gunawantgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=Gunawantgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'From Umbraj on the Mumbai to Kolhapur road, Patan is 28 km along the Umbraj to Chiplun road.'
+    textMr: 'मुंबई-कोल्हापूर रस्त्यावरील उंब्रजहून उंब्रज-चिपळूण रस्त्याने पाटण 28 किमी आहे.'
+    textHi: 'मुंबई-कोल्हापुर सड़क के उंब्रज से उंब्रज-चिपळूण सड़क पर पाटण 28 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=Gunawantgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gunawantgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'A paved road runs from Morgiri village to the Bhairavnath temple at the foot; a private vehicle can go right up to it.'
+    textMr: 'मोरगिरी गावातून पायथ्याच्या भैरवनाथ मंदिरापर्यंत पक्का रस्ता आहे; खाजगी वाहन थेट मंदिराजवळ जाते.'
+    textHi: 'मोरगिरी गाँव से तलहटी के भैरवनाथ मंदिर तक पक्की सड़क है; निजी गाड़ी सीधे मंदिर तक जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gunawantgad-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'From the foot to the top, about half an hour.'
+    textMr: 'पायथ्यापासून गडमाथ्यापर्यंत सुमारे अर्धा तास.'
+    textHi: 'तलहटी से गढ़ के ऊपर तक लगभग आधा घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gunawantgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/gunvantgad/', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'access', 'food top', 'stay base', 'station', 'airport', 'signal']

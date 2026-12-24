@@ -1,0 +1,100 @@
+months:
+  best: [11, 3]
+  sources:
+    - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+    - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+guide:
+  needed: true
+  text: 'A local guide is advised if you have not done the route before.'
+  textMr: 'ही वाट आधी केली नसल्यास स्थानिक वाटाड्या सोबत घेण्याचा सल्ला आहे.'
+  textHi: 'यह रास्ता पहले न किया हो तो स्थानीय मार्गदर्शक साथ लेने की सलाह है.'
+  sources:
+    - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    text: 'A village stall at the trail fork past Prabalmachi usually sells local snacks, water and lemon sharbat.'
+    textMr: 'प्रबळमाचीच्या पुढे वाट फुटते तिथल्या गावकऱ्यांच्या टपरीवर बहुधा स्थानिक खाणे, पाणी आणि लिंबू सरबत मिळते.'
+    textHi: 'प्रबळमाची के आगे जहाँ रास्ता बँटता है, वहाँ गाँववालों की टपरी पर अक्सर स्थानीय नाश्ता, पानी और नींबू शरबत मिलता है.'
+    sources:
+      - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'The Prabalmachi plateau below the pinnacle is used as a campground.'
+    textMr: 'सुळक्याखालील प्रबळमाचीच्या पठारावर तंबू ठोकून मुक्काम केला जातो.'
+    textHi: 'सुळके के नीचे प्रबळमाची के पठार पर तंबू लगाकर ठहरा जाता है.'
+    sources:
+      - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'Buses run from Panvel to Thakurwadi, the base village.'
+    textMr: 'पायथ्याच्या ठाकुरवाडी गावासाठी पनवेलहून बस आहेत.'
+    textHi: 'तल के ठाकुरवाडी गाँव के लिए पनवेल से बसें हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prabalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'Shared rickshaws go from Panvel towards Shedung and Thakurwadi.'
+    textMr: 'पनवेलहून शेडुंग आणि ठाकुरवाडीकडे शेअर रिक्षा मिळतात.'
+    textHi: 'पनवेल से शेडुंग और ठाकुरवाडी की ओर शेयर रिक्शा मिलते हैं.'
+    sources:
+      - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Take the old Mumbai to Pune highway to Shedung Phata, then the village road to Thakurwadi, where there is parking.'
+    textMr: 'जुन्या मुंबई-पुणे महामार्गाने शेडुंग फाटा, तिथून गावरस्त्याने ठाकुरवाडी; तिथे वाहनतळ आहे.'
+    textHi: 'पुराने मुंबई-पुणे राजमार्ग से शेडुंग फाटा, वहाँ से गाँव की सड़क से ठाकुरवाडी; वहाँ गाड़ी खड़ी करने की जगह है.'
+    sources:
+      - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+station:
+  - text: 'From Mumbai, come by train to Panvel and go on to Thakurwadi from there.'
+    textMr: 'मुंबईहून रेल्वेने पनवेल गाठावे आणि तिथून ठाकुरवाडीला जावे.'
+    textHi: 'मुंबई से रेल से पनवेल पहुँचें और वहाँ से ठाकुरवाडी जाएँ.'
+    sources:
+      - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+walk:
+  - hours: [1.75, 1.75]
+    covers: 'one way'
+    text: 'Thakurwadi to Prabalmachi about 1 hour, then about 45 minutes up the exposed rock-cut steps, some 2 ft high, to the pinnacle.'
+    textMr: 'ठाकुरवाडी ते प्रबळमाची सुमारे 1 तास, तिथून कातळात खोदलेल्या उघड्या, काही 2 फूट उंच पायऱ्यांनी सुळक्यावर सुमारे 45 मिनिटे.'
+    textHi: 'ठाकुरवाडी से प्रबळमाची लगभग 1 घंटा, वहाँ से चट्टान में कटी खुली, कुछ 2 फुट ऊँची सीढ़ियों से सुळके तक लगभग 45 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prabalgad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prabalgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Kalavantin_Durg', checked: '2026-12-24' }
+      - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+  - hours: [5, 5]
+    covers: 'there and back'
+    text: 'Thakurwadi to the top of Kalavantin and back down to the village, about 5 hours.'
+    textMr: 'ठाकुरवाडीहून कलावंतीण सुळक्याच्या माथ्यावर जाऊन परत गावात, सुमारे 5 तास.'
+    textHi: 'ठाकुरवाडी से कलावंतीण की चोटी तक और वापस गाँव तक, लगभग 5 घंटे.'
+    sources:
+      - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'Adventure Pulse (Nov 2026) says about 50 rupees a person is usually collected at Thakurwadi; Wikipedia records a 20 rupee registration fee under rules brought in after a death in February 2018. Amount and collector not confirmed by an official page.'
+    sources:
+      - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Kalavantin_Durg', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'Rules of 2018 (after a February 2018 death) barred entry from 5 pm to 6 am and banned plastic bags and bottles; no page found saying whether they still apply. Adventure Pulse (Nov 2026) says Kalavantin often features in Raigad monsoon restrictions, without dates.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Kalavantin_Durg', checked: '2026-12-24' }
+      - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'The 2018 rules required every trekker to register with personal details; not confirmed as current.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Kalavantin_Durg', checked: '2026-12-24' }
+  - about: 'guide'
+    text: 'The 2018 rules allowed entry only with a local guide costing 50 rupees; the 2026 page only advises a guide for first-timers. Whether a guide is still compulsory is not confirmed.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Kalavantin_Durg', checked: '2026-12-24' }
+      - { url: 'https://adventure-pulse.com/blog/prabalgad/', checked: '2026-12-24' }
+notFound: ['water', 'rope', 'food top', 'stay top', 'airport', 'signal']

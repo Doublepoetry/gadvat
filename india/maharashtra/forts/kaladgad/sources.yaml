@@ -1,0 +1,103 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no water on the fort.'
+    textMr: 'किल्ल्यावर पाणी नाही.'
+    textHi: 'किले पर पानी नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaladgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kaladgad/', checked: '2026-12-24' }
+months:
+  best: [11, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaladgad-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=kaladgad-fort', checked: '2026-12-24' }
+rope:
+  needed: true
+  text: 'The page says to carry a 40 ft rope for safety on this climb; its last stage is narrow slanting footholds cut in the rock.'
+  textMr: 'या चढाईत सुरक्षिततेसाठी 40 फुटी दोर सोबत बाळगावा असे पान सांगते; शेवटचा टप्पा कातळात तिरक्या कोरलेल्या अरुंद खोबण्यांचा आहे.'
+  textHi: 'इस चढ़ाई में सुरक्षा के लिए 40 फुट की रस्सी साथ रखने को कहा गया है; आखिरी हिस्सा चट्टान में तिरछे कटे संकरे पायदानों का है.'
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaladgad-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=kaladgad-fort', checked: '2026-12-24' }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=kaladgad-fort', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    text: 'Meals are available in Pachnai village; otherwise bring your own.'
+    textMr: 'पाचनई गावात जेवणाची सोय होते; नाहीतर स्वतःचे अन्न आणावे.'
+    textHi: 'पाचनई गाँव में भोजन मिलता है; नहीं तो अपना खाना लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaladgad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'base'
+    text: 'Lodging is available in Pachnai village.'
+    textMr: 'पाचनई गावात राहण्याची व्यवस्था आहे.'
+    textHi: 'पाचनई गाँव में ठहरने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaladgad-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'Pachnai is 27 km from Rajur by Manik Ozar, Khadki and Waghdari.'
+    textMr: 'राजूरहून माणिक ओझर, खडकी, वाघदरी मार्गे पाचनई 27 किमीवर आहे.'
+    textHi: 'राजूर से माणिक ओझर, खडकी, वाघदरी होकर पाचनई 27 किमी दूर है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaladgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'The path starts 5 km from Pachnai on the road to Pethewadi, at a cement shelter built by the forest department; a private vehicle can reach it.'
+    textMr: 'पाचनईपासून 5 किमीवर पेठेवाडीच्या रस्त्यावर वनखात्याच्या सिमेंटच्या निवाऱ्यापाशी वाट सुरू होते; खाजगी वाहन तिथपर्यंत जाते.'
+    textHi: 'पाचनई से 5 किमी पर पेठेवाडी की सड़क पर वन विभाग के सीमेंट के शेड के पास से रास्ता शुरू होता है; निजी वाहन वहाँ तक जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaladgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=kaladgad-fort', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'From the foot of the fort to the Bhairoba cave on top, about 1 hour of steep climb.'
+    textMr: 'गडाच्या पायथ्यापासून माथ्यावरील भैरोबाच्या गुहेपर्यंत सुमारे 1 तासाची खडी चढाई.'
+    textHi: 'गढ़ के नीचे से ऊपर भैरोबा की गुफा तक लगभग 1 घंटे की खड़ी चढ़ाई.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaladgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kaladgad/', checked: '2026-12-24' }
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'From Pachnai village to the foot of Kaladgad, 1 hour on foot.'
+    textMr: 'पाचनई गावापासून कलाडगडाच्या पायथ्यापर्यंत चालत 1 तास.'
+    textHi: 'पाचनई गाँव से कलाडगड के नीचे तक पैदल 1 घंटा.'
+    sources:
+      - { url: 'https://durgbharari.in/kaladgad/', checked: '2026-12-24' }
+  - hours: [1, 1]
+    covers: 'whole route'
+    text: 'A round of the fort top takes 1 hour.'
+    textMr: 'गडमाथा पाहायला 1 तास लागतो.'
+    textHi: 'गढ़ का ऊपरी भाग देखने में 1 घंटा लगता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaladgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kaladgad/', checked: '2026-12-24' }
+notFound: ['water way', 'guide', 'access', 'food top', 'stay top', 'station', 'airport', 'signal']

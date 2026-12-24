@@ -1,0 +1,118 @@
+water:
+  - at: 'top'
+    text: 'The Dev Tank on the fort gives drinking water all year.'
+    textMr: 'गडावरील देवटाक्यात बारा महिने पिण्याचे पाणी मिळते.'
+    textHi: 'गढ़ के देवटाके में बारह महीने पीने का पानी मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sinhagad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sinhagad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/sinhagad/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sinhagad-fort',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'fee'
+    text: 'The Forest Department charges vehicles on the ghat road: 50 rupees for a two-wheeler and 100 rupees for a four-wheeler.'
+    textMr: 'घाट रस्त्यावर वन विभाग वाहनांकडून शुल्क घेतो: दुचाकीसाठी 50 रुपये आणि चारचाकीसाठी 100 रुपये.'
+    textHi: 'घाट रोड पर वन विभाग वाहनों से शुल्क लेता है: दोपहिया के लिए 50 रुपये और चारपहिया के लिए 100 रुपये.'
+    sources:
+      - {
+          url: 'https://www.thebridgechronicle.com/pune/sinhagad-fort-record-tourist-footfall-holiday-rush-agn97',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.esakal.com/pune/sinhgad-fort-nuisance-charges-can-also-be-deposited-online-pjp78',
+          checked: '2026-12-24'
+        }
+  - kind: 'closure'
+    text: 'The forest department shuts the fort, ghat road and footpaths on heavy-rain red alert days; it did so on 1 and 2 August 2026.'
+    textMr: 'अतिवृष्टीच्या रेड अलर्टच्या दिवशी वन विभाग गड, घाट रस्ता आणि पायवाटा बंद ठेवतो; 1 आणि 2 ऑगस्ट 2026 रोजी असे केले होते.'
+    textHi: 'भारी बारिश के रेड अलर्ट के दिन वन विभाग गढ़, घाट रोड और पगडंडियाँ बंद रखता है; 1 और 2 अगस्त 2026 को ऐसा किया गया था.'
+    sources:
+      - {
+          url: 'https://thefocusindia.com/maharashtra-news/sinhagad-fort-closed-in-this-weekend-310926/',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://thefocusindia.com/maharashtra-news/sinhagad-fort-closed-in-this-weekend-310926/',
+          checked: '2026-12-24'
+        }
+  - kind: 'rule'
+    text: 'Liquor, loud music and littering are banned on the fort.'
+    textMr: 'गडावर दारू, मोठ्याने गाणी आणि कचरा यांवर बंदी आहे.'
+    textHi: 'गढ़ पर शराब, तेज़ आवाज़ में गाने और कचरा फैलाने पर रोक है.'
+    sources:
+      - { url: 'https://marathitravel.com/sinhagad-fort/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    text: 'Eateries and stalls run by local residents on the fort serve meals such as pithla-bhakri.'
+    textMr: 'गडावर स्थानिकांची हॉटेले आणि स्टॉल आहेत; तिथे पिठलं-भाकरीसारखे जेवण मिळते.'
+    textHi: 'गढ़ पर स्थानीय लोगों के होटल और स्टॉल हैं; वहाँ पिठलं-भाकरी जैसा खाना मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sinhagad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://www.thebridgechronicle.com/pune/sinhagad-fort-record-tourist-footfall-holiday-rush-agn97',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sinhagad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sinhagad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'PMPML bus 50 runs from Swargate to Atkarwadi, the village at the foot, about once an hour.'
+    textMr: 'स्वारगेटहून पायथ्याच्या आतकरवाडीपर्यंत पीएमपीएमएल बस क्रमांक 50 साधारण तासाला एक जाते.'
+    textHi: 'स्वारगेट से पायथे के आतकरवाडी तक पीएमपीएमएल बस क्रमांक 50 लगभग हर घंटे जाती है.'
+    sources:
+      - { url: 'https://durgbharari.in/sinhagad/', checked: '2026-12-24' }
+      - { url: 'https://marathitravel.com/sinhagad-fort/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sinhagad-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [1.5, 2]
+    covers: 'one way'
+    text: 'From Atkarwadi the footpath climbs to the fort in 1.5 to 2 hours.'
+    textMr: 'आतकरवाडीहून पायवाटेने गडावर 1.5 ते 2 तास लागतात.'
+    textHi: 'आतकरवाडी से पगडंडी से गढ़ पर 1.5 से 2 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sinhagad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/sinhagad/', checked: '2026-12-24' }
+      - { url: 'https://marathitravel.com/sinhagad-fort/', checked: '2026-12-24' }
+checks:
+  - about: 'reach'
+    text: 'Whether private vehicles may drive to the top: Trekshitiz and a January 2026 news report have them driving up; Durgbharari (2025) says forest rules now park them at the foot with electric buses to the Pune gate; a December 2026 page says the e-bus arrangement applies from time to time.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sinhagad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/sinhagad/', checked: '2026-12-24' }
+      - { url: 'https://marathitravel.com/sinhagad-fort/', checked: '2026-12-24' }
+  - about: 'access'
+    text: "A travel page (modified 2026-12-08) says advance registration on the forest department's Kille Sinhagad app was decided in August 2026 and that entry is paused when crowded; it does not say whether registration is in force."
+    sources:
+      - { url: 'https://marathitravel.com/sinhagad-fort/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'food base', 'stay base', 'station', 'airport', 'signal']

@@ -1,0 +1,95 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'Outside the monsoon there is no drinking water on the fort.'
+    textMr: 'पावसाळा सोडून गडावर पिण्याचे पाणी नाही.'
+    textHi: 'बरसात के अलावा गढ़ पर पीने का पानी नहीं है.'
+    sources:
+      - { url: 'https://durgbharari.in/vasantgad/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
+          checked: '2026-12-24'
+        }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort; the nearest is in Karad.'
+    textMr: 'गडावर जेवणाची सोय नाही; कराडमध्ये आहे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं; कराड में है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'The Chandrasen temple sleeps 10 to 12.'
+    textMr: 'चंद्रसेन मंदिरात 10 ते 12 जणांची राहण्याची सोय होते.'
+    textHi: 'चंद्रसेन मंदिर में 10 से 12 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Vasantgad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'A state bus leaves the Karad bus stand for Talbid every half hour.'
+    textMr: 'कराड एसटी स्थानकावरून तळबीडला दर अर्ध्या तासाला एसटी बस आहे.'
+    textHi: 'कराड एसटी स्टैंड से तळबीड के लिए हर आधे घंटे में एसटी बस है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Vasantgad-fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'The Talbid turn is 8 km from Karad on the Karad to Satara road.'
+    textMr: 'तळबीडचा फाटा कराड-सातारा रस्त्यावर कराडपासून 8 किमीवर आहे.'
+    textHi: 'तळबीड का मोड़ कराड-सातारा सड़क पर कराड से 8 किमी पर है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'The road to Vasantgad village leaves the Karad to Chiplun road 9 km from Karad.'
+    textMr: 'वसंतगड गावाचा रस्ता कराड-चिपळूण रस्त्यावर कराडपासून 9 किमीवर फुटतो.'
+    textHi: 'वसंतगड गाँव की सड़क कराड-चिपळूण सड़क से कराड से 9 किमी पर निकलती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.75, 1]
+    covers: 'one way'
+    text: 'Talbid to the top by a beaten path, 45 minutes to 1 hour.'
+    textMr: 'तळबीड ते गडमाथा, मळलेल्या वाटेने 45 मिनिटे ते 1 तास.'
+    textHi: 'तळबीड से गढ़ के ऊपर तक, चलते रास्ते से 45 मिनट से 1 घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/vasantgad/', checked: '2026-12-24' }
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'Vasantgad village to the top, about 1 hour.'
+    textMr: 'वसंतगड गाव ते गडमाथा, सुमारे 1 तास.'
+    textHi: 'वसंतगड गाँव से गढ़ के ऊपर तक, लगभग 1 घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/vasantgad/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

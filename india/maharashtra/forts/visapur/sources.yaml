@@ -1,0 +1,129 @@
+water:
+  - at: 'top'
+    text: 'Ponds on the fort hold water fit for drinking.'
+    textMr: 'गडावरील तळ्यांत पिण्यायोग्य पाणी आहे.'
+    textHi: 'गढ़ के तालाबों में पीने लायक पानी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Visapur-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Visapur-fort', checked: '2026-12-24' }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Visapur-fort',
+        checked: '2026-12-24'
+      }
+guide:
+  needed: true
+  text: 'A guide is needed on the direct path from beside the Bhaje caves; on the Patan route take a guide from the village, as the path forks and runs through forest.'
+  textMr: 'भाजे लेण्यांजवळून जाणाऱ्या थेट वाटेवर वाटाड्या आवश्यक आहे; पाटणच्या वाटेला फाटे फुटतात आणि ती जंगलातून जाते, म्हणून गावातून वाटाड्या घ्यावा.'
+  textHi: 'भाजे गुफाओं के पास से जाने वाले सीधे रास्ते पर गाइड ज़रूरी है; पाटण के रास्ते में कई मोड़ हैं और वह जंगल से गुज़रता है, इसलिए गाँव से गाइड लें.'
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Visapur-fort',
+        checked: '2026-12-24'
+      }
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Visapur-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Visapur-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Food is available in the base village.'
+    textMr: 'पायथ्याच्या गावात जेवण मिळते.'
+    textHi: 'आधार गाँव में खाना मिलता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Visapur-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    text: 'Two caves beside the Hanuman carving give shelter, but they fill with water in the monsoon.'
+    textMr: 'हनुमानाच्या मूर्तीशेजारच्या दोन गुहांत राहता येते, पण पावसाळ्यात त्यांत पाणी भरते.'
+    textHi: 'हनुमान की मूर्ति के पास की दो गुफाओं में ठहरा जा सकता है, पर बरसात में उनमें पानी भर जाता है.'
+    sources:
+      - { url: 'https://durgbharari.in/visapur/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Visapur-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'jeep'
+    text: 'Shared autos and taxis run from Malavli station to the base village.'
+    textMr: 'मळवली स्टेशनवरून पायथ्याच्या गावापर्यंत शेअर रिक्षा आणि टॅक्सी मिळतात.'
+    textHi: 'मळवली स्टेशन से आधार गाँव तक शेयर ऑटो और टैक्सी मिलती हैं.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Visapur_Fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'From Malavli station cross over the expressway; the right fork goes to Bhaje, the left to Patan, a 20 minute walk from the station.'
+    textMr: 'मळवली स्टेशनवरून द्रुतगती महामार्ग ओलांडावा; उजवा रस्ता भाजेकडे, डावा पाटणकडे जातो. स्टेशन ते पाटण 20 मिनिटे चालत.'
+    textHi: 'मळवली स्टेशन से एक्सप्रेसवे पार करें; दायाँ रास्ता भाजे को, बायाँ पाटण को जाता है. स्टेशन से पाटण 20 मिनट पैदल.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Visapur-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Malavli station on the Mumbai to Pune line is where trekkers get off.'
+    textMr: 'मुंबई-पुणे लोहमार्गावरील मळवली स्टेशनवर उतरावे.'
+    textHi: 'मुंबई-पुणे रेलमार्ग के मळवली स्टेशन पर उतरें.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Visapur-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/visapur/', checked: '2026-12-24' }
+walk:
+  - hours: [2.5, 3]
+    covers: 'one way'
+    text: 'The direct path from beside the Bhaje caves, by broken steps, takes 2.5 to 3 hours.'
+    textMr: 'भाजे लेण्यांजवळून मोडकळीस आलेल्या पायऱ्यांच्या थेट वाटेने 2.5 ते 3 तास लागतात.'
+    textHi: 'भाजे गुफाओं के पास से टूटी सीढ़ियों वाले सीधे रास्ते से 2.5 से 3 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Visapur-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [2, 2.75]
+    covers: 'one way'
+    text: 'Bhaje to the Gaimukh pass takes 1.5 to 2 hours, and the pass to the fort another 45 minutes.'
+    textMr: 'भाजे ते गायमुख खिंड 1.5 ते 2 तास आणि खिंडीतून गडावर आणखी पाऊण तास लागतो.'
+    textHi: 'भाजे से गायमुख खिंड तक 1.5 से 2 घंटे और खिंड से गढ़ तक 45 मिनट और लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Visapur-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Visapur-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/visapur/', checked: '2026-12-24' }
+  - hours: [1.5, 2]
+    covers: 'one way'
+    text: 'From the entrance arch beyond Patan village the climb takes 1.5 to 2 hours.'
+    textMr: 'पाटण गावापुढील प्रवेशद्वारापासून गडावर जायला 1.5 ते 2 तास लागतात.'
+    textHi: 'पाटण गाँव के आगे के प्रवेशद्वार से गढ़ तक 1.5 से 2 घंटे लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Visapur-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'access'
+    text: 'Monsoon orders by the Pune Collector, both ended: the June 2025 one (to 31 August 2025) named Visapur and banned risky acts, not the trek; a 2026 guide says a 6 July to 31 August 2026 ban on visits was revoked in mid-July. Check for a new order each monsoon.'
+    sources:
+      - {
+          url: 'https://www.mypunepulse.com/pune-prohibitory-orders-imposed-at-these-lonavala-tourist-spots-till-august-31-to-ensure-public-safety/',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://goplanready.com/picnic-spots-near-pune/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'stay base', 'airport', 'signal']

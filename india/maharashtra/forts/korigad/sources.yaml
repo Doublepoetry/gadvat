@@ -1,0 +1,155 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'The water in the ponds on top is not fit to drink.'
+    textMr: 'गडावरील तळ्यांतील पाणी पिण्यायोग्य नाही.'
+    textHi: 'गढ़ के तालाबों का पानी पीने योग्य नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=korigad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Korigad-fort', checked: '2026-12-24' }
+  - at: 'way'
+    text: 'On the Peth Shahapur route a rock-cut cistern near the gate has drinkable water.'
+    textMr: 'पेठशहापूरच्या वाटेवर दरवाजाजवळ कातळात खोदलेल्या टाक्यात पिण्यायोग्य पाणी आहे.'
+    textHi: 'पेठशहापूर के रास्ते पर दरवाज़े के पास चट्टान में खुदे टांके में पीने योग्य पानी है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Korigad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/koraigad/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=korigad-fort',
+          checked: '2026-12-24'
+        }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=korigad-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://en.wikipedia.org/wiki/Korigad', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no regular food on the fort; on monsoon weekends makeshift stalls on top sell snacks at higher prices.'
+    textMr: 'गडावर जेवणाची नेहमीची सोय नाही; पावसाळ्यातील शनिवार-रविवारी माथ्यावर तात्पुरत्या टपऱ्यांत जास्त दराने खाद्यपदार्थ मिळतात.'
+    textHi: 'गढ़ पर खाने की नियमित व्यवस्था नहीं; बरसात के शनिवार-रविवार को चोटी पर अस्थायी दुकानों में ज़्यादा दाम पर नाश्ता मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=korigad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://www.thefreebird.net/treks/korigad-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Small hotels near the parking in Peth Shahapur serve food.'
+    textMr: 'पेठशहापूर गावात वाहनतळाजवळच्या लहान हॉटेलांत जेवण मिळते.'
+    textHi: 'पेठशहापूर गाँव में पार्किंग के पास के छोटे होटलों में खाना मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=korigad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://www.thefreebird.net/treks/korigad-fort', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'Trekkers can stay in the Hanuman temple in Peth Shahapur or the Mahadev temple in Ambavane.'
+    textMr: 'पेठशहापूर गावातील हनुमान मंदिरात किंवा आंबवणे गावातील महादेव मंदिरात राहता येते.'
+    textHi: 'पेठशहापूर गाँव के हनुमान मंदिर में या आंबवणे गाँव के महादेव मंदिर में ठहरा जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=korigad-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'top'
+    text: 'For a night on top, trekkers can use the temple.'
+    textMr: 'गडावरील मंदिरात मुक्काम करता येतो.'
+    textHi: 'गढ़ के मंदिर में ठहरा जा सकता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Korigad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/koraigad/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'From Lonavala take a bus towards Ambavane, Bhamburde or Aamby Valley by INS Shivaji and get off at Peth Shahapur; buses are few.'
+    textMr: 'लोणावळ्याहून आयएनएस शिवाजीमार्गे आंबवणे, भांबुर्डे किंवा ऍम्बी व्हॅलीकडे जाणारी बस पकडून पेठशहापूरला उतरावे; बस कमी आहेत.'
+    textHi: 'लोणावळा से आईएनएस शिवाजी होकर आंबवणे, भांबुर्डे या ऐम्बी वैली की ओर जाने वाली बस लेकर पेठशहापूर उतरें; बसें कम हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=korigad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://www.onacheaptrip.com/korigad-fort-trek/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'A 2025 write-up gives ST buses from Lonavala at 9 am and 10 am and a return bus at 3 pm.'
+    textMr: '2025 च्या एका लेखानुसार लोणावळ्याहून एसटी बस सकाळी 9 आणि 10 वाजता, आणि परतीची बस दुपारी 3 वाजता आहे.'
+    textHi: '2025 के एक लेख के अनुसार लोणावळा से एसटी बस सुबह 9 और 10 बजे, और वापसी की बस दोपहर 3 बजे है.'
+    sources:
+      - { url: 'https://www.thefreebird.net/treks/korigad-fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'Peth Shahapur is about 20 km from Lonavala on the Aamby Valley road; parking is on the main road by the bus stop.'
+    textMr: 'पेठशहापूर लोणावळ्यापासून ऍम्बी व्हॅली रस्त्यावर सुमारे 20 किमी आहे; वाहनतळ मुख्य रस्त्यावर बस थांब्याजवळ आहे.'
+    textHi: 'पेठशहापूर लोणावळा से ऐम्बी वैली सड़क पर लगभग 20 किमी है; पार्किंग मुख्य सड़क पर बस स्टॉप के पास है.'
+    sources:
+      - { url: 'https://www.thefreebird.net/treks/korigad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=korigad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Korigad', checked: '2026-12-24' }
+station:
+  - text: 'Lonavala, 20 km away, is the railway station trekkers use.'
+    textMr: 'ट्रेकर्स 20 किमीवरील लोणावळा रेल्वे स्थानक वापरतात.'
+    textHi: 'ट्रेकर 20 किमी दूर लोणावळा रेलवे स्टेशन का उपयोग करते हैं.'
+    sources:
+      - { url: 'https://www.thefreebird.net/treks/korigad-fort', checked: '2026-12-24' }
+walk:
+  - hours: [0.5, 0.75]
+    covers: 'one way'
+    text: 'From Peth Shahapur to the top by the steps, 30 to 45 minutes.'
+    textMr: 'पेठशहापूरहून पायऱ्यांनी माथ्यावर 30 ते 45 मिनिटे.'
+    textHi: 'पेठशहापूर से सीढ़ियों से चोटी तक 30 से 45 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=korigad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Korigad-fort', checked: '2026-12-24' }
+      - { url: 'https://www.onacheaptrip.com/korigad-fort-trek/', checked: '2026-12-24' }
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'From Ambavane village to the top, 1 hour, by a harder path.'
+    textMr: 'आंबवणे गावातून माथ्यावर 1 तास; ही वाट जरा अवघड आहे.'
+    textHi: 'आंबवणे गाँव से चोटी तक 1 घंटा; यह रास्ता कुछ कठिन है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=korigad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=korigad-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [1.5, 2]
+    covers: 'whole route'
+    text: 'Walking around the whole fort takes one and a half to two hours.'
+    textMr: 'संपूर्ण किल्ला फिरायला दीड ते दोन तास लागतात.'
+    textHi: 'पूरा किला घूमने में डेढ़ से दो घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/koraigad/', checked: '2026-12-24' }
+      - { url: 'https://www.thefreebird.net/treks/korigad-fort', checked: '2026-12-24' }
+checks:
+  - about: 'access'
+    text: 'Parking at Peth Shahapur, amounts differ: a 2018-19 write-up says Rs 50 per bike and Rs 100 per car, a 2025 write-up Rs 50 per bike, a 2026 riding guide Rs 20 per motorcycle. No entry fee for the fort is mentioned on these pages.'
+    sources:
+      - { url: 'https://www.onacheaptrip.com/korigad-fort-trek/', checked: '2026-12-24' }
+      - { url: 'https://www.thefreebird.net/treks/korigad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://milemarked.com/blog/lonavala-motorcycle-routes-guide',
+          checked: '2026-12-24'
+        }
+  - about: 'stay'
+    text: 'Capacity of the temple on top differs: Durgbharari says four or five people, Wikipedia says the Korai Devi temple holds 25.'
+    sources:
+      - { url: 'https://durgbharari.in/koraigad/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Korigad', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'airport', 'signal']

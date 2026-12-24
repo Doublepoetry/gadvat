@@ -1,0 +1,112 @@
+water:
+  - at: 'top'
+    text: 'Water is available at the eateries on the fort.'
+    textMr: 'गडावरील हॉटेलांमध्ये पाणी मिळते.'
+    textHi: 'गढ़ पर के भोजनालयों में पानी मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ramtek-fort',
+          checked: '2026-12-24'
+        }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ramtek-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    text: 'Eateries on the fort serve meals.'
+    textMr: 'गडावरील हॉटेलांमध्ये जेवण मिळते.'
+    textHi: 'गढ़ पर के भोजनालयों में खाना मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ramtek-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Meals are available in Ramtek village.'
+    textMr: 'रामटेक गावात जेवणाची सोय आहे.'
+    textHi: 'रामटेक गाँव में खाने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ramtek-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ramtek-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Ramtek town has many hotels, guest houses and lodges.'
+    textMr: 'रामटेक शहरात अनेक हॉटेल, अतिथिगृहे आणि लॉज आहेत.'
+    textHi: 'रामटेक शहर में कई होटल, अतिथिगृह और लॉज हैं.'
+    sources:
+      - { url: 'https://pandharichivari.com/tirth-kshetra-ramtek/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'State transport buses run from Nagpur to Ramtek, 50 km; no bus goes up to the fort.'
+    textMr: 'नागपूरहून रामटेकला एसटी बस आहे, अंतर 50 किमी; गडापर्यंत एसटी बस जात नाही.'
+    textHi: 'नागपुर से रामटेक के लिए एसटी बस है, दूरी 50 किमी; गढ़ तक कोई बस नहीं जाती.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ramtek-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ramtek-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/ramtek/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'A motor road from Ramtek goes round the hill to a parking area near the Kalidas memorial.'
+    textMr: 'रामटेकहून डोंगराला वळसा घालणारा गाडीरस्ता कालिदास स्मारकाजवळील वाहनतळापर्यंत जातो.'
+    textHi: 'रामटेक से पहाड़ी का चक्कर लगाती सड़क कालिदास स्मारक के पास की पार्किंग तक जाती है.'
+    sources:
+      - { url: 'https://durgbharari.in/ramtek/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ramtek-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Rickshaws and taxis also go up the road to the parking near the temple.'
+    textMr: 'रिक्षा आणि टॅक्सीही मंदिराजवळील वाहनतळापर्यंत रस्त्याने जातात.'
+    textHi: 'रिक्शा और टैक्सी भी मंदिर के पास की पार्किंग तक सड़क से जाती हैं.'
+    sources:
+      - { url: 'https://pandharichivari.com/tirth-kshetra-ramtek/', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'From Ramtek village the built steps reach the Ram temple in 1 hour.'
+    textMr: 'रामटेक गावातून बांधीव पायऱ्यांनी राममंदिरापर्यंत 1 तास लागतो.'
+    textHi: 'रामटेक गाँव से पक्की सीढ़ियों से राम मंदिर तक 1 घंटा लगता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ramtek-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [2, 2]
+    covers: 'whole route'
+    text: 'Seeing the fort from the parking area takes about two hours.'
+    textMr: 'वाहनतळापासून गड पाहायला सुमारे 2 तास लागतात.'
+    textHi: 'पार्किंग से गढ़ देखने में लगभग 2 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/ramtek/', checked: '2026-12-24' }
+checks:
+  - about: 'reach'
+    text: 'Distance up from Ramtek: Trekshitiz says the road reaches the Kalidas memorial 3 km away, the other page puts the temple 6 km from Ramtek bus stand.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ramtek-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://pandharichivari.com/tirth-kshetra-ramtek/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'access', 'station', 'airport', 'signal']

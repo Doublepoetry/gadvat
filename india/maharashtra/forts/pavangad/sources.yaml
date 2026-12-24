@@ -1,0 +1,76 @@
+water:
+  - at: 'top'
+    text: 'There is drinking water on the fort; the rock-cut stepped well opposite the Shiva temple is not drinkable.'
+    textMr: 'किल्ल्यावर पिण्याचे पाणी आहे; शिवमंदिरासमोरील खडकात खोदलेल्या पायऱ्यांच्या विहिरीचे पाणी पिण्यायोग्य नाही.'
+    textHi: 'किले पर पीने का पानी है; शिव मंदिर के सामने चट्टान में खुदी सीढ़ीदार बावड़ी का पानी पीने लायक नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pawangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/pavangad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/pavangad/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pawangad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pawangad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pawangad-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'An unpaved forest road from Panhala fort reaches Pavangad and takes two-wheelers and cars; it is 4 km from Panhala bus stand.'
+    textMr: 'पन्हाळा किल्ल्यावरून वन विभागाच्या हद्दीतील कच्चा रस्ता पावनगडाकडे जातो; दुचाकी व चारचाकी जाऊ शकते. पन्हाळा बस स्थानकापासून 4 किमी.'
+    textHi: 'पन्हाळा किले से वन विभाग की सीमा का कच्चा रास्ता पावनगड जाता है; दुपहिया और चारपहिया जा सकते हैं. पन्हाळा बस अड्डे से 4 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pawangad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pawangad-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.33, 0.67]
+    covers: 'one way'
+    text: 'From Budhwar Peth at the foot up to the fort on the well-trodden village path, 20 to 40 minutes.'
+    textMr: 'पायथ्याच्या बुधवार पेठेतून मळलेल्या वाटेने गडावर 20 ते 40 मिनिटे.'
+    textHi: 'तलहटी के बुधवार पेठ से चलती पगडंडी से गढ़ पर 20 से 40 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pawangad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/pavangad/', checked: '2026-12-24' }
+  - hours: [0.17, 0.17]
+    covers: 'one way'
+    text: 'From near the Panhala checkpoint up through the pass between Panhala and Pavangad, about 10 minutes.'
+    textMr: 'पन्हाळा तपासणी नाक्याजवळून पन्हाळा-पावनगड खिंडीतून सुमारे 10 मिनिटे.'
+    textHi: 'पन्हाळा जाँच नाके के पास से पन्हाळा-पावनगड दर्रे से होकर लगभग 10 मिनट.'
+    sources:
+      - { url: 'https://durgbharari.in/pavangad/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

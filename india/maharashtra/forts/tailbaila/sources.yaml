@@ -1,0 +1,118 @@
+months:
+  best: [11, 5]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tailbaila-fort',
+        checked: '2026-12-24'
+      }
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tailbaila-fort',
+        checked: '2026-12-24'
+      }
+rope:
+  needed: true
+  text: 'The walk ends at the notch between the two walls. Climbing either wall needs mountaineering gear and technique; a 200 to 300 ft rope is advised.'
+  textMr: 'पायी वाट दोन भिंतींमधल्या खिंडीत संपते. कोणतीही भिंत चढण्यासाठी गिर्यारोहणाचे साहित्य आणि तंत्र आवश्यक आहे; 200 ते 300 फुटी दोर सोबत घेण्याचा सल्ला आहे.'
+  textHi: 'पैदल रास्ता दोनों दीवारों के बीच के दर्रे पर खत्म होता है. दीवार चढ़ने के लिए पर्वतारोहण का सामान और तकनीक ज़रूरी है; 200 से 300 फुट की रस्सी लेने की सलाह है.'
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tailbaila-fort',
+        checked: '2026-12-24'
+      }
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tailbaila-fort',
+        checked: '2026-12-24'
+      }
+    - { url: 'https://durgbharari.in/telbaila/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tailbaila-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'base'
+    text: "A night's stay is possible in Tailbaila village or in its Hanuman temple."
+    textMr: 'तैलबैला गावात किंवा गावातील हनुमान मंदिरात रात्रीपुरती राहण्याची सोय होते.'
+    textHi: 'तैलबैला गाँव में या गाँव के हनुमान मंदिर में रात भर ठहरने की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tailbaila-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/telbaila/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'From Lonavala take the ST bus towards Bhamburde and get off at the Tailbaila turn-off; the village is about 3 km from there.'
+    textMr: 'लोणावळ्याहून भांबुर्डेकडे जाणारी एसटी पकडून तैलबैला फाट्यावर उतरावे; तिथून गाव साधारण 3 किमी आहे.'
+    textHi: 'लोणावळा से भांबुर्डे की ओर जाने वाली एसटी लेकर तैलबैला फाटे पर उतरें; वहाँ से गाँव लगभग 3 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tailbaila-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tailbaila-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/telbaila/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'A direct bus leaves Lonavala bus stand for Tailbaila village in the evening, halts there overnight and returns in the morning.'
+    textMr: 'लोणावळा बस स्थानकातून संध्याकाळी तैलबैला गावासाठी थेट बस सुटते; ती रात्री गावात थांबून सकाळी परत जाते.'
+    textHi: 'लोणावळा बस स्थानक से शाम को तैलबैला गाँव के लिए सीधी बस छूटती है; वह रात को गाँव में रुककर सुबह लौटती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tailbaila-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://freaktrekking.blogspot.com/2011/', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'From Lonavala go by Bhushi dam and INS Shivaji to Peth Shahapur (20 km), turn right towards Bhamburde for 8.5 km, then 3 km from the turn-off.'
+    textMr: 'लोणावळ्याहून भुशी डॅम, आयएनएस शिवाजी मार्गे पेठशहापूर (20 किमी); तिथून उजवा फाटा भांबुर्डेकडे 8.5 किमी, मग तैलबैला फाट्यापासून गाव 3 किमी.'
+    textHi: 'लोणावळा से भुशी डैम, आईएनएस शिवाजी होकर पेठशहापूर (20 किमी); वहाँ से दायाँ फाटा भांबुर्डे की ओर 8.5 किमी, फिर तैलबैला फाटे से गाँव 3 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tailbaila-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tailbaila-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/telbaila/', checked: '2026-12-24' }
+walk:
+  - hours: [2, 2.5]
+    covers: 'there and back'
+    text: 'From Tailbaila village to the notch between the walls and back, about 2 to 2.5 hours.'
+    textMr: 'तैलबैला गावातून भिंतींमधल्या खिंडीपर्यंत जाऊन परत येण्यास सुमारे 2 ते 2.5 तास.'
+    textHi: 'तैलबैला गाँव से दीवारों के बीच के दर्रे तक जाकर लौटने में लगभग 2 से 2.5 घंटे.'
+    sources:
+      - { url: 'https://durgbharari.in/telbaila/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'The cistern in the cave or temple at the notch: Trekshitiz, Durgbharari (2025) and a March 2026 blog call it perennial and drinkable; a 2011 blog found both cisterns undrinkable.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tailbaila-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/telbaila/', checked: '2026-12-24' }
+      - {
+          url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/22/tailbaila-fort-trek/',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://freaktrekking.blogspot.com/2011/', checked: '2026-12-24' }
+  - about: 'stay'
+    text: 'Trekshitiz says there is no stay on the fort; Durgbharari says the cave at the notch can hold three to four people.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tailbaila-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/telbaila/', checked: '2026-12-24' }
+notFound: ['water way', 'guide', 'access', 'food base', 'station', 'airport', 'signal']

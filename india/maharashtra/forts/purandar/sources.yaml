@@ -1,0 +1,143 @@
+water:
+  - at: 'top'
+    text: 'Drinking water is available on the fort all year.'
+    textMr: 'गडावर बारा महिने पिण्याचे पाणी उपलब्ध आहे.'
+    textHi: 'गढ़ पर साल भर पीने का पानी मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=purandar-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/purandar/', checked: '2026-12-24' }
+access:
+  - kind: 'hours'
+    text: 'The army holds the fort and lets visitors in only from 9 am to 5 pm.'
+    textMr: 'किल्ला लष्कराच्या ताब्यात आहे आणि तो फक्त सकाळी 9 ते संध्याकाळी 5 या वेळेत पाहता येतो.'
+    textHi: 'किला सेना के कब्ज़े में है और केवल सुबह 9 से शाम 5 बजे तक देखा जा सकता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=purandar-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/purandar/', checked: '2026-12-24' }
+  - kind: 'rule'
+    text: 'Bhairavkhind and Vajragad are fully out of bounds; Kandkada, Kedar Darwaza and Bavchi machi are fenced off.'
+    textMr: 'भैरवखिंड व वज्रगडावर जाण्यास पूर्ण बंदी आहे; कंदकडा, केदार दरवाजा आणि बावची माची तारेचे कुंपण घालून बंद केली आहेत.'
+    textHi: 'भैरवखिंड और वज्रगड पर जाना पूरी तरह मना है; कंदकडा, केदार दरवाजा और बावची माची तार की बाड़ लगाकर बंद हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=purandar-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=purandar-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/purandar/', checked: '2026-12-24' }
+  - kind: 'rule'
+    text: 'Photography is forbidden on the citadel, and mobile phones and cameras may not be taken up there.'
+    textMr: 'बालेकिल्ल्यावर छायाचित्रे काढण्यास सक्त मनाई आहे आणि तिथे मोबाईल किंवा कॅमेरा नेता येत नाही.'
+    textHi: 'बालेकिल्ले पर फोटो खींचना सख्त मना है और वहाँ मोबाइल या कैमरा नहीं ले जा सकते.'
+    sources:
+      - { url: 'https://durgbharari.in/purandar/', checked: '2026-12-24' }
+  - kind: 'rule'
+    text: 'A photo identity card issued by the state or central government is needed to enter.'
+    textMr: 'प्रवेशासाठी राज्य किंवा केंद्र सरकारने दिलेले फोटो ओळखपत्र जवळ असणे आवश्यक आहे.'
+    textHi: 'प्रवेश के लिए राज्य या केंद्र सरकार का दिया हुआ फोटो पहचान पत्र साथ होना ज़रूरी है.'
+    sources:
+      - { url: 'https://durgbharari.in/purandar/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=purandar-fort',
+          checked: '2026-12-24'
+        }
+food:
+  - at: 'top'
+    text: 'A canteen near the Purandareshwar temple serves tea and snacks.'
+    textMr: 'पुरंदरेश्वर मंदिराजवळच्या कॅन्टीनमध्ये चहा-नाश्त्याची सोय आहे.'
+    textHi: 'पुरंदरेश्वर मंदिर के पास की कैंटीन में चाय-नाश्ता मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=purandar-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'base'
+    text: 'Narayanpur village at the foot has places to stay.'
+    textMr: 'पायथ्याच्या नारायणपूर गावात राहण्याची सोय होते.'
+    textHi: 'तलहटी के नारायणपुर गाँव में रहने की व्यवस्था हो जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=purandar-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'ST buses run from Saswad to Narayanpur, and there is a bus from Pune to Narayanpur as well.'
+    textMr: 'सासवड ते नारायणपूर एसटी सेवा आहे; पुणे ते नारायणपूर बसही उपलब्ध आहे.'
+    textHi: 'सासवड से नारायणपुर एसटी बस चलती है; पुणे से नारायणपुर की बस भी मिलती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=purandar-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=purandar-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/purandar/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'The Saswad to Bhor bus stops at Purandar Ghatmatha, past Narayanpur, the pass between Purandar and Suryaparvat.'
+    textMr: 'सासवड-भोर गाडी नारायणपूरच्या पुढे पुरंदर घाटमाथा या थांब्यावर थांबते; ही पुरंदर व सूर्यपर्वत यांमधील खिंड आहे.'
+    textHi: 'सासवड-भोर बस नारायणपुर के आगे पुरंदर घाटमाथा स्टॉप पर रुकती है; यह पुरंदर और सूर्यपर्वत के बीच का दर्रा है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=purandar-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'A private vehicle can drive up to Murar Gate, where it is checked before entry; the fort is 45 km from Pune.'
+    textMr: 'खाजगी वाहनाने थेट मुरार गेटपर्यंत जाता येते; तिथे वाहनाची तपासणी होऊन प्रवेश मिळतो. किल्ला पुण्यापासून 45 किमी आहे.'
+    textHi: 'निजी गाड़ी से सीधे मुरार गेट तक जा सकते हैं; वहाँ गाड़ी की जाँच के बाद प्रवेश मिलता है. किला पुणे से 45 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=purandar-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/purandar/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/purandar/', checked: '2026-12-24' }
+walk:
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'On foot up the motor road from Narayanpeth, the village at the foot, to Murar Gate, about 2 hours.'
+    textMr: 'पायथ्याच्या नारायणपेठ गावातून गाडी रस्त्याने चालत मुरार गेटपर्यंत सुमारे 2 तास.'
+    textHi: 'तलहटी के नारायणपेठ गाँव से गाड़ी की सड़क पर पैदल मुरार गेट तक लगभग 2 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=purandar-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'walk'
+    text: 'Trekshitiz gives a forest footpath from Narayanpeth to Bini Darwaza in 1 hour (and 45 minutes from the Purandar Ghatmatha stop); Durgbharari (2020) says the footpaths are useless because that gate is fenced, and Murar Gate by the road is the only entry.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=purandar-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/purandar/', checked: '2026-12-24' }
+  - about: 'stay'
+    text: "The Marathi Trekshitiz page says there is no stay on the fort; its English page says army camps or bungalows can be had with the officers' prior permission."
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=purandar-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Purandar-fort', checked: '2026-12-24' }
+  - about: 'access'
+    text: "Order that has ended: news of 2026-09-14 says entry to the fort area was fully banned from 22 September to 10 October 2026 on the Army Training Centre's instructions. Such bans may recur; no current one found."
+    sources:
+      - {
+          url: 'https://news18marathi.com/pune/pune-purandar-fort-entry-banned-for-tourists-september-22-to-october-10-local18-1781339.html',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'months', 'rope', 'guide', 'food base', 'station', 'airport', 'signal']

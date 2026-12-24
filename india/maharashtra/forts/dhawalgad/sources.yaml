@@ -1,0 +1,72 @@
+water:
+  - at: 'top'
+    text: 'The cisterns in front of the Dhavleshwar temple hold water that is used for drinking; the rock-cut cistern near the gate is dry.'
+    textMr: 'ढवळेश्वर मंदिरासमोरील टाक्यांतील पाणी पिण्यासाठी वापरतात; दरवाजाजवळचे खोदीव टाके कोरडे आहे.'
+    textHi: 'ढवळेश्वर मंदिर के सामने के टांकों का पानी पीने के काम आता है; दरवाज़े के पास का खुदा हुआ टांका सूखा है.'
+    sources:
+      - { url: 'https://durgbharari.in/dhavalgad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/dhavalgad/', checked: '2026-12-24' }
+  - at: 'way'
+    text: 'There is a bore well where the dirt road from Amble ends and cars stop.'
+    textMr: 'आंबळेहून येणारा कच्चा रस्ता संपतो आणि गाडी थांबते तिथे एक बोअरवेल आहे.'
+    textHi: 'आंबळे से आने वाली कच्ची सड़क जहाँ खत्म होती है और गाड़ी रुकती है वहाँ एक बोरवेल है.'
+    sources:
+      - { url: 'https://durgbharari.in/dhavalgad/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'The fort can be reached by bus from Saswad.'
+    textMr: 'सासवडहून बसने किल्ल्याकडे जाता येते.'
+    textHi: 'सासवड से बस से किले की ओर जाया जा सकता है.'
+    sources:
+      - {
+          url: 'https://www.esakal.com/pune/places-to-visit-in-pune-malhargad-and-dhawalgad-history-information-best-time-how-to-go-pjp78',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'From Pune through Saswad, Vanpuri and Waghapur to Amble is about 55 km; before Amble a dirt road towards Amble railway station forks to the fort.'
+    textMr: 'पुण्याहून सासवड, वनपुरी, वाघापूरमार्गे आंबळे सुमारे 55 किमी; आंबळेच्या आधी रेल्वे स्थानकाकडे जाणाऱ्या कच्च्या रस्त्याला किल्ल्याचा फाटा आहे.'
+    textHi: 'पुणे से सासवड, वनपुरी, वाघापूर होकर आंबळे लगभग 55 किमी; आंबळे से पहले रेलवे स्टेशन की ओर जाती कच्ची सड़क से किले का मोड़ है.'
+    sources:
+      - { url: 'https://durgbharari.in/dhavalgad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/dhavalgad/', checked: '2026-12-24' }
+      - {
+          url: 'https://www.esakal.com/pune/new-fort-found-near-purandar-117642',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'The other way is Pune, Loni Kalbhor, Uruli Kanchan to Dalimb, about 40 km, followed by a longer and harder walk.'
+    textMr: 'दुसरा मार्ग पुणे, लोणी काळभोर, उरुळी कांचन ते डाळिंब, सुमारे 40 किमी; तिथून चढाई जास्त लांब आणि खडतर आहे.'
+    textHi: 'दूसरा मार्ग पुणे, लोणी काळभोर, उरुळी कांचन से डाळिंब, लगभग 40 किमी; वहाँ से चढ़ाई ज़्यादा लंबी और कठिन है.'
+    sources:
+      - { url: 'https://durgbharari.in/dhavalgad/', checked: '2026-12-24' }
+      - {
+          url: 'https://www.esakal.com/pune/places-to-visit-in-pune-malhargad-and-dhawalgad-history-information-best-time-how-to-go-pjp78',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [0.25, 0.25]
+    covers: 'one way'
+    text: 'From the fork on the dirt road near Amble to the fort, 15 minutes.'
+    textMr: 'आंबळेजवळच्या कच्च्या रस्त्यावरील फाट्यापासून किल्ल्यापर्यंत 15 मिनिटे.'
+    textHi: 'आंबळे के पास कच्ची सड़क के मोड़ से किले तक 15 मिनट.'
+    sources:
+      - { url: 'https://durgbharari.in/dhavalgad/', checked: '2026-12-24' }
+  - hours: [1, 1.5]
+    covers: 'one way'
+    text: 'From Dalimb village to the top, 1 to 1.5 hours on foot.'
+    textMr: 'डाळिंब गावातून माथ्यापर्यंत चालत 1 ते 1.5 तास.'
+    textHi: 'डाळिंब गाँव से चोटी तक पैदल 1 से 1.5 घंटे.'
+    sources:
+      - { url: 'https://durgbharari.in/dhavalgad/', checked: '2026-12-24' }
+      - {
+          url: 'https://www.esakal.com/pune/new-fort-found-near-purandar-117642',
+          checked: '2026-12-24'
+        }
+  - hours: [0.5, 1]
+    covers: 'whole route'
+    text: 'Seeing the top takes half an hour; an hour with the ruins on the Dalimb side.'
+    textMr: 'माथा पाहायला अर्धा तास लागतो; डाळिंब बाजूचे अवशेष पाहिल्यास एक तास.'
+    textHi: 'चोटी देखने में आधा घंटा लगता है; डाळिंब की ओर के अवशेष देखें तो एक घंटा.'
+    sources:
+      - { url: 'https://durgbharari.in/dhavalgad/', checked: '2026-12-24' }
+notFound: ['months', 'rope', 'guide', 'access', 'food', 'stay', 'station', 'airport', 'signal']

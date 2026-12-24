@@ -1,0 +1,90 @@
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashawantgad',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food is available on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashawantgad',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashawantgad',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'Redi is 26 km from Vengurla, reached by Mumbai, Kudal and Vengurla; a vehicle can drive up to the fort entrance.'
+    textMr: 'रेडी वेंगुर्ल्यापासून 26 किमी आहे; मुंबई-कुडाळ-वेंगुर्ले मार्गे जाता येते आणि गाडी थेट गडाच्या प्रवेशद्वारापर्यंत जाते.'
+    textHi: 'रेडी वेंगुर्ला से 26 किमी है; मुंबई-कुडाळ-वेंगुर्ला होकर जाते हैं और गाड़ी सीधे गढ़ के प्रवेशद्वार तक जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashawantgad',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashawantgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Yashwantgad_Fort', checked: '2026-12-24' }
+  - by: 'road'
+    text: 'In Redi the road beside the Vitthal temple leads straight to the fort.'
+    textMr: 'रेडीत विठ्ठल मंदिराशेजारचा रस्ता थेट किल्ल्याकडे जातो.'
+    textHi: 'रेडी में विठ्ठल मंदिर के बगल की सड़क सीधे किले तक जाती है.'
+    sources:
+      - { url: 'https://durgbharari.in/yashwantgad-redi/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'Buses run from Vengurla to Redi at regular intervals.'
+    textMr: 'वेंगुर्ल्याहून रेडीला ठराविक अंतराने बस जातात.'
+    textHi: 'वेंगुर्ला से रेडी के लिए नियमित अंतर पर बसें जाती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashawantgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Redi,_Maharashtra', checked: '2026-12-24' }
+walk:
+  - hours: [0.25, 0.25]
+    covers: 'one way'
+    text: 'From the bus stop in Redi village to the fort, 15 minutes on foot.'
+    textMr: 'रेडी गावात बसमधून उतरल्यावर गडापर्यंत चालत 15 मिनिटे.'
+    textHi: 'रेडी गाँव में बस से उतरकर गढ़ तक पैदल 15 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashawantgad',
+          checked: '2026-12-24'
+        }
+  - hours: [2, 2.5]
+    covers: 'whole route'
+    text: 'Seeing the whole fort takes 2 to 2.5 hours.'
+    textMr: 'संपूर्ण किल्ला पाहायला 2 ते 2.5 तास लागतात.'
+    textHi: 'पूरा किला देखने में 2 से 2.5 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/yashwantgad-redi/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz says there is no water on the fort and Durgbharari saw no usable well; Wikipedia says the lower fort has a freshwater well.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashawantgad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/yashwantgad-redi/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Yashwantgad_Fort', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

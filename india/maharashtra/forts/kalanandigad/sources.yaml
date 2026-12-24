@@ -1,0 +1,88 @@
+water:
+  - at: 'top'
+    text: 'One of the two wells on top holds drinkable water, but there is no bucket; bring your own means to draw it.'
+    textMr: 'गडावरील दोन विहिरींपैकी एकीत पिण्यायोग्य पाणी आहे, पण बादली नाही; पाणी काढण्याची सोय स्वतः करावी लागते.'
+    textHi: 'गढ़ के दो कुओं में से एक में पीने योग्य पानी है, पर बाल्टी नहीं है; पानी निकालने का इंतज़ाम खुद करना पड़ता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kalanidhigad-_kalanandigad_-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kalanidhigad/', checked: '2026-12-24' }
+      - { url: 'https://www.misalpav.com/node/40569', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kalanidhigad-_kalanandigad_-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort; arrange your own.'
+    textMr: 'गडावर जेवणाची सोय नाही; ती स्वतःच करावी.'
+    textHi: 'गढ़ पर भोजन की व्यवस्था नहीं है; खुद करनी होगी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kalanidhigad-_kalanandigad_-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kalanidhigad-_kalanandigad_-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'With your own vehicle go to Belgaum, then by Shinoli and Patne junction to Kalivade at the foot; the fort is 35 km from Belgaum and 140 km from Kolhapur.'
+    textMr: 'स्वतःचे वाहन असल्यास बेळगावहून शिनोळी - पाटणे फाटा मार्गे पायथ्याच्या कालिवडे गावात जावे; गड बेळगावपासून 35 किमी व कोल्हापूरपासून 140 किमी आहे.'
+    textHi: 'अपना वाहन हो तो बेळगाव से शिनोळी - पाटणे फाटा होकर तलहटी के कालिवडे गाँव जाएँ; गढ़ बेळगाव से 35 किमी और कोल्हापुर से 140 किमी है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kalanidhigad-_kalanandigad_-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kalanidhigad/', checked: '2026-12-24' }
+  - by: 'bus'
+    text: 'Without a vehicle, reach Chandgad from Kolhapur; state buses left Chandgad for Patne at 6:00, 9:50 and 4:00 in 2017.'
+    textMr: 'वाहन नसल्यास कोल्हापूरहून चंदगड गाठावे; 2017 मध्ये चंदगडहून पाटणेला 6:00, 9:50 व 4:00 वाजता एसटी बस होत्या.'
+    textHi: 'वाहन न हो तो कोल्हापुर से चंदगड पहुँचें; 2017 में चंदगड से पाटणे के लिए 6:00, 9:50 और 4:00 बजे एसटी बसें थीं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kalanidhigad-_kalanandigad_-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://www.misalpav.com/node/40569', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'Buses and private jeeps ply between Patnehat and the Kalivade junction.'
+    textMr: 'पाटणेहात ते कालिवडे फाटा या रस्त्यावर बस व खाजगी जीप ये-जा करतात.'
+    textHi: 'पाटणेहात से कालिवडे फाटा की सड़क पर बसें और निजी जीपें चलती हैं.'
+    sources:
+      - { url: 'https://www.misalpav.com/node/40569', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'From Kalivade village to the fort, 1 hour.'
+    textMr: 'कालिवडे गावातून गडावर पोहोचण्यास 1 तास.'
+    textHi: 'कालिवडे गाँव से गढ़ तक 1 घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kalanidhigad-_kalanandigad_-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [4, 4]
+    covers: 'there and back'
+    text: 'Seeing the whole fort and returning to the village takes 4 hours.'
+    textMr: 'संपूर्ण गड पाहून गावात परतण्यास 4 तास लागतात.'
+    textHi: 'पूरा गढ़ देखकर गाँव लौटने में 4 घंटे लगते हैं.'
+    sources:
+      - { url: 'https://durgbharari.in/kalanidhigad/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

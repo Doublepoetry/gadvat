@@ -1,0 +1,73 @@
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chambhargad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort; bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही; स्वतःचे अन्न सोबत न्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है; अपना खाना साथ ले जाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chambhargad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=Chambhargad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chambhargad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=Chambhargad-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'road'
+    text: 'From Mahad, cross the Mahad-Poladpur highway to the base village Chambharkhind, 20 minutes from the Mahad bus stand.'
+    textMr: 'महाडहून महाड-पोलादपूर महामार्ग ओलांडून पायथ्याच्या चांभारखिंड गावात जावे; महाड एसटी स्थानकापासून 20 मिनिटे लागतात.'
+    textHi: 'महाड से महाड-पोलादपुर राजमार्ग पार करके तलहटी के चांभारखिंड गाँव पहुँचें; महाड एसटी स्थानक से 20 मिनट लगते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chambhargad-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [1, 1]
+    covers: 'one way'
+    text: 'From Chambharkhind village to the top, 1 hour.'
+    textMr: 'चांभारखिंड गावातून माथ्यापर्यंत 1 तास.'
+    textHi: 'चांभारखिंड गाँव से चोटी तक 1 घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chambhargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/chambhargad/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'The Marathi Trekshitiz page says the fort has drinkable water; the English page says the tank water is not fit to drink'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chambhargad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=Chambhargad-fort',
+          checked: '2026-12-24'
+        }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

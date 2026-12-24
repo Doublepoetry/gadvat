@@ -1,0 +1,104 @@
+water:
+  - at: 'top'
+    text: 'A fenced cave cistern on the fort is the main drinking water source and holds water all twelve months.'
+    textMr: 'गडावरील कुंपण घातलेले गुहाटाके हा पिण्याच्या पाण्याचा मुख्य स्रोत आहे; त्यात बाराही महिने पाणी असते.'
+    textHi: 'गढ़ पर बाड़ लगी गुफा-टंकी पीने के पानी का मुख्य स्रोत है; उसमें बारहों महीने पानी रहता है.'
+    sources:
+      - { url: 'https://durgbharari.in/pandavgad/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pandavgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Pandavgad-fort', checked: '2026-12-24' }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pandavgad-fort',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'rule'
+    text: 'Most of the fort is private company land with guards posted; visitors are let in once they sign the logbook.'
+    textMr: 'गडाचा बहुतेक भाग खाजगी कंपनीच्या मालकीचा असून तिथे रखवालदार आहेत; नोंदवहीत नोंद केल्यावर प्रवेश मिळतो.'
+    textHi: 'गढ़ का अधिकांश भाग निजी कंपनी का है और वहाँ चौकीदार तैनात हैं; रजिस्टर में नाम दर्ज करने पर प्रवेश मिलता है.'
+    sources:
+      - { url: 'https://durgbharari.in/pandavgad/', checked: '2026-12-24' }
+  - kind: 'rule'
+    text: 'The caretaker of the private land on the fort has banned smoking and drinking there.'
+    textMr: 'गडावरील खाजगी जागेच्या राखणदाराने तिथे धूम्रपान आणि मद्यपानास बंदी घातली आहे.'
+    textHi: 'गढ़ की निजी ज़मीन के रखवाले ने वहाँ धूम्रपान और शराब पीने पर रोक लगाई है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Pandavgad-fort', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort; visitors arrange their own.'
+    textMr: 'गडावर जेवणाची सोय नाही; आपण स्वतः करावी.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है; अपना इंतज़ाम खुद करें.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pandavgad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: "The shed outside the caretaker's house on the fort takes 10 people."
+    textMr: 'गडावरील राखणदाराच्या घराबाहेरील शेडमध्ये 10 जण राहू शकतात.'
+    textHi: 'गढ़ पर रखवाले के घर के बाहर के छप्पर में 10 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pandavgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Pandavgad-fort', checked: '2026-12-24' }
+  - at: 'top'
+    text: "Camping near the bungalow on the fort is possible with the guard's permission, but not in the monsoon."
+    textMr: 'गडावरील बंगल्याजवळ रखवालदाराच्या परवानगीने तंबू टाकून राहता येते, पण पावसाळ्यात नाही.'
+    textHi: 'गढ़ पर बंगले के पास चौकीदार की अनुमति से तंबू लगाकर ठहरा जा सकता है, पर बरसात में नहीं.'
+    sources:
+      - { url: 'https://durgbharari.in/pandavgad/', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'Wai is about 85 km from Pune; from Wai, Menavali is 5 km and Gundewadi, through Dhawadi, is 9 km.'
+    textMr: 'वाई पुण्यापासून सुमारे 85 किमी आहे; वाईहून मेणवली 5 किमी आणि धावडीमार्गे गुंडेवाडी 9 किमी आहे.'
+    textHi: 'वाई पुणे से लगभग 85 किमी है; वाई से मेणवली 5 किमी और धावडी होकर गुंडेवाडी 9 किमी है.'
+    sources:
+      - { url: 'https://durgbharari.in/pandavgad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/pandavgad/', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'Vehicles run between Wai and Menavali all through the day.'
+    textMr: 'वाई ते मेणवली गाड्यांची सतत ये-जा असते.'
+    textHi: 'वाई से मेणवली के बीच गाड़ियाँ लगातार चलती रहती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pandavgad-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'walk'
+    text: 'Trekshitiz Marathi: Menavali 1 hour, Gundewadi/Dhawadi 2 hours. Durgbharari: Menavali 2 hours, Gundewadi 1 hour. Trekshitiz English: Menavali 2 hours.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pandavgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/pandavgad/', checked: '2026-12-24' }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Pandavgad-fort', checked: '2026-12-24' }
+  - about: 'stay'
+    text: 'Pandjai temple capacity: Trekshitiz Marathi says 10 to 15 people, English says 15 to 20.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pandavgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Pandavgad-fort', checked: '2026-12-24' }
+  - about: 'food'
+    text: 'Trekshitiz English alone adds that local people may arrange food on request; the Marathi page says only that there is none.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Pandavgad-fort', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pandavgad-fort',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'food base', 'stay base', 'station', 'airport', 'signal']

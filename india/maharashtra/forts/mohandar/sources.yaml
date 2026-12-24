@@ -1,0 +1,79 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'The water in the tanks on the fort is not drinkable.'
+    textMr: 'गडावरील टाक्यांतील पाणी पिण्यायोग्य नाही.'
+    textHi: 'गढ़ की टंकियों का पानी पीने योग्य नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mohandar',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mohandar', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/mohandar/', checked: '2026-12-24' }
+months:
+  best: [11, 3]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mohandar', checked: '2026-12-24' }
+    - { url: 'https://trekshitiz.com/fort/index.php?slug=Mohandar', checked: '2026-12-24' }
+rope:
+  needed: true
+  text: 'Only the route that crosses through the needle hole needs rock-climbing technique, a 40 ft rope and a harness; the eastern gully route is easy.'
+  textMr: 'फक्त नेढ्यातून पलीकडे जाणाऱ्या वाटेला प्रस्तरारोहणाचे तंत्र, 40 फुटी दोर आणि हार्नेस लागतो; पूर्वेकडील घळीची वाट सोपी आहे.'
+  textHi: 'सिर्फ़ नेढे से होकर पार जाने वाले रास्ते पर चट्टान चढ़ने की तकनीक, 40 फुट की रस्सी और हार्नेस चाहिए; पूर्व की घळ वाला रास्ता आसान है.'
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mohandar', checked: '2026-12-24' }
+    - { url: 'https://durgbharari.in/mohandar/', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    text: 'Meals are available in Nanduri, 5 km away.'
+    textMr: '5 किमीवरील नांदुरीत जेवणाची सोय होते.'
+    textHi: '5 किमी दूर नांदुरी में भोजन की व्यवस्था है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mohandar',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mohandar', checked: '2026-12-24' }
+stay:
+  - at: 'base'
+    text: 'One can sleep on the veranda of the ashram school in Mohandari village.'
+    textMr: 'मोहनदरी गावातील आश्रमशाळेच्या व्हरांड्यात राहण्याची सोय होते.'
+    textHi: 'मोहनदरी गाँव की आश्रमशाला के बरामदे में ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mohandar',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mohandar', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'On the Nashik to Saputara road pass Vani to Nanduri, take the Abhona road, and turn off for Mohandari after 3.5 km.'
+    textMr: 'नाशिक-सापुतारा रस्त्यावर वणीच्या पुढे नांदुरी; तिथून अभोणा रस्त्यावर 3.5 किमीवर मोहनदरी गावाचा फाटा आहे.'
+    textHi: 'नाशिक-सापुतारा रोड पर वणी के आगे नांदुरी; वहाँ से अभोणा रोड पर 3.5 किमी बाद मोहनदरी गाँव का मोड़ है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mohandar',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mohandar',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Mohandari is 56 km from Nashik by Dindori and Vani, and 13 km from Vani; a newer turn 2 km before Nanduri reaches the village in 4 km.'
+    textMr: 'मोहनदरी नाशिकहून दिंडोरी-वणी मार्गे 56 किमी आणि वणीपासून 13 किमी; नांदुरीच्या 2 किमी अलीकडील नव्या फाट्यापासून गाव 4 किमी.'
+    textHi: 'मोहनदरी नाशिक से दिंडोरी-वणी होकर 56 किमी और वणी से 13 किमी; नांदुरी से 2 किमी पहले के नए मोड़ से गाँव 4 किमी.'
+    sources:
+      - { url: 'https://durgbharari.in/mohandar/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/mohandar/', checked: '2026-12-24' }
+checks:
+  - about: 'walk'
+    text: 'Trekshitiz gives 1.5 hours from Mohandari by the needle hole or the eastern gully and 2 hours round the western end; Durgbharari says about four hours to reach the fort, though its own stages add up to about an hour.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mohandar',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/mohandar/', checked: '2026-12-24' }
+notFound: ['water way', 'guide', 'access', 'food top', 'stay top', 'station', 'airport', 'signal']

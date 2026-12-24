@@ -1,0 +1,80 @@
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nanded', checked: '2026-12-24' }
+access:
+  - kind: 'hours'
+    text: 'The iron gate into the fort remains is open from 9 am to 7 pm.'
+    textMr: 'किल्ल्याच्या अवशेषांत जाणारा लोखंडी दरवाजा सकाळी 9 ते संध्याकाळी 7 पर्यंत उघडा असतो.'
+    textHi: 'किले के अवशेषों में जाने वाला लोहे का दरवाज़ा सुबह 9 से शाम 7 बजे तक खुला रहता है.'
+    sources:
+      - { url: 'https://durgbharari.in/nanded/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food at the fort.'
+    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nanded', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Nanded city has many hotels for meals.'
+    textMr: 'नांदेड शहरात जेवणासाठी अनेक हॉटेल्स आहेत.'
+    textHi: 'नांदेड़ शहर में खाने के लिए कई होटल हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nanded', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay at the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nanded', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Nanded city has many hotels to stay in.'
+    textMr: 'नांदेड शहरात राहण्यासाठी अनेक हॉटेल्स आहेत.'
+    textHi: 'नांदेड़ शहर में ठहरने के लिए कई होटल हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nanded', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'State transport and private buses run to Nanded from all the major cities of Maharashtra.'
+    textMr: 'महाराष्ट्रातील सर्व महत्त्वाच्या शहरांतून नांदेडला एसटी आणि खाजगी बसेस येतात.'
+    textHi: 'महाराष्ट्र के सभी प्रमुख शहरों से नांदेड़ के लिए एसटी और निजी बसें आती हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nanded', checked: '2026-12-24' }
+  - by: 'jeep'
+    text: 'A rickshaw from Nanded goes up to the fort in Arab Galli.'
+    textMr: 'नांदेडहून रिक्षाने अरब गल्लीतील किल्ल्यापर्यंत जाता येते.'
+    textHi: 'नांदेड़ से रिक्शा से अरब गल्ली के किले तक जाया जा सकता है.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nanded', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/nanded/', checked: '2026-12-24' }
+  - by: 'train'
+    text: 'From Mumbai the Nandigram and Devgiri Express trains go to Nanded.'
+    textMr: 'मुंबईहून नंदिग्राम आणि देवगिरी एक्सप्रेस नांदेडला जातात.'
+    textHi: 'मुंबई से नंदिग्राम और देवगिरी एक्सप्रेस नांदेड़ जाती हैं.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nanded', checked: '2026-12-24' }
+station:
+  - text: 'The fort is about 3 km from Nanded railway station.'
+    textMr: 'किल्ला नांदेड रेल्वे स्थानकापासून सुमारे 3 किमी आहे.'
+    textHi: 'किला नांदेड़ रेलवे स्टेशन से लगभग 3 किमी है.'
+    sources:
+      - { url: 'https://en.wikipedia.org/wiki/Nanded_Fort', checked: '2026-12-24' }
+walk:
+  - hours: [1, 1]
+    covers: 'whole route'
+    text: 'Seeing the whole fort inside and out takes about an hour.'
+    textMr: 'संपूर्ण किल्ला आतून-बाहेरून पाहायला सुमारे 1 तास लागतो.'
+    textHi: 'पूरा किला अंदर-बाहर से देखने में लगभग 1 घंटा लगता है.'
+    sources:
+      - { url: 'https://durgbharari.in/nanded/', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz says there is no drinkable water on the fort; Durgbharari (2020) says there is a drinking-water tap by the municipal tanks.'
+    sources:
+      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nanded', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/nanded/', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'airport', 'signal']

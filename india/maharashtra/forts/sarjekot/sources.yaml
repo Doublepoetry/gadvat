@@ -1,0 +1,113 @@
+water:
+  - at: 'way'
+    text: 'Water is available in Malvan.'
+    textMr: 'पाणी मालवणात मिळते.'
+    textHi: 'पानी मालवण में मिलता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=sarjekot(malvan)-fort',
+          checked: '2026-12-24'
+        }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'गडावर जेवणाची सोय नाही.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sarjekot',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Meals are available in Malvan.'
+    textMr: 'जेवणाची सोय मालवणात आहे.'
+    textHi: 'खाने की व्यवस्था मालवण में है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sarjekot',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=sarjekot(malvan)-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay on the fort.'
+    textMr: 'गडावर राहण्याची सोय नाही.'
+    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sarjekot',
+          checked: '2026-12-24'
+        }
+  - at: 'base'
+    text: 'Stay is available in Malvan.'
+    textMr: 'राहण्याची सोय मालवणात आहे.'
+    textHi: 'ठहरने की व्यवस्था मालवण में है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sarjekot',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=sarjekot(malvan)-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'ST buses run from Malvan to Sarjekot, about 4 km.'
+    textMr: 'मालवणहून सर्जेकोटला एसटी बस जाते, अंतर सुमारे 4 किमी.'
+    textHi: 'मालवण से सर्जेकोट के लिए एसटी बस जाती है, दूरी लगभग 4 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sarjekot',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=sarjekot(malvan)-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'A rickshaw can be hired from Malvan to the fort.'
+    textMr: 'मालवणहून रिक्षा ठरवून किल्ल्यावर जाता येते.'
+    textHi: 'मालवण से रिक्शा तय करके किले तक जा सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sarjekot',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Kolamb village is 4 km from Malvan on the Malvan to Achara road; on the way to the jetty a small road on the left leads to the fort.'
+    textMr: 'कोळंब गाव मालवण-आचरा रस्त्यावर मालवणपासून 4 किमी आहे; जेट्टीकडे जाताना डावीकडील छोटा रस्ता किल्ल्याकडे जातो.'
+    textHi: 'कोळंब गाँव मालवण-आचरा सड़क पर मालवण से 4 किमी है; जेट्टी की ओर जाते हुए बाईं ओर की छोटी सड़क किले तक जाती है.'
+    sources:
+      - { url: 'https://durgbharari.in/sarjekot-sindhudurg/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/sarjekot-sindhudurg/', checked: '2026-12-24' }
+walk:
+  - hours: [0.17, 0.17]
+    covers: 'one way'
+    text: 'Sarjekot bus stop to the fort on foot, 10 minutes.'
+    textMr: 'सर्जेकोट थांब्यापासून किल्ल्यापर्यंत चालत 10 मिनिटे.'
+    textHi: 'सर्जेकोट बस अड्डे से किले तक पैदल 10 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sarjekot',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/fort/index.php?slug=sarjekot(malvan)-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz says there is no water on the fort; Durgbharari says the well in one of the private houses inside still gives water.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sarjekot',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/sarjekot-sindhudurg/', checked: '2026-12-24' }
+notFound: ['months', 'rope', 'guide', 'access', 'station', 'airport', 'signal']

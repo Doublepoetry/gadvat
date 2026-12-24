@@ -1,0 +1,123 @@
+water:
+  - at: 'top'
+    text: 'Drinking water is there all year; the only drinkable source is the underground tank beside the octagonal pond.'
+    textMr: 'गडावर बारा महिने पिण्याचे पाणी असते; अष्टकोनी तळ्याशेजारचे भुयारी टाके हाच पिण्याच्या पाण्याचा एकमेव स्रोत आहे.'
+    textHi: 'गढ़ पर साल भर पीने का पानी रहता है; अष्टकोणी तालाब के पास की भूमिगत टंकी ही पीने के पानी का एकमात्र स्रोत है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/lohgad/', checked: '2026-12-24' }
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
+        checked: '2026-12-24'
+      }
+access:
+  - kind: 'fee'
+    text: 'The entry ticket is Rs 25 for Indians above 15 years and Rs 300 for foreigners.'
+    textMr: 'प्रवेश तिकीट 15 वर्षांवरील भारतीयांसाठी 25 रुपये आणि परदेशी पर्यटकांसाठी 300 रुपये आहे.'
+    textHi: 'प्रवेश टिकट 15 साल से ऊपर के भारतीयों के लिए 25 रुपये और विदेशियों के लिए 300 रुपये है.'
+    sources:
+      - { url: 'https://mr.wikipedia.org/wiki/लोहगड', checked: '2026-12-24' }
+      - { url: 'https://mr.wikipedia.org/wiki/लोहगड', checked: '2026-12-24' }
+food:
+  - at: 'base'
+    text: 'Meals are available in Lohagadwadi, the village at the foot.'
+    textMr: 'पायथ्याच्या लोहगडवाडीत जेवणाची सोय होते.'
+    textHi: 'तलहटी के लोहगडवाडी गाँव में खाने की व्यवस्था हो जाती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/lohgad/', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'No ST bus runs on the road from Lonavala to Lohagadwadi.'
+    textMr: 'लोणावळ्याहून लोहगडवाडीकडे जाणाऱ्या रस्त्यावर एसटी बस नाही.'
+    textHi: 'लोणावळा से लोहगडवाडी जाने वाली सड़क पर एसटी बस नहीं चलती.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Jeeps go from Lonavala to Lohagadwadi; the page gives the fare as Rs 1000.'
+    textMr: 'लोणावळ्याहून लोहगडवाडीपर्यंत जीपने जाता येते; पानावर भाडे 1000 रुपये दिले आहे.'
+    textHi: 'लोणावळा से लोहगडवाडी तक जीप से जा सकते हैं; पन्ने पर किराया 1000 रुपये बताया है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'From Lonavala take the Pawna dam road and turn left; Lohagadwadi is 3 to 4 km on, about half an hour up a steep road with dangerous bends.'
+    textMr: 'लोणावळ्याहून पवना धरणाच्या रस्त्याने जाऊन डावीकडे वळावे; तिथून लोहगडवाडी 3 ते 4 किमी, उभा चढ व धोकादायक वळणांचा सुमारे अर्ध्या तासाचा प्रवास.'
+    textHi: 'लोणावळा से पवना बाँध की सड़क पर जाकर बाएँ मुड़ें; वहाँ से लोहगडवाडी 3 से 4 किमी, खड़ी चढ़ाई और खतरनाक मोड़ों वाला लगभग आधे घंटे का सफ़र.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
+          checked: '2026-12-24'
+        }
+station:
+  - text: 'Trekkers from Pune or Mumbai get off at Malavli station, just past Lonavala, and walk through Bhaje village.'
+    textMr: 'पुणे किंवा मुंबईहून येणारे ट्रेकर्स लोणावळ्यापुढील मळवली स्थानकावर उतरून भाजे गावातून चालत जातात.'
+    textHi: 'पुणे या मुंबई से आने वाले ट्रेकर लोणावळा के आगे मळवली स्टेशन पर उतरकर भाजे गाँव से पैदल जाते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/lohgad/', checked: '2026-12-24' }
+walk:
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'From Bhaje village to the fort, about 2 hours.'
+    textMr: 'भाजे गावातून गडापर्यंत सुमारे 2 तास.'
+    textHi: 'भाजे गाँव से गढ़ तक लगभग 2 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'From Lohagadwadi to the fort, about 30 minutes.'
+    textMr: 'लोहगडवाडीतून गडापर्यंत सुमारे 30 मिनिटे.'
+    textHi: 'लोहगडवाडी से गढ़ तक लगभग 30 मिनट.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
+          checked: '2026-12-24'
+        }
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'From Kale Colony near Pawna dam, by the footpath to Lohagadwadi, about 2 hours to the fort.'
+    textMr: 'पवना धरणाजवळील काळे कॉलनीतून लोहगडवाडीकडे जाणाऱ्या पायवाटेने गडावर जाण्यास सुमारे 2 तास.'
+    textHi: 'पवना बाँध के पास काळे कॉलनी से लोहगडवाडी जाने वाली पगडंडी से गढ़ तक लगभग 2 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'stay'
+    text: 'Trekshitiz says Laxmi Kothi sleeps 30 to 40 (Marathi) or 50 (English); Durgbharari (modified 2025-07-23) says the Archaeological Department now prohibits overnight stays.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/lohgad/', checked: '2026-12-24' }
+  - about: 'access'
+    text: 'Old order that has ended: news of 2025-06-11 says the Pune collector put Lohagad under prohibitory orders until 31 August 2025 (monsoon crowd control). No current order found.'
+    sources:
+      - {
+          url: 'https://news24pune.com/prohibitory-orders-on-tourist-spots-in-lonavala-area-till-august-31/',
+          checked: '2026-12-24'
+        }
+notFound: ['water way', 'rope', 'guide', 'food top', 'stay base', 'airport', 'signal']

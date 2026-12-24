@@ -1,0 +1,97 @@
+water:
+  - at: 'top'
+    has: false
+    text: 'There is no drinking water on the fort.'
+    textMr: 'किल्ल्यावर पिण्याचे पाणी नाही.'
+    textHi: 'किले पर पीने का पानी नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambagad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ambagad-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'A newer well behind the Hanuman temple at the foot of the fort is used for drinking water.'
+    textMr: 'पायथ्याच्या हनुमान मंदिरामागील नवीन विहिरीचे पाणी पिण्यासाठी वापरतात.'
+    textHi: 'तलहटी के हनुमान मंदिर के पीछे के नए कुएँ का पानी पीने के काम आता है.'
+    sources:
+      - { url: 'https://durgbharari.in/ambagad/', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort.'
+    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
+    textHi: 'किले पर भोजन की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambagad-fort',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'base'
+    text: 'The Hanuman temple at the foot of the fort can be used to stay.'
+    textMr: 'किल्ल्याच्या पायथ्याशी असलेल्या हनुमान मंदिरात राहण्याची सोय होऊ शकते.'
+    textHi: 'किले की तलहटी के हनुमान मंदिर में ठहरने की व्यवस्था हो सकती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambagad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ambagad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'Nagpur to Ambagad through Jamb and Rampur is 92 km; past Rampur a dirt road of 3 km leads to the Hanuman temple at the foot.'
+    textMr: 'नागपूर - जांब - रामपूर - अंबागड हे अंतर 92 किमी; रामपूरपुढे 3 किमीचा कच्चा रस्ता पायथ्याच्या हनुमान मंदिरापर्यंत जातो.'
+    textHi: 'नागपुर - जांब - रामपूर - अंबागड 92 किमी है; रामपूर के आगे 3 किमी का कच्चा रास्ता तलहटी के हनुमान मंदिर तक जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambagad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambagad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'The fort is 12 km from Tumsar; a private vehicle can reach the Hanuman temple at the foot, otherwise the last stretch is walked.'
+    textMr: 'किल्ला तुमसरपासून 12 किमीवर आहे; खाजगी वाहन पायथ्याच्या हनुमान मंदिरापर्यंत जाते, नाहीतर शेवटचा टप्पा चालावा लागतो.'
+    textHi: 'किला तुमसर से 12 किमी दूर है; निजी वाहन तलहटी के हनुमान मंदिर तक जाता है, नहीं तो आख़िरी हिस्सा पैदल चलना पड़ता है.'
+    sources:
+      - { url: 'https://durgbharari.in/ambagad/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/ambagad/', checked: '2026-12-24' }
+walk:
+  - hours: [0.5, 0.5]
+    covers: 'one way'
+    text: 'From the Hanuman temple at the foot, the steps reach the fort in half an hour.'
+    textMr: 'पायथ्याच्या हनुमान मंदिरापासून पायऱ्यांनी गडावर जाण्यास अर्धा तास लागतो.'
+    textHi: 'तलहटी के हनुमान मंदिर से सीढ़ियों से गढ़ पर पहुँचने में आधा घंटा लगता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambagad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambagad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ambagad-fort', checked: '2026-12-24' }
+checks:
+  - about: 'months'
+    text: 'Trekshitiz says all year; the state tourism page says best from July to February though open all year.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ambagad-fort', checked: '2026-12-24' }
+      - { url: 'https://maharashtratourism.gov.in/fort/ambagar/', checked: '2026-12-24' }
+  - about: 'station'
+    text: "Only the state tourism page names a station (Chicholi, 4.5 km); its distances differ from Durgbharari's (60 km against 40 km to Bhandara)."
+    sources:
+      - { url: 'https://maharashtratourism.gov.in/fort/ambagar/', checked: '2026-12-24' }
+  - about: 'airport'
+    text: 'Same state tourism page: Nagpur airport, about 100 km. Not confirmed by a second page.'
+    sources:
+      - { url: 'https://maharashtratourism.gov.in/fort/ambagar/', checked: '2026-12-24' }
+  - about: 'reach'
+    text: 'Same state tourism page says state buses run frequently to the base of the hill; Durgbharari says without a private vehicle the stretch from Ambagad village is walked.'
+    sources:
+      - { url: 'https://maharashtratourism.gov.in/fort/ambagar/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/ambagad/', checked: '2026-12-24' }
+notFound: ['rope', 'guide', 'access', 'food base', 'stay top', 'signal']

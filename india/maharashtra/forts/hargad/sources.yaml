@@ -1,0 +1,88 @@
+months:
+  best: [7, 3]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hargad-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'top'
+    has: false
+    text: 'There is no food on the fort; trekkers bring their own.'
+    textMr: 'किल्ल्यावर जेवणाची सोय नाही; ती स्वतःच करावी.'
+    textHi: 'किले पर खाने की व्यवस्था नहीं है; अपना खाना खुद लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=hargad-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is nowhere to stay on the fort.'
+    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
+    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=hargad-fort', checked: '2026-12-24' }
+reach:
+  - by: 'bus'
+    text: 'ST buses run from Taharabad to Mulherwadi, 7.5 km.'
+    textMr: 'ताहाराबादहून 7.5 किमीवरील मुल्हेरवाडीला एसटी बस मिळते.'
+    textHi: 'ताहाराबाद से 7.5 किमी दूर मुल्हेरवाडी के लिए एसटी बस मिलती है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hargad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'jeep'
+    text: 'Jeeps run from Taharabad to Mulherwadi, 7.5 km.'
+    textMr: 'ताहाराबादहून 7.5 किमीवरील मुल्हेरवाडीला जीप मिळतात.'
+    textHi: 'ताहाराबाद से 7.5 किमी दूर मुल्हेरवाडी के लिए जीप मिलती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hargad-fort',
+          checked: '2026-12-24'
+        }
+  - by: 'road'
+    text: 'Satana is 95 km from Nashik and Taharabad 25 km beyond it; the foot of the fort is 2 km from Mulherwadi.'
+    textMr: 'नाशिकहून सटाणा 95 किमी, तिथून ताहाराबाद 25 किमी; मुल्हेरवाडीपासून किल्ल्याचा पायथा 2 किमी.'
+    textHi: 'नाशिक से सटाणा 95 किमी, वहाँ से ताहाराबाद 25 किमी; मुल्हेरवाडी से किले की तलहटी 2 किमी.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hargad-fort',
+          checked: '2026-12-24'
+        }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hargad-fort',
+          checked: '2026-12-24'
+        }
+walk:
+  - hours: [3, 3]
+    covers: 'one way'
+    text: 'Mulherwadi village to the top of Hargad, 3 hours.'
+    textMr: 'मुल्हेरवाडी गावातून हरगडावर, 3 तास.'
+    textHi: 'मुल्हेरवाडी गाँव से हरगड तक, 3 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Hargad_Fort', checked: '2026-12-24' }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz (Marathi) says a pond on the fort holds drinking water all year; its English page says no drinking water on the fort top; Durgbharari says some cisterns are drinkable; Wikipedia says no good water.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=hargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=hargad-fort', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/hargad/', checked: '2026-12-24' }
+      - { url: 'https://en.wikipedia.org/wiki/Hargad_Fort', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

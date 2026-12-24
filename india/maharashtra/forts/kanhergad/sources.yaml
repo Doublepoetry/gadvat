@@ -1,0 +1,97 @@
+water:
+  - at: 'top'
+    text: 'A cistern on the fort holds drinking water all year; of the masonry tanks only the small one is drinkable.'
+    textMr: 'गडावरील टाक्यात बारा महिने पिण्याचे पाणी असते; बांधीव टाक्यांपैकी फक्त लहान टाक्याचे पाणी पिण्यायोग्य आहे.'
+    textHi: 'गढ़ पर की टंकी में साल भर पीने का पानी रहता है; पक्की टंकियों में केवल छोटी का पानी पीने लायक है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kanhergad-nashik/', checked: '2026-12-24' }
+months:
+  best: [1, 12]
+  sources:
+    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad', checked: '2026-12-24' }
+food:
+  - at: 'top'
+    has: false
+    text: 'No food on the fort: bring your own.'
+    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
+    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad',
+          checked: '2026-12-24'
+        }
+stay:
+  - at: 'top'
+    text: 'The rock-cut caves on the fort sleep 5 to 8 people.'
+    textMr: 'गडावरील कोरीव गुहांमध्ये 5 ते 8 जण राहू शकतात.'
+    textHi: 'गढ़ पर की खुदी हुई गुफाओं में 5 से 8 लोग ठहर सकते हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=kanhergad', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/kanhergad-nashik/', checked: '2026-12-24' }
+reach:
+  - by: 'road'
+    text: 'From Nashik go to Nanduri, then Athamba 6 km on, then Sadadvihir; a private vehicle can drive to the foot of the fort.'
+    textMr: 'नाशिकहून नांदुरी, तिथून 6 किमीवर आठंबा, पुढे सादडविहीर; खाजगी वाहन गडाच्या पायथ्यापर्यंत जाते.'
+    textHi: 'नाशिक से नांदुरी, वहाँ से 6 किमी पर आठंबा, आगे सादडविहीर; निजी वाहन गढ़ के नीचे तक जाता है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kanhergad-nashik/', checked: '2026-12-24' }
+      - { url: 'https://durgbharari.in/kanhergad-nashik/', checked: '2026-12-24' }
+  - by: 'road'
+    text: "For the other route reach Otur on the Nashik to Kalwan road; Kanherwadi is half an hour's walk from Otur."
+    textMr: 'दुसऱ्या वाटेसाठी नाशिक-कळवण रस्त्यावरील ओतूर गाठावे; ओतूरहून कण्हेरवाडी चालत अर्धा तास.'
+    textHi: 'दूसरे रास्ते के लिए नाशिक-कळवण सड़क पर ओतूर पहुँचें; ओतूर से कण्हेरवाडी पैदल आधा घंटा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://www.mtdc.co.in/forts/kanhergad-fort/', checked: '2026-12-24' }
+walk:
+  - hours: [1.5, 2]
+    covers: 'one way'
+    text: 'From Sadadvihir to the top 1.5 to 2 hours; the last hour from the pass is steep and slippery with loose gravel.'
+    textMr: 'सादडविहीरहून गडमाथ्यापर्यंत 1.5 ते 2 तास; खिंडीपासूनचा शेवटचा तास उभ्या चढणीचा, घसाऱ्यामुळे निसरडा.'
+    textHi: 'सादडविहीर से गढ़ के ऊपर तक 1.5 से 2 घंटे; दर्रे से आख़िरी घंटा खड़ी चढ़ाई का, ढीली बजरी से फिसलन भरा.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kanhergad-nashik/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kanhergad-nashik/', checked: '2026-12-24' }
+  - hours: [2, 2]
+    covers: 'one way'
+    text: 'From Kanherwadi to the top, about 2 hours.'
+    textMr: 'कण्हेरवाडीतून गडमाथ्यापर्यंत सुमारे 2 तास.'
+    textHi: 'कण्हेरवाडी से गढ़ के ऊपर तक लगभग 2 घंटे.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/kanhergad-nashik/', checked: '2026-12-24' }
+  - hours: [4, 4]
+    covers: 'there and back'
+    text: 'From Sadadvihir to the fort and back, about 4 hours.'
+    textMr: 'सादडविहीरहून गड पाहून परत येण्यास सुमारे 4 तास.'
+    textHi: 'सादडविहीर से गढ़ देखकर लौटने में लगभग 4 घंटे.'
+    sources:
+      - { url: 'https://durgbharari.in/kanhergad-nashik/', checked: '2026-12-24' }
+notFound:
+  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

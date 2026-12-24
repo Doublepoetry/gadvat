@@ -1,0 +1,88 @@
+months:
+  best: [1, 12]
+  sources:
+    - {
+        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasai-fort',
+        checked: '2026-12-24'
+      }
+food:
+  - at: 'base'
+    text: 'Vasai town has many good eating places.'
+    textMr: 'वसई गावात अनेक चांगली हॉटेल आहेत.'
+    textHi: 'वसई गाँव में कई अच्छे होटल हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasai-fort',
+          checked: '2026-12-24'
+        }
+  - at: 'top'
+    has: false
+    text: 'No food is available inside the fort.'
+    textMr: 'किल्ल्यात जेवणाची सोय नाही.'
+    textHi: 'किले के भीतर खाने की व्यवस्था नहीं है.'
+    sources:
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=vasai-fort', checked: '2026-12-24' }
+stay:
+  - at: 'top'
+    has: false
+    text: 'There is no place to stay in the fort.'
+    textMr: 'किल्ल्यात राहण्याची सोय नाही.'
+    textHi: 'किले में ठहरने की व्यवस्था नहीं है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasai-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=vasai-fort', checked: '2026-12-24' }
+  - at: 'base'
+    text: 'Vasai town has many good hotels.'
+    textMr: 'वसई गावात अनेक चांगली हॉटेल आहेत.'
+    textHi: 'वसई गाँव में कई अच्छे होटल हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasai-fort',
+          checked: '2026-12-24'
+        }
+reach:
+  - by: 'bus'
+    text: 'Buses and rickshaws run from Vasai station to the fort.'
+    textMr: 'वसई स्टेशनपासून किल्ल्यापर्यंत बस आणि रिक्षा मिळतात.'
+    textHi: 'वसई स्टेशन से किले तक बसें और रिक्शा मिलती हैं.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasai-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=vasai-fort', checked: '2026-12-24' }
+station:
+  - text: 'The station is Vasai Road on the Western Railway; the fort is 6 km from it.'
+    textMr: 'पश्चिम रेल्वेवरील वसई रोड हे स्थानक; तिथून किल्ला 6 किमीवर आहे.'
+    textHi: 'पश्चिम रेलवे का वसई रोड स्टेशन; वहाँ से किला 6 किमी पर है.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasai-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://en.wikipedia.org/wiki/Fort_Vasai', checked: '2026-12-24' }
+walk:
+  - hours: [0.25, 0.25]
+    covers: 'one way'
+    text: 'Vasai village to the fort walls, 15 minutes.'
+    textMr: 'वसई गावापासून किल्ल्याच्या तटापर्यंत 15 मिनिटे.'
+    textHi: 'वसई गाँव से किले की दीवार तक 15 मिनट.'
+    sources:
+      - { url: 'https://durgbharari.in/vasai/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasai-fort',
+          checked: '2026-12-24'
+        }
+checks:
+  - about: 'water'
+    text: 'Trekshitiz Marathi says water is available in the fort; Trekshitiz English says it is not.'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasai-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://trekshitiz.com/fort/index.php?slug=vasai-fort', checked: '2026-12-24' }
+notFound: ['water way', 'rope', 'guide', 'access', 'airport', 'signal']
