@@ -33,6 +33,19 @@ routeGrades:
           checked: '2026-12-24'
         }
       - { url: 'https://durgbharari.in/dhakbhairi/', checked: '2026-12-24' }
+# the long way in from the Karjat side, through Vadap and Dhak village
+#   https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort: "या वाटेने वदप गाव ते ढाक गाव हे अंतर कापण्यासाठी साधारणतः दिड ते २ तास लागतात.", and in its time box "वदप मार्गे ४ तास लागतात."
+keepRoutesAt: [[18.9136, 73.37732]]
+startNames: [['Vadap', 'Vadap', 'वदप']] # OpenStreetMap has no Marathi name for it
+routeTimes:
+  - from: 'Vadap'
+    hours: [4, 4]
+    covers: 'one way'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort',
+          checked: '2026-12-24'
+        }
 ---
 
 ## Short description

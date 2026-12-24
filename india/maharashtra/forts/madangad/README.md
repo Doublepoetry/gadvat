@@ -57,6 +57,20 @@ routeTimes:
           checked: '2026-12-24'
         }
       - { url: 'https://durgbharari.in/madangad/', checked: '2026-12-24' }
+  # four hours to the col, and the same two from there to the top
+  - from: 'Ghatghar'
+    hours: [6, 6]
+    covers: 'one way'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort',
+          checked: '2026-12-24'
+        }
+# the second way up the pages name, from the south. OpenStreetMap has no Ghatghar here: the road end is by the
+# hamlet it calls Kanarwadi, 2 km west of the Ghatghar dam, and the walk shows the village the pages name
+#   https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort: "किल्ल्यावर येण्यासाठी दुसरी वाट घाटघर वरून आहे. ... घाटघरहून चार तासात आपण अलंग आणि मदन यांच्या खिंडीपाशी पोहचतो."
+keepRoutesAt: [[19.54553, 73.63996]]
+startNames: [['Kanarwadi', 'Ghatghar', 'घाटघर']]
 ---
 
 ## Short description

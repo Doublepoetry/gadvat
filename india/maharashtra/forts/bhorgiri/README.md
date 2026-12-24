@@ -11,6 +11,17 @@ summit: [19.04979, 73.56841]
 #   https://trekshitiz.com/marathi/fort/index.php?slug=bhorgiri-fort: "भिमाशंकर ते भोरगिरी अंतर ८ किमी आहे. हा ३ तासाचा सोपा ट्रेक आहे."
 #   https://durgbharari.in/bhorgiri/: "The path leading down from the fort through this gate leads to Bhimashankar via Nigdale."
 keepRoutesAt: [[19.07112, 73.53664]]
+# the page's three hours, for a walk it calls easy ("सोपा ट्रेक", quoted above): the estimate for the mapped
+# 5.8 km, mostly downhill, is 70 minutes
+routeTimes:
+  - from: 'Bhimashankar'
+    hours: [3, 3]
+    covers: 'one way'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhorgiri-fort',
+          checked: '2026-12-24'
+        }
 routes:
   # OSM's paths from the village up to the cave cut in the fort's rock, on Esri World Imagery
   - ways: ['way/1150673990', 'way/1150673989']

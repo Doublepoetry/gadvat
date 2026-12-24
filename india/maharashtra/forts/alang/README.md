@@ -50,6 +50,11 @@ images:
     caption: 'Water collecting arrangements done on the Alang fort'
     captionMarathi: 'अलंग किल्ल्यावरील पाणी साठवण्याची व्यवस्था'
     captionHindi: 'अलंग किले पर पानी जमा करने की व्यवस्था'
+# the second way up the pages name, from the south. OpenStreetMap has no Ghatghar here: the road end is by the
+# hamlet it calls Kanarwadi, 2 km west of the Ghatghar dam, and the walk shows the village the pages name
+#   https://trekshitiz.com/marathi/fort/index.php?slug=alang-fort: "किल्ल्यावर जाण्यासाठीची दुसरी वाट घाटघर वरून आहे. घोटी - भंडारदरा मार्गे घाटघर गाठावे."
+keepRoutesAt: [[19.54553, 73.63996]]
+startNames: [['Kanarwadi', 'Ghatghar', 'घाटघर']]
 ---
 
 ## Short description
