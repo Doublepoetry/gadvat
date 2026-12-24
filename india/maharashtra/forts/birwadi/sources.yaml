@@ -83,6 +83,7 @@ walk:
       - { url: 'https://trekshitiz.com/fort/index.php?slug=birwadi-fort', checked: '2026-12-24' }
 checks:
   - about: 'reach'
+    by: 'road'
     text: 'From Chanera to Birwadi village is 1.5 km on the Marathi page of Trekshitiz, 5 km on its English page and 2 km on Durgbharari. From Chanera to Murud, Trekshitiz gives 20 km in Marathi and 5 km in English.'
     textMr: 'चणेरा ते बिरवाडी गाव हे अंतर ट्रेकक्षितिजच्या मराठी पानावर 1.5 किमी, इंग्रजी पानावर 5 किमी आणि दुर्गभरारीवर 2 किमी आहे. चणेरा ते मुरुड हे अंतर ट्रेकक्षितिजच्या मराठी पानावर 20 किमी आणि इंग्रजी पानावर 5 किमी आहे.'
     textHi: 'चणेरा से बिरवाडी गाँव की दूरी ट्रेकक्षितिज के मराठी पन्ने पर 1.5 किमी, अंग्रेज़ी पन्ने पर 5 किमी और दुर्गभरारी पर 2 किमी है. चणेरा से मुरुड की दूरी ट्रेकक्षितिज के मराठी पन्ने पर 20 किमी और अंग्रेज़ी पन्ने पर 5 किमी है.'
