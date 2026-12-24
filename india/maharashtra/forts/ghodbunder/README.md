@@ -12,8 +12,6 @@ notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Ghodbunder_Fort'
 wikidata: 'Q2724028'
 commonsCategory: 'Ghodbunder Fort'
-plan:
-  outline: 'way/626407354'
 images:
   - file: 'Ghodbunder Fort courtyard.jpg'
     alt: 'Ghodbunder Fort: Godhbunder fort'

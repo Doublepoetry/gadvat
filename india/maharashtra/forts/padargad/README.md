@@ -29,6 +29,17 @@ plan:
 #   https://trekshitiz.com/marathi/fort/index.php?slug=padargad-fort: "खांडस गावातून पदरगडावर जाण्यास ३ ते ४ तास लागतात. उतरण्यासही तेवढाच वेळ लागतो."
 #   https://durgbharari.in/padargad/: "Khandas is located at the base of the fort and is used to reach Padargad."
 startNames: [['Kadhewadi', 'Khandas', 'खांडस']]
+# the chimney and the roped rock patch above it are on every way to the top
+#   trekshitiz.com: "हा १५ फूटाचा टप्पाही दोर लावून चढावा लागतो."
+#   durgbharari.in: "New trekkers should not dare to climb the fort without experienced guides and mountaineering equipment."
+routeGrades:
+  - grade: 'hard'
+    sources:
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=padargad-fort',
+          checked: '2026-12-24'
+        }
+      - { url: 'https://durgbharari.in/padargad/', checked: '2026-12-24' }
 ---
 
 ## Short description

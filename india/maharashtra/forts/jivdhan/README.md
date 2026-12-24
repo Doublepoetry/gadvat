@@ -55,12 +55,12 @@ images:
     caption: 'Jivdhan is a hill fortress situated 1 km near the modern day town of Ghatghar in Junnar Taluka of Pune district in Maharashtra, India'
     captionMarathi: 'जीवधन हा महाराष्ट्रातील पुणे जिल्ह्याच्या जुन्नर तालुक्यात आजच्या घाटघर गावाजवळ 1 किमीवर असलेला गिरिदुर्ग आहे'
     captionHindi: 'जीवधन महाराष्ट्र के पुणे ज़िले की जुन्नर तहसील में आज के घाटघर गाँव से 1 किमी दूर स्थित एक पहाड़ी किला है'
-# both ways up need rock climbing, one stage with climbing equipment
+# both ways up are a climb on the hands, with fixed iron ladders on one; no page says a rope or gear is needed
 #   durgbharari.in: "the forest department has installed iron ladders there and protective iron fences at dangerous places."
 #   durgbharari.in: "Otherwise, this part could also be crossed with the help of locals and their climbing equipment."
 #   durgbharari.in: "It takes a bit of rock climbing to get up from both of these paths."
 routeGrades:
-  - grade: 'hard'
+  - grade: 'moderate'
     sources:
       - { url: 'https://durgbharari.in/jivdhan/', checked: '2026-12-24' }
 ---

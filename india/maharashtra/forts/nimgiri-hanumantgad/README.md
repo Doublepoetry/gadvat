@@ -16,7 +16,6 @@ builtByOrEra: 'Nimgiri Satavahana; Hanumantgad seems later'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Nimgiri-Hanumantgad_Fort'
 wikidata: 'Q13118310'
 plan:
-  outline: 'way/1462367607'
   paths:
     - 'way/1529341625'
     - 'way/1529341624'

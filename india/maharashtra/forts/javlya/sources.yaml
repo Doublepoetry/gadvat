@@ -92,4 +92,12 @@ checks:
           checked: '2026-12-24'
         }
       - { url: 'https://durgbharari.in/jawalya/', checked: '2026-12-24' }
+  - about: 'reach'
+    text: 'Which of the twin hills is Javlya. Durgbharari says "the Javlya fort on the side of Markanda and the Ravalya fort on the side of Dhodap", the western hill, where our pin is. Trekshitiz describes the two the other way round: its Javlya has the rock-cut steps and the gate, its Rawlya the rope cliff.'
+    sources:
+      - { url: 'https://durgbharari.in/jawalya/', checked: '2026-12-24' }
+      - {
+          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Jawlya-fort',
+          checked: '2026-12-24'
+        }
 notFound: ['guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']

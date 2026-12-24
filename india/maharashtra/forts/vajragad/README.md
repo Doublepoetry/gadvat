@@ -9,8 +9,6 @@ district: 'Pune'
 region: 'Western Maharashtra'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vajragad'
-plan:
-  outline: 'way/281798464'
 ---
 
 ## Short description

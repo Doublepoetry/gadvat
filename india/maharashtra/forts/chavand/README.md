@@ -15,7 +15,6 @@ builtByOrEra: 'Satavahana period'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Chavand,_Maharashtra'
 wikidata: 'Q19806799'
 plan:
-  outline: 'way/1462366794'
   features:
     - 'way/1462084339'
     - 'node/13410848355'
