@@ -103,6 +103,11 @@ plan:
     - kind: 'temple'
       name: 'Kashitirtha Temple'
 images:
+  - file: 'Harishchandragad view from caves.jpg'
+    alt: 'Rocky stream running through bright green monsoon meadows on the Harishchandragad plateau under a blue sky'
+    caption: 'Harishchandragad view from caves'
+    captionMarathi: 'लेण्यांमधून दिसणारा हरिश्चंद्रगड'
+    captionHindi: 'गुफाओं से दिखता हरिश्चंद्रगढ़'
   - file: 'Dahan (Marathi- दहाण) (6841494735).jpg'
     alt: 'Harishchandragad: Asteraceae (aster, daisy, or sunflower family) » Tricholepis amplexicaulis C.B.Clarke try-ko-LEP-is --…'
     caption: 'Asteraceae (aster, daisy, or sunflower family) » Tricholepis amplexicaulis C.B.Clarke try-ko-LEP-is -- hair-like, fine as hair ..'
@@ -123,11 +128,6 @@ images:
     caption: 'Euphorbiaceae (castor, euphorbia, or spurge family) » Euphorbia neriifolia L'
     captionMarathi: 'Euphorbiaceae (एरंड, युफोर्बिया किंवा स्पर्ज कुळ) » Euphorbia neriifolia L'
     captionHindi: 'Euphorbiaceae (अरंडी, यूफोर्बिया या स्पर्ज कुल) » Euphorbia neriifolia L'
-  - file: 'Harishchandragad view from caves.jpg'
-    alt: 'Rocky stream running through bright green monsoon meadows on the Harishchandragad plateau under a blue sky'
-    caption: 'Harishchandragad view from caves'
-    captionMarathi: 'लेण्यांमधून दिसणारा हरिश्चंद्रगड'
-    captionHindi: 'गुफाओं से दिखता हरिश्चंद्रगढ़'
 ---
 
 ## Short description
