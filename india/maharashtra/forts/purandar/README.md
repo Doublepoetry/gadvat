@@ -15,6 +15,8 @@ notable: false
 #   https://durgbharari.in/purandar/: "in 1350, Chandrasampat Deshpande of Bedar captured Purandar fort and rebuilt it"
 #   https://en.wikipedia.org/wiki/Purandar_fort: "further fortified the Purandar Fort in 1350 A.D."
 builtByOrEra: 'Older fort; rebuilt under Bahmanis, 1350'
+builtByOrEraMr: 'जुना किल्ला; बहमनी काळात पुन्हा बांधला, 1350'
+builtByOrEraHi: 'पुराना किला; बहमनियों के समय में फिर से बना, 1350'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Purandar_Fort'
 wikidata: 'Q3824072'
 commonsCategory: 'Purandar Fort'

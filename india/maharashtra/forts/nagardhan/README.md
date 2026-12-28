@@ -14,6 +14,8 @@ notable: false
 #   https://durgbharari.in/nagardhan/: "Nagardhan Fort was originally built by the Vakataka dynasty, which ruled from the 3rd to 5th century CE"
 #   https://durgbharari.in/nagardhan/: "the fort came under the rule of the Gonds, who rebuilt it. Later, in the Maratha period, Raghuji Bhosale of Nagpur rebuilt the fort again"
 builtByOrEra: 'Vakataka; rebuilt by Gonds and Bhonsles'
+builtByOrEraMr: 'वाकाटक; गोंड आणि भोसल्यांनी पुन्हा बांधला'
+builtByOrEraHi: 'वाकाटक; गोंडों और भोंसलों ने फिर से बनवाया'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=21.33701,79.31576'
 wikipediaLink: 'https://mr.wikipedia.org/wiki/%E0%A4%A8%E0%A4%97%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A3'
 wikidata: 'Q97340396'

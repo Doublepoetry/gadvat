@@ -10,6 +10,8 @@ type: 'Hill Fort'
 district: 'Amravati'
 region: 'Vidarbha'
 builtByOrEra: 'Fortified by the Bahmanis, 1425; enlarged by the Imad Shahis'
+builtByOrEraMr: 'बहमनींनी तटबंदी केली, 1425; इमादशाहीने वाढवला'
+builtByOrEraHi: 'बहमनियों ने क़िलेबंदी की, 1425; इमादशाही ने बढ़ाया'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Gawilghur'
 wikidata: 'Q932562'

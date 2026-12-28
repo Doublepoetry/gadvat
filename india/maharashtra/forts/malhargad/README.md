@@ -11,6 +11,8 @@ region: 'Western Maharashtra'
 #   https://durgbharari.in/malhargad/: "The fort was built between 1757 and 1760 by the Peshwa artillery chiefs Krishna Rao Mahadev Panse and Bhairav Yashwant Panse."
 #   https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort: "मल्हारगडाचे बांधकाम १७५७ ते १७६० या काळात झाले."
 builtByOrEra: 'Panse, Peshwa artillery chiefs, 1757-1760'
+builtByOrEraMr: 'पानसे, पेशव्यांचे तोफखाना प्रमुख, 1757-1760'
+builtByOrEraHi: 'पानसे, पेशवाओं के तोपख़ाना प्रमुख, 1757-1760'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Malhargad'
 wikidata: 'Q19810929'

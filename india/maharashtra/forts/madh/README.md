@@ -13,6 +13,8 @@ type: 'Coastal Fort'
 district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'Portuguese'
+builtByOrEraMr: 'पोर्तुगीज'
+builtByOrEraHi: 'पुर्तगाली'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Madh_Fort'
 wikidata: 'Q1883317'

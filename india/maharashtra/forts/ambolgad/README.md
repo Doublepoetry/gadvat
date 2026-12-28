@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/ambolgad/: "It is not possible to say exactly when this fort was built, but around the 16th century, the Ambolgad fort must have been built"
 builtByOrEra: 'Thought to be around the 16th century'
+builtByOrEraMr: 'साधारण 16व्या शतकातील असावा'
+builtByOrEraHi: 'माना जाता है कि लगभग 16वीं सदी का है'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Ambolgad%20Fort'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Ambolgad-fort'

@@ -13,6 +13,8 @@ type: 'Hill Fort'
 district: 'Akola'
 region: 'Vidarbha'
 builtByOrEra: 'Builder unrecorded; repaired by the Bahmanis'
+builtByOrEraMr: 'बांधणाऱ्याची नोंद नाही; बहमनींनी दुरुस्त केला'
+builtByOrEraHi: 'बनाने वाले का उल्लेख नहीं; बहमनियों ने मरम्मत करवाई'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Narnala'
 wikidata: 'Q3824064'

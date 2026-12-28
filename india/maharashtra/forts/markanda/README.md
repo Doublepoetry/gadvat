@@ -16,6 +16,8 @@ notable: false
 #   https://durgbharari.in/markandeya/: "According to the eighth-century copperplate, this fort was in the possession of King Govind III and was known as Mayurkhandi"
 #   https://en.wikipedia.org/wiki/Markanda_Fort: "The Rashtrakutas issued various grants to the place called Mayur Khndi."
 builtByOrEra: 'On record from the 8th century (Rashtrakuta)'
+builtByOrEraMr: '8व्या शतकापासून नोंद (राष्ट्रकूट)'
+builtByOrEraHi: '8वीं सदी से उल्लेख (राष्ट्रकूट)'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Markanda_Fort'
 wikidata: 'Q19811437'
 # the text below

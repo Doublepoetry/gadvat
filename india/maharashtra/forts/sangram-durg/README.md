@@ -15,6 +15,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/chakan-fort/: "It is not clear who built the Chakan fort, but it is mentioned that it was built by the end of the twelfth century"
 builtByOrEra: 'Builder unknown; said to be late 12th century'
+builtByOrEraMr: 'बांधणारा अज्ञात; 12व्या शतकाच्या अखेरचा असल्याचे सांगतात'
+builtByOrEraHi: 'बनाने वाला अज्ञात; कहा जाता है कि 12वीं सदी के अंत का है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Chakan_fort'
 wikidata: 'Q13117117'
 commonsCategory: 'Sangram Durg'

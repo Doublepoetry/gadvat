@@ -12,6 +12,8 @@ notable: false
 #   https://durgbharari.in/mohangad/: "The earliest documented reference to Jaslodgad (a.k.a. Mohangad) comes from a letter Shivaji Maharaj wrote to Baji Prabhu Deshpande on May 13, 1659"
 #   https://durgbharari.in/mohangad/: "He instructs Baji Prabhu to rename the fort to Mohangad"
 builtByOrEra: 'On record from 1659; renamed by Shivaji'
+builtByOrEraMr: '1659 पासून नोंद; शिवाजी महाराजांनी नाव बदलले'
+builtByOrEraHi: '1659 से उल्लेख; शिवाजी महाराज ने नाम बदला'
 routes:
   - ways: ['way/1151107184', 'way/1151687416', 'way/1151687414']
     end: 'Mohangad'

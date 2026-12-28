@@ -22,9 +22,13 @@ place:
   goesTo: 'peak'
   months: [9, 2]
   access:
-    - text: 'Closed by the Forest Department until 10 August in 2025.'
-      textMr: '2025 मध्ये 10 ऑगस्टपर्यंत वन विभागाने बंद ठेवले.'
-      textHi: '2025 में 10 अगस्त तक वन विभाग ने बंद रखा.'
+    - kind: closure
+      text: 'Was closed by the Forest Department in the 2025 monsoon, until 10 August. Check before a monsoon trip.'
+      textMr: '2025 च्या पावसाळ्यात 10 ऑगस्टपर्यंत वन विभागाने बंद ठेवले होते. पावसाळ्यात जाण्याआधी चौकशी करा.'
+      textHi: '2025 की बरसात में 10 अगस्त तक वन विभाग ने बंद रखा था. बरसात में जाने से पहले पता कर लें.'
+      short: '2025 monsoon, until 10 August'
+      shortMr: '2025 चा पावसाळा, 10 ऑगस्टपर्यंत'
+      shortHi: '2025 की बरसात, 10 अगस्त तक'
       closed: [6, 8]
       source: 'https://www.mypunepulse.com/entry-banned-at-popular-maharashtra-trekking-spots-till-august-10-check-details/'
       checked: '2026-11-12'

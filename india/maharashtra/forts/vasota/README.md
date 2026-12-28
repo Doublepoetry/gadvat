@@ -12,6 +12,8 @@ notable: false
 #   https://durgbharari.in/vasota/: "It is believed to have been built during the reign of Shilahara King Bhoj II"
 #   https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort: "हा किल्ला शिलाहारकालीन असावा"
 builtByOrEra: 'Said to be Shilahara king Bhoj II, 1178-1193'
+builtByOrEraMr: 'शिलाहार राजा दुसरा भोज, 1178-1193, असे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि शिलाहार राजा भोज द्वितीय, 1178-1193 का है'
 routes:
   - ways: ['way/1151186470', 'way/158629511']
     end: 'Main gate'

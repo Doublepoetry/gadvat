@@ -20,6 +20,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/machnur/: "he built this fort around 1695 CE near the original Brahmagiri village on the banks of the Bhima River"
 builtByOrEra: 'Mughal (Aurangzeb), about 1695'
+builtByOrEraMr: 'मुघल (औरंगजेब), साधारण 1695'
+builtByOrEraHi: 'मुग़ल (औरंगज़ेब), लगभग 1695'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Machnur%20Fort'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Machnur-fort'

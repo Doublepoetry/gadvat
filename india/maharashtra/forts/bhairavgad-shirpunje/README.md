@@ -17,6 +17,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/bhairavgad-shirpunje/: "forts were built in ancient times to keep an eye on the various routes leading to Harishchandragad and its region"
 builtByOrEra: 'Ancient; watch fort for Harishchandragad'
+builtByOrEraMr: 'प्राचीन; हरिश्चंद्रगडाचा टेहळणी किल्ला'
+builtByOrEraHi: 'प्राचीन; हरिश्चंद्रगढ़ का निगरानी किला'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhairavgad%20%28Shirpunje%29'
 # the text below
 #   https://durgbharari.in/bhairavgad-shirpunje/: "Bhairavgad fort was built between the villages of Shirpunje and Kumshet on the way to Harishchandragad via Rajur to keep an eye on the Mula river valley"

@@ -13,6 +13,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/salher/: "suggests that Salher existed as early as the Satavahana period"
 builtByOrEra: 'Rock-cut work suggests Satavahana period'
+builtByOrEraMr: 'खडकातील कोरीवकामावरून सातवाहन काळाचा वाटतो'
+builtByOrEraHi: 'चट्टान में कटे काम से सातवाहन काल का लगता है'
 routes:
   - ways: ['way/1151984988', 'way/1151984985']
     end: 'Parshuram temple'

@@ -11,6 +11,8 @@ type: 'Coastal Fort'
 district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'British, 1680'
+builtByOrEraMr: 'इंग्रज, 1680'
+builtByOrEraHi: 'अंग्रेज़, 1680'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Sewri_Fort'
 wikidata: 'Q7458299'

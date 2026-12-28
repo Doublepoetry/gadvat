@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://trekshitiz.com/marathi/fort/index.php?slug=hadsar-fort: "सातवाहनकालात या गडाची निर्मिती झाली असून"
 builtByOrEra: 'Satavahana period'
+builtByOrEraMr: 'सातवाहन काळ'
+builtByOrEraHi: 'सातवाहन काल'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Hadsar'
 wikidata: 'Q24951841'
 commonsCategory: 'Hadsar'

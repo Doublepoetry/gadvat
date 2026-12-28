@@ -6,9 +6,12 @@ nameHindi: 'मुरुड-जंजीरा'
 coordinates: [18.3, 72.964]
 locationAccuracy: 'close'
 type: 'Sea Fort'
+boatFrom: ['Danda Rajapuri', 'दंडा राजापुरी']
 district: 'Raigad'
 region: 'Konkan'
 builtByOrEra: 'Siddis, 16th century'
+builtByOrEraMr: 'सिद्दी, 16वे शतक'
+builtByOrEraHi: 'सिद्दी, 16वीं सदी'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.300,72.964'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Murud-Janjira'

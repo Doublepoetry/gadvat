@@ -12,6 +12,8 @@ notable: false
 #   https://durgbharari.in/samangad/: "dates back to the 12th century when it was constructed by King Bhoj II"
 #   https://trekshitiz.com/fort/index.php?slug=samangad-fort: "The Shilahar king Bhoj II built this fort"
 builtByOrEra: 'Shilahara king Bhoj II, 12th century'
+builtByOrEraMr: 'शिलाहार राजा दुसरा भोज, 12वे शतक'
+builtByOrEraHi: 'शिलाहार राजा भोज द्वितीय, 12वीं सदी'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Samangad'
 wikidata: 'Q13121907'
 plan:

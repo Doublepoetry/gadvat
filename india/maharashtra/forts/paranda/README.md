@@ -11,6 +11,8 @@ type: 'Land Fort'
 district: 'Dharashiv'
 region: 'Marathwada'
 builtByOrEra: 'Bahmani'
+builtByOrEraMr: 'बहमनी'
+builtByOrEraHi: 'बहमनी'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Paranda_Fort'
 wikidata: 'Q18615537'

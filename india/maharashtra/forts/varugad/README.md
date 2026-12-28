@@ -12,6 +12,8 @@ notable: false
 #   https://durgbharari.in/varugad/: "Although it is said that Varugad was built by Shivaji Maharaj, the two water cisterns on the top of the fort make it clear that the fort existed before"
 #   https://trekshitiz.com/fort/index.php?slug=varugad-fort: "Varugad was built by King Shivaj Maharaj"
 builtByOrEra: 'Said to be Shivaji Maharaj; older cisterns'
+builtByOrEraMr: 'शिवाजी महाराजांनी बांधल्याचे सांगतात; टाकी जुनी'
+builtByOrEraHi: 'कहा जाता है कि शिवाजी महाराज ने बनवाया; टंकियाँ पुरानी'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Varugad'
 wikidata: 'Q19814062'
 plan:

@@ -13,6 +13,8 @@ notable: false
 #   https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort: "या किल्ल्याची बांधणी १२ व्या शतकात शिलाघर राजा भोज याने केली"
 #   https://durgbharari.in/vasantgad/: "Vasantgad was built by the Shilahara king Bhoj in the 12th century"
 builtByOrEra: 'Shilahara king Bhoj, 12th century'
+builtByOrEraMr: 'शिलाहार राजा भोज, 12वे शतक'
+builtByOrEraHi: 'शिलाहार राजा भोज, 12वीं सदी'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vasantgad'
 wikidata: 'Q99576660'
 plan:

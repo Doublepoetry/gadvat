@@ -10,6 +10,8 @@ type: 'Land Fort'
 district: 'Dhule'
 region: 'North Maharashtra'
 builtByOrEra: 'Faruqi dynasty'
+builtByOrEraMr: 'फारुकी घराणे'
+builtByOrEraHi: 'फ़ारूक़ी वंश'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Thalner'
 plan:

@@ -10,6 +10,8 @@ type: 'Coastal Fort'
 district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'British, 1675'
+builtByOrEraMr: 'इंग्रज, 1675'
+builtByOrEraHi: 'अंग्रेज़, 1675'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Worli_Fort'
 wikidata: 'Q5218318'

@@ -12,6 +12,8 @@ notable: false
 #   https://trekshitiz.com/fort/index.php?slug=udgir-fort: "This fort is believed to be built in the Chalukya era"
 #   https://en.wikipedia.org/wiki/Udgir_Fort: "is a fort built in pre- Bahamani age, dating from the twelfth century CE"
 builtByOrEra: 'Believed to be Chalukya-era; pre-Bahmani'
+builtByOrEraMr: 'चालुक्यकालीन, बहमनीपूर्व असल्याचे मानतात'
+builtByOrEraHi: 'माना जाता है कि चालुक्य काल का, बहमनियों से पहले का है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Udgir_Fort'
 wikidata: 'Q7877186'
 plan:

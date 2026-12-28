@@ -15,6 +15,8 @@ notable: false
 #   https://durgbharari.in/dativare/: "In the Vasai campaign of Chimaji Appa, in 1739, Datiware Kot came under the control of Marathas"
 #   https://en.wikipedia.org/wiki/Dativare_fort: "it was probably built by Portuguese"
 builtByOrEra: 'Probably Portuguese; Maratha from 1739'
+builtByOrEraMr: 'बहुधा पोर्तुगीज; 1739 पासून मराठे'
+builtByOrEraHi: 'संभवतः पुर्तगाली; 1739 से मराठा'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Dativare_fort'
 wikidata: 'Q13117922'
 # the text below

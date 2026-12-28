@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/vijaygad/: "The exact date and builder of Vijaygad are unknown, but its construction predates Shivaji"
 builtByOrEra: "Builder unknown; predates Shivaji's era"
+builtByOrEraMr: 'बांधणारा अज्ञात; शिवकाळापूर्वीचा'
+builtByOrEraHi: 'बनाने वाला अज्ञात; शिवाजी के काल से पहले का'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Vijaygad_Fort'
 wikidata: 'Q13121107'
 ---

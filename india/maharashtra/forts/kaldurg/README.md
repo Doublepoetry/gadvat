@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/kaldurg/: "the fort belonging to the Bimb king of Mahim may have been built during his reign or earlier"
 builtByOrEra: "May be Bimb king of Mahim's reign or earlier"
+builtByOrEraMr: 'माहीमच्या बिंब राजाच्या काळातील किंवा त्याआधीचा असू शकतो'
+builtByOrEraHi: 'माहिम के बिंब राजा के समय का या उससे पहले का हो सकता है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kaldurg_Fort'
 wikidata: 'Q16893050'
 plan:

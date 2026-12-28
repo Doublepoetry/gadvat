@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/bitangad/: "it means the fort must have been under the control of the Marathas around 1682"
 builtByOrEra: 'On record from 1682 (Maratha-held)'
+builtByOrEraMr: '1682 पासून नोंद (मराठ्यांच्या ताब्यात)'
+builtByOrEraHi: '1682 से उल्लेख (मराठों के कब्ज़े में)'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Bitangad'
 wikidata: 'Q13119285'
 # the text below

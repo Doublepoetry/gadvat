@@ -13,6 +13,8 @@ type: 'Land Fort'
 district: 'Pune'
 region: 'Western Maharashtra'
 builtByOrEra: 'Bajirao I, 1732'
+builtByOrEraMr: 'पहिले बाजीराव, 1732'
+builtByOrEraHi: 'बाजीराव प्रथम, 1732'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Shaniwar_Wada'
 wikidata: 'Q1351060'

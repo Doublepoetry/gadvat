@@ -13,6 +13,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/songir/: "it is believed that King Ugrasen of this dynasty built the fort"
 builtByOrEra: 'Said to be Yadava, 12th century'
+builtByOrEraMr: 'यादवांचा, 12व्या शतकातील असल्याचे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि यादवों का, 12वीं सदी का है'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Songir'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Songir%20(Dhule)-fort'

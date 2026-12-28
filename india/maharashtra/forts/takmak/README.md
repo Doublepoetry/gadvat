@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort: "बिंबदेव राजाचा पुत्र, राजा भीमदेवाने १२ व्या शतकात टकमक गडाची उभारणी केली"
 builtByOrEra: 'King Bhimdev, 12th century'
+builtByOrEraMr: 'राजा भीमदेव, 12वे शतक'
+builtByOrEraHi: 'राजा भीमदेव, 12वीं सदी'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Takmak_fort'
 wikidata: 'Q19807300'
 commonsCategory: 'Takmak Fort'

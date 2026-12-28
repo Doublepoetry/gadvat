@@ -8,6 +8,8 @@ type: 'Land Fort'
 district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'Disputed; last held by the British'
+builtByOrEraMr: 'मतभेद आहेत; शेवटी इंग्रजांच्या ताब्यात'
+builtByOrEraHi: 'मतभेद है; आख़िर में अंग्रेज़ों के कब्ज़े में'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Mazgaon_Fort'
 wikidata: 'Q6798200'

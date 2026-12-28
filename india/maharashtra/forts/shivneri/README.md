@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/shivneri/: "Around 1170–1308, the Yadavas established their rule, giving Shivneri the form of a full-fledged fort"
 builtByOrEra: 'Yadava period, c. 1170-1308'
+builtByOrEraMr: 'यादव काळ, साधारण 1170-1308'
+builtByOrEraHi: 'यादव काल, लगभग 1170-1308'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Shivneri_Fort'
 wikidata: 'Q3520074'
 commonsCategory: 'Shivneri Fort'

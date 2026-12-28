@@ -9,6 +9,8 @@ type: 'Hill Fort'
 district: 'Chhatrapati Sambhajinagar'
 region: 'Marathwada'
 builtByOrEra: 'Yadavas, 12th century; renamed by Muhammad bin Tughluq, 1327'
+builtByOrEraMr: 'यादव, 12वे शतक; मुहम्मद बिन तुघलकाने नाव बदलले, 1327'
+builtByOrEraHi: 'यादव, 12वीं सदी; मुहम्मद बिन तुग़लक़ ने नाम बदला, 1327'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.943,75.213'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Daulatabad_Fort'

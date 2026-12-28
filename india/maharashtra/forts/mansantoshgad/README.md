@@ -13,6 +13,8 @@ notable: false
 #   https://durgbharari.in/manohargad/: "the Manohar–Mansantosh twin forts were constructed at the base during pre-Shivaji times"
 #   https://durgbharari.in/mansantoshgad/: "Though the exact date and builder of the fort are unknown, it is believed that the fort was under Adilshahi control"
 builtByOrEra: 'Pre-Shivaji period; builder unknown'
+builtByOrEraMr: 'शिवपूर्वकाळ; बांधणारा अज्ञात'
+builtByOrEraHi: 'शिवाजी से पहले का काल; बनाने वाला अज्ञात'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Mansantoshgad'
 wikidata: 'Q13119641'
 images:

@@ -28,6 +28,8 @@ notable: false
 #   https://en.wikipedia.org/wiki/Kandhar_Fort: "Built 939-967 [ 1 ] Built by Krishna III"
 #   https://mr.wikipedia.org/wiki/कंधारचा_किल्ला: "या किल्ल्याचे बांधकाम राष्ट्रकूट राजा तिसरा कृष्ण याने सुरू केले होते"
 builtByOrEra: 'Rashtrakuta king Krishna III, 10th century'
+builtByOrEraMr: 'राष्ट्रकूट राजा तिसरा कृष्ण, 10वे शतक'
+builtByOrEraHi: 'राष्ट्रकूट राजा कृष्ण तृतीय, 10वीं सदी'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kandhar%20Fort'
 # the base village the pages name
 #   https://trekshitiz.com/marathi/fort/index.php?slug=kandhar-fort: "खंदकाच्या भिंतीत कंधार गावाच्या बाजूला एक उत्तराभिमुख उध्वस्त प्रवेशव्दार आहे"

@@ -13,6 +13,8 @@ notable: false
 #   https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort: "फोंड सावंतांनी मसुरे गावाजवळील डोंगरावर किल्ला बांधण्याचे ठरविले"
 #   https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort: "त्यानंतर १७०१ साली किल्ला बांधून झाला"
 builtByOrEra: 'Phond Sawant of Sawantwadi, 1701'
+builtByOrEraMr: 'सावंतवाडीचे फोंड सावंत, 1701'
+builtByOrEraHi: 'सावंतवाड़ी के फोंड सावंत, 1701'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Bharatgad'
 wikidata: 'Q55605342'
 commonsCategory: 'Bharatgad'

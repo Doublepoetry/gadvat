@@ -13,6 +13,8 @@ notable: false
 #   https://durgbharari.in/nimgiri/: "Fort Nimgiri is one of the forts built on the shoulders of Sahyadri in Maharashtra during the reign of Satvahan."
 #   https://durgbharari.in/hanumantgad/: "Judging by the structure of the fort and its architecture, it seems that this fort came into existence during or after Shivaji Maharaj’s period."
 builtByOrEra: 'Nimgiri Satavahana; Hanumantgad seems later'
+builtByOrEraMr: 'निमगिरी सातवाहनकालीन; हनुमंतगड नंतरचा वाटतो'
+builtByOrEraHi: 'निमगिरि सातवाहन काल का; हनुमंतगढ़ बाद का लगता है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Nimgiri-Hanumantgad_Fort'
 wikidata: 'Q13118310'
 plan:

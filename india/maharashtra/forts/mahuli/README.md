@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://trekshitiz.com/fort/index.php?slug=mahuli-fort: "The creator of this fort is unknown. In 1485 this place came under rule of Malik Ahmed who was the founder of Nijamshahi."
 builtByOrEra: 'Builder unknown; Nizam Shahi from 1485'
+builtByOrEraMr: 'बांधणारा अज्ञात; 1485 पासून निजामशाही'
+builtByOrEraHi: 'बनाने वाला अज्ञात; 1485 से निज़ामशाही'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Mahuli'
 wikidata: 'Q97309169'
 commonsCategory: 'Mahuli Fort'

@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/goa-harne/: "the main gate of the fort by the sea and the sculptures on it must have been built before Shivaji Maharaj’s period"
 builtByOrEra: "Probably before Shivaji's period"
+builtByOrEraMr: 'बहुधा शिवकाळापूर्वीचा'
+builtByOrEraHi: 'संभवतः शिवाजी के काल से पहले का'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Goa%20Fort'
 wikidata: 'Q13116997'
 plan:

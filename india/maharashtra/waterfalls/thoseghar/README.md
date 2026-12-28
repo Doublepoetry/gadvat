@@ -15,9 +15,13 @@ place:
   drop: 200
   flows: [7, 11]
   access:
-    - text: 'In 2025, from 20 June to 19 August, a district order barred entering fast water, going onto the fall and sitting under it.'
+    - kind: rule
+      text: 'In 2025, from 20 June to 19 August, a district order barred entering fast water, going onto the fall and sitting under it.'
       textMr: '2025 मध्ये 20 जून ते 19 ऑगस्ट जिल्ह्याच्या आदेशाने वेगवान पाण्यात उतरणे, धबधब्यावर जाणे आणि त्याखाली बसणे यांवर बंदी होती.'
       textHi: '2025 में 20 जून से 19 अगस्त तक ज़िले के आदेश से तेज़ पानी में उतरने, झरने पर जाने और उसके नीचे बैठने पर रोक थी.'
+      short: '20 June to 19 August 2025: no going into fast water or onto the fall'
+      shortMr: '20 जून ते 19 ऑगस्ट 2025: वेगवान पाण्यात किंवा धबधब्यावर जाण्यास बंदी'
+      shortHi: '20 जून से 19 अगस्त 2025: तेज़ पानी में या झरने पर जाने पर रोक'
       source: 'https://www.krishnakath.page/2025/06/blog-post_43.html'
       checked: '2026-11-29'
   # "the tallest plunges from nearly 200 meters", and "The monsoon season, from July to November"

@@ -19,6 +19,8 @@ notable: false
 #   https://trekshitiz.com/fort/index.php?slug=asherigad-fort: "History mentions that Bhojraj, a descendant of the Shilahar Dynasty built this fort"
 #   https://durgbharari.in/asherigad/: "When the fort was captured, the Portuguese rebuilt the fort and built various new buildings"
 builtByOrEra: 'Shilahara king Bhoj; rebuilt by Portuguese'
+builtByOrEraMr: 'शिलाहार राजा भोज; पोर्तुगीजांनी पुन्हा बांधला'
+builtByOrEraHi: 'शिलाहार राजा भोज; पुर्तगालियों ने फिर से बनवाया'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Asheri_fort'
 wikidata: 'Q13115569'
 commonsCategory: 'Asheri Fort'

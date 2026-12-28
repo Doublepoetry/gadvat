@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/hatgad/: "The fort, which has been in existence since the 13th century"
 builtByOrEra: 'In existence since the 13th century'
+builtByOrEraMr: '13व्या शतकापासून अस्तित्वात'
+builtByOrEraHi: '13वीं सदी से मौजूद'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Hatgadh_Fort'
 wikidata: 'Q20586402'
 ---

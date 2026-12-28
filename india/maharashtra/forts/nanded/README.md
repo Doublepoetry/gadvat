@@ -16,6 +16,8 @@ notable: false
 # builder or period, as the page has it
 #   https://en.wikipedia.org/wiki/Nanded_Fort: "The fort is said to have been built by Muhammad bin Tughluq who captured Nanded in 1318."
 builtByOrEra: 'Said to be built by Muhammad bin Tughluq'
+builtByOrEraMr: 'मुहम्मद बिन तुघलकाने बांधल्याचे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि मुहम्मद बिन तुग़लक़ ने बनवाया'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Nanded_Fort'
 wikidata: 'Q96394830'
 plan:

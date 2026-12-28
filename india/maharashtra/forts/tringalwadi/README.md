@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/tringalwadi/: "From the 10th-century Jain caves at its base, it can be assumed the fort was built around that time."
 builtByOrEra: 'Assumed 10th century, from the Jain caves'
+builtByOrEraMr: 'जैन लेण्यांवरून 10व्या शतकातील मानतात'
+builtByOrEraHi: 'जैन गुफाओं के आधार पर 10वीं सदी का माना जाता है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Tringalwadi'
 wikidata: 'Q20575648'
 plan:

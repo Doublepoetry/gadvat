@@ -12,6 +12,8 @@ notable: false
 #   https://en.wikipedia.org/wiki/Tung_Fort: "Tung Fort was built before 1600 CE."
 #   https://durgbharari.in/kathingad/: "The earliest known mention is during the Nizam Shahi era."
 builtByOrEra: 'Before 1600'
+builtByOrEraMr: '1600 पूर्वी'
+builtByOrEraHi: '1600 से पहले'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Tung_Fort'
 wikidata: 'Q7852984'
 commonsCategory: 'Tung fort'

@@ -12,6 +12,8 @@ type: 'Land Fort'
 district: 'Nashik'
 region: 'North Maharashtra'
 builtByOrEra: 'Naro Shankar, 1740'
+builtByOrEraMr: 'नारो शंकर, 1740'
+builtByOrEraHi: 'नारो शंकर, 1740'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Malegaon_Fort'
 wikidata: 'Q38251139'

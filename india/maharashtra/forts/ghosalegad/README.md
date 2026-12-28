@@ -13,6 +13,8 @@ notable: false
 #   https://durgbharari.in/ghosalgad/: "this fort, which has existed since before Shivaji Maharaj’s period"
 #   https://durgbharari.in/ghosalgad/: "In the 16th century, the fort was in the possession of the Nizam Shah"
 builtByOrEra: 'Pre-Shivaji; Nizam Shahi in the 16th century'
+builtByOrEraMr: 'शिवपूर्वकालीन; 16व्या शतकात निजामशाही'
+builtByOrEraHi: 'शिवाजी से पहले का; 16वीं सदी में निज़ामशाही'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Ghosalegad_Fort'
 wikidata: 'Q24950067'
 commonsCategory: 'Ghosalegad Fort'

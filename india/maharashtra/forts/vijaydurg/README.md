@@ -11,6 +11,8 @@ type: 'Sea Fort'
 district: 'Sindhudurg'
 region: 'Konkan'
 builtByOrEra: 'Shilahara origins; expanded by Shivaji Maharaj'
+builtByOrEraMr: 'मूळ शिलाहारांचा; शिवाजी महाराजांनी वाढवला'
+builtByOrEraHi: 'मूल रूप से शिलाहारों का; शिवाजी महाराज ने बढ़ाया'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Vijaydurg_Fort'
 wikidata: 'Q3827850'

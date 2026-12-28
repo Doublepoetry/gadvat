@@ -13,6 +13,8 @@ notable: false
 #   https://trekshitiz.com/fort/index.php?slug=sudhagad-fort: "Sudhagad is one of the ancient forts in Sahyadri."
 #   https://trekshitiz.com/fort/index.php?slug=sudhagad-fort: "Sudhagad was included in ‘Swarajya’ in 1648."
 builtByOrEra: 'Ancient fort; in Swarajya from 1648'
+builtByOrEraMr: 'प्राचीन किल्ला; 1648 पासून स्वराज्यात'
+builtByOrEraHi: 'प्राचीन किला; 1648 से स्वराज्य में'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Sudhagad'
 wikidata: 'Q7633748'
 commonsCategory: 'Sudhagad'

@@ -12,6 +12,8 @@ notable: false
 #   https://durgbharari.in/tandulwadi/: "The fort’s exact date of construction is unknown, but the rock-cut cisterns suggest it has existed since ancient times"
 #   https://durgbharari.in/tandulwadi/: "Sultan Bahadur Shah of Gujarat appointed Malik Allauddin as the fort commander of Tandulwadi"
 builtByOrEra: 'On record under Bahadur Shah of Gujarat'
+builtByOrEraMr: 'गुजरातच्या बहादूर शहाच्या काळात नोंद'
+builtByOrEraHi: 'गुजरात के बहादुर शाह के समय में उल्लेख'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Tandulwadi_Fort'
 wikidata: 'Q24929786'
 commonsCategory: 'Tandulwadi Fort'

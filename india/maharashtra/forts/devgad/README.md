@@ -15,6 +15,8 @@ notable: false
 #   https://durgbharari.in/devgad/: "The first mention of Devgad fort in the year 1713 is between Kanhoji Angre and Chhatrapati Shahu Maharaj"
 #   https://durgbharari.in/devgad/: "there is not enough information about who built this fort and when"
 builtByOrEra: 'On record from 1713 (Kanhoji Angre)'
+builtByOrEraMr: '1713 पासून नोंद (कान्होजी आंग्रे)'
+builtByOrEraHi: '1713 से उल्लेख (कान्होजी आंग्रे)'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Devgad_Fort'
 wikidata: 'Q85756615'
 commonsCategory: 'Devgad'

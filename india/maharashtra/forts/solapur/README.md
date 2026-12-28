@@ -11,6 +11,8 @@ type: 'Land Fort'
 district: 'Solapur'
 region: 'Western Maharashtra'
 builtByOrEra: 'Bahmani'
+builtByOrEraMr: 'बहमनी'
+builtByOrEraHi: 'बहमनी'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Solapur_Bhuikot_Killa'
 wikidata: 'Q4902107'

@@ -13,6 +13,8 @@ notable: false
 #   https://en.wikipedia.org/wiki/Riwa_Fort: "John Horne, the then Governor of Bombay, had commissioned the construction of this fort"
 #   https://durgbharari.in/kala-killa/: "a stone inscription on it stating that the fort was built in the year 1737"
 builtByOrEra: 'British, 1737 (Governor John Horne)'
+builtByOrEraMr: 'इंग्रज, 1737 (गव्हर्नर जॉन हॉर्न)'
+builtByOrEraHi: 'अंग्रेज़, 1737 (गवर्नर जॉन हॉर्न)'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Riwa_Fort'
 wikidata: 'Q7338999'
 commonsCategory: 'Riwa Fort'

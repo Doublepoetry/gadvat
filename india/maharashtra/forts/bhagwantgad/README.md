@@ -15,6 +15,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/bhagwantgad/: "In response, the Bawdekar Prime Minister of Kolhapur built Bhagwantgad on a hill on the north bank of Kalaval Bay"
 builtByOrEra: 'Kolhapur (Bavdekar minister), after 1701'
+builtByOrEraMr: 'कोल्हापूर (बावडेकर अमात्य), 1701 नंतर'
+builtByOrEraHi: 'कोल्हापुर (बावडेकर अमात्य), 1701 के बाद'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Bhagwantgad'
 wikidata: 'Q55605318'
 plan:

@@ -14,6 +14,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/bhairavgad-moroshi/: "In the year 1672, this fort was in the possession of the Marathas"
 builtByOrEra: 'On record from 1672 (Maratha)'
+builtByOrEraMr: '1672 पासून नोंद (मराठा)'
+builtByOrEraHi: '1672 से उल्लेख (मराठा)'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhairavgad%20%28Moroshi%29'
 # the text below
 #   https://durgbharari.in/bhairavgad-moroshi/: "The citadel of Bhairavgad is built on a similar dyke, a 400 feet high straight wall of basalt rock"

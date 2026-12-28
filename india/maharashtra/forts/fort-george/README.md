@@ -10,6 +10,8 @@ type: 'Land Fort'
 district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'British, 1769'
+builtByOrEraMr: 'इंग्रज, 1769'
+builtByOrEraHi: 'अंग्रेज़, 1769'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Fort_George,_Mumbai'
 wikidata: 'Q5471207'

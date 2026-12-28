@@ -13,6 +13,8 @@ notable: false
 #   https://en.wikipedia.org/wiki/Kolaba_Fort: "The work of constructing the fort started on 19 March 1680"
 #   https://en.wikipedia.org/wiki/Kolaba_Fort: "The fort was completed in June 1681 by Chhatrapati Sambhaji Raje after the death (in 1680) of Shivaji"
 builtByOrEra: 'Shivaji Maharaj 1680; done by Sambhaji 1681'
+builtByOrEraMr: 'शिवाजी महाराज 1680; संभाजी महाराजांनी पूर्ण केला 1681'
+builtByOrEraHi: 'शिवाजी महाराज 1680; संभाजी महाराज ने पूरा किया 1681'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.634,72.864'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kolaba_Fort'
 wikidata: 'Q3824083'

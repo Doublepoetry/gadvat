@@ -14,6 +14,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/virathan/: "These small forts, constructed by the Portuguese around the 16th century, primarily served to supply provisions"
 builtByOrEra: 'Portuguese, around the 16th century'
+builtByOrEraMr: 'पोर्तुगीज, साधारण 16वे शतक'
+builtByOrEraHi: 'पुर्तगाली, लगभग 16वीं सदी'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=Virathan%20Fort%20Maharashtra'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Virathan%20Fort'
 # the text below

@@ -13,6 +13,8 @@ notable: false
 # builder or period, as the page has it
 #   https://trekshitiz.com/fort/index.php?slug=prabalgad-fort: "The fort might have been built on this hill during the Bahamani era"
 builtByOrEra: 'May have been built in the Bahmani era'
+builtByOrEraMr: 'बहमनी काळात बांधला असावा'
+builtByOrEraHi: 'शायद बहमनी काल में बना हो'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Prabalgad'
 wikidata: 'Q7237204'
 commonsCategory: 'Prabalgad'

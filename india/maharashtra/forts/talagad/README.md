@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://en.wikipedia.org/wiki/Talagad: "It is not known who built this fort. In the 16th century, this fort was under the control of Adilshah of Bijapur"
 builtByOrEra: 'Builder unknown; Adil Shahi in 16th century'
+builtByOrEraMr: 'बांधणारा अज्ञात; 16व्या शतकात आदिलशाही'
+builtByOrEraHi: 'बनाने वाला अज्ञात; 16वीं सदी में आदिलशाही'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Talagad'
 wikidata: 'Q19807538'
 commonsCategory: 'Talagad'

@@ -14,6 +14,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/yashwantgad/: "it is believed that the Bijapur rulers constructed it in the 16th century"
 builtByOrEra: 'Said to be Adil Shahi, 16th century'
+builtByOrEraMr: 'आदिलशाही, 16व्या शतकातील असल्याचे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि आदिलशाही, 16वीं सदी का है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Yeshwantgad'
 wikidata: 'Q11955498'
 commonsCategory: 'Yeshwantgad'

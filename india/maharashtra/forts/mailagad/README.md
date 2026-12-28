@@ -18,6 +18,8 @@ notable: false
 # builder or period, as the page has it
 #   https://www.livehistoryindia.com/story/monuments/mailgad-fort-pride-of-the-nawabs: "the fort was built by the Nawabs of Achalpur – probably, the first Nawab, Ismail Khan – around 1757"
 builtByOrEra: 'Nawabs of Achalpur, about 1757'
+builtByOrEraMr: 'अचलपूरचे नवाब, साधारण 1757'
+builtByOrEraHi: 'अचलपुर के नवाब, लगभग 1757'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mailagad%20Fort%20%28Buldhana%20district%29'
 # the text below
 #   https://durgbharari.in/mailgad/: "Mailgad is the only hill fort in the Buldhana district"

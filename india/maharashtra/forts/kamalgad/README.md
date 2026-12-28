@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/kamalgad/: "Kamalgad is believed to be among the forts built by Bhoj Shilahar of Panhala in this area"
 builtByOrEra: 'Said to be Bhoj Shilahara of Panhala'
+builtByOrEraMr: 'पन्हाळ्याच्या भोज शिलाहाराने बांधल्याचे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि पन्हाला के भोज शिलाहार ने बनवाया'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kamalgad'
 wikidata: 'Q6355699'
 commonsCategory: 'Kamalgad Fort'

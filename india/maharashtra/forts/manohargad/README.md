@@ -13,6 +13,8 @@ notable: false
 #   https://durgbharari.in/manohargad/: "the Manohar–Mansantosh twin forts were constructed at the base during pre-Shivaji times"
 #   https://durgbharari.in/manohargad/: "Though the original builders of the fort are unknown, it came under Adilshahi rule after the Bahamani era."
 builtByOrEra: 'Pre-Shivaji period; builder unknown'
+builtByOrEraMr: 'शिवपूर्वकाळ; बांधणारा अज्ञात'
+builtByOrEraHi: 'शिवाजी से पहले का काल; बनाने वाला अज्ञात'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Manohargad'
 plan:
   # OSM's one named thing here is the fort's own ruins node, on open ground at the pin with nothing under it on Esri World Imagery

@@ -14,6 +14,8 @@ notable: false
 #   https://mr.wikipedia.org/wiki/मच्छिंद्रगड: "इ.स. १६७६च्या सुमारास स्वराज्यास बळकटी आणण्याकरता म्हणून छत्रपती शिवरायानी जी दुर्गशृंखला बांधली त्यापैकी मच्छिंद्रगड हा शेवटचा किल्ला होता"
 #   https://durgbharari.in/machhindragad/: "Machhindragad must have been built by Shivaji Maharaj around 1676"
 builtByOrEra: 'Shivaji Maharaj, about 1676'
+builtByOrEraMr: 'शिवाजी महाराज, साधारण 1676'
+builtByOrEraHi: 'शिवाजी महाराज, लगभग 1676'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Machindragad'
 wikidata: 'Q19810106'
 ---

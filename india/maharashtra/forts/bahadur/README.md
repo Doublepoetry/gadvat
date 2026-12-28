@@ -9,6 +9,8 @@ type: 'Land Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'
 builtByOrEra: 'Older fort; repaired by Bahadur Khan (Mughal), 1672'
+builtByOrEraMr: 'जुना किल्ला; बहादूर खानाने (मुघल) दुरुस्त केला, 1672'
+builtByOrEraHi: 'पुराना किला; बहादुर ख़ान (मुग़ल) ने मरम्मत करवाई, 1672'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Bahadur_Fort'
 wikidata: 'Q76834606'

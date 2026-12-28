@@ -14,6 +14,8 @@ notable: false
 #   https://trekshitiz.com/marathi/fort/index.php?slug=torna-fort: "तोरणा किल्ला कधी आणि कोणी बांधला याचा पुरावा आज उपलब्ध नाही"
 #   https://trekshitiz.com/marathi/fort/index.php?slug=torna-fort: "इ.स. १४७० ते १४८६ च्या दरम्यान बहमनी राजवटीसाठी मालिक अहमद याने हा किल्ला जिंकला"
 builtByOrEra: 'On record from 1470-1486 (Bahmani)'
+builtByOrEraMr: '1470-1486 पासून नोंद (बहमनी)'
+builtByOrEraHi: '1470-1486 से उल्लेख (बहमनी)'
 routes:
   - ways: ['way/860650105']
     # OSM's way runs on past the gate, which it doesn't map, to Budhla machi

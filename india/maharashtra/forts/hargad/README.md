@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/hargad/: "the forts Mora-Hargad were built by the Bagul kings"
 builtByOrEra: 'Bagul kings of Baglan'
+builtByOrEraMr: 'बागलाणचे बागुल राजे'
+builtByOrEraHi: 'बागलाण के बागुल राजा'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Hargad_Fort'
 wikidata: 'Q55423524'
 plan:

@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/jawalya/: "Both these forts were conquered in 1636 by Sardar Alavardikhan under Dilerkhan"
 builtByOrEra: 'On record from 1636 (Nizam Shahi)'
+builtByOrEraMr: '1636 पासून नोंद (निजामशाही)'
+builtByOrEraHi: '1636 से उल्लेख (निज़ामशाही)'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Javlya_fort'
 wikidata: 'Q55614965'
 # the text below

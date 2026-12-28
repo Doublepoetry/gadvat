@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/chanderi/: "Considering these two cisterns in this part of the fort, this fort must have existed before Shivaji Maharaj’s era"
 builtByOrEra: "Thought to predate Shivaji Maharaj's era"
+builtByOrEraMr: 'शिवाजी महाराजांच्या काळापूर्वीचा असावा'
+builtByOrEraHi: 'माना जाता है कि शिवाजी महाराज के काल से पहले का है'
 wikipediaLink: 'https://mr.wikipedia.org/wiki/%E0%A4%9A%E0%A4%82%E0%A4%A6%E0%A5%87%E0%A4%B0%E0%A5%80_%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Chanderi-fort'

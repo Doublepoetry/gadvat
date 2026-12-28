@@ -12,6 +12,8 @@ notable: false
 #   https://durgbharari.in/vairatgad/: "the fort was built by Shilahar king Bhoj II between 1178 and 1193 in the late 12th century"
 #   https://mr.wikipedia.org/wiki/वैराटगड: "स्थापना ११७८ ते ९३ शिलाहार राजा भोज"
 builtByOrEra: 'Shilahara, 12th century (Bhoj II)'
+builtByOrEraMr: 'शिलाहार, 12वे शतक (दुसरा भोज)'
+builtByOrEraHi: 'शिलाहार, 12वीं सदी (भोज द्वितीय)'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Vairatgad_Fort'
 wikidata: 'Q13121299'
 plan:

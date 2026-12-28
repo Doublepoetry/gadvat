@@ -12,6 +12,8 @@ notable: false
 #   https://en.wikipedia.org/wiki/Sitabuldi_Fort: "The fort was built by the British after they won this area."
 #   https://durgbharari.in/sitabardi/: "on 28 November 1817, the hill was captured by the British and they converted it into a fort"
 builtByOrEra: 'British, after 1817'
+builtByOrEraMr: 'इंग्रज, 1817 नंतर'
+builtByOrEraHi: 'अंग्रेज़, 1817 के बाद'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Sitabuldi_Fort'
 wikidata: 'Q7531596'
 plan:

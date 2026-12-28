@@ -14,6 +14,8 @@ notable: false
 # builder or period, as the page has it
 #   https://en.wikipedia.org/wiki/Kalavantin_Durg: "it was built for a queen called Kalavantin in the 15th century, around the same time as the neighboring Prabalgad"
 builtByOrEra: 'Said by local guides to be 15th century'
+builtByOrEraMr: '15व्या शतकातील असल्याचे स्थानिक वाटाडे सांगतात'
+builtByOrEraHi: 'स्थानीय गाइड इसे 15वीं सदी का बताते हैं'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kalavantin_Durg'
 wikidata: 'Q16508414'
 commonsCategory: 'Kalavantin Durg'

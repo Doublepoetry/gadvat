@@ -13,6 +13,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/chambhargad/: "the fort must have existed before Shivaji"
 builtByOrEra: "Thought to predate Shivaji's era"
+builtByOrEraMr: 'शिवकाळापूर्वीचा असावा'
+builtByOrEraHi: 'माना जाता है कि शिवाजी के काल से पहले का है'
 wikipediaLink: 'https://mr.wikipedia.org/wiki/%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%97%E0%A4%A1'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Chambhargad-fort'

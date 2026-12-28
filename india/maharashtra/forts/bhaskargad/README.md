@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/basgad/: "it seems that the fort was built during the Satvahana period or the contemporary monarchy"
 builtByOrEra: 'Thought to be Satavahana period'
+builtByOrEraMr: 'सातवाहन काळातील असावा'
+builtByOrEraHi: 'माना जाता है कि सातवाहन काल का है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Bhaskargad'
 wikidata: 'Q28174165'
 commonsCategory: 'Bhaskargad'

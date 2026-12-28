@@ -13,6 +13,8 @@ notable: false
 # builder or period, as the page has it
 #   https://trekshitiz.com/marathi/fort/index.php?slug=surgad-fort: "सुरगड किल्ला दक्षिण कोकणातील शिलाहार राजांच्या काळात बांधला असावा."
 builtByOrEra: 'Probably Shilahara period'
+builtByOrEraMr: 'बहुधा शिलाहार काळ'
+builtByOrEraHi: 'संभवतः शिलाहार काल'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Surgad'
 wikidata: 'Q20584360'
 commonsCategory: 'Surgad'

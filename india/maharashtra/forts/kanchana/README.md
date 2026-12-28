@@ -17,6 +17,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/kanchana/: "forts may have been built in ancient times to control trade passing through the Kanchanbari pass in Baglan"
 builtByOrEra: 'May have been built in ancient times'
+builtByOrEraMr: 'प्राचीन काळी बांधला असावा'
+builtByOrEraHi: 'शायद प्राचीन काल में बना हो'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kanchana_Fort'
 wikidata: 'Q97486855'
 # the text below

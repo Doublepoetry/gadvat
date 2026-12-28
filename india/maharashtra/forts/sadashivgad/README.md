@@ -13,6 +13,8 @@ notable: false
 #   https://trekshitiz.com/marathi/fort/index.php?slug=sadashivgad-fort: "सुर्ली घाटावर लक्ष ठेवण्यासाठी छत्रपती शिवाजी महाराजांनी सदाशिवगड किल्ला बांधला"
 #   https://durgbharari.in/sadashivgad/: "it is believed that around 1676, Chhatrapati Shivaji Maharaj constructed this fort"
 builtByOrEra: 'Shivaji Maharaj; said to be about 1676'
+builtByOrEraMr: 'शिवाजी महाराज; साधारण 1676 मधील असल्याचे सांगतात'
+builtByOrEraHi: 'शिवाजी महाराज; कहा जाता है कि लगभग 1676 का है'
 wikipediaLink: 'https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A4%A6%E0%A4%BE%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%97%E0%A4%A1_%28%E0%A4%95%E0%A4%B0%E0%A4%BE%E0%A4%A1%29'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Sadashivgad-fort'

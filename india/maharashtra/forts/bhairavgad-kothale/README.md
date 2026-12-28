@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/bhairavgad-kothle/: "forts were built in ancient times to keep an eye on the various routes leading to this fort"
 builtByOrEra: 'Ancient; watch fort for Harishchandragad'
+builtByOrEraMr: 'प्राचीन; हरिश्चंद्रगडाचा टेहळणी किल्ला'
+builtByOrEraHi: 'प्राचीन; हरिश्चंद्रगढ़ का निगरानी किला'
 summit: [19.40594, 73.81024] # OSM's fort node; the name also matches the Shirpunje fort's peak, 7.7 km off
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhairavgad%20%28Kothale%29'
 plan:

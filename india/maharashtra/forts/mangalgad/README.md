@@ -13,6 +13,8 @@ notable: false
 #   https://en.wikipedia.org/wiki/Mangalgad: "Mangalgad was built by Chandrarao More of Jawli"
 #   https://durgbharari.in/mangalgad/: "Although the exact date of construction of this fort is not known, it is said that this fort was built by Chandrarao."
 builtByOrEra: 'Chandrarao More of Jawali'
+builtByOrEraMr: 'जावळीचे चंद्रराव मोरे'
+builtByOrEraHi: 'जावली के चंद्रराव मोरे'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Mangalgad'
 wikidata: 'Q6748699'
 commonsCategory: 'Mangalgad'

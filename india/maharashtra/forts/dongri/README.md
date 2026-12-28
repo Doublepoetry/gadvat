@@ -9,6 +9,8 @@ type: 'Land Fort'
 district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'Disputed; Portuguese or British'
+builtByOrEraMr: 'मतभेद आहेत; पोर्तुगीज किंवा इंग्रज'
+builtByOrEraHi: 'मतभेद है; पुर्तगाली या अंग्रेज़'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Dongri%20Fort'
 plan:

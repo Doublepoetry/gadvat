@@ -17,6 +17,8 @@ notable: false
 #   https://trekshitiz.com/fort/index.php?slug=lingana-fort: "Shivaji built it with Raigad after he defeated Chandrarao More"
 #   https://en.wikipedia.org/wiki/Lingana: "Lingana fort was built by Chhatrapati Shivaji Maharaj in 1648 to secure central Konkan against the Sidis"
 builtByOrEra: 'Shivaji Maharaj, mid-17th century'
+builtByOrEraMr: 'शिवाजी महाराज, 17व्या शतकाचा मध्य'
+builtByOrEraHi: 'शिवाजी महाराज, 17वीं सदी का मध्य'
 wikipediaLink: 'https://mr.wikipedia.org/wiki/%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%BE%E0%A4%A3%E0%A4%BE'
 wikidata: 'Q12941801'
 commonsCategory: 'Lingana'

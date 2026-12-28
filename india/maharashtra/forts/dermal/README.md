@@ -15,6 +15,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/dermal/: "It is believed that the Gawli king Mahesh built this fort in the 13th century"
 builtByOrEra: 'Said to be Gawli king Mahesh, 13th century'
+builtByOrEraMr: 'गवळी राजा महेश, 13व्या शतकातील असल्याचे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि गवली राजा महेश, 13वीं सदी का है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Dermal_Fort'
 wikidata: 'Q20575323'
 # the base village the pages name; OpenStreetMap maps no place within 3 km of the start

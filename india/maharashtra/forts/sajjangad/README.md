@@ -12,6 +12,8 @@ notable: false
 #   https://durgbharari.in/sajjangad/: "The fort is said to have been built in the 11th century by Shilahara king Bhoj"
 #   https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort: "या किल्ल्याची उभारणी शिलाहार राजा भोज ह्याने ११व्या शतकात केली"
 builtByOrEra: 'Said to be Shilahara king Bhoj, 11th century'
+builtByOrEraMr: 'शिलाहार राजा भोज, 11व्या शतकातील असल्याचे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि शिलाहार राजा भोज, 11वीं सदी का है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Sajjangad'
 wikidata: 'Q7402696'
 commonsCategory: 'Sajjangad'

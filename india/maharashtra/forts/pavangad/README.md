@@ -13,6 +13,8 @@ notable: false
 #   https://durgbharari.in/pavangad/: "After recapturing Panhala in 1673, Shivaji recognized this vulnerability and fortified Markandeya Hill with bastions and ramparts, creating Pawangad."
 #   https://trekshitiz.com/marathi/fort/index.php?slug=pawangad-fort: "मार्कंडेय टेकडीला तटा-बुरूजांनी बंदिस्त करून पावनगडची निर्मिती केली."
 builtByOrEra: 'Shivaji Maharaj, 1673'
+builtByOrEraMr: 'शिवाजी महाराज, 1673'
+builtByOrEraHi: 'शिवाजी महाराज, 1673'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Pavangad'
 plan:
   outline: 'way/120880304'

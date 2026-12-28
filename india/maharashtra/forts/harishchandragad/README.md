@@ -13,6 +13,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/harishchandragad/: "The fort is believed to have been built in the 5th or 6th century during the Traikutaka or Kalchuri dynasties"
 builtByOrEra: 'Said to be 5th-6th c. Traikutaka or Kalachuri'
+builtByOrEraMr: '5व्या-6व्या शतकातील त्रैकूटक किंवा कलचुरींचा असल्याचे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि 5वीं-6वीं सदी के त्रैकूटक या कलचुरियों का है'
 routes:
   - ways: ['way/864997173', 'way/1150903965']
     # OSM's way stops at the edge of the courtyard; the last step, on Esri World Imagery

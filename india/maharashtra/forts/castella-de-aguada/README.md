@@ -12,6 +12,8 @@ type: 'Coastal Fort'
 district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'Portuguese, 1640'
+builtByOrEraMr: 'पोर्तुगीज, 1640'
+builtByOrEraHi: 'पुर्तगाली, 1640'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Castella_de_Aguada'
 wikidata: 'Q5049681'

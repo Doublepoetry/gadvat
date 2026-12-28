@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/shivgad/: "the Chhatrapati sent ministers to take control of the area and built Shivgad"
 builtByOrEra: 'Karveer Chhatrapati, 1732'
+builtByOrEraMr: 'करवीर छत्रपती, 1732'
+builtByOrEraHi: 'करवीर छत्रपति, 1732'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Shivgad'
 ---
 

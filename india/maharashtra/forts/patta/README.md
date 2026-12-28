@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/pattagad/: "The fort was probably built during the reign of the Bahamani (1347 to 1490)."
 builtByOrEra: 'Probably Bahmani period (1347 to 1490)'
+builtByOrEraMr: 'बहुधा बहमनी काळ (1347 ते 1490)'
+builtByOrEraHi: 'संभवतः बहमनी काल (1347 से 1490)'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Patta_Fort'
 wikidata: 'Q14917566'
 commonsCategory: 'Patta Fort'

@@ -13,6 +13,8 @@ notable: false
 # builder or period, as the page has it
 #   https://www.lokmat.com/jarahatke/gondhanapur-fort-grip-encroachment-a310/: "नागपूरचे रघुजी राजे भोसले दुसरे यांनी सन १७९१ मध्ये दिवाण वैद्य यांच्या देखरेखीखाली या किल्ल्याचे बांधकाम पूर्ण केले"
 builtByOrEra: 'Raghuji Bhonsle II of Nagpur, early 1790s'
+builtByOrEraMr: 'नागपूरचे दुसरे रघुजी भोसले, 1790 च्या दशकाची सुरुवात'
+builtByOrEraHi: 'नागपुर के रघुजी भोंसले द्वितीय, 1790 के दशक की शुरुआत'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Gondhanapur'
 plan:
   outline: 'way/20000000436' # our trace, in shared/patch.osc

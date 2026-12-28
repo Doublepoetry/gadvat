@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/gowalkot/: "this fort is believed to have been built by Siddi during the Adilshahi period"
 builtByOrEra: 'Said to be Siddi, Adilshahi period'
+builtByOrEraMr: 'सिद्दींचा, आदिलशाही काळातील असल्याचे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि सिद्दियों का, आदिलशाही काल का है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Gowalkot'
 wikidata: 'Q5589978'
 plan:

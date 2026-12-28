@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/asawa/: "The Asava fort is believed to have been built by the Bimba king of Mahikavati"
 builtByOrEra: 'Said to be Bimba king of Mahikavati'
+builtByOrEraMr: 'महिकावतीच्या बिंब राजाने बांधल्याचे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि महिकावती के बिंब राजा ने बनवाया'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Asava%20Fort'
 # the base village the pages name; OpenStreetMap maps no place within 3 km of the start
 #   https://trekshitiz.com/fort/index.php?slug=asawa-fort: "The road is alongside the compound wall of the factory at 850 metres leads to the Baripada village; the base village of the fort."

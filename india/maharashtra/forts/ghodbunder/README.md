@@ -8,6 +8,8 @@ type: 'Land Fort'
 district: 'Thane'
 region: 'Konkan'
 builtByOrEra: 'Portuguese, 16th century'
+builtByOrEraMr: 'पोर्तुगीज, 16वे शतक'
+builtByOrEraHi: 'पुर्तगाली, 16वीं सदी'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Ghodbunder_Fort'
 wikidata: 'Q2724028'

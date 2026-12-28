@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://trekshitiz.com/fort/index.php?slug=Bhushangad-fort: "Bhushangad fort was built by the King of Devgiri Singhan II (1210-1247). Chhatrapati Shivaji Maharaj won this fort from Adilshah in 1676 and re-built it"
 builtByOrEra: 'Yadava king Singhan II; rebuilt 1676'
+builtByOrEraMr: 'यादव राजा दुसरा सिंघण; 1676 मध्ये पुन्हा बांधला'
+builtByOrEraHi: 'यादव राजा सिंघण द्वितीय; 1676 में फिर से बना'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Bhushangad'
 wikidata: 'Q4902228'
 commonsCategory: 'Bhushangad'

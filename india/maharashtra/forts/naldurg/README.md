@@ -10,6 +10,8 @@ type: 'Land Fort'
 district: 'Dharashiv'
 region: 'Marathwada'
 builtByOrEra: 'Bijapur (Adil Shahi) rebuilding'
+builtByOrEraMr: 'विजापूरच्या आदिलशाहीने पुन्हा बांधला'
+builtByOrEraHi: 'बीजापुर की आदिलशाही ने फिर से बनवाया'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Naldurg_Fort'
 wikidata: 'Q24908269'

@@ -5,9 +5,12 @@ nameMarathi: 'खांदेरी'
 nameHindi: 'खांदेरी'
 locationAccuracy: 'close'
 type: 'Sea Fort'
+boatFrom: ['Thal', 'थळ']
 district: 'Raigad'
 region: 'Konkan'
 builtByOrEra: 'Shivaji Maharaj, 1679'
+builtByOrEraMr: 'शिवाजी महाराज, 1679'
+builtByOrEraHi: 'शिवाजी महाराज, 1679'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Khanderi'
 wikidata: 'Q3827817'

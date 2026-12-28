@@ -13,6 +13,8 @@ notable: false
 #   https://en.wikipedia.org/wiki/Yashwantgad_Fort: "Redi Fort was built before the rise of the Marathas"
 #   https://durgbharari.in/yashwantgad-redi/: "The fort passed from the Adilshahi rulers to the Sawant of Sawantwadi"
 builtByOrEra: 'Pre-Maratha; held by the Adil Shahis'
+builtByOrEraMr: 'मराठापूर्व; आदिलशाहीच्या ताब्यात'
+builtByOrEraHi: 'मराठों से पहले का; आदिलशाही के कब्ज़े में'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Yashwantgad_Fort'
 wikidata: 'Q19899114'
 commonsCategory: 'Yashwantgad Fort'

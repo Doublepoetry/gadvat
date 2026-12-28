@@ -15,6 +15,8 @@ notable: false
 # builder or period, as the page has it
 #   https://explore.levistay.com/hotels/beyond-rajasthan/the-vibrant-west/fort-jadhavgadh-pune/: "Commissioned in 1710 by Pillaji Jadhavrao—a distinguished general in the Maratha army under Chhatrapati Shahu Maharaj"
 builtByOrEra: 'Pilaji Jadhavrao, 1710'
+builtByOrEraMr: 'पिलाजी जाधवराव, 1710'
+builtByOrEraHi: 'पिलाजी जाधवराव, 1710'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Fort%20Jadhavgadh'
 ---
 

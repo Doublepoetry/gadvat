@@ -8,6 +8,8 @@ type: 'Coastal Fort'
 district: 'North Goa (Goa)'
 region: 'Outside Maharashtra'
 builtByOrEra: 'Sawant Bhonsle of Sawantwadi; later Portuguese'
+builtByOrEraMr: 'सावंतवाडीचे सावंत भोसले; नंतर पोर्तुगीज'
+builtByOrEraHi: 'सावंतवाड़ी के सावंत भोंसले; बाद में पुर्तगाली'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Terekhol%20Fort'
 wikidata: 'Q4121270'

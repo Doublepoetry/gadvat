@@ -16,9 +16,13 @@ summit: [19.07201, 73.53604]
 startNames: [['Kadhewadi', 'Khandas', 'खांडस']]
 place:
   access:
-    - text: 'Closed by the Wildlife Department until 30 September in 2024, the route from Khandas by Shidi Ghat with the other trails in the sanctuary.'
+    - kind: closure
+      text: 'Was closed by the Wildlife Department until 30 September in 2024, the route from Khandas by Shidi Ghat with the other trails in the sanctuary.'
       textMr: '2024 मध्ये 30 सप्टेंबरपर्यंत वन्यजीव विभागाने अभयारण्यातील इतर वाटांसोबत खांडसहून शिडी घाटाने जाणारी वाट बंद ठेवली.'
       textHi: '2024 में 30 सितंबर तक वन्यजीव विभाग ने अभयारण्य के दूसरे रास्तों के साथ खांडस से शिडी घाट वाला रास्ता बंद रखा.'
+      short: 'Until 30 September 2024'
+      shortMr: '30 सप्टेंबर 2024 पर्यंत'
+      shortHi: '30 सितंबर 2024 तक'
       closed: [8, 9]
       source: 'https://www.thebridgechronicle.com/news/bhimashankar-trails-closed-for-tourism-until-september-30'
       checked: '2026-11-29'

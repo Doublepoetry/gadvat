@@ -13,6 +13,8 @@ notable: false
 #   https://durgbharari.in/bhamergad/: "This fort was once the capital of the Ahir kings"
 #   https://durgbharari.in/bhamergad/: "The fort must have existed during the Satvahana period, this could be said by looking at the caves on the fort"
 builtByOrEra: "Ahir kings' capital; said to be Satavahana"
+builtByOrEraMr: 'अहिर राजांची राजधानी; सातवाहनकालीन असल्याचे सांगतात'
+builtByOrEraHi: 'अहीर राजाओं की राजधानी; कहा जाता है कि सातवाहन काल की है'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Bhamer'
 ---
 

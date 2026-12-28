@@ -13,6 +13,8 @@ notable: false
 #   https://trekshitiz.com/marathi/fort/index.php?slug=pargad-fort: "गोव्याच्या पोर्तुगिजांवर वचक ठेवण्यासाठी १६७६ मध्ये"
 #   https://durgbharari.in/pargad/: "After returning from the 1676 campaign against the Portuguese, Shivaji Maharaj established Pargad Fort"
 builtByOrEra: 'Shivaji Maharaj, 1676'
+builtByOrEraMr: 'शिवाजी महाराज, 1676'
+builtByOrEraHi: 'शिवाजी महाराज, 1676'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Pargad'
 wikidata: 'Q7136953'
 plan:

@@ -38,6 +38,8 @@ notable: false
 #   https://durgbharari.in/vishalgad/: "The construction of Vishalgad is attributed to Shilahara King Marsinha in 1058 CE, though some historians believe that Shilahara King Bhoj II (1175–1212 CE) built this fort"
 #   https://en.wikipedia.org/wiki/Vishalgad: "The fort was built by the last Shilahara dynasty ruler Bhoja II between 1178 and 1209 CE"
 builtByOrEra: 'Shilahara period, 11th or 12th century'
+builtByOrEraMr: 'शिलाहार काळ, 11वे किंवा 12वे शतक'
+builtByOrEraHi: 'शिलाहार काल, 11वीं या 12वीं सदी'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Vishalgad/Khelna%20Fort'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Vishalgad-fort'

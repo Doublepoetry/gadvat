@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/jivdhan/: "they constructed forts of Jivdhan, Chavand, Hadsar, Nimgiri, and Shivneri on the banks of river Kukdi"
 builtByOrEra: 'Satavahana period'
+builtByOrEraMr: 'सातवाहन काळ'
+builtByOrEraHi: 'सातवाहन काल'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Jivdhan'
 wikidata: 'Q6203460'
 commonsCategory: 'Jivdhan Fort'

@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/durgbhandar/: "this fort may have been built during the Satvahana period but the history of the fort is known from the Yadav period"
 builtByOrEra: 'Possibly Satavahana; on record under Yadavas'
+builtByOrEraMr: 'कदाचित सातवाहन; यादवांच्या काळात नोंद'
+builtByOrEraHi: 'शायद सातवाहन; यादवों के समय में उल्लेख'
 skipRoutesFrom: ['Metghar']
 routes:
   - ways: ['way/1150865736', 'way/1350411433', 'way/1150616758']

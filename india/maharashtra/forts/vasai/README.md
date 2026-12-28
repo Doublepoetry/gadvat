@@ -10,6 +10,8 @@ type: 'Coastal Fort'
 district: 'Palghar'
 region: 'Konkan'
 builtByOrEra: 'Portuguese, 1530s'
+builtByOrEraMr: 'पोर्तुगीज, 1530 चे दशक'
+builtByOrEraHi: 'पुर्तगाली, 1530 का दशक'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Fort_Vasai'
 wikidata: 'Q3230299'

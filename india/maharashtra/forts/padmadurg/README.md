@@ -8,9 +8,12 @@ locationAccuracy: 'close'
 # the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
 summit: 'pin'
 type: 'Sea Fort'
+boatFrom: ['Murud', 'मुरुड']
 district: 'Raigad'
 region: 'Konkan'
 builtByOrEra: 'Shivaji Maharaj'
+builtByOrEraMr: 'शिवाजी महाराज'
+builtByOrEraHi: 'शिवाजी महाराज'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Padmadurg'
 wikidata: 'Q7123842'

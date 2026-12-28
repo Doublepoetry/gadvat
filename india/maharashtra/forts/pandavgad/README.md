@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/pandavgad/: "Shilahara King Bhoj II built Pandavgad between 1178–1193 AD."
 builtByOrEra: 'Shilahara king Bhoj II, 1178-1193'
+builtByOrEraMr: 'शिलाहार राजा दुसरा भोज, 1178-1193'
+builtByOrEraHi: 'शिलाहार राजा भोज द्वितीय, 1178-1193'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Pandavgad'
 wikidata: 'Q13118637'
 plan:

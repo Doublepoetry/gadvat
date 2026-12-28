@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/pemgiri/: "was built in the 12th century by the Yadav kings"
 builtByOrEra: 'Yadava kings, 12th century'
+builtByOrEraMr: 'यादव राजे, 12वे शतक'
+builtByOrEraHi: 'यादव राजा, 12वीं सदी'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Pemgiri%20Fort/Shahagad'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Pemgiri(Shahagad)-fort'

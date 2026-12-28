@@ -14,6 +14,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/chandwad/: "Chandwad fort is believed to have been built during the reign of this strong king"
 builtByOrEra: 'Said to be from Yadava founder Dridhaprahara'
+builtByOrEraMr: 'यादव वंशाचा संस्थापक दृढप्रहार याच्या काळातील असल्याचे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि यादव वंश के संस्थापक दृढप्रहार के समय का है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Chandwad_fort'
 wikidata: 'Q38251023'
 commonsCategory: 'Chandwad Fort'

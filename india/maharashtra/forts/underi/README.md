@@ -7,9 +7,12 @@ locationAccuracy: 'close'
 # the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
 summit: 'pin'
 type: 'Sea Fort'
+boatFrom: ['Thal', 'थळ']
 district: 'Raigad'
 region: 'Konkan'
 builtByOrEra: 'Siddis, 1680'
+builtByOrEraMr: 'सिद्दी, 1680'
+builtByOrEraHi: 'सिद्दी, 1680'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Underi'
 wikidata: 'Q7883706'

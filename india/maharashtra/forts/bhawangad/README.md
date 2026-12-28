@@ -12,6 +12,8 @@ notable: false
 #   https://durgbharari.in/bhavangad/: "at the beginning of July 1737, two thousand Marathas started the construction of Bhavangad"
 #   https://trekshitiz.com/marathi/fort/index.php?slug=bhavangad-fort: "वसई मोहिमेत १७३७ च्या ऐन पावसाळ्यात २००० मजूरांकडून भवानगडाची उभारणी करण्यात आली"
 builtByOrEra: 'Marathas, 1737 (Vasai campaign)'
+builtByOrEraMr: 'मराठे, 1737 (वसईची मोहीम)'
+builtByOrEraHi: 'मराठा, 1737 (वसई अभियान)'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Bhavangad_Fort'
 wikidata: 'Q13119581'
 # the text below

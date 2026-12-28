@@ -13,6 +13,8 @@ type: 'Coastal Fort'
 district: 'Thane'
 region: 'Konkan'
 builtByOrEra: 'Siddis; Portuguese'
+builtByOrEraMr: 'सिद्दी; पोर्तुगीज'
+builtByOrEraHi: 'सिद्दी; पुर्तगाली'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Belapur_Fort'
 wikidata: 'Q4881907'

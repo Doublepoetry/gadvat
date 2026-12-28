@@ -13,6 +13,8 @@ notable: false
 #   https://durgbharari.in/chandan/: "Chandan and Vandan fort was built between 1178 and 1192"
 #   https://durgbharari.in/chandan/: "According to the copperplate of the year 1191-1192, these forts were built by Shilahar king II Bhoj"
 builtByOrEra: 'Shilahara king Bhoj II, 1178-1192'
+builtByOrEraMr: 'शिलाहार राजा दुसरा भोज, 1178-1192'
+builtByOrEraHi: 'शिलाहार राजा भोज द्वितीय, 1178-1192'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Chandan_Fort'
 wikidata: 'Q24951772'
 commonsCategory: 'Chandan Fort'

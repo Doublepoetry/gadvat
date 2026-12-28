@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/sagargad/: "The fort may have been built during the Bahamani or Nizamshahi period"
 builtByOrEra: 'May be Bahmani or Nizam Shahi period'
+builtByOrEraMr: 'बहमनी किंवा निजामशाही काळातील असू शकतो'
+builtByOrEraHi: 'बहमनी या निज़ामशाही काल का हो सकता है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Sagargad'
 wikidata: 'Q20583012'
 plan:

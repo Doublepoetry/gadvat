@@ -19,6 +19,8 @@ notable: false
 #   https://trekshitiz.com/fort/index.php?slug=rajgad-fort: "somewhere during the period from 1646 to 1647, Shivaji Maharaj conquered this fort along with Torna. He undertook major reconstruction work of the fort"
 #   https://trekshitiz.com/fort/index.php?slug=rajgad-fort: "Rajgad was initially known as ‘Murumbdev’ during the Bahamani regime"
 builtByOrEra: 'Shivaji Maharaj, 1646-47; older Murumbdev'
+builtByOrEraMr: 'शिवाजी महाराज, 1646-47; जुना मुरुंबदेव'
+builtByOrEraHi: 'शिवाजी महाराज, 1646-47; पुराना मुरुंबदेव'
 routes:
   - ways: ['way/772034046']
     # OSM's way stops below the north wall; the last stretch to Chor Darwaza, on Esri World Imagery

@@ -13,6 +13,8 @@ notable: false
 #   https://durgbharari.in/rohida/: "Originally built during the Yadav period"
 #   https://durgbharari.in/rohida/: "the fort was renovated by Muhammad Adil Shah between 16 March and 23 May 1656"
 builtByOrEra: 'Yadava period; renovated by Adil Shah, 1656'
+builtByOrEraMr: 'यादव काळ; आदिलशहाने दुरुस्त केला, 1656'
+builtByOrEraHi: 'यादव काल; आदिल शाह ने मरम्मत करवाई, 1656'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Rohida_fort'
 wikidata: 'Q19895881'
 commonsCategory: 'Rohida Fort'

@@ -14,9 +14,13 @@ notable: false
 place:
   months: [10, 2]
   access:
-    - text: 'Rajgad and Torna forts, which this walk crosses, were closed to visitors until 30 September in the 2025 monsoon by order of the district administration.'
+    - kind: closure
+      text: 'Rajgad and Torna forts, which this walk crosses, were closed to visitors until 30 September in the 2025 monsoon by order of the district administration.'
       textMr: '2025 च्या पावसाळ्यात जिल्हा प्रशासनाच्या आदेशाने राजगड आणि तोरणा किल्ले 30 सप्टेंबरपर्यंत पर्यटकांसाठी बंद होते. ही वाट याच दोन किल्ल्यांवरून जाते.'
       textHi: '2025 के मानसून में ज़िला प्रशासन के आदेश से राजगढ़ और तोरणा किले 30 सितंबर तक पर्यटकों के लिए बंद थे. यह रास्ता इन्हीं दो किलों से होकर जाता है.'
+      short: 'Both forts, 2025 monsoon, until 30 September'
+      shortMr: 'दोन्ही किल्ले, 2025 चा पावसाळा, 30 सप्टेंबरपर्यंत'
+      shortHi: 'दोनों किले, 2025 का मानसून, 30 सितंबर तक'
       closed: [6, 9]
       source: 'https://www.punekarnews.in/pune-tourism-banned-at-rajgad-torna-forts-madhe-ghat-and-dam-areas-until-september-30-due-to-heavy-rainfall-risk/'
       checked: '2026-11-13'

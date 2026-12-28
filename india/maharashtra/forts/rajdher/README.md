@@ -17,6 +17,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/rajdher/: "the fort was captured in battle by Allavardikhan a Sardar of Shahjehan from Nizamshah possession in the year 1636"
 builtByOrEra: 'On record from 1636 (Nizam Shahi)'
+builtByOrEraMr: '1636 पासून नोंद (निजामशाही)'
+builtByOrEraHi: '1636 से उल्लेख (निज़ामशाही)'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Rajdher_fort'
 wikidata: 'Q30627428'
 commonsCategory: 'Rajdher Fort'

@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/dategad/: "It is believed to have been built in the 12th century by King Bhoj II of the Shilahara dynasty"
 builtByOrEra: 'Said to be Shilahara, Bhoj II, 12th century'
+builtByOrEraMr: 'शिलाहार, दुसरा भोज, 12व्या शतकातील असल्याचे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि शिलाहार भोज द्वितीय, 12वीं सदी का है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Dategad'
 wikidata: 'Q13117917'
 commonsCategory: 'Dategad'

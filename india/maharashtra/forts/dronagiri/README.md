@@ -10,6 +10,8 @@ region: 'Konkan'
 # builder or period, as the page has it
 #   https://en.wikipedia.org/wiki/Dronagiri_Fort: "The fort was under the rule of Yadav of Devgiri. In 1530, the fort was repaired by the Portuguese"
 builtByOrEra: 'On record under the Yadavas of Devgiri'
+builtByOrEraMr: 'देवगिरीच्या यादवांच्या काळात नोंद'
+builtByOrEraHi: 'देवगिरि के यादवों के समय में उल्लेख'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Dronagiri_Fort'
 wikidata: 'Q24950049'

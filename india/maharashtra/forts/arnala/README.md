@@ -8,9 +8,12 @@ locationAccuracy: 'close'
 # the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery
 summit: 'pin'
 type: 'Sea Fort'
+boatFrom: ['Arnala', 'अर्नाळा']
 district: 'Palghar'
 region: 'Konkan'
 builtByOrEra: 'Gujarat Sultanate; rebuilt by Marathas'
+builtByOrEraMr: 'गुजरात सल्तनत; मराठ्यांनी पुन्हा बांधला'
+builtByOrEraHi: 'गुजरात सल्तनत; मराठों ने फिर से बनवाया'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=19.466,72.733'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Arnala_fort'

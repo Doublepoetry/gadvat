@@ -15,6 +15,8 @@ notable: false
 #   https://trekshitiz.com/fort/index.php?slug=mandangad-fort: "It is said that Mandangad was built by King Bhoj."
 #   https://durgbharari.in/mandangad/: "Mandangad and Bankot forts were built in the 12th century during the reign of King Bhoj"
 builtByOrEra: 'Said to be King Bhoj, 12th century'
+builtByOrEraMr: 'भोज राजाचा, 12व्या शतकातील असल्याचे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि राजा भोज का, 12वीं सदी का है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Mandangad_fort'
 wikidata: 'Q6747808'
 plan:

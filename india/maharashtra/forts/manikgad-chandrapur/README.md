@@ -8,6 +8,8 @@ type: 'Hill Fort'
 district: 'Chandrapur'
 region: 'Vidarbha'
 builtByOrEra: 'Mana Nagas by tradition; renovated by the Gonds'
+builtByOrEraMr: 'परंपरेनुसार माना नाग; गोंडांनी दुरुस्त केला'
+builtByOrEraHi: 'परंपरा के अनुसार माना नाग; गोंडों ने मरम्मत करवाई'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Manikgad'
 wikidata: 'Q6749619'

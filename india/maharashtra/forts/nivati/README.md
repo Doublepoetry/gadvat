@@ -16,6 +16,8 @@ notable: false
 #   https://trekshitiz.com/fort/index.php?slug=nivati: "Shivaji Maharaj built this fort after Sindhudurga."
 #   https://durgbharari.in/nivti/: "it is believed that Shivaji Maharaj built this fort while building a chain of sub-forts around Sindhudurg to protect it"
 builtByOrEra: 'Shivaji Maharaj, after Sindhudurg'
+builtByOrEraMr: 'शिवाजी महाराज, सिंधुदुर्गनंतर'
+builtByOrEraHi: 'शिवाजी महाराज, सिंधुदुर्ग के बाद'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Nivati_fort'
 wikidata: 'Q13118330'
 plan:

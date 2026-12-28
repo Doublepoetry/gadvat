@@ -10,6 +10,8 @@ type: 'Land Fort'
 district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'Portuguese house, fortified by the British, 17th century'
+builtByOrEraMr: 'पोर्तुगीजांचे घर, इंग्रजांनी तटबंदी केली, 17वे शतक'
+builtByOrEraHi: 'पुर्तगाली घर, अंग्रेज़ों ने क़िलेबंदी की, 17वीं सदी'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Bombay_Castle'
 wikidata: 'Q4940545'

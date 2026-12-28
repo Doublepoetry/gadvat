@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/madangad/: "Ratangad, Alang, Madan, and Kulang forts were built during the Yadav period"
 builtByOrEra: 'Yadava period'
+builtByOrEraMr: 'यादव काळ'
+builtByOrEraHi: 'यादव काल'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Madangad_Fort'
 wikidata: 'Q6726455'
 commonsCategory: 'Madangad'

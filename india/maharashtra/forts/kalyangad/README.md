@@ -13,6 +13,8 @@ notable: false
 #   https://durgbharari.in/kalyangad/: "One such fort, built during the reign of Shilahara ruler Bhoj II, is Nandgiri, also known as Kalyangad"
 #   https://durgbharari.in/kalyangad/: "The last king, Bhoj II, reigned from 1175 CE to 1212 CE"
 builtByOrEra: 'Shilahara, reign of Bhoj II (1175-1212)'
+builtByOrEraMr: 'शिलाहार, दुसऱ्या भोजाची कारकीर्द (1175-1212)'
+builtByOrEraHi: 'शिलाहार, भोज द्वितीय का शासनकाल (1175-1212)'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kalyangad/Nandgiri'
 wikidata: 'Q19805572'
 plan:

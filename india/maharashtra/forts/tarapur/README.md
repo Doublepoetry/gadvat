@@ -8,6 +8,8 @@ type: 'Coastal Fort'
 district: 'Palghar'
 region: 'Konkan'
 builtByOrEra: 'Portuguese'
+builtByOrEraMr: 'पोर्तुगीज'
+builtByOrEraHi: 'पुर्तगाली'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Tarapur_fort'
 wikidata: 'Q119039589'

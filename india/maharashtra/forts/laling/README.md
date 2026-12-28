@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://en.wikipedia.org/wiki/Laling_fort: "the fort is supposed to have been built during the reign of the first of the Faruqi Kings"
 builtByOrEra: 'Supposed built under the first Faruqi king'
+builtByOrEraMr: 'पहिल्या फारुकी राजाच्या काळात बांधल्याचे मानतात'
+builtByOrEraHi: 'माना जाता है कि पहले फ़ारूक़ी राजा के समय में बना'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Laling%20fort'
 plan:
   outline: 'way/20000000490' # our trace, in shared/patch.osc

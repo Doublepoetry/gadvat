@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/gopalgad/: "Anjanvel fort was built at the mouth of the Vashishti river in Anjanvel village during the Adilshahi period in the 16th century"
 builtByOrEra: 'Adilshahi period, 16th century'
+builtByOrEraMr: 'आदिलशाही काळ, 16वे शतक'
+builtByOrEraHi: 'आदिलशाही काल, 16वीं सदी'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Anjanvel%20Fort'
 plan:
   outline: 'way/1019637856'

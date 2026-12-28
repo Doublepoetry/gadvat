@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://trekshitiz.com/fort/index.php?slug=ghotawada: "This fort must have been existent since Shilahar era"
 builtByOrEra: 'Said to date from the Shilahara period'
+builtByOrEraMr: 'शिलाहार काळातील असल्याचे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि शिलाहार काल का है'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Gumtara%20Fort'
 ---
 

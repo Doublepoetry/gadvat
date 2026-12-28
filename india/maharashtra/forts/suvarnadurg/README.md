@@ -5,6 +5,7 @@ nameMarathi: 'सुवर्णदुर्ग'
 nameHindi: 'सुवर्णदुर्ग'
 locationAccuracy: 'close'
 type: 'Sea Fort'
+boatFrom: ['Harnai', 'हर्णै']
 district: 'Ratnagiri'
 region: 'Konkan'
 notable: false
@@ -13,6 +14,8 @@ notable: false
 #   https://trekshitiz.com/fort/index.php?slug=suvarnadurg-fort: "Shivaji Maharaj later rebuilt and strengthened the fort."
 #   https://durgbharari.in/suvarnadurg/: "Initially constructed by the Shilaharas, the fort came under Adilshahi control in the 16th century."
 builtByOrEra: 'Said to be Shilahara; rebuilt by Shivaji'
+builtByOrEraMr: 'शिलाहारांचा असल्याचे सांगतात; शिवाजी महाराजांनी पुन्हा बांधला'
+builtByOrEraHi: 'कहा जाता है कि शिलाहारों का है; शिवाजी महाराज ने फिर से बनवाया'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Suvarnadurg'
 wikidata: 'Q2099096'
 commonsCategory: 'Suvarnadurg'

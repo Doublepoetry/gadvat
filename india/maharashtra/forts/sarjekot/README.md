@@ -14,6 +14,8 @@ notable: false
 #   https://durgbharari.in/sarjekot-sindhudurg/: "Sarjekot was built between 1664 and 1667, alongside Sindhudurg"
 #   https://trekshitiz.com/fort/index.php?slug=sarjekot(malvan)-fort: "Shivaji Maharaj built this fort in 1668"
 builtByOrEra: 'Shivaji Maharaj, 1660s'
+builtByOrEraMr: 'शिवाजी महाराज, 1660 चे दशक'
+builtByOrEraHi: 'शिवाजी महाराज, 1660 का दशक'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=16.08,73.47'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sarjekot%20fort'
 plan:

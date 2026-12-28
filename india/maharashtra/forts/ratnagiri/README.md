@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://en.wikipedia.org/wiki/Ratnagiri_Fort,_Maharashtra: "This fort was built during the Bahamani period"
 builtByOrEra: 'Bahmani period'
+builtByOrEraMr: 'बहमनी काळ'
+builtByOrEraHi: 'बहमनी काल'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Ratnagiri_Fort,_Maharashtra'
 wikidata: 'Q38251357'
 commonsCategory: 'Ratnagiri Fort'

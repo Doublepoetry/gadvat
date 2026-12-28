@@ -19,6 +19,8 @@ notable: false
 # builder or period, as the page has it
 #   https://mr.wikipedia.org/wiki/माहूरगड: "यादव काळाच्या आधीपासून हा किल्ला अस्तित्वात होता."
 builtByOrEra: 'Pre-Yadava period'
+builtByOrEraMr: 'यादवपूर्व काळ'
+builtByOrEraHi: 'यादवों से पहले का काल'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Mahur_Fort'
 wikidata: 'Q96391538'
 commonsCategory: 'Mahur Fort'

@@ -13,6 +13,8 @@ region: 'Western Maharashtra'
 #   https://durgbharari.in/pratapgad/: "after defeating Chandra Rao More in 1656, Shivaji Maharaj took control of the Javali region and its forts"
 #   https://en.wikipedia.org/wiki/Pratapgad: "to defend the Par pass . It was completed in 1656."
 builtByOrEra: 'Shivaji Maharaj, 1656-1658'
+builtByOrEraMr: 'शिवाजी महाराज, 1656-1658'
+builtByOrEraHi: 'शिवाजी महाराज, 1656-1658'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Pratapgad'
 wikidata: 'Q3582929'

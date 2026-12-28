@@ -16,9 +16,13 @@ summit: [18.19746, 73.57444]
 skipRoutesFrom: ['Karanavdi', 'Dhangarwadi']
 place:
   access:
-    - text: 'Closed to visitors from 22 June until 30 September in 2025 by order of the sub-divisional officer, with Rajgad and Torna forts.'
+    - kind: closure
+      text: 'Was closed to visitors from 22 June until 30 September in 2025 by order of the sub-divisional officer, with Rajgad and Torna forts.'
       textMr: '2025 मध्ये 22 जूनपासून 30 सप्टेंबरपर्यंत उपविभागीय अधिकाऱ्यांच्या आदेशाने राजगड आणि तोरणा किल्ल्यांसोबत पर्यटकांसाठी बंद ठेवले.'
       textHi: '2025 में 22 जून से 30 सितंबर तक उप-मंडल अधिकारी के आदेश से राजगढ़ और तोरणा किलों के साथ पर्यटकों के लिए बंद रखा.'
+      short: '22 June to 30 September 2025'
+      shortMr: '22 जून ते 30 सप्टेंबर 2025'
+      shortHi: '22 जून से 30 सितंबर 2025'
       closed: [6, 9]
       source: 'https://www.punekarnews.in/pune-tourism-banned-at-rajgad-torna-forts-madhe-ghat-and-dam-areas-until-september-30-due-to-heavy-rainfall-risk/'
       checked: '2026-11-29'

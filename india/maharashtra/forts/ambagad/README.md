@@ -13,6 +13,8 @@ notable: false
 # builder or period, as the page has it
 #   https://trekshitiz.com/marathi/fort/index.php?slug=ambagad-fort: "गौंड राजा बख्त बुलंद याचा सरदार राजखान पठाण याने हा किल्ला इसवीसन १७०० च्या सुमारास उभारला"
 builtByOrEra: "Gond king Bakht Buland's sardar, about 1700"
+builtByOrEraMr: 'गोंड राजा बख्त बुलंदचा सरदार, साधारण 1700'
+builtByOrEraHi: 'गोंड राजा बख़्त बुलंद का सरदार, लगभग 1700'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=21.45884,79.6482'
 wikipediaLink: 'https://mr.wikipedia.org/wiki/%E0%A4%85%E0%A4%82%E0%A4%AC%E0%A4%BE%E0%A4%97%E0%A4%A1_%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE'
 wikidata: 'Q136399199'

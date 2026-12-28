@@ -16,9 +16,13 @@ region: 'Konkan'
 notable: false
 place:
   access:
-    - text: 'In 2025, from 17 June to 30 September, the Raigad district administration barred entry to the fall.'
+    - kind: closure
+      text: 'In 2025, from 17 June to 30 September, the Raigad district administration barred entry to the fall.'
       textMr: '2025 मध्ये 17 जून ते 30 सप्टेंबर रायगड जिल्हा प्रशासनाने धबधब्यावर जाण्यास बंदी घातली होती.'
       textHi: '2025 में 17 जून से 30 सितंबर तक रायगढ़ ज़िला प्रशासन ने झरने पर जाने पर रोक लगाई थी।'
+      short: '17 June to 30 September 2025'
+      shortMr: '17 जून ते 30 सप्टेंबर 2025'
+      shortHi: '17 जून से 30 सितंबर 2025'
       source: 'https://www.punekarnews.in/entry-banned-at-devkund-waterfall-tamhini-ghat-and-secret-point-till-september-30-strict-rules-imposed-for-tourist-safety/'
       checked: '2026-12-01'
   # Wikipedia gives "between September and mid-November", from locals; operators give the monsoon.

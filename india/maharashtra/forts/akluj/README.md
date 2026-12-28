@@ -14,6 +14,8 @@ notable: false
 #   https://en.wikipedia.org/wiki/Akluj_Fort: "This fort was built by Yadav king Raja Singhan in the 13th century"
 #   https://durgbharari.in/akluj/: "the city and fort of Akluj were built by the Singhan king of the Yadav dynasty in 1211"
 builtByOrEra: 'Yadava king Singhan, 13th century'
+builtByOrEraMr: 'यादव राजा सिंघण, 13वे शतक'
+builtByOrEraHi: 'यादव राजा सिंघण, 13वीं सदी'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Akluj_Fort'
 wikidata: 'Q55603450'
 plan:

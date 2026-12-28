@@ -10,6 +10,8 @@ type: 'Coastal Fort'
 district: 'Raigad'
 region: 'Konkan'
 builtByOrEra: 'Portuguese, 16th century'
+builtByOrEraMr: 'पोर्तुगीज, 16वे शतक'
+builtByOrEraHi: 'पुर्तगाली, 16वीं सदी'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Revdanda_Fort'
 wikidata: 'Q24909257'

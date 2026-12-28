@@ -15,6 +15,8 @@ notable: false
 #   https://durgbharari.in/rangana/: "built 15 forts for defense, including Rangana in 1187 CE"
 #   https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort: "रांगणा किल्ला बांधण्याचे श्रेय शिलाहार राजा भोज दुसरा याच्याकडे जाते"
 builtByOrEra: 'Shilahara king Bhoj II, 1187'
+builtByOrEraMr: 'शिलाहार राजा दुसरा भोज, 1187'
+builtByOrEraHi: 'शिलाहार राजा भोज द्वितीय, 1187'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Rangana%20Fort'
 plan:
   outline: 'way/119980736'

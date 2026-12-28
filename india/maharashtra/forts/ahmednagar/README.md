@@ -16,6 +16,8 @@ type: 'Land Fort'
 district: 'Ahilyanagar'
 region: 'North Maharashtra'
 builtByOrEra: 'Nizam Shahi; stone walls by Hussain Nizam Shah'
+builtByOrEraMr: 'निजामशाही; दगडी तट हुसेन निजामशहाचे'
+builtByOrEraHi: 'निज़ामशाही; पत्थर की दीवारें हुसैन निज़ाम शाह की'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Ahmednagar_Fort'
 wikidata: 'Q4696135'

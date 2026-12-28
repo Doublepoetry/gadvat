@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://mr.wikipedia.org/wiki/सरसगड: "यावरून हा किल्ला सातवाहनांच्या काळातील असल्याचे दिसून येते"
 builtByOrEra: 'Appears to be Satavahana period'
+builtByOrEraMr: 'सातवाहन काळातील दिसतो'
+builtByOrEraHi: 'सातवाहन काल का लगता है'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sarasgad'
 plan:
   # OSM's one named thing here is a peak node 'Sarasghar' on the lower terrace 105 m from the top, with nothing there on Esri World Imagery

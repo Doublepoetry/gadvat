@@ -10,6 +10,8 @@ district: 'Raigad'
 region: 'Konkan'
 altitude: 820
 builtByOrEra: 'Fortified by Shivaji Maharaj as capital'
+builtByOrEraMr: 'शिवाजी महाराजांनी राजधानी म्हणून तटबंदी केली'
+builtByOrEraHi: 'शिवाजी महाराज ने राजधानी के रूप में क़िलेबंदी की'
 notable: false
 routes:
   - ways: ['way/1122473935', 'way/1122477085', 'way/626407313', 'way/601923670']

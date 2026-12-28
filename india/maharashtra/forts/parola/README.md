@@ -10,6 +10,8 @@ type: 'Land Fort'
 district: 'Jalgaon'
 region: 'North Maharashtra'
 builtByOrEra: '18th century'
+builtByOrEraMr: '18वे शतक'
+builtByOrEraHi: '18वीं सदी'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Parola%20Fort'
 wikidata: 'Q97142808'

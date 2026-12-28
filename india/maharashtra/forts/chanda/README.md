@@ -10,6 +10,8 @@ type: 'Land Fort'
 district: 'Chandrapur'
 region: 'Vidarbha'
 builtByOrEra: 'Gond kings'
+builtByOrEraMr: 'गोंड राजे'
+builtByOrEraHi: 'गोंड राजा'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Chanda%20Fort'
 plan:

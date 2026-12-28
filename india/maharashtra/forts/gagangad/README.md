@@ -14,6 +14,8 @@ notable: false
 #   https://en.wikipedia.org/wiki/Gagangad: "It was built in 1190"
 #   https://durgbharari.in/gagangad/: "the Gagangad fort was built in the 12th century on a hill in the Sahyadri range"
 builtByOrEra: 'Shilahara king Bhoja II, 1190'
+builtByOrEraMr: 'शिलाहार राजा दुसरा भोज, 1190'
+builtByOrEraHi: 'शिलाहार राजा भोज द्वितीय, 1190'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Gagangad'
 wikidata: 'Q24910495'
 plan:

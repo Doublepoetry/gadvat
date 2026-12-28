@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/ramshej/: "the fort likely dates back to the Satavahana era"
 builtByOrEra: 'Likely Satavahana era'
+builtByOrEraMr: 'बहुधा सातवाहन काळ'
+builtByOrEraHi: 'संभवतः सातवाहन काल'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Ramsej_Fort'
 wikidata: 'Q7290176'
 plan:

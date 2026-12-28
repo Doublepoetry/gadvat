@@ -9,6 +9,8 @@ type: 'Land Fort'
 district: 'Akola'
 region: 'Vidarbha'
 builtByOrEra: 'Mughal, 18th century'
+builtByOrEraMr: 'मुघल, 18वे शतक'
+builtByOrEraHi: 'मुग़ल, 18वीं सदी'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Balapur_Fort'
 wikidata: 'Q4850070'

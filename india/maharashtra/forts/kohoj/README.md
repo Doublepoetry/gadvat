@@ -13,6 +13,8 @@ notable: false
 #   https://trekshitiz.com/fort/index.php?slug=kohoj-fort: "In 16th century, Portuguese captured this fort from the King of Gujarat. They constructed fortifications and bastions on this fort"
 #   https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort: "१६ व्या शतकाच्या सुरुवातीला पोर्तुगीजांनी गुजरातच्या राजाकडून हा प्रदेश जिंकून घेतला व या गडावर तट बुरूज चढवले"
 builtByOrEra: 'Portuguese walls and bastions, 16th century'
+builtByOrEraMr: 'पोर्तुगीज तट आणि बुरूज, 16वे शतक'
+builtByOrEraHi: 'पुर्तगाली दीवारें और बुर्ज, 16वीं सदी'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kohoj'
 wikidata: 'Q13116668'
 plan:

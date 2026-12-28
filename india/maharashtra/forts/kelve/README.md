@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://en.wikipedia.org/wiki/Kelve_Fort: "This fort was built by Portuguese"
 builtByOrEra: 'Portuguese'
+builtByOrEraMr: 'पोर्तुगीज'
+builtByOrEraHi: 'पुर्तगाली'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kelve_Fort'
 wikidata: 'Q19806079'
 plan:

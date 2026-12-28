@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/kalanidhigad/: "According to the Sabhasad Bakhar, this fort was built by Shivaji Maharaj to keep an eye on the Portuguese in Goa"
 builtByOrEra: 'Shivaji Maharaj (Sabhasad Bakhar)'
+builtByOrEraMr: 'शिवाजी महाराज (सभासद बखर)'
+builtByOrEraHi: 'शिवाजी महाराज (सभासद बखर)'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kalanandigad'
 # Trekshitiz, in its time box: "कलानिधीगडावर पोहोचण्यास कालिवडे गावातून १ तास लागतो" (an hour from Kalivade)
 routeTimes:

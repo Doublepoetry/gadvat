@@ -14,15 +14,23 @@ place:
   guide: true
   months: [10, 3]
   access:
-    - text: 'Closed by the Forest Department for the monsoon in 2024, June to September.'
+    - kind: closure
+      text: 'Was closed by the Forest Department for the monsoon in 2024, June to September.'
       textMr: '2024 च्या पावसाळ्यात, जून ते सप्टेंबर, वन विभागाने बंद ठेवले.'
       textHi: '2024 की बरसात में, जून से सितंबर, वन विभाग ने बंद रखा.'
+      short: 'June to September 2024'
+      shortMr: 'जून ते सप्टेंबर 2024'
+      shortHi: 'जून से सितंबर 2024'
       closed: [6, 9]
       source: 'https://saamtv.esakal.com/maharashtra/ahmednagar-news-entry-ban-for-tourists-at-sandan-vally-for-four-months-rds84'
       checked: '2026-11-12'
-    - text: 'Closed by the Forest Department until 10 August in 2025.'
-      textMr: '2025 मध्ये 10 ऑगस्टपर्यंत वन विभागाने बंद ठेवले.'
-      textHi: '2025 में 10 अगस्त तक वन विभाग ने बंद रखा.'
+    - kind: closure
+      text: 'Was closed by the Forest Department in the 2025 monsoon, until 10 August. Check before a monsoon trip.'
+      textMr: '2025 च्या पावसाळ्यात 10 ऑगस्टपर्यंत वन विभागाने बंद ठेवले होते. पावसाळ्यात जाण्याआधी चौकशी करा.'
+      textHi: '2025 की बरसात में 10 अगस्त तक वन विभाग ने बंद रखा था. बरसात में जाने से पहले पता कर लें.'
+      short: '2025 monsoon, until 10 August'
+      shortMr: '2025 चा पावसाळा, 10 ऑगस्टपर्यंत'
+      shortHi: '2025 की बरसात, 10 अगस्त तक'
       closed: [6, 8]
       source: 'https://www.mypunepulse.com/entry-banned-at-popular-maharashtra-trekking-spots-till-august-10-check-details/'
       checked: '2026-11-12'

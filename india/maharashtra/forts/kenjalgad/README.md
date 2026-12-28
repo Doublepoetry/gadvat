@@ -12,6 +12,8 @@ notable: false
 #   https://trekshitiz.com/fort/index.php?slug=kenjalgad-fort: "This fort is said to have been built by Bhoj Rajas of Panhala who flourished in the 12th century"
 #   https://durgbharari.in/kenjalgad/: "this fort is believed to have been built by Bhoj Raja in the 12th century"
 builtByOrEra: 'Said to be Bhoj of Panhala, 12th century'
+builtByOrEraMr: 'पन्हाळ्याच्या भोजाचा, 12व्या शतकातील असल्याचे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि पन्हाला के भोज का, 12वीं सदी का है'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kenjalgad'
 # Trekshitiz: from Ghera Kenjal "It takes about half an hour to reach the top of the fort"; its Marathi page
 # gives "पाऊण तासात" (three quarters of an hour) from the hamlet

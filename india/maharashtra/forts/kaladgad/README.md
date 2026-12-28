@@ -13,6 +13,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/kaladgad/: "forts were built in ancient times to keep an eye on the various routes leading to Harishchandragad"
 builtByOrEra: 'Ancient, to watch the way to Harishchandragad'
+builtByOrEraMr: 'प्राचीन, हरिश्चंद्रगडाच्या वाटेवर लक्ष ठेवण्यासाठी'
+builtByOrEraHi: 'प्राचीन, हरिश्चंद्रगढ़ के रास्ते पर नज़र रखने के लिए'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Kaladgad'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Kaladgad-fort'

@@ -6,9 +6,12 @@ nameHindi: 'सिंधुदुर्ग'
 coordinates: [16.042, 73.46]
 locationAccuracy: 'close'
 type: 'Sea Fort'
+boatFrom: ['Malvan', 'मालवण']
 district: 'Sindhudurg'
 region: 'Konkan'
 builtByOrEra: 'Shivaji Maharaj, 1664–67'
+builtByOrEraMr: 'शिवाजी महाराज, 1664–67'
+builtByOrEraHi: 'शिवाजी महाराज, 1664–67'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=16.042,73.460'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Sindhudurg_Fort'

@@ -13,6 +13,8 @@ notable: false
 # builder or period, as the page has it
 #   https://en.wikipedia.org/wiki/Kothaligad: "The cave and the temple carvings date back to the 13th century"
 builtByOrEra: 'Cave and carvings date to the 13th century'
+builtByOrEraMr: 'गुहा आणि कोरीवकाम 13व्या शतकातील'
+builtByOrEraHi: 'गुफा और नक़्क़ाशी 13वीं सदी की'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kothaligad'
 wikidata: 'Q6433988'
 commonsCategory: 'Kothaligad'

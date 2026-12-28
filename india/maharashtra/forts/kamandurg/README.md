@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://trekshitiz.com/fort/index.php?slug=kamandurg-fort: "A reference to this fort can be found in “Mahakavti Bakhar” of the 11th century which states it as “Kamvandurg”"
 builtByOrEra: 'Mentioned in an 11th-century bakhar'
+builtByOrEraMr: '11व्या शतकातील बखरीत उल्लेख'
+builtByOrEraHi: '11वीं सदी की बखर में उल्लेख'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Kamandurg_Fort'
 wikidata: 'Q15233143'
 plan:

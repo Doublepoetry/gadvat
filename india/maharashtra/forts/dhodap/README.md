@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/dhodap/: "it is first mentioned in the 16th century during the Nizam Shahi period as Dharab"
 builtByOrEra: 'On record from the 16th century (Nizam Shahi)'
+builtByOrEraMr: '16व्या शतकापासून नोंद (निजामशाही)'
+builtByOrEraHi: '16वीं सदी से उल्लेख (निज़ामशाही)'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Dhodap'
 # the text below
 #   https://durgbharari.in/dhodap/: "the conquest of 14 forts in four months by Alavardi Khan"

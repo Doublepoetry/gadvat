@@ -8,6 +8,8 @@ type: 'Hill Fort'
 district: 'Mumbai'
 region: 'Konkan'
 builtByOrEra: 'British'
+builtByOrEraMr: 'इंग्रज'
+builtByOrEraHi: 'अंग्रेज़'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Sion_Hillock_Fort'
 wikidata: 'Q7525357'

@@ -11,6 +11,8 @@ region: 'Vidarbha'
 # builder or period, as the page has it
 #   https://web.archive.org/web/20121229014250/http://cultural.maharashtra.gov.in/english/gazetteer/CHANDRAPUR/places_Wairagadh.html: "It was erected about the beginning of the 17th century and now lies in a partially decayed condition"
 builtByOrEra: 'Built about the start of the 17th century'
+builtByOrEraMr: '17व्या शतकाच्या सुरुवातीला बांधला'
+builtByOrEraHi: 'लगभग 17वीं सदी की शुरुआत में बना'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Vairagad_Fort'
 wikidata: 'Q60786586'

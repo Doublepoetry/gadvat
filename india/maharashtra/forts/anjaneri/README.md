@@ -13,6 +13,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/anjaneri/: "this fort must have been a delight since the time of Rashtrakut-Chalukyas"
 builtByOrEra: 'Said to date from Rashtrakuta-Chalukya times'
+builtByOrEraMr: 'राष्ट्रकूट-चालुक्य काळातील असल्याचे सांगतात'
+builtByOrEraHi: 'कहा जाता है कि राष्ट्रकूट-चालुक्य काल का है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Anjaneri'
 wikidata: 'Q4765772'
 commonsCategory: 'Anjaneri'

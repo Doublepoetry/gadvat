@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/madhumakrandgad/: "It is not known who originally built Madhu-Makarandgad, but the pillar-supported cistern suggests the fort existed since ancient times."
 builtByOrEra: 'Builder unknown; pre-Shivaji period'
+builtByOrEraMr: 'बांधणारा अज्ञात; शिवपूर्वकाळ'
+builtByOrEraHi: 'बनाने वाला अज्ञात; शिवाजी से पहले का काल'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Makrandgad'
 wikidata: 'Q38251281'
 ---

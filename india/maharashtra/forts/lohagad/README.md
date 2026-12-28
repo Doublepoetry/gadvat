@@ -14,6 +14,8 @@ notable: false
 #   https://durgbharari.in/lohgad/: "Lohagad, among the two, is an ancient, strong, and towering fort"
 #   https://durgbharari.in/lohgad/: "The fort has seen the rule of the Satavahana, Chalukya, Rashtrakut, and Yadav’s"
 builtByOrEra: 'Ancient; held since Satavahana times'
+builtByOrEraMr: 'प्राचीन; सातवाहन काळापासून ताब्यात'
+builtByOrEraHi: 'प्राचीन; सातवाहन काल से उपयोग में'
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.710,73.476'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Lohagad'
 wikidata: 'Q6667935'

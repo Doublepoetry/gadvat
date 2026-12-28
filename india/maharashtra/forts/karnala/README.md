@@ -12,6 +12,8 @@ notable: false
 #   https://en.wikipedia.org/wiki/Karnala_Fort: "The fort was likely constructed before 1400"
 #   https://durgbharari.in/karnala/: "History does not mention exactly who built the Karnala fort, but from 1248 to 1318, Karnala was ruled by Devagiri Yadavs"
 builtByOrEra: 'Likely before 1400; Yadava-held 1248-1318'
+builtByOrEraMr: 'बहुधा 1400 पूर्वीचा; 1248-1318 यादवांच्या ताब्यात'
+builtByOrEraHi: 'संभवतः 1400 से पहले का; 1248-1318 यादवों के कब्ज़े में'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Karnala_Fort'
 wikidata: 'Q3827807'
 commonsCategory: 'Karnala Fort'

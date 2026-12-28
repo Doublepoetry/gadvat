@@ -14,6 +14,8 @@ notable: false
 #   https://durgbharari.in/prachitgad/: "Though exact construction details are unknown, the rock-cut tanks and cisterns suggest a pre-Shivaji era origin."
 #   https://durgbharari.in/prachitgad/: "Prachitgad history becomes prominent with the Surve family of Shringarpur."
 builtByOrEra: 'Pre-Shivaji; held by Surves of Shringarpur'
+builtByOrEraMr: 'शिवपूर्वकालीन; शृंगारपूरच्या सुर्वेंच्या ताब्यात'
+builtByOrEraHi: 'शिवाजी से पहले का; शृंगारपुर के सुर्वे के कब्ज़े में'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Prachitgad'
 wikidata: 'Q19809121'
 # the base village the pages name; OpenStreetMap maps no place within 3 km of the start

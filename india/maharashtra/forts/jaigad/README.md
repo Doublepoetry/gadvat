@@ -10,6 +10,8 @@ type: 'Coastal Fort'
 district: 'Ratnagiri'
 region: 'Konkan'
 builtByOrEra: 'Bijapur; later Marathas'
+builtByOrEraMr: 'विजापूर; नंतर मराठे'
+builtByOrEraHi: 'बीजापुर; बाद में मराठा'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Jaigad_Fort'
 wikidata: 'Q6123540'

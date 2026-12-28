@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/manjarsumbha/: "This fort was built during the Nizam's rule as a place of communication and reconnaissance"
 builtByOrEra: "Built during the Nizam's rule"
+builtByOrEraMr: 'निजामाच्या राजवटीत बांधला'
+builtByOrEraHi: 'निज़ाम के शासन में बना'
 wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Manjarsubha%20Fort'
 plan:
   factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Manjarsubha%20Fort-fort'

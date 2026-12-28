@@ -15,6 +15,8 @@ type: 'Coastal Fort'
 district: 'Raigad'
 region: 'Konkan'
 builtByOrEra: 'Portuguese, 1594'
+builtByOrEraMr: 'पोर्तुगीज, 1594'
+builtByOrEraHi: 'पुर्तगाली, 1594'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Korlai_Fort'
 wikidata: 'Q6432353'

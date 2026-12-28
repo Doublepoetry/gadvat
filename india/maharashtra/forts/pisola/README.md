@@ -13,6 +13,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/pisol/: "It is believed that in the 13th century, the fort was constructed by Gavli Raja Mahesh"
 builtByOrEra: 'Believed Gavli king Mahesh, 13th century'
+builtByOrEraMr: 'गवळी राजा महेश, 13वे शतक, असे मानतात'
+builtByOrEraHi: 'माना जाता है कि गवली राजा महेश, 13वीं सदी का है'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Pisola_fort'
 wikidata: 'Q51764657'
 commonsCategory: 'Pisola Fort'

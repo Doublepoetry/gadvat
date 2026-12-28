@@ -9,6 +9,8 @@ type: 'Hill Fort'
 district: 'Satara'
 region: 'Western Maharashtra'
 builtByOrEra: 'Shilahara, 12th century (Bhoja II)'
+builtByOrEraMr: 'शिलाहार, 12वे शतक (दुसरा भोज)'
+builtByOrEraHi: 'शिलाहार, 12वीं सदी (भोज द्वितीय)'
 notable: false
 mapsLink: 'https://www.google.com/maps/search/?api=1&query=17.672,73.997'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Ajinkyatara'

@@ -12,6 +12,8 @@ notable: false
 #   https://en.wikipedia.org/wiki/Narayangad: "The fort is from the Satvahana era and was used as a watch point for the Junnar Paithan route."
 #   https://mr.wikipedia.org/wiki/नारायणगड: "किल्याची तटबंदी बाळाजी विश्वनाथाच्या कालखंडात बांधली गेली."
 builtByOrEra: 'Satavahana era; ramparts by Balaji Vishwanath'
+builtByOrEraMr: 'सातवाहन काळ; तटबंदी बाळाजी विश्वनाथ यांची'
+builtByOrEraHi: 'सातवाहन काल; परकोटा बालाजी विश्वनाथ का'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Narayangad'
 wikidata: 'Q6965545'
 commonsCategory: 'Narayangad'

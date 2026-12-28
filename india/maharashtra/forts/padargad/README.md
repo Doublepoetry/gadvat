@@ -12,6 +12,8 @@ notable: false
 #   https://trekshitiz.com/marathi/fort/index.php?slug=padargad-fort: "पदरगड कोणी व केंव्हा बांधला याची माहीती उपलब्ध नाही."
 #   https://trekshitiz.com/marathi/fort/index.php?slug=padargad-fort: "त्यावेळी पदरगड व तुंगी हे पूरातन किल्ले त्याने टेहळणीसाठी पुन्हा बांधून घेतले."
 builtByOrEra: 'Builder unknown; rebuilt under Aurangzeb'
+builtByOrEraMr: 'बांधणारा अज्ञात; औरंगजेबाच्या काळात पुन्हा बांधला'
+builtByOrEraHi: 'बनाने वाला अज्ञात; औरंगज़ेब के समय में फिर से बना'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Padargad'
 wikidata: 'Q19808720'
 plan:

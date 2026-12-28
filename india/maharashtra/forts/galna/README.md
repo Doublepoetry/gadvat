@@ -12,6 +12,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/galana/: "According to historians, the fort was built in the 13th century by the Rathod dynasty of Baglan"
 builtByOrEra: 'Rathod dynasty of Baglan, 13th century'
+builtByOrEraMr: 'बागलाणचे राठोड घराणे, 13वे शतक'
+builtByOrEraHi: 'बागलाण का राठौड़ वंश, 13वीं सदी'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Galna_Fort'
 wikidata: 'Q21076421'
 commonsCategory: 'Galna fort'

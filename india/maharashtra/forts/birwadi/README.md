@@ -12,6 +12,8 @@ notable: false
 #   https://durgbharari.in/birwadi/: "Shivaji Raje built the fort of Birwadi around 1658 after conquering Dandarajapuri from Siddi in 1661"
 #   https://en.wikipedia.org/wiki/Birwadi_fort: "In 1648, this fort was built by Shivaji Maharaj"
 builtByOrEra: 'Shivaji Maharaj, mid-17th century'
+builtByOrEraMr: 'शिवाजी महाराज, 17व्या शतकाचा मध्य'
+builtByOrEraHi: 'शिवाजी महाराज, 17वीं सदी का मध्य'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Birwadi_fort'
 wikidata: 'Q24943477'
 commonsCategory: 'Birwadi Fort'

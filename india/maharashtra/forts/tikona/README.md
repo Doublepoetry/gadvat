@@ -11,6 +11,8 @@ notable: false
 # builder or period, as the page has it
 #   https://durgbharari.in/tikona/: "the fort was likely built between 800–1000 CE."
 builtByOrEra: 'Likely built 800–1000 CE'
+builtByOrEraMr: 'बहुधा इ.स. 800–1000 मध्ये बांधला'
+builtByOrEraHi: 'संभवतः 800–1000 ईस्वी में बना'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Tikona'
 wikidata: 'Q3633183'
 commonsCategory: 'Tikona'

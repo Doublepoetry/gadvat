@@ -12,6 +12,8 @@ notable: false
 #   https://durgbharari.in/avchitgad/: "The fort of Avchitgad seems to have been built as a military outpost during the Shilahar period"
 #   https://durgbharari.in/avchitgad/: "Shivaji Maharaj's army conquered the fort from Adilshah in 1658. The fort was militarily rebuilt"
 builtByOrEra: 'Said to be Shilahara; rebuilt after 1658'
+builtByOrEraMr: 'शिलाहारांचा असल्याचे सांगतात; 1658 नंतर पुन्हा बांधला'
+builtByOrEraHi: 'कहा जाता है कि शिलाहारों का है; 1658 के बाद फिर से बना'
 wikipediaLink: 'https://en.wikipedia.org/wiki/Avchitgad'
 wikidata: 'Q4827896'
 commonsCategory: 'Avchitgad'

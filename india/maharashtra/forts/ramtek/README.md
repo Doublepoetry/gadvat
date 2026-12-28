@@ -10,6 +10,8 @@ type: 'Hill Fort'
 district: 'Nagpur'
 region: 'Vidarbha'
 builtByOrEra: 'Walls by Raghuji Bhonsle'
+builtByOrEraMr: 'तटबंदी रघुजी भोसले यांची'
+builtByOrEraHi: 'दीवारें रघुजी भोंसले की'
 notable: false
 # the base village the pages name
 #   https://trekshitiz.com/marathi/fort/index.php?slug=ramtek-fort: "रामटेक गावातून बांधीव पायर्‍यांच्या मार्गाने १ तासात राममंदिरापर्यंत जाता येते."

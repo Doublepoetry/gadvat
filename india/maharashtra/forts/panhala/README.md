@@ -10,6 +10,8 @@ type: 'Hill Fort'
 district: 'Kolhapur'
 region: 'Western Maharashtra'
 builtByOrEra: 'Shilahara, 12th century (Bhoja II)'
+builtByOrEraMr: 'शिलाहार, 12वे शतक (दुसरा भोज)'
+builtByOrEraHi: 'शिलाहार, 12वीं सदी (भोज द्वितीय)'
 notable: false
 wikipediaLink: 'https://en.wikipedia.org/wiki/Panhala_Fort'
 wikidata: 'Q7131008'
