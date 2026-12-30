@@ -15,7 +15,7 @@
     "km": 1.7,
     "climb": 235,
     "min": 40,
-    "grade": "easy",
+    "grade": "moderate",
     "roadNearTop": false,
     "profile": [ 47, 39, 32, 29, 39, 71, 103, 128, 133, 150, 158, 163, 211, 268, 256, 267, 276, 256 ],
     "toTop": [

@@ -36,6 +36,10 @@ Bitangad stands in the eastern Kalsubai range in Igatpuri taluka, near the Ahmed
 - By jeep: Jeeps run between Taked and Khirvire; get off at Ekdara and walk 1 to 1.5 hours to the base of Bitangad.
 - By road: From Taked on the Ghoti to Bhandardara road, climb the Mhaisghat to Ekdara; Bitka (Bitangwadi) is 5 km from Ekdara.
 
+## Ways up
+
+- Grade: hard
+
 ## Other walking times
 
 - Time in the sources: 1 to 1.5 hours, one way. Bitangwadi (Bitka) to the top, 1 to 1.5 hours; the upper part is more than 100 narrow rock-cut steps.

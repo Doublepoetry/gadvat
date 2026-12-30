@@ -42,7 +42,7 @@
    "km": 3.5,
    "climb": 231,
    "min": 70,
-   "grade": "moderate",
+   "grade": "hard",
    "bus": {
     "name": "shirasgaon bus stop",
     "mr": null,

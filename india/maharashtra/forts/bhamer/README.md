@@ -47,6 +47,10 @@ Bhamer, also called Bhamergad or Bhamgiri, rises above the village of Bhamer in 
 
 - The district site names Chikkalthana airport at Aurangabad, about 146 km from Dhule city.
 
+## Ways up
+
+- Grade: moderate
+
 ## Other walking times
 
 - Time in the sources: 1 hours, one way. The climb takes about 1 hour; a rock patch has to be crossed to reach the top.

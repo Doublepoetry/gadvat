@@ -14,7 +14,7 @@
     "km": 1.4,
     "climb": 382,
     "min": 60,
-    "grade": "moderate",
+    "grade": "hard",
     "roadNearTop": false,
     "profile": [ 768, 787, 802, 846, 853, 890, 905, 937, 990, 1007, 1021, 1064, 1072, 1083, 1088 ],
     "bus": {

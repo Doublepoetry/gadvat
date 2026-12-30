@@ -48,6 +48,8 @@ Harihar, or Harshagad, stands in the Trimbak range west of Nashik. With Bhaskarg
 
 ## Ways up
 
+- Grade: hard
+
 ### Harshewadi
 
 - Time shown: 1 hours, one way

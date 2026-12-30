@@ -7,4 +7,4 @@ the climb, and is for one way, or the whole of a loop or a crossing.
 
 | Way | From | To | Length | Climb | Time | Grade |
 | --- | --- | --- | --- | --- | --- | --- |
-| [beldarwadi](trails/beldarwadi.geojson) | Beldarwadi | the top | 3.7 km | 245 m | 1 h 10 min | moderate |
+| [beldarwadi](trails/beldarwadi.geojson) | Beldarwadi | the top | 3.7 km | 245 m | 1 h 10 min | hard |

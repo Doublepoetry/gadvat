@@ -48,6 +48,10 @@ Chavand, which Shivaji renamed Prasannagad, stands above the Kukadi valley west 
 - By jeep: Shared rickshaws and jeeps run from Junnar to Chavandwadi.
 - By road: Mumbai, Kalyan, Malshej Ghat, Junnar is 160 km; Chavandwadi is 15 km from Junnar.
 
+## Ways up
+
+- Grade: moderate
+
 ## Other walking times
 
 - Time in the sources: 5 hours, whole route. From the foot of the hill, up and round the whole fort, 5 hours.

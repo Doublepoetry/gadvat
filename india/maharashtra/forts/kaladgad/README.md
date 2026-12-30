@@ -46,7 +46,7 @@ Kaladgad stands at the head of the Sadhale Ghat in Akole taluka, a lone hill wes
 
 ## Ways up
 
-- Grade: moderate
+- Grade: hard
 
 ## Other walking times
 

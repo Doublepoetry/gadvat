@@ -42,6 +42,10 @@ Kanhergad rises behind the old Mahadev temple near Patnadevi, about eighteen kil
 
 - Chalisgaon is linked by rail to the major cities.
 
+## Ways up
+
+- Grade: hard
+
 ## Other walking times
 
 - Time in the sources: 1 to 1.5 hours, one way. From the foot to the top takes 1 to 1.5 hours; the fort is entered by climbing a 20 to 25 ft rock patch.

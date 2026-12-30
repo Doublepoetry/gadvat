@@ -41,6 +41,10 @@ Morgiri is a small fort on the main crest of the Sahyadri west of Pawna, south o
 - By road: A private vehicle can drive into Jambhulne, 1.5 km from the Aamby Valley turnoff on the Tung fort road.
 - By road: Morave is 23 km from Lonavala through Ghusalkhamb, 33 km from Kamshet and 63 km from Pune through Paud and Javan.
 
+## Ways up
+
+- Grade: hard
+
 ## Other walking times
 
 - Time in the sources: 1.5 hours, one way. On the Morave side, from the end of the dirt road at the foot of the hill to the top, about 1.5 hours.

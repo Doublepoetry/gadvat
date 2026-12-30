@@ -44,6 +44,8 @@ Mohangad stands above the Varandha Ghat, and the villages below call it Durgadi 
 
 ## Ways up
 
+- Grade: moderate
+
 ### Durgadi
 
 - Ends at: Mohangad

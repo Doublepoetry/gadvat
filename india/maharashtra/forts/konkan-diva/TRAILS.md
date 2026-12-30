@@ -7,5 +7,5 @@ the climb, and is for one way, or the whole of a loop or a crossing.
 
 | Way | From | To | Length | Climb | Time | Grade |
 | --- | --- | --- | --- | --- | --- | --- |
-| [garjaiwadi](trails/garjaiwadi.geojson) | Garjaiwadi | the top | 1.8 km | 94 m | 30 min | easy |
+| [garjaiwadi](trails/garjaiwadi.geojson) | Garjaiwadi | the top | 1.8 km | 94 m | 30 min | moderate |
 | [sandoshi](trails/sandoshi.geojson) | Sandoshi | the top | 3.2 km | 628 m | 1 h 40 min | hard |

@@ -54,6 +54,10 @@ Lingana is a sheer pinnacle on the main line of the Sahyadri between Raigad and 
 - By road: Mohri is reached from Pune via Nasrapur and Velhe; the last 10 km were very bad and unpaved in December 2022.
 - By jeep: A jeep-type vehicle is better for the unpaved road to Mohri; otherwise it is about an hour on foot.
 
+## Ways up
+
+- Grade: hard
+
 ## Other walking times
 
 - Time in the sources: 0.75 to 1 hours, one way. Pane village to Lingana machi, 45 minutes to 1 hour of climbing.

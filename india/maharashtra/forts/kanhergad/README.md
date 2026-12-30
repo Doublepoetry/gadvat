@@ -39,6 +39,10 @@ Kanhergad stands in Baglan a little apart from the main Satmala range, between t
 - By road: From Nashik go to Nanduri, then Athamba 6 km on, then Sadadvihir; a private vehicle can drive to the foot of the fort.
 - By road: For the other route reach Otur on the Nashik to Kalwan road; Kanherwadi is half an hour's walk from Otur.
 
+## Ways up
+
+- Grade: hard
+
 ## Other walking times
 
 - Time in the sources: 1.5 to 2 hours, one way. From Sadadvihir to the top 1.5 to 2 hours; the last hour from the pass is steep and slippery with loose gravel.

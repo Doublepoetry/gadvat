@@ -7,4 +7,4 @@ the climb, and is for one way, or the whole of a loop or a crossing.
 
 | Way | From | To | Length | Climb | Time | Grade |
 | --- | --- | --- | --- | --- | --- | --- |
-| [chawand](trails/chawand.geojson) | Chawand | the top | 0.5 km | 194 m | 30 min | easy |
+| [chawand](trails/chawand.geojson) | Chawand | the top | 0.5 km | 194 m | 30 min | moderate |

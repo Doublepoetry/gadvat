@@ -41,7 +41,7 @@ Jivdhan stands at the head of Naneghat, the pass through which a trade route has
 
 ## Ways up
 
-- Grade: moderate
+- Grade: hard
 
 ## Other walking times
 

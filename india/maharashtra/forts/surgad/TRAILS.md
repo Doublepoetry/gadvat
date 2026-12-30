@@ -7,4 +7,4 @@ the climb, and is for one way, or the whole of a loop or a crossing.
 
 | Way | From | To | Length | Climb | Time | Grade |
 | --- | --- | --- | --- | --- | --- | --- |
-| [khamb](trails/khamb.geojson) | Khamb | the top | 1.7 km | 235 m | 40 min | easy |
+| [khamb](trails/khamb.geojson) | Khamb | the top | 1.7 km | 235 m | 40 min | moderate |

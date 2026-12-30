@@ -49,6 +49,10 @@ Mansantoshgad is the smaller, conical twin of Manohargad, joined to it by a sadd
 - By jeep: A jeep-type vehicle can go 4 km beyond Gothavevadi on the rough Shivapur road, to where the footpath starts.
 - By road: From the Sawantwadi to Amboli road turn left at Khalchi Dhabakadi, 10 km from Sawantwadi, for Shirshinge and Gothavevadi; tar road.
 
+## Ways up
+
+- Grade: hard
+
 ## Other walking times
 
 - Time in the sources: 2 to 2.5 hours, one way. The climb from Shivapur or Gothavevadi takes 2 to 2.5 hours; driving 4 km past Gothavevadi saves about 45 minutes.

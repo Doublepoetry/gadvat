@@ -42,6 +42,10 @@ Surgad stands on a spur of the Sahyadri above Gherasurgad, near Khamb east of Ro
 - By road: From Pune come by the Tamhini ghat to Kolad; Khamb is 7.5 km from Kolad.
 - By road: The road from Khamb to Gherasurgad is paved; without your own vehicle that stretch is walked.
 
+## Ways up
+
+- Grade: moderate
+
 ## Other walking times
 
 - Time in the sources: 1.5 hours, one way. Gherasurgad village to the fort, about 1.5 hours; the gate at the head of the gorge is about 1 hour from the village.

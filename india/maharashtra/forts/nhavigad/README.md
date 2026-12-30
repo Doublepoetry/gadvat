@@ -43,6 +43,10 @@ Nhavigad, also called Nahavagad or Ratangad, stands in the Selbari range of Bagl
 - By road: From Taharabad take the Pimpalner road 7 km, turn left through Bhilwad, then left again past Vadakhel to Patalwadi at the foot.
 - By road: Patalwadi, about 5 km from Bhilwadi, can be reached directly by private vehicle.
 
+## Ways up
+
+- Grade: hard
+
 ## Other walking times
 
 - Time in the sources: 1.5 hours, one way. Patalwadi up the northern ridge to the top, 1.5 hours; soil on the last rock-cut steps makes them slippery and a 30 ft rope is advised.

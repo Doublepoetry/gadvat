@@ -29,6 +29,12 @@ Railway station:
 Airport:
   - url: 'https://dhule.gov.in/en/tourist-place/bhamer-fort/'
     checked: '2026-12-24'
+Ways up / Grade:
+  - url: 'https://durgbharari.in/bhamergad/'
+    checked: '2026-12-30'
+  - note: 'a rock patch on the way to the top'
+  - site: durgbharari.in
+    quote: 'To reach the top of the fort, one has to cross a rock patch again.'
 Other walking times / Time in the sources:
   - url: 'https://durgbharari.in/bhamergad/'
     checked: '2026-12-24'

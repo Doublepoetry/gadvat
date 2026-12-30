@@ -55,6 +55,14 @@ How to reach / By road (2):
 How to reach / By jeep:
   - url: 'https://durgbharari.in/lingana/'
     checked: '2026-12-24'
+Ways up / Grade:
+  - url: 'https://durgbharari.in/lingana/'
+    checked: '2026-12-30'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Lingana-fort'
+    checked: '2026-12-30'
+  - note: 'a rock climb with a rope and gear'
+  - site: durgbharari.in
+    quote: 'From here, the entire ascent has to be done with the help of mountaineering equipment.'
 Other walking times / Time in the sources:
   - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort'
     checked: '2026-12-24'

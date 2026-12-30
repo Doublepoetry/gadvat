@@ -52,6 +52,10 @@ Sumargad stands east of Khed on a rugged spur of the range that carries Mahipatg
 
 - A 2016 trek report found mobile signal across the whole Mahipatgad, Sumargad and Rasalgad area.
 
+## Ways up
+
+- Grade: hard
+
 ## Other walking times
 
 - Time in the sources: 2.5 to 3 hours, one way. From Wadi Beldar, the base hamlet of Mahipatgad, Sumargad is 2.5 to 3 hours away.

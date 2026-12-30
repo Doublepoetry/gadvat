@@ -7,4 +7,4 @@ the climb, and is for one way, or the whole of a loop or a crossing.
 
 | Way | From | To | Length | Climb | Time | Grade |
 | --- | --- | --- | --- | --- | --- | --- |
-| [pethechiwadi](trails/pethechiwadi.geojson) | Pethechiwadi | the top | 0.8 km | 191 m | 30 min | moderate |
+| [pethechiwadi](trails/pethechiwadi.geojson) | Pethechiwadi | the top | 0.8 km | 191 m | 30 min | hard |

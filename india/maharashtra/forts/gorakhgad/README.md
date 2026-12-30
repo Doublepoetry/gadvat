@@ -42,6 +42,10 @@ Gorakhgad rises as a sheer rock pinnacle above Dehri village in Murbad taluka, w
 - By bus: ST buses run from Murbad to Dehri, the village at the foot of the fort.
 - By jeep: Private jeeps run from Murbad to Dehri.
 
+## Ways up
+
+- Grade: hard
+
 ## Other walking times
 
 - Time in the sources: 2 hours, one way. From Dehri, by the path behind the Vitthal temple, about 2 hours to the fort.

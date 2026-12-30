@@ -53,6 +53,10 @@ Konkan Diva, or Kokandiva, stands at the head of the Kavlya Ghat on the border o
 - By bus: ST buses run on the Mahad to Pachad to Sandoshi road, 32 km.
 - By jeep: Six-seater rickshaws run on the Mahad to Pachad to Sandoshi road.
 
+## Ways up
+
+- Grade: moderate
+
 ## Other walking times
 
 - Time in the sources: 1 hours, one way. Ghol to Garjaiwadi, 2 to 3 km, about 1 hour.

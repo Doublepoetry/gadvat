@@ -7,4 +7,4 @@ the climb, and is for one way, or the whole of a loop or a crossing.
 
 | Way | From | To | Length | Climb | Time | Grade |
 | --- | --- | --- | --- | --- | --- | --- |
-| [dhamandhar](trails/dhamandhar.geojson) | Dhamandhar | the top | 1.9 km | 246 m | 50 min | moderate |
+| [dhamandhar](trails/dhamandhar.geojson) | Dhamandhar | the top | 1.9 km | 246 m | 50 min | hard |

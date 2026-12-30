@@ -7,6 +7,6 @@ the climb, and is for one way, or the whole of a loop or a crossing.
 
 | Way | From | To | Length | Climb | Time | Grade |
 | --- | --- | --- | --- | --- | --- | --- |
-| [salher](trails/salher.geojson) | Salher | the top | 2.8 km | 482 m | 1 h 20 min | moderate |
+| [salher](trails/salher.geojson) | Salher | the top | 2.8 km | 482 m | 1 h 20 min | hard |
 | [waghambe](trails/waghambe.geojson) | Waghambe | the top | 3.4 km | 537 m | 1 h 30 min | hard |
 | [waghambe-2](trails/waghambe-2.geojson) | Waghambe | the top | 3.7 km | 603 m | 1 h 40 min | hard |

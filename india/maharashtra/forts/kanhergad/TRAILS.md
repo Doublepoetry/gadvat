@@ -7,4 +7,4 @@ the climb, and is for one way, or the whole of a loop or a crossing.
 
 | Way | From | To | Length | Climb | Time | Grade |
 | --- | --- | --- | --- | --- | --- | --- |
-| [sadadvihir](trails/sadadvihir.geojson) | Sadadvihir | the top | 1.2 km | 357 m | 50 min | moderate |
+| [sadadvihir](trails/sadadvihir.geojson) | Sadadvihir | the top | 1.2 km | 357 m | 50 min | hard |

@@ -51,6 +51,10 @@ Salota stands beside Salher on the border between Baglan and the Dang country of
 - By jeep: Jeeps run from Taharabad through Mulher to Vaghambe.
 - By road: Vaghambe, at Salota's northern foot, is about 134 km from Nashik and 45 km from Satana through Taharabad.
 
+## Ways up
+
+- Grade: hard
+
 ## Other walking times
 
 - Time in the sources: 1 to 1.5 hours, one way. From Vaghambe to the Salher-Salota pass takes 1 to 1.5 hours.

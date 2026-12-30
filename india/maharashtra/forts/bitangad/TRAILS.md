@@ -7,4 +7,4 @@ the climb, and is for one way, or the whole of a loop or a crossing.
 
 | Way | From | To | Length | Climb | Time | Grade |
 | --- | --- | --- | --- | --- | --- | --- |
-| [way](trails/way.geojson) | not named | the top | 1.7 km | 89 m | 30 min | easy |
+| [way](trails/way.geojson) | not named | the top | 1.7 km | 89 m | 30 min | hard |

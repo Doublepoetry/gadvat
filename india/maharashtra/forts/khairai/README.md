@@ -36,6 +36,10 @@ Khairai, or Khairaigad, is a small fort near Harsul in Peth taluka. It kept watc
 - By bus: State buses and private vehicles are few in this area; come by private vehicle.
 - By road: From Nashik go to Harsul, about 52 km, then on to Khairpali; leave the vehicle there and walk 10 minutes to Satyacha Pada.
 
+## Ways up
+
+- Grade: moderate
+
 ## Other walking times
 
 - Time in the sources: 1 hours, one way. From Satyacha Pada to the fort, about 1 hour.

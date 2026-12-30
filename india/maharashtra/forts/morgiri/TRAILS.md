@@ -7,4 +7,4 @@ the climb, and is for one way, or the whole of a loop or a crossing.
 
 | Way | From | To | Length | Climb | Time | Grade |
 | --- | --- | --- | --- | --- | --- | --- |
-| [nandgaon](trails/nandgaon.geojson) | Nandgaon | the top | 2.6 km | 273 m | 1 h | moderate |
+| [nandgaon](trails/nandgaon.geojson) | Nandgaon | the top | 2.6 km | 273 m | 1 h | hard |

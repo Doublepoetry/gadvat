@@ -46,6 +46,10 @@ Kanchana stands on the Ajanta-Satmal range in Deola taluka, on a hill it shares 
 - By bus: From the central bus stand in Nashik take a bus towards Satana and get off at Kheldari.
 - By road: The fort is about 100 km from Nashik and 14 km from Deola; past Kanchanbari pass a left road leads towards Kheldari, 6 km away.
 
+## Ways up
+
+- Grade: hard
+
 ## Where sources disagree
 
 - Other walking times: Trekshitiz gives 3 hours from Kheldari village; Durgbharari gives about one and a half hours from the Kheldari side to the cave below the pinnacle (its start is a farmhouse on a dirt track short of the village).

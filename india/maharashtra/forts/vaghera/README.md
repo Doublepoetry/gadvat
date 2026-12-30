@@ -36,6 +36,10 @@ Vaghera stands behind the dam above Vaghera village on the road from Nashik to H
 - By bus: Nashik to Harsul state buses stop at Vaghera phata; the village is about 700 m from there.
 - By road: A private vehicle can go right up to Rajvihirwadi, the village nearest the foot.
 
+## Ways up
+
+- Grade: moderate
+
 ## Other walking times
 
 - Time in the sources: 0.75 to 1 hours, one way. From Rajvihirwadi up the spur to the top, 45 minutes to 1 hour, with a short rock scramble at the end.

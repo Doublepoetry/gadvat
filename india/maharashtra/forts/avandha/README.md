@@ -42,6 +42,10 @@ Aundha, also written Avandha, is a pinnacle fort at the eastern end of the Kalsu
 - By road: From the Taked turn-off on the Ghoti to Bhandardara road it is 9 km to the Konkanwadi fork and 9 km more on windmill dirt roads to the fort.
 - By road: A proper road reaches the Ekdare windmills; beyond it a rough windmill service road lets a high-clearance vehicle drive up to the base of the pinnacle.
 
+## Ways up
+
+- Grade: hard
+
 ## Other walking times
 
 - Time in the sources: 2 hours, one way. Ninavi village to the top, about 2 hours, ending with a short rock climb.
