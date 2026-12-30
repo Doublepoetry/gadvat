@@ -1,0 +1,26 @@
+name: Add history or facts
+description: Suggest historical details or facts about a fort
+title: '[History] '
+labels: [history]
+body:
+  - type: input
+    id: fort
+    attributes:
+      label: Fort, trek or waterfall
+      description: Its name, and its district if two share the name (e.g. Raigad).
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should be added?
+      description: Who built it or when, key events, people associated with it, architecture.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Books, gazetteers, inscriptions, links. Required.
+    validations:
+      required: true

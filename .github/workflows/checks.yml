@@ -1,0 +1,65 @@
+name: Checks
+
+# What every change to the data has to pass. The token can only read, and there are no secrets here,
+# as a pull request runs its author's code
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  data:
+    name: Check the data
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
+        with:
+          node-version: 24.x
+      - run: npm ci
+      - name: Every place
+        run: npm run check
+      - name: The checks' own tests
+        if: ${{ !cancelled() }}
+        run: npm test
+
+  # Each photo's file and licence, asked of Wikimedia Commons. A change made there turns this red on any pull request
+  photos:
+    name: Photos on Commons
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
+        with:
+          node-version: 24.x
+      - run: npm ci
+      - run: npm run commons:sync -- --check
+
+  # Red only while one of our jobs has to run again: nothing for a contributor to do
+  jobs:
+    name: Waiting for our jobs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
+        with:
+          node-version: 24.x
+      - run: npm ci
+      - run: npm run check -- --jobs

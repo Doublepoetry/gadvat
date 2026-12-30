@@ -1,0 +1,2325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Our fixes to OpenStreetMap, applied over Geofabrik's extract before the site's map and the ways up
+  are built. An osmChange file, the format JOSM saves and osmium reads. Changed by pull request, by
+  hand; the monthly build applies it to the newest extract. ODbL 1.0, as OpenStreetMap is.
+
+  <modify>  a whole object as it should be: every tag and, for a way, every node in order.
+            Copy the object from the extract or JOSM, bump its version, then edit it.
+  <create>  a new node or way, with ids from 20000000000 up. OSM's own are below 14 billion, so
+            ours sort after them, as the build needs. Far higher ids run Planetiler out of memory.
+  <delete>  an object to drop, such as a path that doesn't exist, its version bumped the same way.
+            Delete a way's nodes too only if nothing else uses them.
+
+  Each fix carries a comment: the fort, what was wrong, and how it was checked.
+  When OSM edits an object we modify or delete, its version catches up with ours and the build
+  stops, naming it. Redo the fix on OSM's new version, with the version one above it.
+-->
+<osmChange version="0.6" generator="gadvat">
+  <!-- Heights that can't be right, dropped so the top falls back to SRTM (30 m satellite heights).
+       SRTM reads a rock top low, never hundreds of metres high. -->
+  <modify>
+    <!-- 046 Dategad: OSM said 152 m; SRTM reads 1014 m at the node -->
+    <node id="7211095880" version="2" lat="17.3794522" lon="73.8641170">
+      <tag k="name" v="Dategad"/>
+      <tag k="natural" v="peak"/>
+    </node>
+    <!-- 020 Bankot: OSM said 46 m; SRTM reads 137 m at the node and 151 m at the top -->
+    <node id="8329493609" version="3" lat="17.9734111" lon="73.0424511">
+      <tag k="name" v="Bankot"/>
+      <tag k="natural" v="peak"/>
+    </node>
+    <!-- 114 Korlai: OSM said 275 m, on a headland SRTM reads at 77 m; 275 feet would be 84 m -->
+    <node id="8397060880" version="2" lat="18.5382673" lon="72.9071718">
+      <tag k="name" v="korlai"/>
+      <tag k="natural" v="peak"/>
+    </node>
+  </modify>
+  <create>
+    <!-- 121 Lohagad: the rim of the plateau and of Vinchu Kata, traced on Esri World Imagery; OSM maps only the gate walls -->
+    <node id="20000000000" version="1" lat="18.714340" lon="73.469332"/>
+    <node id="20000000001" version="1" lat="18.714441" lon="73.469498"/>
+    <node id="20000000002" version="1" lat="18.714413" lon="73.469721"/>
+    <node id="20000000003" version="1" lat="18.714183" lon="73.469955"/>
+    <node id="20000000004" version="1" lat="18.713815" lon="73.470325"/>
+    <node id="20000000005" version="1" lat="18.713446" lon="73.470762"/>
+    <node id="20000000006" version="1" lat="18.713031" lon="73.471297"/>
+    <node id="20000000007" version="1" lat="18.712829" lon="73.471609"/>
+    <node id="20000000008" version="1" lat="18.712525" lon="73.472075"/>
+    <node id="20000000009" version="1" lat="18.712276" lon="73.472465"/>
+    <node id="20000000010" version="1" lat="18.712110" lon="73.472902"/>
+    <node id="20000000011" version="1" lat="18.711452" lon="73.474232"/>
+    <node id="20000000012" version="1" lat="18.711379" lon="73.474777"/>
+    <node id="20000000013" version="1" lat="18.711231" lon="73.475321"/>
+    <node id="20000000014" version="1" lat="18.711128" lon="73.475788"/>
+    <node id="20000000015" version="1" lat="18.711128" lon="73.476255"/>
+    <node id="20000000016" version="1" lat="18.711128" lon="73.476761"/>
+    <node id="20000000017" version="1" lat="18.711128" lon="73.477267"/>
+    <node id="20000000018" version="1" lat="18.711106" lon="73.477812"/>
+    <node id="20000000019" version="1" lat="18.711202" lon="73.478123"/>
+    <node id="20000000020" version="1" lat="18.711216" lon="73.478356"/>
+    <node id="20000000021" version="1" lat="18.710553" lon="73.478279"/>
+    <node id="20000000022" version="1" lat="18.709963" lon="73.478123"/>
+    <node id="20000000023" version="1" lat="18.709374" lon="73.477928"/>
+    <node id="20000000024" version="1" lat="18.708710" lon="73.477812"/>
+    <node id="20000000025" version="1" lat="18.708047" lon="73.477718"/>
+    <node id="20000000026" version="1" lat="18.707664" lon="73.477773"/>
+    <node id="20000000027" version="1" lat="18.707347" lon="73.478061"/>
+    <node id="20000000028" version="1" lat="18.706757" lon="73.478030"/>
+    <node id="20000000029" version="1" lat="18.706683" lon="73.477656"/>
+    <node id="20000000030" version="1" lat="18.706831" lon="73.477033"/>
+    <node id="20000000031" version="1" lat="18.706831" lon="73.476528"/>
+    <node id="20000000032" version="1" lat="18.707162" lon="73.476411"/>
+    <node id="20000000033" version="1" lat="18.707457" lon="73.476411"/>
+    <node id="20000000034" version="1" lat="18.708047" lon="73.476022"/>
+    <node id="20000000035" version="1" lat="18.708563" lon="73.475633"/>
+    <node id="20000000036" version="1" lat="18.709374" lon="73.475244"/>
+    <node id="20000000037" version="1" lat="18.710184" lon="73.474854"/>
+    <node id="20000000038" version="1" lat="18.710848" lon="73.474543"/>
+    <node id="20000000039" version="1" lat="18.711364" lon="73.474154"/>
+    <node id="20000000040" version="1" lat="18.711695" lon="73.473243"/>
+    <node id="20000000041" version="1" lat="18.711788" lon="73.472854"/>
+    <node id="20000000042" version="1" lat="18.712064" lon="73.472270"/>
+    <node id="20000000043" version="1" lat="18.712433" lon="73.471686"/>
+    <node id="20000000044" version="1" lat="18.712893" lon="73.471103"/>
+    <node id="20000000045" version="1" lat="18.713280" lon="73.470665"/>
+    <node id="20000000046" version="1" lat="18.713584" lon="73.470227"/>
+    <node id="20000000047" version="1" lat="18.713907" lon="73.469741"/>
+    <node id="20000000048" version="1" lat="18.714091" lon="73.469449"/>
+    <way id="20000000049" version="1">
+      <nd ref="20000000000"/>
+      <nd ref="20000000001"/>
+      <nd ref="20000000002"/>
+      <nd ref="20000000003"/>
+      <nd ref="20000000004"/>
+      <nd ref="20000000005"/>
+      <nd ref="20000000006"/>
+      <nd ref="20000000007"/>
+      <nd ref="20000000008"/>
+      <nd ref="20000000009"/>
+      <nd ref="20000000010"/>
+      <nd ref="20000000011"/>
+      <nd ref="20000000012"/>
+      <nd ref="20000000013"/>
+      <nd ref="20000000014"/>
+      <nd ref="20000000015"/>
+      <nd ref="20000000016"/>
+      <nd ref="20000000017"/>
+      <nd ref="20000000018"/>
+      <nd ref="20000000019"/>
+      <nd ref="20000000020"/>
+      <nd ref="20000000021"/>
+      <nd ref="20000000022"/>
+      <nd ref="20000000023"/>
+      <nd ref="20000000024"/>
+      <nd ref="20000000025"/>
+      <nd ref="20000000026"/>
+      <nd ref="20000000027"/>
+      <nd ref="20000000028"/>
+      <nd ref="20000000029"/>
+      <nd ref="20000000030"/>
+      <nd ref="20000000031"/>
+      <nd ref="20000000032"/>
+      <nd ref="20000000033"/>
+      <nd ref="20000000034"/>
+      <nd ref="20000000035"/>
+      <nd ref="20000000036"/>
+      <nd ref="20000000037"/>
+      <nd ref="20000000038"/>
+      <nd ref="20000000039"/>
+      <nd ref="20000000040"/>
+      <nd ref="20000000041"/>
+      <nd ref="20000000042"/>
+      <nd ref="20000000043"/>
+      <nd ref="20000000044"/>
+      <nd ref="20000000045"/>
+      <nd ref="20000000046"/>
+      <nd ref="20000000047"/>
+      <nd ref="20000000048"/>
+      <nd ref="20000000000"/>
+      <tag k="historic" v="fort"/>
+    </way>
+  </create>
+  <modify>
+    <!-- 078 Harihar: both ponds and the ruins drawn about 65 m north of where Esri World Imagery has them; OSM's GPS-recorded path fits the imagery -->
+    <node id="12875098815" version="2" lat="19.9047670" lon="73.4717534"/>
+    <node id="12875098816" version="2" lat="19.9049146" lon="73.4718692"/>
+    <node id="12875098817" version="2" lat="19.9049286" lon="73.4719047"/>
+    <node id="12875098818" version="2" lat="19.9048935" lon="73.4719775"/>
+    <node id="12875098819" version="2" lat="19.9047969" lon="73.4719906"/>
+    <node id="12875098820" version="2" lat="19.9047459" lon="73.4719364"/>
+    <node id="12875098821" version="2" lat="19.9047091" lon="73.4718673"/>
+    <node id="12875098822" version="2" lat="19.9047161" lon="73.4717889"/>
+    <node id="12875098823" version="2" lat="19.9051494" lon="73.4745101"/>
+    <node id="12875098824" version="2" lat="19.9051605" lon="73.4745691"/>
+    <node id="12875098825" version="2" lat="19.9051413" lon="73.4746334"/>
+    <node id="12875098826" version="2" lat="19.9051091" lon="73.4746259"/>
+    <node id="12875098827" version="2" lat="19.9050899" lon="73.4745015"/>
+    <node id="12875098828" version="2" lat="19.9049878" lon="73.4741313"/>
+    <node id="12875098829" version="2" lat="19.9049465" lon="73.4741474"/>
+    <node id="12875098830" version="2" lat="19.9049636" lon="73.4742353"/>
+    <node id="12875098831" version="2" lat="19.9050181" lon="73.4742139"/>
+  </modify>
+  <create>
+    <!-- 078 Harihar: the rim of the top, traced on Esri World Imagery; OSM maps no walls -->
+    <node id="20000000050" version="1" lat="19.905785" lon="73.469708"/>
+    <node id="20000000051" version="1" lat="19.905872" lon="73.469964"/>
+    <node id="20000000052" version="1" lat="19.905763" lon="73.470197"/>
+    <node id="20000000053" version="1" lat="19.905632" lon="73.470313"/>
+    <node id="20000000054" version="1" lat="19.905850" lon="73.470616"/>
+    <node id="20000000055" version="1" lat="19.905828" lon="73.470895"/>
+    <node id="20000000056" version="1" lat="19.905697" lon="73.471128"/>
+    <node id="20000000057" version="1" lat="19.905706" lon="73.471407"/>
+    <node id="20000000058" version="1" lat="19.905610" lon="73.471570"/>
+    <node id="20000000059" version="1" lat="19.905610" lon="73.471919"/>
+    <node id="20000000060" version="1" lat="19.905579" lon="73.472291"/>
+    <node id="20000000061" version="1" lat="19.905478" lon="73.472664"/>
+    <node id="20000000062" version="1" lat="19.905456" lon="73.472989"/>
+    <node id="20000000063" version="1" lat="19.905451" lon="73.472953"/>
+    <node id="20000000064" version="1" lat="19.905389" lon="73.473228"/>
+    <node id="20000000065" version="1" lat="19.905404" lon="73.473669"/>
+    <node id="20000000066" version="1" lat="19.905487" lon="73.474165"/>
+    <node id="20000000067" version="1" lat="19.905508" lon="73.474496"/>
+    <node id="20000000068" version="1" lat="19.905544" lon="73.474882"/>
+    <node id="20000000069" version="1" lat="19.905466" lon="73.475130"/>
+    <node id="20000000070" version="1" lat="19.905233" lon="73.475102"/>
+    <node id="20000000071" version="1" lat="19.905000" lon="73.474827"/>
+    <node id="20000000072" version="1" lat="19.904819" lon="73.474441"/>
+    <node id="20000000073" version="1" lat="19.904637" lon="73.474055"/>
+    <node id="20000000074" version="1" lat="19.904456" lon="73.473780"/>
+    <node id="20000000075" version="1" lat="19.904274" lon="73.473449"/>
+    <node id="20000000076" version="1" lat="19.904145" lon="73.473063"/>
+    <node id="20000000077" version="1" lat="19.903963" lon="73.472732"/>
+    <node id="20000000078" version="1" lat="19.903782" lon="73.472346"/>
+    <node id="20000000079" version="1" lat="19.903808" lon="73.472181"/>
+    <node id="20000000080" version="1" lat="19.903837" lon="73.471965"/>
+    <node id="20000000081" version="1" lat="19.904078" lon="73.471686"/>
+    <node id="20000000082" version="1" lat="19.904144" lon="73.471500"/>
+    <node id="20000000083" version="1" lat="19.904384" lon="73.471267"/>
+    <node id="20000000084" version="1" lat="19.904581" lon="73.471081"/>
+    <node id="20000000085" version="1" lat="19.904822" lon="73.470941"/>
+    <node id="20000000086" version="1" lat="19.905041" lon="73.470755"/>
+    <node id="20000000087" version="1" lat="19.905172" lon="73.470523"/>
+    <node id="20000000088" version="1" lat="19.905260" lon="73.470197"/>
+    <node id="20000000089" version="1" lat="19.905435" lon="73.469917"/>
+    <node id="20000000090" version="1" lat="19.905566" lon="73.469731"/>
+    <way id="20000000091" version="1">
+      <nd ref="20000000050"/>
+      <nd ref="20000000051"/>
+      <nd ref="20000000052"/>
+      <nd ref="20000000053"/>
+      <nd ref="20000000054"/>
+      <nd ref="20000000055"/>
+      <nd ref="20000000056"/>
+      <nd ref="20000000057"/>
+      <nd ref="20000000058"/>
+      <nd ref="20000000059"/>
+      <nd ref="20000000060"/>
+      <nd ref="20000000061"/>
+      <nd ref="20000000062"/>
+      <nd ref="20000000063"/>
+      <nd ref="20000000064"/>
+      <nd ref="20000000065"/>
+      <nd ref="20000000066"/>
+      <nd ref="20000000067"/>
+      <nd ref="20000000068"/>
+      <nd ref="20000000069"/>
+      <nd ref="20000000070"/>
+      <nd ref="20000000071"/>
+      <nd ref="20000000072"/>
+      <nd ref="20000000073"/>
+      <nd ref="20000000074"/>
+      <nd ref="20000000075"/>
+      <nd ref="20000000076"/>
+      <nd ref="20000000077"/>
+      <nd ref="20000000078"/>
+      <nd ref="20000000079"/>
+      <nd ref="20000000080"/>
+      <nd ref="20000000081"/>
+      <nd ref="20000000082"/>
+      <nd ref="20000000083"/>
+      <nd ref="20000000084"/>
+      <nd ref="20000000085"/>
+      <nd ref="20000000086"/>
+      <nd ref="20000000087"/>
+      <nd ref="20000000088"/>
+      <nd ref="20000000089"/>
+      <nd ref="20000000090"/>
+      <nd ref="20000000050"/>
+      <tag k="historic" v="fort"/>
+    </way>
+  </create>
+  <create>
+    <!-- 078 Harihar: the footpath from OSM's path past the pond to the top, on Esri World Imagery -->
+    <node id="20000000092" version="1" lat="19.904975" lon="73.471826"/>
+    <node id="20000000093" version="1" lat="19.904931" lon="73.471989"/>
+    <node id="20000000094" version="1" lat="19.904831" lon="73.472105"/>
+    <node id="20000000095" version="1" lat="19.904734" lon="73.472477"/>
+    <node id="20000000096" version="1" lat="19.904844" lon="73.472757"/>
+    <node id="20000000097" version="1" lat="19.904922" lon="73.473201"/>
+    <node id="20000000098" version="1" lat="19.904896" lon="73.473394"/>
+    <node id="20000000099" version="1" lat="19.904793" lon="73.473603"/>
+    <node id="20000000101" version="1" lat="19.904960" lon="73.473810"/>
+    <way id="20000000100" version="1">
+      <nd ref="13920751727"/>
+      <nd ref="20000000092"/>
+      <nd ref="20000000093"/>
+      <nd ref="20000000094"/>
+      <nd ref="20000000095"/>
+      <nd ref="20000000096"/>
+      <nd ref="20000000097"/>
+      <nd ref="20000000098"/>
+      <nd ref="20000000099"/>
+      <nd ref="20000000101"/>
+      <tag k="highway" v="path"/>
+    </way>
+  </create>
+  <create>
+    <!-- 223 Sinhagad: the ridge part of the trail from Atekar Vasti, 10-25 m off the path Esri World Imagery shows -->
+    <node id="20000000102" version="1" lat="18.374829" lon="73.765784"/>
+    <node id="20000000103" version="1" lat="18.374679" lon="73.765658"/>
+    <node id="20000000104" version="1" lat="18.374469" lon="73.765563"/>
+    <node id="20000000105" version="1" lat="18.374332" lon="73.765405"/>
+    <node id="20000000106" version="1" lat="18.374260" lon="73.765184"/>
+    <node id="20000000107" version="1" lat="18.374200" lon="73.764932"/>
+    <node id="20000000108" version="1" lat="18.374122" lon="73.764743"/>
+    <node id="20000000109" version="1" lat="18.373990" lon="73.764585"/>
+    <node id="20000000110" version="1" lat="18.373841" lon="73.764459"/>
+    <node id="20000000111" version="1" lat="18.373631" lon="73.764396"/>
+    <node id="20000000112" version="1" lat="18.373481" lon="73.764301"/>
+    <node id="20000000113" version="1" lat="18.373302" lon="73.764143"/>
+    <node id="20000000114" version="1" lat="18.373092" lon="73.764017"/>
+    <node id="20000000115" version="1" lat="18.372882" lon="73.763828"/>
+    <node id="20000000116" version="1" lat="18.372703" lon="73.763765"/>
+    <node id="20000000117" version="1" lat="18.372553" lon="73.763670"/>
+    <node id="20000000118" version="1" lat="18.372403" lon="73.763575"/>
+    <node id="20000000119" version="1" lat="18.372164" lon="73.763512"/>
+    <node id="20000000120" version="1" lat="18.372036" lon="73.763502"/>
+    <node id="20000000121" version="1" lat="18.371827" lon="73.763388"/>
+    <node id="20000000122" version="1" lat="18.371707" lon="73.763167"/>
+    <node id="20000000123" version="1" lat="18.371587" lon="73.763073"/>
+    <node id="20000000124" version="1" lat="18.371347" lon="73.763060"/>
+    <node id="20000000125" version="1" lat="18.371108" lon="73.762883"/>
+    <node id="20000000126" version="1" lat="18.370928" lon="73.762663"/>
+    <node id="20000000127" version="1" lat="18.370808" lon="73.762505"/>
+    <node id="20000000128" version="1" lat="18.370629" lon="73.762536"/>
+    <node id="20000000129" version="1" lat="18.370329" lon="73.762442"/>
+    <node id="20000000130" version="1" lat="18.370090" lon="73.762284"/>
+    <node id="20000000131" version="1" lat="18.369880" lon="73.762126"/>
+    <node id="20000000132" version="1" lat="18.369731" lon="73.761968"/>
+    <node id="20000000133" version="1" lat="18.369581" lon="73.761842"/>
+    <node id="20000000134" version="1" lat="18.369401" lon="73.761653"/>
+    <node id="20000000135" version="1" lat="18.369251" lon="73.761432"/>
+    <node id="20000000136" version="1" lat="18.369072" lon="73.761369"/>
+    <node id="20000000137" version="1" lat="18.368922" lon="73.761293"/>
+    <node id="20000000138" version="1" lat="18.368682" lon="73.761243"/>
+    <node id="20000000139" version="1" lat="18.368563" lon="73.761211"/>
+  </create>
+  <modify>
+    <way id="856781948" version="4">
+      <nd ref="1401279768"/>
+      <nd ref="20000000102"/>
+      <nd ref="20000000103"/>
+      <nd ref="20000000104"/>
+      <nd ref="20000000105"/>
+      <nd ref="20000000106"/>
+      <nd ref="20000000107"/>
+      <nd ref="20000000108"/>
+      <nd ref="20000000109"/>
+      <nd ref="20000000110"/>
+      <nd ref="20000000111"/>
+      <nd ref="20000000112"/>
+      <nd ref="20000000113"/>
+      <nd ref="20000000114"/>
+      <nd ref="20000000115"/>
+      <nd ref="20000000116"/>
+      <nd ref="20000000117"/>
+      <nd ref="20000000118"/>
+      <nd ref="20000000119"/>
+      <nd ref="20000000120"/>
+      <nd ref="20000000121"/>
+      <nd ref="20000000122"/>
+      <nd ref="20000000123"/>
+      <nd ref="20000000124"/>
+      <nd ref="20000000125"/>
+      <nd ref="20000000126"/>
+      <nd ref="20000000127"/>
+      <nd ref="20000000128"/>
+      <nd ref="20000000129"/>
+      <nd ref="20000000130"/>
+      <nd ref="20000000131"/>
+      <nd ref="20000000132"/>
+      <nd ref="20000000133"/>
+      <nd ref="20000000134"/>
+      <nd ref="20000000135"/>
+      <nd ref="20000000136"/>
+      <nd ref="20000000137"/>
+      <nd ref="20000000138"/>
+      <nd ref="20000000139"/>
+      <nd ref="1401279540"/>
+      <nd ref="1401279473"/>
+      <nd ref="1401279414"/>
+      <nd ref="1401279342"/>
+      <nd ref="1401279990"/>
+      <nd ref="8023868518"/>
+      <nd ref="8023868519"/>
+      <nd ref="8023868520"/>
+      <nd ref="8023868521"/>
+      <nd ref="1401279962"/>
+      <nd ref="8023868523"/>
+      <nd ref="8023868522"/>
+      <nd ref="1401279944"/>
+      <nd ref="8023868524"/>
+      <nd ref="1401279774"/>
+      <nd ref="8023868525"/>
+      <nd ref="8023868526"/>
+      <nd ref="1401279916"/>
+      <nd ref="1401279717"/>
+      <nd ref="8023868527"/>
+      <nd ref="8023868528"/>
+      <nd ref="1401279523"/>
+      <nd ref="8023868529"/>
+      <nd ref="8023868530"/>
+      <nd ref="1401279759"/>
+      <nd ref="1401279281"/>
+      <nd ref="1401279492"/>
+      <nd ref="1401279500"/>
+      <nd ref="1401279762"/>
+      <nd ref="8023868531"/>
+      <nd ref="8023868532"/>
+      <nd ref="1401279471"/>
+      <nd ref="8023868533"/>
+      <nd ref="8023868534"/>
+      <nd ref="8023868535"/>
+      <nd ref="8023868538"/>
+      <nd ref="1401279453"/>
+      <nd ref="8023868536"/>
+      <nd ref="8023868537"/>
+      <nd ref="1401279461"/>
+      <nd ref="8023868539"/>
+      <nd ref="1401279312"/>
+      <nd ref="1401279862"/>
+      <nd ref="1401279437"/>
+      <nd ref="1401279509"/>
+      <nd ref="1401279865"/>
+      <nd ref="8023868544"/>
+      <nd ref="1401279921"/>
+      <nd ref="8023868540"/>
+      <nd ref="8023868541"/>
+      <nd ref="8023868543"/>
+      <nd ref="1401279986"/>
+      <nd ref="8023868542"/>
+      <nd ref="1401279595"/>
+      <tag k="foot" v="yes"/>
+      <tag k="highway" v="path"/>
+      <tag k="name" v="Sinhagad Trail"/>
+      <tag k="route" v="hiking"/>
+      <tag k="type" v="route"/>
+    </way>
+  </modify>
+  <create>
+    <!-- 190 Rajgad: the walls round Balekilla and all three machis, traced on Esri World Imagery; OSM's fort way holds Balekilla alone -->
+    <node id="20000000140" version="1" lat="18.252032" lon="73.683333"/>
+    <node id="20000000141" version="1" lat="18.251870" lon="73.683545"/>
+    <node id="20000000142" version="1" lat="18.251838" lon="73.683800"/>
+    <node id="20000000143" version="1" lat="18.251653" lon="73.684012"/>
+    <node id="20000000144" version="1" lat="18.251467" lon="73.684267"/>
+    <node id="20000000145" version="1" lat="18.251330" lon="73.683927"/>
+    <node id="20000000146" version="1" lat="18.250806" lon="73.683817"/>
+    <node id="20000000147" version="1" lat="18.250548" lon="73.683477"/>
+    <node id="20000000148" version="1" lat="18.250202" lon="73.683460"/>
+    <node id="20000000149" version="1" lat="18.249758" lon="73.683291"/>
+    <node id="20000000150" version="1" lat="18.249315" lon="73.683138"/>
+    <node id="20000000151" version="1" lat="18.248952" lon="73.682994"/>
+    <node id="20000000152" version="1" lat="18.248589" lon="73.682951"/>
+    <node id="20000000153" version="1" lat="18.248307" lon="73.682968"/>
+    <node id="20000000154" version="1" lat="18.247357" lon="73.683115"/>
+    <node id="20000000155" version="1" lat="18.246758" lon="73.683431"/>
+    <node id="20000000156" version="1" lat="18.246339" lon="73.683777"/>
+    <node id="20000000157" version="1" lat="18.246429" lon="73.684061"/>
+    <node id="20000000158" version="1" lat="18.246531" lon="73.684313"/>
+    <node id="20000000159" version="1" lat="18.246429" lon="73.684471"/>
+    <node id="20000000160" version="1" lat="18.246219" lon="73.684313"/>
+    <node id="20000000161" version="1" lat="18.246129" lon="73.683935"/>
+    <node id="20000000162" version="1" lat="18.245620" lon="73.683967"/>
+    <node id="20000000163" version="1" lat="18.245021" lon="73.684093"/>
+    <node id="20000000164" version="1" lat="18.244303" lon="73.684282"/>
+    <node id="20000000165" version="1" lat="18.243914" lon="73.684692"/>
+    <node id="20000000166" version="1" lat="18.243554" lon="73.685228"/>
+    <node id="20000000167" version="1" lat="18.242905" lon="73.686271"/>
+    <node id="20000000168" version="1" lat="18.242421" lon="73.686695"/>
+    <node id="20000000169" version="1" lat="18.241707" lon="73.687023"/>
+    <node id="20000000170" version="1" lat="18.241638" lon="73.687362"/>
+    <node id="20000000171" version="1" lat="18.241938" lon="73.688090"/>
+    <node id="20000000172" version="1" lat="18.241707" lon="73.689060"/>
+    <node id="20000000173" version="1" lat="18.241477" lon="73.690030"/>
+    <node id="20000000174" version="1" lat="18.241615" lon="73.690515"/>
+    <node id="20000000175" version="1" lat="18.241523" lon="73.691364"/>
+    <node id="20000000176" version="1" lat="18.241431" lon="73.692091"/>
+    <node id="20000000177" version="1" lat="18.241293" lon="73.692819"/>
+    <node id="20000000178" version="1" lat="18.241097" lon="73.693547"/>
+    <node id="20000000179" version="1" lat="18.240867" lon="73.694153"/>
+    <node id="20000000180" version="1" lat="18.240671" lon="73.694177"/>
+    <node id="20000000181" version="1" lat="18.240579" lon="73.693547"/>
+    <node id="20000000182" version="1" lat="18.240751" lon="73.692819"/>
+    <node id="20000000183" version="1" lat="18.241039" lon="73.692091"/>
+    <node id="20000000184" version="1" lat="18.241097" lon="73.691364"/>
+    <node id="20000000185" version="1" lat="18.241097" lon="73.690515"/>
+    <node id="20000000186" version="1" lat="18.241016" lon="73.689666"/>
+    <node id="20000000187" version="1" lat="18.240924" lon="73.688939"/>
+    <node id="20000000188" version="1" lat="18.240751" lon="73.688090"/>
+    <node id="20000000189" version="1" lat="18.240487" lon="73.687483"/>
+    <node id="20000000190" version="1" lat="18.240003" lon="73.687180"/>
+    <node id="20000000191" version="1" lat="18.239715" lon="73.686635"/>
+    <node id="20000000192" version="1" lat="18.239830" lon="73.686368"/>
+    <node id="20000000193" version="1" lat="18.240348" lon="73.686331"/>
+    <node id="20000000194" version="1" lat="18.241409" lon="73.686220"/>
+    <node id="20000000195" version="1" lat="18.242607" lon="73.685874"/>
+    <node id="20000000196" version="1" lat="18.243266" lon="73.685275"/>
+    <node id="20000000197" version="1" lat="18.243955" lon="73.684297"/>
+    <node id="20000000198" version="1" lat="18.243943" lon="73.683052"/>
+    <node id="20000000199" version="1" lat="18.244243" lon="73.682737"/>
+    <node id="20000000200" version="1" lat="18.244482" lon="73.682548"/>
+    <node id="20000000201" version="1" lat="18.244453" lon="73.681917"/>
+    <node id="20000000202" version="1" lat="18.244512" lon="73.681413"/>
+    <node id="20000000203" version="1" lat="18.244416" lon="73.680441"/>
+    <node id="20000000204" version="1" lat="18.244596" lon="73.679653"/>
+    <node id="20000000205" version="1" lat="18.244072" lon="73.679180"/>
+    <node id="20000000206" version="1" lat="18.243578" lon="73.678234"/>
+    <node id="20000000207" version="1" lat="18.243174" lon="73.677131"/>
+    <node id="20000000208" version="1" lat="18.242874" lon="73.676342"/>
+    <node id="20000000209" version="1" lat="18.242575" lon="73.675554"/>
+    <node id="20000000210" version="1" lat="18.242275" lon="73.675160"/>
+    <node id="20000000211" version="1" lat="18.241751" lon="73.674608"/>
+    <node id="20000000212" version="1" lat="18.241078" lon="73.673662"/>
+    <node id="20000000213" version="1" lat="18.240479" lon="73.672874"/>
+    <node id="20000000214" version="1" lat="18.239880" lon="73.672086"/>
+    <node id="20000000215" version="1" lat="18.239955" lon="73.671692"/>
+    <node id="20000000216" version="1" lat="18.240179" lon="73.671850"/>
+    <node id="20000000217" version="1" lat="18.240703" lon="73.672559"/>
+    <node id="20000000218" version="1" lat="18.241527" lon="73.673505"/>
+    <node id="20000000219" version="1" lat="18.242201" lon="73.674419"/>
+    <node id="20000000220" version="1" lat="18.242575" lon="73.674845"/>
+    <node id="20000000221" version="1" lat="18.243069" lon="73.675239"/>
+    <node id="20000000222" version="1" lat="18.243174" lon="73.675869"/>
+    <node id="20000000223" version="1" lat="18.243473" lon="73.676658"/>
+    <node id="20000000224" version="1" lat="18.244147" lon="73.677288"/>
+    <node id="20000000225" version="1" lat="18.244596" lon="73.677919"/>
+    <node id="20000000226" version="1" lat="18.244671" lon="73.678549"/>
+    <node id="20000000227" version="1" lat="18.244821" lon="73.679180"/>
+    <node id="20000000228" version="1" lat="18.245120" lon="73.679810"/>
+    <node id="20000000229" version="1" lat="18.245569" lon="73.680599"/>
+    <node id="20000000230" version="1" lat="18.246393" lon="73.681229"/>
+    <node id="20000000231" version="1" lat="18.247291" lon="73.681939"/>
+    <node id="20000000232" version="1" lat="18.248267" lon="73.682230"/>
+    <node id="20000000233" version="1" lat="18.248372" lon="73.681763"/>
+    <node id="20000000234" version="1" lat="18.248629" lon="73.681508"/>
+    <node id="20000000235" version="1" lat="18.248887" lon="73.681890"/>
+    <node id="20000000236" version="1" lat="18.249154" lon="73.682289"/>
+    <node id="20000000237" version="1" lat="18.249516" lon="73.682544"/>
+    <node id="20000000238" version="1" lat="18.249919" lon="73.682612"/>
+    <node id="20000000239" version="1" lat="18.250403" lon="73.682654"/>
+    <node id="20000000240" version="1" lat="18.251048" lon="73.682713"/>
+    <node id="20000000241" version="1" lat="18.251491" lon="73.682824"/>
+    <node id="20000000242" version="1" lat="18.251814" lon="73.683036"/>
+    <way id="20000000243" version="1">
+      <nd ref="20000000140"/>
+      <nd ref="20000000141"/>
+      <nd ref="20000000142"/>
+      <nd ref="20000000143"/>
+      <nd ref="20000000144"/>
+      <nd ref="20000000145"/>
+      <nd ref="20000000146"/>
+      <nd ref="20000000147"/>
+      <nd ref="20000000148"/>
+      <nd ref="20000000149"/>
+      <nd ref="20000000150"/>
+      <nd ref="20000000151"/>
+      <nd ref="20000000152"/>
+      <nd ref="20000000153"/>
+      <nd ref="20000000154"/>
+      <nd ref="20000000155"/>
+      <nd ref="20000000156"/>
+      <nd ref="20000000157"/>
+      <nd ref="20000000158"/>
+      <nd ref="20000000159"/>
+      <nd ref="20000000160"/>
+      <nd ref="20000000161"/>
+      <nd ref="20000000162"/>
+      <nd ref="20000000163"/>
+      <nd ref="20000000164"/>
+      <nd ref="20000000165"/>
+      <nd ref="20000000166"/>
+      <nd ref="20000000167"/>
+      <nd ref="20000000168"/>
+      <nd ref="20000000169"/>
+      <nd ref="20000000170"/>
+      <nd ref="20000000171"/>
+      <nd ref="20000000172"/>
+      <nd ref="20000000173"/>
+      <nd ref="20000000174"/>
+      <nd ref="20000000175"/>
+      <nd ref="20000000176"/>
+      <nd ref="20000000177"/>
+      <nd ref="20000000178"/>
+      <nd ref="20000000179"/>
+      <nd ref="20000000180"/>
+      <nd ref="20000000181"/>
+      <nd ref="20000000182"/>
+      <nd ref="20000000183"/>
+      <nd ref="20000000184"/>
+      <nd ref="20000000185"/>
+      <nd ref="20000000186"/>
+      <nd ref="20000000187"/>
+      <nd ref="20000000188"/>
+      <nd ref="20000000189"/>
+      <nd ref="20000000190"/>
+      <nd ref="20000000191"/>
+      <nd ref="20000000192"/>
+      <nd ref="20000000193"/>
+      <nd ref="20000000194"/>
+      <nd ref="20000000195"/>
+      <nd ref="20000000196"/>
+      <nd ref="20000000197"/>
+      <nd ref="20000000198"/>
+      <nd ref="20000000199"/>
+      <nd ref="20000000200"/>
+      <nd ref="20000000201"/>
+      <nd ref="20000000202"/>
+      <nd ref="20000000203"/>
+      <nd ref="20000000204"/>
+      <nd ref="20000000205"/>
+      <nd ref="20000000206"/>
+      <nd ref="20000000207"/>
+      <nd ref="20000000208"/>
+      <nd ref="20000000209"/>
+      <nd ref="20000000210"/>
+      <nd ref="20000000211"/>
+      <nd ref="20000000212"/>
+      <nd ref="20000000213"/>
+      <nd ref="20000000214"/>
+      <nd ref="20000000215"/>
+      <nd ref="20000000216"/>
+      <nd ref="20000000217"/>
+      <nd ref="20000000218"/>
+      <nd ref="20000000219"/>
+      <nd ref="20000000220"/>
+      <nd ref="20000000221"/>
+      <nd ref="20000000222"/>
+      <nd ref="20000000223"/>
+      <nd ref="20000000224"/>
+      <nd ref="20000000225"/>
+      <nd ref="20000000226"/>
+      <nd ref="20000000227"/>
+      <nd ref="20000000228"/>
+      <nd ref="20000000229"/>
+      <nd ref="20000000230"/>
+      <nd ref="20000000231"/>
+      <nd ref="20000000232"/>
+      <nd ref="20000000233"/>
+      <nd ref="20000000234"/>
+      <nd ref="20000000235"/>
+      <nd ref="20000000236"/>
+      <nd ref="20000000237"/>
+      <nd ref="20000000238"/>
+      <nd ref="20000000239"/>
+      <nd ref="20000000240"/>
+      <nd ref="20000000241"/>
+      <nd ref="20000000242"/>
+      <nd ref="20000000140"/>
+      <tag k="historic" v="fort"/>
+    </way>
+  </create>
+  <modify>
+    <!-- 190 Rajgad: Balekilla's tanks, ruins, gate and peak, all drawn about 25 m south of where Esri World Imagery has them -->
+    <node id="1065083092" version="4" lat="18.2454523" lon="73.6827853">
+      <tag k="ele" v="1324"/>
+      <tag k="name" v="Rajgad"/>
+      <tag k="name:hi" v="राजगड"/>
+      <tag k="name:mr" v="राजगड"/>
+      <tag k="natural" v="peak"/>
+    </node>
+    <node id="9705260480" version="4" lat="18.2460727" lon="73.6824945"/>
+    <node id="9705260481" version="4" lat="18.2461170" lon="73.6824818"/>
+    <node id="9705260482" version="4" lat="18.2461208" lon="73.6825468"/>
+    <node id="9705260483" version="4" lat="18.2461035" lon="73.6825867"/>
+    <node id="9705260484" version="4" lat="18.2460641" lon="73.6826079"/>
+    <node id="9705260485" version="4" lat="18.2460124" lon="73.6826602"/>
+    <node id="9705260486" version="4" lat="18.2459461" lon="73.6826901"/>
+    <node id="9705260487" version="4" lat="18.2458925" lon="73.6827061"/>
+    <node id="9705260488" version="4" lat="18.2458600" lon="73.6827027"/>
+    <node id="9705260489" version="4" lat="18.2458656" lon="73.6826739"/>
+    <node id="9705260490" version="4" lat="18.2459461" lon="73.6826153"/>
+    <node id="9705260491" version="4" lat="18.2460218" lon="73.6825505"/>
+    <node id="10589204476" version="3" lat="18.2461117" lon="73.6823865"/>
+    <node id="10589204477" version="3" lat="18.2461091" lon="73.6823969"/>
+    <node id="10589204478" version="3" lat="18.2461081" lon="73.6824126"/>
+    <node id="10589204479" version="3" lat="18.2461056" lon="73.6824170"/>
+    <node id="10589204480" version="3" lat="18.2460973" lon="73.6824250"/>
+    <node id="10589204481" version="3" lat="18.2460833" lon="73.6824485"/>
+    <node id="10589204482" version="3" lat="18.2460785" lon="73.6824515"/>
+    <node id="10589204483" version="3" lat="18.2460636" lon="73.6824545"/>
+    <node id="10589204484" version="3" lat="18.2460556" lon="73.6824612"/>
+    <node id="10589204485" version="3" lat="18.2460502" lon="73.6824629"/>
+    <node id="10589204486" version="3" lat="18.2460139" lon="73.6824582"/>
+    <node id="10589204487" version="3" lat="18.2460094" lon="73.6824559"/>
+    <node id="10589204488" version="3" lat="18.2460056" lon="73.6824522"/>
+    <node id="10589204489" version="3" lat="18.2460050" lon="73.6824475"/>
+    <node id="10589204490" version="3" lat="18.2460063" lon="73.6824428"/>
+    <node id="10589204491" version="3" lat="18.2460091" lon="73.6824384"/>
+    <node id="10589204492" version="3" lat="18.2460282" lon="73.6824207"/>
+    <node id="10589204493" version="3" lat="18.2460327" lon="73.6824183"/>
+    <node id="10589204494" version="3" lat="18.2460397" lon="73.6824103"/>
+    <node id="10589204495" version="3" lat="18.2460512" lon="73.6823908"/>
+    <node id="10589204496" version="3" lat="18.2460521" lon="73.6823858"/>
+    <node id="10589204497" version="3" lat="18.2460492" lon="73.6823442"/>
+    <node id="10589204498" version="3" lat="18.2460534" lon="73.6823174"/>
+    <node id="10589204499" version="3" lat="18.2460601" lon="73.6823030"/>
+    <node id="10589204500" version="3" lat="18.2460674" lon="73.6822953"/>
+    <node id="10589204501" version="3" lat="18.2460766" lon="73.6822892"/>
+    <node id="10589204502" version="3" lat="18.2461136" lon="73.6822899"/>
+    <node id="10589204503" version="3" lat="18.2461336" lon="73.6823228"/>
+    <node id="10589204504" version="3" lat="18.2461336" lon="73.6823288"/>
+    <node id="10589204705" version="3" lat="18.2461308" lon="73.6823392"/>
+    <node id="10589204706" version="3" lat="18.2461234" lon="73.6823533"/>
+    <node id="10589204707" version="3" lat="18.2461177" lon="73.6823737"/>
+    <node id="10589204708" version="3" lat="18.2458759" lon="73.6827058"/>
+    <node id="10589204709" version="3" lat="18.2458568" lon="73.6826799"/>
+    <node id="10589204710" version="3" lat="18.2458505" lon="73.6826856"/>
+    <node id="10589204711" version="3" lat="18.2458511" lon="73.6826937"/>
+    <node id="10589204712" version="3" lat="18.2459148" lon="73.6827011"/>
+    <node id="10589204713" version="3" lat="18.2460489" lon="73.6826313"/>
+    <node id="10589204714" version="3" lat="18.2460469" lon="73.6826166"/>
+    <node id="10589204715" version="3" lat="18.2460976" lon="73.6824805"/>
+    <node id="10589204716" version="3" lat="18.2461211" lon="73.6825113"/>
+    <node id="13299351893" version="2" lat="18.2457994" lon="73.6817078"/>
+    <node id="13299351894" version="2" lat="18.2457955" lon="73.6817558"/>
+    <node id="13299351895" version="2" lat="18.2457399" lon="73.6817574"/>
+    <node id="13299351896" version="2" lat="18.2457430" lon="73.6817062"/>
+    <node id="13299351897" version="2" lat="18.2457909" lon="73.6816338"/>
+    <node id="13299351898" version="2" lat="18.2458055" lon="73.6816899"/>
+    <node id="13299351899" version="2" lat="18.2457554" lon="73.6816989"/>
+    <node id="13299351900" version="2" lat="18.2457283" lon="73.6816501"/>
+    <node id="13299455301" version="2" lat="18.2457577" lon="73.6815793"/>
+    <node id="13299455302" version="2" lat="18.2457847" lon="73.6816102"/>
+    <node id="13299455303" version="2" lat="18.2457368" lon="73.6816395"/>
+    <node id="13299455304" version="2" lat="18.2457067" lon="73.6816078"/>
+    <node id="13299455305" version="2" lat="18.2462209" lon="73.6824031"/>
+    <node id="13299455306" version="2" lat="18.2462109" lon="73.6824475"/>
+    <node id="13299455307" version="2" lat="18.2461659" lon="73.6824518"/>
+    <node id="13299455308" version="2" lat="18.2461846" lon="73.6823926"/>
+    <node id="13299455309" version="2" lat="18.2462229" lon="73.6824654"/>
+    <node id="13299455310" version="2" lat="18.2462066" lon="73.6825166"/>
+    <node id="13299455311" version="2" lat="18.2461526" lon="73.6825036"/>
+    <node id="13299455312" version="2" lat="18.2461680" lon="73.6824581"/>
+    <node id="13299455313" version="2" lat="18.2458698" lon="73.6819971"/>
+    <node id="13299455314" version="2" lat="18.2457165" lon="73.6820008"/>
+    <node id="13299455315" version="2" lat="18.2456673" lon="73.6824741"/>
+    <node id="13299455316" version="2" lat="18.2458277" lon="73.6824790"/>
+    <node id="13299455317" version="2" lat="18.2457813" lon="73.6822214">
+      <tag k="name" v="Chatrapati Shivaji Maharaj's Rajwada"/>
+      <tag k="name:mr" v="छत्रपति शिवाजी महाराजांचा राजवाड़ा"/>
+      <tag k="tourism" v="attraction"/>
+    </node>
+    <node id="13299455319" version="2" lat="18.2455696" lon="73.6813068"/>
+    <node id="13299455320" version="2" lat="18.2457045" lon="73.6812601"/>
+    <node id="13299455321" version="2" lat="18.2458535" lon="73.6815235"/>
+    <node id="13299455322" version="2" lat="18.2457204" lon="73.6815590"/>
+    <node id="13299455323" version="2" lat="18.2464407" lon="73.6821941"/>
+    <node id="13299455324" version="2" lat="18.2464265" lon="73.6822782"/>
+    <node id="13299455325" version="2" lat="18.2462278" lon="73.6822464"/>
+    <node id="13299455326" version="2" lat="18.2462385" lon="73.6821679"/>
+    <node id="13299455327" version="2" lat="18.2464105" lon="73.6823379"/>
+    <node id="13299455328" version="2" lat="18.2463946" lon="73.6823846"/>
+    <node id="13299455329" version="2" lat="18.2462580" lon="73.6823809"/>
+    <node id="13299455330" version="2" lat="18.2462580" lon="73.6823062"/>
+    <node id="13299455331" version="2" lat="18.2456017" lon="73.6823244"/>
+    <node id="13299455332" version="2" lat="18.2455871" lon="73.6823829"/>
+    <node id="13299455333" version="2" lat="18.2454899" lon="73.6823663"/>
+    <node id="13299455334" version="2" lat="18.2455046" lon="73.6823053"/>
+    <node id="13299455335" version="2" lat="18.2454019" lon="73.6830749">
+      <tag k="historic" v="city_gate"/>
+      <tag k="name" v="Balekilla maha darwaja"/>
+      <tag k="name:mr" v="बालेकिल्ला महादरवाजा"/>
+    </node>
+    <node id="13299455336" version="2" lat="18.2455196" lon="73.6829493"/>
+    <node id="13299455337" version="2" lat="18.2455053" lon="73.6829857"/>
+    <node id="13299455338" version="2" lat="18.2454620" lon="73.6829707"/>
+    <node id="13299455339" version="2" lat="18.2454748" lon="73.6829256"/>
+  </modify>
+  <create>
+    <!-- 173 Panhala: the south edge of the wall line, which cut across the plateau up to 120 m inside the cliff, on Esri World Imagery -->
+    <node id="20000000244" version="1" lat="16.805684" lon="74.108384"/>
+    <node id="20000000245" version="1" lat="16.805240" lon="74.108721"/>
+    <node id="20000000246" version="1" lat="16.804878" lon="74.109058"/>
+    <node id="20000000247" version="1" lat="16.804636" lon="74.109395"/>
+    <node id="20000000248" version="1" lat="16.804354" lon="74.109731"/>
+    <node id="20000000249" version="1" lat="16.804233" lon="74.110321"/>
+    <node id="20000000250" version="1" lat="16.804152" lon="74.110826"/>
+    <node id="20000000251" version="1" lat="16.803950" lon="74.111416"/>
+    <node id="20000000252" version="1" lat="16.803749" lon="74.111837"/>
+    <node id="20000000253" version="1" lat="16.803426" lon="74.112258"/>
+    <node id="20000000254" version="1" lat="16.803225" lon="74.112679"/>
+    <node id="20000000255" version="1" lat="16.803023" lon="74.113184"/>
+    <node id="20000000256" version="1" lat="16.802741" lon="74.113605"/>
+    <node id="20000000257" version="1" lat="16.802661" lon="74.113816"/>
+    <node id="20000000258" version="1" lat="16.802378" lon="74.114111"/>
+  </create>
+  <modify>
+    <way id="120880303" version="6">
+      <nd ref="1354334820"/>
+      <nd ref="1354334762"/>
+      <nd ref="1354334771"/>
+      <nd ref="1354334789"/>
+      <nd ref="1354334816"/>
+      <nd ref="1354334855"/>
+      <nd ref="1354334791"/>
+      <nd ref="1354334812"/>
+      <nd ref="1354334792"/>
+      <nd ref="1354334760"/>
+      <nd ref="1354334826"/>
+      <nd ref="1354334867"/>
+      <nd ref="1354334819"/>
+      <nd ref="1354334804"/>
+      <nd ref="1354334836"/>
+      <nd ref="1354334798"/>
+      <nd ref="1354334769"/>
+      <nd ref="1354334758"/>
+      <nd ref="1354334788"/>
+      <nd ref="1354334811"/>
+      <nd ref="1354334857"/>
+      <nd ref="1354334800"/>
+      <nd ref="1354334790"/>
+      <nd ref="1354334802"/>
+      <nd ref="1354334822"/>
+      <nd ref="1354334834"/>
+      <nd ref="20000000244"/>
+      <nd ref="20000000245"/>
+      <nd ref="20000000246"/>
+      <nd ref="20000000247"/>
+      <nd ref="20000000248"/>
+      <nd ref="20000000249"/>
+      <nd ref="20000000250"/>
+      <nd ref="20000000251"/>
+      <nd ref="20000000252"/>
+      <nd ref="20000000253"/>
+      <nd ref="20000000254"/>
+      <nd ref="20000000255"/>
+      <nd ref="20000000256"/>
+      <nd ref="20000000257"/>
+      <nd ref="20000000258"/>
+      <nd ref="1354334851"/>
+      <nd ref="1354334863"/>
+      <nd ref="1354334859"/>
+      <nd ref="1354334853"/>
+      <nd ref="1354334871"/>
+      <nd ref="1354334858"/>
+      <nd ref="1354334820"/>
+      <tag k="heritage:operator" v="whc"/>
+      <tag k="heritage:website" v="https://whc.unesco.org/en/list/1739"/>
+      <tag k="historic" v="fort"/>
+      <tag k="name" v="पन्हाळा"/>
+      <tag k="name:en" v="Panhala Fort"/>
+      <tag k="name:hi" v="पन्हाला दुर्ग"/>
+      <tag k="name:mr" v="पंहाळगड"/>
+      <tag k="ref:whc" v="1739-009"/>
+      <tag k="ruins" v="yes"/>
+      <tag k="whc:criteria" v="(iv)(vi)"/>
+      <tag k="whc:inscription_date" v="2025"/>
+      <tag k="wikidata" v="Q7131008"/>
+      <tag k="wikimedia_commons" v="Category:Panhala Fort"/>
+      <tag k="wikipedia" v="en:Panhala Fort"/>
+    </way>
+  </modify>
+  <create>
+    <!-- Shivneri: the east cliff edge, traced on Esri World Imagery; OSM's line was up to 25 m outside it -->
+    <node id="20000000259" version="1" lat="19.196893" lon="73.860313"/>
+    <node id="20000000260" version="1" lat="19.197204" lon="73.860302"/>
+    <node id="20000000261" version="1" lat="19.197723" lon="73.860253"/>
+    <node id="20000000262" version="1" lat="19.198085" lon="73.860280"/>
+    <node id="20000000263" version="1" lat="19.198707" lon="73.860291"/>
+    <node id="20000000264" version="1" lat="19.199044" lon="73.860280"/>
+    <node id="20000000265" version="1" lat="19.199485" lon="73.860215"/>
+    <node id="20000000266" version="1" lat="19.199899" lon="73.860171"/>
+    <node id="20000000267" version="1" lat="19.200210" lon="73.860105"/>
+  </create>
+  <modify>
+    <way id="198116052" version="4">
+      <nd ref="2082964097"/>
+      <nd ref="2082963579"/>
+      <nd ref="2082964395"/>
+      <nd ref="2082963624"/>
+      <nd ref="2082963607"/>
+      <nd ref="2082964211"/>
+      <nd ref="2082964188"/>
+      <nd ref="2082964164"/>
+      <nd ref="2082964648"/>
+      <nd ref="2082964114"/>
+      <nd ref="2082964129"/>
+      <nd ref="2082964491"/>
+      <nd ref="2082964509"/>
+      <nd ref="2082963939"/>
+      <nd ref="2082963962"/>
+      <nd ref="2082964244"/>
+      <nd ref="2082963931"/>
+      <nd ref="2082963972"/>
+      <nd ref="2082963479"/>
+      <nd ref="2082963521"/>
+      <nd ref="2082963557"/>
+      <nd ref="2082964628"/>
+      <nd ref="2082963952"/>
+      <nd ref="2082963530"/>
+      <nd ref="2082963471"/>
+      <nd ref="2082964613"/>
+      <nd ref="2082964657"/>
+      <nd ref="2082963744"/>
+      <nd ref="2082963665"/>
+      <nd ref="2082963918"/>
+      <nd ref="2082963700"/>
+      <nd ref="2082964061"/>
+      <nd ref="11590932571"/>
+      <nd ref="11590932570"/>
+      <nd ref="11590932569"/>
+      <nd ref="11590921668"/>
+      <nd ref="11590921667"/>
+      <nd ref="11590921666"/>
+      <nd ref="11590921665"/>
+      <nd ref="20000000259"/>
+      <nd ref="20000000260"/>
+      <nd ref="20000000261"/>
+      <nd ref="20000000262"/>
+      <nd ref="20000000263"/>
+      <nd ref="20000000264"/>
+      <nd ref="20000000265"/>
+      <nd ref="20000000266"/>
+      <nd ref="20000000267"/>
+      <nd ref="11590921663"/>
+      <nd ref="11590921662"/>
+      <nd ref="11590921661"/>
+      <nd ref="11590921660"/>
+      <nd ref="11590921659"/>
+      <nd ref="5341337104"/>
+      <nd ref="5341337103"/>
+      <nd ref="5341337102"/>
+      <nd ref="5341337101"/>
+      <nd ref="5341337100"/>
+      <nd ref="5341337099"/>
+      <nd ref="5341337098"/>
+      <nd ref="5341337097"/>
+      <nd ref="5341337096"/>
+      <nd ref="5341337095"/>
+      <nd ref="5341337094"/>
+      <nd ref="5341337093"/>
+      <nd ref="5341337092"/>
+      <nd ref="5341337091"/>
+      <nd ref="5341337090"/>
+      <nd ref="5341337089"/>
+      <nd ref="5341337088"/>
+      <nd ref="5341337087"/>
+      <nd ref="5341337086"/>
+      <nd ref="5341337085"/>
+      <nd ref="5341337084"/>
+      <nd ref="5341337083"/>
+      <nd ref="5341337082"/>
+      <nd ref="5341337081"/>
+      <nd ref="5341337080"/>
+      <nd ref="5341337079"/>
+      <nd ref="5341337078"/>
+      <nd ref="5341337077"/>
+      <nd ref="5341337076"/>
+      <nd ref="5341337075"/>
+      <nd ref="5341337074"/>
+      <nd ref="5341337073"/>
+      <nd ref="5341337072"/>
+      <nd ref="5341337071"/>
+      <nd ref="5341337070"/>
+      <nd ref="5341337069"/>
+      <nd ref="5341337068"/>
+      <nd ref="5341337067"/>
+      <nd ref="5341337066"/>
+      <nd ref="5341337065"/>
+      <nd ref="5341337064"/>
+      <nd ref="5341337063"/>
+      <nd ref="5341337062"/>
+      <nd ref="5341337061"/>
+      <nd ref="5341337060"/>
+      <nd ref="5341337059"/>
+      <nd ref="2082964097"/>
+      <tag k="heritage:operator" v="whc"/>
+      <tag k="heritage:website" v="https://whc.unesco.org/en/list/1739"/>
+      <tag k="historic" v="fort"/>
+      <tag k="name" v="शिवनेरी"/>
+      <tag k="name:en" v="Shivneri Fort"/>
+      <tag k="ref:whc" v="1739-002"/>
+      <tag k="whc:criteria" v="(iv)(vi)"/>
+      <tag k="whc:inscription_date" v="2025"/>
+      <tag k="wikidata" v="Q3520074"/>
+      <tag k="wikimedia_commons" v="Category:Shivneri Fort"/>
+      <tag k="wikipedia" v="en:Shivneri fort"/>
+    </way>
+  </modify>
+  <modify>
+    <!-- Malanggad: outline and tanks moved 28 m east, to where Esri World Imagery shows the tanks and the ridge -->
+    <node id="2712539765" version="2" lat="19.1103863" lon="73.1789860"/>
+    <node id="2712539766" version="2" lat="19.1103812" lon="73.1787526"/>
+    <node id="2712539767" version="2" lat="19.1103761" lon="73.1784710"/>
+    <node id="2712539768" version="2" lat="19.1103710" lon="73.1782913"/>
+    <node id="2712539769" version="2" lat="19.1105003" lon="73.1781920"/>
+    <node id="2712539770" version="2" lat="19.1107183" lon="73.1781035"/>
+    <node id="2712539771" version="2" lat="19.1109489" lon="73.1782028"/>
+    <node id="2712539772" version="2" lat="19.1112784" lon="73.1783878"/>
+    <node id="2712539773" version="2" lat="19.1116256" lon="73.1786131"/>
+    <node id="2712539774" version="2" lat="19.1119449" lon="73.1787687"/>
+    <node id="2712539775" version="2" lat="19.1119322" lon="73.1789135"/>
+    <node id="2712539776" version="2" lat="19.1120818" lon="73.1789538"/>
+    <node id="2712539777" version="2" lat="19.1122186" lon="73.1789337"/>
+    <node id="2712539778" version="2" lat="19.1124999" lon="73.1790597"/>
+    <node id="2712539779" version="2" lat="19.1127229" lon="73.1791455"/>
+    <node id="2712539780" version="2" lat="19.1132704" lon="73.1791858"/>
+    <node id="2712539781" version="2" lat="19.1137443" lon="73.1791938"/>
+    <node id="2712539782" version="2" lat="19.1141219" lon="73.1792716"/>
+    <node id="2712539783" version="2" lat="19.1145084" lon="73.1793279"/>
+    <node id="2712539784" version="2" lat="19.1147061" lon="73.1793494"/>
+    <node id="2712539785" version="2" lat="19.1149671" lon="73.1792528"/>
+    <node id="2712539786" version="2" lat="19.1153447" lon="73.1791590"/>
+    <node id="2712539787" version="2" lat="19.1156108" lon="73.1791804"/>
+    <node id="2712539788" version="2" lat="19.1157375" lon="73.1791536"/>
+    <node id="2712539789" version="2" lat="19.1160695" lon="73.1791107"/>
+    <node id="2712539790" version="2" lat="19.1159200" lon="73.1791938"/>
+    <node id="2712539791" version="2" lat="19.1155424" lon="73.1793548"/>
+    <node id="2712539792" version="2" lat="19.1151724" lon="73.1794218"/>
+    <node id="2712539793" version="2" lat="19.1149950" lon="73.1794540"/>
+    <node id="2712539794" version="2" lat="19.1146338" lon="73.1794835"/>
+    <node id="2712539795" version="2" lat="19.1144057" lon="73.1795291"/>
+    <node id="2712539796" version="2" lat="19.1142359" lon="73.1794781"/>
+    <node id="2712539797" version="2" lat="19.1140180" lon="73.1793856"/>
+    <node id="2712539798" version="2" lat="19.1137227" lon="73.1793360"/>
+    <node id="2712539799" version="2" lat="19.1134053" lon="73.1792817"/>
+    <node id="2712539800" version="2" lat="19.1131430" lon="73.1792616"/>
+    <node id="2712539801" version="2" lat="19.1130695" lon="73.1792548"/>
+    <node id="2712539802" version="2" lat="19.1128135" lon="73.1792320"/>
+    <node id="2712539803" version="2" lat="19.1127362" lon="73.1792267"/>
+    <node id="2712539804" version="2" lat="19.1124385" lon="73.1792133"/>
+    <node id="2712539805" version="2" lat="19.1120703" lon="73.1791596"/>
+    <node id="2712539806" version="2" lat="19.1114342" lon="73.1791274"/>
+    <node id="2712539807" version="2" lat="19.1106840" lon="73.1790416"/>
+    <node id="2712541614" version="2" lat="19.1110756" lon="73.1784502"/>
+    <node id="2712541616" version="2" lat="19.1110452" lon="73.1784931"/>
+    <node id="2712541618" version="2" lat="19.1109502" lon="73.1784220"/>
+    <node id="2712541620" version="2" lat="19.1107918" lon="73.1783965"/>
+    <node id="2712541622" version="2" lat="19.1108336" lon="73.1783429"/>
+    <node id="2712541624" version="2" lat="19.1109451" lon="73.1783563"/>
+    <node id="2712541626" version="2" lat="19.1110300" lon="73.1783925"/>
+    <node id="2712541695" version="2" lat="19.1113848" lon="73.1785400"/>
+    <node id="2712541696" version="2" lat="19.1111960" lon="73.1785119"/>
+    <node id="2712541697" version="2" lat="19.1111808" lon="73.1785736"/>
+    <node id="2712541698" version="2" lat="19.1112353" lon="73.1786299"/>
+    <node id="2712541699" version="2" lat="19.1113595" lon="73.1786366"/>
+  </modify>
+  <modify>
+    <!-- Malanggad: the ridge path moved 28 m east with the tanks, onto the crest on Esri World Imagery -->
+    <node id="4369128035" version="2" lat="19.1106024" lon="73.1782556"/>
+    <node id="4369128036" version="2" lat="19.1108457" lon="73.1782663"/>
+    <node id="4369128037" version="2" lat="19.1110130" lon="73.1783468"/>
+    <node id="4369128038" version="2" lat="19.1112614" lon="73.1783951"/>
+    <node id="4369128039" version="2" lat="19.1115858" lon="73.1786901"/>
+    <node id="4369128040" version="2" lat="19.1118341" lon="73.1789047"/>
+    <node id="4369128041" version="2" lat="19.1124779" lon="73.1791032"/>
+    <node id="4369128042" version="2" lat="19.1130303" lon="73.1791836"/>
+    <node id="4369128043" version="2" lat="19.1138667" lon="73.1792909"/>
+    <node id="4369128044" version="2" lat="19.1144597" lon="73.1793982"/>
+    <node id="4369128047" version="2" lat="19.1151795" lon="73.1793285"/>
+    <node id="4369128054" version="2" lat="19.1156559" lon="73.1792051"/>
+    <node id="4369128055" version="2" lat="19.1162337" lon="73.1789315"/>
+    <node id="4369128057" version="2" lat="19.1165531" lon="73.1786365"/>
+  </modify>
+  <create>
+    <!-- Torna: walls of the main fort and Zunzar machi, traced on Esri World Imagery -->
+    <node id="20000000268" version="1" lat="18.277018" lon="73.620881"/>
+    <node id="20000000269" version="1" lat="18.276928" lon="73.621063"/>
+    <node id="20000000270" version="1" lat="18.276894" lon="73.621317"/>
+    <node id="20000000271" version="1" lat="18.276928" lon="73.621681"/>
+    <node id="20000000272" version="1" lat="18.276984" lon="73.622045"/>
+    <node id="20000000273" version="1" lat="18.277067" lon="73.622373"/>
+    <node id="20000000274" version="1" lat="18.277260" lon="73.622409"/>
+    <node id="20000000275" version="1" lat="18.277350" lon="73.622554"/>
+    <node id="20000000276" version="1" lat="18.277315" lon="73.622773"/>
+    <node id="20000000277" version="1" lat="18.277571" lon="73.622918"/>
+    <node id="20000000278" version="1" lat="18.277813" lon="73.623064"/>
+    <node id="20000000279" version="1" lat="18.277930" lon="73.623246"/>
+    <node id="20000000280" version="1" lat="18.277882" lon="73.623355"/>
+    <node id="20000000281" version="1" lat="18.277606" lon="73.623500"/>
+    <node id="20000000282" version="1" lat="18.277384" lon="73.623719"/>
+    <node id="20000000283" version="1" lat="18.277191" lon="73.623850"/>
+    <node id="20000000284" version="1" lat="18.277053" lon="73.624010"/>
+    <node id="20000000285" version="1" lat="18.276901" lon="73.624228"/>
+    <node id="20000000286" version="1" lat="18.276811" lon="73.624519"/>
+    <node id="20000000287" version="1" lat="18.276782" lon="73.625142"/>
+    <node id="20000000288" version="1" lat="18.276863" lon="73.625651"/>
+    <node id="20000000289" version="1" lat="18.276903" lon="73.626160"/>
+    <node id="20000000290" version="1" lat="18.276839" lon="73.626542"/>
+    <node id="20000000291" version="1" lat="18.276863" lon="73.626967"/>
+    <node id="20000000292" version="1" lat="18.276798" lon="73.626925"/>
+    <node id="20000000293" version="1" lat="18.276726" lon="73.626245"/>
+    <node id="20000000294" version="1" lat="18.276645" lon="73.625821"/>
+    <node id="20000000295" version="1" lat="18.276645" lon="73.625311"/>
+    <node id="20000000296" version="1" lat="18.276597" lon="73.624760"/>
+    <node id="20000000297" version="1" lat="18.276465" lon="73.624519"/>
+    <node id="20000000298" version="1" lat="18.276258" lon="73.624083"/>
+    <node id="20000000299" version="1" lat="18.276154" lon="73.623719"/>
+    <node id="20000000300" version="1" lat="18.275947" lon="73.623428"/>
+    <node id="20000000301" version="1" lat="18.275705" lon="73.623355"/>
+    <node id="20000000302" version="1" lat="18.275533" lon="73.623137"/>
+    <node id="20000000303" version="1" lat="18.275222" lon="73.622918"/>
+    <node id="20000000304" version="1" lat="18.274911" lon="73.622664"/>
+    <node id="20000000305" version="1" lat="18.274855" lon="73.622482"/>
+    <node id="20000000306" version="1" lat="18.274738" lon="73.622118"/>
+    <node id="20000000307" version="1" lat="18.274579" lon="73.621900"/>
+    <node id="20000000308" version="1" lat="18.274600" lon="73.621608"/>
+    <node id="20000000309" version="1" lat="18.274392" lon="73.621317"/>
+    <node id="20000000310" version="1" lat="18.274427" lon="73.621157"/>
+    <node id="20000000311" version="1" lat="18.274634" lon="73.621172"/>
+    <node id="20000000312" version="1" lat="18.274911" lon="73.621259"/>
+    <node id="20000000313" version="1" lat="18.275256" lon="73.621259"/>
+    <node id="20000000314" version="1" lat="18.275533" lon="73.621208"/>
+    <node id="20000000315" version="1" lat="18.275878" lon="73.621172"/>
+    <node id="20000000316" version="1" lat="18.276293" lon="73.621099"/>
+    <node id="20000000317" version="1" lat="18.276638" lon="73.621026"/>
+    <way id="20000000318" version="1">
+      <nd ref="20000000268"/>
+      <nd ref="20000000269"/>
+      <nd ref="20000000270"/>
+      <nd ref="20000000271"/>
+      <nd ref="20000000272"/>
+      <nd ref="20000000273"/>
+      <nd ref="20000000274"/>
+      <nd ref="20000000275"/>
+      <nd ref="20000000276"/>
+      <nd ref="20000000277"/>
+      <nd ref="20000000278"/>
+      <nd ref="20000000279"/>
+      <nd ref="20000000280"/>
+      <nd ref="20000000281"/>
+      <nd ref="20000000282"/>
+      <nd ref="20000000283"/>
+      <nd ref="20000000284"/>
+      <nd ref="20000000285"/>
+      <nd ref="20000000286"/>
+      <nd ref="20000000287"/>
+      <nd ref="20000000288"/>
+      <nd ref="20000000289"/>
+      <nd ref="20000000290"/>
+      <nd ref="20000000291"/>
+      <nd ref="20000000292"/>
+      <nd ref="20000000293"/>
+      <nd ref="20000000294"/>
+      <nd ref="20000000295"/>
+      <nd ref="20000000296"/>
+      <nd ref="20000000297"/>
+      <nd ref="20000000298"/>
+      <nd ref="20000000299"/>
+      <nd ref="20000000300"/>
+      <nd ref="20000000301"/>
+      <nd ref="20000000302"/>
+      <nd ref="20000000303"/>
+      <nd ref="20000000304"/>
+      <nd ref="20000000305"/>
+      <nd ref="20000000306"/>
+      <nd ref="20000000307"/>
+      <nd ref="20000000308"/>
+      <nd ref="20000000309"/>
+      <nd ref="20000000310"/>
+      <nd ref="20000000311"/>
+      <nd ref="20000000312"/>
+      <nd ref="20000000313"/>
+      <nd ref="20000000314"/>
+      <nd ref="20000000315"/>
+      <nd ref="20000000316"/>
+      <nd ref="20000000317"/>
+      <nd ref="20000000268"/>
+      <tag k="historic" v="fort"/>
+      <tag k="name" v="Torna Fort"/>
+      <tag k="source" v="Esri World Imagery"/>
+    </way>
+  </create>
+  <create>
+    <!-- Ratangad: the plateau's rim, traced on Esri World Imagery -->
+    <node id="20000000319" version="1" lat="19.503726" lon="73.701183"/>
+    <node id="20000000320" version="1" lat="19.503844" lon="73.700663"/>
+    <node id="20000000321" version="1" lat="19.503844" lon="73.700196"/>
+    <node id="20000000322" version="1" lat="19.503579" lon="73.699936"/>
+    <node id="20000000323" version="1" lat="19.503041" lon="73.700144"/>
+    <node id="20000000324" version="1" lat="19.502503" lon="73.700508"/>
+    <node id="20000000325" version="1" lat="19.501964" lon="73.700767"/>
+    <node id="20000000326" version="1" lat="19.501328" lon="73.701027"/>
+    <node id="20000000327" version="1" lat="19.500789" lon="73.701079"/>
+    <node id="20000000328" version="1" lat="19.500202" lon="73.701027"/>
+    <node id="20000000329" version="1" lat="19.499615" lon="73.700975"/>
+    <node id="20000000330" version="1" lat="19.498929" lon="73.701027"/>
+    <node id="20000000331" version="1" lat="19.498489" lon="73.701183"/>
+    <node id="20000000332" version="1" lat="19.498244" lon="73.701754"/>
+    <node id="20000000333" version="1" lat="19.497902" lon="73.702481"/>
+    <node id="20000000334" version="1" lat="19.497657" lon="73.703104"/>
+    <node id="20000000335" version="1" lat="19.497579" lon="73.703623"/>
+    <node id="20000000336" version="1" lat="19.497676" lon="73.704142"/>
+    <node id="20000000337" version="1" lat="19.497637" lon="73.704662"/>
+    <node id="20000000338" version="1" lat="19.497755" lon="73.705181"/>
+    <node id="20000000339" version="1" lat="19.498048" lon="73.705181"/>
+    <node id="20000000340" version="1" lat="19.498538" lon="73.704765"/>
+    <node id="20000000341" version="1" lat="19.499027" lon="73.704350"/>
+    <node id="20000000342" version="1" lat="19.499517" lon="73.703935"/>
+    <node id="20000000343" version="1" lat="19.499908" lon="73.703623"/>
+    <node id="20000000344" version="1" lat="19.500496" lon="73.703208"/>
+    <node id="20000000345" version="1" lat="19.500985" lon="73.703000"/>
+    <node id="20000000346" version="1" lat="19.501573" lon="73.702844"/>
+    <node id="20000000347" version="1" lat="19.502160" lon="73.702533"/>
+    <node id="20000000348" version="1" lat="19.502503" lon="73.702273"/>
+    <node id="20000000349" version="1" lat="19.502894" lon="73.701961"/>
+    <node id="20000000350" version="1" lat="19.503237" lon="73.701546"/>
+    <node id="20000000351" version="1" lat="19.503482" lon="73.701338"/>
+    <way id="20000000352" version="1">
+      <nd ref="20000000319"/>
+      <nd ref="20000000320"/>
+      <nd ref="20000000321"/>
+      <nd ref="20000000322"/>
+      <nd ref="20000000323"/>
+      <nd ref="20000000324"/>
+      <nd ref="20000000325"/>
+      <nd ref="20000000326"/>
+      <nd ref="20000000327"/>
+      <nd ref="20000000328"/>
+      <nd ref="20000000329"/>
+      <nd ref="20000000330"/>
+      <nd ref="20000000331"/>
+      <nd ref="20000000332"/>
+      <nd ref="20000000333"/>
+      <nd ref="20000000334"/>
+      <nd ref="20000000335"/>
+      <nd ref="20000000336"/>
+      <nd ref="20000000337"/>
+      <nd ref="20000000338"/>
+      <nd ref="20000000339"/>
+      <nd ref="20000000340"/>
+      <nd ref="20000000341"/>
+      <nd ref="20000000342"/>
+      <nd ref="20000000343"/>
+      <nd ref="20000000344"/>
+      <nd ref="20000000345"/>
+      <nd ref="20000000346"/>
+      <nd ref="20000000347"/>
+      <nd ref="20000000348"/>
+      <nd ref="20000000349"/>
+      <nd ref="20000000350"/>
+      <nd ref="20000000351"/>
+      <nd ref="20000000319"/>
+      <tag k="historic" v="fort"/>
+      <tag k="name" v="Ratangad"/>
+      <tag k="source" v="Esri World Imagery"/>
+    </way>
+  </create>
+  <create>
+    <!-- Vijaydurg: OSM's outer wall lines joined into one ring; they fit Esri World Imagery -->
+    <way id="20000000353" version="1">
+      <nd ref="1288240191"/>
+      <nd ref="1288240187"/>
+      <nd ref="1288239888"/>
+      <nd ref="1288240254"/>
+      <nd ref="1288239966"/>
+      <nd ref="1288239945"/>
+      <nd ref="1288240327"/>
+      <nd ref="1288240123"/>
+      <nd ref="1288239837"/>
+      <nd ref="1288239855"/>
+      <nd ref="1288240207"/>
+      <nd ref="1288239917"/>
+      <nd ref="1288240291"/>
+      <nd ref="1288240264"/>
+      <nd ref="1288239973"/>
+      <nd ref="1288239804"/>
+      <nd ref="1288240144"/>
+      <nd ref="1288240129"/>
+      <nd ref="1288239840"/>
+      <nd ref="1288240190"/>
+      <nd ref="1288239899"/>
+      <nd ref="1288239881"/>
+      <nd ref="1288240253"/>
+      <nd ref="1288239964"/>
+      <nd ref="1288239790"/>
+      <nd ref="1288240319"/>
+      <nd ref="1288240117"/>
+      <nd ref="1288239835"/>
+      <nd ref="1288240183"/>
+      <nd ref="1288240165"/>
+      <nd ref="1288239871"/>
+      <nd ref="1288240232"/>
+      <nd ref="1288239942"/>
+      <nd ref="1288239921"/>
+      <nd ref="1288240293"/>
+      <nd ref="1288239998"/>
+      <nd ref="1288239820"/>
+      <nd ref="1288239805"/>
+      <nd ref="1288240145"/>
+      <nd ref="1288239859"/>
+      <nd ref="1288240208"/>
+      <nd ref="1288240160"/>
+      <nd ref="1288239868"/>
+      <nd ref="1288240229"/>
+      <nd ref="1288239938"/>
+      <nd ref="1288239913"/>
+      <nd ref="1288240286"/>
+      <nd ref="1288239994"/>
+      <nd ref="1288239817"/>
+      <nd ref="1288239801"/>
+      <nd ref="1288240141"/>
+      <nd ref="1288239852"/>
+      <nd ref="1288240204"/>
+      <nd ref="1288240189"/>
+      <nd ref="1288239896"/>
+      <nd ref="1288240261"/>
+      <nd ref="1288239970"/>
+      <nd ref="1288239962"/>
+      <nd ref="1288239789"/>
+      <nd ref="1288240127"/>
+      <nd ref="1288239839"/>
+      <nd ref="1288239834"/>
+      <nd ref="1288240156"/>
+      <nd ref="1288240139"/>
+      <nd ref="1288239850"/>
+      <nd ref="1288240202"/>
+      <nd ref="1288239906"/>
+      <nd ref="1288239891"/>
+      <nd ref="1288240256"/>
+      <nd ref="1288239819"/>
+      <nd ref="1288240234"/>
+      <nd ref="1288239876"/>
+      <nd ref="1288240171"/>
+      <nd ref="1288239823"/>
+      <nd ref="1288240158"/>
+      <nd ref="1288239815"/>
+      <nd ref="1288239991"/>
+      <nd ref="1288240284"/>
+      <nd ref="1288240277"/>
+      <nd ref="14298223807"/>
+      <nd ref="14298223806"/>
+      <nd ref="14298223805"/>
+      <nd ref="1288239987"/>
+      <nd ref="1288239967"/>
+      <nd ref="14298223804"/>
+      <nd ref="14298223803"/>
+      <nd ref="1288239797"/>
+      <nd ref="14298223800"/>
+      <nd ref="14298223799"/>
+      <nd ref="14298223798"/>
+      <nd ref="1288240133"/>
+      <nd ref="1288239849"/>
+      <nd ref="14298223801"/>
+      <nd ref="14298223802"/>
+      <nd ref="1288240203"/>
+      <nd ref="1288239909"/>
+      <nd ref="1288240283"/>
+      <nd ref="1288240258"/>
+      <nd ref="1288239969"/>
+      <nd ref="1288239799"/>
+      <nd ref="1288240140"/>
+      <nd ref="1288240125"/>
+      <nd ref="1288239838"/>
+      <nd ref="1288240188"/>
+      <nd ref="1288239893"/>
+      <nd ref="1288239880"/>
+      <nd ref="1288240236"/>
+      <nd ref="1288239948"/>
+      <nd ref="1288239788"/>
+      <nd ref="1288240314"/>
+      <nd ref="1288240106"/>
+      <nd ref="1288239830"/>
+      <nd ref="1288240181"/>
+      <nd ref="1288240119"/>
+      <nd ref="1288239836"/>
+      <nd ref="1288240185"/>
+      <nd ref="1288239883"/>
+      <nd ref="1288239873"/>
+      <nd ref="1288240233"/>
+      <nd ref="1288239944"/>
+      <nd ref="1288240323"/>
+      <nd ref="1288240295"/>
+      <nd ref="1288240010"/>
+      <nd ref="1288239821"/>
+      <nd ref="1288240167"/>
+      <nd ref="1288240147"/>
+      <nd ref="1288239860"/>
+      <nd ref="1288240209"/>
+      <nd ref="1288239924"/>
+      <nd ref="1288239901"/>
+      <nd ref="1288240266"/>
+      <nd ref="1288239975"/>
+      <nd ref="1288239806"/>
+      <nd ref="1288239791"/>
+      <nd ref="1288240131"/>
+      <nd ref="1288239847"/>
+      <nd ref="1288240191"/>
+      <tag k="historic" v="fort"/>
+      <tag k="name" v="Vijaydurg Fort"/>
+    </way>
+  </create>
+  <create>
+    <!-- 190 Rajgad: the Pali route's last climb, stairs, gate and wall-side path, up to 25 m off what Esri World Imagery shows -->
+    <node id="20000000354" version="1" lat="18.249056" lon="73.679479"/>
+    <node id="20000000355" version="1" lat="18.249010" lon="73.679679"/>
+    <node id="20000000356" version="1" lat="18.248972" lon="73.679819"/>
+    <node id="20000000357" version="1" lat="18.248953" lon="73.679899"/>
+    <node id="20000000358" version="1" lat="18.248896" lon="73.679940"/>
+    <node id="20000000359" version="1" lat="18.248915" lon="73.680020"/>
+    <node id="20000000360" version="1" lat="18.248831" lon="73.680040"/>
+    <node id="20000000361" version="1" lat="18.248896" lon="73.680100"/>
+    <node id="20000000362" version="1" lat="18.248831" lon="73.680160"/>
+    <node id="20000000363" version="1" lat="18.248801" lon="73.680280"/>
+    <node id="20000000364" version="1" lat="18.248915" lon="73.680520"/>
+    <node id="20000000365" version="1" lat="18.249048" lon="73.680640"/>
+    <node id="20000000366" version="1" lat="18.248983" lon="73.680712"/>
+    <node id="20000000367" version="1" lat="18.248934" lon="73.680840"/>
+    <node id="20000000368" version="1" lat="18.248858" lon="73.680792"/>
+    <node id="20000000369" version="1" lat="18.248793" lon="73.680920"/>
+    <node id="20000000370" version="1" lat="18.248763" lon="73.681048"/>
+    <node id="20000000371" version="1" lat="18.248592" lon="73.681080"/>
+    <node id="20000000372" version="1" lat="18.248421" lon="73.681180"/>
+    <node id="20000000373" version="1" lat="18.248307" lon="73.681232"/>
+    <node id="20000000374" version="1" lat="18.248212" lon="73.681220"/>
+    <node id="20000000375" version="1" lat="18.248193" lon="73.681352"/>
+    <node id="20000000376" version="1" lat="18.248364" lon="73.681352"/>
+    <node id="20000000377" version="1" lat="18.248516" lon="73.681300"/>
+    <node id="20000000378" version="1" lat="18.248698" lon="73.681220"/>
+    <node id="20000000379" version="1" lat="18.248858" lon="73.681520"/>
+    <node id="20000000380" version="1" lat="18.248676" lon="73.681368"/>
+    <node id="20000000381" version="1" lat="18.248581" lon="73.681620"/>
+    <node id="20000000382" version="1" lat="18.248668" lon="73.681688"/>
+    <node id="20000000383" version="1" lat="18.248736" lon="73.681840"/>
+    <node id="20000000384" version="1" lat="18.248793" lon="73.681980"/>
+    <node id="20000000385" version="1" lat="18.248907" lon="73.682072"/>
+    <node id="20000000386" version="1" lat="18.248877" lon="73.682128"/>
+    <node id="20000000387" version="1" lat="18.248972" lon="73.682240"/>
+    <node id="20000000388" version="1" lat="18.249105" lon="73.682360"/>
+    <node id="20000000389" version="1" lat="18.249219" lon="73.682520"/>
+    <node id="20000000390" version="1" lat="18.249352" lon="73.682640"/>
+    <node id="20000000391" version="1" lat="18.249409" lon="73.682740"/>
+    <node id="20000000392" version="1" lat="18.249352" lon="73.682812"/>
+  </create>
+  <modify>
+    <way id="1390919395" version="3">
+      <nd ref="12875060631"/>
+      <nd ref="12875060632"/>
+      <nd ref="12875060633"/>
+      <nd ref="12875060634"/>
+      <nd ref="12875060635"/>
+      <nd ref="12875060636"/>
+      <nd ref="12875060637"/>
+      <nd ref="12875060638"/>
+      <nd ref="12875060639"/>
+      <nd ref="12875060640"/>
+      <nd ref="12875060641"/>
+      <nd ref="12875060642"/>
+      <nd ref="12875060643"/>
+      <nd ref="12875060644"/>
+      <nd ref="12875060645"/>
+      <nd ref="12875060646"/>
+      <nd ref="12875060647"/>
+      <nd ref="12875060648"/>
+      <nd ref="12875060649"/>
+      <nd ref="12875060650"/>
+      <nd ref="12875060651"/>
+      <nd ref="12875060652"/>
+      <nd ref="12875060653"/>
+      <nd ref="12875060654"/>
+      <nd ref="12875060655"/>
+      <nd ref="12875060656"/>
+      <nd ref="12875060657"/>
+      <nd ref="12875060658"/>
+      <nd ref="12875060659"/>
+      <nd ref="12875060660"/>
+      <nd ref="12875060661"/>
+      <nd ref="12875060662"/>
+      <nd ref="12875060663"/>
+      <nd ref="12875060664"/>
+      <nd ref="12875060665"/>
+      <nd ref="12875060666"/>
+      <nd ref="12875060667"/>
+      <nd ref="12875060668"/>
+      <nd ref="12875060669"/>
+      <nd ref="12875060670"/>
+      <nd ref="12875060671"/>
+      <nd ref="12875060672"/>
+      <nd ref="12875060673"/>
+      <nd ref="12875060674"/>
+      <nd ref="12875060675"/>
+      <nd ref="12875060676"/>
+      <nd ref="12875060677"/>
+      <nd ref="12875060678"/>
+      <nd ref="12875060679"/>
+      <nd ref="12875060680"/>
+      <nd ref="12875060681"/>
+      <nd ref="12875060682"/>
+      <nd ref="12875060683"/>
+      <nd ref="12875060684"/>
+      <nd ref="12875060685"/>
+      <nd ref="12875060686"/>
+      <nd ref="12875060687"/>
+      <nd ref="12875060688"/>
+      <nd ref="12875060689"/>
+      <nd ref="12875060690"/>
+      <nd ref="12875060691"/>
+      <nd ref="12875060692"/>
+      <nd ref="12875060693"/>
+      <nd ref="12875060694"/>
+      <nd ref="12875060695"/>
+      <nd ref="12875060696"/>
+      <nd ref="12875060697"/>
+      <nd ref="20000000354"/>
+      <nd ref="20000000355"/>
+      <nd ref="20000000356"/>
+      <nd ref="20000000357"/>
+      <nd ref="20000000358"/>
+      <nd ref="20000000359"/>
+      <nd ref="20000000360"/>
+      <nd ref="20000000361"/>
+      <nd ref="20000000362"/>
+      <nd ref="20000000363"/>
+      <nd ref="20000000364"/>
+      <nd ref="20000000365"/>
+      <nd ref="20000000366"/>
+      <nd ref="20000000367"/>
+      <nd ref="20000000368"/>
+      <nd ref="20000000369"/>
+      <nd ref="20000000370"/>
+      <nd ref="20000000371"/>
+      <nd ref="20000000372"/>
+      <nd ref="20000000373"/>
+      <nd ref="20000000374"/>
+      <nd ref="20000000375"/>
+      <nd ref="20000000376"/>
+      <nd ref="20000000377"/>
+      <nd ref="20000000378"/>
+      <nd ref="20000000379"/>
+      <nd ref="20000000380"/>
+      <nd ref="20000000381"/>
+      <nd ref="20000000382"/>
+      <nd ref="20000000383"/>
+      <nd ref="20000000384"/>
+      <nd ref="20000000385"/>
+      <nd ref="20000000386"/>
+      <nd ref="20000000387"/>
+      <nd ref="20000000388"/>
+      <nd ref="20000000389"/>
+      <nd ref="20000000390"/>
+      <nd ref="20000000391"/>
+      <nd ref="20000000392"/>
+      <nd ref="12875064949"/>
+      <nd ref="8092887490"/>
+      <tag k="access" v="no"/>
+      <tag k="bicycle" v="no"/>
+      <tag k="foot" v="yes"/>
+      <tag k="horse" v="no"/>
+      <tag k="motor_vehicle" v="no"/>
+      <tag k="name" v="Rajmarg (Pali route)"/>
+      <tag k="surface" v="unpaved"/>
+    </way>
+  </modify>
+  <create>
+    <!-- 190 Rajgad: 170 m of the Gunjavane trail, up to 20 m off the path Esri World Imagery shows -->
+    <node id="20000000393" version="1" lat="18.253791" lon="73.690790"/>
+    <node id="20000000394" version="1" lat="18.253641" lon="73.690632"/>
+    <node id="20000000395" version="1" lat="18.253545" lon="73.690443"/>
+    <node id="20000000396" version="1" lat="18.253503" lon="73.690223"/>
+    <node id="20000000397" version="1" lat="18.253498" lon="73.690002"/>
+    <node id="20000000398" version="1" lat="18.253533" lon="73.689813"/>
+    <node id="20000000399" version="1" lat="18.253599" lon="73.689624"/>
+    <node id="20000000400" version="1" lat="18.253617" lon="73.689466"/>
+  </create>
+  <modify>
+    <way id="772034046" version="4">
+      <nd ref="7999950541"/>
+      <nd ref="7207265960"/>
+      <nd ref="7207265961"/>
+      <nd ref="7207265962"/>
+      <nd ref="7207265963"/>
+      <nd ref="7207265964"/>
+      <nd ref="7207265965"/>
+      <nd ref="7207265966"/>
+      <nd ref="7207265967"/>
+      <nd ref="7207265968"/>
+      <nd ref="7207265969"/>
+      <nd ref="7207265970"/>
+      <nd ref="7207265971"/>
+      <nd ref="7207265972"/>
+      <nd ref="7207265973"/>
+      <nd ref="7207265974"/>
+      <nd ref="7207265975"/>
+      <nd ref="7207265976"/>
+      <nd ref="7207265977"/>
+      <nd ref="7207265978"/>
+      <nd ref="7207265979"/>
+      <nd ref="7207265980"/>
+      <nd ref="7207265981"/>
+      <nd ref="7207265982"/>
+      <nd ref="7207265983"/>
+      <nd ref="7207265984"/>
+      <nd ref="7207293285"/>
+      <nd ref="7207293286"/>
+      <nd ref="7207293287"/>
+      <nd ref="7207293288"/>
+      <nd ref="7207293289"/>
+      <nd ref="7207293290"/>
+      <nd ref="7207293291"/>
+      <nd ref="7207293292"/>
+      <nd ref="7207293293"/>
+      <nd ref="7207293294"/>
+      <nd ref="7207293295"/>
+      <nd ref="7207293296"/>
+      <nd ref="7207293297"/>
+      <nd ref="7207293298"/>
+      <nd ref="7207293299"/>
+      <nd ref="7207293300"/>
+      <nd ref="7207293301"/>
+      <nd ref="7207293302"/>
+      <nd ref="7207293303"/>
+      <nd ref="7207293304"/>
+      <nd ref="7207293305"/>
+      <nd ref="7207293306"/>
+      <nd ref="7207293307"/>
+      <nd ref="7207293308"/>
+      <nd ref="7207293309"/>
+      <nd ref="7207293310"/>
+      <nd ref="7207293311"/>
+      <nd ref="7207293312"/>
+      <nd ref="7207293313"/>
+      <nd ref="7207293314"/>
+      <nd ref="7207293315"/>
+      <nd ref="7207293316"/>
+      <nd ref="7207293317"/>
+      <nd ref="7207293318"/>
+      <nd ref="7207293319"/>
+      <nd ref="7207293320"/>
+      <nd ref="7207293321"/>
+      <nd ref="7207293322"/>
+      <nd ref="7207293323"/>
+      <nd ref="7207293324"/>
+      <nd ref="7207293325"/>
+      <nd ref="7207293326"/>
+      <nd ref="7207293327"/>
+      <nd ref="7207293328"/>
+      <nd ref="7207293329"/>
+      <nd ref="7207293330"/>
+      <nd ref="7207293331"/>
+      <nd ref="7207293332"/>
+      <nd ref="7207293333"/>
+      <nd ref="7207293334"/>
+      <nd ref="7207293335"/>
+      <nd ref="7207293336"/>
+      <nd ref="7207293337"/>
+      <nd ref="7207293338"/>
+      <nd ref="7207293339"/>
+      <nd ref="7207293340"/>
+      <nd ref="7207293341"/>
+      <nd ref="7207293342"/>
+      <nd ref="7207293343"/>
+      <nd ref="7207293344"/>
+      <nd ref="7207293345"/>
+      <nd ref="7207293346"/>
+      <nd ref="7207293347"/>
+      <nd ref="7207293348"/>
+      <nd ref="7207293349"/>
+      <nd ref="7207293350"/>
+      <nd ref="7207293351"/>
+      <nd ref="7207293352"/>
+      <nd ref="7207293353"/>
+      <nd ref="7207293354"/>
+      <nd ref="7207293355"/>
+      <nd ref="7207293356"/>
+      <nd ref="7207293357"/>
+      <nd ref="7207293358"/>
+      <nd ref="7207293359"/>
+      <nd ref="7207293360"/>
+      <nd ref="7207293361"/>
+      <nd ref="7207293362"/>
+      <nd ref="7207293363"/>
+      <nd ref="7207293364"/>
+      <nd ref="7207293365"/>
+      <nd ref="7207293366"/>
+      <nd ref="7207293367"/>
+      <nd ref="7207293368"/>
+      <nd ref="7207293369"/>
+      <nd ref="7207293370"/>
+      <nd ref="7207293371"/>
+      <nd ref="7207293372"/>
+      <nd ref="7207293373"/>
+      <nd ref="7207293374"/>
+      <nd ref="7207293375"/>
+      <nd ref="7207293376"/>
+      <nd ref="7207293377"/>
+      <nd ref="7207293378"/>
+      <nd ref="7207293379"/>
+      <nd ref="7207293380"/>
+      <nd ref="7207293381"/>
+      <nd ref="7207293382"/>
+      <nd ref="7207293383"/>
+      <nd ref="7207293384"/>
+      <nd ref="7207293385"/>
+      <nd ref="7207293386"/>
+      <nd ref="7207293387"/>
+      <nd ref="7207293388"/>
+      <nd ref="7207293389"/>
+      <nd ref="7207293390"/>
+      <nd ref="7207293391"/>
+      <nd ref="7207293392"/>
+      <nd ref="7207293393"/>
+      <nd ref="7207293394"/>
+      <nd ref="7207293395"/>
+      <nd ref="7207293396"/>
+      <nd ref="20000000393"/>
+      <nd ref="20000000394"/>
+      <nd ref="20000000395"/>
+      <nd ref="20000000396"/>
+      <nd ref="20000000397"/>
+      <nd ref="20000000398"/>
+      <nd ref="20000000399"/>
+      <nd ref="20000000400"/>
+      <nd ref="7207293407"/>
+      <nd ref="7207293408"/>
+      <nd ref="7207293409"/>
+      <nd ref="7207293410"/>
+      <nd ref="7207293411"/>
+      <nd ref="7207293412"/>
+      <nd ref="7207293413"/>
+      <nd ref="7207293414"/>
+      <nd ref="7207293415"/>
+      <nd ref="7207293416"/>
+      <nd ref="7207293417"/>
+      <nd ref="7207293418"/>
+      <nd ref="7207293419"/>
+      <nd ref="7207293420"/>
+      <nd ref="7207293421"/>
+      <nd ref="7207293422"/>
+      <nd ref="7207293423"/>
+      <nd ref="7207293424"/>
+      <nd ref="7207293425"/>
+      <nd ref="7207293426"/>
+      <nd ref="7207293427"/>
+      <nd ref="7207293428"/>
+      <nd ref="7207293429"/>
+      <nd ref="7207293430"/>
+      <nd ref="7207293431"/>
+      <nd ref="7207293432"/>
+      <nd ref="7207293433"/>
+      <nd ref="7207293434"/>
+      <nd ref="7207293435"/>
+      <nd ref="7207293436"/>
+      <nd ref="7207293437"/>
+      <nd ref="7207293438"/>
+      <nd ref="7207293439"/>
+      <nd ref="7207293440"/>
+      <nd ref="7207293441"/>
+      <nd ref="7207293442"/>
+      <nd ref="7207293443"/>
+      <nd ref="7207293444"/>
+      <nd ref="7207293445"/>
+      <nd ref="7207293446"/>
+      <nd ref="7207293447"/>
+      <nd ref="7207293448"/>
+      <nd ref="7207293449"/>
+      <nd ref="7207293450"/>
+      <nd ref="7207293451"/>
+      <nd ref="7207293452"/>
+      <nd ref="7207293453"/>
+      <nd ref="7207293454"/>
+      <nd ref="7207293455"/>
+      <nd ref="7207293456"/>
+      <nd ref="7207293457"/>
+      <nd ref="7207293458"/>
+      <nd ref="7207293459"/>
+      <nd ref="7207293460"/>
+      <nd ref="7207293461"/>
+      <nd ref="7207293462"/>
+      <nd ref="7207293463"/>
+      <nd ref="7207293464"/>
+      <nd ref="7207293465"/>
+      <nd ref="7207293466"/>
+      <nd ref="7207293467"/>
+      <nd ref="7207293468"/>
+      <tag k="foot" v="yes"/>
+      <tag k="highway" v="path"/>
+      <tag k="name" v="Base to Rajgad"/>
+      <tag k="route" v="hiking"/>
+      <tag k="type" v="route"/>
+    </way>
+  </modify>
+  <modify>
+    <!-- 190 Rajgad: Padmavati machi's gate, pond, temple and ruins, 9 to 25 m south of where Esri World Imagery has them -->
+    <node id="9705260459" version="3" lat="18.2508888" lon="73.6829070"/>
+    <node id="9705260460" version="3" lat="18.2508970" lon="73.6830585"/>
+    <node id="9705260461" version="3" lat="18.2508103" lon="73.6830637"/>
+    <node id="9705260462" version="3" lat="18.2508021" lon="73.6829122"/>
+    <node id="9705260471" version="3" lat="18.2504180" lon="73.6827636"/>
+    <node id="9705260472" version="3" lat="18.2504102" lon="73.6831509"/>
+    <node id="9705260473" version="3" lat="18.2499878" lon="73.6831509"/>
+    <node id="9705260474" version="3" lat="18.2499606" lon="73.6830936"/>
+    <node id="9705260475" version="3" lat="18.2498457" lon="73.6830997"/>
+    <node id="9705260476" version="3" lat="18.2498632" lon="73.6827410"/>
+    <node id="9705260477" version="3" lat="18.2499898" lon="73.6826570"/>
+    <node id="9705260478" version="3" lat="18.2501591" lon="73.6826754"/>
+    <node id="9705260479" version="3" lat="18.2502973" lon="73.6827185"/>
+    <node id="9714647616" version="3" lat="18.2496625" lon="73.6827567"/>
+    <node id="9714664917" version="3" lat="18.2496383" lon="73.6827319"/>
+    <node id="9714664918" version="3" lat="18.2494836" lon="73.6826383"/>
+    <node id="9714664919" version="3" lat="18.2495573" lon="73.6825450"/>
+    <node id="9714664920" version="3" lat="18.2497759" lon="73.6826752"/>
+    <node id="9714664921" version="3" lat="18.2495959" lon="73.6827274"/>
+    <node id="9714664922" version="3" lat="18.2495805" lon="73.6827404"/>
+    <node id="9714664923" version="3" lat="18.2497139" lon="73.6825896"/>
+    <node id="9714664924" version="3" lat="18.2494731" lon="73.6825766"/>
+    <node id="9714664925" version="3" lat="18.2496185" lon="73.6827194"/>
+    <node id="9717291334" version="3" lat="18.2498898" lon="73.6827234"/>
+    <node id="9717291337" version="3" lat="18.2503722" lon="73.6827465"/>
+    <node id="12875048043" version="2" lat="18.2485600" lon="73.6816200">
+      <tag k="historic" v="city_gate"/>
+      <tag k="historic:civilization" v="medieval"/>
+      <tag k="name" v="Mahadarwaja"/>
+    </node>
+    <node id="13299455348" version="2" lat="18.2514938" lon="73.6836954"/>
+    <node id="13299455349" version="2" lat="18.2514891" lon="73.6837848"/>
+    <node id="13299455350" version="2" lat="18.2509594" lon="73.6838352"/>
+    <node id="13299455351" version="2" lat="18.2509471" lon="73.6837539"/>
+  </modify>
+  <create>
+    <!-- 019 Ballarpur Fort: the walls (straight masonry walls with round river-side bastions), traced on Esri World Imagery; OSM maps no outline -->
+    <node id="20000000401" version="1" lat="19.85165" lon="79.34062"/>
+    <node id="20000000402" version="1" lat="19.85178" lon="79.34098"/>
+    <node id="20000000403" version="1" lat="19.85186" lon="79.34133"/>
+    <node id="20000000404" version="1" lat="19.85198" lon="79.34165"/>
+    <node id="20000000405" version="1" lat="19.85178" lon="79.34171"/>
+    <node id="20000000406" version="1" lat="19.85157" lon="79.34178"/>
+    <node id="20000000407" version="1" lat="19.85137" lon="79.34184"/>
+    <node id="20000000408" version="1" lat="19.85117" lon="79.34190"/>
+    <node id="20000000409" version="1" lat="19.85097" lon="79.34195"/>
+    <node id="20000000410" version="1" lat="19.85091" lon="79.34208"/>
+    <node id="20000000411" version="1" lat="19.85077" lon="79.34220"/>
+    <node id="20000000412" version="1" lat="19.85055" lon="79.34223"/>
+    <node id="20000000413" version="1" lat="19.85045" lon="79.34186"/>
+    <node id="20000000414" version="1" lat="19.85032" lon="79.34143"/>
+    <node id="20000000415" version="1" lat="19.85017" lon="79.34094"/>
+    <node id="20000000416" version="1" lat="19.85045" lon="79.34079"/>
+    <node id="20000000417" version="1" lat="19.85073" lon="79.34064"/>
+    <node id="20000000418" version="1" lat="19.85089" lon="79.34053"/>
+    <node id="20000000419" version="1" lat="19.85103" lon="79.34040"/>
+    <node id="20000000420" version="1" lat="19.85121" lon="79.34032"/>
+    <node id="20000000421" version="1" lat="19.85135" lon="79.34030"/>
+    <node id="20000000422" version="1" lat="19.85151" lon="79.34040"/>
+    <way id="20000000423" version="1">
+      <nd ref="20000000401"/>
+      <nd ref="20000000402"/>
+      <nd ref="20000000403"/>
+      <nd ref="20000000404"/>
+      <nd ref="20000000405"/>
+      <nd ref="20000000406"/>
+      <nd ref="20000000407"/>
+      <nd ref="20000000408"/>
+      <nd ref="20000000409"/>
+      <nd ref="20000000410"/>
+      <nd ref="20000000411"/>
+      <nd ref="20000000412"/>
+      <nd ref="20000000413"/>
+      <nd ref="20000000414"/>
+      <nd ref="20000000415"/>
+      <nd ref="20000000416"/>
+      <nd ref="20000000417"/>
+      <nd ref="20000000418"/>
+      <nd ref="20000000419"/>
+      <nd ref="20000000420"/>
+      <nd ref="20000000421"/>
+      <nd ref="20000000422"/>
+      <nd ref="20000000401"/>
+      <tag k="historic" v="fort"/>
+    </way>
+  </create>
+  <create>
+    <!-- 071 Gondhanapur: the walls (small square masonry enclosure, round south bastions), traced on Esri World Imagery; OSM maps no outline -->
+    <node id="20000000424" version="1" lat="20.67492" lon="76.52560"/>
+    <node id="20000000425" version="1" lat="20.67493" lon="76.52570"/>
+    <node id="20000000426" version="1" lat="20.67501" lon="76.52571"/>
+    <node id="20000000427" version="1" lat="20.67501" lon="76.52592"/>
+    <node id="20000000428" version="1" lat="20.67483" lon="76.52593"/>
+    <node id="20000000429" version="1" lat="20.67466" lon="76.52593"/>
+    <node id="20000000430" version="1" lat="20.67462" lon="76.52590"/>
+    <node id="20000000431" version="1" lat="20.67464" lon="76.52585"/>
+    <node id="20000000432" version="1" lat="20.67464" lon="76.52566"/>
+    <node id="20000000433" version="1" lat="20.67462" lon="76.52562"/>
+    <node id="20000000434" version="1" lat="20.67465" lon="76.52558"/>
+    <node id="20000000435" version="1" lat="20.67479" lon="76.52558"/>
+    <way id="20000000436" version="1">
+      <nd ref="20000000424"/>
+      <nd ref="20000000425"/>
+      <nd ref="20000000426"/>
+      <nd ref="20000000427"/>
+      <nd ref="20000000428"/>
+      <nd ref="20000000429"/>
+      <nd ref="20000000430"/>
+      <nd ref="20000000431"/>
+      <nd ref="20000000432"/>
+      <nd ref="20000000433"/>
+      <nd ref="20000000434"/>
+      <nd ref="20000000435"/>
+      <nd ref="20000000424"/>
+      <tag k="historic" v="fort"/>
+    </way>
+  </create>
+  <create>
+    <!-- 099 Kandhar Fort: the walls (moated outer masonry wall with many bastions), traced on Esri World Imagery; OSM maps no outline -->
+    <node id="20000000437" version="1" lat="18.87481" lon="77.20098"/>
+    <node id="20000000438" version="1" lat="18.87484" lon="77.20116"/>
+    <node id="20000000439" version="1" lat="18.87481" lon="77.20138"/>
+    <node id="20000000440" version="1" lat="18.87478" lon="77.20166"/>
+    <node id="20000000441" version="1" lat="18.87457" lon="77.20175"/>
+    <node id="20000000442" version="1" lat="18.87454" lon="77.20206"/>
+    <node id="20000000443" version="1" lat="18.87457" lon="77.20234"/>
+    <node id="20000000444" version="1" lat="18.87425" lon="77.20244"/>
+    <node id="20000000445" version="1" lat="18.87407" lon="77.20250"/>
+    <node id="20000000446" version="1" lat="18.87366" lon="77.20256"/>
+    <node id="20000000447" version="1" lat="18.87331" lon="77.20256"/>
+    <node id="20000000448" version="1" lat="18.87296" lon="77.20260"/>
+    <node id="20000000449" version="1" lat="18.87281" lon="77.20262"/>
+    <node id="20000000450" version="1" lat="18.87266" lon="77.20237"/>
+    <node id="20000000451" version="1" lat="18.87260" lon="77.20213"/>
+    <node id="20000000452" version="1" lat="18.87252" lon="77.20194"/>
+    <node id="20000000453" version="1" lat="18.87246" lon="77.20160"/>
+    <node id="20000000454" version="1" lat="18.87266" lon="77.20151"/>
+    <node id="20000000455" version="1" lat="18.87296" lon="77.20132"/>
+    <node id="20000000456" version="1" lat="18.87319" lon="77.20107"/>
+    <node id="20000000457" version="1" lat="18.87354" lon="77.20098"/>
+    <node id="20000000458" version="1" lat="18.87401" lon="77.20093"/>
+    <node id="20000000459" version="1" lat="18.87442" lon="77.20085"/>
+    <node id="20000000460" version="1" lat="18.87463" lon="77.20090"/>
+    <way id="20000000461" version="1">
+      <nd ref="20000000437"/>
+      <nd ref="20000000438"/>
+      <nd ref="20000000439"/>
+      <nd ref="20000000440"/>
+      <nd ref="20000000441"/>
+      <nd ref="20000000442"/>
+      <nd ref="20000000443"/>
+      <nd ref="20000000444"/>
+      <nd ref="20000000445"/>
+      <nd ref="20000000446"/>
+      <nd ref="20000000447"/>
+      <nd ref="20000000448"/>
+      <nd ref="20000000449"/>
+      <nd ref="20000000450"/>
+      <nd ref="20000000451"/>
+      <nd ref="20000000452"/>
+      <nd ref="20000000453"/>
+      <nd ref="20000000454"/>
+      <nd ref="20000000455"/>
+      <nd ref="20000000456"/>
+      <nd ref="20000000457"/>
+      <nd ref="20000000458"/>
+      <nd ref="20000000459"/>
+      <nd ref="20000000460"/>
+      <nd ref="20000000437"/>
+      <tag k="historic" v="fort"/>
+    </way>
+  </create>
+  <create>
+    <!-- 119 Laling Fort: the walls (stone parapet wall with merlons round summit), traced on Esri World Imagery; OSM maps no outline -->
+    <node id="20000000462" version="1" lat="20.81148" lon="74.73892"/>
+    <node id="20000000463" version="1" lat="20.81136" lon="74.73894"/>
+    <node id="20000000464" version="1" lat="20.81126" lon="74.73898"/>
+    <node id="20000000465" version="1" lat="20.81116" lon="74.73905"/>
+    <node id="20000000466" version="1" lat="20.81110" lon="74.73914"/>
+    <node id="20000000467" version="1" lat="20.81108" lon="74.73924"/>
+    <node id="20000000468" version="1" lat="20.81106" lon="74.73937"/>
+    <node id="20000000469" version="1" lat="20.81110" lon="74.73948"/>
+    <node id="20000000470" version="1" lat="20.81116" lon="74.73957"/>
+    <node id="20000000471" version="1" lat="20.81124" lon="74.73963"/>
+    <node id="20000000472" version="1" lat="20.81132" lon="74.73967"/>
+    <node id="20000000473" version="1" lat="20.81142" lon="74.73972"/>
+    <node id="20000000474" version="1" lat="20.81154" lon="74.73976"/>
+    <node id="20000000475" version="1" lat="20.81168" lon="74.73976"/>
+    <node id="20000000476" version="1" lat="20.81184" lon="74.73974"/>
+    <node id="20000000477" version="1" lat="20.81196" lon="74.73972"/>
+    <node id="20000000478" version="1" lat="20.81206" lon="74.73967"/>
+    <node id="20000000479" version="1" lat="20.81212" lon="74.73963"/>
+    <node id="20000000480" version="1" lat="20.81223" lon="74.73961"/>
+    <node id="20000000481" version="1" lat="20.81231" lon="74.73950"/>
+    <node id="20000000482" version="1" lat="20.81225" lon="74.73942"/>
+    <node id="20000000483" version="1" lat="20.81214" lon="74.73931"/>
+    <node id="20000000484" version="1" lat="20.81206" lon="74.73924"/>
+    <node id="20000000485" version="1" lat="20.81200" lon="74.73916"/>
+    <node id="20000000486" version="1" lat="20.81192" lon="74.73907"/>
+    <node id="20000000487" version="1" lat="20.81182" lon="74.73901"/>
+    <node id="20000000488" version="1" lat="20.81170" lon="74.73896"/>
+    <node id="20000000489" version="1" lat="20.81158" lon="74.73894"/>
+    <way id="20000000490" version="1">
+      <nd ref="20000000462"/>
+      <nd ref="20000000463"/>
+      <nd ref="20000000464"/>
+      <nd ref="20000000465"/>
+      <nd ref="20000000466"/>
+      <nd ref="20000000467"/>
+      <nd ref="20000000468"/>
+      <nd ref="20000000469"/>
+      <nd ref="20000000470"/>
+      <nd ref="20000000471"/>
+      <nd ref="20000000472"/>
+      <nd ref="20000000473"/>
+      <nd ref="20000000474"/>
+      <nd ref="20000000475"/>
+      <nd ref="20000000476"/>
+      <nd ref="20000000477"/>
+      <nd ref="20000000478"/>
+      <nd ref="20000000479"/>
+      <nd ref="20000000480"/>
+      <nd ref="20000000481"/>
+      <nd ref="20000000482"/>
+      <nd ref="20000000483"/>
+      <nd ref="20000000484"/>
+      <nd ref="20000000485"/>
+      <nd ref="20000000486"/>
+      <nd ref="20000000487"/>
+      <nd ref="20000000488"/>
+      <nd ref="20000000489"/>
+      <nd ref="20000000462"/>
+      <tag k="historic" v="fort"/>
+    </way>
+  </create>
+  <create>
+    <!-- 135 Malegaon Fort: the walls (citadel wall with round bastions, outer wall untraced), traced on Esri World Imagery; OSM maps no outline -->
+    <node id="20000000491" version="1" lat="20.54578" lon="74.52966"/>
+    <node id="20000000492" version="1" lat="20.54576" lon="74.52986"/>
+    <node id="20000000493" version="1" lat="20.54575" lon="74.53007"/>
+    <node id="20000000494" version="1" lat="20.54573" lon="74.53029"/>
+    <node id="20000000495" version="1" lat="20.54571" lon="74.53049"/>
+    <node id="20000000496" version="1" lat="20.54574" lon="74.53053"/>
+    <node id="20000000497" version="1" lat="20.54573" lon="74.53059"/>
+    <node id="20000000498" version="1" lat="20.54568" lon="74.53060"/>
+    <node id="20000000499" version="1" lat="20.54557" lon="74.53063"/>
+    <node id="20000000500" version="1" lat="20.54552" lon="74.53068"/>
+    <node id="20000000501" version="1" lat="20.54551" lon="74.53074"/>
+    <node id="20000000502" version="1" lat="20.54545" lon="74.53076"/>
+    <node id="20000000503" version="1" lat="20.54541" lon="74.53073"/>
+    <node id="20000000504" version="1" lat="20.54540" lon="74.53068"/>
+    <node id="20000000505" version="1" lat="20.54525" lon="74.53068"/>
+    <node id="20000000506" version="1" lat="20.54510" lon="74.53067"/>
+    <node id="20000000507" version="1" lat="20.54503" lon="74.53068"/>
+    <node id="20000000508" version="1" lat="20.54499" lon="74.53064"/>
+    <node id="20000000509" version="1" lat="20.54501" lon="74.53058"/>
+    <node id="20000000510" version="1" lat="20.54498" lon="74.53048"/>
+    <node id="20000000511" version="1" lat="20.54496" lon="74.53041"/>
+    <node id="20000000512" version="1" lat="20.54491" lon="74.53040"/>
+    <node id="20000000513" version="1" lat="20.54490" lon="74.53034"/>
+    <node id="20000000514" version="1" lat="20.54495" lon="74.53031"/>
+    <node id="20000000515" version="1" lat="20.54501" lon="74.53033"/>
+    <node id="20000000516" version="1" lat="20.54508" lon="74.53031"/>
+    <node id="20000000517" version="1" lat="20.54509" lon="74.53007"/>
+    <node id="20000000518" version="1" lat="20.54509" lon="74.52981"/>
+    <node id="20000000519" version="1" lat="20.54510" lon="74.52959"/>
+    <node id="20000000520" version="1" lat="20.54504" lon="74.52956"/>
+    <node id="20000000521" version="1" lat="20.54503" lon="74.52950"/>
+    <node id="20000000522" version="1" lat="20.54508" lon="74.52947"/>
+    <node id="20000000523" version="1" lat="20.54512" lon="74.52950"/>
+    <node id="20000000524" version="1" lat="20.54513" lon="74.52957"/>
+    <node id="20000000525" version="1" lat="20.54533" lon="74.52960"/>
+    <node id="20000000526" version="1" lat="20.54557" lon="74.52963"/>
+    <way id="20000000527" version="1">
+      <nd ref="20000000491"/>
+      <nd ref="20000000492"/>
+      <nd ref="20000000493"/>
+      <nd ref="20000000494"/>
+      <nd ref="20000000495"/>
+      <nd ref="20000000496"/>
+      <nd ref="20000000497"/>
+      <nd ref="20000000498"/>
+      <nd ref="20000000499"/>
+      <nd ref="20000000500"/>
+      <nd ref="20000000501"/>
+      <nd ref="20000000502"/>
+      <nd ref="20000000503"/>
+      <nd ref="20000000504"/>
+      <nd ref="20000000505"/>
+      <nd ref="20000000506"/>
+      <nd ref="20000000507"/>
+      <nd ref="20000000508"/>
+      <nd ref="20000000509"/>
+      <nd ref="20000000510"/>
+      <nd ref="20000000511"/>
+      <nd ref="20000000512"/>
+      <nd ref="20000000513"/>
+      <nd ref="20000000514"/>
+      <nd ref="20000000515"/>
+      <nd ref="20000000516"/>
+      <nd ref="20000000517"/>
+      <nd ref="20000000518"/>
+      <nd ref="20000000519"/>
+      <nd ref="20000000520"/>
+      <nd ref="20000000521"/>
+      <nd ref="20000000522"/>
+      <nd ref="20000000523"/>
+      <nd ref="20000000524"/>
+      <nd ref="20000000525"/>
+      <nd ref="20000000526"/>
+      <nd ref="20000000491"/>
+      <tag k="historic" v="fort"/>
+    </way>
+  </create>
+  <create>
+    <!-- 170 Palashi Fort: the walls (thin dark wall line round village), traced on Esri World Imagery; OSM maps no outline -->
+    <node id="20000000528" version="1" lat="19.28415" lon="74.39929"/>
+    <node id="20000000529" version="1" lat="19.28416" lon="74.39995"/>
+    <node id="20000000530" version="1" lat="19.28419" lon="74.40020"/>
+    <node id="20000000531" version="1" lat="19.28419" lon="74.40078"/>
+    <node id="20000000532" version="1" lat="19.28420" lon="74.40136"/>
+    <node id="20000000533" version="1" lat="19.28416" lon="74.40190"/>
+    <node id="20000000534" version="1" lat="19.28397" lon="74.40276"/>
+    <node id="20000000535" version="1" lat="19.28344" lon="74.40277"/>
+    <node id="20000000536" version="1" lat="19.28281" lon="74.40282"/>
+    <node id="20000000537" version="1" lat="19.28207" lon="74.40290"/>
+    <node id="20000000538" version="1" lat="19.28189" lon="74.40244"/>
+    <node id="20000000539" version="1" lat="19.28170" lon="74.40199"/>
+    <node id="20000000540" version="1" lat="19.28141" lon="74.40141"/>
+    <node id="20000000541" version="1" lat="19.28111" lon="74.40070"/>
+    <node id="20000000542" version="1" lat="19.28117" lon="74.40037"/>
+    <node id="20000000543" version="1" lat="19.28123" lon="74.39995"/>
+    <node id="20000000544" version="1" lat="19.28131" lon="74.39946"/>
+    <node id="20000000545" version="1" lat="19.28137" lon="74.39896"/>
+    <node id="20000000546" version="1" lat="19.28172" lon="74.39900"/>
+    <node id="20000000547" version="1" lat="19.28203" lon="74.39904"/>
+    <node id="20000000548" version="1" lat="19.28242" lon="74.39908"/>
+    <node id="20000000549" version="1" lat="19.28281" lon="74.39912"/>
+    <node id="20000000550" version="1" lat="19.28321" lon="74.39917"/>
+    <node id="20000000551" version="1" lat="19.28360" lon="74.39921"/>
+    <node id="20000000552" version="1" lat="19.28391" lon="74.39925"/>
+    <way id="20000000553" version="1">
+      <nd ref="20000000528"/>
+      <nd ref="20000000529"/>
+      <nd ref="20000000530"/>
+      <nd ref="20000000531"/>
+      <nd ref="20000000532"/>
+      <nd ref="20000000533"/>
+      <nd ref="20000000534"/>
+      <nd ref="20000000535"/>
+      <nd ref="20000000536"/>
+      <nd ref="20000000537"/>
+      <nd ref="20000000538"/>
+      <nd ref="20000000539"/>
+      <nd ref="20000000540"/>
+      <nd ref="20000000541"/>
+      <nd ref="20000000542"/>
+      <nd ref="20000000543"/>
+      <nd ref="20000000544"/>
+      <nd ref="20000000545"/>
+      <nd ref="20000000546"/>
+      <nd ref="20000000547"/>
+      <nd ref="20000000548"/>
+      <nd ref="20000000549"/>
+      <nd ref="20000000550"/>
+      <nd ref="20000000551"/>
+      <nd ref="20000000552"/>
+      <nd ref="20000000528"/>
+      <tag k="historic" v="fort"/>
+    </way>
+  </create>
+  <create>
+    <!-- 233 Suvarnadurg: the walls (outer curtain wall round island, zigzag west side), traced on Esri World Imagery; OSM maps no outline -->
+    <node id="20000000554" version="1" lat="17.81796" lon="73.08273"/>
+    <node id="20000000555" version="1" lat="17.81810" lon="73.08278"/>
+    <node id="20000000556" version="1" lat="17.81829" lon="73.08313"/>
+    <node id="20000000557" version="1" lat="17.81841" lon="73.08357"/>
+    <node id="20000000558" version="1" lat="17.81834" lon="73.08402"/>
+    <node id="20000000559" version="1" lat="17.81813" lon="73.08441"/>
+    <node id="20000000560" version="1" lat="17.81787" lon="73.08471"/>
+    <node id="20000000561" version="1" lat="17.81759" lon="73.08495"/>
+    <node id="20000000562" version="1" lat="17.81735" lon="73.08515"/>
+    <node id="20000000563" version="1" lat="17.81707" lon="73.08540"/>
+    <node id="20000000564" version="1" lat="17.81693" lon="73.08550"/>
+    <node id="20000000565" version="1" lat="17.81688" lon="73.08525"/>
+    <node id="20000000566" version="1" lat="17.81674" lon="73.08500"/>
+    <node id="20000000567" version="1" lat="17.81637" lon="73.08505"/>
+    <node id="20000000568" version="1" lat="17.81599" lon="73.08505"/>
+    <node id="20000000569" version="1" lat="17.81561" lon="73.08500"/>
+    <node id="20000000570" version="1" lat="17.81529" lon="73.08495"/>
+    <node id="20000000571" version="1" lat="17.81514" lon="73.08481"/>
+    <node id="20000000572" version="1" lat="17.81505" lon="73.08451"/>
+    <node id="20000000573" version="1" lat="17.81491" lon="73.08407"/>
+    <node id="20000000574" version="1" lat="17.81477" lon="73.08382"/>
+    <node id="20000000575" version="1" lat="17.81458" lon="73.08367"/>
+    <node id="20000000576" version="1" lat="17.81472" lon="73.08362"/>
+    <node id="20000000577" version="1" lat="17.81491" lon="73.08372"/>
+    <node id="20000000578" version="1" lat="17.81510" lon="73.08387"/>
+    <node id="20000000579" version="1" lat="17.81547" lon="73.08392"/>
+    <node id="20000000580" version="1" lat="17.81580" lon="73.08402"/>
+    <node id="20000000581" version="1" lat="17.81592" lon="73.08416"/>
+    <node id="20000000582" version="1" lat="17.81670" lon="73.08418"/>
+    <node id="20000000583" version="1" lat="17.81679" lon="73.08407"/>
+    <node id="20000000584" version="1" lat="17.81693" lon="73.08377"/>
+    <node id="20000000585" version="1" lat="17.81710" lon="73.08357"/>
+    <node id="20000000586" version="1" lat="17.81726" lon="73.08328"/>
+    <node id="20000000587" version="1" lat="17.81740" lon="73.08303"/>
+    <node id="20000000588" version="1" lat="17.81768" lon="73.08286"/>
+    <way id="20000000589" version="1">
+      <nd ref="20000000554"/>
+      <nd ref="20000000555"/>
+      <nd ref="20000000556"/>
+      <nd ref="20000000557"/>
+      <nd ref="20000000558"/>
+      <nd ref="20000000559"/>
+      <nd ref="20000000560"/>
+      <nd ref="20000000561"/>
+      <nd ref="20000000562"/>
+      <nd ref="20000000563"/>
+      <nd ref="20000000564"/>
+      <nd ref="20000000565"/>
+      <nd ref="20000000566"/>
+      <nd ref="20000000567"/>
+      <nd ref="20000000568"/>
+      <nd ref="20000000569"/>
+      <nd ref="20000000570"/>
+      <nd ref="20000000571"/>
+      <nd ref="20000000572"/>
+      <nd ref="20000000573"/>
+      <nd ref="20000000574"/>
+      <nd ref="20000000575"/>
+      <nd ref="20000000576"/>
+      <nd ref="20000000577"/>
+      <nd ref="20000000578"/>
+      <nd ref="20000000579"/>
+      <nd ref="20000000580"/>
+      <nd ref="20000000581"/>
+      <nd ref="20000000582"/>
+      <nd ref="20000000583"/>
+      <nd ref="20000000584"/>
+      <nd ref="20000000585"/>
+      <nd ref="20000000586"/>
+      <nd ref="20000000587"/>
+      <nd ref="20000000588"/>
+      <nd ref="20000000554"/>
+      <tag k="historic" v="fort"/>
+    </way>
+  </create>
+  <create>
+    <!-- 136 Malhargad/Sonori Fort: the walls (outer triangular rampart with corner bastions), traced on Esri World Imagery; OSM's way/823068911 is not the wall circuit -->
+    <node id="20000000590" version="1" lat="18.41263" lon="74.04880"/>
+    <node id="20000000591" version="1" lat="18.41270" lon="74.04893"/>
+    <node id="20000000592" version="1" lat="18.41268" lon="74.04910"/>
+    <node id="20000000593" version="1" lat="18.41259" lon="74.04931"/>
+    <node id="20000000594" version="1" lat="18.41249" lon="74.04956"/>
+    <node id="20000000595" version="1" lat="18.41239" lon="74.04982"/>
+    <node id="20000000596" version="1" lat="18.41235" lon="74.05007"/>
+    <node id="20000000597" version="1" lat="18.41229" lon="74.05041"/>
+    <node id="20000000598" version="1" lat="18.41223" lon="74.05067"/>
+    <node id="20000000599" version="1" lat="18.41223" lon="74.05079"/>
+    <node id="20000000600" version="1" lat="18.41207" lon="74.05050"/>
+    <node id="20000000601" version="1" lat="18.41189" lon="74.05024"/>
+    <node id="20000000602" version="1" lat="18.41169" lon="74.05003"/>
+    <node id="20000000603" version="1" lat="18.41149" lon="74.04982"/>
+    <node id="20000000604" version="1" lat="18.41134" lon="74.04956"/>
+    <node id="20000000605" version="1" lat="18.41122" lon="74.04927"/>
+    <node id="20000000606" version="1" lat="18.41112" lon="74.04899"/>
+    <node id="20000000607" version="1" lat="18.41137" lon="74.04893"/>
+    <node id="20000000608" version="1" lat="18.41157" lon="74.04893"/>
+    <node id="20000000609" version="1" lat="18.41181" lon="74.04893"/>
+    <node id="20000000610" version="1" lat="18.41203" lon="74.04890"/>
+    <node id="20000000611" version="1" lat="18.41237" lon="74.04884"/>
+    <way id="20000000612" version="1">
+      <nd ref="20000000590"/>
+      <nd ref="20000000591"/>
+      <nd ref="20000000592"/>
+      <nd ref="20000000593"/>
+      <nd ref="20000000594"/>
+      <nd ref="20000000595"/>
+      <nd ref="20000000596"/>
+      <nd ref="20000000597"/>
+      <nd ref="20000000598"/>
+      <nd ref="20000000599"/>
+      <nd ref="20000000600"/>
+      <nd ref="20000000601"/>
+      <nd ref="20000000602"/>
+      <nd ref="20000000603"/>
+      <nd ref="20000000604"/>
+      <nd ref="20000000605"/>
+      <nd ref="20000000606"/>
+      <nd ref="20000000607"/>
+      <nd ref="20000000608"/>
+      <nd ref="20000000609"/>
+      <nd ref="20000000610"/>
+      <nd ref="20000000611"/>
+      <nd ref="20000000590"/>
+      <tag k="historic" v="fort"/>
+    </way>
+  </create>
+  <create>
+    <!-- 226 Solapur Fort (Solapur): the walls (outer masonry wall with round bastions), traced on Esri World Imagery; OSM's way/134016348 is not the wall circuit -->
+    <node id="20000000613" version="1" lat="17.67523" lon="75.90148"/>
+    <node id="20000000614" version="1" lat="17.67526" lon="75.90199"/>
+    <node id="20000000615" version="1" lat="17.67557" lon="75.90199"/>
+    <node id="20000000616" version="1" lat="17.67564" lon="75.90253"/>
+    <node id="20000000617" version="1" lat="17.67574" lon="75.90275"/>
+    <node id="20000000618" version="1" lat="17.67564" lon="75.90293"/>
+    <node id="20000000619" version="1" lat="17.67540" lon="75.90304"/>
+    <node id="20000000620" version="1" lat="17.67526" lon="75.90340"/>
+    <node id="20000000621" version="1" lat="17.67516" lon="75.90358"/>
+    <node id="20000000622" version="1" lat="17.67498" lon="75.90366"/>
+    <node id="20000000623" version="1" lat="17.67481" lon="75.90358"/>
+    <node id="20000000624" version="1" lat="17.67467" lon="75.90340"/>
+    <node id="20000000625" version="1" lat="17.67450" lon="75.90319"/>
+    <node id="20000000626" version="1" lat="17.67429" lon="75.90304"/>
+    <node id="20000000627" version="1" lat="17.67416" lon="75.90315"/>
+    <node id="20000000628" version="1" lat="17.67405" lon="75.90290"/>
+    <node id="20000000629" version="1" lat="17.67384" lon="75.90279"/>
+    <node id="20000000630" version="1" lat="17.67364" lon="75.90264"/>
+    <node id="20000000631" version="1" lat="17.67329" lon="75.90257"/>
+    <node id="20000000632" version="1" lat="17.67291" lon="75.90257"/>
+    <node id="20000000633" version="1" lat="17.67295" lon="75.90217"/>
+    <node id="20000000634" version="1" lat="17.67298" lon="75.90181"/>
+    <node id="20000000635" version="1" lat="17.67302" lon="75.90144"/>
+    <node id="20000000636" version="1" lat="17.67305" lon="75.90112"/>
+    <node id="20000000637" version="1" lat="17.67329" lon="75.90112"/>
+    <node id="20000000638" version="1" lat="17.67357" lon="75.90115"/>
+    <node id="20000000639" version="1" lat="17.67388" lon="75.90119"/>
+    <node id="20000000640" version="1" lat="17.67395" lon="75.90137"/>
+    <node id="20000000641" version="1" lat="17.67412" lon="75.90137"/>
+    <node id="20000000642" version="1" lat="17.67447" lon="75.90137"/>
+    <node id="20000000643" version="1" lat="17.67481" lon="75.90137"/>
+    <node id="20000000644" version="1" lat="17.67509" lon="75.90141"/>
+    <way id="20000000645" version="1">
+      <nd ref="20000000613"/>
+      <nd ref="20000000614"/>
+      <nd ref="20000000615"/>
+      <nd ref="20000000616"/>
+      <nd ref="20000000617"/>
+      <nd ref="20000000618"/>
+      <nd ref="20000000619"/>
+      <nd ref="20000000620"/>
+      <nd ref="20000000621"/>
+      <nd ref="20000000622"/>
+      <nd ref="20000000623"/>
+      <nd ref="20000000624"/>
+      <nd ref="20000000625"/>
+      <nd ref="20000000626"/>
+      <nd ref="20000000627"/>
+      <nd ref="20000000628"/>
+      <nd ref="20000000629"/>
+      <nd ref="20000000630"/>
+      <nd ref="20000000631"/>
+      <nd ref="20000000632"/>
+      <nd ref="20000000633"/>
+      <nd ref="20000000634"/>
+      <nd ref="20000000635"/>
+      <nd ref="20000000636"/>
+      <nd ref="20000000637"/>
+      <nd ref="20000000638"/>
+      <nd ref="20000000639"/>
+      <nd ref="20000000640"/>
+      <nd ref="20000000641"/>
+      <nd ref="20000000642"/>
+      <nd ref="20000000643"/>
+      <nd ref="20000000644"/>
+      <nd ref="20000000613"/>
+      <tag k="historic" v="fort"/>
+    </way>
+  </create>
+</osmChange>

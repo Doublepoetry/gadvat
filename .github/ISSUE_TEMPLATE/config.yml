@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contributing guide
+    url: https://github.com/Doublepoetry/gadvat/blob/main/CONTRIBUTING.md
+    about: How to add or edit a fort's folder and open a pull request

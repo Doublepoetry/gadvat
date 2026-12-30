@@ -1,0 +1,45 @@
+name: Suggest a route
+description: Share a trek route to a fort
+title: '[Route] '
+labels: [route]
+body:
+  - type: input
+    id: fort
+    attributes:
+      label: Fort, trek or waterfall
+      description: Its name, and its district if two share the name (e.g. Raigad).
+    validations:
+      required: true
+  - type: input
+    id: start
+    attributes:
+      label: Start / base village
+    validations:
+      required: true
+  - type: input
+    id: walked
+    attributes:
+      label: Last walked (month and year)
+    validations:
+      required: true
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: Difficulty
+      options: [Easy, Moderate, Hard]
+  - type: input
+    id: time
+    attributes:
+      label: Time to the top
+  - type: input
+    id: season
+    attributes:
+      label: Best season
+      description: e.g. October to February; avoid in monsoon
+  - type: textarea
+    id: route
+    attributes:
+      label: Route description
+      description: Landmarks, turns, water, hazards. Attach a GPX file if you have one. Everyone can download it, with its times and every place it passes, so cut off the part to your home.
+    validations:
+      required: true

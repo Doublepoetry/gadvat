@@ -1,0 +1,44 @@
+[
+	{
+		"place": "india/maharashtra/forts/bhawangad",
+		"file": "mr.md",
+		"line": "First line",
+		"figures": "3",
+		"why": "Says \"near Kelve\", without the km"
+	},
+	{
+		"place": "india/maharashtra/forts/bhawangad",
+		"file": "hi.md",
+		"line": "First line",
+		"figures": "3",
+		"why": "As above"
+	},
+	{
+		"place": "india/maharashtra/forts/ghangad",
+		"file": "mr.md",
+		"line": "Photos / Ghanagad 1.jpeg",
+		"figures": "1",
+		"why": "The English is the file's number; the Marathi names the fort"
+	},
+	{
+		"place": "india/maharashtra/forts/hadsar",
+		"file": "mr.md",
+		"line": "In short / Stay",
+		"figures": "4, 5",
+		"why": "Leaves out how many can sleep in the temple"
+	},
+	{
+		"place": "india/maharashtra/forts/hadsar",
+		"file": "hi.md",
+		"line": "In short / Stay",
+		"figures": "4, 5",
+		"why": "As above"
+	},
+	{
+		"place": "india/maharashtra/forts/purnagad",
+		"file": "mr.md",
+		"line": "Photos / Purnagad.jpg",
+		"figures": "25",
+		"why": "Leaves out the way from Ratnagiri"
+	}
+]
