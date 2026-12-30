@@ -1,6 +1,7 @@
 ---
 name: Andharban
 type: Trek
+terrain: forest
 district: Pune
 region: Western Maharashtra
 ---

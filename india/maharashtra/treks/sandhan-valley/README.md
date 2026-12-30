@@ -1,6 +1,7 @@
 ---
 name: Sandhan Valley
 type: Trek
+terrain: hill
 goes to: valley
 district: Ahilyanagar
 region: North Maharashtra

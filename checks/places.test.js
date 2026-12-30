@@ -29,7 +29,9 @@ describe('validatePlace', () => {
 
 	it('refuses a fact with no source', () => {
 		expect(validatePlace('Waterfall', { ...fall, drop: 55 })).toHaveLength(1);
-		expect(validatePlace('Trek', { goesTo: 'valley', rope: true })).toHaveLength(1);
+		expect(validatePlace('Trek', { terrain: 'hill', goesTo: 'valley', rope: true })).toHaveLength(
+			1
+		);
 	});
 
 	it('refuses an access line with no day it was checked', () => {
@@ -62,8 +64,15 @@ describe('validatePlace', () => {
 	});
 
 	it('passes a trek with access lines and nothing it goes to', () => {
-		expect(validatePlace('Trek', { access: fall.access })).toEqual([]);
-		expect(validatePlace('Trek', { goesTo: 'forest' })).toHaveLength(1);
+		expect(validatePlace('Trek', { terrain: 'hill', access: fall.access })).toEqual([]);
+		expect(validatePlace('Trek', { terrain: 'hill', goesTo: 'forest' })).toHaveLength(1);
+	});
+
+	it('needs a trek to say if it is a forest or a hill trek, and takes that on nothing else', () => {
+		expect(validatePlace('Trek', { terrain: 'forest' })).toEqual([]);
+		expect(validatePlace('Trek', {})).toHaveLength(1);
+		expect(validatePlace('Trek', { terrain: 'beach' })).toHaveLength(1);
+		expect(validatePlace('Waterfall', { ...fall, terrain: 'hill' })).toHaveLength(1);
 	});
 
 	it('passes a waterfall with no months it flows, and refuses months with no source', () => {

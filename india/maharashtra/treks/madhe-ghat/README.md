@@ -1,6 +1,7 @@
 ---
 name: Madhe Ghat
 type: Trek
+terrain: hill
 district: Pune
 region: Western Maharashtra
 ---

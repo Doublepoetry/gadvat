@@ -1,6 +1,7 @@
 ---
 name: Bhimashankar by Shidi Ghat
 type: Trek
+terrain: forest
 district: Pune
 region: Western Maharashtra
 ---

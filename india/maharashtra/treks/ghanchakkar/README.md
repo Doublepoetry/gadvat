@@ -1,6 +1,7 @@
 ---
 name: Ghanchakkar
 type: Trek
+terrain: hill
 goes to: peak
 district: Ahilyanagar
 region: North Maharashtra

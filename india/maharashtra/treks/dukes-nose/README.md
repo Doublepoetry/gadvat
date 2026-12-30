@@ -1,6 +1,7 @@
 ---
 name: Duke's Nose
 type: Trek
+terrain: hill
 goes to: pinnacle
 district: Pune
 region: Western Maharashtra

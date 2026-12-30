@@ -35,6 +35,7 @@ const TOP = [
 	'name',
 	'also called',
 	'type',
+	'terrain',
 	'goes to',
 	'river',
 	'drop',
@@ -742,6 +743,7 @@ export function readPlace(folder, { root = ROOT, exceptions = [] } = {}) {
 		for (const key of ['drop', 'flows'])
 			if (top[key] != null) from[key] = cite(key, EN, doc.top(key))[0];
 		block = {};
+		if (top.terrain != null) block.terrain = top.terrain;
 		if (top['goes to'] != null) block.goesTo = top['goes to'];
 		if (top.river != null) block.river = top.river;
 		if (drop) block.drop = drop;

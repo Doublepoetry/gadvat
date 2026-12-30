@@ -1,6 +1,7 @@
 ---
 name: Dhavale to Arthur's Seat
 type: Trek
+terrain: forest
 district: Raigad
 region: Konkan
 ---

@@ -67,11 +67,12 @@ export const ACCESS = ['fee', 'permit', 'closure', 'hours', 'rule'];
 /** The types that are not forts. They carry a `place` block instead of a builder and a history. */
 export const PLACE_TYPES = ['Trek', 'Waterfall'];
 
+const TERRAIN = ['forest', 'hill'];
 const GOES_TO = ['peak', 'pass', 'valley', 'cave', 'pinnacle'];
 // Facts that change or that someone could be hurt by: each needs its entry in `place.sources`
 const SOURCED = ['rope', 'guide', 'months', 'water', 'drop', 'flows'];
 const BY_TYPE = {
-	Trek: ['goesTo', 'rope', 'guide', 'months', 'water', 'access', 'sources'],
+	Trek: ['terrain', 'goesTo', 'rope', 'guide', 'months', 'water', 'access', 'sources'],
 	Waterfall: ['river', 'drop', 'flows', 'fromRoad', 'access', 'sources']
 };
 
@@ -106,6 +107,9 @@ export function validatePlace(type, place) {
 
 	for (const key of Object.keys(place)) {
 		if (!allowed.includes(key)) errors.push(`  ✗ place.${key} is not a ${type} field`);
+	}
+	if (type === 'Trek' && !TERRAIN.includes(place.terrain)) {
+		errors.push(`  ✗ a Trek needs terrain, one of: ${TERRAIN.join(', ')}`);
 	}
 	if (place.goesTo != null && !GOES_TO.includes(place.goesTo)) {
 		errors.push(`  ✗ place.goesTo must be one of: ${GOES_TO.join(', ')}`);

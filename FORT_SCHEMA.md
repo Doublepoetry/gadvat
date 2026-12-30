@@ -69,6 +69,7 @@ Rajgad began as Murumbdev, a hill the young Shivaji took in the 1640s …
 | `also called`   | No     | A list of other names, in any script. Search finds the place by them; they are not shown                                   |
 | `built`         | No     | Builder or period: `Nizam Shahi; present fort 1559`. Not on a trek or a waterfall                                          |
 | `height`        | No     | `1394 m`, only where the map's own height is wrong: see [The top's height](#the-tops-height)                               |
+| `terrain`       | Treks  | `forest` or `hill`, on every trek: its icon and the words "Hill trek" follow it                                            |
 | `goes to`       | No     | A trek: `peak`, `pass`, `valley`, `cave` or `pinnacle`; leave out when none fits                                           |
 | `river`         | No     | A waterfall's river                                                                                                        |
 | `drop`          | No     | A waterfall's drop: `200 m`                                                                                                |
