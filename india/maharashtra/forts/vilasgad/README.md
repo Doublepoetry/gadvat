@@ -1,53 +1,11 @@
 ---
-id: '286'
-name: 'Vilasgad'
-nameMarathi: 'विलासगड'
-nameHindi: 'विलासगढ़'
-locationAccuracy: 'approx'
-type: 'Hill Fort'
-district: 'Sangli'
-region: 'Western Maharashtra'
-altitude: 821
-notable: false
-wikipediaLink: 'https://mr.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A4%97%E0%A4%A1'
-plan:
-  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Vilasgad%20(Mallikarjun)-fort'
-  facts:
-    - kind: 'structure'
-      name: 'Arched structure'
-    - kind: 'temple'
-      name: 'Mallikarjun Temple'
-    - kind: 'gate'
-      name: 'Temple entrance'
-    - kind: 'structure'
-      name: 'Two lamp posts'
-    - kind: 'structure'
-      name: 'Storage area'
-    - kind: 'temple'
-      name: 'Bhairavnath Temple'
-    - kind: 'cave'
-      name: 'Store room cave'
-    - kind: 'structure'
-      name: 'Limestone churner'
-    - kind: 'temple'
-      name: 'Vitthal Rukmini shrine'
-    - kind: 'temple'
-      name: 'Krishna Temple'
-    - kind: 'structure'
-      name: 'Two shrines'
-    - kind: 'structure'
-      name: 'Hazrat Chand Bukhari Dargah'
-    - kind: 'structure'
-      name: 'Rock structure'
-    - kind: 'water'
-      name: 'Horse pond'
-    - kind: 'temple'
-      name: 'Shiva Temple'
-    - kind: 'water'
-      name: 'Rock-cut water tank'
+name: Vilasgad
+type: Hill Fort
+district: Sangli
+region: Western Maharashtra
 ---
 
-## Short description
+# Vilasgad
 
 Hill fort near Yedenipani in Walwa taluka, Sangli district
 
@@ -55,22 +13,65 @@ Hill fort near Yedenipani in Walwa taluka, Sangli district
 
 Vilasgad stands above Yedenipani in Walwa taluka of Sangli district, between Karad and Kolhapur, though locally it is called the Mallikarjun hill after its cave temple. Its builder is unknown. The hill's ancient caves show it was used long before anyone fortified it, and since its defences are slight it was most likely a watch post. No record says when the Marathas won it; the likeliest time is their push into Adil Shahi territory after Afzal Khan's death. The fort appears in documents of 1717 to 1718 among those the Mughals granted to Shahu. A Kolhapur letter dated 18 August 1798 sets an auspicious day to rebuild it, but no rebuilding seems to have followed. Inside a walled enclosure with a gate, a Nagarkhana and a worn Devanagari inscription lies the rock-cut temple of Mallikarjun, a form of Shiva, with shrines of Sorathi Somnath and Kartik Swami, a Nandi and a small Kalbhairav temple; a festival is held there at Mahashivratri. On the summit stand a ruined temple of Vitthal-Rukmini and Krishna, the dargah of Hazrat Chand Bukhari, in the care of the Jadhav family for seven generations, a roofless stone office building and a small pond.
 
-# Marathi
+## In short
 
-## Short description
+- Water: Drinking water at the temple on top
+- Stay: Temple on top, for 25 people
+- How to reach: ST bus from Walwa, Islampur or Karad
 
-सांगली जिल्ह्याच्या वाळवा तालुक्यात येडेनिपाणीजवळील डोंगरी किल्ला
+## Water
 
-## History
+- On top: There is drinking water on the fort; water from a cistern is pumped to the temple for drinking.
 
-विलासगड सांगली जिल्ह्याच्या वाळवा तालुक्यात, कराड आणि कोल्हापूरच्या दरम्यान, येडेनिपाणीच्या वर उभा आहे, मात्र स्थानिक लोक त्याला तेथील गुंफामंदिरावरून मल्लिकार्जुनाचा डोंगर म्हणतात. तो कोणी बांधला हे माहीत नाही. डोंगरावरील प्राचीन लेण्यांवरून त्याला तटबंदी होण्याच्या खूप आधीपासून तो वापरात होता हे दिसते, आणि त्याची संरक्षणव्यवस्था तोकडी असल्याने तो बहुधा टेहळणीचे ठाणे होता. मराठ्यांनी तो केव्हा जिंकला याची नोंद नाही; अफजलखानाच्या मृत्यूनंतर आदिलशाही मुलखात त्यांनी केलेल्या मोहिमांच्या काळात हे घडले असण्याची शक्यता सर्वाधिक आहे. मुघलांनी शाहूंना दिलेल्या किल्ल्यांच्या 1717 ते 1718 मधील कागदपत्रांतील यादीत विलासगड आहे. 18 ऑगस्ट 1798 च्या कोल्हापूरच्या एका पत्रात किल्ल्याच्या पुनर्बांधणीसाठी शुभ मुहूर्त ठरवलेला आहे, पण त्यानंतर पुनर्बांधणी झालेली दिसत नाही. दरवाजा, नगारखाना आणि झिजलेला देवनागरी शिलालेख असलेल्या तटबंदीच्या आवारात शिवाचे एक रूप असलेल्या मल्लिकार्जुनाचे खडकात कोरलेले मंदिर आहे; त्यात सोरटी सोमनाथ आणि कार्तिक स्वामींची स्थाने, एक नंदी आणि कालभैरवाचे लहान मंदिर आहे; महाशिवरात्रीला येथे उत्सव भरतो. माथ्यावर विठ्ठल-रुक्मिणी आणि कृष्णाचे पडके मंदिर, सात पिढ्यांपासून जाधव घराण्याच्या देखरेखीखाली असलेला हजरत चाँद बुखारींचा दर्गा, छप्पर नसलेली दगडी कचेरीची इमारत आणि एक लहान तळे आहे.
+## Best months
 
-# Hindi
+- January to December
 
-## Short description
+## Food
 
-सांगली ज़िले के वालवा तालुका में येडेनिपाणी के पास पहाड़ी किला
+- On top, none: There is no food on the fort; bring your own.
 
-## History
+## Stay
 
-विलासगढ़ सांगली ज़िले के वालवा तालुका में, कराड और कोल्हापुर के बीच, येडेनिपाणी के ऊपर खड़ा है, हालाँकि स्थानीय लोग इसे इसके गुफा मंदिर के नाम पर मल्लिकार्जुन पहाड़ी कहते हैं। इसे किसने बनवाया, यह ज्ञात नहीं। पहाड़ी की प्राचीन गुफाएँ दिखाती हैं कि किलेबंदी से बहुत पहले से यह उपयोग में थी, और रक्षा-व्यवस्था मामूली होने से यह संभवतः निगरानी चौकी थी। मराठों ने इसे कब जीता, इसका कोई अभिलेख नहीं; सबसे संभावित समय अफ़ज़ल ख़ान की मृत्यु के बाद आदिलशाही क्षेत्र में उनके अभियान हैं। 1717 से 1718 के दस्तावेज़ों में यह किला उन किलों में गिना गया है जो मुग़लों ने शाहू को सौंपे। 18 अगस्त 1798 के कोल्हापुर के एक पत्र में इसके पुनर्निर्माण के लिए शुभ मुहूर्त तय किया गया है, पर उसके बाद पुनर्निर्माण हुआ नहीं लगता। एक दरवाज़े, एक नगारख़ाने और एक घिसे हुए देवनागरी शिलालेख वाले परकोटे के भीतर शिव के एक रूप मल्लिकार्जुन का चट्टान काटकर बना मंदिर है, जिसमें सोरठी सोमनाथ और कार्तिक स्वामी के स्थान, एक नंदी और कालभैरव का एक छोटा मंदिर है; महाशिवरात्रि पर यहाँ उत्सव होता है। शिखर पर विठ्ठल-रुक्मिणी और कृष्ण का एक टूटा मंदिर, सात पीढ़ियों से जाधव परिवार की देखरेख में रही हज़रत चाँद बुख़ारी की दरगाह, बिना छत की पत्थर की एक दफ़्तर इमारत और एक छोटा तालाब हैं।
+- On top: The temple on the fort can sleep 25 people.
+
+## How to reach
+
+- By road: On the Mumbai to Kolhapur highway turn off after Peth Naka and Kameri; Yedenipani is 3 km in and the steps 4 km beyond.
+- By bus: ST buses are available from Walwa, Islampur and Karad.
+
+## Other walking times
+
+- Time in the sources: 0.75 hours, one way. The built steps from the foot of the hill reach the fort in about 45 minutes.
+- Time in the sources: 3 hours, whole route. Seeing the whole fort from the base to the summit and back takes about three hours.
+
+## On the fort
+
+- structure: Arched structure
+- temple: Mallikarjun Temple
+- gate: Temple entrance
+- structure: Two lamp posts
+- structure: Storage area
+- temple: Bhairavnath Temple
+- cave: Store room cave
+- structure: Limestone churner
+- temple: Vitthal Rukmini shrine
+- temple: Krishna Temple
+- structure: Two shrines
+- structure: Hazrat Chand Bukhari Dargah
+- structure: Rock structure
+- water: Horse pond
+- temple: Shiva Temple
+- water: Rock-cut water tank
+
+## Not found yet
+
+- Water, on the way
+- Rope
+- Guide
+- Rules and closures
+- Food, at the base
+- Stay, at the base
+- Railway station
+- Airport
+- Mobile signal

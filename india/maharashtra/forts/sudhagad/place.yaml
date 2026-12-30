@@ -1,0 +1,9 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '230'
+kind: 'fort'
+notable: false
+location: [18.54012, 73.32245]
+locationAccuracy: 'close'
+wikidata: 'Q7633748'
+wikipedia: 'https://en.wikipedia.org/wiki/Sudhagad'
+commons: 'Sudhagad'

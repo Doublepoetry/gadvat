@@ -1,0 +1,14 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '050'
+kind: 'fort'
+notable: false
+locationAccuracy: 'close'
+summit: 'pin'
+wikidata: 'Q85756615'
+wikipedia: 'https://en.wikipedia.org/wiki/Devgad_Fort'
+commons: 'Devgad'
+skipRoutesFrom: ['Devgad']
+plan:
+  outline: 'way/658582733'
+  features: ['way/1108276259']

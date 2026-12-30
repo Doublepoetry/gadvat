@@ -1,0 +1,22 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Duke's Nose (51428494482).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Duke%27s_Nose_%2851428494482%29.jpg/1280px-Duke%27s_Nose_%2851428494482%29.jpg"
+  width: 1280
+  height: 853
+  credit: "Dinesh Valke from Thane, India"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Duke%27s_Nose_(51428494482).jpg"
+  taken: "2021-09"
+- file: "Duke Nose point(Lonavala).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Duke_Nose_point%28Lonavala%29.jpg/1280px-Duke_Nose_point%28Lonavala%29.jpg"
+  width: 1280
+  height: 853
+  credit: "Trusharm512"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Duke_Nose_point(Lonavala).jpg"
+  taken: "2017-01"

@@ -1,0 +1,18 @@
+# How this way is put together, by hand. The trail job reads it and writes pimpri-to-bhira.geojson.
+id: pimpri-to-bhira
+headingIsName: true # its heading in README.md is shown as its name
+shape: 'crossing'
+from: [18.50956, 73.42513]
+# OSM's "Andharban Trail", walked from Pimpri, then the mapped path over the bridge to the road
+# end at Bhira
+osm:
+  [
+    'way/860524194',
+    'way/1151100712',
+    'way/1233610459',
+    'way/1151100713',
+    'way/1168233514',
+    'way/1168233515',
+    'way/1151204554',
+    'way/1530121067'
+  ]

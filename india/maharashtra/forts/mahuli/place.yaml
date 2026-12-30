@@ -1,0 +1,13 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '130'
+kind: 'fort'
+notable: false
+locationAccuracy: 'approx'
+wikidata: 'Q97309169'
+wikipedia: 'https://en.wikipedia.org/wiki/Mahuli'
+commons: 'Mahuli Fort'
+startNames: [[null, 'Mahuli', 'माहुली']]
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

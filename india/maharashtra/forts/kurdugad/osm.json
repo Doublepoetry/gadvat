@@ -1,0 +1,52 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Petwadi",
+   "mr": null,
+   "m": 370,
+   "dir": "SW"
+  },
+  "pathsKm": 21.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Indapur",
+   "hi": "इन्दापुर",
+   "osm": "node/6166893593",
+   "km": 20
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 58
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.42124, 18.37414],
+   "ele": 577,
+   "match": "name"
+  },
+  "ways": [
+   "umbardi",
+   "jite",
+   "dhamanvohal"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mangaon Taluka",
+  "hamlet": "Petwadi",
+  "historic": "Kurdugad",
+  "road": "Kurdugad trail",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "village": "Umbardi"
+ }
+}

@@ -1,145 +1,69 @@
-short:
-  stay:
-    text: 'No place to stay on the fort'
-    textMr: 'गडावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की जगह नहीं'
-  reach:
-    text: 'Bus from Roha to Pingalsai or Medha'
-    textMr: 'रोह्याहून पिंगळसई किंवा मेढ्याला बस'
-    textHi: 'रोहा से पिंगळसई या मेढा तक बस'
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Medha village has no food or water for visitors; both are found on the main road.'
-    textMr: 'मेढा गावात जेवण किंवा पाण्याची सोय नाही; दोन्ही मुख्य रस्त्यावर मिळतात.'
-    textHi: 'मेढा गाँव में खाने या पानी की व्यवस्था नहीं है; दोनों मुख्य सड़क पर मिलते हैं.'
-    sources:
-      - {
-          url: 'https://merwynsrucksack.blogspot.com/2017/12/avchitgad-fort-near-roha-in-raigad.html',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Avchitgad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Buses from Roha go to Pingalsai, Medha and Padam.'
-    textMr: 'रोह्याहून पिंगळसई, मेढा आणि पडम या गावांना बस जातात.'
-    textHi: 'रोहा से पिंगळसई, मेढा और पडम गाँवों के लिए बसें जाती हैं.'
-    sources:
-      - {
-          url: 'https://myweekendodysseys.blogspot.com/2013/10/avchitgad-simple-trek-in-dense-forest.html',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Shared tum-tums run from Roha to Pingalsai, Medha and Padam.'
-    textMr: 'रोह्याहून पिंगळसई, मेढा आणि पडमला शेअर टमटम मिळतात.'
-    textHi: 'रोहा से पिंगळसई, मेढा और पडम के लिए शेयर टमटम मिलती हैं.'
-    sources:
-      - {
-          url: 'https://myweekendodysseys.blogspot.com/2013/10/avchitgad-simple-trek-in-dense-forest.html',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Medha lies on the Roha to Nagothane road, on the way from Mumbai shortly before Roha.'
-    textMr: 'मेढा गाव रोहा-नागोठणे रस्त्यावर, मुंबईहून येताना रोह्याच्या थोडे अलीकडे आहे.'
-    textHi: 'मेढा गाँव रोहा-नागोठणे सड़क पर, मुंबई से आते हुए रोहा से थोड़ा पहले है.'
-    sources:
-      - {
-          url: 'https://myweekendodysseys.blogspot.com/2013/10/avchitgad-simple-trek-in-dense-forest.html',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Roha and Nidi are the nearest railway stations.'
-    textMr: 'रोहा आणि निडी ही जवळची रेल्वे स्थानके आहेत.'
-    textHi: 'रोहा और निडी सबसे नज़दीकी रेलवे स्टेशन हैं.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Avchitgad', checked: '2026-12-24' }
-walk:
-  - hours: [1, 1]
-    covers: 'one way'
-    text: 'From Medha to the fort, about 1 hour.'
-    textMr: 'मेढा गावातून गडावर सुमारे 1 तास.'
-    textHi: 'मेढा गाँव से गढ़ तक लगभग 1 घंटा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Avchitgad', checked: '2026-12-24' }
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'From Padam to the south gate of the fort, about 2 hours.'
-    textMr: 'पडम गावातून गडाच्या दक्षिण दरवाजापर्यंत सुमारे 2 तास.'
-    textHi: 'पडम गाँव से गढ़ के दक्षिण दरवाज़े तक लगभग 2 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'water'
-    text: "Trekshitiz (Marathi page) says a tank on the fort has drinking water all year, and Wikipedia calls 6 small cisterns drinkable. Durgbharari says there is no drinking water, except in one tank after filtering. The blog Merwyn's Rucksack (2017) found the tanks not drinkable."
-    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावरील एका टाक्यात वर्षभर पिण्याचे पाणी असते, आणि विकिपीडियानुसार 6 लहान टाक्यांचे पाणी पिण्यायोग्य आहे. दुर्गभरारीनुसार गडावर पिण्याचे पाणी नाही, फक्त एका टाक्यातले गाळून पिता येते. मर्विन्स रकसॅक ब्लॉगला (2017) टाक्यांचे पाणी पिण्यायोग्य वाटले नाही.'
-    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार किले की एक टंकी में साल भर पीने का पानी रहता है, और विकिपीडिया के अनुसार 6 छोटी टंकियों का पानी पीने लायक है. दुर्गभरारी के अनुसार किले पर पीने का पानी नहीं है, सिर्फ़ एक टंकी का छानकर पी सकते हैं. मर्विन्स रकसैक ब्लॉग (2017) को टंकियों का पानी पीने लायक नहीं लगा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/avchitgad/', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Avchitgad', checked: '2026-12-24' }
-      - {
-          url: 'https://merwynsrucksack.blogspot.com/2017/12/avchitgad-fort-near-roha-in-raigad.html',
-          checked: '2026-12-24'
-        }
-  - about: 'water'
-    text: "Wikipedia says the well where the Medha route starts has drinkable water. The blog Merwyn's Rucksack (2017) says the water in the two wells there is not drinkable."
-    textMr: 'विकिपीडियानुसार मेढ्याची वाट सुरू होते तिथल्या विहिरीचे पाणी पिण्यायोग्य आहे. मर्विन्स रकसॅक ब्लॉगनुसार (2017) तिथल्या दोन्ही विहिरींचे पाणी पिण्यायोग्य नाही.'
-    textHi: 'विकिपीडिया के अनुसार मेढा का रास्ता जहाँ शुरू होता है, वहाँ के कुएँ का पानी पीने लायक है. मर्विन्स रकसैक ब्लॉग (2017) के अनुसार वहाँ के दोनों कुओं का पानी पीने लायक नहीं है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Avchitgad', checked: '2026-12-24' }
-      - {
-          url: 'https://merwynsrucksack.blogspot.com/2017/12/avchitgad-fort-near-roha-in-raigad.html',
-          checked: '2026-12-24'
-        }
-  - about: 'months'
-    text: 'Trekshitiz Marathi says any time except the four monsoon months; its English page calls it a best monsoon trek.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Avchitgad-fort', checked: '2026-12-24' }
-  - about: 'walk'
-    text: "Pingalsai to the fort: Trekshitiz (both languages) says 1 hour, Wikipedia says 2 hours; Durgbharari has 'about two hours' to the gorge below the fort without a clear start."
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Avchitgad', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/avchitgad/', checked: '2026-12-24' }
-notFound: ['rope', 'guide', 'access', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/avchitgad/'
+    quote: The fort of Avchitgad seems to have been built as a military outpost during the Shilahar period
+  - url: 'https://durgbharari.in/avchitgad/'
+    quote: Shivaji Maharaj's army conquered the fort from Adilshah in 1658. The fort was militarily rebuilt
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://merwynsrucksack.blogspot.com/2017/12/avchitgad-fort-near-roha-in-raigad.html'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Avchitgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://myweekendodysseys.blogspot.com/2013/10/avchitgad-simple-trek-in-dense-forest.html'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://myweekendodysseys.blogspot.com/2013/10/avchitgad-simple-trek-in-dense-forest.html'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://myweekendodysseys.blogspot.com/2013/10/avchitgad-simple-trek-in-dense-forest.html'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://en.wikipedia.org/wiki/Avchitgad'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Avchitgad'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Avchitgad-fort'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/avchitgad/'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Avchitgad'
+    checked: '2026-12-24'
+  - url: 'https://merwynsrucksack.blogspot.com/2017/12/avchitgad-fort-near-roha-in-raigad.html'
+    checked: '2026-12-24'
+Where sources disagree / Water (2):
+  - url: 'https://en.wikipedia.org/wiki/Avchitgad'
+    checked: '2026-12-24'
+  - url: 'https://merwynsrucksack.blogspot.com/2017/12/avchitgad-fort-near-roha-in-raigad.html'
+    checked: '2026-12-24'
+Where sources disagree / Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Avchitgad-fort'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Avchitgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Avchitgad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/avchitgad/'
+    checked: '2026-12-24'

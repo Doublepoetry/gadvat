@@ -1,0 +1,13 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '108'
+kind: 'fort'
+notable: false
+location: [18.6332, 75.47475]
+locationAccuracy: 'close'
+summit: 'pin'
+wikidata: 'Q97142727'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Kharda/Shivpattan%20Fort'
+filename: '108-khardashivpattan-fort.md'
+skipRoutesFrom: ['Kharda']
+plan:
+  outline: 'way/253969709'

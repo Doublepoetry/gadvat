@@ -1,0 +1,88 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Induri",
+   "mr": null,
+   "m": 240,
+   "dir": "NE"
+  },
+  "bus": {
+   "name": "Jijamata chowk",
+   "mr": null,
+   "m": 3520,
+   "dir": "SW"
+  },
+  "pathsKm": 6.8,
+  "outline": [
+   [73.71348, 18.73521],
+   [73.71356, 18.73614],
+   [73.71392, 18.73669],
+   [73.71452, 18.73679],
+   [73.71488, 18.7367],
+   [73.71487, 18.73613],
+   [73.71466, 18.73576],
+   [73.71411, 18.73531],
+   [73.71348, 18.73521]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Ghorawadi",
+   "osm": "node/6586492676",
+   "km": 2
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 28
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.71446, 18.73628],
+   "ele": 606,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Induri",
+    "mr": null,
+    "ll": [73.7162, 18.7369],
+    "ele": 602
+   },
+   "at": [73.71472, 18.7356],
+   "bus": {
+    "name": "Jijamata chowk",
+    "mr": null,
+    "km": 3.8
+   },
+   "rail": {
+    "name": "Ghorawadi",
+    "mr": null,
+    "km": 2.7
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mawal Subdistrict",
+  "historic": "Induri Fort",
+  "postcode": "410506",
+  "road": "Induri Gaon Road",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "village": "Induri"
+ }
+}

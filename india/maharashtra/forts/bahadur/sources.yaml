@@ -1,98 +1,37 @@
-short:
-  reach:
-    text: 'Bus from Daund to Pedgaon'
-    textMr: 'दौंडहून पेडगावला बस'
-    textHi: 'दौंड से पेडगाव तक बस'
-months:
-  best: [9, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'base'
-    has: false
-    text: 'There is nowhere to eat in Pedgaon.'
-    textMr: 'पेडगावात जेवणाची सोय नाही.'
-    textHi: 'पेडगाव में भोजन की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'Buses to Pedgaon leave from the Daund state bus stand.'
-    textMr: 'दौंड एसटी स्थानकातून पेडगावला जाणाऱ्या बस मिळतात.'
-    textHi: 'दौंड एसटी स्टैंड से पेडगाव जाने वाली बसें मिलती हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Pedgaon is 20 km from Daund by the direct road through Ajnuj, and 9 km from Siddhatek.'
-    textMr: 'दौंडवरून अजनूज मार्गे थेट पेडगाव 20 किमी आहे; सिद्धटेकपासून 9 किमी.'
-    textHi: 'दौंड से अजनूज होकर सीधे पेडगाव 20 किमी है; सिद्धटेक से 9 किमी.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Pedgaon is about 13 km from Shrigonda.'
-    textMr: 'पेडगाव श्रीगोंद्यापासून सुमारे 13 किमीवर आहे.'
-    textHi: 'पेडगाव श्रीगोंदा से लगभग 13 किमी दूर है.'
-    sources:
-      - { url: 'https://durgbharari.in/bahadurgad/', checked: '2026-12-24' }
-station:
-  - text: 'Many trains from Mumbai and Pune pass through Daund, the big town near the fort.'
-    textMr: 'मुंबई-पुण्याहून अनेक रेल्वे गाड्या किल्ल्याजवळचे मोठे गाव दौंडमार्गे जातात.'
-    textHi: 'मुंबई-पुणे से कई रेलगाड़ियाँ किले के पास के बड़े कस्बे दौंड होकर जाती हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.17, 0.17]
-    covers: 'one way'
-    text: 'From Pedgaon village to the fort, 10 minutes.'
-    textMr: 'पेडगाव गावातून किल्ल्यापर्यंत 10 मिनिटे.'
-    textHi: 'पेडगाव गाँव से किले तक 10 मिनट.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'water'
-    text: 'The Marathi page of Trekshitiz says there is no drinking water on the fort. Its English page says there is water in front of the goddess temple.'
-    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावर पिण्याचे पाणी नाही. त्याच्याच इंग्रजी पानानुसार देवीच्या मंदिरासमोर पाणी मिळते.'
-    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार किले पर पीने का पानी नहीं है. उसी के अंग्रेज़ी पन्ने के अनुसार देवी के मंदिर के सामने पानी मिलता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=bahadurgad', checked: '2026-12-24' }
-  - about: 'stay'
-    text: 'The Marathi page of Trekshitiz says there is nowhere to stay on the fort. Its English page says 15 to 20 people can stay in the temple outside the monsoon.'
-    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावर राहण्याची सोय नाही. त्याच्याच इंग्रजी पानानुसार पावसाळा सोडून मंदिरात 15 ते 20 जण राहू शकतात.'
-    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार किले पर ठहरने की जगह नहीं है. उसी के अंग्रेज़ी पन्ने के अनुसार बरसात को छोड़कर मंदिर में 15 से 20 लोग ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=bahadurgad', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'food top', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad'
+    checked: '2026-12-24'
+'Food / At the base, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://durgbharari.in/bahadurgad/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bahadurgad'
+    checked: '2026-12-24'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bahadurgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bahadurgad'
+    checked: '2026-12-24'

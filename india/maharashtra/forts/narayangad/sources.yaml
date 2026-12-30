@@ -1,97 +1,51 @@
-short:
-  stay:
-    text: 'Temples on top and at the foot'
-    textMr: 'गडावर आणि पायथ्याशी मंदिरे'
-    textHi: 'किले पर और नीचे मंदिर'
-  reach:
-    text: 'Khodad ST bus, then 30 min on foot'
-    textMr: 'खोडदची एसटी, पुढे अर्धा तास चालत'
-    textHi: 'खोडद की एसटी, फिर आधा घंटा पैदल'
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=Narayangad', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Meals are available in Narayangaon.'
-    textMr: 'नारायणगावात जेवणाची सोय आहे.'
-    textHi: 'नारायणगाव में खाने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'About 10 people can sleep in the Hastamata temple on the fort.'
-    textMr: 'किल्ल्यावरील हस्तामाता मंदिरात सुमारे 10 जण राहू शकतात.'
-    textHi: 'किले के हस्तामाता मंदिर में लगभग 10 लोग रह सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'About 10 people can sleep in the Mukai Devi temple at the foot of the fort.'
-    textMr: 'किल्ल्याखालील मुकाई देवी मंदिरात सुमारे 10 जण राहू शकतात.'
-    textHi: 'किले के नीचे मुकाई देवी मंदिर में लगभग 10 लोग रह सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'Take the Narayangaon to Khodad ST bus to the junction 9 km out, then walk half an hour through Gadachiwadi to the Mukai Devi temple.'
-    textMr: 'नारायणगावहून खोडदला जाणाऱ्या एसटीने 9 किमीवरील चौकात उतरावे; तिथून गडाची वाडीमार्गे मुकाई देवी मंदिरापर्यंत चालत अर्धा तास.'
-    textHi: 'नारायणगाव से खोडद जाने वाली एसटी बस से 9 किमी पर चौक में उतरें; वहाँ से गडाची वाडी होकर मुकाई देवी मंदिर तक पैदल आधा घंटा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'From opposite Narayangaon ST stand take the Khodad road; at the junction 9 km on, turn left through Gadachiwadi to the Mukai Devi temple, 10.5 km in all.'
-    textMr: 'नारायणगाव एसटी स्थानकासमोरून खोडद रस्ता धरावा; 9 किमीवरील चौकातून डावीकडे गडाची वाडीमार्गे मुकाई देवी मंदिर, एकूण 10.5 किमी.'
-    textHi: 'नारायणगाव एसटी स्टैंड के सामने से खोडद की सड़क लें; 9 किमी पर चौक से बाएँ मुड़कर गडाची वाडी होकर मुकाई देवी मंदिर, कुल 10.5 किमी.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/narayangad-pune/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'A shorter 16 km way from Alephata leaves the Pune road just past the Kukadi bridge; it is mostly unpaved and to be avoided in the monsoon.'
-    textMr: 'आळेफाट्याहून 16 किमीचा जवळचा मार्ग पुणे रस्त्यावर कुकडी नदीचा पूल ओलांडताच डावीकडे निघतो; तो बराचसा कच्चा असल्याने पावसाळ्यात टाळावा.'
-    textHi: 'आळेफाटा से 16 किमी का छोटा रास्ता पुणे सड़क पर कुकडी नदी का पुल पार करते ही बाईं ओर निकलता है; यह ज़्यादातर कच्चा है, इसलिए बरसात में इससे बचें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.5, 0.5]
-    covers: 'one way'
-    text: 'From the Mukai Devi temple up the cement steps and then steep rock-cut steps to the fort, about 30 minutes.'
-    textMr: 'मुकाई देवी मंदिरापासून सिमेंटच्या पायऱ्या व पुढे कातळात कोरलेल्या उभ्या पायऱ्यांनी किल्ल्यावर जाण्यास सुमारे 30 मिनिटे.'
-    textHi: 'मुकाई देवी मंदिर से सीमेंट की सीढ़ियों और फिर चट्टान में खुदी खड़ी सीढ़ियों से किले तक लगभग 30 मिनट.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Narayangad', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/narayangad-pune/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/narayangad-pune/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says the water in the tanks on the fort is not drinkable. Durgbharari (2020) says one rock-cut tank has drinkable water.'
-    textMr: 'ट्रेकक्षितिजनुसार गडावरील टाक्यांचे पाणी पिण्यायोग्य नाही. दुर्गभरारीनुसार (2020) कातळात कोरलेल्या एका टाक्यातील पाणी पिण्यायोग्य आहे.'
-    textHi: 'ट्रेकक्षितिज के अनुसार किले की टंकियों का पानी पीने लायक नहीं है. दुर्गभरारी (2020) के अनुसार चट्टान में खुदी एक टंकी का पानी पीने लायक है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/narayangad-pune/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'food top', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://en.wikipedia.org/wiki/Narayangad'
+    quote: The fort is from the Satvahana era and was used as a watch point for the Junnar Paithan route.
+  - url: 'https://mr.wikipedia.org/wiki/नारायणगड'
+    quote: किल्याची तटबंदी बाळाजी विश्वनाथाच्या कालखंडात बांधली गेली.
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Narayangad'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/narayangad-pune/'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Narayangad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/narayangad-pune/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/narayangad-pune/'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/narayangad-pune/'
+    checked: '2026-12-24'
+place.yaml / startNames:
+  - note: the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=narayangad'
+    quote: मुकाईदेवी मंदिरापासून किल्ला चढण्यास ३० मिनिटे लागतात.
+  - url: 'https://en.wikipedia.org/wiki/Narayangad'
+    quote: Near Narayangad is a small village named Gadachiwadi.

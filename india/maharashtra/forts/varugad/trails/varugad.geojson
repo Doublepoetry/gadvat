@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Varugad",
+     "mr": null,
+     "ll": [74.44104, 17.85173],
+     "ele": 921,
+     "away": 130
+    },
+    "km": 0.1,
+    "climb": 36,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 921, 949, 957 ],
+    "bus": {
+     "name": "Nidhal",
+     "mr": null,
+     "km": 17.1
+    },
+    "rail": {
+     "name": "Phaltan",
+     "mr": null,
+     "km": 17.7
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [74.44104, 17.85173],
+     [74.44145, 17.85286]
+    ]
+   }
+  }
+ ]
+}

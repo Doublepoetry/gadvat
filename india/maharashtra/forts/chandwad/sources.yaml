@@ -1,129 +1,61 @@
-short:
-  water:
-    text: 'None on top, below until about December'
-    textMr: 'वर नाही, पायथ्याशी साधारण डिसेंबरपर्यंत'
-    textHi: 'ऊपर नहीं, नीचे लगभग दिसंबर तक'
-  stay:
-    text: 'No place to stay on the fort'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की जगह नहीं'
-  access:
-    text: 'Forest toll at the gate, amount unknown'
-    textMr: 'फाटकावर वनविभागाचा टोल, रक्कम माहीत नाही'
-    textHi: 'फाटक पर वन विभाग का टोल, रकम पता नहीं'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water on the fort.'
-    textMr: 'किल्ल्यावर पिण्याच्या पाण्याची सोय नाही.'
-    textHi: 'किले पर पीने के पानी की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'By the Chandreshwar temple, where the walk starts, water runs from a gomukh into a small cistern until about December.'
-    textMr: 'चढाई जिथून सुरू होते त्या चंद्रेश्वर मंदिराजवळ गोमुखातून एका लहान टाक्यात साधारण डिसेंबरपर्यंत पाणी वाहते.'
-    textHi: 'जहाँ से चढ़ाई शुरू होती है उस चंद्रेश्वर मंदिर के पास गोमुख से एक छोटी टंकी में लगभग दिसंबर तक पानी बहता है.'
-    sources:
-      - { url: 'https://durgbharari.in/chandwad/', checked: '2026-12-24' }
-months:
-  best: [9, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort',
-        checked: '2026-12-24'
-      }
-rope:
-  needed: true
-  text: 'Climbing gear and a rope are needed for the rock stage at and above the iron ladder to the citadel; the plateau and the mint are reached without them.'
-  textMr: 'बालेकिल्ल्याकडे जाणाऱ्या लोखंडी शिडीच्या आणि त्यावरील कातळटप्प्यासाठी गिर्यारोहण साहित्य आणि दोर लागतो; माची आणि टांकसाळ त्याशिवाय पाहता येतात.'
-  textHi: 'बालेकिल्ले की ओर लोहे की सीढ़ी और उसके ऊपर की चट्टान के लिए पर्वतारोहण सामग्री और रस्सी चाहिए; माची और टकसाल उनके बिना देखे जा सकते हैं.'
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://durgbharari.in/chandwad/', checked: '2026-12-24' }
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort',
-        checked: '2026-12-24'
-      }
-access:
-  - kind: 'fee'
-    text: 'A forest department toll is paid at the gate by the arch on the road to the Chandreshwar temple; the amount is not known.'
-    textMr: 'चंद्रेश्वर मंदिराकडे जाणाऱ्या रस्त्यावर कमानीजवळच्या फाटकावर वनविभागाचा टोल भरावा लागतो; रक्कम माहीत नाही.'
-    textHi: 'चंद्रेश्वर मंदिर की सड़क पर मेहराब के पास के फाटक पर वन विभाग का टोल देना पड़ता है; रकम पता नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort',
-          checked: '2026-12-24'
-        }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: 'Chandwad is on the Mumbai to Agra highway, 61 km beyond Nashik and 25 km from Manmad.'
-    textMr: 'चांदवड मुंबई-आग्रा महामार्गावर नाशिकच्या पुढे 61 किमीवर आणि मनमाडपासून 25 किमीवर आहे.'
-    textHi: 'चांदवड़ मुंबई-आगरा राजमार्ग पर नासिक से 61 किमी आगे और मनमाड से 25 किमी पर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: '6 km past Chandwad on the highway a road turns right to the Chandreshwar temple; a private vehicle can drive up to the temple.'
-    textMr: 'महामार्गावर चांदवडच्या पुढे 6 किमीवर उजवीकडे चंद्रेश्वर मंदिराकडे रस्ता जातो; खाजगी वाहन मंदिरापर्यंत जाते.'
-    textHi: 'राजमार्ग पर चांदवड़ से 6 किमी आगे दाईं ओर चंद्रेश्वर मंदिर की सड़क जाती है; निजी वाहन मंदिर तक जाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/chandwad/', checked: '2026-12-24' }
-station:
-  - text: 'Lasalgaon, 19 km, and Manmad, 25 km, are the nearest railway stations.'
-    textMr: 'लासलगाव (19 किमी) आणि मनमाड (25 किमी) ही जवळची रेल्वे स्थानके आहेत.'
-    textHi: 'लासलगाँव (19 किमी) और मनमाड (25 किमी) सबसे पास के रेलवे स्टेशन हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/chandwad/', checked: '2026-12-24' }
-walk:
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'From the base to the fort, about 2 hours.'
-    textMr: 'पायथ्यापासून किल्ल्यापर्यंत सुमारे 2 तास.'
-    textHi: 'तलहटी से किले तक लगभग 2 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort',
-          checked: '2026-12-24'
-        }
-  - hours: [1.5, 1.5]
-    covers: 'one way'
-    text: 'Chandreshwar temple to the iron ladder below the citadel, about 1.5 hours.'
-    textMr: 'चंद्रेश्वर मंदिरापासून बालेकिल्ल्याखालील लोखंडी शिडीपर्यंत सुमारे 1.5 तास.'
-    textHi: 'चंद्रेश्वर मंदिर से बालेकिल्ले के नीचे की लोहे की सीढ़ी तक लगभग 1.5 घंटे.'
-    sources:
-      - { url: 'https://durgbharari.in/chandwad/', checked: '2026-12-24' }
-notFound: ['guide', 'food base', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+hi.md / name:
+  - note: the spelling the pages use
+  - url: 'https://hi.wikipedia.org/wiki/चांदवड'
+    quote: चांदवड़ (Chandwad) भारत के महाराष्ट्र राज्य के नाशिक ज़िले में स्थित एक नगर है
+  - url: 'https://hi.wikipedia.org/wiki/राष्ट्रीय_राजमार्ग_६०_(भारत)'
+    quote: 'राष्ट्रीय राजमार्ग ६० के कुछ मुख्य पड़ाव इस प्रकार हैं: धुले , आर्वी , मालेगांव , चांदवड़'
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/chandwad/'
+    quote: Chandwad fort is believed to have been built during the reign of this strong king
+History:
+  - url: 'https://hi.wikipedia.org/wiki/चांदवड'
+    quote: चांदवड़ (Chandwad) भारत के महाराष्ट्र राज्य के नाशिक ज़िले में स्थित एक नगर है
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort'
+    checked: '2026-12-24'
+Water / At the base:
+  - url: 'https://durgbharari.in/chandwad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/chandwad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/chandwad/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://durgbharari.in/chandwad/'
+    checked: '2026-12-24'
+Ways up / Chandvad / Time shown:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort'
+    checked: '2026-12-24'
+  - note: 'Trekshitiz: "पायथ्यापासून २ तास लागतात" (two hours from the foot). Durgbharari times only the part to the ladder'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandwad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://durgbharari.in/chandwad/'
+    checked: '2026-12-24'

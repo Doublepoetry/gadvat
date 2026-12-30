@@ -1,0 +1,7 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '026'
+kind: 'fort'
+notable: false
+locationAccuracy: 'none'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Bhairavgad%20%28Mandave%29'
+maps: 'https://www.google.com/maps/search/?api=1&query=Bhairavgad%20%28Mandave%29%20Maharashtra'

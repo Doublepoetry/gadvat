@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '065'
+kind: 'fort'
+notable: false
+location: [21.37627, 77.3377]
+locationAccuracy: 'close'
+wikidata: 'Q932562'
+wikipedia: 'https://en.wikipedia.org/wiki/Gawilghur'
+commons: 'Gawilghur'
+skipRoutesFrom: ['Lawada']
+plan:
+  outline: 'way/279958886'

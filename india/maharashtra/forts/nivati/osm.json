@@ -1,0 +1,83 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Kille Nivati",
+   "mr": null,
+   "m": 590,
+   "dir": "E"
+  },
+  "pathsKm": 6.8,
+  "outline": [
+   [73.51163, 15.93975],
+   [73.51265, 15.9392],
+   [73.51206, 15.9384],
+   [73.51182, 15.93807],
+   [73.51133, 15.93844],
+   [73.51098, 15.93904],
+   [73.51122, 15.93946],
+   [73.51163, 15.93975]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Kudal",
+   "mr": "कुडाल",
+   "hi": "कुड़ाल",
+   "osm": "node/1705551313",
+   "km": 20
+  },
+  "airport": {
+   "name": "Sindhudurg Airport",
+   "iata": "SDW",
+   "osm": "way/890926946",
+   "km": 7
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.51172, 15.93896],
+   "ele": 45,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Kille Nivati",
+    "mr": null,
+    "ll": [73.51688, 15.94078],
+    "ele": 14
+   },
+   "at": [73.51232, 15.93955],
+   "bus": {
+    "name": "Warchi Wadi",
+    "mr": null,
+    "km": 22
+   },
+   "rail": {
+    "name": "Kudal",
+    "mr": "कुडाल",
+    "km": 19.2
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Kudal Taluka",
+  "historic": "Nivati Fort",
+  "postcode": "416523",
+  "road": "INT RD BR NR VENGURLA 20",
+  "state": "Maharashtra",
+  "state_district": "Sindhudurg",
+  "village": "Bhogave"
+ }
+}

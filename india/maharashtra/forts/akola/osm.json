@@ -1,0 +1,70 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Wakapur",
+   "mr": null,
+   "m": 3160,
+   "dir": "N"
+  },
+  "bus": {
+   "name": "Nimwadi Private Bus Stand",
+   "mr": null,
+   "m": 1110,
+   "dir": "SE"
+  },
+  "pathsKm": 5
+ },
+ "nearest": {
+  "station": {
+   "name": "Akola",
+   "osm": "node/717322357",
+   "km": 2
+  },
+  "airport": {
+   "name": "Dr. Panjabrao Deshmukh Airport",
+   "iata": "AVR",
+   "osm": "way/101261296",
+   "km": 77
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [76.99002, 20.70816],
+   "ele": 288,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Akola",
+    "mr": "अकोला",
+    "ll": [77.00263, 20.71166],
+    "ele": 289
+   },
+   "at": [76.99003, 20.70847],
+   "bus": {
+    "name": "Akola Main Bus stand",
+    "mr": null,
+    "km": 0.5
+   },
+   "rail": {
+    "name": "Akola",
+    "mr": null,
+    "km": 1.3
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city": "Akola",
+  "city_district": "Akola (M Corp.)",
+  "country": "India",
+  "country_code": "in",
+  "county": "Akola",
+  "postcode": "444001",
+  "state": "Maharashtra",
+  "state_district": "Akola District"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Jogalewadi",
+   "mr": null,
+   "m": 1180,
+   "dir": "NE"
+  },
+  "onFort": [
+   {
+    "name": "मंगळगड/कांगोरिगड",
+    "mr": "मंगळगड/कांगोरिगड",
+    "kind": "Peak",
+    "ll": [73.57871, 18.05109]
+   }
+  ],
+  "pathsKm": 17.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Karanjadi",
+   "osm": "node/4692486463",
+   "km": 19
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 69
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.57954, 18.05109],
+   "ele": 742,
+   "match": "name"
+  },
+  "ways": [
+   "pimpalwadi",
+   "kharapwaadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mahad Taluka",
+  "hamlet": "Kharapwaadi",
+  "road": "Mangalgad/Kangorigad",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "village": "Jogalewadi"
+ }
+}

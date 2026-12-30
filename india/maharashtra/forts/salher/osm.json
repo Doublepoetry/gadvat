@@ -1,0 +1,58 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Salher",
+   "mr": null,
+   "m": 1970,
+   "dir": "SW"
+  },
+  "onFort": [
+   {
+    "name": "Parshuram Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.94578, 20.72215]
+   }
+  ],
+  "pathsKm": 14.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Waghai",
+   "hi": "वघई",
+   "osm": "node/1357056846",
+   "km": 47
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 68
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.94533, 20.72186],
+   "ele": 1567,
+   "match": "wikidata"
+  },
+  "ways": [
+   "salher",
+   "waghambe"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "amenity": "Parshuram Temple",
+  "country": "India",
+  "country_code": "in",
+  "county": "Baglan Taluka",
+  "road": "SH18",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Salher"
+ }
+}

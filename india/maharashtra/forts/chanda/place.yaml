@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '040'
+kind: 'fort'
+notable: false
+location: [19.945, 79.29921]
+locationAccuracy: 'close'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Chanda%20Fort'
+skipRoutesFrom: ['Chandrapur']
+plan:
+  outline: 'way/494583486'
+  sources: 'sources.yaml'

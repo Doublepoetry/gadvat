@@ -1,0 +1,36 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Tavsal",
+     "mr": null,
+     "ll": [73.24258, 17.30331],
+     "ele": 71,
+     "away": 680
+    },
+    "km": 0.1,
+    "climb": 3,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [71, 73],
+    "bus": {
+     "name": "Free Vehicle Service Karhateshwar Temple",
+     "mr": null,
+     "km": 4.2
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.24258, 17.30331],
+     [73.24293, 17.30403]
+    ]
+   }
+  }
+ ]
+}

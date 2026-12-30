@@ -1,0 +1,8 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '180'
+kind: 'fort'
+notable: false
+location: [20.65, 76.4]
+locationAccuracy: 'rough'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Pimpalgaon%20Raja%20Fort%20%28Buldhana%29'
+maps: 'https://www.google.com/maps/search/?api=1&query=20.65,76.40'

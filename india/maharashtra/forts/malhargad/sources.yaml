@@ -1,118 +1,49 @@
-short:
-  stay:
-    text: 'Temple on top fits only 5 to 6 people'
-    textMr: 'गडावरील मंदिरात फक्त 5 ते 6 जण'
-    textHi: 'किले के मंदिर में केवल 5 से 6 लोग'
-  reach:
-    text: 'ST bus from Saswad to Sonori, 3 a day'
-    textMr: 'सासवडहून सोनोरीला एसटी, दिवसात 3'
-    textHi: 'सासवड से सोनोरी की एसटी, दिन में 3'
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort; visitors arrange their own.'
-    textMr: 'गडावर जेवणाची सोय नाही; ती आपणच करावी लागते.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है; खुद करनी पड़ती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Saswad has eateries for a meal.'
-    textMr: 'सासवडला जेवणासाठी हॉटेल्स आहेत.'
-    textHi: 'सासवड में खाने के लिए भोजनालय हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'Only 5 to 6 people fit, tightly, in the Mahadev temple; there is no other shelter on the fort.'
-    textMr: 'महादेवाच्या मंदिरात फक्त 5 ते 6 जण दाटीवाटीने राहू शकतात; गडावर इतरत्र राहण्याची सोय नाही.'
-    textHi: 'महादेव मंदिर में केवल 5 से 6 लोग सटकर रह सकते हैं; गढ़ पर और कहीं रहने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'The school grounds in Sonori or Zendewadi can be used for a night.'
-    textMr: 'सोनोरी किंवा झेंडेवाडीत शाळेच्या आवारात राहता येते.'
-    textHi: 'सोनोरी या झेंडेवाडी में स्कूल के अहाते में रुका जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'An ST bus from Saswad comes to Sonori three times a day, at 10 am, 2 pm and 5 pm.'
-    textMr: 'सासवडहून सोनोरीला एसटी दिवसातून तीन वेळा येते: सकाळी 10, दुपारी 2 आणि संध्याकाळी 5.'
-    textHi: 'सासवड से सोनोरी के लिए एसटी बस दिन में तीन बार आती है: सुबह 10, दोपहर 2 और शाम 5 बजे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Sonori is 6 km from Saswad, and a vehicle can go on to the foot of the fort.'
-    textMr: 'सोनोरी सासवडपासून 6 किमी आहे आणि वाहन गडाच्या पायथ्यापर्यंत जाते.'
-    textHi: 'सोनोरी सासवड से 6 किमी है और गाड़ी गढ़ की तलहटी तक जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/malhargad/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'On the Pune to Saswad road, the Zendewadi turnoff comes after Dive Ghat; the village is 2 km in.'
-    textMr: 'पुणे-सासवड रस्त्यावर दिवे घाट संपल्यावर झेंडेवाडी फाटा लागतो; तिथून गाव 2 किमी आत आहे.'
-    textHi: 'पुणे-सासवड सड़क पर दिवे घाट के बाद झेंडेवाडी का मोड़ आता है; वहाँ से गाँव 2 किमी अंदर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.75, 0.75]
-    covers: 'one way'
-    text: 'From Sonori village to the fort, about 45 minutes.'
-    textMr: 'सोनोरी गावातून गडावर जाण्यास सुमारे 45 मिनिटे.'
-    textHi: 'सोनोरी गाँव से गढ़ तक लगभग 45 मिनट.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Malhargad-fort', checked: '2026-12-24' }
-  - hours: [1.5, 1.5]
-    covers: 'one way'
-    text: 'From the Zendewadi turnoff, over the pass, to the fort, about 1.5 hours.'
-    textMr: 'झेंडेवाडी फाट्यापासून खिंड पार करून गडावर जाण्यास सुमारे 1.5 तास.'
-    textHi: 'झेंडेवाडी मोड़ से दर्रा पार करके गढ़ तक लगभग 1.5 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says there is no drinking water and the wells are dry. Durgbharari (July 2025) says one well towards the Kalewadi bastion has some drinkable water, and a rope is needed to draw it.'
-    textMr: 'ट्रेकक्षितिजनुसार पिण्याचे पाणी नाही आणि विहिरी कोरड्या आहेत. दुर्गभरारीनुसार (जुलै 2025) काळेवाडी बुरुजाकडील एका विहिरीत थोडे पिण्यायोग्य पाणी आहे; ते काढायला दोर लागतो.'
-    textHi: 'ट्रेकक्षितिज के अनुसार पीने का पानी नहीं है और कुएँ सूखे हैं. दुर्गभरारी (जुलाई 2025) के अनुसार काळेवाडी बुर्ज की ओर के एक कुएँ में थोड़ा पीने लायक पानी है; उसे निकालने के लिए रस्सी चाहिए.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/malhargad/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/malhargad/'
+    quote: The fort was built between 1757 and 1760 by the Peshwa artillery chiefs Krishna Rao Mahadev Panse and Bhairav Yashwant Panse.
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort'
+    quote: मल्हारगडाचे बांधकाम १७५७ ते १७६० या काळात झाले.
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/malhargad/'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Malhargad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malhargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/malhargad/'
+    checked: '2026-12-24'
+place.yaml / plan.outline:
+  - note: 'our trace, in shared/patch.osc'

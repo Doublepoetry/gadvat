@@ -1,0 +1,60 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.00122, 73.61946],
+  "osm": "node/5450174062"
+ },
+ "around": {
+  "village": {
+   "name": "Dhawalewadi",
+   "mr": null,
+   "m": 1290,
+   "dir": "W"
+  },
+  "onFort": [
+   {
+    "name": "Shiv Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.61875, 18.00042]
+   }
+  ],
+  "pathsKm": 16.4,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Karanjadi",
+   "osm": "node/4692486463",
+   "km": 23
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 72
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.61918, 18.00094],
+   "ele": 649,
+   "match": "name"
+  },
+  "ways": [
+   "dhawale",
+   "khandaj",
+   "dhangarwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Poladpur Taluka",
+  "hamlet": "Dhawalewadi",
+  "state": "Maharashtra",
+  "state_district": "Raigad"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.54254, 73.76041],
+  "osm": "node/9196764820"
+ },
+ "around": {
+  "village": {
+   "name": "Hatgad",
+   "mr": null,
+   "m": 520,
+   "dir": "SW"
+  },
+  "bus": {
+   "name": "Saputara Bus Station",
+   "mr": null,
+   "m": 4440,
+   "dir": "N"
+  },
+  "pathsKm": 1.8,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Waghai",
+   "hi": "वघई",
+   "osm": "node/1357056846",
+   "km": 37
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 50
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.76069, 20.54226],
+   "ele": 1023,
+   "match": "name"
+  },
+  "ways": [
+   "hatgad"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Surgana Taluka",
+  "hamlet": "Payarpada (H)",
+  "road": "ODR-383",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "tourism": "Hatgad Fort",
+  "village": "Hatgad"
+ }
+}

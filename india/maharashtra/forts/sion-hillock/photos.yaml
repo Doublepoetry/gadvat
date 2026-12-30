@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Structure at Sion Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Structure_at_Sion_Fort.jpg/1280px-Structure_at_Sion_Fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Jawahar Soneji"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Structure_at_Sion_Fort.jpg"
+  taken: "2018-09"
+- file: "External Wall of Sion Fort.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/a/a3/External_Wall_of_Sion_Fort.jpg"
+  width: 1280
+  height: 1707
+  credit: "Aalokmjoshi"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:External_Wall_of_Sion_Fort.jpg"
+  taken: "2012-09"
+- file: "Sion Fort - structure.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Sion_Fort_-_structure.jpg/1280px-Sion_Fort_-_structure.jpg"
+  width: 1280
+  height: 1707
+  credit: "Jawahar Soneji"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sion_Fort_-_structure.jpg"
+  taken: "2018-09"
+- file: "Sion Fort - remains.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Sion_Fort_-_remains.jpg/1280px-Sion_Fort_-_remains.jpg"
+  width: 1280
+  height: 960
+  credit: "Jawahar Soneji"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sion_Fort_-_remains.jpg"
+  taken: "2018-09"
+- file: "Sion Fort Panorama view.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Sion_Fort_Panorama_view.jpg/1280px-Sion_Fort_Panorama_view.jpg"
+  width: 1280
+  height: 339
+  credit: "Jawahar Soneji"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sion_Fort_Panorama_view.jpg"
+  taken: "2018-09"

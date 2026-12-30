@@ -1,0 +1,53 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Tirde",
+   "mr": null,
+   "m": 3670,
+   "dir": "NE"
+  },
+  "pathsKm": 2.2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Lahavit",
+   "mr": "लहावीत",
+   "osm": "way/1476156589",
+   "km": 14
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 46
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.83364, 19.70975],
+   "ele": 1371,
+   "match": "name"
+  },
+  "ways": [
+   "pattawadi"
+  ],
+  "flags": [
+   {
+    "reason": "pin-far",
+    "m": 970
+   }
+  ]
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Akola",
+  "road": "Patta fort (Vishramgad)",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District",
+  "village": "Tirde"
+ }
+}

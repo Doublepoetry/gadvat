@@ -1,0 +1,56 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [17.80921, 73.08917],
+  "osm": "node/5542939937"
+ },
+ "around": {
+  "village": {
+   "name": "Harnai",
+   "mr": null,
+   "m": 510,
+   "dir": "NE"
+  },
+  "pathsKm": 2.1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Vinhere",
+   "hi": "विन्हेरे",
+   "osm": "node/6166925965",
+   "km": 33
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 123
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.08917, 17.80893],
+   "ele": 17,
+   "match": "name"
+  },
+  "ways": [
+   "harnai"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Dapoli Taluka",
+  "hamlet": "Murud",
+  "historic": "Kanakdurg fort",
+  "neighbourhood": "Mothi Godibav",
+  "postcode": "415713",
+  "road": "MSH4",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri",
+  "village": "Pajpandhari"
+ }
+}

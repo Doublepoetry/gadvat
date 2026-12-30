@@ -1,0 +1,9 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '305'
+kind: 'trek'
+notable: false
+location: [19.47602, 73.75943]
+locationAccuracy: 'close'
+wikidata: 'Q5555521'
+wikipedia: 'https://en.wikipedia.org/wiki/Ghanchakkar'
+keepRoutesAt: [[19.45127, 73.73192]]

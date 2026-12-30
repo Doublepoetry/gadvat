@@ -1,113 +1,55 @@
-short:
-  stay:
-    text: 'No stay on top, maybe the Vihir school'
-    textMr: 'गडावर नाही, विहिरच्या शाळेत होऊ शकते'
-    textHi: 'किले पर नहीं, शायद विहिर के स्कूल में'
-  reach:
-    text: 'Few ST buses in this area'
-    textMr: 'या भागात एसटी मोजक्याच'
-    textHi: 'इस इलाके में एसटी बसें कम'
-months:
-  best: [7, 2]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad', checked: '2026-12-24' }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food is available: bring your own.'
-    textMr: 'जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Staying in the school at Vihir village may be possible.'
-    textMr: 'विहिर गावातील शाळेत राहण्याची सोय होऊ शकते.'
-    textHi: 'विहिर गाँव के स्कूल में ठहरने की व्यवस्था हो सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'For Vihir, reach Otur by the Malshej ghat road, then Brahmangaon 16 km, Kotul 16 km and Vihir 16 km.'
-    textMr: 'विहिरसाठी माळशेज घाटमार्गे ओतूर गाठावे; पुढे ब्राम्हणगाव 16 किमी, कोतूळ 16 किमी, विहिर 16 किमी.'
-    textHi: 'विहिर के लिए माळशेज घाट से ओतूर पहुँचें; आगे ब्राम्हणगाव 16 किमी, कोतूळ 16 किमी, विहिर 16 किमी.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'For Fofsandi, take the Malshej ghat road to Khireshwar; the turn-off to Fofsandi is beyond Khireshwar.'
-    textMr: 'फोफसंडीसाठी माळशेज घाटमार्गे खिरेश्वर गाठावे; खिरेश्वरच्या पुढे फोफसंडीचा फाटा आहे.'
-    textHi: 'फोफसंडी के लिए माळशेज घाट से खिरेश्वर पहुँचें; खिरेश्वर के आगे फोफसंडी का मोड़ है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'State transport bus service in this area is limited.'
-    textMr: 'या भागात एसटीची सेवा मर्यादित आहे.'
-    textHi: 'इस इलाके में एसटी बस सेवा सीमित है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad', checked: '2026-12-24' }
-walk:
-  - hours: [1.5, 2]
-    covers: 'one way'
-    text: 'Vihir village to the top takes 1.5 to 2 hours.'
-    textMr: 'विहिर गावातून गडावर जाण्यास 1.5 ते 2 तास लागतात.'
-    textHi: 'विहिर गाँव से गढ़ पर पहुँचने में 1.5 से 2 घंटे लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/kunjargad/', checked: '2026-12-24' }
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'Fofsandi village to the top takes 2 hours.'
-    textMr: 'फोफसंडी गावातून गडावर जाण्यास 2 तास लागतात.'
-    textHi: 'फोफसंडी गाँव से गढ़ पर पहुँचने में 2 घंटे लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says there is drinking water all year. Durgbharari says five tanks are dry, and one tank in a crevice has drinkable water only until April or May.'
-    textMr: 'ट्रेकक्षितिजनुसार पिण्याचे पाणी बारमाही मिळते. दुर्गभरारीनुसार पाच टाकी कोरडी आहेत आणि कपारीतील एका टाक्यात फक्त एप्रिल-मेपर्यंत पिण्यायोग्य पाणी असते.'
-    textHi: 'ट्रेकक्षितिज के अनुसार पीने का पानी साल भर मिलता है. दुर्गभरारी के अनुसार पाँच टंकियाँ सूखी हैं और दरार में बनी एक टंकी में सिर्फ़ अप्रैल-मई तक पीने लायक पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/kunjargad/', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'Nashik Calling reports that on 23 July 2026 the Nashik wildlife division kept all treks in the Kalsubai-Harishchandragad sanctuary shut for the monsoon, Kunjargad among them. That order has probably ended, but no later news was found.'
-    textMr: 'नाशिक कॉलिंगनुसार 23 जुलै 2026 रोजी नाशिक वन्यजीव विभागाने कळसूबाई-हरिश्चंद्रगड अभयारण्यातील सर्व ट्रेक पावसाळ्यासाठी बंद ठेवले; त्यात कुंजरगडही होता. तो आदेश बहुधा संपला आहे, पण नंतरची बातमी आढळली नाही.'
-    textHi: 'नाशिक कॉलिंग के अनुसार 23 जुलाई 2026 को नाशिक वन्यजीव विभाग ने कळसूबाई-हरिश्चंद्रगड अभयारण्य के सभी ट्रेक बरसात के लिए बंद रखे, जिनमें कुंजरगढ़ भी था. वह आदेश शायद खत्म हो चुका है, पर बाद की कोई खबर नहीं मिली.'
-    sources:
-      - { url: 'https://nashikcalling.com/nashik-district-news-24072026-1/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'food base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+district:
+  - note: the district the pages give; the pin is on the district line
+  - url: 'https://en.wikipedia.org/wiki/Kunjargad'
+    quote: The fort is in Akole taluka in Ahmednagar district in Maharashtra
+  - url: 'https://durgbharari.in/kunjargad/'
+    quote: 'Akole Taluka in Ahmednagar district is rich in forts, and Harishchandragad is perhaps the favourite among trekkers'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kunjargad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kunjargad(Kombadgad)-fort'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kunjargad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kunjargad/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://nashikcalling.com/nashik-district-news-24072026-1/'
+    checked: '2026-12-24'

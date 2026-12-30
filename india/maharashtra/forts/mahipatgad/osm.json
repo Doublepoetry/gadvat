@@ -1,0 +1,61 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Beldarwadi",
+   "mr": null,
+   "m": 1300,
+   "dir": "S"
+  },
+  "onFort": [
+   {
+    "name": "Pareshwar Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.49878, 17.83977]
+   }
+  ],
+  "pathsKm": 13.8,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Diwankhavati",
+   "osm": "node/6166925934",
+   "km": 9
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 94
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.50158, 17.84247],
+   "ele": 913,
+   "match": "name"
+  },
+  "ways": [
+   "beldarwadi"
+  ],
+  "flags": [
+   {
+    "reason": "pin-far",
+    "m": 600
+   }
+  ]
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "amenity": "Pareshwar Temple",
+  "country": "India",
+  "country_code": "in",
+  "county": "Khed Taluka",
+  "isolated_dwelling": "Beldarwadi",
+  "road": "Mahipatgad",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri"
+ }
+}

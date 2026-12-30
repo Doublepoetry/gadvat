@@ -1,0 +1,10 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '005'
+kind: 'fort'
+notable: false
+location: [20.70622, 76.99002]
+locationAccuracy: 'close'
+wikidata: 'Q4701516'
+wikipedia: 'https://en.wikipedia.org/wiki/Akola_Fort'
+commons: 'Akola Fort'
+skipRoutesFrom: ['Akola']

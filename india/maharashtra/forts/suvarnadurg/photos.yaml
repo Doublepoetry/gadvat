@@ -1,0 +1,51 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Suvarnadurg fort.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Suvarnadurg_fort.JPG/1280px-Suvarnadurg_fort.JPG"
+  width: 1280
+  height: 600
+  credit: "AshLin"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Suvarnadurg_fort.JPG"
+  taken: "2008-12"
+- file: "Entrance to Suvarnadurg.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Entrance_to_Suvarnadurg.JPG/1280px-Entrance_to_Suvarnadurg.JPG"
+  width: 1280
+  height: 1707
+  credit: "AshLin"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Entrance_to_Suvarnadurg.JPG"
+  taken: "2008-12"
+- file: "Fortification of Suvarnadurga.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Fortification_of_Suvarnadurga.jpg/1280px-Fortification_of_Suvarnadurga.jpg"
+  width: 1280
+  height: 964
+  credit: "आर्या जोशी"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fortification_of_Suvarnadurga.jpg"
+  taken: "2023-12"
+- file: "Suvarnadurg from the sea.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Suvarnadurg_from_the_sea.jpg/1280px-Suvarnadurg_from_the_sea.jpg"
+  width: 1280
+  height: 960
+  credit: "Ashwin Baindur (User:AshLin)"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Suvarnadurg_from_the_sea.jpg"
+  taken: "2008-12"
+- file: "Suvarnadurg as seen from afar.jpeg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Suvarnadurg_as_seen_from_afar.jpeg/1280px-Suvarnadurg_as_seen_from_afar.jpeg"
+  width: 1280
+  height: 960
+  credit: "Munz007 at English Wikipedia"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Suvarnadurg_as_seen_from_afar.jpeg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Suvarnadurg_as_seen_from_afar.jpeg"

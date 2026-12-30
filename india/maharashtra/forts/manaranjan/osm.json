@@ -1,0 +1,70 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.83157, 73.39499],
+  "osm": "node/1219143780"
+ },
+ "around": {
+  "village": {
+   "name": "Rajmachi village",
+   "mr": "उधेवाडी",
+   "m": 640,
+   "dir": "S"
+  },
+  "onFort": [
+   {
+    "name": "Manranjan",
+    "mr": "मनरंजन",
+    "kind": "Peak",
+    "ll": [73.39499, 18.83157]
+   },
+   {
+    "name": "Shri Kaal Bhairavnath Temple",
+    "mr": "श्री काळ भैरवनाथ देऊळ",
+    "kind": "Temple",
+    "ll": [73.39722, 18.82928]
+   }
+  ],
+  "pathsKm": 43.4,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Palasdhari Station",
+   "osm": "node/12560876347",
+   "km": 5
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 39
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.39471, 18.83129],
+   "ele": 779,
+   "match": "name"
+  },
+  "ways": [
+   "rajmachi-village",
+   "thakurwadi",
+   "salpe"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mawal Subdistrict",
+  "historic": "नंदी बैल",
+  "road": "Manaranjan fort trail",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "village": "Rajmachi village"
+ }
+}

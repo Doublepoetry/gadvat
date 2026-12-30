@@ -1,0 +1,44 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "pathsKm": 7.4,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Satara",
+   "hi": "सातारा",
+   "osm": "node/654165958",
+   "km": 25
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 110
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.84854, 17.59661],
+   "ele": 923,
+   "match": "pin"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city": "Satara",
+  "country": "India",
+  "country_code": "in",
+  "county": "Satara",
+  "postcode": "415002",
+  "road": "Thoseghar Road",
+  "state": "Maharashtra",
+  "state_district": "Satara",
+  "tourism": "Thosegar Water Fall"
+ }
+}

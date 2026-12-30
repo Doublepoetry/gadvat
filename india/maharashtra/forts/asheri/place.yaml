@@ -1,0 +1,13 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '014'
+kind: 'fort'
+notable: false
+location: [19.82148, 72.92165]
+locationAccuracy: 'close'
+wikidata: 'Q13115569'
+wikipedia: 'https://en.wikipedia.org/wiki/Asheri_fort'
+commons: 'Asheri Fort'
+startNames: [[null, 'Khodkona', 'खोडकोना']]
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

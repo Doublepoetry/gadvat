@@ -1,0 +1,59 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Savannagar",
+   "mr": null,
+   "m": 2700,
+   "dir": "N"
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Dhalgaon",
+   "osm": "node/3104989201",
+   "km": 18
+  },
+  "airport": {
+   "name": "Kolhapur Airport",
+   "iata": "KLH",
+   "osm": "way/974689352",
+   "km": 90
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.8806, 17.24205],
+   "ele": 862,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Savannagar",
+    "mr": null,
+    "ll": [74.87307, 17.26523],
+    "ele": 645
+   },
+   "straightKm": 2.7,
+   "km": 3.9,
+   "climb": 217,
+   "min": 70,
+   "grade": "moderate",
+   "rail": {
+    "name": "Dhalgaon",
+    "mr": null,
+    "km": 20.2
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Khanapur",
+  "state": "Maharashtra",
+  "state_district": "Sangli District"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Dundha",
+     "mr": "दुंधा",
+     "ll": [74.34459, 20.6196],
+     "ele": 563
+    },
+    "km": 0.3,
+    "climb": 132,
+    "min": 20,
+    "grade": "easy",
+    "roadNearTop": false,
+    "profile": [ 563, 591, 666, 691 ],
+    "toTop": [
+     [74.34197, 20.62031],
+     [74.34197, 20.62003]
+    ],
+    "bus": {
+     "name": "Malegaon Bus Depot",
+     "mr": null,
+     "km": 21.1
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [74.34459, 20.6196],
+     [74.34197, 20.62031]
+    ]
+   }
+  }
+ ]
+}

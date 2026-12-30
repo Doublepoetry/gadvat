@@ -1,0 +1,4 @@
+# How this way is put together, by hand. The trail job reads it and writes mahur.geojson.
+# OSM's footway and path from beside the Renuka Mata temple up to the bastion the sources name
+id: mahur
+osm: ['way/388130192', 'way/388131725']

@@ -1,0 +1,50 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Tikona Panorama.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tikona_Panorama.jpg/1280px-Tikona_Panorama.jpg"
+  width: 1280
+  height: 617
+  credit: "Rushil Fernandes"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tikona_Panorama.jpg"
+  taken: "2012-11"
+- file: "Tikona fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Tikona_fort.jpg/1280px-Tikona_fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Pakshya"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tikona_fort.jpg"
+  taken: "2012-06"
+- file: "Tikona mid.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Tikona_mid.jpg/1280px-Tikona_mid.jpg"
+  width: 1280
+  height: 1280
+  credit: "ABP358"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tikona_mid.jpg"
+  taken: "2017-06"
+- file: "Tikona fort 9.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Tikona_fort_9.jpg/1280px-Tikona_fort_9.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tikona_fort_9.jpg"
+- file: "Tikona4.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Tikona4.jpg/1280px-Tikona4.jpg"
+  width: 1280
+  height: 960
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tikona4.jpg"

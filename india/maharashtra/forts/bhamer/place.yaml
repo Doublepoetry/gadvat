@@ -1,0 +1,7 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '027'
+kind: 'fort'
+notable: false
+location: [21.07045, 74.3359]
+locationAccuracy: 'approx'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Bhamer'

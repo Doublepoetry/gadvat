@@ -1,123 +1,64 @@
-short:
-  water:
-    text: 'Cisterns on top all year'
-    textMr: 'गडावर टाक्यांत बारमाही पाणी'
-    textHi: 'किले पर टंकियों में साल भर पानी'
-  stay:
-    text: 'No stay on top'
-    textMr: 'गडावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की जगह नहीं'
-  reach:
-    text: 'ST bus from Saphale to Tandulwadi'
-    textMr: 'सफाळेहून तांदुळवाडीला एसटी'
-    textHi: 'सफाळे से तांदुळवाडी तक एसटी'
-water:
-  - at: 'top'
-    text: 'The fort has cisterns that hold water all year.'
-    textMr: 'गडावर बारमाही पाण्याची टाकी आहेत.'
-    textHi: 'गढ़ पर साल भर पानी वाली टंकियाँ हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tandulwadi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=tandulwadi-fort', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tandulwadi-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=tandulwadi-fort', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own.'
-    textMr: 'किल्ल्यावर जेवणाची सोय नाही: स्वतःचे जेवण सोबत घ्यावे.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tandulwadi-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    has: false
-    text: 'For food, Tandulwadi village has just a few grocery shops; there is no hotel or restaurant.'
-    textMr: 'तांदुळवाडी गावात हॉटेल किंवा उपाहारगृह नाही, फक्त काही किराणा दुकाने आहेत.'
-    textHi: 'तांदुळवाडी गाँव में होटल या भोजनालय नहीं, केवल कुछ किराना दुकानें हैं.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Tandulwadi_Fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tandulwadi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=tandulwadi-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'State transport buses run from Saphale to Tandulwadi village.'
-    textMr: 'सफाळेहून तांदुळवाडी गावात जाण्यासाठी एसटी बस आहेत.'
-    textHi: 'सफाळे से तांदुळवाडी गाँव के लिए एसटी बसें हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tandulwadi-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Private shared jeeps run from Saphale to Tandulwadi village.'
-    textMr: 'सफाळेहून तांदुळवाडी गावात जाण्यासाठी खाजगी जीप मिळतात.'
-    textHi: 'सफाळे से तांदुळवाडी गाँव के लिए निजी जीपें मिलती हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tandulwadi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=tandulwadi-fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'From Varai Phata on the Mumbai-Ahmedabad highway, go by Pargaon Phata and the Vaitarna bridge to Tandulwadi Phata.'
-    textMr: 'मुंबई-अहमदाबाद महामार्गावरील वराई फाट्यावरून पारगाव फाटा आणि वैतरणा नदीवरील पूल ओलांडून तांदुळवाडी फाटा येतो.'
-    textHi: 'मुंबई-अहमदाबाद राजमार्ग के वराई फाटा से पारगाव फाटा और वैतरणा नदी का पुल पार कर तांदुळवाडी फाटा आता है.'
-    sources:
-      - { url: 'https://durgbharari.in/tandulwadi/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/tandulwadi/', checked: '2026-12-24' }
-station:
-  - text: 'Trekkers get off at Saphale on the Western Railway.'
-    textMr: 'पश्चिम रेल्वेवरील सफाळे स्थानकात उतरावे.'
-    textHi: 'पश्चिम रेलवे के सफाळे स्टेशन पर उतरें.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=tandulwadi-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/tandulwadi/', checked: '2026-12-24' }
-walk:
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'Tandulwadi village to the top, 2 hours.'
-    textMr: 'तांदुळवाडी गावातून गडमाथ्यापर्यंत 2 तास.'
-    textHi: 'तांदुळवाडी गाँव से गढ़ के शिखर तक 2 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tandulwadi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=tandulwadi-fort', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'Two news reports from July 2026 speak of different places, and both measures are over. Trekkers were asked on 12 July to stay away for a few days after a landslide blocked the road (Pudhari, Free Press Journal), and an order closed Tandulwadi waterfall from 15 to 31 July without naming the fort.'
-    textMr: 'जुलै 2026 च्या बातम्यांत दोन वेगळ्या गोष्टी आहेत, आणि दोन्हींची मुदत संपली आहे. दरड कोसळून रस्ता बंद झाल्याने 12 जुलैला ट्रेकर्सना काही दिवस न येण्यास सांगितले होते, तर 15 ते 31 जुलैच्या आदेशाने तांदुळवाडी धबधबा बंद होता, त्यात किल्ल्याचे नाव नाही (पुढारी, फ्री प्रेस जर्नल).'
-    textHi: 'जुलाई 2026 की ख़बरों में दो अलग बातें हैं, और दोनों की अवधि खत्म हो चुकी है. भूस्खलन से रास्ता बंद होने पर 12 जुलाई को ट्रेकर्स से कुछ दिन न आने को कहा गया था, जबकि 15 से 31 जुलाई के आदेश से तांदुळवाडी झरना बंद था, उसमें किले का नाम नहीं है (पुढारी, फ्री प्रेस जर्नल).'
-    sources:
-      - {
-          url: 'https://www.freepressjournal.in/mumbai/watch-heavy-rains-trigger-landslide-in-maharashtras-palghar-authorities-warn-tourists-trekkers-to-avoid-visiting-tandulwadi-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://pudhari.news/maharashtra/palghar/palghar-imposes-tourist-ban-at-waterfalls-and-dam-during-monsoon-sb97',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'rope', 'guide', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/tandulwadi/'
+    quote: 'The fort’s exact date of construction is unknown, but the rock-cut cisterns suggest it has existed since ancient times'
+  - url: 'https://durgbharari.in/tandulwadi/'
+    quote: Sultan Bahadur Shah of Gujarat appointed Malik Allauddin as the fort commander of Tandulwadi
+First line:
+  - url: 'https://durgbharari.in/tandulwadi/'
+    quote: 'stands the Tandulwadi Fort, surrounded by dense forests and guarding the Vaitarna River'
+  - url: 'https://durgbharari.in/tandulwadi/'
+    quote: 'Currently, the fort has 14 cisterns, 1 small square well, and 1 pond'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tandulwadi-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=tandulwadi-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tandulwadi-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=tandulwadi-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tandulwadi-fort'
+    checked: '2026-12-24'
+'Food / At the base, none':
+  - url: 'https://en.wikipedia.org/wiki/Tandulwadi_Fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tandulwadi-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=tandulwadi-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tandulwadi-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tandulwadi-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=tandulwadi-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/tandulwadi/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/tandulwadi/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=tandulwadi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/tandulwadi/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tandulwadi-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=tandulwadi-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Tandulwadi-fort'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.freepressjournal.in/mumbai/watch-heavy-rains-trigger-landslide-in-maharashtras-palghar-authorities-warn-tourists-trekkers-to-avoid-visiting-tandulwadi-fort'
+    checked: '2026-12-24'
+  - url: 'https://pudhari.news/maharashtra/palghar/palghar-imposes-tourist-ban-at-waterfalls-and-dam-during-monsoon-sb97'
+    checked: '2026-12-24'

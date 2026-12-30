@@ -1,200 +1,58 @@
 ---
-id: '305'
-name: 'Ghanchakkar'
-nameMarathi: 'घनचक्कर'
-nameHindi: 'घनचक्कर'
-# OSM's Ghanchakkar Dogar peak (node 8062725873); Wikidata puts it 60 m away
-coordinates: [19.47602, 73.75943]
-locationAccuracy: 'close'
-type: 'Trek'
-district: 'Ahilyanagar'
-region: 'North Maharashtra'
-notable: false
-place:
-  goesTo: 'peak'
-  # One blog gives "October to February", another "Post-Monsoon (September to October)" and
-  # "Winter (October to February)", an operator "September", so no months are shown. One blog gives no
-  # water "after Shirpunje", Wikipedia one small source in the colder months, so no water line
-  sources: {}
-routes:
-  # From the road east of Shirpunje Budruk, through the village and up to the top, on OSM's paths
-  # (ways 1352029654, 1352028624, 1150610531, 1150610530, 1528953952 and 1352029656): the way a
-  # blogger describes, past Shirpunje Khurd and on to Shirpunje Budruk. Path 1150610530 joins
-  # 1150610531 part-way along, which a route of whole ways cannot follow, so the line is their own
-  # nodes from the road to the top, simplified to 5 m
-  - name: 'Shirpunje Budruk'
-    nameMr: 'शिरपुंजे बुद्रुक'
-    nameHi: 'शिरपुंजे बुद्रुक'
-    tail:
-      [
-        [19.4765, 73.78962],
-        [19.47647, 73.78925],
-        [19.47656, 73.78886],
-        [19.47645, 73.78852],
-        [19.47645, 73.7882],
-        [19.47664, 73.78786],
-        [19.47658, 73.78743],
-        [19.47632, 73.78721],
-        [19.47622, 73.78699],
-        [19.47628, 73.78659],
-        [19.47665, 73.78587],
-        [19.47658, 73.78568],
-        [19.4766, 73.78532],
-        [19.47705, 73.7851],
-        [19.47712, 73.78462],
-        [19.47707, 73.78432],
-        [19.4769, 73.78402],
-        [19.47692, 73.78366],
-        [19.47726, 73.78266],
-        [19.47742, 73.78249],
-        [19.47737, 73.78239],
-        [19.47746, 73.78223],
-        [19.47711, 73.78195],
-        [19.47679, 73.78155],
-        [19.47656, 73.78094],
-        [19.477, 73.7803],
-        [19.47694, 73.78013],
-        [19.47714, 73.77974],
-        [19.47711, 73.77949],
-        [19.47677, 73.77907],
-        [19.4768, 73.77898],
-        [19.47664, 73.77866],
-        [19.47645, 73.77851],
-        [19.47643, 73.77838],
-        [19.47658, 73.77793],
-        [19.47668, 73.77798],
-        [19.47681, 73.77786],
-        [19.47678, 73.77805],
-        [19.4769, 73.77799],
-        [19.47699, 73.7778],
-        [19.4769, 73.77773],
-        [19.477, 73.77764],
-        [19.47695, 73.77761],
-        [19.47698, 73.77755],
-        [19.47683, 73.77744],
-        [19.47688, 73.77733],
-        [19.47677, 73.77727],
-        [19.47645, 73.77672],
-        [19.47658, 73.77659],
-        [19.47627, 73.77639],
-        [19.47637, 73.77634],
-        [19.47626, 73.7761],
-        [19.47577, 73.77572],
-        [19.47547, 73.77569],
-        [19.47529, 73.77558],
-        [19.47487, 73.77514],
-        [19.47464, 73.77504],
-        [19.47445, 73.7749],
-        [19.47445, 73.77483],
-        [19.47436, 73.77483],
-        [19.47402, 73.77433],
-        [19.47408, 73.77422],
-        [19.47418, 73.77422],
-        [19.47421, 73.7743],
-        [19.47427, 73.77426],
-        [19.47412, 73.77395],
-        [19.47415, 73.77385],
-        [19.47444, 73.77395],
-        [19.47447, 73.77405],
-        [19.4749, 73.7743],
-        [19.47499, 73.77428],
-        [19.47491, 73.77421],
-        [19.47497, 73.77417],
-        [19.47506, 73.7743],
-        [19.47517, 73.77426],
-        [19.47504, 73.77381],
-        [19.47522, 73.77369],
-        [19.475, 73.7735],
-        [19.47499, 73.77341],
-        [19.47507, 73.77329],
-        [19.47499, 73.77318],
-        [19.47514, 73.77295],
-        [19.47485, 73.77278],
-        [19.47487, 73.77272],
-        [19.47501, 73.77274],
-        [19.47498, 73.77262],
-        [19.4753, 73.77244],
-        [19.47538, 73.77217],
-        [19.47518, 73.77202],
-        [19.47512, 73.77209],
-        [19.47487, 73.77209],
-        [19.47466, 73.77184],
-        [19.47444, 73.77122],
-        [19.47453, 73.7711],
-        [19.4745, 73.77087],
-        [19.47456, 73.77073],
-        [19.47459, 73.77023],
-        [19.47453, 73.77015],
-        [19.47376, 73.76981],
-        [19.47348, 73.76956],
-        [19.4734, 73.76933],
-        [19.47352, 73.76859],
-        [19.47371, 73.76847],
-        [19.47385, 73.76822],
-        [19.47429, 73.76785],
-        [19.47436, 73.76769],
-        [19.47449, 73.76695],
-        [19.47442, 73.7665],
-        [19.47456, 73.76634],
-        [19.4749, 73.7662],
-        [19.47533, 73.76553],
-        [19.47556, 73.76503],
-        [19.47578, 73.76509],
-        [19.4759, 73.76504],
-        [19.47607, 73.76475],
-        [19.47613, 73.76445],
-        [19.47643, 73.76432],
-        [19.47643, 73.76426],
-        [19.47629, 73.76425],
-        [19.47635, 73.76414],
-        [19.4763, 73.76375],
-        [19.47585, 73.7639],
-        [19.47528, 73.76427],
-        [19.47439, 73.76437],
-        [19.47434, 73.76426],
-        [19.4742, 73.76422],
-        [19.47404, 73.76443],
-        [19.47397, 73.76443],
-        [19.47389, 73.76367],
-        [19.474, 73.76289],
-        [19.47462, 73.76217],
-        [19.4749, 73.76173],
-        [19.47562, 73.76123],
-        [19.4759, 73.7608],
-        [19.47593, 73.76056],
-        [19.47633, 73.76024],
-        [19.47608, 73.75936]
-      ]
-    end: 'Ghanchakkar'
-    endMr: 'घनचक्कर'
-    endHi: 'घनचक्कर'
-# Wikipedia's "around 2.5 hours" and an operator's "3 hours ascending" for a "6-kilometer round trip"
-# are for a shorter walk than this 4.7 km route, so no time is given
-wikipediaLink: 'https://en.wikipedia.org/wiki/Ghanchakkar'
-wikidata: 'Q5555521'
-images:
-  - file: 'Ghanchakkar pleateau from top.jpg'
-    alt: 'Dry grass in front of a long, flat-topped ridge under a clear sky'
-    caption: 'The Ghanchakkar plateau from Bhairavgad'
-    captionMarathi: 'भैरवगडावरून दिसणारे घनचक्कर पठार'
-    captionHindi: 'भैरवगढ़ से दिखता घनचक्कर पठार'
-# a second way up the page names, from Kumshet
-#   https://en.wikipedia.org/wiki/Ghanchakkar: "Alternatively climbers often use Kumshet village as a base"
-keepRoutesAt: [[19.45127, 73.73192]]
+name: Ghanchakkar
+type: Trek
+goes to: peak
+district: Ahilyanagar
+region: North Maharashtra
 ---
 
-## Short description
+# Ghanchakkar
 
 A high peak on a long, bare plateau above Shirpunje, in the Kalsubai–Harishchandragad Wildlife Sanctuary
 
-# Marathi
+## Water
 
-## Short description
+- At the base: Water has to be filled in Shirpunje Wadi village; the blog found no source on the route after it.
 
-कळसूबाई-हरिश्चंद्रगड वन्यजीव अभयारण्यातील, शिरपुंजेच्या वरच्या लांब, उघड्या पठारावरील उंच शिखर
+## Stay
 
-# Hindi
+- On top, none: Ghanchakkar and Muda have no shelter of any kind.
 
-## Short description
+## How to reach
 
-कलसूबाई-हरिश्चंद्रगढ़ वन्यजीव अभयारण्य में, शिरपुंजे के ऊपर लंबे, खुले पठार पर एक ऊँचा शिखर
+- By bus: The Akole to Kumshet state bus leaves Rajur about 9:15 to 9:30 am and stops at Shirpunje Ashramshala.
+- By bus: From Shirpunje Ashramshala it is a 2 km walk to Shirpunje Budruk and 2 km more to Shirpunje Wadi.
+- By jeep: Public buses are few here; jeeps run between Rajur and Kumshet, Pachnai or Ambit.
+- By road: Shirpunje village is 22 km from Rajur, on the north side of the mountain.
+
+## Ways up
+
+### Shirpunje Budruk
+
+- Ends at: Ghanchakkar
+
+## Other walking times
+
+- Time in the sources: 2.5 hours, one way. Shirpunje village to the Ghanchakkar peak takes about 2.5 hours.
+- Time in the sources: 4 hours, one way. From Kumshet the way goes over the Katrabai col and Muda to the peak and takes about 4 hours.
+
+## Photos
+
+- Ghanchakkar pleateau from top.jpg: The Ghanchakkar plateau from Bhairavgad
+  - Shows: Dry grass in front of a long, flat-topped ridge under a clear sky
+
+## Where sources disagree
+
+- Water: Wikipedia says one small source holds water in the colder months until summer; the 2012 blog says there is no potable water source on Ghanchakkar and Muda.
+- Best months: The 2012 blog says only 'two months of winter' without naming them and that it cannot be trekked in the rains; the place file already records three other pages that disagree. No months set.
+- Guide: A page says: A local guide is advised because the routes on the mountain are very confusing.
+
+## Not found yet
+
+- Rope
+- Rules and closures
+- Food
+- Stay, at the base
+- Railway station
+- Airport
+- Mobile signal

@@ -1,0 +1,62 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.49014, 73.24929],
+  "osm": "node/9307874095"
+ },
+ "around": {
+  "village": {
+   "name": "Pivli",
+   "mr": null,
+   "m": 4190,
+   "dir": "W"
+  },
+  "onFort": [
+   {
+    "name": "Mahuli-Bhandargad-Palasgad",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.25028, 19.48644]
+   }
+  ],
+  "pathsKm": 9.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Asangaon",
+   "mr": "आसनगांव",
+   "hi": "आसनगांव",
+   "osm": "node/823469588",
+   "km": 8
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 59
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.25013, 19.49181],
+   "ele": 858,
+   "match": "name"
+  },
+  "ways": [
+   "mahuli"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Shahapur Subdistrict",
+  "state": "Maharashtra",
+  "state_district": "Thane",
+  "village": "Pivli"
+ }
+}

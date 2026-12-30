@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Ahmednagar Fort Main Gate.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ahmednagar_Fort_Main_Gate.jpg/1280px-Ahmednagar_Fort_Main_Gate.jpg"
+  width: 1280
+  height: 853
+  credit: "SafarNama"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ahmednagar_Fort_Main_Gate.jpg"
+  taken: "2017-10"
+- file: "Ahmednagar fort entrance.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ahmednagar_fort_entrance.jpg"
+  width: 1280
+  height: 856
+  credit: "Naga Rick"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ahmednagar_fort_entrance.jpg"
+  taken: "2009-03"
+- file: "Ahmednagar fort inside of the fort gate.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Ahmednagar_fort_inside_of_the_fort_gate.jpg/1280px-Ahmednagar_fort_inside_of_the_fort_gate.jpg"
+  width: 1280
+  height: 1920
+  credit: "SafarNama"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ahmednagar_fort_inside_of_the_fort_gate.jpg"
+  taken: "2017-10"
+- file: "Ahmednagar fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ahmednagar_fort.jpg/1280px-Ahmednagar_fort.jpg"
+  width: 1280
+  height: 853
+  credit: "SafarNama"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ahmednagar_fort.jpg"
+  taken: "2017-10"
+- file: "Ahmednagar Fort Ditch.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Ahmednagar_Fort_Ditch.jpg/1280px-Ahmednagar_Fort_Ditch.jpg"
+  width: 1280
+  height: 853
+  credit: "SafarNama"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ahmednagar_Fort_Ditch.jpg"
+  taken: "2017-10"

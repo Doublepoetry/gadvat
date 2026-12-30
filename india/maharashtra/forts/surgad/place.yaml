@@ -1,0 +1,10 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '232'
+kind: 'fort'
+notable: false
+location: [18.4552, 73.2265]
+locationAccuracy: 'close'
+wikidata: 'Q20584360'
+wikipedia: 'https://en.wikipedia.org/wiki/Surgad'
+commons: 'Surgad'
+skipRoutesFrom: ['संगाडे']

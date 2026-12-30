@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "शिरगावचा किल्ला.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/%E0%A4%B6%E0%A4%BF%E0%A4%B0%E0%A4%97%E0%A4%BE%E0%A4%B5%E0%A4%9A%E0%A4%BE_%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE.jpg/1280px-%E0%A4%B6%E0%A4%BF%E0%A4%B0%E0%A4%97%E0%A4%BE%E0%A4%B5%E0%A4%9A%E0%A4%BE_%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE.jpg"
+  width: 1280
+  height: 960
+  credit: "Nishadthakur"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%E0%A4%B6%E0%A4%BF%E0%A4%B0%E0%A4%97%E0%A4%BE%E0%A4%B5%E0%A4%9A%E0%A4%BE_%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE.jpg"
+  taken: "2010-05"
+- file: "At Shirgaon fort (52714162792).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/At_Shirgaon_fort_%2852714162792%29.jpg/1280px-At_Shirgaon_fort_%2852714162792%29.jpg"
+  width: 1280
+  height: 853
+  credit: "Dinesh Valke from Thane, India"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:At_Shirgaon_fort_(52714162792).jpg"
+  taken: "2023-02"
+- file: "At Shirgaon fort (52715156973).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/At_Shirgaon_fort_%2852715156973%29.jpg/1280px-At_Shirgaon_fort_%2852715156973%29.jpg"
+  width: 1280
+  height: 853
+  credit: "Dinesh Valke from Thane, India"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:At_Shirgaon_fort_(52715156973).jpg"
+  taken: "2023-02"
+- file: "Shirgaon Fort from Inside Out.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Shirgaon_Fort_from_Inside_Out.jpg/1280px-Shirgaon_Fort_from_Inside_Out.jpg"
+  width: 1280
+  height: 960
+  credit: "Kniwn.evil"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Shirgaon_Fort_from_Inside_Out.jpg"
+  taken: "2021-12"
+- file: "Fort Shirgaon Standing Tall.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Fort_Shirgaon_Standing_Tall.jpg/1280px-Fort_Shirgaon_Standing_Tall.jpg"
+  width: 1280
+  height: 1707
+  credit: "Kniwn.evil"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fort_Shirgaon_Standing_Tall.jpg"
+  taken: "2019-10"

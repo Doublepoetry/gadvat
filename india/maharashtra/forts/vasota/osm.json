@@ -1,0 +1,52 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [17.66437, 73.697],
+  "osm": "node/912299335"
+ },
+ "around": {
+  "village": {
+   "name": "Metindoli",
+   "mr": null,
+   "m": 1140,
+   "dir": "N"
+  },
+  "pathsKm": 11.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Chiplun",
+   "osm": "node/506820143",
+   "km": 23
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 105
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.69672, 17.6627],
+   "ele": 1123,
+   "match": "name"
+  },
+  "ways": [
+   "met-indavli",
+   "choravne"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Jaoli",
+  "road": "Vasota",
+  "state": "Maharashtra",
+  "state_district": "Satara",
+  "village": "Metindoli"
+ }
+}

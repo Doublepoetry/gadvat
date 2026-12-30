@@ -1,0 +1,38 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "pathsKm": 0.2
+ },
+ "nearest": {
+  "station": {
+   "name": "Diwankhavati",
+   "osm": "node/6166925934",
+   "km": 8
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 104
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.35072, 17.8152],
+   "ele": 389,
+   "match": "pin"
+  },
+  "ways": [
+   "killemachi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Khed Taluka",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri"
+ }
+}

@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '092'
+kind: 'fort'
+notable: false
+location: [19.42054, 73.75889]
+locationAccuracy: 'close'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Kaladgad'
+skipRoutesFrom: ['Kalkichiwadi']
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

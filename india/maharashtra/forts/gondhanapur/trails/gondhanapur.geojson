@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Gondhanapur",
+     "mr": null,
+     "ll": [76.5252, 20.67492],
+     "ele": 317,
+     "away": 70
+    },
+    "km": 0.1,
+    "climb": 1,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [317, 317],
+    "toTop": [
+     [76.52577, 20.67483],
+     [76.52383, 20.674]
+    ],
+    "rail": {
+     "name": "Khamgaon",
+     "mr": null,
+     "km": 6
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [76.5252, 20.67492],
+     [76.52577, 20.67483]
+    ]
+   }
+  }
+ ]
+}

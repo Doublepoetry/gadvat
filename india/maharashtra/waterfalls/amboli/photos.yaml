@@ -1,0 +1,22 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Amboli falls.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Amboli_falls.jpg/1280px-Amboli_falls.jpg"
+  width: 1280
+  height: 2279
+  credit: "Sushant Ghagane"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Amboli_falls.jpg"
+  taken: "2015-07"
+- file: "Amboli Waterfalls.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Amboli_Waterfalls.jpg/1280px-Amboli_Waterfalls.jpg"
+  width: 1280
+  height: 1707
+  credit: "Dennis Fabian Peter"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Amboli_Waterfalls.jpg"
+  taken: "2015-10"

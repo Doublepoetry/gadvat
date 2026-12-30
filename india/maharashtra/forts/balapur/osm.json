@@ -1,0 +1,101 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.67041, 76.7738],
+  "osm": "way/1152385083"
+ },
+ "around": {
+  "village": {
+   "name": "Balapur",
+   "mr": "बाळापूर",
+   "m": 230,
+   "dir": "S"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 800,
+   "dir": "S"
+  },
+  "pathsKm": 22.2,
+  "outline": [
+   [76.77346, 20.66938],
+   [76.77379, 20.66943],
+   [76.77392, 20.66941],
+   [76.7743, 20.66957],
+   [76.77438, 20.67004],
+   [76.77442, 20.67006],
+   [76.77443, 20.67036],
+   [76.77464, 20.67104],
+   [76.77448, 20.67148],
+   [76.77436, 20.6716],
+   [76.77349, 20.67152],
+   [76.7734, 20.67143],
+   [76.7731, 20.6713],
+   [76.77288, 20.67109],
+   [76.77282, 20.67027],
+   [76.77319, 20.66962],
+   [76.77346, 20.66938]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Paras",
+   "osm": "node/2138008298",
+   "km": 8
+  },
+  "airport": {
+   "name": "Dr. Panjabrao Deshmukh Airport",
+   "iata": "AVR",
+   "osm": "way/101261296",
+   "km": 100
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [76.7738, 20.67041],
+   "ele": 293,
+   "match": "wikidata"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Balapur",
+    "mr": "बाळापूर",
+    "ll": [76.77378, 20.66834],
+    "ele": 273
+   },
+   "at": [76.77336, 20.67092],
+   "bus": {
+    "name": "Akola Main Bus stand",
+    "mr": null,
+    "km": 24.3
+   },
+   "rail": {
+    "name": "Paras",
+    "mr": null,
+    "km": 7.7
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city_district": "Balapur (M Cl)",
+  "country": "India",
+  "country_code": "in",
+  "county": "Balapur",
+  "historic": "Balapur Fort",
+  "postcode": "444302",
+  "road": "NH161G",
+  "state": "Maharashtra",
+  "state_district": "Akola District",
+  "town": "Balapur"
+ }
+}

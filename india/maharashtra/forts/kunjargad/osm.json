@@ -1,0 +1,69 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.3927, 73.86182],
+  "osm": "node/9197197936"
+ },
+ "around": {
+  "village": {
+   "name": "Phopshurd",
+   "mr": null,
+   "m": 1960,
+   "dir": "SE"
+  },
+  "onFort": [
+   {
+    "name": "Shivling",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.86231, 19.39316]
+   },
+   {
+    "name": "Chapetdan Maruti Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.86134, 19.39549]
+   }
+  ],
+  "pathsKm": 27.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ghoti",
+   "mr": "घोटी",
+   "osm": "node/2081254499",
+   "km": 44
+  },
+  "airport": {
+   "name": "Shirdi Airport",
+   "iata": "SAG",
+   "osm": "way/477866775",
+   "km": 63
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.86182, 19.39215],
+   "ele": 1421,
+   "match": "name"
+  },
+  "ways": [
+   "phopshurd",
+   "phopshurd-2",
+   "vihir"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Akola",
+  "hamlet": "Phopshurd",
+  "historic": "Fort Kunjargad",
+  "road": "Udapur Muthalane Road",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District"
+ }
+}

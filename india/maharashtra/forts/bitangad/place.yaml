@@ -1,0 +1,8 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '037'
+kind: 'fort'
+notable: false
+location: [19.6532, 73.7861]
+locationAccuracy: 'close'
+wikidata: 'Q13119285'
+wikipedia: 'https://en.wikipedia.org/wiki/Bitangad'

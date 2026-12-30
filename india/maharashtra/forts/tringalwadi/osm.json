@@ -1,0 +1,71 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.73604, 73.53658],
+  "osm": "node/9893202945"
+ },
+ "around": {
+  "village": {
+   "name": "Talechiwadi",
+   "mr": null,
+   "m": 1070,
+   "dir": "E"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 4530,
+   "dir": "S"
+  },
+  "onFort": [
+   {
+    "name": "Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.53557, 19.74074]
+   }
+  ],
+  "pathsKm": 17.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Igatpuri",
+   "mr": "इगतपुरी",
+   "hi": "इगतपुरी",
+   "osm": "node/4763212767",
+   "km": 5
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 56
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.53549, 19.73754],
+   "ele": 863,
+   "match": "name"
+  },
+  "ways": [
+   "chandwadi",
+   "talechiwadi",
+   "chandwadi-2"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Igatpuri Subdistrict",
+  "hamlet": "Talechiwadi",
+  "historic": "Tringalwadi Fort",
+  "postcode": "422403",
+  "road": "Tringalwadi",
+  "state": "Maharashtra",
+  "state_district": "Nashik District"
+ }
+}

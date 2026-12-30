@@ -1,0 +1,7 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '263'
+kind: 'fort'
+notable: false
+locationAccuracy: 'none'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Virathan%20Fort'
+maps: 'https://www.google.com/maps/search/?api=1&query=Virathan%20Fort%20Maharashtra'

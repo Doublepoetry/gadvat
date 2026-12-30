@@ -1,0 +1,52 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Janjire Arnala",
+     "mr": null,
+     "ll": [72.73332, 19.46659],
+     "ele": 6,
+     "away": 180
+    },
+    "km": 0.1,
+    "climb": 0,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [6, 6],
+    "bus": {
+     "name": "vatarshala bus stop",
+     "mr": null,
+     "km": 5.4
+    },
+    "rail": {
+     "name": "Virar",
+     "mr": "विरार",
+     "km": 8.3
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [72.73332, 19.46659],
+     [72.733, 19.466]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 73
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [72.73314, 19.46557]
+   }
+  }
+ ]
+}

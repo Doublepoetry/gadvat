@@ -1,0 +1,86 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.28211, 74.4007],
+  "osm": "node/9198729632"
+ },
+ "around": {
+  "village": {
+   "name": "Palashi",
+   "mr": null,
+   "m": 40,
+   "dir": "N"
+  },
+  "pathsKm": 0.8,
+  "pathToTop": true,
+  "outline": [
+   [74.39929, 19.28415],
+   [74.39995, 19.28416],
+   [74.4002, 19.28419],
+   [74.40078, 19.28419],
+   [74.40136, 19.2842],
+   [74.4019, 19.28416],
+   [74.40276, 19.28397],
+   [74.40277, 19.28344],
+   [74.40282, 19.28281],
+   [74.4029, 19.28207],
+   [74.40244, 19.28189],
+   [74.40199, 19.2817],
+   [74.40141, 19.28141],
+   [74.4007, 19.28111],
+   [74.40037, 19.28117],
+   [74.39995, 19.28123],
+   [74.39946, 19.28131],
+   [74.39896, 19.28137],
+   [74.399, 19.28172],
+   [74.39904, 19.28203],
+   [74.39908, 19.28242],
+   [74.39912, 19.28281],
+   [74.39917, 19.28321],
+   [74.39921, 19.2836],
+   [74.39925, 19.28391],
+   [74.39929, 19.28415]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Dehare",
+   "osm": "node/6591558939",
+   "km": 29
+  },
+  "airport": {
+   "name": "Shirdi Airport",
+   "iata": "SAG",
+   "osm": "way/477866775",
+   "km": 46
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.4007, 19.28211],
+   "ele": 643,
+   "match": "name"
+  },
+  "ways": [
+   "palashi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Parner",
+  "historic": "Palashi Fort",
+  "road": "MDR27",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District",
+  "village": "Khadakwadi"
+ }
+}

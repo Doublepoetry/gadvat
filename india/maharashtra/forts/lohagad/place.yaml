@@ -1,0 +1,44 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '121'
+kind: 'fort'
+notable: false
+location: [18.71, 73.476]
+locationAccuracy: 'close'
+summit: [18.70966, 73.47689]
+wikidata: 'Q6667935'
+wikipedia: 'https://en.wikipedia.org/wiki/Lohagad'
+commons: 'Lohagad'
+maps: 'https://www.google.com/maps/search/?api=1&query=18.710,73.476'
+plan:
+  outline: 'way/20000000049'
+  gates:
+    - id: 'maha-darwaza'
+      at: [18.70734, 73.47745]
+  features:
+    [
+      'way/78499503',
+      'way/41392124',
+      'node/921634579',
+      'node/921634537',
+      'node/921634559',
+      'node/921634546'
+    ]
+  paths:
+    [
+      'way/41391533',
+      'way/41391664',
+      'way/41391812',
+      'way/1150980200',
+      'way/78501127',
+      'way/41392023',
+      'way/78499505',
+      'way/1346154355',
+      'way/41392161',
+      'way/1150980198',
+      'way/1150980199',
+      'way/78502123',
+      'way/78502137',
+      'way/78502134'
+    ]
+  machis:
+    vinchu-kata: [18.71438, 73.46944]

@@ -1,113 +1,53 @@
-short:
-  water:
-    text: 'Stepwell on top all year'
-    textMr: 'गडावरील पायविहिरीत वर्षभर'
-    textHi: 'गढ़ की बावड़ी में साल भर'
-  stay:
-    text: 'Roomy temple on top'
-    textMr: 'गडावर प्रशस्त मंदिर'
-    textHi: 'गढ़ पर बड़ा मंदिर'
-  reach:
-    text: 'ST bus to Tambyachiwadi'
-    textMr: 'तांब्याचीवाडीपर्यंत एसटी'
-    textHi: 'तांब्याचीवाडी तक एसटी'
-water:
-  - at: 'top'
-    text: 'The lake on the fort has drinkable water, and a square stepwell holds drinkable water all year.'
-    textMr: 'गडावरील तलावात पिण्यायोग्य पाणी आहे, आणि एका चौकोनी पायविहिरीत वर्षभर पिण्यायोग्य पाणी असते.'
-    textHi: 'गढ़ के तालाब में पीने लायक पानी है, और एक चौकोर बावड़ी में साल भर पीने लायक पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/rangana/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    text: 'Visitors have to arrange their own food on the fort.'
-    textMr: 'गडावर जेवणाची सोय स्वतः करावी लागते.'
-    textHi: 'गढ़ पर खाने की व्यवस्था खुद करनी पड़ती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'The Ranganai temple on the fort is roomy and fit for an overnight stay.'
-    textMr: 'गडावरील रांगणाई देवीचे मंदिर प्रशस्त असून मुक्कामास योग्य आहे.'
-    textHi: 'गढ़ पर रांगणाई देवी का मंदिर बड़ा है और रात रुकने लायक है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'State transport buses go as far as Tambyachiwadi; an unpaved road runs 8 km on to Chikkewadi.'
-    textMr: 'एसटी बस तांब्याचीवाडीपर्यंत जाते; तिथून चिक्केवाडीपर्यंत 8 किमी कच्चा रस्ता आहे.'
-    textHi: 'एसटी बस तांब्याचीवाडी तक जाती है; वहाँ से चिक्केवाडी तक 8 किमी कच्चा रास्ता है.'
-    sources:
-      - { url: 'https://durgbharari.in/rangana/', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'On the Konkan side 2 or 3 state transport buses a day run from Kudal to Narur, about 1 hour.'
-    textMr: 'कोकण बाजूला कुडाळहून नारुरला दिवसाला 2 किंवा 3 एसटी बस जातात, सुमारे 1 तास.'
-    textHi: 'कोंकण की ओर कुडाळ से नारुर के लिए दिन में 2 या 3 एसटी बसें जाती हैं, लगभग 1 घंटा.'
-    sources:
-      - {
-          url: 'https://sauntermantar.wordpress.com/2020/06/01/rangana-the-guardian-fortress-of-konkan/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://sauntermantar.wordpress.com/2020/06/01/rangana-the-guardian-fortress-of-konkan/',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Beyond Chikkewadi a jeep can drive on as far as the plateau facing the fort, but not in the monsoon.'
-    textMr: 'पावसाळा सोडून जीप चिक्केवाडीच्या पुढे गडासमोरील पठारापर्यंत जाऊ शकते.'
-    textHi: 'बरसात को छोड़कर जीप चिक्केवाडी से आगे गढ़ के सामने के पठार तक जा सकती है.'
-    sources:
-      - { url: 'https://durgbharari.in/rangana/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'From Kolhapur go by Gargoti, Patgaon, Tambyachiwadi and Bhatwadi to Chikkewadi, 105 km; big vehicles stop at Tambyachiwadi, small ones reach Chikkewadi.'
-    textMr: 'कोल्हापूरहून गारगोटी, पाटगाव, तांब्याचीवाडी, भटवाडीमार्गे चिक्केवाडी, 105 किमी; मोठी गाडी तांब्याचीवाडीपर्यंत, छोटी गाडी चिक्केवाडीपर्यंत जाते.'
-    textHi: 'कोल्हापुर से गारगोटी, पाटगाव, तांब्याचीवाडी, भटवाडी होकर चिक्केवाडी, 105 किमी; बड़ी गाड़ी तांब्याचीवाडी तक, छोटी गाड़ी चिक्केवाडी तक जाती है.'
-    sources:
-      - { url: 'https://durgbharari.in/rangana/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'From Tambyachiwadi through the forest to the plateau in front of the fort, 2 hours on foot.'
-    textMr: 'तांब्याचीवाडीहून जंगलातून गडासमोरील पठारापर्यंत पायी 2 तास.'
-    textHi: 'तांब्याचीवाडी से जंगल होकर गढ़ के सामने के पठार तक पैदल 2 घंटे.'
-    sources:
-      - { url: 'https://durgbharari.in/rangana/', checked: '2026-12-24' }
-  - hours: [2.5, 2.5]
-    covers: 'one way'
-    text: 'From Narur on the Konkan side, about 2.5 hours of climbing to the base of the fort.'
-    textMr: 'कोकण बाजूच्या नारुरहून गडाच्या पायथ्यापर्यंत सुमारे 2.5 तास चढाई.'
-    textHi: 'कोंकण की ओर के नारुर से गढ़ की तलहटी तक लगभग 2.5 घंटे की चढ़ाई.'
-    sources:
-      - { url: 'https://durgbharari.in/rangana/', checked: '2026-12-24' }
-checks:
-  - about: 'walk'
-    text: 'Time to see the fort: Trekshitiz says 3 to 4 hours, Durgbharari says six hours.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/rangana/', checked: '2026-12-24' }
-notFound:
-  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+district:
+  - note: the district the pages give; the pin is on the district line
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort'
+    quote: कोल्हापूर जिल्हयात असलेल्या १३ किल्ल्यांमध्ये रांगण्याचा पहिला क्रमांक लागतो
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/rangana/'
+    quote: 'built 15 forts for defense, including Rangana in 1187 CE'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort'
+    quote: रांगणा किल्ला बांधण्याचे श्रेय शिलाहार राजा भोज दुसरा याच्याकडे जाते
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/rangana/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://durgbharari.in/rangana/'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://sauntermantar.wordpress.com/2020/06/01/rangana-the-guardian-fortress-of-konkan/'
+    checked: '2026-12-24'
+  - url: 'https://sauntermantar.wordpress.com/2020/06/01/rangana-the-guardian-fortress-of-konkan/'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://durgbharari.in/rangana/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/rangana/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://durgbharari.in/rangana/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://durgbharari.in/rangana/'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rangana-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/rangana/'
+    checked: '2026-12-24'

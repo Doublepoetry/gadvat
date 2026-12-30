@@ -1,0 +1,36 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Jaigarh",
+     "mr": "जयगड",
+     "ll": [73.22169, 17.29995],
+     "ele": 63,
+     "away": 540
+    },
+    "km": 0.1,
+    "climb": 0,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [63, 62],
+    "bus": {
+     "name": "Free Vehicle Service Karhateshwar Temple",
+     "mr": null,
+     "km": 2
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.22169, 17.29995],
+     [73.22152, 17.3006]
+    ]
+   }
+  }
+ ]
+}

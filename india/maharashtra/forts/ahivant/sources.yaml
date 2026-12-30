@@ -1,121 +1,53 @@
-short:
-  stay:
-    text: 'No stay on top, temple in Daregaon'
-    textMr: 'गडावर सोय नाही, दरेगावात मंदिर'
-    textHi: 'किले पर जगह नहीं, दरेगाव में मंदिर'
-  reach:
-    text: 'ST bus from Vani to Daregaon phata'
-    textMr: 'वणीहून दरेगाव फाट्यापर्यंत एसटी'
-    textHi: 'वणी से दरेगाव फाटे तक एसटी'
-months:
-  best: [7, 2]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Villagers in the base village arrange meals at a reasonable cost.'
-    textMr: 'पायथ्याच्या गावातील गावकरी माफक दरात जेवणाची सोय करतात.'
-    textHi: 'नीचे के गाँव के लोग उचित दाम पर खाने की व्यवस्था करते हैं.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Ahivant_Fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'The Maruti temple in Daregaon holds 30 people.'
-    textMr: 'दरेगावातील मारुती मंदिरात 30 जणांची सोय होते.'
-    textHi: 'दरेगाव के मारुती मंदिर में 30 लोग ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Villagers arrange a night stay at a reasonable cost; Vani has hotels.'
-    textMr: 'गावकरी माफक दरात मुक्कामाची सोय करतात; वणीला हॉटेल आहेत.'
-    textHi: 'गाँव के लोग उचित दाम पर रात ठहरने की व्यवस्था करते हैं; वणी में होटल हैं.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Ahivant_Fort', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Ahivant_Fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'From Vani take a Nanduri or Kalwan state bus to Daregaon phata, about 12 km; the village temple is a 10 minute walk.'
-    textMr: 'वणीहून नांदुरी किंवा कळवण एसटीने दरेगाव फाटा, सुमारे 12 किमी; तिथून गावातील मंदिर चालत 10 मिनिटे.'
-    textHi: 'वणी से नांदुरी या कळवण की एसटी बस से दरेगाव फाटा, लगभग 12 किमी; वहाँ से गाँव का मंदिर पैदल 10 मिनट.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'A private vehicle can go right up to Daregaon; Belwadi is a 30 km loop by road from Vani.'
-    textMr: 'खाजगी वाहनाने थेट दरेगावात जाता येते; बेलवाडीसाठी वणीहून 30 किमीचा फेरा पडतो.'
-    textHi: 'निजी वाहन से सीधे दरेगाव तक जा सकते हैं; बेलवाडी के लिए वणी से 30 किमी का चक्कर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'From Belwadi to the top, about 2 hours.'
-    textMr: 'बेलवाडीतून गडावर सुमारे 2 तास.'
-    textHi: 'बेलवाडी से गढ़ तक लगभग 2 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ahivant-fort', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says the tank on the fort has water until February. Wikipedia says there is no drinking water on the fort.'
-    textMr: 'ट्रेकक्षितिजनुसार गडावरील टाक्यात फेब्रुवारीपर्यंत पाणी असते. विकिपीडियानुसार गडावर पिण्यायोग्य पाणी नाही.'
-    textHi: 'ट्रेकक्षितिज के अनुसार किले की टंकी में फ़रवरी तक पानी रहता है. विकिपीडिया के अनुसार किले पर पीने लायक पानी नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ahivant-fort', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Ahivant_Fort', checked: '2026-12-24' }
-  - about: 'walk'
-    text: 'Daregaon to the top: 1.5 hours on Trekshitiz Marathi, almost 2.5 hours on Trekshitiz English, about two hours to the gate on Wikipedia'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ahivant-fort', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Ahivant_Fort', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://en.wikipedia.org/wiki/Ahivant_Fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort'
+    checked: '2026-12-24'
+Stay / At the base (2):
+  - url: 'https://en.wikipedia.org/wiki/Ahivant_Fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Ahivant_Fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ahivant-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ahivant-fort'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ahivant-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Ahivant_Fort'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ahivant-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ahivant-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Ahivant_Fort'
+    checked: '2026-12-24'

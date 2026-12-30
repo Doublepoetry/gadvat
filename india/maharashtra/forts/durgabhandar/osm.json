@@ -1,0 +1,64 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.9308, 73.51534],
+  "osm": "node/9197240543"
+ },
+ "around": {
+  "village": {
+   "name": "Metghar",
+   "mr": null,
+   "m": 250,
+   "dir": "N"
+  },
+  "bus": {
+   "name": "బస్టేషన్",
+   "mr": "त्र्यंबक",
+   "m": 1740,
+   "dir": "E"
+  },
+  "onFort": [
+   {
+    "name": "Ganga Dwar",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.51656, 19.92809]
+   }
+  ],
+  "pathsKm": 32.8,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Padli",
+   "osm": "node/2520350322",
+   "km": 22
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 45
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.51506, 19.93052],
+   "ele": 996,
+   "match": "pin"
+  },
+  "ways": [
+   "trimbak",
+   "kajali-village"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Bhor",
+  "state": "Maharashtra",
+  "state_district": "Pune District"
+ }
+}

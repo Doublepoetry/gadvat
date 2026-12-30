@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Mumbai fort remains 6.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Mumbai_fort_remains_6.jpg/1280px-Mumbai_fort_remains_6.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mumbai_fort_remains_6.jpg"
+  taken: "2008-08"
+- file: "Mumbai fort remains 1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mumbai_fort_remains_1.jpg/1280px-Mumbai_fort_remains_1.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mumbai_fort_remains_1.jpg"
+  taken: "2008-08"
+- file: "Mumbai fort remains 2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Mumbai_fort_remains_2.jpg/1280px-Mumbai_fort_remains_2.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mumbai_fort_remains_2.jpg"
+  taken: "2008-08"
+- file: "Mumbai fort remains 7.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Mumbai_fort_remains_7.jpg/1280px-Mumbai_fort_remains_7.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mumbai_fort_remains_7.jpg"
+  taken: "2008-08"
+- file: "Mumbai fort remains 5.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Mumbai_fort_remains_5.jpg/1280px-Mumbai_fort_remains_5.jpg"
+  width: 1280
+  height: 1707
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mumbai_fort_remains_5.jpg"
+  taken: "2008-08"

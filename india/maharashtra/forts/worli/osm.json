@@ -1,0 +1,74 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.02368, 72.81685],
+  "osm": "way/53361712"
+ },
+ "around": {
+  "bus": {
+   "name": "Worli Village",
+   "mr": "वरळी गाव",
+   "m": 830,
+   "dir": "SE"
+  },
+  "pathsKm": 22.3,
+  "pathToTop": true,
+  "outline": [
+   [72.81677, 19.02361],
+   [72.81682, 19.02362],
+   [72.8169, 19.02358],
+   [72.81694, 19.02366],
+   [72.81699, 19.02368],
+   [72.8169, 19.0239],
+   [72.81669, 19.02382],
+   [72.81677, 19.02361]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Prabhadevi",
+   "mr": "प्रभादेवी",
+   "hi": "प्रभादेवी",
+   "osm": "node/3462327239",
+   "km": 3
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 9
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.81685, 19.02368],
+   "ele": 8,
+   "match": "name"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city_district": "Mumbai Zone 2",
+  "country": "India",
+  "country_code": "in",
+  "historic": "Worli Fort",
+  "neighbourhood": "Worli Koliwada",
+  "postcode": "400025",
+  "road": "V B Worlikar Marg",
+  "state": "Maharashtra",
+  "state_district": "Mumbai City District",
+  "suburb": "Worli"
+ }
+}

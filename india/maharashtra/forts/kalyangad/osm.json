@@ -1,0 +1,50 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "onFort": [
+   {
+    "name": "Jaranda Hill",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [74.09935, 17.737]
+   }
+  ],
+  "pathsKm": 10.1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Jarandeswar",
+   "osm": "node/6163684696",
+   "km": 3
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 96
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.09944, 17.73687],
+   "ele": 1124,
+   "match": "name"
+  },
+  "ways": [
+   "nandgiri"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Koregaon",
+  "historic": "Nandgiri",
+  "road": "Satara Road",
+  "state": "Maharashtra",
+  "state_district": "Satara",
+  "suburb": "Satara Road"
+ }
+}

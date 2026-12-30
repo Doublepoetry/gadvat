@@ -1,99 +1,62 @@
-short:
-  stay:
-    text: 'No stay on top, possible in Vadap'
-    textMr: 'गडावर नाही, वदप गावात सोय होऊ शकते'
-    textHi: 'किले पर नहीं, वदप गाँव में ठहरना संभव'
-  reach:
-    text: 'Taxi or rickshaw from Karjat to Vadap'
-    textMr: 'कर्जतहून वदपला टॅक्सी किंवा रिक्षा'
-    textHi: 'कर्जत से वदप तक टैक्सी या रिक्शा'
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad', checked: '2026-12-24' }
-      - {
-          url: 'https://www.lifeofaash.com/bhivgad-aka-bheemgad-trek-weekend-wanderer',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Meals are available in Vadap village.'
-    textMr: 'वदप गावात जेवणाची सोय आहे.'
-    textHi: 'वदप गाँव में खाने की व्यवस्था है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhivgad', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'A stay can be arranged in Vadap village.'
-    textMr: 'वदप गावात राहण्याची सोय होऊ शकते.'
-    textHi: 'वदप गाँव में ठहरने की व्यवस्था हो सकती है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhivgad', checked: '2026-12-24' }
-reach:
-  - by: 'jeep'
-    text: 'Taxis and auto rickshaws go to Vadap and Gaurkamat from the east side of Karjat station, by platform 4.'
-    textMr: 'कर्जत स्थानकाच्या पूर्वेला, फलाट क्रमांक 4 च्या बाजूने, वदप आणि गौरकामतसाठी टॅक्सी व रिक्षा मिळतात.'
-    textHi: 'कर्जत स्टेशन के पूर्व की ओर, प्लेटफ़ॉर्म 4 की तरफ़ से, वदप और गौरकामत के लिए टैक्सी और रिक्शा मिलते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhivgad', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Vadap is on the road from Karjat, and Gaurkamat is 1 km beyond Vadap; the fort stands between the two.'
-    textMr: 'वदप गाव कर्जतहून येणाऱ्या रस्त्यावर आहे आणि गौरकामत वदपच्या पुढे 1 किमीवर; भिवगड या दोन गावांच्या मध्ये आहे.'
-    textHi: 'वदप गाँव कर्जत से आने वाली सड़क पर है और गौरकामत वदप से 1 किमी आगे; भिवगढ़ इन दोनों गाँवों के बीच है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/bhivgad/', checked: '2026-12-24' }
-station:
-  - text: 'Trekkers come by train to Karjat station.'
-    textMr: 'ट्रेकर्स रेल्वेने कर्जत स्थानकावर येतात.'
-    textHi: 'ट्रेकर रेल से कर्जत स्टेशन आते हैं.'
-    sources:
-      - {
-          url: 'https://www.lifeofaash.com/bhivgad-aka-bheemgad-trek-weekend-wanderer',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad', checked: '2026-12-24' }
-walk:
-  - hours: [0.5, 1]
-    covers: 'one way'
-    text: 'From Vadap or Gaurkamat to the top, 30 minutes to 1 hour.'
-    textMr: 'वदप किंवा गौरकामत गावातून माथ्यावर 30 मिनिटे ते 1 तास.'
-    textHi: 'वदप या गौरकामत गाँव से ऊपर तक 30 मिनट से 1 घंटा.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/bhivgad/', checked: '2026-12-24' }
-      - {
-          url: 'https://www.lifeofaash.com/bhivgad-aka-bheemgad-trek-weekend-wanderer',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says the tanks hold water until January or February (its English page says January). Durgbharari says three cisterns hold water all year, but only the underground one is drinkable. The blog Life of Aash advises not to drink it.'
-    textMr: 'ट्रेकक्षितिजनुसार टाक्यांत जानेवारी किंवा फेब्रुवारीपर्यंत पाणी असते (इंग्रजी पानावर जानेवारीपर्यंत). दुर्गभरारीनुसार तीन टाक्यांत वर्षभर पाणी असते, पण फक्त भूमिगत टाक्याचे पिण्यायोग्य आहे. लाइफ ऑफ आश ब्लॉग हे पाणी पिऊ नका असे सांगतो.'
-    textHi: 'ट्रेकक्षितिज के अनुसार टंकियों में जनवरी या फरवरी तक पानी रहता है (अंग्रेज़ी पन्ने पर जनवरी तक). दुर्गभरारी के अनुसार तीन टंकियों में साल भर पानी रहता है, पर सिर्फ़ भूमिगत टंकी का पीने लायक है. लाइफ ऑफ आश ब्लॉग यह पानी न पीने की सलाह देता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhivgad', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/bhivgad/', checked: '2026-12-24' }
-      - {
-          url: 'https://www.lifeofaash.com/bhivgad-aka-bheemgad-trek-weekend-wanderer',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'rope', 'guide', 'access', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+height:
+  - note: the height two sites give; the terrain model reads 214 m here
+  - url: 'https://durgbharari.in/bhivgad/'
+    quote: The narrow-shaped fort is spread north-south and is 850 feet above sea level.
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad'
+    quote: समुद्र सपाटीपासून उंची (फ़ूट) 825
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad'
+    checked: '2026-12-24'
+  - url: 'https://www.lifeofaash.com/bhivgad-aka-bheemgad-trek-weekend-wanderer'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bhivgad'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bhivgad'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bhivgad'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhivgad/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://www.lifeofaash.com/bhivgad-aka-bheemgad-trek-weekend-wanderer'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhivgad/'
+    checked: '2026-12-24'
+  - url: 'https://www.lifeofaash.com/bhivgad-aka-bheemgad-trek-weekend-wanderer'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bhivgad(Bhimgad)-fort'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhivgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bhivgad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhivgad/'
+    checked: '2026-12-24'
+  - url: 'https://www.lifeofaash.com/bhivgad-aka-bheemgad-trek-weekend-wanderer'
+    checked: '2026-12-24'

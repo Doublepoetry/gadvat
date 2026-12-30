@@ -1,0 +1,65 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.94589, 73.2959],
+  "osm": "node/9196987269"
+ },
+ "around": {
+  "village": {
+   "name": "Sondewadi",
+   "mr": null,
+   "m": 750,
+   "dir": "NW"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 710,
+   "dir": "NW"
+  },
+  "pathsKm": 43.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Bhivpuri Road",
+   "mr": "भिवपुरी रोड",
+   "hi": "भिवपुरी रोड",
+   "osm": "node/1078211630",
+   "km": 5
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 25
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.29757, 18.947],
+   "ele": 523,
+   "match": "name"
+  },
+  "ways": [
+   "sondewadi",
+   "thakurwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Khalapur Taluka",
+  "hamlet": "Wagheshwar",
+  "historic": "Sondai Fort",
+  "postcode": "410102",
+  "road": "Road to Borgaon",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "village": "Bhagatwadi"
+ }
+}

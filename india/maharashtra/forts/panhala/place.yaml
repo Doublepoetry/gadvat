@@ -1,0 +1,18 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '173'
+kind: 'fort'
+notable: false
+location: [16.8092, 74.1092]
+locationAccuracy: 'close'
+wikidata: 'Q7131008'
+wikipedia: 'https://en.wikipedia.org/wiki/Panhala_Fort'
+commons: 'Panhala Fort'
+skipRoutesFrom: ['Panhala']
+plan:
+  moveSpots:
+    - name: 'Pusati Buruj'
+      at: [16.81186, 74.09832]
+  outline: 'way/120880303'
+  features:
+    ['node/1333684517', 'node/4593955898', 'node/4593975954', 'node/13330046393', 'node/1707887209']
+  paths: ['way/1557585313']

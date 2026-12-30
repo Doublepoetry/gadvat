@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Yash.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/5/5a/Yash.jpg"
+  width: 1280
+  height: 856
+  credit: "Anil R"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Yash.jpg"
+  taken: "2008-09"
+- file: "Karnala Fort 06.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Karnala_Fort_06.JPG/1280px-Karnala_Fort_06.JPG"
+  width: 1280
+  height: 960
+  credit: "Dupisingh"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Karnala_Fort_06.JPG"
+  taken: "2012-08"
+- file: "Karnala 006.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Karnala_006.jpg/1280px-Karnala_006.jpg"
+  width: 1280
+  height: 960
+  credit: "Ravi Vaidyanathan"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Karnala_006.jpg"
+  taken: "2007-09"
+- file: "Karnala Fort 04.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Karnala_Fort_04.JPG/1280px-Karnala_Fort_04.JPG"
+  width: 1280
+  height: 960
+  credit: "Dupinder singh"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Karnala_Fort_04.JPG"
+  taken: "2012-08"
+- file: "Karnala fort 2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Karnala_fort_2.jpg/1280px-Karnala_fort_2.jpg"
+  width: 1280
+  height: 853
+  credit: "rohit gowaikar"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Karnala_fort_2.jpg"
+  taken: "2008-11"

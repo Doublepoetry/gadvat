@@ -1,0 +1,48 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Kankrale",
+   "mr": null,
+   "m": 2410,
+   "dir": "S"
+  },
+  "pathsKm": 12.2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Mohadi Pragane Laling",
+   "osm": "node/1224895637",
+   "km": 35
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 88
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.48728, 20.70707],
+   "ele": 705,
+   "match": "pin"
+  },
+  "ways": [
+   "kankrale"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Malegaon Taluka",
+  "historic": "Kankarala Fort",
+  "road": "VR191",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Kankrale"
+ }
+}

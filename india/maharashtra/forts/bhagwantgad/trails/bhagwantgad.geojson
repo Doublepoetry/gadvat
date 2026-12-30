@@ -1,0 +1,44 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Bhagwantgad",
+     "mr": "भगवंतगड",
+     "ll": [73.49708, 16.18259],
+     "ele": 17
+    },
+    "km": 0,
+    "climb": 46,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [17, 19],
+    "toTop": [
+     [73.49678, 16.18247],
+     [73.49595, 16.18414]
+    ],
+    "bus": {
+     "name": "Indirabahi Dattatrey Vardaman Highshcool",
+     "mr": null,
+     "km": 9.9
+    },
+    "rail": {
+     "name": "Sindhudurg",
+     "mr": null,
+     "km": 21
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.49708, 16.18259],
+     [73.49678, 16.18247]
+    ]
+   }
+  }
+ ]
+}

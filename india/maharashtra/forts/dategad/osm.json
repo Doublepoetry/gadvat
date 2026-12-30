@@ -1,0 +1,62 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [17.37945, 73.86412],
+  "osm": "node/7211095880"
+ },
+ "around": {
+  "village": {
+   "name": "Patan",
+   "mr": "पाटण",
+   "m": 3850,
+   "dir": "E"
+  },
+  "onFort": [
+   {
+    "name": "Daategad Fort",
+    "mr": null,
+    "kind": "Ruins",
+    "ll": [73.86436, 17.37939]
+   }
+  ],
+  "pathsKm": 2.8,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Masur",
+   "osm": "node/6163684512",
+   "km": 30
+  },
+  "airport": {
+   "name": "Kolhapur Airport",
+   "iata": "KLH",
+   "osm": "way/974689352",
+   "km": 91
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.86412, 17.37945],
+   "ele": 1014,
+   "match": "name"
+  },
+  "ways": [
+   "way",
+   "way-2"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Patan",
+  "historic": "Daategad Fort",
+  "postcode": "415206",
+  "road": "Umbraj Patan Road",
+  "state": "Maharashtra",
+  "state_district": "Satara",
+  "town": "Patan"
+ }
+}

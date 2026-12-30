@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '266'
+kind: 'fort'
+notable: false
+locationAccuracy: 'close'
+summit: 'pin'
+wikidata: 'Q5218318'
+wikipedia: 'https://en.wikipedia.org/wiki/Worli_Fort'
+commons: 'Worli Fort'
+plan:
+  outline: 'way/53361712'

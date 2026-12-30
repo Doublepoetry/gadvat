@@ -1,0 +1,11 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Sumargad Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sumargad_Fort.jpg/1280px-Sumargad_Fort.jpg"
+  width: 1280
+  height: 1072
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sumargad_Fort.jpg"

@@ -1,0 +1,10 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '032'
+kind: 'fort'
+notable: false
+location: [19.04995, 73.56836]
+locationAccuracy: 'close'
+summit: [19.04979, 73.56841]
+wikidata: 'Q19810046'
+wikipedia: 'https://en.wikipedia.org/wiki/Bhorgiri_Fort'
+keepRoutesAt: [[19.07112, 73.53664]]

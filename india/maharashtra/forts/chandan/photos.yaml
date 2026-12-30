@@ -1,0 +1,47 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Chandan Fort5.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Chandan_Fort5.jpg/1280px-Chandan_Fort5.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Chandan_Fort5.jpg"
+- file: "Chandan Fort1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Chandan_Fort1.jpg/1280px-Chandan_Fort1.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Chandan_Fort1.jpg"
+- file: "Chandan Fort2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Chandan_Fort2.jpg/1280px-Chandan_Fort2.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Chandan_Fort2.jpg"
+- file: "Chandan Fort3.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Chandan_Fort3.jpg/1280px-Chandan_Fort3.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Chandan_Fort3.jpg"
+- file: "Chandan Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Chandan_Fort.jpg/1280px-Chandan_Fort.jpg"
+  width: 1280
+  height: 2279
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Chandan_Fort.jpg"

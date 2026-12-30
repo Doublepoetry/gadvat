@@ -1,110 +1,55 @@
-short:
-  water:
-    text: 'Near the temple in Tungwadi village'
-    textMr: 'तुंगवाडीत मंदिराजवळ पाणी'
-    textHi: 'तुंगवाडी में मंदिर के पास पानी'
-  stay:
-    text: 'Two temples in Tungwadi village'
-    textMr: 'तुंगवाडीतील दोन मंदिरांत'
-    textHi: 'तुंगवाडी के दो मंदिरों में'
-  reach:
-    text: 'Bus to Tungwadi turn, 45 min walk'
-    textMr: 'बसने तुंगवाडी फाटा, मग पाऊण तास चालत'
-    textHi: 'बस से तुंगवाडी फाटा, 45 मिनट पैदल'
-water:
-  - at: 'base'
-    text: 'Water is available in Tungwadi village, near the temple.'
-    textMr: 'तुंगवाडी गावात मंदिराजवळ पाणी मिळते.'
-    textHi: 'तुंगवाडी गाँव में मंदिर के पास पानी मिलता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [7, 3]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food is arranged here: bring your own.'
-    textMr: 'जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'base'
-    text: 'In Tungwadi the Maruti temple sleeps 6 to 7 people and the Bhairoba temple about 20.'
-    textMr: 'तुंगवाडीतील मारुती मंदिरात 6 ते 7 जण आणि भैरोबा मंदिरात सुमारे 20 जण राहू शकतात.'
-    textHi: 'तुंगवाडी के मारुति मंदिर में 6 से 7 लोग और भैरोबा मंदिर में लगभग 20 लोग ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Tung-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'From Lonavala take a Bhamburde or Ambavane bus 26 km to Ghusalkhamb junction, then walk 8 km (1.5 hours) to Tungwadi.'
-    textMr: 'लोणावळ्याहून भांबूर्डे किंवा आंबवणे बसने 26 किमीवरील घुसळखांब फाट्यावर उतरावे; तिथून तुंगवाडी 8 किमी (दीड तास) चालत.'
-    textHi: 'लोणावळा से भांबूर्डे या आंबवणे की बस से 26 किमी दूर घुसळखांब फाटे पर उतरें; वहाँ से तुंगवाडी 8 किमी (डेढ़ घंटा) पैदल.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/kathingad/', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'The Kamshet to Morve bus stops at the Tungwadi turn-off, a 45 minute walk from Tungwadi.'
-    textMr: 'कामशेत-मोरवे बस तुंगवाडी फाट्यावर थांबते; तिथून तुंगवाडी पाऊण तास चालत.'
-    textHi: 'कामशेत-मोरवे बस तुंगवाडी फाटे पर रुकती है; वहाँ से तुंगवाडी 45 मिनट पैदल.'
-    sources:
-      - { url: 'https://durgbharari.in/kathingad/', checked: '2026-12-24' }
-  - by: 'boat'
-    text: "Coming from Tikona, a launch crosses from Brahmanoli to Kevre, 20 minutes' walk from Tungwadi."
-    textMr: 'तिकोन्याहून येताना ब्राम्हणोलीहून लाँचने केवरे गाठावे; तिथून तुंगवाडी 20 मिनिटे चालत.'
-    textHi: 'तिकोना से आते हुए ब्राम्हणोली से नाव द्वारा केवरे पहुँचें; वहाँ से तुंगवाडी 20 मिनट पैदल.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Tungwadi is about 20 km from Lonavala by Bhushi Dam, INS Shivaji and Peth Shahapur.'
-    textMr: 'तुंगवाडी लोणावळ्याहून भुशी धरण, आयएनएस शिवाजी आणि पेठ शहापूर मार्गे सुमारे 20 किमी आहे.'
-    textHi: 'तुंगवाडी लोणावळा से भुशी बाँध, आईएनएस शिवाजी और पेठ शहापूर होकर लगभग 20 किमी है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Tung_Fort', checked: '2026-12-24' }
-station:
-  - text: 'Lonavala station is where trekkers get off for the bus towards Tung.'
-    textMr: 'तुंगकडे जाणाऱ्या बससाठी लोणावळा स्टेशनवर उतरावे.'
-    textHi: 'तुंग की ओर जाने वाली बस के लिए लोणावळा स्टेशन पर उतरें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.75, 0.75]
-    covers: 'one way'
-    text: 'Tungwadi to the top takes about 45 minutes.'
-    textMr: 'तुंगवाडीतून गडमाथ्यावर जायला सुमारे 45 मिनिटे लागतात.'
-    textHi: 'तुंगवाडी से गढ़ के ऊपर तक लगभग 45 मिनट लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/kathingad/', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'Only one 2026 guide, Go Plan Ready, reports this. It says the Pune Collector banned visits to Tung and nine other places around Lonavala and Maval from 6 July to 31 August 2026, then lifted the ban in mid-July.'
-    textMr: 'ही माहिती फक्त गो प्लॅन रेडी या 2026 च्या मार्गदर्शिकेत आहे. त्यानुसार पुणे जिल्हाधिकाऱ्यांनी तुंग आणि लोणावळा-मावळमधील आणखी नऊ ठिकाणी जाण्यास 6 जुलै ते 31 ऑगस्ट 2026 बंदी घातली होती, आणि जुलैच्या मध्यात ती उठवली.'
-    textHi: 'यह जानकारी केवल गो प्लान रेडी की 2026 की गाइड में है. उसके अनुसार पुणे कलेक्टर ने तुंग और लोणावळा-मावळ की नौ और जगहों पर जाने पर 6 जुलाई से 31 अगस्त 2026 तक रोक लगाई थी, और जुलाई के मध्य में उसे हटा लिया.'
-    sources:
-      - { url: 'https://goplanready.com/picnic-spots-near-pune/', checked: '2026-12-24' }
-notFound: ['water top', 'rope', 'guide', 'food base', 'stay top', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://en.wikipedia.org/wiki/Tung_Fort'
+    quote: Tung Fort was built before 1600 CE.
+  - url: 'https://durgbharari.in/kathingad/'
+    quote: The earliest known mention is during the Nizam Shahi era.
+Water / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Tung-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kathingad/'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://durgbharari.in/kathingad/'
+    checked: '2026-12-24'
+How to reach / By boat:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://en.wikipedia.org/wiki/Tung_Fort'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tung-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kathingad/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Tung-fort'
+Where sources disagree / Rules and closures:
+  - url: 'https://goplanready.com/picnic-spots-near-pune/'
+    checked: '2026-12-24'
+place.yaml / startNames:
+  - note: the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tung-fort'
+    quote: या गडावर जाणार्‍या सर्व वाटा पायथ्याच्या तुंगवाडीतूनच जातात.
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Tung-fort'
+    quote: All ways to the fort go from the base village Tungvadi.

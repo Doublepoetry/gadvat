@@ -1,0 +1,62 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.61806, 72.84082],
+  "osm": "node/9196971605"
+ },
+ "around": {
+  "village": {
+   "name": "Tandulwadi",
+   "mr": null,
+   "m": 1950,
+   "dir": "SE"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 3030,
+   "dir": "SE"
+  },
+  "pathsKm": 7.3,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Saphale",
+   "mr": "सफाळे",
+   "hi": "सफाले",
+   "osm": "node/529961821",
+   "km": 5
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 59
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.84137, 19.61806],
+   "ele": 452,
+   "match": "wikidata"
+  },
+  "ways": [
+   "tandulwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Palghar Subdistrict",
+  "historic": "Tandulwadi fort",
+  "road": "Tandulwadi Fort Path",
+  "state": "Maharashtra",
+  "state_district": "Palghar",
+  "village": "Tandulwadi"
+ }
+}

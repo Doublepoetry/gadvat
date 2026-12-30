@@ -1,0 +1,79 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.29652, 72.88835],
+  "osm": "way/626407354"
+ },
+ "around": {
+  "village": {
+   "name": "Ghodbunder",
+   "mr": null,
+   "m": 1200,
+   "dir": "SE"
+  },
+  "bus": {
+   "name": "Ghodbunder Village",
+   "mr": null,
+   "m": 1190,
+   "dir": "SE"
+  },
+  "onFort": [
+   {
+    "name": "Khoja Jamat Khana",
+    "mr": null,
+    "kind": "Mosque",
+    "ll": [72.89038, 19.29356]
+   },
+   {
+    "name": "Shree Datta Mandir",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [72.88977, 19.29298]
+   }
+  ],
+  "pathsKm": 14.3,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Mira Road",
+   "mr": "मिरा रोड",
+   "hi": "मीरा रोड",
+   "osm": "node/5122858908",
+   "km": 4
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 23
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.88835, 19.29652],
+   "ele": 27,
+   "match": "wikidata"
+  },
+  "ways": [
+   "ghodbunder"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city": "Mira-Bhayander",
+  "country": "India",
+  "country_code": "in",
+  "county": "Thane Subdistrict",
+  "historic": "Ghodbandar Fort",
+  "postcode": "401107",
+  "road": "Ghodbunder Ughadi Road",
+  "state": "Maharashtra",
+  "state_district": "Thane",
+  "suburb": "Mira",
+  "village": "Ghodbunder"
+ }
+}

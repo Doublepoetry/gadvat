@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '102'
+kind: 'fort'
+notable: false
+location: [20.70651, 74.48784]
+locationAccuracy: 'close'
+wikidata: 'Q24949937'
+wikipedia: 'https://en.wikipedia.org/wiki/Kankrala'
+commons: 'Kankrala'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

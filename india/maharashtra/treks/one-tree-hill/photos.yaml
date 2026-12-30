@@ -1,0 +1,22 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "One Tree Hill, Matheran, India.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/One_Tree_Hill%2C_Matheran%2C_India.jpg/1280px-One_Tree_Hill%2C_Matheran%2C_India.jpg"
+  width: 1280
+  height: 960
+  credit: "KartikMistry"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:One_Tree_Hill,_Matheran,_India.jpg"
+  taken: "2014-07"
+- file: "One Tree Hill Point, Matheran .jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/One_Tree_Hill_Point%2C_Matheran_.jpg/1280px-One_Tree_Hill_Point%2C_Matheran_.jpg"
+  width: 1280
+  height: 960
+  credit: "KartikMistry"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:One_Tree_Hill_Point,_Matheran_.jpg"
+  taken: "2014-07"

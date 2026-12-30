@@ -1,0 +1,48 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Surane",
+   "mr": null,
+   "m": 2480,
+   "dir": "N"
+  },
+  "pathsKm": 28.4
+ },
+ "nearest": {
+  "station": {
+   "name": "Manmad Junction",
+   "mr": "मनमाड जंक्शन",
+   "hi": "मनमाड जंक्शन",
+   "osm": "node/6171493086",
+   "km": 42
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 71
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.34197, 20.62003],
+   "ele": 695,
+   "match": "pin"
+  },
+  "ways": [
+   "dundha"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Malegaon Taluka",
+  "historic": "Dundha Fort",
+  "road": "SH8",
+  "state": "Maharashtra",
+  "state_district": "Nashik District"
+ }
+}

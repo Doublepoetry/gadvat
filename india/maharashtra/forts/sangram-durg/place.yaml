@@ -1,0 +1,14 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '210'
+kind: 'fort'
+notable: false
+location: [18.75695, 73.86267]
+locationAccuracy: 'close'
+summit: 'pin'
+wikidata: 'Q13117117'
+wikipedia: 'https://en.wikipedia.org/wiki/Chakan_fort'
+commons: 'Sangram Durg'
+skipRoutesFrom: ['Chakan']
+plan:
+  outline: 'way/1158262461'
+  sources: 'sources.yaml'

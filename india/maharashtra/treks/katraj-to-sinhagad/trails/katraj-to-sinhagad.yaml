@@ -1,0 +1,8 @@
+# How this way is put together, by hand. The trail job reads it and writes katraj-to-sinhagad.geojson.
+id: katraj-to-sinhagad
+headingIsName: true # its heading in README.md is shown as its name
+shape: 'crossing'
+from: [18.39749, 73.85758]
+# OSM's hiking route: the paths from the ghat road over the hills of the ridge, then the Sinhagad
+# Ghat Road to the road head below the fort, 600 m from its top
+osm: ['way/765034265', 'way/1530537227', 'way/767846411', 'way/859736712', 'way/126399715']

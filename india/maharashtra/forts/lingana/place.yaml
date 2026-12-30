@@ -1,0 +1,13 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '120'
+kind: 'fort'
+notable: false
+locationAccuracy: 'approx'
+summit: [18.25279, 73.50164]
+wikidata: 'Q12941801'
+wikipedia: 'https://mr.wikipedia.org/wiki/%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%97%E0%A4%BE%E0%A4%A3%E0%A4%BE'
+commons: 'Lingana'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

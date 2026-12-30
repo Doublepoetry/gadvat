@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Sion",
+     "mr": "सायन",
+     "ll": [72.86007, 19.04944],
+     "ele": 8
+    },
+    "km": 0.1,
+    "climb": 7,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [8, 15],
+    "bus": {
+     "name": "Dharavi Depot",
+     "mr": null,
+     "km": 0.3
+    },
+    "rail": {
+     "name": "Sion",
+     "mr": "शीव",
+     "km": 0.5
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [72.86007, 19.04944],
+     [72.85933, 19.0496]
+    ]
+   }
+  }
+ ]
+}

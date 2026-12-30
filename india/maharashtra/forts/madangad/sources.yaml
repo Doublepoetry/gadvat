@@ -1,169 +1,97 @@
-short:
-  water:
-    text: 'One tank on top, only until February'
-    textMr: 'गडावर एका टाक्यात, फक्त फेब्रुवारीपर्यंत'
-    textHi: 'किले पर एक टंकी में, सिर्फ़ फरवरी तक'
-  stay:
-    text: 'One cave on the fort'
-    textMr: 'गडावर एक गुहा'
-    textHi: 'किले पर एक गुफा'
-  reach:
-    text: 'ST bus from Ghoti to Ambewadi'
-    textMr: 'घोटीहून आंबेवाडीला एसटी'
-    textHi: 'घोटी से आंबेवाडी की एसटी'
-water:
-  - at: 'top'
-    text: 'Two rock-cut tanks on top, one with drinkable water; water is available only until February.'
-    textMr: 'माथ्यावर खडकात खोदलेली दोन टाकी आहेत, त्यांतील एकात पिण्याचे पाणी; पाणी फक्त फेब्रुवारीपर्यंत मिळते.'
-    textHi: 'चोटी पर चट्टान में कटी दो टंकियाँ हैं, एक में पीने का पानी; पानी सिर्फ़ फरवरी तक मिलता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/madangad/', checked: '2026-12-24' }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort',
-        checked: '2026-12-24'
-      }
-rope:
-  needed: true
-  text: 'The sheer 40 to 50 ft cliff after the steps above the col needs a rope, climbing gear and rock-climbing technique.'
-  textMr: 'खिंडीवरील पायऱ्यांनंतरचा 40 ते 50 फूट सरळ कडा चढण्यासाठी दोर, गिर्यारोहणाचे साहित्य आणि प्रस्तरारोहणाचे तंत्र आवश्यक आहे.'
-  textHi: 'खिंड के ऊपर सीढ़ियों के बाद की 40 से 50 फुट की खड़ी चट्टान चढ़ने के लिए रस्सी, पर्वतारोहण का सामान और चट्टान चढ़ने की तकनीक ज़रूरी है.'
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://durgbharari.in/madangad/', checked: '2026-12-24' }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort', checked: '2026-12-24' }
-guide:
-  needed: true
-  text: 'A local guide is needed on this trek so as not to lose the footpath in the forest below the fort.'
-  textMr: 'जंगलातील पायवाटा चुकू नयेत म्हणून या ट्रेकसाठी स्थानिक वाटाड्या घ्यावा.'
-  textHi: 'जंगल की पगडंडियों में न भटकें, इसलिए इस ट्रेक के लिए स्थानीय गाइड लें.'
-  sources:
-    - { url: 'https://durgbharari.in/madangad/', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort; trekkers cook their own.'
-    textMr: 'गडावर जेवणाची सोय नाही; स्वतः स्वयंपाक करावा लागतो.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं; खाना खुद बनाना पड़ता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'There is one cave on the fort to sleep in.'
-    textMr: 'गडावर राहण्यासाठी एक गुहा आहे.'
-    textHi: 'गढ़ पर ठहरने के लिए एक गुफा है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'ST buses run the 32 km from Ghoti to Ambewadi; the first leaves Ghoti at 6 am.'
-    textMr: 'घोटी ते आंबेवाडी (32 किमी) एसटी बस आहे; पहिली बस घोटीहून पहाटे 6 वाजता सुटते.'
-    textHi: 'घोटी से आंबेवाडी (32 किमी) एसटी बस है; पहली बस घोटी से सुबह 6 बजे छूटती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Ambewadi is reached from Igatpuri or Kasara through Ghoti and Pimpalnermor.'
-    textMr: 'इगतपुरी किंवा कसाऱ्याहून घोटी, पिंपळनेरमोर मार्गे आंबेवाडी गाठता येते.'
-    textHi: 'इगतपुरी या कसारा से घोटी, पिंपळनेरमोर होकर आंबेवाडी पहुँचते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'The second route starts at Ghatghar, reached from Ghoti by the Bhandardara road.'
-    textMr: 'दुसरी वाट घाटघरहून आहे; घोटीहून भंडारदरा मार्गे घाटघर गाठावे.'
-    textHi: 'दूसरा रास्ता घाटघर से है; घोटी से भंडारदरा होकर घाटघर पहुँचें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Kasara station on the Nashik to Kalyan line is the railhead named for this trek.'
-    textMr: 'या ट्रेकसाठी नाशिक-कल्याण मार्गावरील कसारा स्थानक गाठावे.'
-    textHi: 'इस ट्रेक के लिए नाशिक-कल्याण मार्ग के कसारा स्टेशन पहुँचें.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Madangad_Fort', checked: '2026-12-24' }
-walk:
-  - hours: [4, 4]
-    covers: 'one way'
-    text: 'Ghatghar to the col between Alang and Madan, 4 hours.'
-    textMr: 'घाटघर ते अलंग आणि मदन यांमधील खिंड, 4 तास.'
-    textHi: 'घाटघर से अलंग और मदन के बीच की खिंड तक, 4 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort', checked: '2026-12-24' }
-checks:
-  - about: 'stay'
-    text: 'Trekshitiz in Marathi and Wikipedia say the cave holds about 30 people. Trekshitiz in English and Durgbharari say 15 to 20.'
-    textMr: 'ट्रेकक्षितिजचे मराठी पान आणि विकिपीडियानुसार गुहेत सुमारे 30 जण राहू शकतात. ट्रेकक्षितिजचे इंग्रजी पान आणि दुर्गभरारीनुसार 15 ते 20.'
-    textHi: 'ट्रेकक्षितिज के मराठी पेज और विकिपीडिया के अनुसार गुफा में लगभग 30 लोग ठहर सकते हैं. ट्रेकक्षितिज के अंग्रेज़ी पेज और दुर्गभरारी के अनुसार 15 से 20.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/madangad/', checked: '2026-12-24' }
-  - about: 'walk'
-    text: 'Ambewadi to the top: Trekshitiz gives 3 hours to the col plus 2 to the top, yet 7 to 8 hours overall; Durgbharari gives 4 hours to the col plus 1.5.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/madangad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/madangad/', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'June 2025 news reports say the Forest Department banned trekking to Alang, Madan and Kulang until 10 August 2025. That ban has ended, and no later order was found.'
-    textMr: 'जून 2025 च्या बातम्यांनुसार वन विभागाने अलंग, मदन आणि कुलंग गडांवर 10 ऑगस्ट 2025 पर्यंत ट्रेकिंगला बंदी घातली होती. त्या बंदीची मुदत संपली आहे; नंतरचा आदेश आढळला नाही.'
-    textHi: 'जून 2025 की खबरों के अनुसार वन विभाग ने अलंग, मदन और कुलंग किलों पर 10 अगस्त 2025 तक ट्रेकिंग पर रोक लगाई थी. उस रोक की अवधि खत्म हो चुकी है; बाद का कोई आदेश नहीं मिला.'
-    sources:
-      - {
-          url: 'https://www.lokmattimes.com/nashik/nashik-trekking-banned-at-harishchandragad-sandhan-valley-and-amk-forts-till-august-10-a519/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.mypunepulse.com/entry-banned-at-popular-maharashtra-trekking-spots-till-august-10-check-details/',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'Lokmat Times (June 2025) says the Forest Department collects entry fees in the sanctuary. It does not say how much, or where they are paid.'
-    textMr: 'लोकमत टाइम्सनुसार (जून 2025) वन विभाग अभयारण्यात प्रवेश शुल्क घेतो. ते किती आणि कुठे भरायचे हे त्यात दिलेले नाही.'
-    textHi: 'लोकमत टाइम्स (जून 2025) के अनुसार वन विभाग अभयारण्य में प्रवेश शुल्क लेता है. कितना और कहाँ देना है, यह उसमें नहीं बताया गया है.'
-    sources:
-      - {
-          url: 'https://www.lokmattimes.com/nashik/nashik-trekking-banned-at-harishchandragad-sandhan-valley-and-amk-forts-till-august-10-a519/',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'food base', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/madangad/'
+    quote: 'Ratangad, Alang, Madan, and Kulang forts were built during the Yadav period'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/madangad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/madangad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort'
+    checked: '2026-12-24'
+Guide / Needed:
+  - url: 'https://durgbharari.in/madangad/'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://en.wikipedia.org/wiki/Madangad_Fort'
+    checked: '2026-12-24'
+Ways up / Ambewadi / Time shown:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/madangad/'
+    checked: '2026-12-24'
+  - note: 'Trekshitiz: three hours to the col and "खिंडीपासून गडमाथा गाठण्यासाठी २ तास लागतात" (two more to the top), and "आंबेवाडीतून ७ ते ८ तास लागतात" in its time box. Durgbharari: "It takes 4 hours to reach the gorge". A roped cliff is on the way'
+Ways up / Ghatghar / Time shown:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort'
+    checked: '2026-12-24'
+  - note: 'four hours to the col, and the same two from there to the top'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Madangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/madangad/'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/madangad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/madangad/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.lokmattimes.com/nashik/nashik-trekking-banned-at-harishchandragad-sandhan-valley-and-amk-forts-till-august-10-a519/'
+    checked: '2026-12-24'
+  - url: 'https://www.mypunepulse.com/entry-banned-at-popular-maharashtra-trekking-spots-till-august-10-check-details/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://www.lokmattimes.com/nashik/nashik-trekking-banned-at-harishchandragad-sandhan-valley-and-amk-forts-till-august-10-a519/'
+    checked: '2026-12-24'
+place.yaml / plan.features:
+  - note: "OSM's one named thing here is a peak node 'Madan' on bare rock 85 m west of the pin, with nothing there on Esri World Imagery"
+place.yaml / keepRoutesAt:
+  - note: 'the second way up the pages name, from the south. OpenStreetMap has no Ghatghar here: the road end is by the hamlet it calls Kanarwadi, 2 km west of the Ghatghar dam, and the walk shows the village the pages name'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=madangad-fort'
+    quote: किल्ल्यावर येण्यासाठी दुसरी वाट घाटघर वरून आहे. ... घाटघरहून चार तासात आपण अलंग आणि मदन यांच्या खिंडीपाशी पोहचतो.

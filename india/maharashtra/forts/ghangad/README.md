@@ -1,55 +1,11 @@
 ---
-id: '066'
-name: 'Ghangad'
-nameMarathi: 'घनगड'
-nameHindi: 'घनगढ़'
-locationAccuracy: 'close'
-# SRTM's highest point is the knob 230 m south-east; the fort's plateau, on Esri World Imagery
-summit: [18.54545, 73.35927]
-type: 'Hill Fort'
-district: 'Pune'
-region: 'Western Maharashtra'
-notable: false
-wikipediaLink: 'https://en.wikipedia.org/wiki/Ghangad'
-wikidata: 'Q24950036'
-commonsCategory: 'Ghangad'
-images:
-  - file: 'Ghanagad2.jpg'
-    alt: 'Ghangad: Ghanagad2'
-    caption: 'Ghanagad2'
-    captionMarathi: 'घनगड2'
-    captionHindi: 'घनगढ़2'
-  - file: 'Ghanagad 1.jpeg'
-    alt: 'Ghangad: Ghanagad 1'
-    caption: 'Ghanagad 1'
-    captionMarathi: 'घनगड किल्ला, पुणे'
-    captionHindi: 'घनगढ़ 1'
-  - file: 'Ghanagad6.jpeg'
-    alt: 'Ghangad: Ghanagad6'
-    caption: 'Ghanagad6'
-    captionMarathi: 'घनगड6'
-    captionHindi: 'घनगढ़6'
-  - file: 'Ghanagad4.jpg'
-    alt: 'Ghangad: Ghanagad4'
-    caption: 'Ghanagad4'
-    captionMarathi: 'घनगड4'
-    captionHindi: 'घनगढ़4'
-  - file: 'Ghanagad3.jpg'
-    alt: 'Ghangad: Ghanagad3'
-    caption: 'Ghanagad3'
-    captionMarathi: 'घनगड3'
-    captionHindi: 'घनगढ़3'
-# a fixed iron ladder on the rock patch
-#   durgbharari.in: "Shivaji Trail has now installed an iron ladder here."
-#   trekshitiz.com: "It is advisable to carry long rope to climb it, which will directly take you to the fort."
-routeGrades:
-  - grade: 'moderate'
-    sources:
-      - { url: 'https://durgbharari.in/ghangad/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ghangad-fort', checked: '2026-12-24' }
+name: Ghangad
+type: Hill Fort
+district: Pune
+region: Western Maharashtra
 ---
 
-## Short description
+# Ghangad
 
 Mulshi–Tamhini area
 
@@ -57,22 +13,67 @@ Mulshi–Tamhini area
 
 Ghangad is a small fort on the edge of the Sahyadri west of Mulshi, in the hill country of thirty-six villages known as Korbarse Maval. Three old passes come up here from Pali in the Konkan, and a chain of forts guarded them: Sudhagad and Sarasgad below the crest, and Ghangad, Tailbaila and Korigad above it. Ghangad watched the head of these routes, and from its top the passes of Savashni and Bhorpyachi Nal can be seen dropping to the Konkan. Little of its history is written down. It was held first by a Koli chief, then by the Adil Shahis of Bijapur, and later by the Marathas. When the British took it, they blasted the rock stair that led to the top, leaving a sheer step of about five metres that is now climbed by an iron ladder. Below the fort, on the way up from Ekole, is the temple of the goddess Garjai, the fort's deity, with a stone lamp pillar, hero stones and an inscription naming the goddess and the fort. Above the east-facing gate are rock-cut caves, an image of the goddess Waghjai, and cisterns that hold water all year.
 
-# Marathi
+## In short
 
-## Short description
+- Stay: Homestay or camping in Ekole village
+- How to reach: ST bus to Bhamburde, walk to Ekole
 
-मुळशी–ताम्हिणी परिसर
+## Guide
 
-## History
+- Not needed
 
-घनगड हा मुळशीच्या पश्चिमेला सह्याद्रीच्या कडेवरचा एक छोटा किल्ला आहे, कोरबारसे मावळ म्हणून ओळखल्या जाणाऱ्या छत्तीस गावांच्या डोंगरी मुलखात. कोकणातील पालीहून तीन जुने घाट येथे वर येतात, आणि त्यांच्यावर किल्ल्यांची एक साखळी पहारा देत असे: घाटमाथ्याखाली सुधागड आणि सरसगड, आणि माथ्यावर घनगड, तैलबैला आणि कोरीगड. घनगड या मार्गांच्या माथ्यावर नजर ठेवत असे, आणि त्याच्या माथ्यावरून सवाष्णीचा घाट आणि भोरप्याची नाळ कोकणात उतरताना दिसतात. त्याचा फारसा इतिहास लिखित नाही. तो आधी एका कोळी सरदाराकडे, नंतर विजापूरच्या आदिलशाहीकडे आणि पुढे मराठ्यांकडे होता. इंग्रजांनी तो घेतला तेव्हा माथ्यावर जाणाऱ्या कातळातील पायऱ्या सुरुंग लावून उडवल्या, त्यामुळे सुमारे पाच मीटरचा सरळ टप्पा तयार झाला, जो आता लोखंडी शिडीने चढला जातो. किल्ल्याखाली, एकोलेहून वर येताना, किल्ल्याची देवता गारजाई देवीचे मंदिर आहे; तेथे दगडी दीपमाळ, वीरगळ आणि देवीचे व किल्ल्याचे नाव असलेला एक शिलालेख आहे. पूर्वाभिमुख दरवाजाच्या वर कातळात खोदलेल्या गुहा, वाघजाई देवीची मूर्ती आणि बारमाही पाणी असलेली टाकी आहेत.
+## Food
 
-# Hindi
+- On top, none: There is no food on the fort: bring your own.
+- At the base: Villagers in Ekole provide local food.
 
-## Short description
+## Stay
 
-मुलशी–ताम्हिणी क्षेत्र
+- At the base: Villagers in Ekole offer homestay and camping, booked on arrival.
+- On the way: The Garjai temple on the way up can be used for a night stay, but it has no water.
 
-## History
+## How to reach
 
-घनगढ़ मुलशी के पश्चिम में सह्याद्रि के किनारे पर एक छोटा किला है, छत्तीस गाँवों के उस पहाड़ी इलाके में जिसे कोरबारसे मावल कहा जाता है। कोंकण में पाली से तीन पुराने घाट यहाँ ऊपर आते हैं, और किलों की एक श्रृंखला उनकी रखवाली करती थी: शिखर-रेखा के नीचे सुधागढ़ और सरसगढ़, और ऊपर घनगढ़, तैलबैला और कोरीगढ़। घनगढ़ इन मार्गों के ऊपरी छोर पर नज़र रखता था, और इसके शिखर से सवाष्णी और भोरप्याची नाल के घाट कोंकण की ओर उतरते दिखते हैं। इसका बहुत कम इतिहास लिखा गया है। यह पहले एक कोली सरदार के पास, फिर बीजापुर की आदिलशाही के पास और बाद में मराठों के पास रहा। जब अंग्रेज़ों ने इसे लिया, तो उन्होंने शिखर तक जाने वाली चट्टानी सीढ़ियाँ उड़ा दीं, जिससे लगभग पाँच मीटर की सीधी चट्टान रह गई, जिस पर अब लोहे की सीढ़ी से चढ़ा जाता है। किले के नीचे, एकोले से ऊपर आते हुए, किले की देवी गारजाई का मंदिर है, जहाँ पत्थर का दीपस्तंभ, वीर-शिलाएँ और देवी व किले का नाम लिखा एक शिलालेख है। पूर्वमुखी दरवाज़े के ऊपर चट्टान में कटी गुफ़ाएँ, वाघजाई देवी की मूर्ति और साल भर पानी रखने वाले टांके हैं।
+- By bus: ST buses run from Lonavala to Bhamburde, about 32 km; Ekole is a 15 to 25 minute walk from Bhamburde.
+- By bus: In 2019 buses left Lonavala for Bhamburde at 9.00 am and 12.30 pm, and the last bus back left Bhamburde at 2.30 pm.
+- By road: From Lonavala go past Bhushi Dam and INS Shivaji to Peth Shahapur (20 km), turn right for Bhamburde (12 km, rough tar), then right again 3 km to Ekole.
+
+## Railway station
+
+- Lonavala is the railway station trekkers use, about 35 km from the fort.
+
+## Ways up
+
+- Grade: moderate
+
+## Other walking times
+
+- Time in the sources: 0.5 to 1 hours, one way. From Ekole to the fort, half an hour to an hour; the blasted 15 ft rock step beside the gate is climbed by a fixed iron ladder.
+- Time in the sources: 1.5 hours, whole route. Walking around the whole fort takes an hour and a half; the small top alone takes half an hour.
+
+## Photos
+
+- Ghanagad2.jpg: Ghanagad2
+  - Shows: Ghangad: Ghanagad2
+- Ghanagad 1.jpeg: Ghanagad 1
+  - Shows: Ghangad: Ghanagad 1
+- Ghanagad6.jpeg: Ghanagad6
+  - Shows: Ghangad: Ghanagad6
+- Ghanagad4.jpg: Ghanagad4
+  - Shows: Ghangad: Ghanagad4
+- Ghanagad3.jpg: Ghanagad3
+  - Shows: Ghangad: Ghanagad3
+
+## Where sources disagree
+
+- Water: The Marathi page of Trekshitiz, Durgbharari and Wikipedia say the cistern at the ladder has drinking water; the last two say all year. The older English page of Trekshitiz says there is no water on the fort.
+- Rope: The older Trekshitiz English page advises carrying a long rope for the 15 ft patch; Durgbharari and a 2019 write-up say an iron ladder now stands there and iron ropes are fixed on the next patch. No rope is asked for on the newer pages.
+- Stay: The Marathi page of Trekshitiz says 4 to 5 people fit in the cave and 10 in the Garjai temple, and Durgbharari says the two caves at the gate hold 8 to 10. The English page of Trekshitiz says there is no stay on the fort but about 20 fit in the temple, and a 2019 write-up on On A Cheap Trip also says there is no stay on the fort.
+- Best months: Trekshitiz English gives September to April and the Marathi page says to avoid the monsoon because the path is slippery; Wikipedia says the fort is approachable in all seasons; a 2019 write-up prefers October to February.
+
+## Not found yet
+
+- Water, on the way
+- Rules and closures
+- Airport
+- Mobile signal

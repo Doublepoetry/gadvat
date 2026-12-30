@@ -1,0 +1,57 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Manadane",
+   "mr": null,
+   "m": 2540,
+   "dir": "N"
+  },
+  "onFort": [
+   {
+    "name": "Mangi",
+    "mr": null,
+    "kind": "Jain temple",
+    "ll": [74.08536, 20.84436]
+   }
+  ],
+  "pathsKm": 2.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kolde",
+   "osm": "node/6177088496",
+   "km": 42
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 83
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.08536, 20.84436],
+   "ele": 1237,
+   "match": "pin"
+  },
+  "ways": [
+   "bhilwad"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "amenity": "Mangi",
+  "country": "India",
+  "country_code": "in",
+  "county": "Baglan Taluka",
+  "postcode": "423302",
+  "road": "ODR3",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Borhate"
+ }
+}

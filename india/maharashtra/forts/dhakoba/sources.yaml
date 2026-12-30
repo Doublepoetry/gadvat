@@ -1,124 +1,53 @@
-short:
-  stay:
-    text: 'Temple below the peak, for about 15'
-    textMr: 'शिखराखालील मंदिरात सुमारे 15 जण'
-    textHi: 'चोटी के नीचे मंदिर में लगभग 15 लोग'
-  reach:
-    text: 'Hourly ST bus from Junnar to Amboli'
-    textMr: 'जुन्नरहून आंबोलीला दर तासाला एसटी'
-    textHi: 'जुन्नर से आंबोली तक हर घंटे एसटी'
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort',
-        checked: '2026-12-24'
-      }
-guide:
-  needed: true
-  text: 'A guide from the village is needed on both routes, Amboli to Dhakoba and Durgwadi to Durg to Dhakoba.'
-  textMr: 'आंबोली ते धाकोबा आणि दुर्गवाडी-दुर्ग-धाकोबा या दोन्ही वाटांवर गावातून वाटाड्या घेणे आवश्यक आहे.'
-  textHi: 'आंबोली से धाकोबा और दुर्गवाडी-दुर्ग-धाकोबा, दोनों रास्तों पर गाँव से गाइड लेना ज़रूरी है.'
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'The Dhakoba temple on the plateau below the peak sleeps about 15 people.'
-    textMr: 'शिखराखालच्या पठारावरील धाकोबा मंदिरात सुमारे 15 जण राहू शकतात.'
-    textHi: 'चोटी के नीचे पठार पर बने धाकोबा मंदिर में लगभग 15 लोग ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/dhakoba/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'State buses run every hour from Junnar to Amboli.'
-    textMr: 'जुन्नरहून आंबोलीला दर तासाला एसटी बस आहे.'
-    textHi: 'जुन्नर से आंबोली के लिए हर घंटे एसटी बस है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'For the Durg side, the Junnar to Hatvij bus runs twice a day, 10.30 am and 4 pm; Durg is a 3 km walk from the Hatvij turn-off.'
-    textMr: 'दुर्गच्या बाजूने जाण्यासाठी जुन्नर-हातवीज बस दिवसातून 2 वेळा, सकाळी 10.30 आणि दुपारी 4 वाजता आहे; हातवीज फाट्यावरून दुर्ग 3 किमी चालत.'
-    textHi: 'दुर्ग की ओर से जाने के लिए जुन्नर-हातवीज बस दिन में 2 बार, सुबह 10.30 और शाम 4 बजे चलती है; हातवीज फाटे से दुर्ग 3 किमी पैदल.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Jeeps run as far as Uchhil village, just before Amboli.'
-    textMr: 'आंबोलीच्या अलीकडील उच्छिल गावापर्यंत जीप मिळतात.'
-    textHi: 'आंबोली से ठीक पहले के उच्छिल गाँव तक जीप मिलती हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Amboli is about 21 km from Junnar by way of Aptale.'
-    textMr: 'आंबोली जुन्नरहून आपटाळे मार्गे सुमारे 21 किमी आहे.'
-    textHi: 'आंबोली जुन्नर से आपटाळे होकर लगभग 21 किमी है.'
-    sources:
-      - { url: 'https://durgbharari.in/dhakoba/', checked: '2026-12-24' }
-walk:
-  - hours: [2.5, 2.5]
-    covers: 'one way'
-    text: 'Amboli to the Dhakoba temple takes 2 hours, and the temple to the top another half hour.'
-    textMr: 'आंबोली ते धाकोबा मंदिर 2 तास आणि मंदिरापासून माथ्यावर आणखी अर्धा तास लागतो.'
-    textHi: 'आंबोली से धाकोबा मंदिर तक 2 घंटे और मंदिर से चोटी तक आधा घंटा और लगता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort',
-          checked: '2026-12-24'
-        }
-  - hours: [2, 3]
-    covers: 'one way'
-    text: 'The path along the cliff edge from Durg fort to Dhakoba takes 2 to 3 hours.'
-    textMr: 'दुर्ग किल्ल्यावरून कड्याच्या बाजूने धाकोबाला जायला 2 ते 3 तास लागतात.'
-    textHi: 'दुर्ग किले से कगार के किनारे-किनारे धाकोबा तक 2 से 3 घंटे लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Dhakoba-fort', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'For the well by the Dhakoba temple, the Marathi page of Trekshitiz says its water is not fit to drink, while Durgbharari (2020) says it has drinking water all year. The English page of Trekshitiz speaks of ponds beside the temple.'
-    textMr: 'धाकोबा मंदिराजवळच्या विहिरीचे पाणी ट्रेकक्षितिजच्या मराठी पानानुसार पिण्यायोग्य नाही, तर दुर्गभरारीनुसार (2020) तिथे वर्षभर पिण्याचे पाणी असते. ट्रेकक्षितिजच्या इंग्रजी पानावर मंदिराशेजारच्या तळ्यांचा उल्लेख आहे.'
-    textHi: 'धाकोबा मंदिर के पास के कुएँ का पानी ट्रेकक्षितिज के मराठी पन्ने के अनुसार पीने लायक नहीं है, जबकि दुर्गभरारी (2020) के अनुसार उसमें साल भर पीने का पानी रहता है. ट्रेकक्षितिज के अंग्रेज़ी पन्ने पर मंदिर के बगल के तालाबों का ज़िक्र है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/dhakoba/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort'
+    checked: '2026-12-24'
+Guide / Needed:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/dhakoba/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/dhakoba/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Dhakoba-fort'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Dhakoba-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/dhakoba/'
+    checked: '2026-12-24'
+place.yaml / startNames:
+  - note: the base village the pages name
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhakoba-fort'
+    quote: आंबोली गावात रस्ता संपतो तेथून एक वाट दार्‍या घाटाकडे जाते.
+  - url: 'https://durgbharari.in/dhakoba/'
+    quote: 'To reach here from Mumbai-Pune, one has to reach the foothills of Amboli.'
+  - url: 'https://mr.wikipedia.org/wiki/%E0%A4%A2%E0%A4%BE%E0%A4%95%E0%A5%8B%E0%A4%AC%E0%A4%BE_%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE'
+    quote: जवळचे गाव जुन्नर तालुक्यातील अंबोली हे गाव

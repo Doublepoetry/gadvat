@@ -1,0 +1,46 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Vardhangad",
+   "mr": null,
+   "m": 700,
+   "dir": "SE"
+  },
+  "pathsKm": 3.4,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Koregaon",
+   "osm": "node/6163685947",
+   "km": 13
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 102
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.26299, 17.72591],
+   "ele": 1067,
+   "match": "wikidata"
+  },
+  "ways": [
+   "vardhangad"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Khatav",
+  "state": "Maharashtra",
+  "state_district": "Satara",
+  "village": "Vardhangad"
+ }
+}

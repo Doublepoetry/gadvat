@@ -1,67 +1,35 @@
-short:
-  water:
-    text: 'On top, in the tank by the dargah'
-    textMr: 'गडावर दर्ग्याजवळच्या हौदात'
-    textHi: 'गढ़ पर दरगाह के पास के हौद में'
-  stay:
-    text: 'Guard rooms on top, for 7 to 8 people'
-    textMr: 'गडावर देवड्यांत 7 ते 8 जण'
-    textHi: 'गढ़ की देवड़ियों में 7 से 8 लोग'
-water:
-  - at: 'top'
-    text: 'The fort has many tanks; the one by the Shahpir dargah at the foot of the citadel is the one used for drinking.'
-    textMr: 'गडावर अनेक टाकी आहेत; बालेकिल्ल्याच्या पायथ्याशी शहापीराच्या दर्ग्याजवळील हौद पिण्याच्या पाण्यासाठी वापरतात.'
-    textHi: 'गढ़ पर कई टंकियाँ हैं; बालेकिले के पायथे पर शाहपीर की दरगाह के पास का हौद पीने के पानी के लिए काम आता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sarasgad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/sarasgad/', checked: '2026-12-24' }
-months:
-  best: [7, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sarasgad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort; arrange your own.'
-    textMr: 'गडावर जेवणाची सोय नाही; स्वतः करावी.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं; अपनी व्यवस्था खुद करें.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sarasgad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/sarasgad/', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    text: 'Seven or eight people can sleep in the guard rooms by the Dindi Darwaza or in the granaries; few trekkers stay.'
-    textMr: 'दिंडी दरवाजाजवळच्या देवड्यांत किंवा धान्यकोठारांत 7 ते 8 जण राहू शकतात; फार कमी ट्रेकर्स राहतात.'
-    textHi: 'दिंडी दरवाज़े के पास की देवड़ियों या अन्न कोठारों में 7 से 8 लोग ठहर सकते हैं; बहुत कम ट्रेकर ठहरते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sarasgad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/sarasgad/', checked: '2026-12-24' }
-walk:
-  - hours: [1, 1]
-    covers: 'one way'
-    text: 'Pali to the Dindi Darwaza, about 1 hour; the last stretch is 96 rock-cut steps.'
-    textMr: 'पाली ते दिंडी दरवाजा, सुमारे 1 तास; शेवटचा टप्पा कातळात कोरलेल्या 96 पायऱ्यांचा आहे.'
-    textHi: 'पाली से दिंडी दरवाज़ा, लगभग 1 घंटा; आख़िरी हिस्सा चट्टान में कटी 96 सीढ़ियों का है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sarasgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sarasgad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/sarasgad/', checked: '2026-12-24' }
-notFound:
-  [
-    'water way',
-    'rope',
-    'guide',
-    'access',
-    'food base',
-    'stay base',
-    'reach',
-    'station',
-    'airport',
-    'signal'
-  ]
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://mr.wikipedia.org/wiki/सरसगड'
+    quote: यावरून हा किल्ला सातवाहनांच्या काळातील असल्याचे दिसून येते
+Water / On top:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sarasgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sarasgad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sarasgad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sarasgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sarasgad/'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sarasgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sarasgad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sarasgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sarasgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sarasgad/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sarasgad-fort'
+place.yaml / plan.features:
+  - note: "OSM's one named thing here is a peak node 'Sarasghar' on the lower terrace 105 m from the top, with nothing there on Esri World Imagery"

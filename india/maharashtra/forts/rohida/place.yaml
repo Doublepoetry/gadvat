@@ -1,0 +1,20 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '202'
+kind: 'fort'
+notable: false
+location: [18.10187, 73.82055]
+locationAccuracy: 'close'
+wikidata: 'Q19895881'
+wikipedia: 'https://en.wikipedia.org/wiki/Rohida_fort'
+commons: 'Rohida Fort'
+plan:
+  outline: 'way/174216367'
+  paths:
+    [
+      'way/174216445',
+      'way/1150729982',
+      'way/174216447',
+      'way/174216503',
+      'way/174216511',
+      'way/174216419'
+    ]

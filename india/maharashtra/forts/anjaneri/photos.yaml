@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Anjineri fort Nasik.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Anjineri_fort_Nasik.jpg/1280px-Anjineri_fort_Nasik.jpg"
+  width: 1280
+  height: 960
+  credit: "Coolgama"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Anjineri_fort_Nasik.jpg"
+  taken: "2014-08"
+- file: "Anjaneri lake nashik.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/0/03/Anjaneri_lake_nashik.jpg"
+  width: 1280
+  height: 960
+  credit: "Santoshiwtn"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Anjaneri_lake_nashik.jpg"
+  taken: "2015-02"
+- file: "Anjaneri weather,nashik.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Anjaneri_weather%2Cnashik.JPG/1280px-Anjaneri_weather%2Cnashik.JPG"
+  width: 1280
+  height: 960
+  credit: "Mahi29"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Anjaneri_weather,nashik.JPG"
+  taken: "2015-06"
+- file: "Anjaneri Mountain.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Anjaneri_Mountain.jpg/1280px-Anjaneri_Mountain.jpg"
+  width: 1280
+  height: 960
+  credit: "Adwait"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Anjaneri_Mountain.jpg"
+  taken: "2015-10"
+- file: "Anjaneri,nashik.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Anjaneri%2Cnashik.JPG/1280px-Anjaneri%2Cnashik.JPG"
+  width: 1280
+  height: 960
+  credit: "Mahi29"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Anjaneri,nashik.JPG"
+  taken: "2015-06"

@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Fortification wall at visapur.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Fortification_wall_at_visapur.jpg/1280px-Fortification_wall_at_visapur.jpg"
+  width: 1280
+  height: 982
+  credit: "shripophali"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fortification_wall_at_visapur.jpg"
+  taken: "2008-11"
+- file: "Visapurfort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Visapurfort.jpg/1280px-Visapurfort.jpg"
+  width: 1280
+  height: 592
+  credit: "Loharjay"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Visapurfort.jpg"
+  taken: "2019-07"
+- file: "Sunlit view of Visapur Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Sunlit_view_of_Visapur_Fort.jpg/1280px-Sunlit_view_of_Visapur_Fort.jpg"
+  width: 1280
+  height: 852
+  credit: "MagnaErucae"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sunlit_view_of_Visapur_Fort.jpg"
+  taken: "2022-06"
+- file: "Visapur fort Ramparts.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Visapur_fort_Ramparts.JPG/1280px-Visapur_fort_Ramparts.JPG"
+  width: 1280
+  height: 1707
+  credit: "Varun Patil"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Visapur_fort_Ramparts.JPG"
+  taken: "2008-06"
+- file: "Visapur Fort Pune Maharashtra.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Visapur_Fort_Pune_Maharashtra.jpg/1280px-Visapur_Fort_Pune_Maharashtra.jpg"
+  width: 1280
+  height: 1068
+  credit: "Tejas168"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Visapur_Fort_Pune_Maharashtra.jpg"
+  taken: "2019-06"

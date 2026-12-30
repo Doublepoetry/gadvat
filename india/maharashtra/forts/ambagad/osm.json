@@ -1,0 +1,61 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Nilagondi Hamesha",
+   "mr": "निलागोंदी हमेशा",
+   "m": 1730,
+   "dir": "NW"
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Chicholi",
+   "osm": "node/8999711335",
+   "km": 6
+  },
+  "airport": {
+   "name": "Dr. Babasaheb Ambedkar International Airport",
+   "hi": "डॉ॰ बाबासाहेब आंबेडकर अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "NAG",
+   "osm": "way/128552031",
+   "km": 75
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [79.64653, 21.45801],
+   "ele": 467,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Nilagondi Hamesha",
+    "mr": "निलागोंदी हमेशा",
+    "ll": [79.6398, 21.47231],
+    "ele": 316
+   },
+   "straightKm": 1.7,
+   "km": 2.5,
+   "climb": 151,
+   "min": 50,
+   "grade": "moderate",
+   "rail": {
+    "name": "Chicholi",
+    "mr": null,
+    "km": 6.9
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Tumsar Taluka",
+  "state": "Maharashtra",
+  "state_district": "Bhandara",
+  "village": "Rampur Hamesha"
+ }
+}

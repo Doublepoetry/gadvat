@@ -1,69 +1,45 @@
-short:
-  water:
-    text: 'No water at the fort, bring your own'
-    textMr: 'किल्ल्यावर नाही, पाणी सोबत आणा'
-    textHi: 'किले पर नहीं, पानी साथ लाएँ'
-  stay:
-    text: 'Hotels in Chakan and Talegaon'
-    textMr: 'चाकण आणि तळेगावात हॉटेल'
-    textHi: 'चाकण और तळेगाव में होटल'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water arrangement at the fort; bring your own, or buy it in the shops of Chakan.'
-    textMr: 'किल्ल्यावर पिण्याच्या पाण्याची सोय नाही; पाणी सोबत आणावे किंवा चाकणच्या दुकानांतून घ्यावे.'
-    textHi: 'किले पर पीने के पानी की व्यवस्था नहीं है; पानी साथ लाएँ या चाकण की दुकानों से लें.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chakan', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Chakan', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chakan', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Chakan and Talegaon have hotels for meals, and Chakan has plenty of shops.'
-    textMr: 'जेवणाची सोय चाकण आणि तळेगाव येथील हॉटेलांत होते; चाकणमध्ये भरपूर दुकाने आहेत.'
-    textHi: 'खाने की व्यवस्था चाकण और तळेगाव के होटलों में है; चाकण में बहुत दुकानें हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chakan', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Chakan', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'Hotels in Chakan and Talegaon offer rooms.'
-    textMr: 'राहण्याची सोय चाकण आणि तळेगाव येथील हॉटेलांत होते.'
-    textHi: 'ठहरने की व्यवस्था चाकण और तळेगाव के होटलों में है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chakan', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Chakan', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'Chakan is reached by the Mumbai, Talegaon, Chakan road; the fort is to the right of the Chakan bus stand.'
-    textMr: 'मुंबई-तळेगाव-चाकण मार्गाने चाकणला जाता येते; किल्ला चाकण बस स्थानकाच्या उजव्या हाताला आहे.'
-    textHi: 'मुंबई-तळेगाव-चाकण मार्ग से चाकण पहुँचते हैं; किला चाकण बस स्थानक के दाहिने हाथ पर है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chakan', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/chakan-fort/', checked: '2026-12-24' }
-walk:
-  - hours: [0.08, 0.08]
-    covers: 'one way'
-    text: 'The fort is 5 minutes from the village.'
-    textMr: 'किल्ला गावातून 5 मिनिटांवर आहे.'
-    textHi: 'किला गाँव से 5 मिनट पर है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chakan', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'News of 22 December 2026 says conservation and excavation began four days earlier and is planned for four to five months, though no closure is reported. An undated report says the south rampart collapsed in rain and locals asked for the area to be cordoned off.'
-    textMr: '22 डिसेंबर 2026 च्या बातमीनुसार संवर्धन आणि उत्खनन चार दिवसांपूर्वी सुरू झाले असून चार ते पाच महिने चालणार आहे, मात्र किल्ला बंद असल्याची बातमी नाही. तारीख नसलेल्या एका बातमीनुसार दक्षिणेची तटबंदी पावसात कोसळली आणि स्थानिकांनी तो भाग बंदिस्त करण्याची मागणी केली.'
-    textHi: '22 दिसंबर 2026 की खबर के अनुसार संरक्षण और खुदाई का काम चार दिन पहले शुरू हुआ और चार से पाँच महीने चलना है, पर किला बंद होने की खबर नहीं है. बिना तारीख की एक खबर के अनुसार दक्षिण की दीवार बारिश में गिर गई और स्थानीय लोगों ने उस हिस्से की घेराबंदी की माँग की.'
-    sources:
-      - {
-          url: 'https://news18marathi.com/pune/treasures-of-ancient-history-have-been-uncovered-during-excavations-at-chakans-sangramdurg-pune-local18-ws-b-1863945.html',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.dainikprabhat.com/the-ramparts-of-sangramdurg-fort-have-collapsed',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'rope', 'guide', 'food top', 'stay top', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/chakan-fort/'
+    quote: 'It is not clear who built the Chakan fort, but it is mentioned that it was built by the end of the twelfth century'
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chakan'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Chakan'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chakan'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chakan'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Chakan'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chakan'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Chakan'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chakan'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/chakan-fort/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chakan'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://news18marathi.com/pune/treasures-of-ancient-history-have-been-uncovered-during-excavations-at-chakans-sangramdurg-pune-local18-ws-b-1863945.html'
+    checked: '2026-12-24'
+  - url: 'https://www.dainikprabhat.com/the-ramparts-of-sangramdurg-fort-have-collapsed'
+    checked: '2026-12-24'
+place.yaml / plan.sources:
+  - title: 'Attack on Chakun, 1818'
+    year: '1821'
+    source: 'Blacker, Memoir of the Mahratta War'
+    url: 'https://commons.wikimedia.org/wiki/File:Attack_on_Chakun%2C_1818.jpg'
+    thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Attack_on_Chakun%2C_1818.jpg/250px-Attack_on_Chakun%2C_1818.jpg'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'

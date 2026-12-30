@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Purandar Fort - AB.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Purandar_Fort_-_AB.jpg/1280px-Purandar_Fort_-_AB.jpg"
+  width: 1280
+  height: 960
+  credit: "Ashwin Baindur"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Purandar_Fort_-_AB.jpg"
+  taken: "2021-10"
+- file: "Purandar Fort entrance 2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Purandar_Fort_entrance_2.jpg/1280px-Purandar_Fort_entrance_2.jpg"
+  width: 1280
+  height: 960
+  credit: "Himanshu Sarpotdar"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Purandar_Fort_entrance_2.jpg"
+  taken: "2009-03"
+- file: "Purandhar fort from Narayanpur Road.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Purandhar_fort_from_Narayanpur_Road.JPG/1280px-Purandhar_fort_from_Narayanpur_Road.JPG"
+  width: 1280
+  height: 960
+  credit: "w:en:Tatiraju.rishabh (talk | contribs)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Purandhar_fort_from_Narayanpur_Road.JPG"
+  taken: "2011-01"
+- file: "Purandar Fort 02.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Purandar_Fort_02.JPG/1280px-Purandar_Fort_02.JPG"
+  width: 1280
+  height: 960
+  credit: "Abhijeet Safai"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Purandar_Fort_02.JPG"
+  taken: "2012-04"
+- file: "Purandar Landscape.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Purandar_Landscape.jpg/1280px-Purandar_Landscape.jpg"
+  width: 1280
+  height: 720
+  credit: "Date.dev"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Purandar_Landscape.jpg"
+  taken: "2014-10"

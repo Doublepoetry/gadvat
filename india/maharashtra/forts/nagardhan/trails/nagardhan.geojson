@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Nagardhan",
+     "mr": null,
+     "ll": [79.31541, 21.33764],
+     "ele": 308,
+     "away": 550
+    },
+    "km": 0,
+    "climb": 3,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [305, 311],
+    "bus": {
+     "name": "Bus Stop Hatodi",
+     "mr": null,
+     "km": 4.6
+    },
+    "rail": {
+     "name": "Ramtek",
+     "mr": null,
+     "km": 6.4
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [79.31541, 21.33764],
+     [79.3155, 21.33735]
+    ]
+   }
+  }
+ ]
+}

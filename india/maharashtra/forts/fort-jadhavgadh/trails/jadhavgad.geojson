@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Jadhavgad",
+     "mr": null,
+     "ll": [74.00263, 18.39578],
+     "ele": 848,
+     "away": 260
+    },
+    "km": 0,
+    "climb": 3,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [848, 851],
+    "bus": {
+     "name": "Saswad Pmpml Bus Stand",
+     "mr": null,
+     "km": 6.4
+    },
+    "rail": {
+     "name": "Phursungi",
+     "mr": null,
+     "km": 6.8
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [74.00263, 18.39578],
+     [74.00279, 18.39549]
+    ]
+   }
+  }
+ ]
+}

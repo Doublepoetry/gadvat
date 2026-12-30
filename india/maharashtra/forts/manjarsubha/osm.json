@@ -1,0 +1,66 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Wambori",
+   "mr": null,
+   "m": 4690,
+   "dir": "N"
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Dehare",
+   "osm": "node/6591558939",
+   "km": 8
+  },
+  "airport": {
+   "name": "Shirdi Airport",
+   "iata": "SAG",
+   "osm": "way/477866775",
+   "km": 63
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.74862, 19.25132],
+   "ele": 797,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Wambori",
+    "mr": null,
+    "ll": [74.73204, 19.2907],
+    "ele": 559
+   },
+   "straightKm": 4.7,
+   "km": 6.8,
+   "climb": 238,
+   "min": 110,
+   "grade": "hard",
+   "bus": {
+    "name": "Nityaseva Bus stop",
+    "mr": null,
+    "km": 18.2
+   },
+   "rail": {
+    "name": "Vambori",
+    "mr": null,
+    "km": 5
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city": "Ahilyanagar",
+  "country": "India",
+  "country_code": "in",
+  "county": "Nagar Subdistrict",
+  "postcode": "414001",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District"
+ }
+}

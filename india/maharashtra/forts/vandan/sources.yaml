@@ -1,91 +1,52 @@
-short:
-  stay:
-    text: 'No good hotels or resorts nearby'
-    textMr: 'जवळ चांगले हॉटेल किंवा रिसॉर्ट नाही'
-    textHi: 'पास में अच्छे होटल या रिसॉर्ट नहीं'
-  reach:
-    text: 'ST bus from Wai or Satara to Kikali'
-    textMr: 'वाई किंवा साताऱ्याहून किकलीला एसटी'
-    textHi: 'वाई या सातारा से किकली तक एसटी'
-months:
-  best: [7, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'base'
-    has: false
-    text: 'The area around the fort has no good hotel or resort.'
-    textMr: 'गडाजवळ चांगली हॉटेले किंवा रिसॉर्ट नाहीत.'
-    textHi: 'गढ़ के पास अच्छे होटल या रिसॉर्ट नहीं हैं.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Vandan_Fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'State buses run to Kikali from both Wai and Satara; Belmachi is near Kikali.'
-    textMr: 'वाई आणि सातारा या दोन्ही ठिकाणांहून किकलीला एसटी बस आहेत; बेलमाची किकलीजवळ आहे.'
-    textHi: 'वाई और सातारा दोनों जगहों से किकली के लिए एसटी बसें हैं; बेलमाची किकली के पास है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=Chandan-Vandan-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Belmachi is 100 km from Pune by Bhuinj and Kikali, and 20 km from Satara.'
-    textMr: 'बेलमाची पुण्याहून भुईंज-किकली मार्गे 100 किमी आणि साताऱ्याहून 20 किमी आहे.'
-    textHi: 'बेलमाची पुणे से भुईंज-किकली होकर 100 किमी और सातारा से 20 किमी है.'
-    sources:
-      - { url: 'https://durgbharari.in/vandan/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says there is water on the fort only in the rains. Durgbharari says the tank by the dargah usually dries up after April, and Wikipedia says there is no good drinking water on the fort.'
-    textMr: 'ट्रेकक्षितिजनुसार गडावर फक्त पावसाळ्यात पाणी असते. दुर्गभरारीनुसार दर्ग्याजवळचे टाके साधारण एप्रिलनंतर आटते, आणि विकिपीडियानुसार गडावर पिण्याचे चांगले पाणी नाही.'
-    textHi: 'ट्रेकक्षितिज के अनुसार किले पर केवल बरसात में पानी रहता है. दुर्गभरारी के अनुसार दरगाह के पास की टंकी आम तौर पर अप्रैल के बाद सूख जाती है, और विकिपीडिया के अनुसार किले पर पीने का अच्छा पानी नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vandan/', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Vandan_Fort', checked: '2026-12-24' }
-  - about: 'stay'
-    text: 'Trekshitiz says 30 to 40 people can stay in the dargah, which its English page calls a mosque. Durgbharari says the dargah holds 15 to 20.'
-    textMr: 'ट्रेकक्षितिजनुसार दर्ग्यात 30 ते 40 जण राहू शकतात, त्यांच्या इंग्रजी पानावर तिला मशीद म्हटले आहे. दुर्गभरारीनुसार दर्ग्यात 15 ते 20 जण राहू शकतात.'
-    textHi: 'ट्रेकक्षितिज के अनुसार दरगाह में 30 से 40 लोग ठहर सकते हैं, उसके अंग्रेज़ी पन्ने पर इसे मस्जिद कहा गया है. दुर्गभरारी के अनुसार दरगाह में 15 से 20 लोग आते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vandan/', checked: '2026-12-24' }
-  - about: 'walk'
-    text: 'Climb to Vandan: Trekshitiz Marathi 2.5 to 3 hours from Belmachi (page covers both forts), Trekshitiz English about 2 hours, Durgbharari about 1.5 hours (1 hour to the pass, half an hour to the gate), Wikipedia 1 hour from the village.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=Chandan-Vandan-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vandan/', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Vandan_Fort', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort'
+    quote: इ.स ११९१ - ११९२ सालच्या ताम्रलेखानुसार हे किल्ले शिलाहार राजा दुसरा भोज याने बांधले.
+  - url: 'https://durgbharari.in/vandan/'
+    quote: 'According to copper plate inscriptions from 1191–1192 CE, Shilahara king Bhoj II built these forts.'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort'
+    checked: '2026-12-24'
+'Stay / At the base, none':
+  - url: 'https://en.wikipedia.org/wiki/Vandan_Fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Chandan-Vandan-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/vandan/'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vandan/'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Vandan_Fort'
+    checked: '2026-12-24'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vandan/'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Chandan-Vandan-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vandan/'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Vandan_Fort'
+    checked: '2026-12-24'
+place.yaml / startNames:
+  - note: the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandan-vandan-fort'
+    quote: किकलीच्या जवळच बेलमाची नावाचे गाव आहे.
+  - url: 'https://durgbharari.in/vandan/'
+    quote: At the base of Vandan fort lies the village of Belmachi

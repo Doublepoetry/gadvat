@@ -1,91 +1,61 @@
-water:
-  - at: 'way'
-    has: false
-    text: 'There is no water or food on the route from Kurvande.'
-    textMr: 'कुरवंडेहून जाणाऱ्या वाटेवर पाणी किंवा खाण्याची सोय नाही.'
-    textHi: 'कुरवंडे से जाने वाले रास्ते पर पानी या खाने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://punetrekss.blogspot.com/2017/08/duke-nose.html', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There are no stalls at the top.'
-    textMr: 'माथ्यावर कोणतीही टपरी किंवा दुकान नाही.'
-    textHi: 'ऊपर कोई दुकान या ठेला नहीं है.'
-    sources:
-      - { url: 'https://adventure-pulse.com/trek/dukes-nose-trek/', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Kurvande village has restaurants and hotels.'
-    textMr: 'कुरवंडे गावात उपाहारगृहे आणि हॉटेल आहेत.'
-    textHi: 'कुरवंडे गाँव में रेस्तराँ और होटल हैं.'
-    sources:
-      - { url: 'https://punetrekss.blogspot.com/2017/08/duke-nose.html', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'Kurvande village has hotels and home stays.'
-    textMr: 'कुरवंडे गावात हॉटेल आणि घरगुती मुक्कामाची सोय आहे.'
-    textHi: 'कुरवंडे गाँव में होटल और होमस्टे हैं.'
-    sources:
-      - { url: 'https://punetrekss.blogspot.com/2017/08/duke-nose.html', checked: '2026-12-24' }
-reach:
-  - by: 'jeep'
-    text: 'Auto rickshaws go from Lonavala railway station to Kurvande.'
-    textMr: 'लोणावळा रेल्वे स्थानकापासून कुरवंडेला रिक्षा जातात.'
-    textHi: 'लोणावळा रेलवे स्टेशन से कुरवंडे के लिए ऑटो रिक्शा जाते हैं.'
-    sources:
-      - {
-          url: 'https://www.onmanorama.com/travel/outside-kerala/2021/02/24/dukes-nose-charming-trekking-spot-near-mumbai.html',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'From Lonavala take the Bhushi dam road and turn right before Lonavala lake for Kurvande, where vehicles can be parked.'
-    textMr: 'लोणावळ्याहून भुशी धरण रस्त्याने जाऊन लोणावळा तलावाच्या अलीकडे उजवीकडे वळल्यावर कुरवंडे येते; तिथे वाहने लावता येतात.'
-    textHi: 'लोणावळा से भुशी बाँध सड़क पर चलकर लोणावळा झील से पहले दाएँ मुड़ने पर कुरवंडे आता है; वहाँ गाड़ियाँ खड़ी की जा सकती हैं.'
-    sources:
-      - { url: 'https://punetrekss.blogspot.com/2017/08/duke-nose.html', checked: '2026-12-24' }
-      - { url: 'https://punetrekss.blogspot.com/2017/08/duke-nose.html', checked: '2026-12-24' }
-station:
-  - text: 'Lonavala is the railway station for the Kurvande side; the other route starts from Khandala railway station.'
-    textMr: 'कुरवंडे बाजूसाठी लोणावळा हे रेल्वे स्थानक आहे; दुसरी वाट खंडाळा रेल्वे स्थानकापासून सुरू होते.'
-    textHi: 'कुरवंडे की ओर के लिए लोणावळा रेलवे स्टेशन है; दूसरा रास्ता खंडाला रेलवे स्टेशन से शुरू होता है.'
-    sources:
-      - {
-          url: 'https://www.onmanorama.com/travel/outside-kerala/2021/02/24/dukes-nose-charming-trekking-spot-near-mumbai.html',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.onmanorama.com/travel/outside-kerala/2021/02/24/dukes-nose-charming-trekking-spot-near-mumbai.html',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [2, 3]
-    covers: 'one way'
-    text: 'From Khandala to the top, 2 to 3 hours, with a very steep climb.'
-    textMr: 'खंडाळ्याहून माथ्यापर्यंत 2 ते 3 तास; चढ खूप तीव्र आहे.'
-    textHi: 'खंडाला से ऊपर तक 2 से 3 घंटे; चढ़ाई बहुत तीखी है.'
-    sources:
-      - {
-          url: 'https://www.onmanorama.com/travel/outside-kerala/2021/02/24/dukes-nose-charming-trekking-spot-near-mumbai.html',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://adventure-pulse.com/trek/dukes-nose-trek/', checked: '2026-12-24' }
-checks:
-  - about: 'walk'
-    text: "Kurvande to the top: 40 to 50 minutes on one blog, around an hour in a newspaper, 1.5 hours on two pages and 1.5 to 2 hours on an operator's page."
-    sources:
-      - { url: 'https://punetrekss.blogspot.com/2017/08/duke-nose.html', checked: '2026-12-24' }
-      - {
-          url: 'https://www.onmanorama.com/travel/outside-kerala/2021/02/24/dukes-nose-charming-trekking-spot-near-mumbai.html',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.natureknights.net/2012/02/dukesnose.html', checked: '2026-12-24' }
-      - { url: 'https://adventure-pulse.com/trek/dukes-nose-trek/', checked: '2026-12-24' }
-  - about: 'guide'
-    text: 'An operator recommends a group or guide on the Khandala route; no page says a guide is needed.'
-    sources:
-      - { url: 'https://adventure-pulse.com/trek/dukes-nose-trek/', checked: '2026-12-24' }
-  - about: 'months'
-    text: 'A page says: July to February.'
-    sources:
-      - { url: 'https://adventure-pulse.com/trek/dukes-nose-trek/', checked: '2026-12-24' }
-notFound: ['water top', 'rope', 'access', 'stay top', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+'Water / On the way, none':
+  - url: 'https://punetrekss.blogspot.com/2017/08/duke-nose.html'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://adventure-pulse.com/trek/dukes-nose-trek/'
+    checked: '2026-11-29'
+  - note: 'An operator: "between July to February"'
+'Food / On top, none':
+  - url: 'https://adventure-pulse.com/trek/dukes-nose-trek/'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://punetrekss.blogspot.com/2017/08/duke-nose.html'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://punetrekss.blogspot.com/2017/08/duke-nose.html'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://www.onmanorama.com/travel/outside-kerala/2021/02/24/dukes-nose-charming-trekking-spot-near-mumbai.html'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://punetrekss.blogspot.com/2017/08/duke-nose.html'
+    checked: '2026-12-24'
+  - url: 'https://punetrekss.blogspot.com/2017/08/duke-nose.html'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://www.onmanorama.com/travel/outside-kerala/2021/02/24/dukes-nose-charming-trekking-spot-near-mumbai.html'
+    checked: '2026-12-24'
+  - url: 'https://www.onmanorama.com/travel/outside-kerala/2021/02/24/dukes-nose-charming-trekking-spot-near-mumbai.html'
+    checked: '2026-12-24'
+Ways up / Khandala / Time shown:
+  - url: 'https://www.ixigo.com/climbing-the-cobras-hood-dukes-nose-story-1105914'
+    checked: '2026-12-24'
+  - url: 'https://adventure-pulse.com/trek/dukes-nose-trek/'
+    checked: '2026-12-24'
+  - note: '"It takes an average of two hours to get to the top and the same to return" (ixigo), and "Khandala – offbeat hiking route (about 2-3 hours one way)" (Adventure Pulse)'
+Ways up / Khandala / Time in the sources:
+  - url: 'https://www.onmanorama.com/travel/outside-kerala/2021/02/24/dukes-nose-charming-trekking-spot-near-mumbai.html'
+    checked: '2026-12-24'
+  - url: 'https://adventure-pulse.com/trek/dukes-nose-trek/'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://punetrekss.blogspot.com/2017/08/duke-nose.html'
+    checked: '2026-12-24'
+  - url: 'https://www.onmanorama.com/travel/outside-kerala/2021/02/24/dukes-nose-charming-trekking-spot-near-mumbai.html'
+    checked: '2026-12-24'
+  - url: 'https://www.natureknights.net/2012/02/dukesnose.html'
+    checked: '2026-12-24'
+  - url: 'https://adventure-pulse.com/trek/dukes-nose-trek/'
+    checked: '2026-12-24'
+Where sources disagree / Guide:
+  - url: 'https://adventure-pulse.com/trek/dukes-nose-trek/'
+    checked: '2026-12-24'
+Where sources disagree / Best months:
+  - url: 'https://adventure-pulse.com/trek/dukes-nose-trek/'
+    checked: '2026-12-24'
+place.yaml / location:
+  - note: "OSM's Duke's Nose peak, at the end of the paths up from Khandala"
+place.yaml / skipRoutesFrom:
+  - note: "Other mapped ways up that no source describes: from Dhangarwada and an unnamed house on the Kurvande side, and from where a path passes under the expressway's Missing Link, which is no road to start from"

@@ -1,0 +1,8 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '291'
+kind: 'trek'
+notable: false
+location: [18.25475, 73.70473]
+locationAccuracy: 'close'
+plan:
+  features: []

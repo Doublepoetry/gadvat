@@ -1,0 +1,46 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Mandangad",
+   "mr": "मंडणगड",
+   "m": 1790,
+   "dir": "NE"
+  },
+  "pathsKm": 1.6
+ },
+ "nearest": {
+  "station": {
+   "name": "Sape Wamane",
+   "osm": "node/6166925966",
+   "km": 16
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 98
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.24485, 17.97897],
+   "ele": 475,
+   "match": "name"
+  },
+  "ways": [
+   "mandangad"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mandangad Taluka",
+  "postcode": "415203",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri",
+  "town": "Mandangad"
+ }
+}

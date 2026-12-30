@@ -1,0 +1,64 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Karanda",
+   "mr": null,
+   "m": 2200,
+   "dir": "E"
+  },
+  "onFort": [
+   {
+    "name": "Bari",
+    "mr": null,
+    "kind": "Place",
+    "ll": [73.73044, 19.61301]
+   },
+   {
+    "name": "Kalsubai Devi Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.70957, 19.60178]
+   }
+  ],
+  "pathsKm": 28.8,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ghoti",
+   "mr": "घोटी",
+   "osm": "node/2081254499",
+   "km": 16
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 60
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.70957, 19.60178],
+   "ele": 1646,
+   "match": "wikidata"
+  },
+  "ways": [
+   "bari",
+   "indore"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "amenity": "Kalsubai devi temple",
+  "country": "India",
+  "country_code": "in",
+  "county": "Akola",
+  "road": "Kalsubai via Indore",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District",
+  "village": "Karanda"
+ }
+}

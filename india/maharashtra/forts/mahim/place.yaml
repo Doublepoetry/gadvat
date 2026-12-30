@@ -1,0 +1,13 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '126'
+kind: 'fort'
+notable: false
+location: [19.042, 72.838]
+locationAccuracy: 'close'
+summit: 'pin'
+wikidata: 'Q3633207'
+wikipedia: 'https://en.wikipedia.org/wiki/Mahim_Fort'
+commons: 'Mahim Fort'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

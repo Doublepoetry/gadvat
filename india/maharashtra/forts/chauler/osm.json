@@ -1,0 +1,45 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Nirpur",
+   "mr": null,
+   "m": 4630,
+   "dir": "NE"
+  },
+  "pathsKm": 2.4,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Summit",
+   "osm": "node/6171506365",
+   "km": 48
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 55
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.09826, 20.57598],
+   "ele": 1102,
+   "match": "pin"
+  },
+  "ways": [
+   "wadi-chaulher"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Baglan Taluka",
+  "state": "Maharashtra",
+  "state_district": "Nashik District"
+ }
+}

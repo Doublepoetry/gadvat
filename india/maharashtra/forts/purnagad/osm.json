@@ -1,0 +1,73 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [16.80813, 73.3149],
+  "osm": "way/658582729"
+ },
+ "around": {
+  "village": {
+   "name": "Purnagad",
+   "mr": null,
+   "m": 1040,
+   "dir": "NE"
+  },
+  "bus": {
+   "name": "Purnagad",
+   "mr": null,
+   "m": 800,
+   "dir": "NE"
+  },
+  "outline": [
+   [73.31455, 16.80828],
+   [73.31476, 16.808],
+   [73.31509, 16.80771],
+   [73.31536, 16.80796],
+   [73.31522, 16.80818],
+   [73.31499, 16.80821],
+   [73.31472, 16.8084],
+   [73.31455, 16.80828]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Nivasar",
+   "osm": "node/6166956993",
+   "km": 21
+  },
+  "airport": {
+   "name": "Sindhudurg Airport",
+   "iata": "SDW",
+   "osm": "way/890926946",
+   "km": 93
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.3149, 16.80813],
+   "ele": 41,
+   "match": "wikidata"
+  },
+  "ways": [
+   "purnagad"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Ratnagiri Taluka",
+  "historic": "Purnagad Fort",
+  "postcode": "416707",
+  "road": "Sagari Mahamarg",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri",
+  "village": "Purnagad"
+ }
+}

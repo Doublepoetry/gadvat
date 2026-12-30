@@ -1,0 +1,51 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Mahim Fort 3.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Mahim_Fort_3.jpg/1280px-Mahim_Fort_3.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mahim_Fort_3.jpg"
+  taken: "2008-09"
+- file: "Mahim Fort 6.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Mahim_Fort_6.jpg/1280px-Mahim_Fort_6.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mahim_Fort_6.jpg"
+  taken: "2008-09"
+- file: "Mahim Fort 13.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Mahim_Fort_13.jpg/1280px-Mahim_Fort_13.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mahim_Fort_13.jpg"
+  taken: "2008-09"
+- file: "Mahim Fort 10.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Mahim_Fort_10.jpg/1280px-Mahim_Fort_10.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mahim_Fort_10.jpg"
+  taken: "2008-09"
+- file: "Mahim Fort 7.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Mahim_Fort_7.jpg/1280px-Mahim_Fort_7.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mahim_Fort_7.jpg"

@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '114'
+kind: 'fort'
+notable: false
+location: [18.53615, 72.9081]
+locationAccuracy: 'close'
+wikidata: 'Q6432353'
+wikipedia: 'https://en.wikipedia.org/wiki/Korlai_Fort'
+commons: 'Korlai Fort'
+plan:
+  outline: 'way/279967536'
+  sources: 'sources.yaml'

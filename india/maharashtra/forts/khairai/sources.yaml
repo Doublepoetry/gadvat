@@ -1,110 +1,39 @@
-short:
-  water:
-    text: 'All-year spring on Satyacha Pada path'
-    textMr: 'साट्याचा पाडाच्या वाटेवर बारमाही झरा'
-    textHi: 'साट्याचा पाडा के रास्ते पर झरा, साल भर'
-  stay:
-    text: 'No stay on top'
-    textMr: 'गडावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की जगह नहीं'
-  reach:
-    text: 'Few ST buses, private vehicle advised'
-    textMr: 'एसटी कमी, खाजगी वाहनाने यावे'
-    textHi: 'एसटी कम, निजी वाहन से आएँ'
-water:
-  - at: 'way'
-    text: 'A spring with clean water all year lies beside two rock-cut cisterns on the hillside, on the path towards Satyacha Pada.'
-    textMr: 'साट्याचा पाडाकडे जाणाऱ्या वाटेवर, डोंगरउतारावरील दोन कोरीव टाक्यांजवळ बारा महिने स्वच्छ पाण्याचा झरा आहे.'
-    textHi: 'साट्याचा पाडा की ओर जाने वाले रास्ते पर, ढलान की दो खुदी टंकियों के पास साल भर साफ़ पानी का झरना है.'
-    sources:
-      - { url: 'https://durgbharari.in/khairaigad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/khairaigad/', checked: '2026-12-24' }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=khairai-fort',
-        checked: '2026-12-24'
-      }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=khairai-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'State buses and private vehicles are few in this area; come by private vehicle.'
-    textMr: 'या भागात एसटी आणि खाजगी गाड्या कमी आहेत; खाजगी वाहनाने यावे.'
-    textHi: 'इस इलाके में एसटी बसें और निजी गाड़ियाँ कम हैं; निजी वाहन से आएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=khairai-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'From Nashik go to Harsul, about 52 km, then on to Khairpali; leave the vehicle there and walk 10 minutes to Satyacha Pada.'
-    textMr: 'नाशिकहून हरसूल, सुमारे 52 किमी, तिथून खैरपाली; वाहन तिथे ठेवून 10 मिनिटे चालत साट्याचा पाडा.'
-    textHi: 'नाशिक से हरसूल, लगभग 52 किमी, वहाँ से खैरपाली; वाहन वहीं छोड़कर 10 मिनट पैदल साट्याचा पाडा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=khairai-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=khairai-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [1, 1]
-    covers: 'one way'
-    text: 'From Satyacha Pada to the fort, about 1 hour.'
-    textMr: 'साट्याचा पाडा येथून गडावर सुमारे 1 तास.'
-    textHi: 'साट्याचा पाडा से गढ़ तक लगभग 1 घंटा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=khairai-fort',
-          checked: '2026-12-24'
-        }
-  - hours: [1.5, 1.5]
-    covers: 'one way'
-    text: 'The easier way through Machipada and the ruined gate at the back takes about 1.5 hours.'
-    textMr: 'माचीपाड्यातून मागच्या पडक्या दरवाजाने जाणारी सोपी वाट सुमारे 1.5 तासांची आहे.'
-    textHi: 'माचीपाडा से पीछे के टूटे दरवाज़े वाला आसान रास्ता लगभग 1.5 घंटे का है.'
-    sources:
-      - { url: 'https://durgbharari.in/khairaigad/', checked: '2026-12-24' }
-  - hours: [1.25, 1.25]
-    covers: 'one way'
-    text: 'From the ashram school at Thanapada, 45 minutes to Machipada and half an hour more to a knoll below the bastion.'
-    textMr: 'ठाणापाड्याच्या आश्रमशाळेपासून माचीपाडा 45 मिनिटे, पुढे बुरुजाखालच्या टेपापर्यंत अर्धा तास.'
-    textHi: 'ठाणापाडा की आश्रमशाला से माचीपाडा 45 मिनट, आगे बुर्ज के नीचे के टीले तक आधा घंटा.'
-    sources:
-      - {
-          url: 'https://chalaphirayala.blogspot.com/2010/01/blog-post_8222.html',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://chalaphirayala.blogspot.com/2010/01/blog-post_8222.html',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says there is drinking water on the fort. Durgbharari says none of the six cisterns is fit to drink from, and a 2010 Sakal article on the blog Chala Phirayala says the tank water can be drunk in the monsoon.'
-    textMr: 'ट्रेकक्षितिजनुसार गडावर पिण्यायोग्य पाणी आहे. दुर्गभरारीनुसार सहापैकी एकाही टाक्याचे पाणी पिण्यायोग्य नाही, तर चला फिरायला ब्लॉगवरील सकाळच्या 2010 च्या लेखानुसार टाक्यांतले पाणी पावसाळ्यात पिता येते.'
-    textHi: 'ट्रेकक्षितिज के अनुसार किले पर पीने लायक पानी है. दुर्गभरारी के अनुसार छह में से किसी टंकी का पानी पीने लायक नहीं है, जबकि चला फिरायला ब्लॉग पर सकाळ के 2010 के लेख के अनुसार टंकियों का पानी बरसात में पिया जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=khairai-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/khairaigad/', checked: '2026-12-24' }
-      - {
-          url: 'https://chalaphirayala.blogspot.com/2010/01/blog-post_8222.html',
-          checked: '2026-12-24'
-        }
-notFound: ['rope', 'guide', 'access', 'food', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On the way:
+  - url: 'https://durgbharari.in/khairaigad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/khairaigad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=khairai-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=khairai-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=khairai-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=khairai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=khairai-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=khairai-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://durgbharari.in/khairaigad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (3):
+  - url: 'https://chalaphirayala.blogspot.com/2010/01/blog-post_8222.html'
+    checked: '2026-12-24'
+  - url: 'https://chalaphirayala.blogspot.com/2010/01/blog-post_8222.html'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=khairai-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/khairaigad/'
+    checked: '2026-12-24'
+  - url: 'https://chalaphirayala.blogspot.com/2010/01/blog-post_8222.html'
+    checked: '2026-12-24'

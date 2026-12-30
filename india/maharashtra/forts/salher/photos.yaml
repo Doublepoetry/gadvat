@@ -1,0 +1,50 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Salher Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Salher_Fort.jpg/1280px-Salher_Fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Bhushan Kotakar"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Salher_Fort.jpg"
+  taken: "2012-12"
+- file: "Salher 1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Salher_1.jpg/1280px-Salher_1.jpg"
+  width: 1280
+  height: 596
+  credit: "Rohitram"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Salher_1.jpg"
+  taken: "2015-04"
+- file: "Salher Fort1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Salher_Fort1.jpg/1280px-Salher_Fort1.jpg"
+  width: 1280
+  height: 960
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Salher_Fort1.jpg"
+- file: "Salher Fort2.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Salher_Fort2.jpg"
+  width: 1280
+  height: 2276
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Salher_Fort2.jpg"
+- file: "View around Salher Fort.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/7/72/View_around_Salher_Fort.jpg"
+  width: 1280
+  height: 718
+  credit: "Sushrut.bhore"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:View_around_Salher_Fort.jpg"
+  taken: "2015-03"

@@ -1,0 +1,43 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "pathsKm": 11.2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kasbe Sukene",
+   "osm": "node/1316208848",
+   "km": 42
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 34
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.85955, 20.4153],
+   "ele": 1198,
+   "match": "name"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Dindori Taluka",
+  "historic": "Ahiwant Fort",
+  "postcode": "422215",
+  "road": "SH17",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Vani"
+ }
+}

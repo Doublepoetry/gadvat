@@ -1,0 +1,44 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Machanur",
+   "mr": null,
+   "m": 240,
+   "dir": "SE"
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Mundhewadi",
+   "osm": "node/6161200235",
+   "km": 25
+  },
+  "airport": {
+   "name": "Solapur Airport",
+   "iata": "SSE",
+   "osm": "way/372421803",
+   "km": 40
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [75.56131, 17.56811],
+   "ele": 451,
+   "match": "pin"
+  },
+  "ways": [
+   "machanur"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mangalvedhe",
+  "state": "Maharashtra",
+  "state_district": "Solapur District",
+  "village": "Machanur"
+ }
+}

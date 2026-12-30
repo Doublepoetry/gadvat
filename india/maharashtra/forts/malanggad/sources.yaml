@@ -1,151 +1,73 @@
-short:
-  water:
-    text: 'On the citadel until the end of May'
-    textMr: 'बालेकिल्ल्यावर मे अखेरपर्यंत'
-    textHi: 'बालेकिले पर मई के अंत तक'
-  access:
-    text: 'Funicular return ₹150, child ₹75'
-    textMr: 'फ्युनिक्युलर येऊन-जाऊन ₹150, मुले ₹75'
-    textHi: 'फ्यूनिक्युलर आना-जाना ₹150, बच्चे ₹75'
-  reach:
-    text: 'Bus from Kalyan to Malangwadi'
-    textMr: 'कल्याणहून मलंगवाडीला बस'
-    textHi: 'कल्याण से मलंगवाडी की बस'
-water:
-  - at: 'top'
-    text: 'The rock-cut tanks on the citadel hold drinking water until the end of May.'
-    textMr: 'बालेकिल्ल्यावरील कातळात खोदलेल्या टाक्यांत मे अखेरपर्यंत पिण्याचे पाणी असते.'
-    textHi: 'बालेकिल्ले पर चट्टान में खुदी टंकियों में मई के अंत तक पीने का पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/malanggad/', checked: '2026-12-24' }
-  - at: 'way'
-    text: 'A cave in the cliff below Sone Machi, five minutes off the path, has two tanks, one with drinking water.'
-    textMr: 'सोने माचीखालच्या कड्यातील गुहेत, वाटेपासून पाच मिनिटांवर, दोन टाकी आहेत; एकात पिण्याचे पाणी आहे.'
-    textHi: 'सोने माची के नीचे की कगार की गुफा में, रास्ते से पाँच मिनट पर, दो टंकियाँ हैं; एक में पीने का पानी है.'
-    sources:
-      - { url: 'https://durgbharari.in/malanggad/', checked: '2026-12-24' }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort',
-        checked: '2026-12-24'
-      }
-rope:
-  needed: true
-  text: 'A rope is needed for hand support on the pipe crossing where the steps to the citadel have collapsed; climbing gear and experience are needed.'
-  textMr: 'बालेकिल्ल्याखाली तुटलेल्या पायऱ्यांच्या जागी टाकलेल्या पाइपच्या टप्प्यावर हाताच्या आधारासाठी दोर लागतो; गिर्यारोहणाचे साहित्य आणि अनुभव आवश्यक आहे.'
-  textHi: 'बालेकिल्ले के नीचे टूटी सीढ़ियों की जगह डाले गए पाइप वाले हिस्से पर हाथ के सहारे के लिए रस्सी लगती है; पर्वतारोहण का सामान और अनुभव ज़रूरी है.'
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://durgbharari.in/malanggad/', checked: '2026-12-24' }
-access:
-  - kind: 'fee'
-    text: 'The funicular return ticket costs Rs 150 for an adult and Rs 75 for a child; children under five ride free.'
-    textMr: 'फ्युनिक्युलरचे जाण्या-येण्याचे तिकीट प्रौढांसाठी 150 रुपये आणि मुलांसाठी 75 रुपये; पाच वर्षांखालील मुलांना मोफत.'
-    textHi: 'फ्यूनिक्युलर का आने-जाने का टिकट वयस्क के लिए 150 रुपये और बच्चे के लिए 75 रुपये; पाँच साल से छोटे बच्चों के लिए मुफ़्त.'
-    sources:
-      - {
-          url: 'https://news24online.com/photos/india/2-hours-to-just-10-minutes-indias-longest-funicular-railway-in-maharashtra-cuts-travel-time-to-shri-malanggad-check-timings-price-806375',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'Buses run from Kalyan to Malangwadi at the foot of the fort.'
-    textMr: 'कल्याणहून गडाच्या पायथ्याच्या मलंगवाडीपर्यंत बस आहेत.'
-    textHi: 'कल्याण से गढ़ की तलहटी की मलंगवाडी तक बसें हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/malanggad/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Malanggad-fort', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'Another bus route, on the Raigad side, is Panvel to Wavanje, 2 km from the foot.'
-    textMr: 'पनवेलहून वावंजेपर्यंतही बस आहेत; वावंजे रायगडच्या बाजूने पायथ्यापासून 2 किमीवर आहे.'
-    textHi: 'पनवेल से वावंजे तक भी बसें हैं; वावंजे रायगड की ओर से तलहटी से 2 किमी पर है.'
-    sources:
-      - { url: 'https://durgbharari.in/malanggad/', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Private rickshaws run from Kalyan to Malangwadi, and from Wavanje village to the foot.'
-    textMr: 'कल्याणहून मलंगवाडीपर्यंत आणि वावंजे गावातून पायथ्यापर्यंत खाजगी रिक्षा मिळतात.'
-    textHi: 'कल्याण से मलंगवाडी तक और वावंजे गाँव से तलहटी तक निजी रिक्शा मिलते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/malanggad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/malanggad/', checked: '2026-12-24' }
-  - by: 'train'
-    text: 'A funicular railway carries visitors from the foot up to the shrine in 7 to 10 minutes.'
-    textMr: 'फ्युनिक्युलर रेल्वे पायथ्यापासून दर्ग्यापर्यंत 7 ते 10 मिनिटांत नेते.'
-    textHi: 'फ्यूनिक्युलर रेल तलहटी से दरगाह तक 7 से 10 मिनट में पहुँचाती है.'
-    sources:
-      - {
-          url: 'https://news24online.com/photos/india/2-hours-to-just-10-minutes-indias-longest-funicular-railway-in-maharashtra-cuts-travel-time-to-shri-malanggad-check-timings-price-806375',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.mypunepulse.com/watch-indias-longest-funicular-railway-opens-at-shri-malanggad-two-hour-climb-now-just-10-minutes/',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.5, 0.5]
-    covers: 'one way'
-    text: 'From the dargah up to Sone Machi, about half an hour.'
-    textMr: 'दर्ग्यापासून सोने माचीपर्यंत सुमारे अर्धा तास.'
-    textHi: 'दरगाह से सोने माची तक लगभग आधा घंटा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'walk'
-    text: 'Foot of the hill to the dargah on the steps: 1 hour on Trekshitiz, nearly two hours in a February 2026 news report.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.mypunepulse.com/watch-indias-longest-funicular-railway-opens-at-shri-malanggad-two-hour-climb-now-just-10-minutes/',
-          checked: '2026-12-24'
-        }
-  - about: 'water'
-    text: 'Trekshitiz in Marathi says the Sone Machi tank has drinking water until the end of May. Durgbharari says its water is not fit to drink.'
-    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार सोने माचीवरील टाक्यात मे अखेरपर्यंत पिण्याचे पाणी असते. दुर्गभरारीनुसार ते पाणी पिण्यायोग्य नाही.'
-    textHi: 'ट्रेकक्षितिज के मराठी पेज के अनुसार सोने माची की टंकी में मई के अंत तक पीने का पानी रहता है. दुर्गभरारी के अनुसार वह पानी पीने लायक नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/malanggad/', checked: '2026-12-24' }
-  - about: 'stay'
-    text: 'Trekshitiz in Marathi says hotels on Malanggad take guests, and tents can be pitched on Sone Machi or the citadel. Its English page says there is no place to stay.'
-    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार मलंगगडावरील हॉटेलांत राहता येते आणि सोने माची किंवा बालेकिल्ल्यावर तंबू लावता येतो. त्याच्या इंग्रजी पानानुसार राहण्याची सोय नाही.'
-    textHi: 'ट्रेकक्षितिज के मराठी पेज के अनुसार मलंगगढ़ के होटलों में ठहर सकते हैं और सोने माची या बालेकिले पर तंबू लगा सकते हैं. उसके अंग्रेज़ी पेज के अनुसार ठहरने की जगह नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Malanggad-fort', checked: '2026-12-24' }
-  - about: 'food'
-    text: 'Trekshitiz Marathi says meals are available in the shops on Malanggad; its English page says food: none.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Malanggad-fort', checked: '2026-12-24' }
-  - about: 'reach'
-    text: 'Trekshitiz says the bus from Kalyan to the foot takes half an hour. Durgbharari says about an hour.'
-    textMr: 'ट्रेकक्षितिजनुसार कल्याणहून पायथ्यापर्यंत बसने अर्धा तास लागतो. दुर्गभरारीनुसार सुमारे एक तास.'
-    textHi: 'ट्रेकक्षितिज के अनुसार कल्याण से तलहटी तक बस से आधा घंटा लगता है. दुर्गभरारी के अनुसार लगभग एक घंटा.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Malanggad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/malanggad/', checked: '2026-12-24' }
-notFound: ['guide', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/malanggad/'
+    checked: '2026-12-24'
+Water / On the way:
+  - url: 'https://durgbharari.in/malanggad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/malanggad/'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://news24online.com/photos/india/2-hours-to-just-10-minutes-indias-longest-funicular-railway-in-maharashtra-cuts-travel-time-to-shri-malanggad-check-timings-price-806375'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://durgbharari.in/malanggad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Malanggad-fort'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://durgbharari.in/malanggad/'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://durgbharari.in/malanggad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/malanggad/'
+    checked: '2026-12-24'
+How to reach / By train:
+  - url: 'https://news24online.com/photos/india/2-hours-to-just-10-minutes-indias-longest-funicular-railway-in-maharashtra-cuts-travel-time-to-shri-malanggad-check-timings-price-806375'
+    checked: '2026-12-24'
+  - url: 'https://www.mypunepulse.com/watch-indias-longest-funicular-railway-opens-at-shri-malanggad-two-hour-climb-now-just-10-minutes/'
+    checked: '2026-12-24'
+Ways up / Haji Malangwadi / Time shown:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Malanggad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malanggad-fort'
+    checked: '2026-12-24'
+  - note: 'Trekshitiz: "Approximately 2 hours from the base"; the stages on its Marathi page add up to the same'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.mypunepulse.com/watch-indias-longest-funicular-railway-opens-at-shri-malanggad-two-hour-climb-now-just-10-minutes/'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/malanggad/'
+    checked: '2026-12-24'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Malanggad-fort'
+    checked: '2026-12-24'
+Where sources disagree / Food:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Malanggad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Malanggad-fort'
+    checked: '2026-12-24'
+Where sources disagree / How to reach:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Malanggad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/malanggad/'
+    checked: '2026-12-24'

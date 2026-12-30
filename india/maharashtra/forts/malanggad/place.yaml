@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '134'
+kind: 'fort'
+notable: false
+location: [19.11148, 73.17883]
+locationAccuracy: 'close'
+wikidata: 'Q6741274'
+wikipedia: 'https://en.wikipedia.org/wiki/Malanggad'
+commons: 'Malanggad'
+plan:
+  outline: 'way/265619741'
+  features: ['way/265619958', 'way/265619979', 'node/1067930909']

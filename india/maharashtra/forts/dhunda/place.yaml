@@ -1,0 +1,9 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '054'
+kind: 'fort'
+notable: false
+location: [20.62031, 74.34197]
+locationAccuracy: 'approx'
+wikidata: 'Q85756727'
+wikipedia: 'https://en.wikipedia.org/wiki/Dhunda_fort'
+startNames: [['Surane', 'Dundha', 'दुंधा']]

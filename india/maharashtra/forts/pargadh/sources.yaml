@@ -1,105 +1,62 @@
-short:
-  water:
-    text: 'Pond and well on top, even in summer'
-    textMr: 'गडावर तलाव व विहीर, उन्हाळ्यातही पाणी'
-    textHi: 'किले पर तालाब और कुआँ, गर्मी में भी'
-  stay:
-    text: 'Simple lodging on top, arrange ahead'
-    textMr: 'गडावर साधी सोय, आधी कळवा'
-    textHi: 'किले पर सादी व्यवस्था, पहले बताएँ'
-  reach:
-    text: 'ST bus from Chandgad to the foot'
-    textMr: 'चंदगडहून पायथ्यापर्यंत एसटी'
-    textHi: 'चंदगड से तलहटी तक एसटी'
-water:
-  - at: 'top'
-    text: 'The pond and the well on the fort have drinkable water, and the tanks keep a good supply even in summer.'
-    textMr: 'गडावरील तलावात आणि विहिरीत पिण्यायोग्य पाणी आहे; तलावांमुळे उन्हाळ्यातही पाणी पुरेसे असते.'
-    textHi: 'गढ़ के तालाब और कुएँ में पीने लायक पानी है; तालाबों के कारण गर्मी में भी पानी काफ़ी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/pargad/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort',
-        checked: '2026-12-24'
-      }
-stay:
-  - at: 'top'
-    text: 'Those who arrange it ahead can get simple lodging on the fort.'
-    textMr: 'आधी कळवून ठेवल्यास गडावर साधी निवासाची सोय होते.'
-    textHi: 'पहले से बता देने पर गढ़ पर ठहरने की सादी व्यवस्था हो जाती है.'
-    sources:
-      - { url: 'https://durgbharari.in/pargad/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'From Chandgad a state transport bus runs to Isapur, and another runs straight to the foot of Pargad.'
-    textMr: 'चंदगडहून इसापूरला एसटी आहे, आणि दुसरी एसटी थेट पारगडच्या पायथ्याशी सोडते.'
-    textHi: 'चंदगड से इसापूर के लिए एसटी बस है, और दूसरी बस सीधे पारगड की तलहटी तक छोड़ती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Pargad', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'On the Konkan side buses run from Dodamarg to Morle (18 km) and to Palye (16 km), the villages the fort is climbed from.'
-    textMr: 'कोकण बाजूला दोडामार्गहून मोर्ले (18 किमी) आणि पाळये (16 किमी) या गावांपर्यंत बस आहे; तिथून गडावर चढता येते.'
-    textHi: 'कोंकण की ओर दोडामार्ग से मोर्ले (18 किमी) और पाळये (16 किमी) गाँवों तक बस है; वहाँ से गढ़ पर चढ़ा जाता है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Pargad', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Pargad', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'By car go Belgaum, Shinoli, Patne phata to Motanwadi; Pargad is about 45 minutes on, with parking at the foot of the fort.'
-    textMr: 'स्वतःच्या गाडीने बेळगाव, शिनोळी, पाटणे फाटामार्गे मोटणवाडी; तिथून पारगड सुमारे 45 मिनिटे, पायथ्याशी गाडी ठेवण्याची सोय आहे.'
-    textHi: 'अपनी गाड़ी से बेलगाम, शिनोळी, पाटणे फाटा होकर मोटणवाडी; वहाँ से पारगड लगभग 45 मिनट, तलहटी में गाड़ी रखने की जगह है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Pargad-fort', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Pargad-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'A tar road built in 2002 goes right onto the fort through the Sarja gate.'
-    textMr: '2002 मध्ये बांधलेला डांबरी रस्ता सर्जा दरवाजातून थेट गडावर जातो.'
-    textHi: '2002 में बनी डामर की सड़क सर्जा दरवाजे से सीधे गढ़ पर जाती है.'
-    sources:
-      - { url: 'https://durgbharari.in/pargad/', checked: '2026-12-24' }
-walk:
-  - hours: [2, 3]
-    covers: 'whole route'
-    text: 'Seeing the whole fort takes 2 to 3 hours.'
-    textMr: 'संपूर्ण गड पाहायला 2 ते 3 तास लागतात.'
-    textHi: 'पूरा गढ़ देखने में 2 से 3 घंटे लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/pargad/', checked: '2026-12-24' }
-checks:
-  - about: 'food'
-    text: 'Trekshitiz says there is no food on the fort; Durgbharari says meals are available if arranged in advance, and a 2017 blog says villagers on the fort provide food.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/pargad/', checked: '2026-12-24' }
-      - { url: 'https://nikunjhomestay.blogspot.com/2017/06/pargad.html', checked: '2026-12-24' }
-notFound:
-  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pargad-fort'
+    quote: गोव्याच्या पोर्तुगिजांवर वचक ठेवण्यासाठी १६७६ मध्ये
+  - url: 'https://durgbharari.in/pargad/'
+    quote: 'After returning from the 1676 campaign against the Portuguese, Shivaji Maharaj established Pargad Fort'
+History:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pargad-fort'
+    quote: त्या लढाईत तोफखान्याचे प्रमुख विठोजी माळवे
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pargad-fort'
+    quote: शिवकाळातील तोफखान्याचे प्रमुख विठोजी माळवे
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=pargad-fort'
+    quote: 'याशिवाय माळवे, भांडे, झेंडे बुरुज अशी नावे असलेले आणखी बुरुजही गडास आहेत.'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/pargad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://durgbharari.in/pargad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Pargad'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://en.wikipedia.org/wiki/Pargad'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Pargad'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Pargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Pargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://durgbharari.in/pargad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/pargad/'
+    checked: '2026-12-24'
+Where sources disagree / Food:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/pargad/'
+    checked: '2026-12-24'
+  - url: 'https://nikunjhomestay.blogspot.com/2017/06/pargad.html'
+    checked: '2026-12-24'

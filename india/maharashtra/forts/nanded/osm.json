@@ -1,0 +1,79 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.14149, 77.32491],
+  "osm": "way/826268915"
+ },
+ "around": {
+  "village": {
+   "name": "Injegaon",
+   "mr": null,
+   "m": 4420,
+   "dir": "E"
+  },
+  "bus": {
+   "name": "Nanded Bus Stand",
+   "mr": null,
+   "m": 2810,
+   "dir": "NW"
+  },
+  "pathsKm": 3.3,
+  "outline": [
+   [77.32507, 19.14138],
+   [77.32516, 19.14136],
+   [77.32521, 19.1414],
+   [77.32521, 19.14153],
+   [77.32511, 19.14162],
+   [77.32509, 19.14186],
+   [77.32434, 19.14178],
+   [77.32439, 19.14139],
+   [77.32448, 19.14135],
+   [77.3249, 19.14137],
+   [77.32507, 19.14138]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Hazur Sahib Nanded",
+   "hi": "नांदेड़",
+   "osm": "node/732565041",
+   "km": 3
+  },
+  "airport": {
+   "name": "Shri Guru Gobind Singh Ji Airport",
+   "iata": "NDC",
+   "osm": "way/110356237",
+   "km": 4
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [77.32491, 19.14149],
+   "ele": 359,
+   "match": "wikidata"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city": "Nanded",
+  "country": "India",
+  "country_code": "in",
+  "county": "Nanded",
+  "historic": "Nanded Fort",
+  "postcode": "431600",
+  "road": "NH50;NH361",
+  "state": "Maharashtra",
+  "state_district": "Nanded District",
+  "suburb": "Waghala"
+ }
+}

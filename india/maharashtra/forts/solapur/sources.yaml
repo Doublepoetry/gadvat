@@ -1,90 +1,46 @@
-short:
-  water:
-    text: 'No drinking water in the fort'
-    textMr: 'किल्ल्यात पिण्याचे पाणी नाही'
-    textHi: 'किले में पीने का पानी नहीं'
-  stay:
-    text: 'Places to stay in Solapur city'
-    textMr: 'सोलापूर शहरात राहण्याची सोय'
-    textHi: 'सोलापुर शहर में ठहरने की व्यवस्था'
-  access:
-    text: '9 am to 5 pm, small entry fee'
-    textMr: 'सकाळी 9 ते सायंकाळी 5, नाममात्र शुल्क'
-    textHi: 'सुबह 9 से शाम 5 बजे, नाममात्र शुल्क'
-  reach:
-    text: 'Rickshaw from Solapur station'
-    textMr: 'सोलापूर स्थानकाहून रिक्षा'
-    textHi: 'सोलापुर स्टेशन से रिक्शा'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water inside the fort.'
-    textMr: 'किल्ल्यात पिण्याचे पाणी नाही.'
-    textHi: 'किले के अंदर पीने का पानी नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=solapur', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/solapur/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=solapur', checked: '2026-12-24' }
-access:
-  - kind: 'hours'
-    text: 'The fort is open from 9 am to 5 pm.'
-    textMr: 'किल्ला सकाळी 9 ते सायंकाळी 5 पर्यंत उघडा असतो.'
-    textHi: 'किला सुबह 9 से शाम 5 बजे तक खुला रहता है.'
-    sources:
-      - { url: 'https://durgbharari.in/solapur/', checked: '2026-12-24' }
-  - kind: 'fee'
-    text: 'A small entry fee is charged; the amount is not known.'
-    textMr: 'प्रवेशासाठी नाममात्र शुल्क आहे; रक्कम माहीत नाही.'
-    textHi: 'प्रवेश के लिए नाममात्र शुल्क है; रकम पता नहीं है.'
-    sources:
-      - {
-          url: 'https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A5%8B%E0%A4%B2%E0%A4%BE%E0%A4%AA%E0%A5%82%E0%A4%B0_%E0%A4%AD%E0%A5%81%E0%A4%88%E0%A4%95%E0%A5%8B%E0%A4%9F_%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/solapur/', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Meals are available in Solapur city.'
-    textMr: 'सोलापूर शहरात जेवणाची व्यवस्था आहे.'
-    textHi: 'सोलापुर शहर में खाने की व्यवस्था है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=solapur', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'Solapur city has places to stay.'
-    textMr: 'सोलापूर शहरात राहण्याची व्यवस्था आहे.'
-    textHi: 'सोलापुर शहर में ठहरने की व्यवस्था है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=solapur', checked: '2026-12-24' }
-reach:
-  - by: 'jeep'
-    text: 'Rickshaws run from Solapur railway station and bus stand to the fort entrance.'
-    textMr: 'सोलापूर रेल्वे स्थानक आणि बस स्थानकातून रिक्षाने किल्ल्याच्या प्रवेशद्वारापर्यंत जाता येते.'
-    textHi: 'सोलापुर रेलवे स्टेशन और बस अड्डे से रिक्शा से किले के प्रवेशद्वार तक जा सकते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=solapur', checked: '2026-12-24' }
-station:
-  - text: 'Solapur railway station, about 2 km from the fort.'
-    textMr: 'सोलापूर रेल्वे स्थानक, किल्ल्यापासून सुमारे 2 किमी.'
-    textHi: 'सोलापुर रेलवे स्टेशन, किले से लगभग 2 किमी.'
-    sources:
-      - { url: 'https://durgbharari.in/solapur/', checked: '2026-12-24' }
-walk:
-  - hours: [0.5, 0.5]
-    covers: 'one way'
-    text: 'From Solapur railway station to the fort, about half an hour on foot.'
-    textMr: 'सोलापूर रेल्वे स्थानकापासून किल्ल्यापर्यंत चालत सुमारे अर्धा तास.'
-    textHi: 'सोलापुर रेलवे स्टेशन से किले तक पैदल लगभग आधा घंटा.'
-    sources:
-      - { url: 'https://durgbharari.in/solapur/', checked: '2026-12-24' }
-  - hours: [4, 5]
-    covers: 'whole route'
-    text: 'Seeing the whole fort takes 4 to 5 hours.'
-    textMr: 'संपूर्ण किल्ला पाहायला 4 ते 5 तास लागतात.'
-    textHi: 'पूरा किला देखने में 4 से 5 घंटे लगते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/solapur/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'food top', 'stay top', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=solapur'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/solapur/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=solapur'
+    checked: '2026-12-24'
+Rules and closures / Hours:
+  - url: 'https://durgbharari.in/solapur/'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A5%8B%E0%A4%B2%E0%A4%BE%E0%A4%AA%E0%A5%82%E0%A4%B0_%E0%A4%AD%E0%A5%81%E0%A4%88%E0%A4%95%E0%A5%8B%E0%A4%9F_%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/solapur/'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=solapur'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=solapur'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=solapur'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://durgbharari.in/solapur/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://durgbharari.in/solapur/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://durgbharari.in/solapur/'
+    checked: '2026-12-24'
+place.yaml / plan.sources:
+  - title: Plan of the attack on Sholapore
+    year: 1880?
+    source: Unclear; Commons dates it 1880
+    url: 'https://commons.wikimedia.org/wiki/File:Plan_of_the_Attack_on_Sholapore.jpg'
+    thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Plan_of_the_Attack_on_Sholapore.jpg/250px-Plan_of_the_Attack_on_Sholapore.jpg'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'
+place.yaml / plan.outline:
+  - note: 'our trace, in shared/patch.osc'

@@ -1,0 +1,35 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": null,
+     "mr": null,
+     "ll": [74.09268, 19.46552],
+     "ele": 806
+    },
+    "km": 0,
+    "climb": 11,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [806, 817],
+    "bus": {
+     "name": "Sangamner Bus Stand",
+     "mr": null,
+     "km": 17
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [74.09268, 19.46552],
+     [74.09221, 19.4655]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "pathsKm": 13.8,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Niphad",
+   "osm": "node/2885258930",
+   "km": 36
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 30
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.92645, 20.38497],
+   "ele": 1315,
+   "match": "pin"
+  },
+  "ways": [
+   "way",
+   "way-2"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Kalwan Taluka",
+  "state": "Maharashtra",
+  "state_district": "Nashik District"
+ }
+}

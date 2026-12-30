@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '061'
+kind: 'fort'
+notable: false
+location: [18.94119, 72.83851]
+locationAccuracy: 'close'
+wikidata: 'Q5471207'
+wikipedia: 'https://en.wikipedia.org/wiki/Fort_George,_Mumbai'
+commons: 'Fort George, India'
+skipRoutesFrom: ['Koli Nagar']
+plan:
+  outline: 'way/427324277'

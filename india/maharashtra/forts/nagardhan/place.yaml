@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '282'
+kind: 'fort'
+notable: false
+location: [21.33701, 79.31576]
+locationAccuracy: 'close'
+wikidata: 'Q97340396'
+wikipedia: 'https://mr.wikipedia.org/wiki/%E0%A4%A8%E0%A4%97%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A3'
+commons: 'Nagardhan Fort'
+plan:
+  outline: 'way/388406123'

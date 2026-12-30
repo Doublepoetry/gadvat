@@ -1,0 +1,72 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [17.8942, 75.02278],
+  "osm": "way/1079832744"
+ },
+ "around": {
+  "village": {
+   "name": "Akluj",
+   "mr": "अकलूज",
+   "m": 280,
+   "dir": "SW"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 520,
+   "dir": "SW"
+  },
+  "pathsKm": 0.3,
+  "outline": [
+   [75.02242, 17.89372],
+   [75.0225, 17.89432],
+   [75.02245, 17.89474],
+   [75.0228, 17.89474],
+   [75.02331, 17.89452],
+   [75.02337, 17.89425],
+   [75.02295, 17.89362],
+   [75.02242, 17.89372]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Babhulgaon",
+   "osm": "node/6169202539",
+   "km": 40
+  },
+  "airport": {
+   "name": "Solapur Airport",
+   "iata": "SSE",
+   "osm": "way/372421803",
+   "km": 101
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [75.02278, 17.8942],
+   "ele": 480,
+   "match": "wikidata"
+  },
+  "ways": [
+   "akluj"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Malshiras",
+  "postcode": "413101",
+  "state": "Maharashtra",
+  "state_district": "Solapur District",
+  "town": "Akluj"
+ }
+}

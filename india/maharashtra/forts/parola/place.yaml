@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '176'
+kind: 'fort'
+notable: false
+location: [20.87726, 75.11612]
+locationAccuracy: 'close'
+wikidata: 'Q97142808'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Parola%20Fort'
+skipRoutesFrom: ['Parola']
+plan:
+  outline: 'way/319650617'

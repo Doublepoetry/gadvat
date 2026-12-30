@@ -1,0 +1,49 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Ankai Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Ankai_Fort.jpg/1280px-Ankai_Fort.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ankai_Fort.jpg"
+  taken: "2017-07"
+- file: "Ankai Fort from Train.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Ankai_Fort_from_Train.jpg/1280px-Ankai_Fort_from_Train.jpg"
+  width: 1280
+  height: 960
+  credit: "Shivashanky"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ankai_Fort_from_Train.jpg"
+  taken: "2025-04"
+- file: "Ankai 1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ankai_1.jpg/1280px-Ankai_1.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ankai_1.jpg"
+- file: "Ankai2.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/6/60/Ankai2.jpg"
+  width: 1280
+  height: 711
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ankai2.jpg"
+- file: "Ankai7.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Ankai7.jpg/1280px-Ankai7.jpg"
+  width: 1280
+  height: 2279
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ankai7.jpg"

@@ -1,0 +1,52 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.65984, 73.4636],
+  "osm": "node/1154449968"
+ },
+ "around": {
+  "village": {
+   "name": "Shindgaon",
+   "mr": null,
+   "m": 3430,
+   "dir": "N"
+  },
+  "pathsKm": 4.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Malavli",
+   "mr": "मळवली",
+   "osm": "node/506280911",
+   "km": 10
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 49
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.46249, 18.66039],
+   "ele": 1075,
+   "match": "wikidata"
+  },
+  "ways": [
+   "tungwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mawal Subdistrict",
+  "postcode": "410401",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "village": "Shindgaon"
+ }
+}

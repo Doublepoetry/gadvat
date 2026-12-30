@@ -1,0 +1,104 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.55447, 75.62133],
+  "osm": "way/1246869935"
+ },
+ "around": {
+  "village": {
+   "name": "Wetalwadi",
+   "mr": null,
+   "m": 820,
+   "dir": "N"
+  },
+  "outline": [
+   [75.62172, 20.55222],
+   [75.6209, 20.5529],
+   [75.62042, 20.5533],
+   [75.61956, 20.5538],
+   [75.61942, 20.55407],
+   [75.6195, 20.55467],
+   [75.6206, 20.55472],
+   [75.62103, 20.55492],
+   [75.62157, 20.55548],
+   [75.622, 20.55639],
+   [75.62227, 20.55671],
+   [75.62251, 20.5567],
+   [75.62299, 20.55642],
+   [75.62319, 20.55607],
+   [75.62325, 20.55578],
+   [75.62298, 20.55532],
+   [75.62288, 20.55443],
+   [75.62269, 20.5535],
+   [75.62256, 20.55302],
+   [75.62217, 20.55249],
+   [75.62212, 20.55238],
+   [75.6219, 20.55242],
+   [75.62172, 20.55222]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Shendurni",
+   "osm": "node/6177052314",
+   "km": 12
+  },
+  "airport": {
+   "name": "Jalgaon Airport",
+   "iata": "JLG",
+   "osm": "way/1011950712",
+   "km": 45
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [75.62189, 20.55391],
+   "ele": 626,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Wetalwadi",
+    "mr": null,
+    "ll": [75.62398, 20.56142],
+    "ele": 414
+   },
+   "straightKm": 0.9,
+   "km": 1.3,
+   "climb": 212,
+   "min": 40,
+   "grade": "easy",
+   "bus": {
+    "name": "jarandi",
+    "mr": null,
+    "km": 7.8
+   },
+   "rail": {
+    "name": "Shendurni",
+    "mr": null,
+    "km": 11
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Soegaon",
+  "hamlet": "Tikhi",
+  "historic": "Baitulwadi Kila",
+  "postcode": "431120",
+  "road": "SH24",
+  "state": "Maharashtra",
+  "state_district": "Chhatrapati Sambhajinagar District",
+  "village": "Kankraia"
+ }
+}

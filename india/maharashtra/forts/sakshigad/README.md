@@ -1,27 +1,23 @@
 ---
-id: '206'
-name: 'Sakshigad'
-nameMarathi: 'साक्षीगड'
-nameHindi: 'साक्षीगढ़'
-locationAccuracy: 'none'
-type: 'Hill Fort'
-notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=Sakshigad%20Maharashtra'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Sakshigad'
+name: Sakshigad
+type: Hill Fort
 ---
 
-## Short description
+# Sakshigad
 
 Location not confirmed
 
-# Marathi
+## Not found yet
 
-## Short description
-
-ठिकाण निश्चित झालेले नाही
-
-# Hindi
-
-## Short description
-
-स्थान की पुष्टि नहीं हुई
+- Water
+- Best months
+- Rope
+- Guide
+- Rules and closures
+- Food
+- Stay
+- How to reach
+- Railway station
+- Airport
+- Mobile signal
+- Other walking times

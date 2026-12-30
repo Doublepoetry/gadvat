@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '295'
+kind: 'trek'
+notable: false
+location: [19.29207, 73.6755]
+locationAccuracy: 'close'
+wikidata: 'Q3309717'
+wikipedia: 'https://en.wikipedia.org/wiki/Naneghat'
+commons: 'Naneghat'
+startNames: [['Umbarwadi', 'Vaishakhare', 'वैशाखरे']]
+skipRoutesFrom: ['Kaathewadi']

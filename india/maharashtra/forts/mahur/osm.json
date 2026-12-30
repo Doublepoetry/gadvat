@@ -1,0 +1,47 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Mahur",
+   "mr": null,
+   "m": 1330,
+   "dir": "NW"
+  },
+  "pathsKm": 2.3,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ambari(Deccan)",
+   "osm": "node/2063677720",
+   "km": 34
+  },
+  "airport": {
+   "name": "Shri Guru Gobind Singh Ji Airport",
+   "iata": "NDC",
+   "osm": "way/110356237",
+   "km": 96
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [77.92692, 19.83914],
+   "ele": 578,
+   "match": "pin"
+  },
+  "ways": [
+   "mahur"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mahoor",
+  "postcode": "431721",
+  "state": "Maharashtra",
+  "state_district": "Nanded District",
+  "village": "Mahur"
+ }
+}

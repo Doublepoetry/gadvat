@@ -1,0 +1,71 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Vishalgad",
+     "mr": null,
+     "ll": [73.7475, 16.90423],
+     "ele": 685,
+     "away": 450
+    },
+    "km": 0.2,
+    "climb": 18,
+    "min": 0,
+    "grade": "easy",
+    "end": {
+     "name": "Main gate",
+     "mr": "मुख्य दरवाजा",
+     "ll": [73.74631, 16.9056],
+     "ele": 703,
+     "hi": "मुख्य दरवाज़ा"
+    },
+    "roadNearTop": false,
+    "endAt": 3,
+    "profile": [ 685, 684, 647, 735, 766, 772 ],
+    "toTop": [
+     [73.74631, 16.9056],
+     [73.74486, 16.90492]
+    ],
+    "bus": {
+     "name": "Umbeshwarwadi",
+     "mr": null,
+     "km": 10.3
+    },
+    "rail": {
+     "name": "Veravali",
+     "mr": null,
+     "km": 16.1
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.7475, 16.90423],
+     [73.74718, 16.9045],
+     [73.74668, 16.90464],
+     [73.74671, 16.90497],
+     [73.74658, 16.90553],
+     [73.74644, 16.90569],
+     [73.74631, 16.9056]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gate",
+    "at": 241,
+    "name": "Main Gate",
+    "mr": "मुख्य दरवाजा"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.74631, 16.9056]
+   }
+  }
+ ]
+}

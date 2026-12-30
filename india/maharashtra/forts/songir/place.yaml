@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '228'
+kind: 'fort'
+notable: false
+location: [21.0823, 74.7858]
+locationAccuracy: 'close'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Songir'
+skipRoutesFrom: ['Songvir']
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

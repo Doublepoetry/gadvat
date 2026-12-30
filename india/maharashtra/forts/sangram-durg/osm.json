@@ -1,0 +1,91 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Chakan",
+   "mr": "चाकण",
+   "m": 600,
+   "dir": "N"
+  },
+  "bus": {
+   "name": "Chakan",
+   "mr": null,
+   "m": 380,
+   "dir": "SW"
+  },
+  "pathsKm": 9.9,
+  "pathToTop": true,
+  "outline": [
+   [73.86202, 18.75645],
+   [73.86204, 18.75761],
+   [73.86297, 18.75761],
+   [73.86295, 18.75717],
+   [73.86318, 18.75716],
+   [73.86315, 18.75695],
+   [73.86298, 18.75694],
+   [73.86296, 18.75663],
+   [73.86245, 18.75648],
+   [73.86202, 18.75645]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Chinchwad",
+   "mr": "चिंचवड",
+   "osm": "node/2432308544",
+   "km": 15
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 21
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.86267, 18.75695],
+   "ele": 620,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Chakan",
+    "mr": "चाकण",
+    "ll": [73.86254, 18.76231],
+    "ele": 620
+   },
+   "at": [73.86228, 18.75702],
+   "bus": {
+    "name": "Ambethan Chowk",
+    "mr": null,
+    "km": 0.1
+   },
+   "rail": {
+    "name": "Chinchwad",
+    "mr": "चिंचवड",
+    "km": 15.5
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Khed",
+  "historic": "Sangramdurga Fort",
+  "postcode": "410500",
+  "road": "Chakreshwar Temple Road",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "town": "Chakan"
+ }
+}

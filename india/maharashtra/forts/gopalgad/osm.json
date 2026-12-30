@@ -1,0 +1,94 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [17.57121, 73.15212],
+  "osm": "way/1019637856"
+ },
+ "around": {
+  "village": {
+   "name": "Anjanvel",
+   "mr": "अंजनवेल",
+   "m": 730,
+   "dir": "SE"
+  },
+  "bus": {
+   "name": "Dabhol",
+   "mr": null,
+   "m": 3070,
+   "dir": "NE"
+  },
+  "pathsKm": 0.8,
+  "outline": [
+   [73.15105, 17.57088],
+   [73.15218, 17.57073],
+   [73.15269, 17.57073],
+   [73.15306, 17.57065],
+   [73.15314, 17.57073],
+   [73.15302, 17.57082],
+   [73.15302, 17.57119],
+   [73.15256, 17.57177],
+   [73.15152, 17.57253],
+   [73.15137, 17.57236],
+   [73.15072, 17.57124],
+   [73.15105, 17.57088]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Anjani",
+   "osm": "node/6166925906",
+   "km": 27
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 138
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.15045, 17.57093],
+   "ele": 91,
+   "match": "name"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Anjanvel",
+    "mr": "अंजनवेल",
+    "ll": [73.15699, 17.56652],
+    "ele": 18
+   },
+   "straightKm": 0.8,
+   "km": 1.2,
+   "climb": 73,
+   "min": 20,
+   "grade": "easy",
+   "bus": {
+    "name": "Dabhol",
+    "mr": null,
+    "km": 3
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Guhagar Taluka",
+  "hamlet": "Borbhatlewadi",
+  "historic": "Gopalgad Fort",
+  "road": "Anjanvel Road",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri",
+  "village": "Anjanvel"
+ }
+}

@@ -1,96 +1,44 @@
-short:
-  water:
-    text: 'Drinkable water in the well on the fort'
-    textMr: 'गडावरील विहिरीत पिण्यायोग्य पाणी'
-    textHi: 'किले के कुएँ में पीने लायक पानी'
-  stay:
-    text: 'On the fort, where the village stands'
-    textMr: 'गडावरच, महिपालगड गावात'
-    textHi: 'किले पर ही, महिपालगड गाँव में'
-  reach:
-    text: 'Bus from Belgaum to Mahipalgad'
-    textMr: 'बेळगावहून महिपालगडला बस'
-    textHi: 'बेलगाम से महिपालगड की बस'
-water:
-  - at: 'top'
-    text: 'The well on the fort has drinkable water.'
-    textMr: 'गडावरील विहिरीत पिण्यायोग्य पाणी आहे.'
-    textHi: 'गढ़ के कुएँ में पीने लायक पानी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    text: 'Visitors have to arrange their own food on the fort.'
-    textMr: 'गडावर जेवणाची सोय स्वतः करावी लागते.'
-    textHi: 'गढ़ पर खाने की व्यवस्था खुद करनी पड़ती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'Accommodation is available on the fort, where Mahipalgad village stands.'
-    textMr: 'गडावर, जिथे महिपालगड गाव वसले आहे, निवासाची व्यवस्था आहे.'
-    textHi: 'गढ़ पर, जहाँ महिपालगड गाँव बसा है, ठहरने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahipalgad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Buses run from Belgaum to Devarwadi and on to Mahipalgad.'
-    textMr: 'बेळगावहून देवरवाडी आणि महिपालगडपर्यंत बस जातात.'
-    textHi: 'बेलगाम से देवरवाडी और महिपालगड तक बसें चलती हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahipalgad-fort', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Mahipalgad', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'From Belgaum go by Shinoli phata to Devarwadi; Vaijnath-Mahipal village is 6 km on, and the motor road runs through the fort.'
-    textMr: 'बेळगावहून शिनोळी फाट्यामार्गे देवरवाडी; तिथून वैजनाथ-महिपाल गाव 6 किमी, गाडीरस्ता किल्ल्यातून जातो.'
-    textHi: 'बेलगाम से शिनोळी फाटा होकर देवरवाडी; वहाँ से वैजनाथ-महिपाल गाँव 6 किमी, गाड़ी का रास्ता किले के बीच से जाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [1, 1]
-    covers: 'one way'
-    text: 'On foot from Devarwadi to Mahipalgad, an hour or more.'
-    textMr: 'देवरवाडीहून महिपालगडपर्यंत पायी एक तास किंवा अधिक.'
-    textHi: 'देवरवाडी से महिपालगड तक पैदल एक घंटा या उससे अधिक.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahipalgad-fort', checked: '2026-12-24' }
-  - hours: [2, 2]
-    covers: 'whole route'
-    text: 'Seeing the fort takes about 2 hours.'
-    textMr: 'गड पाहायला सुमारे 2 तास लागतात.'
-    textHi: 'गढ़ देखने में लगभग 2 घंटे लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort',
-          checked: '2026-12-24'
-        }
-notFound:
-  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahipalgad-fort'
+    quote: प्राचीन काळात महिपाल नावाच्या राजाने हा किल्ला बांधला असे स्थानिक लोक सांगतात
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahipalgad-fort'
+    quote: 'महिपाल गडाखालील वैजनाथ देवालय पाहता, हा गड प्राचिन आहे याची साक्ष पटते'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Mahipalgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Mahipalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Mahipalgad'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Mahipalgad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahipalgad-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Mahipalgad-fort'
+place.yaml / location:
+  - note: Wikidata Q96391524; checked on Esri World Imagery

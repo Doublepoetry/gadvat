@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Tarapur",
+     "mr": null,
+     "ll": [72.68129, 19.86456],
+     "ele": 7,
+     "away": 1320
+    },
+    "km": 0.1,
+    "climb": 13,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 7, 20, 20 ],
+    "bus": {
+     "name": "Palghar bus stand",
+     "mr": null,
+     "km": 20.8
+    },
+    "rail": {
+     "name": "Vangaon",
+     "mr": "वाणगांव",
+     "km": 8.8
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [72.68129, 19.86456],
+     [72.68157, 19.86356]
+    ]
+   }
+  }
+ ]
+}

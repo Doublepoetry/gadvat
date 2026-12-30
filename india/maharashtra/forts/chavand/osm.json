@@ -1,0 +1,68 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.23712, 73.74899],
+  "osm": "node/9197145215"
+ },
+ "around": {
+  "village": {
+   "name": "Chawand",
+   "mr": "चावंड",
+   "m": 550,
+   "dir": "NW"
+  },
+  "onFort": [
+   {
+    "name": "Saptamatruka",
+    "mr": "सप्तमातृका",
+    "kind": "Tank",
+    "ll": [73.74809, 19.23906]
+   },
+   {
+    "name": "Chawanda Mata Mandir",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.74877, 19.23655]
+   }
+  ],
+  "pathsKm": 4.2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Shelu",
+   "mr": "शेलुू",
+   "hi": "शेलु",
+   "osm": "node/1078212032",
+   "km": 49
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 75
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.7476, 19.23712],
+   "ele": 1040,
+   "match": "name"
+  },
+  "ways": [
+   "chawand"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Junnar",
+  "historic": "Chawand Fort",
+  "road": "Chavand fort trail",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "village": "Chawand"
+ }
+}

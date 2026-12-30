@@ -1,0 +1,7 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '053'
+kind: 'fort'
+notable: false
+location: [20.38472, 74.03176]
+locationAccuracy: 'close'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Dhodap'

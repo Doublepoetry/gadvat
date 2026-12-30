@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Rede Ganapti1.JPG"
+  src: "https://upload.wikimedia.org/wikipedia/commons/9/96/Rede_Ganapti1.JPG"
+  width: 1280
+  height: 1707
+  credit: "Mvkulkarni23"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rede_Ganapti1.JPG"
+  taken: "2007-01"
+- file: "Rede fort beach.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Rede_fort_beach.JPG/1280px-Rede_fort_beach.JPG"
+  width: 1280
+  height: 960
+  credit: "Mvkulkarni23"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rede_fort_beach.JPG"
+  taken: "2007-01"
+- file: "Rede5.JPG"
+  src: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Rede5.JPG"
+  width: 1280
+  height: 1707
+  credit: "Mvkulkarni23"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rede5.JPG"
+  taken: "2007-01"
+- file: "Rede wall condition.JPG"
+  src: "https://upload.wikimedia.org/wikipedia/commons/d/d4/Rede_wall_condition.JPG"
+  width: 1280
+  height: 1707
+  credit: "Mvkulkarni23"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rede_wall_condition.JPG"
+  taken: "2007-01"
+- file: "Condition of the fort Redi.JPG"
+  src: "https://upload.wikimedia.org/wikipedia/commons/1/18/Condition_of_the_fort_Redi.JPG"
+  width: 1280
+  height: 1497
+  credit: "Mvkulkarni23"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Condition_of_the_fort_Redi.JPG"
+  taken: "2007-01"

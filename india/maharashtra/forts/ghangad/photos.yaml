@@ -1,0 +1,47 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Ghanagad2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Ghanagad2.jpg/1280px-Ghanagad2.jpg"
+  width: 1280
+  height: 2276
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ghanagad2.jpg"
+- file: "Ghanagad 1.jpeg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Ghanagad_1.jpeg/1280px-Ghanagad_1.jpeg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ghanagad_1.jpeg"
+- file: "Ghanagad6.jpeg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Ghanagad6.jpeg/1280px-Ghanagad6.jpeg"
+  width: 1280
+  height: 2276
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ghanagad6.jpeg"
+- file: "Ghanagad4.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Ghanagad4.jpg/1280px-Ghanagad4.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ghanagad4.jpg"
+- file: "Ghanagad3.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Ghanagad3.jpg/1280px-Ghanagad3.jpg"
+  width: 1280
+  height: 2276
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ghanagad3.jpg"

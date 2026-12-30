@@ -1,0 +1,12 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Madh Fort from Versova side.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Madh_Fort_from_Versova_side.jpg/1280px-Madh_Fort_from_Versova_side.jpg"
+  width: 1280
+  height: 725
+  credit: "KartikMistry"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Madh_Fort_from_Versova_side.jpg"
+  taken: "2019-06"

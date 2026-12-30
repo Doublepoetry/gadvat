@@ -1,0 +1,56 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Ek Ghar",
+   "mr": null,
+   "m": 1760,
+   "dir": "SE"
+  },
+  "onFort": [
+   {
+    "name": "Ajoba Peak",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.68468, 19.46604]
+   }
+  ],
+  "pathsKm": 24.4,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Igatpuri",
+   "mr": "इगतपुरी",
+   "hi": "इगतपुरी",
+   "osm": "node/4763212767",
+   "km": 28
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 75
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.6844, 19.46576],
+   "ele": 1255,
+   "match": "pin"
+  },
+  "ways": [
+   "thakarwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Akola",
+  "isolated_dwelling": "Ek Ghar",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District"
+ }
+}

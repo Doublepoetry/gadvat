@@ -1,0 +1,51 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Bastions of vijaydurg.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Bastions_of_vijaydurg.jpg/1280px-Bastions_of_vijaydurg.jpg"
+  width: 1280
+  height: 848
+  credit: "Ravi Vaidyanathan"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bastions_of_vijaydurg.jpg"
+  taken: "2007-09"
+- file: "Vijaydurg Fort 20.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vijaydurg_Fort_20.jpg/1280px-Vijaydurg_Fort_20.jpg"
+  width: 1280
+  height: 720
+  credit: "Rehansarang"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vijaydurg_Fort_20.jpg"
+  taken: "2016-05"
+- file: "Francis Holman, Commodore James in the Protector, with the Revenge and the grab Bombay in the bay off the fort at Gheriah, India, April 1755 (18th century).jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Francis_Holman%2C_Commodore_James_in_the_Protector%2C_with_the_Revenge_and_the_grab_Bombay_in_the_bay_off_the_fort_at_Gheriah%2C_India%2C_April_1755_%2818th_century%29.jpg"
+  width: 1280
+  height: 1185
+  credit: "Francis Holman"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Francis_Holman,_Commodore_James_in_the_Protector,_with_the_Revenge_and_the_grab_Bombay_in_the_bay_off_the_fort_at_Gheriah,_India,_April_1755_(18th_century).jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Francis_Holman,_Commodore_James_in_the_Protector,_with_the_Revenge_and_the_grab_Bombay_in_the_bay_off_the_fort_at_Gheriah,_India,_April_1755_(18th_century).jpg"
+- file: "Painting of Vijaydurg sea fortress - Maratha Navy.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Painting_of_Vijaydurg_sea_fortress_-_Maratha_Navy.jpg/1280px-Painting_of_Vijaydurg_sea_fortress_-_Maratha_Navy.jpg"
+  width: 1280
+  height: 720
+  credit: "Amit20081980"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Painting_of_Vijaydurg_sea_fortress_-_Maratha_Navy.jpg"
+  taken: "2018-03"
+- file: "Vijaydurga Village.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Vijaydurga_Village.JPG/1280px-Vijaydurga_Village.JPG"
+  width: 1280
+  height: 960
+  credit: "कोल्हापुरी"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vijaydurga_Village.JPG"
+  taken: "2011-12"

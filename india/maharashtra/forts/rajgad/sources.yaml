@@ -1,64 +1,41 @@
-short:
-  water:
-    text: 'Tanks on top all year'
-    textMr: 'गडावरील टाक्यांत वर्षभर'
-    textHi: 'किले की टंकियों में साल भर'
-water:
-  - at: 'top'
-    text: 'The tanks opposite the Padmavati temple hold drinking water all year.'
-    textMr: 'पद्मावती मंदिरासमोरील टाक्यांत वर्षभर पिण्याचे पाणी असते.'
-    textHi: 'पद्मावती मंदिर के सामने की टंकियों में साल भर पीने का पानी रहता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rajgad-fort', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Rajgad_Fort', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rajgad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'Leave the Pune to Satara highway at Nasrapur; Gunjavane is 28 km from there.'
-    textMr: 'पुणे-सातारा महामार्ग नसरापूर येथे सोडावा; तिथून गुंजवणे 28 किमी.'
-    textHi: 'पुणे-सातारा राजमार्ग नसरापुर पर छोड़ें; वहाँ से गुंजवणे 28 किमी.'
-    sources:
-      - { url: 'https://en.wikivoyage.org/wiki/Rajgad', checked: '2026-12-24' }
-walk:
-  - hours: [2.5, 2.5]
-    covers: 'one way'
-    text: 'Gunjavane to Padmavati machi through Chor Darwaza, about 2.5 hours.'
-    textMr: 'गुंजवणे ते पद्मावती माची, चोर दरवाजामार्गे सुमारे 2.5 तास.'
-    textHi: 'गुंजवणे से पद्मावती माची, चोर दरवाज़े से लगभग 2.5 घंटे.'
-    sources:
-      - { url: 'https://en.wikivoyage.org/wiki/Rajgad', checked: '2026-12-24' }
-  - hours: [3, 3]
-    covers: 'one way'
-    text: 'The climb through Pali Darwaza, about 3 hours.'
-    textMr: 'पाली दरवाजामार्गे चढाई, सुमारे 3 तास.'
-    textHi: 'पाली दरवाज़े से चढ़ाई, लगभग 3 घंटे.'
-    sources:
-      - { url: 'https://en.wikivoyage.org/wiki/Rajgad', checked: '2026-12-24' }
-checks:
-  - about: 'stay'
-    text: 'Trekshitiz and Wikipedia differ on how many can sleep in the Padmavati temple. One says 20 to 25 people, the other about 50.'
-    textMr: 'पद्मावती मंदिरात किती जण राहू शकतात यावर ट्रेकक्षितिज आणि विकिपीडिया यांचे आकडे वेगळे आहेत. एक 20 ते 25 जण म्हणते, दुसरे सुमारे 50.'
-    textHi: 'पद्मावती मंदिर में कितने लोग ठहर सकते हैं, इस पर ट्रेकक्षितिज और विकिपीडिया के आँकड़े अलग हैं. एक 20 से 25 लोग कहता है, दूसरा लगभग 50.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rajgad-fort', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Rajgad_Fort', checked: '2026-12-24' }
-notFound:
-  [
-    'water way',
-    'months',
-    'rope',
-    'guide',
-    'access',
-    'food base',
-    'stay base',
-    'station',
-    'airport',
-    'signal'
-  ]
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+height:
+  - note: the height two sites give; the terrain model reads 1355 m here
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Rajgad-fort'
+    quote: This Citadel is highest of all as it stands 1394 meters above Mean Sea Level (M.S.L.).
+  - url: 'https://durgbharari.in/rajgad/'
+    quote: The Balekilla is situated at an elevation of 1394 meters above sea level.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=rajgad-fort'
+    quote: 'somewhere during the period from 1646 to 1647, Shivaji Maharaj conquered this fort along with Torna. He undertook major reconstruction work of the fort'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=rajgad-fort'
+    quote: Rajgad was initially known as ‘Murumbdev’ during the Bahamani regime
+History:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajgad-fort'
+    quote: चंद्र टाक्याच्या बाजुला ब्रम्हर्षी ऋषींचे मंदिर आणि पाण्याची टाकी आहे
+Water / On top:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Rajgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Rajgad_Fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Rajgad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://en.wikivoyage.org/wiki/Rajgad'
+    checked: '2026-12-24'
+'Ways up / Gunjavane, through Chor Darwaza / Time in the sources':
+  - url: 'https://en.wikivoyage.org/wiki/Rajgad'
+    checked: '2026-12-24'
+'Ways up / Pali, through Pali Darwaza / Time in the sources':
+  - url: 'https://en.wikivoyage.org/wiki/Rajgad'
+    checked: '2026-12-24'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Rajgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Rajgad_Fort'
+    checked: '2026-12-24'
+place.yaml / plan.outline:
+  - note: 'our trace, in shared/patch.osc'

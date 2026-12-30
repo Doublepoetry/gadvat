@@ -1,0 +1,64 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.05278, 73.5241],
+  "osm": "node/8999406553"
+ },
+ "around": {
+  "village": {
+   "name": "Padarwadi",
+   "mr": null,
+   "m": 2140,
+   "dir": "N"
+  },
+  "bus": {
+   "name": "Bhimashankar Bus Stand",
+   "mr": null,
+   "m": 2860,
+   "dir": "NE"
+  },
+  "pathsKm": 46.2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Shelu",
+   "mr": "शेलुू",
+   "hi": "शेलु",
+   "osm": "node/1078212032",
+   "km": 22
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 49
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.52632, 19.0525],
+   "ele": 732,
+   "match": "wikidata"
+  },
+  "ways": [
+   "khandas",
+   "khandas-2",
+   "bhimashankar"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Khed",
+  "historic": "Padargad Fort",
+  "road": "Pavlyachi vaat-Pedhyacha ghat",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "village": "Bhimashankar"
+ }
+}

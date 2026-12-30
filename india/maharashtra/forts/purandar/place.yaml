@@ -1,0 +1,15 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '186'
+kind: 'fort'
+notable: false
+location: [18.2801, 73.9743]
+locationAccuracy: 'close'
+wikidata: 'Q3824072'
+wikipedia: 'https://en.wikipedia.org/wiki/Purandar_Fort'
+commons: 'Purandar Fort'
+skipRoutesFrom: ['Chivhewadi']
+plan:
+  outline: 'way/281798382'
+  features: ['way/281798401']
+  machis:
+    purandar-machi: [18.2821, 73.9778]

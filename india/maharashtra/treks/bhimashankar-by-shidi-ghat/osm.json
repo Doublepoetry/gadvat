@@ -1,0 +1,65 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Bhimashankar",
+   "mr": "भीमाशंकर",
+   "m": 30,
+   "dir": "W"
+  },
+  "bus": {
+   "name": "Bhimashankar Bus Stand",
+   "mr": null,
+   "m": 510,
+   "dir": "N"
+  },
+  "onFort": [
+   {
+    "name": "Bhimashankar Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.536, 19.07203]
+   }
+  ],
+  "pathsKm": 40,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Shelu",
+   "mr": "शेलुू",
+   "hi": "शेलु",
+   "osm": "node/1078212032",
+   "km": 23
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 50
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.53604, 19.07201],
+   "ele": 914,
+   "match": "pin"
+  },
+  "ways": [
+   "khandas"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "amenity": "Bhimashankar Temple",
+  "country": "India",
+  "country_code": "in",
+  "county": "Ambegaon",
+  "road": "Ganesh ghat",
+  "state": "Maharashtra",
+  "state_district": "Pune District"
+ }
+}

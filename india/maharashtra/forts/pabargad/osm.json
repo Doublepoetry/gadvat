@@ -1,0 +1,51 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Mutkhel",
+   "mr": null,
+   "m": 1930,
+   "dir": "W"
+  },
+  "pathsKm": 24.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ghoti",
+   "mr": "घोटी",
+   "osm": "node/2081254499",
+   "km": 28
+  },
+  "airport": {
+   "name": "Shirdi Airport",
+   "iata": "SAG",
+   "osm": "way/477866775",
+   "km": 65
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.77897, 19.51533],
+   "ele": 1305,
+   "match": "name"
+  },
+  "ways": [
+   "guhire"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Akola",
+  "hamlet": "Dajyachiwadi",
+  "historic": "Pabargad Fort",
+  "postcode": "422604",
+  "road": "Pabargad fort",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District",
+  "village": "Mutkhel"
+ }
+}

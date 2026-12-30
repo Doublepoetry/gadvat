@@ -1,178 +1,102 @@
-short:
-  water:
-    text: 'Drinking water in the cave and on top'
-    textMr: 'गुहेत आणि गडावर पिण्याचे पाणी'
-    textHi: 'गुफा में और किले पर पीने का पानी'
-  stay:
-    text: 'Bahiri cave, or temple at the start'
-    textMr: 'बहिरीची गुहा किंवा सुरुवातीचे मंदिर'
-    textHi: 'बहिरी की गुफा या शुरुआत का मंदिर'
-  reach:
-    text: 'Bus to Sandashi or Jambhivali'
-    textMr: 'सांडशी किंवा जांभिवलीपर्यंत बस'
-    textHi: 'सांडशी या जांभिवली तक बस'
-water:
-  - at: 'top'
-    text: 'There is cistern water for drinking in the Bahiri cave and on the fort top.'
-    textMr: 'बहिरीच्या गुहेत आणि गडावर पिण्याच्या पाण्याचे टाके आहे.'
-    textHi: 'बहिरी की गुफा में और गढ़ पर पीने के पानी का टांका है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/dhakbhairi/', checked: '2026-12-24' }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort',
-        checked: '2026-12-24'
-      }
-rope:
-  needed: true
-  text: 'Going up without climbing gear and climbing technique is dangerous; the way to the Bahiri cave is a hard rock stretch and people have died in falls here.'
-  textMr: 'गिर्यारोहणाचे साहित्य आणि तंत्र माहीत असल्याशिवाय जाणे धोक्याचे आहे; बहिरीच्या गुहेची वाट अवघड कातळटप्प्याची आहे आणि येथे पडून मृत्यू झाले आहेत.'
-  textHi: 'पर्वतारोहण के साधन और तकनीक के बिना जाना खतरनाक है; बहिरी की गुफा का रास्ता कठिन चट्टानी हिस्से से है और यहाँ गिरकर मौतें हुई हैं.'
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort',
-        checked: '2026-12-24'
-      }
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://durgbharari.in/dhakbhairi/', checked: '2026-12-24' }
-    - { url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food at the Kondeshwar temple or at the cave: bring your own; villagers keep cooking vessels in the cave.'
-    textMr: 'कोंडेश्वर मंदिरात किंवा गुहेत जेवणाची सोय नाही: स्वतःचे अन्न आणावे; गावकऱ्यांनी गुहेत स्वयंपाकाची भांडी ठेवली आहेत.'
-    textHi: 'कोंडेश्वर मंदिर में या गुफा में खाने की व्यवस्था नहीं: अपना खाना लाएँ; गाँव वालों ने गुफा में खाना पकाने के बर्तन रखे हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=Dhak-Bahiri-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    text: 'The Bahiri cave is the only place to stay; it has room for 15 to 20 people.'
-    textMr: 'बहिरीची गुहा हे राहण्याचे एकमेव ठिकाण आहे; तिथे 15 ते 20 जण राहू शकतात.'
-    textHi: 'बहिरी की गुफा ठहरने की एकमात्र जगह है; वहाँ 15 से 20 लोग रह सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Dhak_Bahiri', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'On the Jambhivali route trekkers can sleep at the Kondeshwar temple, where the walk starts.'
-    textMr: 'जांभिवली मार्गावर चालण्याची सुरुवात होते त्या कोंडेश्वर मंदिरात मुक्काम करता येतो.'
-    textHi: 'जांभिवली मार्ग पर जहाँ से चढ़ाई शुरू होती है उस कोंडेश्वर मंदिर में ठहरा जा सकता है.'
-    sources:
-      - { url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Local buses run from Karjat to Sandashi, and from Kamshet to Jambhivali.'
-    textMr: 'कर्जतहून सांडशीला आणि कामशेतहून जांभिवलीला स्थानिक बस जातात.'
-    textHi: 'कर्जत से सांडशी और कामशेत से जांभिवली के लिए स्थानीय बसें चलती हैं.'
-    sources:
-      - { url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/', checked: '2026-12-24' }
-      - { url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/', checked: '2026-12-24' }
-      - {
-          url: 'https://www.lifeofaash.com/dhak-baheri-trek-by-aashish-chawla',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Shared taxis run from Kamshet to Jambhivali.'
-    textMr: 'कामशेतहून जांभिवलीला शेअर टॅक्सी मिळतात.'
-    textHi: 'कामशेत से जांभिवली के लिए शेयर टैक्सी मिलती हैं.'
-    sources:
-      - { url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Vadap is 7 km from Karjat; Jambhivali is reached from Pune through Kamshet, about 20 km beyond Kamshet.'
-    textMr: 'कर्जतहून वदप 7 किमी आहे; जांभिवलीला पुण्याहून कामशेतमार्गे जाता येते, कामशेतपासून सुमारे 20 किमी.'
-    textHi: 'कर्जत से वदप 7 किमी है; जांभिवली पुणे से कामशेत होकर पहुँचते हैं, कामशेत से लगभग 20 किमी.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/', checked: '2026-12-24' }
-station:
-  - text: 'Kamshet station serves the Jambhivali route by local train from Pune or Mumbai; Karjat serves the Sandashi side.'
-    textMr: 'जांभिवली मार्गासाठी पुणे किंवा मुंबईहून लोकलने कामशेत स्थानक; सांडशी बाजूसाठी कर्जत.'
-    textHi: 'जांभिवली मार्ग के लिए पुणे या मुंबई से लोकल से कामशेत स्टेशन; सांडशी की ओर के लिए कर्जत.'
-    sources:
-      - { url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/', checked: '2026-12-24' }
-      - { url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/', checked: '2026-12-24' }
-walk:
-  - hours: [4, 4]
-    covers: 'one way'
-    text: 'From Vadap through Dhak village, about 4 hours.'
-    textMr: 'वदपहून ढाक गावामार्गे सुमारे 4 तास.'
-    textHi: 'वदप से ढाक गाँव होकर लगभग 4 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort',
-          checked: '2026-12-24'
-        }
-  - hours: [3, 3.5]
-    covers: 'one way'
-    text: 'From Sandashi Thakurwadi to the Bahiri cave, 3 to 3.5 hours.'
-    textMr: 'सांडशी ठाकूरवाडी ते बहिरीची गुहा, 3 ते 3.5 तास.'
-    textHi: 'सांडशी ठाकूरवाडी से बहिरी की गुफा, 3 से 3.5 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'The Marathi page of Trekshitiz says there is no drinking water anywhere on the way. Its English page mentions small ponds in the forest.'
-    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार वाटेत कुठेही पिण्याचे पाणी नाही. त्याच्याच इंग्रजी पानावर जंगलातील लहान पाणवठ्यांचा उल्लेख आहे.'
-    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार रास्ते में कहीं भी पीने का पानी नहीं है. उसी के अंग्रेज़ी पन्ने पर जंगल के छोटे पोखरों का ज़िक्र है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=Dhak-Bahiri-fort',
-          checked: '2026-12-24'
-        }
-  - about: 'walk'
-    text: "Jambhivali route: Trekshitiz Marathi's time box says 3.5 hours, but its own route text adds up to about 1.5 to 1.75 hours to the col and a 2018 write-up says 1 hour to the col; Trekshitiz English says 2 hours without naming a route."
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=Dhak-Bahiri-fort',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'A 2011 trek report says notice boards on the way say women are not allowed. A write-up updated in 2021 says the priest only sometimes stops women from entering the cave. This is a local religious custom, not an official order.'
-    textMr: '2011 च्या एका ट्रेकच्या वर्णनानुसार वाटेतील फलकांवर महिलांना प्रवेश नाही असे लिहिले आहे. 2021 मध्ये अद्ययावत केलेल्या लेखानुसार पुजारी महिलांना गुहेत जाण्यापासून कधीकधीच अडवतात. ही स्थानिक धार्मिक प्रथा आहे, अधिकृत आदेश नाही.'
-    textHi: '2011 के एक ट्रेक वर्णन के अनुसार रास्ते के बोर्डों पर लिखा है कि महिलाओं को प्रवेश नहीं है. 2021 में अपडेट हुए एक लेख के अनुसार पुजारी महिलाओं को गुफा में जाने से कभी-कभी ही रोकते हैं. यह स्थानीय धार्मिक प्रथा है, सरकारी आदेश नहीं.'
-    sources:
-      - {
-          url: 'https://www.lifeofaash.com/dhak-baheri-trek-by-aashish-chawla',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/', checked: '2026-12-24' }
-notFound: ['guide', 'food base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/dhakbhairi/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/dhakbhairi/'
+    checked: '2026-12-24'
+  - url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Dhak-Bahiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Dhak_Bahiri'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/'
+    checked: '2026-12-24'
+  - url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/'
+    checked: '2026-12-24'
+  - url: 'https://www.lifeofaash.com/dhak-baheri-trek-by-aashish-chawla'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/'
+    checked: '2026-12-24'
+  - url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/'
+    checked: '2026-12-24'
+Ways up / Grade:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/dhakbhairi/'
+    checked: '2026-12-24'
+  - note: climbing gear and technique are needed on the way to the cave
+  - site: trekshitiz.com
+    quote: गिर्यारोहणाचे साहित्य व गिर्यारोहण तंत्राची माहिती असल्याशिवाय या किल्ल्यावर जाणे धोक्याचे आहे.
+  - site: durgbharari.in
+    quote: "If your foot slips here, it's sure for you to fall 200 meters below in the gorge."
+Ways up / Vadap / Time shown:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort'
+    checked: '2026-12-24'
+Ways up / Vadap / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Dhak-Bahiri-fort'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Dhak-Bahiri-fort'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Dhak-Bahiri-fort'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.lifeofaash.com/dhak-baheri-trek-by-aashish-chawla'
+    checked: '2026-12-24'
+  - url: 'https://www.onacheaptrip.com/dhak-bahiri-cave-trek/'
+    checked: '2026-12-24'
+place.yaml / keepRoutesAt:
+  - note: 'the long way in from the Karjat side, through Vadap and Dhak village'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhak-bahiri-fort'
+    quote: 'या वाटेने वदप गाव ते ढाक गाव हे अंतर कापण्यासाठी साधारणतः दिड ते २ तास लागतात.", and in its time box "वदप मार्गे ४ तास लागतात.'
+place.yaml / startNames:
+  - note: OpenStreetMap has no Marathi name for it

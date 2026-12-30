@@ -1,0 +1,106 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Ramtek",
+   "mr": "रामटेक",
+   "m": 750,
+   "dir": "SW"
+  },
+  "bus": {
+   "name": "Bypass Bus Stand",
+   "mr": null,
+   "m": 1210,
+   "dir": "SW"
+  },
+  "onFort": [
+   {
+    "name": "Ram Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [79.33228, 21.3987]
+   },
+   {
+    "name": "Varah Mandir",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [79.33383, 21.39842]
+   },
+   {
+    "name": "Kewal Narsimha Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [79.3341, 21.39766]
+   },
+   {
+    "name": "Dattatreya Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [79.33465, 21.39749]
+   },
+   {
+    "name": "Tank and Mandapa opposite to Dattatreya Temple",
+    "mr": null,
+    "kind": "Archaeological site",
+    "ll": [79.33488, 21.39788]
+   },
+   {
+    "name": "Narsimha Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [79.33362, 21.39616]
+   },
+   {
+    "name": "Dhumreshwar Mandir",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [79.33104, 21.39589]
+   },
+   {
+    "name": "Kalidas Memorial",
+    "mr": null,
+    "kind": "Memorial",
+    "ll": [79.33394, 21.39557]
+   }
+  ],
+  "pathsKm": 14.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ramtek",
+   "osm": "node/3962824636",
+   "km": 3
+  },
+  "airport": {
+   "name": "Dr. Babasaheb Ambedkar International Airport",
+   "hi": "डॉ॰ बाबासाहेब आंबेडकर अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "NAG",
+   "osm": "way/128552031",
+   "km": 46
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [79.33145, 21.39898],
+   "ele": 470,
+   "match": "pin"
+  },
+  "ways": [
+   "ramtek"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "amenity": "Ram Temple",
+  "country": "India",
+  "country_code": "in",
+  "county": "Ramtek Taluka",
+  "postcode": "441401",
+  "road": "NH753",
+  "state": "Maharashtra",
+  "state_district": "Nagpur",
+  "town": "Ramtek Town"
+ }
+}

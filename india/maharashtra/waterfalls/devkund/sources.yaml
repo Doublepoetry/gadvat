@@ -1,129 +1,78 @@
-guide:
-  needed: true
-  text: 'A guide is required on the trail, which runs through dense forest; the villagers who manage the trail provide guides.'
-  textMr: 'वाट दाट जंगलातून जाते, त्यामुळे वाटाड्या घेणे आवश्यक आहे; वाटेची देखभाल करणारे गावकरी वाटाडे देतात.'
-  textHi: 'रास्ता घने जंगल से गुज़रता है, इसलिए मार्गदर्शक लेना ज़रूरी है; रास्ते की देखभाल करने वाले गाँववाले मार्गदर्शक देते हैं.'
-  sources:
-    - { url: 'https://en.wikipedia.org/wiki/Devkund_Waterfall', checked: '2026-12-24' }
-    - {
-        url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'base'
-    text: 'Villagers run a few small stalls along the trail with Maggi, lime water and poha, mostly in the rainy season and on weekends.'
-    textMr: 'वाटेवर गावकऱ्यांच्या काही लहान टपऱ्या आहेत; तिथे मॅगी, लिंबूपाणी आणि पोहे मिळतात, बहुतेक पावसाळ्यात आणि शनिवार-रविवारी.'
-    textHi: 'रास्ते पर गाँववालों की कुछ छोटी दुकानें हैं; वहाँ मैगी, नींबू पानी और पोहा मिलता है, ज़्यादातर बरसात में और सप्ताहांत पर.'
-    sources:
-      - {
-          url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'base'
-    text: 'Camping is possible near Bhira dam, in winter rather than in the rains.'
-    textMr: 'भिरा धरणाजवळ तंबूत मुक्काम करता येतो, पावसाळ्यात नव्हे तर हिवाळ्यात.'
-    textHi: 'भिरा बाँध के पास तंबू में रुका जा सकता है, बरसात में नहीं बल्कि सर्दियों में.'
-    sources:
-      - {
-          url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'Take a bus from Mumbai to Mangaon, then local transport to Bhira village.'
-    textMr: 'मुंबईहून माणगावपर्यंत बसने जावे, तिथून स्थानिक वाहनाने भिरा गावात जावे.'
-    textHi: 'मुंबई से माणगाव तक बस से जाएँ, वहाँ से स्थानीय वाहन से भिरा गाँव पहुँचें.'
-    sources:
-      - { url: 'https://www.mischieftreks.com/tours/devkund-waterfall-trek', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'From Mumbai drive by Kalamboli, Khalapur toll, the Imagica road and Pali to the parking at Patnus; parking at the base is paid.'
-    textMr: 'मुंबईहून कळंबोली, खालापूर टोल, इमॅजिका रस्ता आणि पाली मार्गे पाटणूसच्या वाहनतळापर्यंत जावे; पायथ्याला वाहनतळ सशुल्क आहे.'
-    textHi: 'मुंबई से कलंबोली, खालापुर टोल, इमैजिका रोड और पाली होकर पाटणूस की पार्किंग तक जाएँ; तलहटी में पार्किंग सशुल्क है.'
-    sources:
-      - {
-          url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Trekkers use Mangaon station on the Konkan Railway, about 30 km away, and hire a cab to Bhira.'
-    textMr: 'ट्रेकर्स कोकण रेल्वेवरील माणगाव स्थानक वापरतात; ते सुमारे 30 किमी दूर आहे आणि तिथून भिरापर्यंत भाड्याची गाडी करावी लागते.'
-    textHi: 'ट्रेकर कोंकण रेलवे के माणगाव स्टेशन का उपयोग करते हैं; वह लगभग 30 किमी दूर है और वहाँ से भिरा तक किराये की गाड़ी लेनी होती है.'
-    sources:
-      - { url: 'https://www.mischieftreks.com/tours/devkund-waterfall-trek', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Devkund_Waterfall', checked: '2026-12-24' }
-signal:
-  - text: 'Mobile network is poor at the start of the trail and is lost in the Bhira dam and forest stretch, with patchy signal in places.'
-    textMr: 'वाटेच्या सुरुवातीला मोबाइल नेटवर्क कमकुवत असते आणि भिरा धरण व जंगलाच्या भागात ते जाते; काही ठिकाणी तुटक नेटवर्क मिळते.'
-    textHi: 'रास्ते की शुरुआत में मोबाइल नेटवर्क कमज़ोर रहता है और भिरा बाँध व जंगल वाले हिस्से में चला जाता है; कहीं-कहीं टूटा-फूटा नेटवर्क मिलता है.'
-    sources:
-      - {
-          url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'access'
-    text: "One operator page gives the villagers' charge at Patnus as Rs 100 a head in two places and Rs 50 a head in a third; undated"
-    sources:
-      - {
-          url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day',
-          checked: '2026-12-24'
-        }
-  - about: 'months'
-    text: "Wikipedia has locals' best period as September to mid-November; one operator says June-July and September to November; another the rainy season until January"
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Devkund_Waterfall', checked: '2026-12-24' }
-      - { url: 'https://www.mischieftreks.com/tours/devkund-waterfall-trek', checked: '2026-12-24' }
-      - {
-          url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day',
-          checked: '2026-12-24'
-        }
-  - about: 'walk'
-    text: 'Base village to the fall, one way: Wikipedia gives both about three hours and 1.5 to 2 hours; an operator gives 3 hours in one place and 2 in another'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Devkund_Waterfall', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Devkund_Waterfall', checked: '2026-12-24' }
-      - { url: 'https://www.mischieftreks.com/tours/devkund-waterfall-trek', checked: '2026-12-24' }
-      - { url: 'https://www.mischieftreks.com/tours/devkund-waterfall-trek', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'A page says: Entry is banned in the monsoon: in 2025 from 17 June to 30 September, and in July 2026 police at the Patnus T-point were turning visitors back.'
-    sources:
-      - {
-          url: 'https://www.punekarnews.in/entry-banned-at-devkund-waterfall-tamhini-ghat-and-secret-point-till-september-30-strict-rules-imposed-for-tourist-safety/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.freepressjournal.in/mumbai/two-pune-midc-employees-drown-at-prohibited-devkund-waterfall-in-mangaon-maharashtra',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.navarashtra.com/maharashtra/raigad/two-tourists-drown-at-devkund-waterfall-after-ignoring-entry-ban-search-operation-underway-1278334.html',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'A page says: Visitors who went in during the July 2026 ban, and their two guides, were booked by police for breaking a lawful order.'
-    sources:
-      - {
-          url: 'https://www.punekarnews.in/pune-two-chakan-employees-drown-at-devkund-waterfall-after-allegedly-ignoring-police-warning-group-booked/',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'A page says: Camping near the waterfall is prohibited; it is allowed near Bhira dam.'
-    sources:
-      - {
-          url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day',
-          checked: '2026-12-24'
-        }
-notFound: ['water', 'rope', 'food top', 'stay top', 'airport']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+drop:
+  - note: 'Wikipedia gives "between September and mid-November", from locals; operators give the monsoon. They disagree, so no months are shown. No source gives a height'
+district:
+  - note: "OSM's district line puts the pin just inside Mulshi in Pune; the walk starts at Bhira in Raigad, and the Raigad district administration orders the monsoon closures"
+Best months:
+  - note: 'Wikipedia gives "between September and mid-November", from locals; operators give the monsoon. They disagree, so no months are shown. No source gives a height'
+Guide / Needed:
+  - url: 'https://en.wikipedia.org/wiki/Devkund_Waterfall'
+    checked: '2026-12-24'
+  - url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day'
+    checked: '2026-12-24'
+Rules and closures / Closure:
+  - url: 'https://www.punekarnews.in/entry-banned-at-devkund-waterfall-tamhini-ghat-and-secret-point-till-september-30-strict-rules-imposed-for-tourist-safety/'
+    checked: '2026-12-01'
+Food / At the base:
+  - url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day'
+    checked: '2026-12-24'
+  - url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://www.mischieftreks.com/tours/devkund-waterfall-trek'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day'
+    checked: '2026-12-24'
+  - url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://www.mischieftreks.com/tours/devkund-waterfall-trek'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Devkund_Waterfall'
+    checked: '2026-12-24'
+Mobile signal:
+  - url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day'
+    checked: '2026-12-24'
+Ways up / Bhira / Time shown:
+  - note: 'Wikipedia gives both "about a three-hour trek from base village" and "1.5-2 hrs", for 6.5 km; neither is for this 4.7 km route, so no time is given'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day'
+    checked: '2026-12-24'
+  - url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day'
+    checked: '2026-12-24'
+Where sources disagree / Best months:
+  - url: 'https://en.wikipedia.org/wiki/Devkund_Waterfall'
+    checked: '2026-12-24'
+  - url: 'https://www.mischieftreks.com/tours/devkund-waterfall-trek'
+    checked: '2026-12-24'
+  - url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://en.wikipedia.org/wiki/Devkund_Waterfall'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Devkund_Waterfall'
+    checked: '2026-12-24'
+  - url: 'https://www.mischieftreks.com/tours/devkund-waterfall-trek'
+    checked: '2026-12-24'
+  - url: 'https://www.mischieftreks.com/tours/devkund-waterfall-trek'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://www.punekarnews.in/entry-banned-at-devkund-waterfall-tamhini-ghat-and-secret-point-till-september-30-strict-rules-imposed-for-tourist-safety/'
+    checked: '2026-12-24'
+  - url: 'https://www.freepressjournal.in/mumbai/two-pune-midc-employees-drown-at-prohibited-devkund-waterfall-in-mangaon-maharashtra'
+    checked: '2026-12-24'
+  - url: 'https://www.navarashtra.com/maharashtra/raigad/two-tourists-drown-at-devkund-waterfall-after-ignoring-entry-ban-search-operation-underway-1278334.html'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (3):
+  - url: 'https://www.punekarnews.in/pune-two-chakan-employees-drown-at-devkund-waterfall-after-allegedly-ignoring-police-warning-group-booked/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (4):
+  - url: 'https://www.treksandtrails.org/tours/devkund-waterfall-trek-one-day'
+    checked: '2026-12-24'
+place.yaml / location:
+  - note: 'The end of OSM''s "Devkund trail", beside the stream below the fall. OSM has no point for the fall; Wikidata puts it 290 m to the south-east, where the Plus Valley gorge opens out. Esri World Imagery shows neither the fall nor its pool under the trees, so the pin is approximate'

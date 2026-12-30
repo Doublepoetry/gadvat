@@ -1,0 +1,17 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '221'
+kind: 'fort'
+notable: false
+location: [16.042, 73.46]
+locationAccuracy: 'close'
+wikidata: 'Q13413791'
+wikipedia: 'https://en.wikipedia.org/wiki/Sindhudurg_Fort'
+commons: 'Sindhudurg Fort'
+maps: 'https://www.google.com/maps/search/?api=1&query=16.042,73.460'
+plan:
+  outline: 'way/19804981'
+  features: ['node/2713509503']
+  paths: ['way/426199529', 'way/426199527', 'way/426199528']
+  sources: 'sources.yaml'
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

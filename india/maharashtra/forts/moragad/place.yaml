@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '281'
+kind: 'fort'
+notable: false
+location: [20.75308, 74.06664]
+locationAccuracy: 'approx'
+wikidata: 'Q24951603'
+wikipedia: 'https://en.wikipedia.org/wiki/Mora_fort'
+commons: 'Mora Fort'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Narnala fort click.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/9/99/Narnala_fort_click.jpg"
+  width: 1280
+  height: 960
+  credit: "Sohan wankhade"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Narnala_fort_click.jpg"
+  taken: "2019-02"
+- file: "Nau Gaj Cnnon Narnala fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Nau_Gaj_Cnnon_Narnala_fort.jpg/1280px-Nau_Gaj_Cnnon_Narnala_fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Satish-ansingkar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Nau_Gaj_Cnnon_Narnala_fort.jpg"
+  taken: "2017-10"
+- file: "Mahakali Gate.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mahakali_Gate.jpg/1280px-Mahakali_Gate.jpg"
+  width: 1280
+  height: 960
+  credit: "Satish-ansingkar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mahakali_Gate.jpg"
+  taken: "2017-10"
+- file: "Narnala fort trip.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/3/36/Narnala_fort_trip.jpg"
+  width: 1280
+  height: 960
+  credit: "Sohan wankhade"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Narnala_fort_trip.jpg"
+  taken: "2019-02"
+- file: "Narnala Fort... Bastion.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Narnala_Fort..._Bastion.jpg/1280px-Narnala_Fort..._Bastion.jpg"
+  width: 1280
+  height: 960
+  credit: "Satish-ansingkar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Narnala_Fort..._Bastion.jpg"
+  taken: "2017-10"

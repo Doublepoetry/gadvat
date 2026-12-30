@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '192'
+kind: 'fort'
+notable: false
+locationAccuracy: 'approx'
+wikidata: 'Q7290176'
+wikipedia: 'https://en.wikipedia.org/wiki/Ramsej_Fort'
+startNames: [[null, 'Aashewadi', 'आशेवाडी']]
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

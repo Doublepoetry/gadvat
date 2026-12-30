@@ -1,112 +1,49 @@
-short:
-  water:
-    text: 'Well in the fort, water all year'
-    textMr: 'किल्ल्यातील विहिरीत बारमाही पाणी'
-    textHi: 'किले के कुएँ में साल भर पानी'
-  stay:
-    text: 'No stay at the fort'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की जगह नहीं'
-  reach:
-    text: 'ST bus to Ramtek, then rickshaw'
-    textMr: 'एसटीने रामटेक, मग रिक्षा'
-    textHi: 'एसटी से रामटेक, फिर रिक्शा'
-water:
-  - at: 'top'
-    text: 'The well inside the fort has water all year.'
-    textMr: 'किल्ल्यातील विहिरीत बारमाही पाणी असते.'
-    textHi: 'किले के अंदर के कुएँ में साल भर पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Nagardhan-fort', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food at the fort.'
-    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Meals are available in Ramtek.'
-    textMr: 'रामटेक गावात जेवणाची सोय आहे.'
-    textHi: 'रामटेक गाँव में खाने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Nagardhan-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay at the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'State transport buses run from Nagpur to Ramtek, 50 km.'
-    textMr: 'नागपूरहून रामटेकला एसटी बस आहे, अंतर 50 किमी.'
-    textHi: 'नागपुर से रामटेक के लिए एसटी बस है, दूरी 50 किमी.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Nagardhan-fort', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Six-seater rickshaws go from Ramtek to Nagardhan.'
-    textMr: 'रामटेकहून नगरधनला जाण्यासाठी 6 आसनी रिक्षा मिळतात.'
-    textHi: 'रामटेक से नगरधन जाने के लिए 6 सीट वाले रिक्शा मिलते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'At Ramtek village take the road to the right; after 7 km it comes to Nagardhan village, and the fort is just outside.'
-    textMr: 'रामटेक गावातून उजव्या हाताचा रस्ता 7 किमीवरील नगरधन गावात जातो; किल्ला गावाबाहेरच आहे.'
-    textHi: 'रामटेक गाँव से दाहिने हाथ की सड़क 7 किमी पर नगरधन गाँव पहुँचती है; किला गाँव के ठीक बाहर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Nagardhan-fort', checked: '2026-12-24' }
-walk:
-  - hours: [0.08, 0.08]
-    covers: 'one way'
-    text: 'From Nagardhan village the fort is 5 minutes away.'
-    textMr: 'नगरधन गावातून किल्ल्यापर्यंत 5 मिनिटे लागतात.'
-    textHi: 'नगरधन गाँव से किले तक 5 मिनट लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort',
-          checked: '2026-12-24'
-        }
-  - hours: [1, 1]
-    covers: 'whole route'
-    text: 'Seeing the whole fort takes about an hour.'
-    textMr: 'संपूर्ण किल्ला पाहायला सुमारे 1 तास लागतो.'
-    textHi: 'पूरा किला देखने में लगभग 1 घंटा लगता है.'
-    sources:
-      - { url: 'https://durgbharari.in/nagardhan/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/nagardhan/'
+    quote: 'Nagardhan Fort was originally built by the Vakataka dynasty, which ruled from the 3rd to 5th century CE'
+  - url: 'https://durgbharari.in/nagardhan/'
+    quote: 'the fort came under the rule of the Gonds, who rebuilt it. Later, in the Maratha period, Raghuji Bhosale of Nagpur rebuilt the fort again'
+History:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nagardhan-fort'
+    quote: याला भुयारी देवी न्हणत असले तरी येथे पाण्याच्या टाक्याजवळ देवीच्या मुर्तीची स्थापना
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Nagardhan-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Nagardhan-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Nagardhan-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Nagardhan-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Nagardhan-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://durgbharari.in/nagardhan/'
+    checked: '2026-12-24'

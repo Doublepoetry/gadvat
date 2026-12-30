@@ -1,50 +1,32 @@
-short:
-  reach:
-    text: 'Bus to the Belapur fort stop'
-    textMr: 'बेलापूर किल्ला थांब्यापर्यंत बस'
-    textHi: 'बेलापुर किला स्टॉप तक बस'
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Belapur', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Buses run to Belapur from Dombivli, Thane, Kalyan and Mumbai; get off at the Belapur fort stop.'
-    textMr: 'डोंबिवली, ठाणे, कल्याण आणि मुंबईहून बेलापूरला बस आहेत; बेलापूर किल्ला थांब्यावर उतरावे.'
-    textHi: 'डोंबिवली, ठाणे, कल्याण और मुंबई से बेलापुर के लिए बसें हैं; बेलापुर किला स्टॉप पर उतरें.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Belapur', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Belapur', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'The bastion stands at the Palm Beach Road junction, opposite the Navi Mumbai municipal office, on the Belapur to Uran road.'
-    textMr: 'बेलापूर-उरण रस्त्यावर पाम बीच रोड चौकात, नवी मुंबई महापालिका कार्यालयासमोर बुरूज उभा आहे.'
-    textHi: 'बेलापुर-उरण सड़क पर पाम बीच रोड चौक में, नवी मुंबई महानगरपालिका कार्यालय के सामने बुर्ज खड़ा है.'
-    sources:
-      - { url: 'https://durgbharari.in/belapur/', checked: '2026-12-24' }
-walk:
-  - hours: [0.1, 0.1]
-    covers: 'one way'
-    text: 'The fort is about 5 minutes from Belapur village.'
-    textMr: 'बेलापूर गावातून किल्ला सुमारे 5 मिनिटांवर आहे.'
-    textHi: 'बेलापुर गाँव से किला लगभग 5 मिनट पर है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Belapur', checked: '2026-12-24' }
-  - hours: [1.5, 1.5]
-    covers: 'whole route'
-    text: 'Walking round the whole area and the fort takes about an hour and a half.'
-    textMr: 'संपूर्ण परिसर आणि किल्ला फिरून पाहण्यास सुमारे दीड तास लागतो.'
-    textHi: 'पूरा परिसर और किला घूमकर देखने में लगभग डेढ़ घंटा लगता है.'
-    sources:
-      - { url: 'https://durgbharari.in/belapur/', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'Citizen Matters (July 2021) says the fort has been mostly out of bounds since restoration began in June 2019. A Navimumbai.com guide (October 2026) found no published hours or entry rules. It is not clear whether visitors are let in now.'
-    textMr: 'सिटिझन मॅटर्सनुसार (जुलै 2021) जून 2019 मध्ये डागडुजी सुरू झाल्यापासून किल्ल्यात बहुतेक वेळा प्रवेश नाही. नवीमुंबई डॉट कॉमच्या माहितीनुसार (ऑक्टोबर 2026) वेळा किंवा प्रवेशाचे नियम कुठे जाहीर केलेले नाहीत. सध्या आत जाता येते का, हे स्पष्ट नाही.'
-    textHi: 'सिटिज़न मैटर्स (जुलाई 2021) के अनुसार जून 2019 में मरम्मत शुरू होने के बाद से किले में ज़्यादातर प्रवेश बंद है. नवीमुंबई डॉट कॉम की गाइड (अक्टूबर 2026) को समय या प्रवेश के नियम कहीं प्रकाशित नहीं मिले. अभी अंदर जा सकते हैं या नहीं, यह साफ़ नहीं है.'
-    sources:
-      - {
-          url: 'https://citizenmatters.in/when-will-belapur-fort-be-restored/',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://navimumbai.com/belapur-fort-guide/', checked: '2026-12-24' }
-notFound: ['water', 'rope', 'guide', 'food', 'stay', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+district:
+  - note: the district the pages give; the pin is on the district line
+  - url: 'https://durgbharari.in/belapur/'
+    quote: 'BELAPUR TYPE : COASTAL FORT DISTRICT : THANE'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=belapur-fort'
+    quote: ठाणे जिल्ह्यातील इतर किल्ले आजोबा (आजा पर्वत)
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Belapur-fort'
+    quote: Belapur Fort Land Forts Thane
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Belapur'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Belapur'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Belapur'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/belapur/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Belapur'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://durgbharari.in/belapur/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://citizenmatters.in/when-will-belapur-fort-be-restored/'
+    checked: '2026-12-24'
+  - url: 'https://navimumbai.com/belapur-fort-guide/'
+    checked: '2026-12-24'

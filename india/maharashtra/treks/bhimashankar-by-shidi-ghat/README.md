@@ -1,63 +1,63 @@
 ---
-id: '296'
-name: 'Bhimashankar by Shidi Ghat'
-nameMarathi: 'शिडी घाटाने भीमाशंकर'
-nameHindi: 'शिडी घाट से भीमाशंकर'
-# OSM's Bhimashankar Temple, where the climb from Khandas by Shidi Ghat ends
-coordinates: [19.07201, 73.53604]
-locationAccuracy: 'close'
-type: 'Trek'
-district: 'Pune'
-region: 'Western Maharashtra'
-notable: false
-# The temple is the top: the walk ends there, not on higher ground on the plateau
-summit: [19.07201, 73.53604]
-# OSM maps Kadhewadi nearest the road head; every source starts the walk from Khandas
-startNames: [['Kadhewadi', 'Khandas', 'खांडस']]
-place:
-  access:
-    - kind: closure
-      text: 'Was closed by the Wildlife Department until 30 September in 2024, the route from Khandas by Shidi Ghat with the other trails in the sanctuary.'
-      textMr: '2024 मध्ये 30 सप्टेंबरपर्यंत वन्यजीव विभागाने अभयारण्यातील इतर वाटांसोबत खांडसहून शिडी घाटाने जाणारी वाट बंद ठेवली.'
-      textHi: '2024 में 30 सितंबर तक वन्यजीव विभाग ने अभयारण्य के दूसरे रास्तों के साथ खांडस से शिडी घाट वाला रास्ता बंद रखा.'
-      short: 'Until 30 September 2024'
-      shortMr: '30 सप्टेंबर 2024 पर्यंत'
-      shortHi: '30 सितंबर 2024 तक'
-      closed: [8, 9]
-      source: 'https://www.thebridgechronicle.com/news/bhimashankar-trails-closed-for-tourism-until-september-30'
-      checked: '2026-11-29'
-  # The official season is for Bhimashankar as a whole, not this walk, so no months are shown
-  sources: {}
-routes:
-  # Up OSM's "Shidi ghat" path from the road head, on by its "Ganesh ghat" path to the village roads
-  # below the temple
-  - ways: ['way/862907757', 'way/860765474', 'way/1454255942']
-    end: 'Bhimashankar'
-    endMr: 'भीमाशंकर'
-    endHi: 'भीमाशंकर'
-# Only blogs time it ("around 4.5 hours" up from Khandas), so no time is shown
-routeTimes:
-  - from: 'Khandas'
-    hours: 'none'
-    sources:
-      - {
-          url: 'https://tripsaffron.com/blog/bhimashankar/bhimashankar-trek-guide',
-          checked: '2026-11-29'
-        }
+name: Bhimashankar by Shidi Ghat
+type: Trek
+district: Pune
+region: Western Maharashtra
 ---
 
-## Short description
+# Bhimashankar by Shidi Ghat
 
 A steep climb from Khandas in the Konkan up Shidi Ghat, by iron ladders fixed to the rock near the top, to the Bhimashankar temple
 
-# Marathi
+## Water
 
-## Short description
+- On top: Drinking water is plentiful at Bhimashankar all year.
 
-कोकणातील खांडस गावापासून शिडी घाटाने, माथ्याजवळ कातळात बसवलेल्या लोखंडी शिड्यांनी, भीमाशंकर मंदिरापर्यंतची तीव्र चढाई
+## Rules and closures
 
-# Hindi
+- Closure, August to September: Was closed by the Wildlife Department until 30 September in 2024, the route from Khandas by Shidi Ghat with the other trails in the sanctuary.
+  - In short: Until 30 September 2024
 
-## Short description
+## Food
 
-कोंकण के खांडस गाँव से शिडी घाट होकर, शिखर के पास चट्टान में लगी लोहे की सीढ़ियों से, भीमाशंकर मंदिर तक की खड़ी चढ़ाई
+- On top: There are eating places at Bhimashankar.
+
+## Stay
+
+- On top: Bhimashankar has a state tourism hotel outside the village and costly rooms in village homes; rooms are hard to get in the monsoon.
+- At the base: A night stay can be arranged in Khandas.
+
+## How to reach
+
+- By bus: Buses run from Karjat to Kashele and Khandas, but their timings are unreliable.
+- By jeep: Shared tum-tums and vans run from the west side of Neral station to Kashele and on to Khandas; rickshaws also go from Karjat.
+- By road: From the bridge on the tar road at Khandas, the left turn leads to Shidi Ghat and the right to Ganesh Ghat.
+
+## Railway station
+
+- Trekkers come by train to Karjat or Neral.
+
+## Ways up
+
+### Khandas
+
+- Ends at: Bhimashankar
+- Time shown: none
+- Time in the sources: 4 hours, one way. Khandas to Bhimashankar by Shidi Ghat, about 4 hours; three ladders in the first hour and a half, then a rock patch.
+
+## Where sources disagree
+
+- Rules and closures: In 2024 the Wildlife Department closed the whole Khandas to Bhimashankar route, Shidi Ghat included, until 30 September (news of 3 August 2024). No official page for 2025 or 2026 was found; travel blogs say it recurs.
+- Rules and closures: The 2024 closure news says entering restricted parts of the sanctuary without permission brings action under the Wildlife Protection Act; no page says how a trekker gets permission.
+- Best months: Trekshitiz gives 'all year' for Bhimashankar as a whole, but the same page says Shidi Ghat turns very slippery in the monsoon, and the route was closed in the 2024 monsoon.
+- How to reach: Karjat to Khandas is about 14 km on the Marathi Trekshitiz page and around 34 km on its English page.
+- Rope: A page says: A rope is advised for the stream crossing below the ladders; groups fix one from a bolt for beginners on the rock patch above the third ladder.
+- Guide: A page says: Shidi Ghat is hard and should not be taken without an experienced guide.
+- Rules and closures: A page says: A July 2026 order during heavy rain barred entering fast water, standing under falls, filming at risky spots and alcohol at Bhimashankar.
+
+## Not found yet
+
+- Water, on the way
+- Food, at the base
+- Airport
+- Mobile signal

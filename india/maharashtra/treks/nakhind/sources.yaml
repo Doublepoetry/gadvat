@@ -1,97 +1,47 @@
-water:
-  - at: 'way'
-    text: 'Just after Vaghinichi Wadi, on the right, a well has cold drinking water.'
-    textMr: 'वाघिणीची वाडी सोडल्यावर लगेच उजव्या बाजूला एका विहिरीत थंड पिण्याचे पाणी आहे.'
-    textHi: 'वाघिणीची वाडी छोड़ते ही दाहिनी ओर एक कुएँ में ठंडा पीने का पानी है.'
-    sources:
-      - {
-          url: 'https://happilyevr.tumblr.com/post/105250902303/nakhind-the-short-trek-made-long',
-          checked: '2026-12-24'
-        }
-  - at: 'top'
-    has: false
-    text: 'There is no water on top.'
-    textMr: 'माथ्यावर पाणी मिळत नाही.'
-    textHi: 'चोटी पर पानी नहीं मिलता.'
-    sources:
-      - {
-          url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.mumbaitrekkers.com/event-page/nakhind', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on top.'
-    textMr: 'माथ्यावर खाण्याचे काही मिळत नाही.'
-    textHi: 'चोटी पर खाने का कुछ नहीं मिलता.'
-    sources:
-      - {
-          url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'jeep'
-    text: 'Shared autos run from the east side of Vangani station to Bedisgaon, 5 km, for Rs 20 a seat or Rs 100 for the whole auto.'
-    textMr: 'वांगणी स्थानकाच्या पूर्व बाजूने बेडिसगावपर्यंत शेअर रिक्षा जातात; अंतर 5 किमी, प्रति सीट 20 रुपये किंवा संपूर्ण रिक्षा 100 रुपये.'
-    textHi: 'वांगणी स्टेशन की पूर्वी ओर से बेडिसगाव तक शेयर ऑटो चलते हैं; दूरी 5 किमी, प्रति सीट 20 रुपये या पूरा ऑटो 100 रुपये.'
-    sources:
-      - {
-          url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Trekkers use Vangani railway station.'
-    textMr: 'ट्रेकर्स वांगणी रेल्वे स्थानक वापरतात.'
-    textHi: 'ट्रेकर वांगणी रेलवे स्टेशन का उपयोग करते हैं.'
-    sources:
-      - {
-          url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.mumbaitrekkers.com/event-page/nakhind', checked: '2026-12-24' }
-signal:
-  - text: 'The Jio network was weak at the Nedhe, the rock hole on the ridge.'
-    textMr: 'कड्यावरील नेढ्यापाशी जिओचे नेटवर्क कमकुवत होते.'
-    textHi: 'धार पर के नेढे के पास जियो का नेटवर्क कमज़ोर था.'
-    sources:
-      - {
-          url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'walk'
-    text: 'Bedisgaon to the ridge or Nedhe, one way: a 2023 blog says 2 hours, a 2020 account 1.5 hours, a 2014 blog about 2.5 hours in two parts, and an operator 3.5 hours'
-    sources:
-      - {
-          url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.tripoto.com/india/trips/nakhind-ridge-my-first-trek-5ff9a8f299239',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://happilyevr.tumblr.com/post/105250902303/nakhind-the-short-trek-made-long',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.mumbaitrekkers.com/event-page/nakhind', checked: '2026-12-24' }
-  - about: 'months'
-    text: 'A page says: September to January.'
-    sources:
-      - {
-          url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/',
-          checked: '2026-12-24'
-        }
-  - about: 'guide'
-    text: 'A page says: First-time visitors are advised to hire a guide at Vaghinichi Wadi for the forest path to the ridge; the yellow marks on the rocks have faded.'
-    sources:
-      - {
-          url: 'https://happilyevr.tumblr.com/post/105250902303/nakhind-the-short-trek-made-long',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/',
-          checked: '2026-12-24'
-        }
-notFound: ['rope', 'access', 'food base', 'stay', 'airport']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On the way:
+  - url: 'https://happilyevr.tumblr.com/post/105250902303/nakhind-the-short-trek-made-long'
+    checked: '2026-12-24'
+'Water / On top, none':
+  - url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/'
+    checked: '2026-12-24'
+  - url: 'https://www.mumbaitrekkers.com/event-page/nakhind'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/'
+    checked: '2026-12-24'
+  - url: 'https://www.mumbaitrekkers.com/event-page/nakhind'
+    checked: '2026-12-24'
+Mobile signal:
+  - url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/'
+    checked: '2026-12-24'
+Ways up / Bedisgaon / Time shown:
+  - note: 'Operators give "3.5 Hours to ascend" and "Ascend 4hour" from Bedisgaon, and another 3 hours to the needle hole on a 7 km trek; none says it is for this 2.8 km from the road end, so no time is given'
+Where sources disagree / Other walking times:
+  - url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/'
+    checked: '2026-12-24'
+  - url: 'https://www.tripoto.com/india/trips/nakhind-ridge-my-first-trek-5ff9a8f299239'
+    checked: '2026-12-24'
+  - url: 'https://happilyevr.tumblr.com/post/105250902303/nakhind-the-short-trek-made-long'
+    checked: '2026-12-24'
+  - url: 'https://www.mumbaitrekkers.com/event-page/nakhind'
+    checked: '2026-12-24'
+Where sources disagree / Best months:
+  - url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/'
+    checked: '2026-12-24'
+Where sources disagree / Guide:
+  - url: 'https://happilyevr.tumblr.com/post/105250902303/nakhind-the-short-trek-made-long'
+    checked: '2026-12-24'
+  - url: 'https://maharashtrafortsexplore.wordpress.com/2023/11/28/nakhind-trek/'
+    checked: '2026-12-24'
+place.yaml / location:
+  - note: 'OSM''s Nakhind peak (node 9196971653), where the path up from Bedisgaon reaches the ridge. The top is higher ground 205 m to the south-east, which the build finds from the name and walks on to. OSM has a second peak, "Nakinda Hill", 730 m to the south'
+place.yaml / startNames:
+  - note: 'OSM has only an isolated dwelling at the pin, no village; the walk starts from Bedisgaon'

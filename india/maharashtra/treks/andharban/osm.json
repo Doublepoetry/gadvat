@@ -1,0 +1,62 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Pimpri",
+   "mr": "पिंपरी",
+   "m": 130,
+   "dir": "E"
+  },
+  "pathsKm": 11.3,
+  "pathToTop": true,
+  "onFort": [
+   {
+    "name": "Pimpri",
+    "mr": "पिंपरी",
+    "kind": "Place",
+    "ll": [73.42687, 18.50965]
+   },
+   {
+    "name": "Hirdiwadi",
+    "mr": null,
+    "kind": "Place",
+    "ll": [73.38265, 18.48671]
+   }
+  ]
+ },
+ "nearest": {
+  "station": {
+   "name": "Kolad",
+   "hi": "कोलाड",
+   "osm": "node/4255635419",
+   "km": 25
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 53
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.42487, 18.50741],
+   "ele": 670,
+   "match": "pin"
+  },
+  "ways": [
+   "pimpri-to-bhira"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mulshi Subdistrict",
+  "road": "Andharban Trail",
+  "state": "Maharashtra",
+  "state_district": "Pune",
+  "village": "Pimpri"
+ }
+}

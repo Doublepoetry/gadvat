@@ -1,15 +1,8 @@
-notFound:
-  [
-    'water',
-    'months',
-    'rope',
-    'guide',
-    'access',
-    'food',
-    'stay',
-    'reach',
-    'station',
-    'airport',
-    'signal',
-    'walk'
-  ]
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+First line:
+  - url: 'https://en.wikipedia.org/wiki/Fort_George,_Bombay'
+    quote: The site upon which Fort George was later built was originally occupied by Dongri Fort
+History:
+  - url: 'https://www.cambridge.org/core/journals/urban-history/article/bombay-the-genealogy-of-a-global-imperial-city/237543805FDCB1EE8A058304813B787C'
+    quote: 'One of the earliest projects, dating from the mid-1690s, was to construct a fort on Dongri Hill'

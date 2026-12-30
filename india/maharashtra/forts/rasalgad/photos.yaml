@@ -1,0 +1,48 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Rasalgad1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Rasalgad1.jpg/1280px-Rasalgad1.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rasalgad1.jpg"
+- file: "Lime mortar.jpeg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Lime_mortar.jpeg/1280px-Lime_mortar.jpeg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe (talk) (Uploads)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Lime_mortar.jpeg"
+- file: "Rasalgad3.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Rasalgad3.jpg/1280px-Rasalgad3.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rasalgad3.jpg"
+- file: "Rasalgad5.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Rasalgad5.jpg/1280px-Rasalgad5.jpg"
+  width: 1280
+  height: 2276
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rasalgad5.jpg"
+- file: "RASALGAD FORT,MAHARASHTRA ,INDIA.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/RASALGAD_FORT%2CMAHARASHTRA_%2CINDIA.jpg/1280px-RASALGAD_FORT%2CMAHARASHTRA_%2CINDIA.jpg"
+  width: 1280
+  height: 1791
+  credit: "GR PHOTOGRAPHY"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:RASALGAD_FORT,MAHARASHTRA_,INDIA.jpg"
+  taken: "2021-05"

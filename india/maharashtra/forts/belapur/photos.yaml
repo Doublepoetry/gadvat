@@ -1,0 +1,51 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Belapur fort 7.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Belapur_fort_7.jpg/1280px-Belapur_fort_7.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Belapur_fort_7.jpg"
+  taken: "2008-06"
+- file: "Belapur fort 1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Belapur_fort_1.jpg/1280px-Belapur_fort_1.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Belapur_fort_1.jpg"
+  taken: "2008-06"
+- file: "BelapurFort 01.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/BelapurFort_01.jpg/1280px-BelapurFort_01.jpg"
+  width: 1280
+  height: 720
+  credit: "Pradeep717"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:BelapurFort_01.jpg"
+- file: "Belapur Fort in Summer.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Belapur_Fort_in_Summer.jpg/1280px-Belapur_Fort_in_Summer.jpg"
+  width: 1280
+  height: 2276
+  credit: "सावंत योगेश ९७"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Belapur_Fort_in_Summer.jpg"
+  taken: "2019-03"
+- file: "Belapur fort 5.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Belapur_fort_5.jpg/1280px-Belapur_fort_5.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Belapur_fort_5.jpg"
+  taken: "2008-06"

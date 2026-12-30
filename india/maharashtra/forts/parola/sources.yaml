@@ -1,94 +1,30 @@
-short:
-  water:
-    text: 'No water in the fort, get it in town'
-    textMr: 'गडावर नाही, पारोळा गावात मिळते'
-    textHi: 'किले में नहीं, पारोळा गाँव में मिलता है'
-  stay:
-    text: 'No stay in the fort, stay in Parola'
-    textMr: 'गडावर नाही, पारोळा गावात सोय'
-    textHi: 'किले में नहीं, पारोळा गाँव में व्यवस्था'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no water in the fort; it is available in Parola town.'
-    textMr: 'गडावर पाण्याची सोय नाही; पारोळा गावात मिळते.'
-    textHi: 'गढ़ पर पानी की व्यवस्था नहीं है; पारोळा गाँव में मिलता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food in the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर भोजन की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Meals are available in Parola town.'
-    textMr: 'पारोळा गावात जेवणाची सोय होते.'
-    textHi: 'पारोळा गाँव में भोजन मिल जाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay in the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Stay is possible in Parola town.'
-    textMr: 'पारोळा गावात राहण्याची सोय होते.'
-    textHi: 'पारोळा गाँव में ठहरने की व्यवस्था हो जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: 'Parola is 35 km from Dhule on the Dhule to Jalgaon road and 22 km from Amalner; the fort gate is among the shops in the town market.'
-    textMr: 'पारोळा धुळे-जळगाव रस्त्यावर धुळ्यापासून 35 किमी व अंमळनेरपासून 22 किमी आहे; किल्ल्याचे प्रवेशद्वार गावातील बाजारात दुकानांच्या रांगेत आहे.'
-    textHi: 'पारोळा धुळे-जळगाव सड़क पर धुळे से 35 किमी और अंमळनेर से 22 किमी है; किले का प्रवेशद्वार गाँव के बाज़ार में दुकानों की कतार में है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/parola/', checked: '2026-12-24' }
-walk:
-  - hours: [0.08, 0.08]
-    covers: 'one way'
-    text: 'About 5 minutes from the town to the fort.'
-    textMr: 'गावातून किल्ल्यापर्यंत सुमारे 5 मिनिटे.'
-    textHi: 'गाँव से किले तक लगभग 5 मिनट.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'rope', 'guide', 'access', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/parola/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=parola-fort'
+    checked: '2026-12-24'

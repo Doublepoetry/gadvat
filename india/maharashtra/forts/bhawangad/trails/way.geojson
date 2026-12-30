@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": null,
+     "mr": null,
+     "ll": [72.74654, 19.58587],
+     "ele": 17
+    },
+    "km": 0.1,
+    "climb": 25,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 17, 33, 42 ],
+    "bus": {
+     "name": "Mahim Police station stop",
+     "mr": null,
+     "km": 7.4
+    },
+    "rail": {
+     "name": "Kelve Road",
+     "mr": "केळवे रोड",
+     "km": 6.3
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [72.74654, 19.58587],
+     [72.7456, 19.58498]
+    ]
+   }
+  }
+ ]
+}

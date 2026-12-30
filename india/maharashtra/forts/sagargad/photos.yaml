@@ -1,0 +1,51 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Sagargad.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Sagargad.jpg/1280px-Sagargad.jpg"
+  width: 1280
+  height: 720
+  credit: "अमित म्हाडेश्वर"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sagargad.jpg"
+  taken: "2016-11"
+- file: "Sagardgad Shivaji Statue 03.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Sagardgad_Shivaji_Statue_03.jpg/1280px-Sagardgad_Shivaji_Statue_03.jpg"
+  width: 1280
+  height: 960
+  credit: "Pradeep717"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sagardgad_Shivaji_Statue_03.jpg"
+  taken: "2012"
+- file: "Sagardgad Shivaji Statue 01.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Sagardgad_Shivaji_Statue_01.jpg/1280px-Sagardgad_Shivaji_Statue_01.jpg"
+  width: 1280
+  height: 1707
+  credit: "Pradeep717"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sagardgad_Shivaji_Statue_01.jpg"
+  taken: "2012"
+- file: "Sagargad Dodhane Falls Close.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sagargad_Dodhane_Falls_Close.jpg/1280px-Sagargad_Dodhane_Falls_Close.jpg"
+  width: 1280
+  height: 1729
+  credit: "Pradeep717"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sagargad_Dodhane_Falls_Close.jpg"
+- file: "Sagargad Monkey Point.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Sagargad_Monkey_Point.jpg/1280px-Sagargad_Monkey_Point.jpg"
+  width: 1280
+  height: 960
+  credit: "Pradeep717"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sagargad_Monkey_Point.jpg"
+  taken: "2012"

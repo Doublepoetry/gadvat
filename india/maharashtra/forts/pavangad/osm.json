@@ -1,0 +1,109 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [16.80404, 74.1273],
+  "osm": "way/120880304"
+ },
+ "around": {
+  "village": {
+   "name": "Budhwarpeth",
+   "mr": "बुधवार पेठ",
+   "m": 520,
+   "dir": "W"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 1870,
+   "dir": "W"
+  },
+  "pathsKm": 0.8,
+  "outline": [
+   [74.12506, 16.80466],
+   [74.12622, 16.80521],
+   [74.12708, 16.80582],
+   [74.12798, 16.80693],
+   [74.1284, 16.80618],
+   [74.1284, 16.80557],
+   [74.12892, 16.80499],
+   [74.1299, 16.80491],
+   [74.13063, 16.80462],
+   [74.13175, 16.80442],
+   [74.13206, 16.80401],
+   [74.13184, 16.8036],
+   [74.1303, 16.80344],
+   [74.12887, 16.80302],
+   [74.1281, 16.80269],
+   [74.12712, 16.80228],
+   [74.12617, 16.80327],
+   [74.12407, 16.80278],
+   [74.12472, 16.80196],
+   [74.12373, 16.80163],
+   [74.12278, 16.80241],
+   [74.12261, 16.80356],
+   [74.12352, 16.8043],
+   [74.12506, 16.80466]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Shri Chatrapati Shahu Maharaj Terminus",
+   "mr": "श्री छत्रपती शाहू महाराज स्थानक",
+   "osm": "node/713156473",
+   "km": 16
+  },
+  "airport": {
+   "name": "Kolhapur Airport",
+   "iata": "KLH",
+   "osm": "way/974689352",
+   "km": 23
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.12897, 16.80459],
+   "ele": 959,
+   "match": "name"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Budhwarpeth",
+    "mr": "बुधवार पेठ",
+    "ll": [74.12258, 16.80529],
+    "ele": 847
+   },
+   "at": [74.12958, 16.80388],
+   "bus": {
+    "name": "Malapude",
+    "mr": null,
+    "km": 18.4
+   },
+   "rail": {
+    "name": "Shri Chatrapati Shahu Maharaj Terminus",
+    "mr": "श्री छत्रपती शाहू महाराज स्थानक",
+    "km": 16.7
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Panhala",
+  "hamlet": "Waghbeel",
+  "historic": "Pavangad Fort",
+  "postcode": "415416",
+  "road": "NH166",
+  "state": "Maharashtra",
+  "state_district": "Kolhapur District",
+  "village": "Navali"
+ }
+}

@@ -1,0 +1,8 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '015'
+kind: 'fort'
+notable: false
+location: [19.74633, 73.83717]
+locationAccuracy: 'close'
+wikidata: 'Q55604541'
+wikipedia: 'https://en.wikipedia.org/wiki/Avandha_Fort'

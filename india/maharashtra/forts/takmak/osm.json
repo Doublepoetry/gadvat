@@ -1,0 +1,49 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.56395, 72.94361],
+  "osm": "node/9196971606"
+ },
+ "around": {
+  "pathsKm": 8.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Vaitarna",
+   "mr": "वैतरणा",
+   "hi": "वैतरना",
+   "osm": "node/529961817",
+   "km": 11
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 53
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.94361, 19.56479],
+   "ele": 592,
+   "match": "wikidata"
+  },
+  "ways": [
+   "sakwar"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Palghar Subdistrict",
+  "historic": "Takmak Fort",
+  "road": "Takmak fort trail",
+  "state": "Maharashtra",
+  "state_district": "Palghar"
+ }
+}

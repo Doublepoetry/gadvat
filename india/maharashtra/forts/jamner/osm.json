@@ -1,0 +1,82 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Jamner",
+   "mr": "जामनेर",
+   "m": 380,
+   "dir": "SW"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 880,
+   "dir": "W"
+  },
+  "outline": [
+   [75.78328, 20.8102],
+   [75.78337, 20.81064],
+   [75.78284, 20.81073],
+   [75.78276, 20.81029],
+   [75.78328, 20.8102]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Jamner",
+   "osm": "node/2668344198",
+   "km": 1
+  },
+  "airport": {
+   "name": "Jalgaon Airport",
+   "iata": "JLG",
+   "osm": "way/1011950712",
+   "km": 23
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [75.78227, 20.80984],
+   "ele": 263,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Jamner",
+    "mr": "जामनेर",
+    "ll": [75.78016, 20.80841],
+    "ele": 257
+   },
+   "at": [75.78202, 20.80998],
+   "bus": {
+    "name": "hivarakhrde bk",
+    "mr": null,
+    "km": 6.1
+   },
+   "rail": {
+    "name": "Jamner",
+    "mr": null,
+    "km": 0.6
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Jamner",
+  "postcode": "424206",
+  "state": "Maharashtra",
+  "state_district": "Jalgaon District",
+  "suburb": "Jamner Pura",
+  "town": "Jamner"
+ }
+}

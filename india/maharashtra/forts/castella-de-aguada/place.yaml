@@ -1,0 +1,15 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '039'
+kind: 'fort'
+notable: false
+location: [19.04206, 72.81861]
+locationAccuracy: 'close'
+summit: 'pin'
+wikidata: 'Q5049681'
+wikipedia: 'https://en.wikipedia.org/wiki/Castella_de_Aguada'
+commons: 'Castella de Aguada'
+skipRoutesAt: [[19.04204, 72.81854]]
+roadFrom: ['Mumbai', 'मुंबई']
+plan:
+  outline: 'way/654567861'
+  features: ['node/346612688']

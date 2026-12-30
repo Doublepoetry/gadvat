@@ -1,0 +1,9 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '146'
+kind: 'fort'
+notable: false
+location: [16.0505, 73.9707]
+locationAccuracy: 'close'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Manohargad'
+plan:
+  features: []

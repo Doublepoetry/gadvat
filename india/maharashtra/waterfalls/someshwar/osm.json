@@ -1,0 +1,73 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Gangapur",
+   "mr": null,
+   "m": 710,
+   "dir": "W"
+  },
+  "bus": {
+   "name": "Shivaji Nagar",
+   "mr": null,
+   "m": 2930,
+   "dir": "SW"
+  },
+  "pathsKm": 0.5
+ },
+ "nearest": {
+  "station": {
+   "name": "Nashik Road",
+   "hi": "नाशिक रोड",
+   "osm": "node/794350354",
+   "km": 15
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 20
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.7234, 20.0292],
+   "ele": 575,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Gangapur",
+    "mr": null,
+    "ll": [73.7234, 20.0292],
+    "ele": 575,
+    "away": 710
+   },
+   "bus": {
+    "name": "Shivaji Nagar",
+    "mr": null,
+    "km": 2.9
+   },
+   "rail": {
+    "name": "Nashik Road",
+    "mr": null,
+    "km": 15.3
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Nashik Subdistrict",
+  "postcode": "422007",
+  "road": "Gangapur Road",
+  "state": "Maharashtra",
+  "state_district": "Nashik",
+  "suburb": "Anandwali",
+  "tourism": "Someshwar waterfall",
+  "village": "Gangapur"
+ }
+}

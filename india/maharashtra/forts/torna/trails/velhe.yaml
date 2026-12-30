@@ -1,0 +1,5 @@
+# How this way is put together, by hand. The trail job reads it and writes velhe.geojson.
+id: velhe
+osm: ['way/860650105']
+# OSM's way runs on past the gate, which it doesn't map, to Budhla machi
+stop: [18.27665, 73.62222]

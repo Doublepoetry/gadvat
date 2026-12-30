@@ -1,0 +1,56 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Chandvad",
+   "mr": "चांदवड",
+   "m": 4900,
+   "dir": "SE"
+  },
+  "onFort": [
+   {
+    "name": "Shiv Temple",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [74.21063, 20.36306]
+   }
+  ],
+  "pathsKm": 11.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Summit",
+   "osm": "node/6171506365",
+   "km": 22
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 41
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.2074, 20.35859],
+   "ele": 1360,
+   "match": "name"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Chandwad Taluka",
+  "postcode": "423101",
+  "road": "Indrai fort",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "town": "Chandvad"
+ }
+}

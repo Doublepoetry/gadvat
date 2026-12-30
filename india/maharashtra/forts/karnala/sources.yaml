@@ -1,173 +1,93 @@
-short:
-  water:
-    text: 'None on the way, cistern on top all year'
-    textMr: 'वाटेत नाही, गडावर टाक्यात बारमाही'
-    textHi: 'रास्ते में नहीं, किले पर टंकी में साल भर'
-  stay:
-    text: 'Rest house and hotels at the foot'
-    textMr: 'पायथ्याशी विश्रामधाम आणि हॉटेल'
-    textHi: 'तलहटी में विश्रामगृह और होटल'
-  access:
-    text: 'Entry ₹60, plastic-free zone'
-    textMr: 'प्रवेश ₹60, प्लास्टिकमुक्त क्षेत्र'
-    textHi: 'प्रवेश ₹60, प्लास्टिक मुक्त क्षेत्र'
-  reach:
-    text: 'Bus from Panvel to the sanctuary gate'
-    textMr: 'पनवेलहून अभयारण्याच्या दारापर्यंत बस'
-    textHi: 'पनवेल से अभयारण्य के द्वार तक बस'
-water:
-  - at: 'top'
-    text: 'A rock-cut cistern on the fort has drinking water all year.'
-    textMr: 'गडावरील टाक्यात बारमाही पिण्याचे पाणी असते.'
-    textHi: 'किले की टंकी में साल भर पीने का पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Karnala_Fort', checked: '2026-12-24' }
-  - at: 'way'
-    has: false
-    text: 'There is no water on the trail until the cistern on top.'
-    textMr: 'वाटेत पाणी नाही; माथ्यावरील टाक्यापर्यंत पाणी मिळत नाही.'
-    textHi: 'रास्ते में पानी नहीं है; ऊपर की टंकी तक पानी नहीं मिलता.'
-    sources:
-      - { url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide', checked: '2026-12-24' }
-months:
-  best: [7, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort',
-        checked: '2026-12-24'
-      }
-rope:
-  needed: true
-  text: 'Only the 100 ft pinnacle on top needs mountaineering equipment and rock-climbing skill; the fort route itself has an iron ladder and railed rock steps.'
-  textMr: 'फक्त माथ्यावरील 100 फुटी सुळक्यासाठी गिर्यारोहणाचे साहित्य आणि प्रस्तरारोहणाचे तंत्र लागते; गडाच्या वाटेवर लोखंडी शिडी आणि कठडे लावलेल्या कातळपायऱ्या आहेत.'
-  textHi: 'सिर्फ़ ऊपर के 100 फुट के सुळके के लिए पर्वतारोहण का सामान और चट्टान-आरोहण की तकनीक चाहिए; किले के रास्ते पर लोहे की सीढ़ी और रेलिंग लगी चट्टानी सीढ़ियाँ हैं.'
-  sources:
-    - { url: 'https://durgbharari.in/karnala/', checked: '2026-12-24' }
-    - { url: 'https://durgbharari.in/karnala/', checked: '2026-12-24' }
-access:
-  - kind: 'rule'
-    text: 'Beehives hang on the pinnacle: do not shout or light a fire near it.'
-    textMr: 'सुळक्यावर मधमाश्यांची पोळी आहेत: तिथे आरडाओरड करू नये किंवा आग पेटवू नये.'
-    textHi: 'सुळके पर मधुमक्खियों के छत्ते हैं: वहाँ शोर न करें और आग न जलाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort',
-          checked: '2026-12-24'
-        }
-  - kind: 'rule'
-    text: 'The sanctuary is a plastic-free zone; gate staff check bottles at entry.'
-    textMr: 'अभयारण्य प्लास्टिकमुक्त क्षेत्र आहे; प्रवेशद्वारावर कर्मचारी बाटल्या तपासतात.'
-    textHi: 'अभयारण्य प्लास्टिक-मुक्त क्षेत्र है; प्रवेश द्वार पर कर्मचारी बोतलें जाँचते हैं.'
-    sources:
-      - { url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide', checked: '2026-12-24' }
-      - { url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide', checked: '2026-12-24' }
-  - kind: 'fee'
-    text: 'Forest Department entry is 60 rupees for an Indian adult and 30 for a child of 5 to 12; parking is 50 for a two-wheeler and 195 for a car.'
-    textMr: 'वन विभागाचे प्रवेश शुल्क भारतीय प्रौढासाठी 60 रुपये, 5 ते 12 वर्षांच्या मुलासाठी 30 रुपये; दुचाकी पार्किंग 50, चारचाकी 195 रुपये.'
-    textHi: 'वन विभाग का प्रवेश शुल्क भारतीय वयस्क के लिए 60 रुपये, 5 से 12 साल के बच्चे के लिए 30 रुपये; दुपहिया पार्किंग 50, कार 195 रुपये.'
-    sources:
-      - { url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide', checked: '2026-12-24' }
-      - { url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide', checked: '2026-12-24' }
-      - { url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide', checked: '2026-12-24' }
-      - { url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/karnala/', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'There are hotels below the fort on the highway.'
-    textMr: 'किल्ल्याखाली महामार्गालगत हॉटेल आहेत.'
-    textHi: 'किले के नीचे राजमार्ग के किनारे होटल हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'base'
-    text: 'The government rest house and hotels at the foot of the fort take guests.'
-    textMr: 'किल्ल्याच्या पायथ्याशी शासकीय विश्रामधामात आणि हॉटेलमध्ये राहण्याची सोय होते.'
-    textHi: 'किले के तल पर सरकारी विश्रामगृह और होटलों में ठहरने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Karnala_Bird_Sanctuary', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Buses leave Panvel bus stand about every 30 minutes from 5 am to 8 pm; any Mumbai to Goa highway bus passes the sanctuary gate.'
-    textMr: 'पनवेल बस स्थानकातून पहाटे 5 ते रात्री 8 पर्यंत साधारण दर 30 मिनिटांनी बस आहे; मुंबई-गोवा महामार्गावरील कोणतीही बस अभयारण्याच्या दारावरून जाते.'
-    textHi: 'पनवेल बस स्टैंड से सुबह 5 से रात 8 बजे तक लगभग हर 30 मिनट पर बस है; मुंबई-गोवा राजमार्ग की कोई भी बस अभयारण्य के द्वार से गुज़रती है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Karnala_Bird_Sanctuary', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=karnala-fort', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Shared cabs from Panvel station reach the sanctuary entrance, and auto rickshaws go from Panvel to the gate.'
-    textMr: 'पनवेल स्थानकाहून शेअर टॅक्सी अभयारण्याच्या प्रवेशद्वारापर्यंत येतात, आणि पनवेलहून रिक्षाही मिळते.'
-    textHi: 'पनवेल स्टेशन से शेयर टैक्सी अभयारण्य के प्रवेश द्वार तक आती हैं, और पनवेल से ऑटो रिक्शा भी मिलता है.'
-    sources:
-      - { url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide', checked: '2026-12-24' }
-      - { url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'The sanctuary gate is on the Mumbai to Goa highway, 12 km from Panvel, just after Shirdhon village.'
-    textMr: 'अभयारण्याचे प्रवेशद्वार मुंबई-गोवा महामार्गावर, पनवेलपासून 12 किमी वर, शिरढोण गावानंतर लगेच आहे.'
-    textHi: 'अभयारण्य का प्रवेश द्वार मुंबई-गोवा राजमार्ग पर, पनवेल से 12 किमी दूर, शिरढोण गाँव के ठीक बाद है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Karnala_Bird_Sanctuary', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Panvel is the nearest railhead.'
-    textMr: 'पनवेल हे सर्वात जवळचे रेल्वे स्थानक आहे.'
-    textHi: 'पनवेल सबसे पास का रेलवे स्टेशन है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Karnala_Bird_Sanctuary', checked: '2026-12-24' }
-walk:
-  - hours: [3, 3]
-    covers: 'one way'
-    text: 'From Akulwadi village on the Rasayani to Apta road, by the path that joins the main trail: about 3 hours.'
-    textMr: 'रसायनी-आपटा मार्गावरील आकुळवाडी गावातून, मुख्य वाटेला मिळणाऱ्या वाटेने: सुमारे 3 तास.'
-    textHi: 'रसायनी-आपटा मार्ग के आकुळवाडी गाँव से, मुख्य रास्ते में मिलने वाली पगडंडी से: लगभग 3 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'walk'
-    text: 'Main route from the sanctuary gate: Trekshitiz Marathi says 2.5 hours, its English page 1.5 hours to the Karnai temple, Durgbharari under an hour to the plateau below the fort, Wikipedia 1 hour for 2.69 km.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=karnala-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/karnala/', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Karnala_Fort', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'Wikipedia says the sanctuary is open 7 am to 3 pm. A July 2026 guide by Mumbai Trekizens says the gate opens at 7 am, last entry is 4 pm, it closes at 5:30 pm, and it is shut on Mondays.'
-    textMr: 'विकिपीडियानुसार अभयारण्य सकाळी 7 ते दुपारी 3 पर्यंत उघडे असते. मुंबई ट्रेकिझन्सच्या जुलै 2026 च्या माहितीनुसार गेट सकाळी 7 ला उघडते, शेवटचा प्रवेश दुपारी 4 ला, बंद संध्याकाळी 5:30 ला, आणि सोमवारी बंद असते.'
-    textHi: 'विकिपीडिया के अनुसार अभयारण्य सुबह 7 से दोपहर 3 बजे तक खुला रहता है. मुंबई ट्रेकिज़न्स की जुलाई 2026 की गाइड के अनुसार गेट सुबह 7 बजे खुलता है, आखिरी प्रवेश शाम 4 बजे, बंद शाम 5:30 बजे, और सोमवार को बंद रहता है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Karnala_Bird_Sanctuary', checked: '2026-12-24' }
-      - { url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide', checked: '2026-12-24' }
-  - about: 'stay'
-    text: 'Trekshitiz in Marathi says there is no stay on the fort. Its English page says the caves can be used, but at a risk because of the beehives above them.'
-    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावर राहण्याची सोय नाही. त्याच्या इंग्रजी पानानुसार गुहांत राहता येते, पण वरच्या मधमाश्यांच्या पोळ्यांमुळे धोका असतो.'
-    textHi: 'ट्रेकक्षितिज के मराठी पेज के अनुसार किले पर ठहरने की जगह नहीं है. उसके अंग्रेज़ी पेज के अनुसार गुफाओं में रुक सकते हैं, पर ऊपर मधुमक्खियों के छत्तों से खतरा रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=karnala-fort', checked: '2026-12-24' }
-notFound: ['guide', 'food top', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://en.wikipedia.org/wiki/Karnala_Fort'
+    quote: The fort was likely constructed before 1400
+  - url: 'https://durgbharari.in/karnala/'
+    quote: 'History does not mention exactly who built the Karnala fort, but from 1248 to 1318, Karnala was ruled by Devagiri Yadavs'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Karnala_Fort'
+    checked: '2026-12-24'
+'Water / On the way, none':
+  - url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://durgbharari.in/karnala/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/karnala/'
+    checked: '2026-12-24'
+Rules and closures / Rule:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort'
+    checked: '2026-12-24'
+Rules and closures / Rule (2):
+  - url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide'
+    checked: '2026-12-24'
+  - url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide'
+    checked: '2026-12-24'
+  - url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide'
+    checked: '2026-12-24'
+  - url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide'
+    checked: '2026-12-24'
+  - url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/karnala/'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Karnala_Bird_Sanctuary'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://en.wikipedia.org/wiki/Karnala_Bird_Sanctuary'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=karnala-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide'
+    checked: '2026-12-24'
+  - url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://en.wikipedia.org/wiki/Karnala_Bird_Sanctuary'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://en.wikipedia.org/wiki/Karnala_Bird_Sanctuary'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=karnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/karnala/'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Karnala_Fort'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://en.wikipedia.org/wiki/Karnala_Bird_Sanctuary'
+    checked: '2026-12-24'
+  - url: 'https://mumbaitrekizens.in/blog/karnala-fort-trek-guide'
+    checked: '2026-12-24'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=karnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=karnala-fort'
+    checked: '2026-12-24'

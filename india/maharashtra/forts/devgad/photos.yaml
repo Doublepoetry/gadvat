@@ -1,0 +1,51 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Devgad fort.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Devgad_fort.JPG/1280px-Devgad_fort.JPG"
+  width: 1280
+  height: 960
+  credit: "Mvkulkarni23"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Devgad_fort.JPG"
+- file: "Compound wall of Fort Devgad.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Compound_wall_of_Fort_Devgad.JPG/1280px-Compound_wall_of_Fort_Devgad.JPG"
+  width: 1280
+  height: 1707
+  credit: "Mvkulkarni23"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Compound_wall_of_Fort_Devgad.JPG"
+  taken: "2007-01"
+- file: "Devgad beach, Maharashtra.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Devgad_beach%2C_Maharashtra.jpg/1280px-Devgad_beach%2C_Maharashtra.jpg"
+  width: 1280
+  height: 820
+  credit: "Apoo8338"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Devgad_beach,_Maharashtra.jpg"
+  taken: "2016-04"
+- file: "Devgad Ganesh Mandir.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Devgad_Ganesh_Mandir.JPG/1280px-Devgad_Ganesh_Mandir.JPG"
+  width: 1280
+  height: 960
+  credit: "Mvkulkarni23"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Devgad_Ganesh_Mandir.JPG"
+  taken: "2007-01"
+- file: "Devgad fort entrance.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Devgad_fort_entrance.JPG/1280px-Devgad_fort_entrance.JPG"
+  width: 1280
+  height: 960
+  credit: "Mvkulkarni23"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Devgad_fort_entrance.JPG"
+  taken: "2007-01"

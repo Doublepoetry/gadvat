@@ -1,0 +1,45 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.38706, 74.19379],
+  "osm": "node/8076594515"
+ },
+ "around": {
+  "pathsKm": 14.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Summit",
+   "osm": "node/6171506365",
+   "km": 25
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 42
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.19351, 20.38651],
+   "ele": 1330,
+   "match": "name"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Chandwad Taluka",
+  "postcode": "423101",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "town": "Chandvad"
+ }
+}

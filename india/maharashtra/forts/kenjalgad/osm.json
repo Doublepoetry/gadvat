@@ -1,0 +1,73 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.02534, 73.74513],
+  "osm": "node/5450198825"
+ },
+ "around": {
+  "village": {
+   "name": "Pakirewadi",
+   "mr": null,
+   "m": 390,
+   "dir": "NE"
+  },
+  "onFort": [
+   {
+    "name": "Fort Ruins",
+    "mr": null,
+    "kind": "Ruins",
+    "ll": [73.74534, 18.02577]
+   },
+   {
+    "name": "Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.7462, 18.02566]
+   },
+   {
+    "name": "Shri Kenjaljai Maata Prasanna Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.74657, 18.02799]
+   }
+  ],
+  "pathsKm": 9.1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Karanjadi",
+   "osm": "node/4692486463",
+   "km": 36
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 64
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.74485, 18.02562],
+   "ele": 1291,
+   "match": "name"
+  },
+  "ways": [
+   "pakirewadi",
+   "ghera-kenjal"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Wai",
+  "hamlet": "Ghera Kenjal",
+  "historic": "Kenjalgad Fort",
+  "road": "Shortcut",
+  "state": "Maharashtra",
+  "state_district": "Satara"
+ }
+}

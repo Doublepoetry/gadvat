@@ -1,0 +1,61 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.14664, 73.38901],
+  "osm": "node/9196813669"
+ },
+ "around": {
+  "village": {
+   "name": "Torangan",
+   "mr": null,
+   "m": 4830,
+   "dir": "E"
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Padli",
+   "osm": "node/2520350322",
+   "km": 49
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 53
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.38901, 20.14664],
+   "ele": 674,
+   "match": "name"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Torangan",
+    "mr": null,
+    "ll": [73.43513, 20.15055],
+    "ele": 375
+   },
+   "straightKm": 4.8,
+   "km": 7,
+   "climb": 299,
+   "min": 110,
+   "grade": "hard"
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Trimbakeshwar Subdistrict",
+  "historic": "Khairai Fort",
+  "postcode": "422204",
+  "road": "State Highway 26",
+  "state": "Maharashtra",
+  "state_district": "Nashik District"
+ }
+}

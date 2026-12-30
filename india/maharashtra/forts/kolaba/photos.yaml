@@ -1,0 +1,51 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Kolabafort west side.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/7/77/Kolabafort_west_side.jpg"
+  width: 1280
+  height: 960
+  credit: "Abhiram Katta"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kolabafort_west_side.jpg"
+  taken: "2008-10"
+- file: "Kolaba Fort - Alibag.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Kolaba_Fort_-_Alibag.JPG/1280px-Kolaba_Fort_-_Alibag.JPG"
+  width: 1280
+  height: 853
+  credit: "Chirag Upadhyay"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kolaba_Fort_-_Alibag.JPG"
+  taken: "2015-10"
+- file: "Alibag Fort1.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Alibag_Fort1.JPG/1280px-Alibag_Fort1.JPG"
+  width: 1280
+  height: 960
+  credit: "Rakesh Ayilliath"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Alibag_Fort1.JPG"
+- file: "Kolaba fort east side.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/4/48/Kolaba_fort_east_side.jpg"
+  width: 1280
+  height: 960
+  credit: "Abhiram Katta"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kolaba_fort_east_side.jpg"
+  taken: "2008-10"
+- file: "Kolaba fort north side.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/5/51/Kolaba_fort_north_side.jpg"
+  width: 1280
+  height: 960
+  credit: "Abhiram Katta"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kolaba_fort_north_side.jpg"
+  taken: "2008-10"

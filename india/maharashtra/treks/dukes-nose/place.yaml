@@ -1,0 +1,8 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '298'
+kind: 'trek'
+notable: false
+location: [18.74078, 73.35979]
+locationAccuracy: 'close'
+skipRoutesFrom: ['Dhangarwada', 'Isolated Dwelling']
+skipRoutesAt: [[18.74481, 73.36244]]

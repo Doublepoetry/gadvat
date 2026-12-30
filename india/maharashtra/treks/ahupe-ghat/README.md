@@ -1,50 +1,56 @@
 ---
-id: '304'
-name: 'Ahupe Ghat'
-nameMarathi: 'आहुपे घाट'
-nameHindi: 'आहुपे घाट'
-# The top of the pass: the end of OSM's "Ahupe Yetoba" path up from Khopivli, where it meets the
-# plateau road (node 5916063672), 0.9 km from OSM's Ahupe hamlet
-coordinates: [19.17493, 73.56485]
-locationAccuracy: 'close'
-type: 'Trek'
-district: 'Pune'
-region: 'Western Maharashtra'
-notable: false
-# The pin is on the plateau road, so the router's start at Waaghmaalwadi is a walk of 0 km
-skipRoutesFrom: ['Waaghmaalwadi']
-place:
-  goesTo: 'pass'
-  # One operator gives "June to September", a blogger "Post Monsoon" and the winter, so no months
-  # are shown
-  sources: {}
-routes:
-  # OSM's "Ahupe Yetoba" path, from the road at Khopivli to the plateau road; both ways are walked
-  # whole and meet end to end
-  - name: 'Khopivali'
-    nameMr: 'खोपिवली'
-    nameHi: 'खोपिवली'
-    ways: ['way/1351179433', 'way/862912379']
-    end: 'Ahupe Ghat'
-    endMr: 'आहुपे घाट'
-    endHi: 'आहुपे घाट'
-# One operator gives "Ascent trek through Ahupe ghat - 4 hours" for a 12 km trek; another page gives
-# both "2 hours" and "3–4 hour climb one way"; a blogger's "3 to 4 hours" is to Ahupe village, past
-# the top. None is a time for this route, so no time is given
+name: Ahupe Ghat
+type: Trek
+goes to: pass
+district: Pune
+region: Western Maharashtra
 ---
 
-## Short description
+# Ahupe Ghat
 
 A pass climbed from Khopivali in the Konkan to the plateau at Ahupe, through Bhimashankar Wildlife Sanctuary
 
-# Marathi
+## Water
 
-## Short description
+- On top, none: There is no water source on the plateau at the top of the pass.
 
-कोकणातील खोपिवलीपासून भीमाशंकर वन्यजीव अभयारण्यातून आहुपेच्या पठारापर्यंत चढणारी घाटवाट
+## Food
 
-# Hindi
+- At the base: Meals can be ordered ahead at village houses at Khopivali.
 
-## Short description
+## Stay
 
-कोंकण के खोपिवली से भीमाशंकर वन्यजीव अभयारण्य होते हुए आहुपे के पठार तक चढ़ने वाला घाट मार्ग
+- On top: Trekkers have stayed the night in a village house in Ahupe, about 20 minutes beyond the top of the pass.
+
+## How to reach
+
+- By bus: State buses run from Kalyan to Murbad; there is no Sunday bus from Khopivali, and the last bus from Dehri to Murbad leaves at 7 pm.
+- By jeep: Shared jeeps run from Murbad to Mhasa and from Mhasa to Khopivali.
+- By road: Khopivali is reached from Kalyan by Murbad and Dehri.
+
+## Railway station
+
+- Trekkers come by train to Kalyan.
+
+## Ways up
+
+### Khopivali
+
+- Ends at: Ahupe Ghat
+- Time in the sources: 3 to 4 hours, one way. Khopivali to the top of the pass, 3 to 4 hours; the climb is steep and crosses streams.
+
+## Where sources disagree
+
+- Best months: One blog gives the best season as post monsoon, another calls it ideal in the monsoon; the place file found the same split among operators.
+- Rules and closures: In 2024 the Wildlife Department closed the path to Chondi Waterfall in Khopivali, with other sanctuary trails, until 30 September (news of 3 August 2024); the Ahupe Ghat path itself is not named, and nothing newer was found.
+- Water: One blogger photographed a waterhole on the climb but was not sure it was drinkable; no page names a reliable source on the way.
+- Guide: One blogger says hiring a guide is beneficial; no page says a guide is needed.
+- Rules and closures: A page says: A July 2026 order during heavy rain barred entering fast water, standing under falls, filming at risky spots and alcohol at Ahupe.
+
+## Not found yet
+
+- Rope
+- Food, on top
+- Stay, at the base
+- Airport
+- Mobile signal

@@ -1,0 +1,54 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.37458, 73.95842],
+  "osm": "node/9196783423"
+ },
+ "around": {
+  "onFort": [
+   {
+    "name": "Jawlya Peak",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.95777, 20.37454]
+   }
+  ],
+  "pathsKm": 15.1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Niphad",
+   "osm": "node/2885258930",
+   "km": 33
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 29
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.95786, 20.37458],
+   "ele": 1297,
+   "match": "name"
+  },
+  "ways": [
+   "way",
+   "way-2"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Kalwan Taluka",
+  "historic": "Jawlya fort",
+  "road": "Jawlya fort",
+  "state": "Maharashtra",
+  "state_district": "Nashik District"
+ }
+}

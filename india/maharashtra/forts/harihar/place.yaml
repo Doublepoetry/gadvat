@@ -1,0 +1,15 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '078'
+kind: 'fort'
+notable: false
+location: [19.905, 73.471]
+locationAccuracy: 'close'
+wikidata: 'Q28174179'
+wikipedia: 'https://en.wikipedia.org/wiki/Harihar_fort'
+commons: 'Harihar Fort'
+startNames: [['Kotmachiwadi', 'Nirgudpada', 'निरगुडपाडा']]
+plan:
+  outline: 'way/20000000091'
+  notOnFort: ['Tribal Temple']
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

@@ -1,0 +1,59 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.2453, 73.11868],
+  "osm": "node/9198704335"
+ },
+ "around": {
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 1260,
+   "dir": "SE"
+  },
+  "pathsKm": 9.9
+ },
+ "nearest": {
+  "station": {
+   "name": "Kalyan Junction",
+   "mr": "कल्याण जंक्शन",
+   "hi": "कल्याण जंक्शन",
+   "osm": "node/4548442653",
+   "km": 2
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 29
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.1184, 19.24557],
+   "ele": 20,
+   "match": "name"
+  },
+  "ways": [
+   "kalyan-dombivli"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "borough": "Kalyan",
+  "city": "Kalyan-Dombivli",
+  "country": "India",
+  "country_code": "in",
+  "county": "Kalyan Subdistrict",
+  "historic": "Durgadi Fort",
+  "postcode": "421306",
+  "retail": "shivaji chowk",
+  "road": "Kalyan Bypass",
+  "state": "Maharashtra",
+  "state_district": "Thane",
+  "suburb": "Aadharwadi"
+ }
+}

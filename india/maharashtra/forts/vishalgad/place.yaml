@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '265'
+kind: 'fort'
+notable: false
+location: [16.90488, 73.74489]
+locationAccuracy: 'approx'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Vishalgad/Khelna%20Fort'
+filename: '265-vishalgadkhelna-fort.md'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

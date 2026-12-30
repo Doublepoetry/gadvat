@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '270'
+kind: 'fort'
+notable: false
+location: [20.41544, 73.86]
+locationAccuracy: 'close'
+wikidata: 'Q38251136'
+wikipedia: 'https://en.wikipedia.org/wiki/Ahivant_Fort'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

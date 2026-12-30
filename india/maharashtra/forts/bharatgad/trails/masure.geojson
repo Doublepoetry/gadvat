@@ -1,0 +1,45 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Masure",
+     "mr": null,
+     "ll": [73.50042, 16.16957],
+     "ele": 14,
+     "away": 290
+    },
+    "km": 0.2,
+    "climb": 62,
+    "min": 10,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 11, 38, 71, 74 ],
+    "toTop": [
+     [73.49942, 16.17139],
+     [73.49914, 16.17139]
+    ],
+    "bus": {
+     "name": "Indirabahi Dattatrey Vardaman Highshcool",
+     "mr": null,
+     "km": 9.5
+    },
+    "rail": {
+     "name": "Sindhudurg",
+     "mr": null,
+     "km": 20.2
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.50042, 16.16957],
+     [73.49942, 16.17139]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '096'
+kind: 'fort'
+notable: false
+location: [17.73687, 74.09944]
+locationAccuracy: 'close'
+wikidata: 'Q19805572'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Kalyangad/Nandgiri'
+filename: '096-kalyangadnandgiri.md'
+startNames: [[null, 'Nandgiri', 'नांदगिरी']]
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

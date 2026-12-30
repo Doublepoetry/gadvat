@@ -1,0 +1,14 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '110'
+kind: 'fort'
+notable: false
+location: [18.634, 72.864]
+locationAccuracy: 'close'
+wikidata: 'Q3824083'
+wikipedia: 'https://en.wikipedia.org/wiki/Kolaba_Fort'
+commons: 'Kolaba Fort'
+plan:
+  gates:
+    - at: [18.63533, 72.86455]
+  outline: 'way/279966812'
+  features: ['node/13404030709', 'node/13404030704']

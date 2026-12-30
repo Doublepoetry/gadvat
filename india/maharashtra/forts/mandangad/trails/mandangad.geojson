@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Mandangad",
+     "mr": "मंडणगड",
+     "ll": [73.24432, 17.97903],
+     "ele": 481,
+     "away": 1830
+    },
+    "km": 0.1,
+    "climb": 0,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [481, 475],
+    "bus": {
+     "name": "Shenale",
+     "mr": null,
+     "km": 7.3
+    },
+    "rail": {
+     "name": "Sape Wamane",
+     "mr": null,
+     "km": 16.1
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.24432, 17.97903],
+     [73.24485, 17.97897]
+    ]
+   }
+  }
+ ]
+}

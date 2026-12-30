@@ -1,0 +1,55 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Jadhavgad",
+   "mr": null,
+   "m": 220,
+   "dir": "SE"
+  },
+  "onFort": [
+   {
+    "name": "Ganesh Mandir",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [74.00237, 18.39456]
+   }
+  ],
+  "pathsKm": 24.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Phursungi",
+   "osm": "node/2429344218",
+   "km": 7
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 22
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.00279, 18.39549],
+   "ele": 851,
+   "match": "pin"
+  },
+  "ways": [
+   "jadhavgad"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Purandhar",
+  "road": "Kanifnath Dive Treck",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "village": "Jadhavwadi"
+ }
+}

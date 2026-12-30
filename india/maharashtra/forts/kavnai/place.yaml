@@ -1,0 +1,13 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '104'
+kind: 'fort'
+notable: false
+locationAccuracy: 'close'
+wikidata: 'Q24943532'
+wikipedia: 'https://en.wikipedia.org/wiki/Kavnai_fort'
+commons: 'Kavnai Fort'
+plan:
+  outline: 'way/1390933694'
+  features: ['way/1390933695', 'way/1390933693', 'node/12464861052']
+  paths: ['way/1150616771']

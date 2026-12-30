@@ -1,0 +1,13 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '218'
+kind: 'fort'
+notable: false
+location: [19.1996, 73.8596]
+locationAccuracy: 'close'
+wikidata: 'Q3520074'
+wikipedia: 'https://en.wikipedia.org/wiki/Shivneri_Fort'
+commons: 'Shivneri Fort'
+plan:
+  outline: 'way/198116052'
+  features: ['node/5503345161']
+  paths: ['way/1150674006', 'way/198116045', 'way/1150616772']

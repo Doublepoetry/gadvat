@@ -1,0 +1,15 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '115'
+kind: 'fort'
+notable: false
+locationAccuracy: 'close'
+summit: [18.99217, 73.51263]
+wikidata: 'Q6433988'
+wikipedia: 'https://en.wikipedia.org/wiki/Kothaligad'
+commons: 'Kothaligad'
+filename: '115-kothaligadbhairavgad-kothali.md'
+plan:
+  outline: 'way/972317442'
+  features: ['node/13649053067', 'node/12464905333']
+  paths: ['way/1058573369', 'way/1347911231']

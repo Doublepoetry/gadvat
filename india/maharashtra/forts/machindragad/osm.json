@@ -1,0 +1,62 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Kille Machhindragad",
+   "mr": null,
+   "m": 470,
+   "dir": "NW"
+  },
+  "bus": {
+   "name": "TAMBAVE BUS STOP",
+   "mr": null,
+   "m": 3950,
+   "dir": "SW"
+  },
+  "onFort": [
+   {
+    "name": "Machhindranath Mandir",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [74.26858, 17.16339]
+   }
+  ],
+  "pathsKm": 6.3,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Shenoli",
+   "osm": "node/6163683875",
+   "km": 5
+  },
+  "airport": {
+   "name": "Kolhapur Airport",
+   "iata": "KLH",
+   "osm": "way/974689352",
+   "km": 55
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.26897, 17.16426],
+   "ele": 788,
+   "match": "wikidata"
+  },
+  "ways": [
+   "kille-machhindragad",
+   "kille-machhindragad-2"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Walwa",
+  "postcode": "415302",
+  "state": "Maharashtra",
+  "state_district": "Sangli District",
+  "village": "Kille Machhindragad"
+ }
+}

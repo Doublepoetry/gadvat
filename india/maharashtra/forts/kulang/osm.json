@@ -1,0 +1,57 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Dhangar House",
+   "mr": null,
+   "m": 2070,
+   "dir": "W"
+  },
+  "pathsKm": 39.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Igatpuri",
+   "mr": "इगतपुरी",
+   "hi": "इगतपुरी",
+   "osm": "node/4763212767",
+   "km": 14
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 64
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.63843, 19.5947],
+   "ele": 1471,
+   "match": "wikidata"
+  },
+  "ways": [
+   "ambewadi",
+   "kurungwadi",
+   "ambewadi-2"
+  ],
+  "flags": [
+   {
+    "reason": "ele-mismatch",
+    "srtm": 1351,
+    "osm": 1471
+   }
+  ]
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Igatpuri Subdistrict",
+  "road": "Madan Fort",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Kurungwadi"
+ }
+}

@@ -1,82 +1,49 @@
-short:
-  water:
-    text: 'No water in the fort'
-    textMr: 'किल्ल्यात पाणी नाही'
-    textHi: 'किले में पानी नहीं'
-  stay:
-    text: 'No stay in the fort'
-    textMr: 'किल्ल्यात राहण्याची सोय नाही'
-    textHi: 'किले में ठहरने की जगह नहीं'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no water in the fort.'
-    textMr: 'गडावर पाण्याची सोय नाही.'
-    textHi: 'किले में पानी की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [7, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'Visitors have to arrange their own food.'
-    textMr: 'जेवणाची सोय स्वतः करावी लागते.'
-    textHi: 'खाने की व्यवस्था खुद करनी पड़ती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay in the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'किले में ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: 'Machnur is on the Solapur to Pandharpur road, 43 km from Solapur and 21 km from Pandharpur.'
-    textMr: 'माचणूर सोलापूर-पंढरपूर रस्त्यावर सोलापूरपासून 43 किमी आणि पंढरपूरपासून 21 किमी आहे.'
-    textHi: 'माचणूर सोलापुर-पंढरपुर सड़क पर सोलापुर से 43 किमी और पंढरपुर से 21 किमी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Machnur-fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'The road into the village passes the Siddheshwar temple first and ends at the fort.'
-    textMr: 'गावात जाणाऱ्या रस्त्यावर आधी सिध्देश्वर मंदिर लागते आणि रस्ता संपतो तिथे किल्ला आहे.'
-    textHi: 'गाँव में जाने वाली सड़क पर पहले सिध्देश्वर मंदिर आता है और जहाँ सड़क खत्म होती है वहाँ किला है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort',
-          checked: '2026-12-24'
-        }
-notFound:
-  [
-    'water way',
-    'rope',
-    'guide',
-    'access',
-    'food base',
-    'stay base',
-    'station',
-    'airport',
-    'signal',
-    'walk'
-  ]
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+mr.md / name:
+  - note: the spelling the pages use
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machnur-fort'
+    quote: या मंदिराजवळच माचणूरचा किल्ला आहे
+  - url: 'https://mr.wikipedia.org/wiki/मंगळवेढा'
+    quote: 'या तालुक्यातील खोमनाळ, माचणूर,सिद्धनकेरी, हुलजंती, मारोळी'
+hi.md / name:
+  - note: the spelling the pages use
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machnur-fort'
+    quote: या मंदिराजवळच माचणूरचा किल्ला आहे
+  - url: 'https://mr.wikipedia.org/wiki/मंगळवेढा'
+    quote: 'या तालुक्यातील खोमनाळ, माचणूर,सिद्धनकेरी, हुलजंती, मारोळी'
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/machnur/'
+    quote: he built this fort around 1695 CE near the original Brahmagiri village on the banks of the Bhima River
+History:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machnur-fort'
+    quote: या मंदिराजवळच माचणूरचा किल्ला आहे
+  - url: 'https://mr.wikipedia.org/wiki/मंगळवेढा'
+    quote: 'या तालुक्यातील खोमनाळ, माचणूर,सिद्धनकेरी, हुलजंती, मारोळी'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=machnur-fort'
+    quote: पुढे याचाच अपभ्रंश होऊन गावाचे नाव माचणूर झाले
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Machnur-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Machnur-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Machnur-fort'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'

@@ -1,0 +1,51 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Ratnadurg Entrance.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ratnadurg_Entrance.jpg/1280px-Ratnadurg_Entrance.jpg"
+  width: 1280
+  height: 960
+  credit: "Pradeep717"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ratnadurg_Entrance.jpg"
+  taken: "2014-02"
+- file: "Ratangad fort from ratanwadi.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Ratangad_fort_from_ratanwadi.jpg/1280px-Ratangad_fort_from_ratanwadi.jpg"
+  width: 1280
+  height: 633
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ratangad_fort_from_ratanwadi.jpg"
+- file: "Ratndurg fort 3.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Ratndurg_fort_3.jpg/1280px-Ratndurg_fort_3.jpg"
+  width: 1280
+  height: 1707
+  credit: "AKSHAY VASUDEV"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ratndurg_fort_3.jpg"
+  taken: "2019-01"
+- file: "Kanoji-Angre-Ratnagad.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Kanoji-Angre-Ratnagad.JPG/1280px-Kanoji-Angre-Ratnagad.JPG"
+  width: 1280
+  height: 1707
+  credit: "Pradeep717"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kanoji-Angre-Ratnagad.JPG"
+  taken: "2014-02"
+- file: "Ratnadurg Fort - panoramio.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ratnadurg_Fort_-_panoramio.jpg/1280px-Ratnadurg_Fort_-_panoramio.jpg"
+  width: 1280
+  height: 691
+  credit: "Omar AV"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ratnadurg_Fort_-_panoramio.jpg"
+  taken: "2013-07"

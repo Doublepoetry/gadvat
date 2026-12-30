@@ -1,0 +1,36 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Mahimangad",
+     "mr": null,
+     "ll": [74.46217, 17.70399],
+     "ele": 877,
+     "away": 300
+    },
+    "km": 0.3,
+    "climb": 83,
+    "min": 10,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 877, 891, 936, 960 ],
+    "bus": {
+     "name": "Nidhal",
+     "mr": null,
+     "km": 5.6
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [74.46217, 17.70399],
+     [74.46378, 17.70192]
+    ]
+   }
+  }
+ ]
+}

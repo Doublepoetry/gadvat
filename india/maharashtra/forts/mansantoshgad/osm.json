@@ -1,0 +1,63 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Sutarwadi",
+   "mr": null,
+   "m": 2240,
+   "dir": "NE"
+  },
+  "onFort": [
+   {
+    "name": "Manohargarh Fort",
+    "mr": null,
+    "kind": "Ruins",
+    "ll": [73.97073, 16.05053]
+   }
+  ]
+ },
+ "nearest": {
+  "station": {
+   "name": "Zarap",
+   "osm": "node/2555396676",
+   "km": 27
+  },
+  "airport": {
+   "name": "Manohar International Airport",
+   "hi": "मनोहर अंतर्राष्ट्रीय हवाईअड्डा",
+   "iata": "GOX",
+   "osm": "way/952223958",
+   "km": 37
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.96622, 16.04912],
+   "ele": 651,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Sutarwadi",
+    "mr": null,
+    "ll": [73.98007, 16.06475],
+    "ele": 216
+   },
+   "straightKm": 2.3,
+   "km": 3.3,
+   "climb": 435,
+   "min": 80,
+   "grade": "moderate"
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Kudal Taluka",
+  "state": "Maharashtra",
+  "state_district": "Sindhudurg"
+ }
+}

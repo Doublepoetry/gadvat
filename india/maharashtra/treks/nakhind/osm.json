@@ -1,0 +1,52 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Shivla",
+   "mr": null,
+   "m": 1210,
+   "dir": "N"
+  },
+  "pathsKm": 42.4,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Shelu",
+   "mr": "शेलुू",
+   "hi": "शेलु",
+   "osm": "node/1078212032",
+   "km": 5
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 23
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.27177, 19.05426],
+   "ele": 566,
+   "match": "name"
+  },
+  "ways": [
+   "bedisgaon",
+   "kumalwadi",
+   "komal-teki"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Panvel Subdistrict",
+  "isolated_dwelling": "Dwelling",
+  "state": "Maharashtra",
+  "state_district": "Raigad"
+ }
+}

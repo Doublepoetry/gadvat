@@ -1,0 +1,32 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Kavnai fort1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kavnai_fort1.jpg/1280px-Kavnai_fort1.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kavnai_fort1.jpg"
+  taken: "2015-12"
+- file: "Kavnai fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Kavnai_fort.jpg/1280px-Kavnai_fort.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kavnai_fort.jpg"
+  taken: "2015-12"
+- file: "Kavnai fort gate.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kavnai_fort_gate.jpg/1280px-Kavnai_fort_gate.jpg"
+  width: 1280
+  height: 2279
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kavnai_fort_gate.jpg"
+  taken: "2015-12"

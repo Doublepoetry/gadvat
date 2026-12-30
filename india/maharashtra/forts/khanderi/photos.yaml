@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "The Lighthouse, Khanderi Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/The_Lighthouse%2C_Khanderi_Fort.jpg/1280px-The_Lighthouse%2C_Khanderi_Fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Anand Ranade"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:The_Lighthouse,_Khanderi_Fort.jpg"
+  taken: "2015-10"
+- file: "Khanderi-Underi 03.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Khanderi-Underi_03.jpg/1280px-Khanderi-Underi_03.jpg"
+  width: 1280
+  height: 960
+  credit: "Pratishkhedekar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Khanderi-Underi_03.jpg"
+  taken: "2013-12"
+- file: "Abandoned cannon at Khanderi 01.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Abandoned_cannon_at_Khanderi_01.jpg/1280px-Abandoned_cannon_at_Khanderi_01.jpg"
+  width: 1280
+  height: 1707
+  credit: "Pratishkhedekar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Abandoned_cannon_at_Khanderi_01.jpg"
+  taken: "2013-12"
+- file: "Cannon Bollards at Khanderi island 03.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Cannon_Bollards_at_Khanderi_island_03.jpg/1280px-Cannon_Bollards_at_Khanderi_island_03.jpg"
+  width: 1280
+  height: 1707
+  credit: "Pratishkhedekar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Cannon_Bollards_at_Khanderi_island_03.jpg"
+  taken: "2013-12"
+- file: "Khanderi-Underi 01.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Khanderi-Underi_01.jpg/1280px-Khanderi-Underi_01.jpg"
+  width: 1280
+  height: 960
+  credit: "Pratishkhedekar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Khanderi-Underi_01.jpg"
+  taken: "2013-12"

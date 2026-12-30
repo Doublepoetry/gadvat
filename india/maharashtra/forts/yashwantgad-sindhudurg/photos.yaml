@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Redi Fort 3.JPG"
+  src: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Redi_Fort_3.JPG"
+  width: 1280
+  height: 854
+  credit: "Sankalpkanyalkar"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Redi_Fort_3.JPG"
+  taken: "2015-05"
+- file: "A view from Yashwantgad Fort, January, 2018-1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/A_view_from_Yashwantgad_Fort%2C_January%2C_2018-1.jpg/1280px-A_view_from_Yashwantgad_Fort%2C_January%2C_2018-1.jpg"
+  width: 1280
+  height: 853
+  credit: "Alexey Komarov"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:A_view_from_Yashwantgad_Fort,_January,_2018-1.jpg"
+  taken: "2018-01"
+- file: "Yashwantgad Fort, February, 2018-1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Yashwantgad_Fort%2C_February%2C_2018-1.jpg/1280px-Yashwantgad_Fort%2C_February%2C_2018-1.jpg"
+  width: 1280
+  height: 853
+  credit: "Alexey Komarov"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Yashwantgad_Fort,_February,_2018-1.jpg"
+  taken: "2018-02"
+- file: "Yashwantgad Fort, January, 2018-1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Yashwantgad_Fort%2C_January%2C_2018-1.jpg/1280px-Yashwantgad_Fort%2C_January%2C_2018-1.jpg"
+  width: 1280
+  height: 853
+  credit: "Alexey Komarov"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Yashwantgad_Fort,_January,_2018-1.jpg"
+  taken: "2018-01"
+- file: "Redi Fort, January, 2018-2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Redi_Fort%2C_January%2C_2018-2.jpg/1280px-Redi_Fort%2C_January%2C_2018-2.jpg"
+  width: 1280
+  height: 853
+  credit: "Alexey Komarov"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Redi_Fort,_January,_2018-2.jpg"
+  taken: "2018-01"

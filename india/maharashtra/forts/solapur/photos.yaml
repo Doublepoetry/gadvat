@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Hatti Darwaja.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Hatti_Darwaja.jpg/960px-Hatti_Darwaja.jpg"
+  width: 1280
+  height: 2844
+  credit: "Roah79"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Hatti_Darwaja.jpg"
+  taken: "2023-08"
+- file: "Solapur Fort 1-Solapur- Maharashtra.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Solapur_Fort_1-Solapur-_Maharashtra.jpg/1280px-Solapur_Fort_1-Solapur-_Maharashtra.jpg"
+  width: 1280
+  height: 1707
+  credit: "Shvetakothavale"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Solapur_Fort_1-Solapur-_Maharashtra.jpg"
+  taken: "2020-09"
+- file: "Siddheshwar Mandir View from Solapur Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Siddheshwar_Mandir_View_from_Solapur_Fort.jpg/1280px-Siddheshwar_Mandir_View_from_Solapur_Fort.jpg"
+  width: 1280
+  height: 720
+  credit: "Pradeep717"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Siddheshwar_Mandir_View_from_Solapur_Fort.jpg"
+  taken: "2024-01"
+- file: "Indien2012 1190 Solhapur Fort Mandapa.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Indien2012_1190_Solhapur_Fort_Mandapa.jpg/1280px-Indien2012_1190_Solhapur_Fort_Mandapa.jpg"
+  width: 1280
+  height: 857
+  credit: "Glasreifen"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Indien2012_1190_Solhapur_Fort_Mandapa.jpg"
+  taken: "2012-11"
+- file: "Mosque with 32 pillars.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Mosque_with_32_pillars.jpg/1280px-Mosque_with_32_pillars.jpg"
+  width: 1280
+  height: 576
+  credit: "Roah79"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mosque_with_32_pillars.jpg"
+  taken: "2023-08"

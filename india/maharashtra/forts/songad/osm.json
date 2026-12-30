@@ -1,0 +1,46 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.67195, 74.04114],
+  "osm": "node/9197183462"
+ },
+ "around": {
+  "pathsKm": 3.3,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Lahavit",
+   "mr": "लहावीत",
+   "osm": "way/1476156589",
+   "km": 32
+  },
+  "airport": {
+   "name": "Shirdi Airport",
+   "iata": "SAG",
+   "osm": "way/477866775",
+   "km": 35
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.04142, 19.67195],
+   "ele": 858,
+   "match": "name"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Sinnar Taluka",
+  "historic": "Songad Fort",
+  "road": "MDR53",
+  "state": "Maharashtra",
+  "state_district": "Nashik District"
+ }
+}

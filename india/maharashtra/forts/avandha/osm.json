@@ -1,0 +1,66 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Aundhewadi",
+   "mr": null,
+   "m": 2220,
+   "dir": "N"
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Lahavit",
+   "mr": "लहावीत",
+   "osm": "way/1476156589",
+   "km": 10
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 41
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.83745, 19.74605],
+   "ele": 1275,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Aundhewadi",
+    "mr": null,
+    "ll": [73.8446, 19.765],
+    "ele": 852
+   },
+   "straightKm": 2.2,
+   "km": 3.2,
+   "climb": 423,
+   "min": 80,
+   "grade": "moderate",
+   "bus": {
+    "name": "Nehru Nagar",
+    "mr": null,
+    "km": 22.3
+   },
+   "rail": {
+    "name": "Asvali",
+    "mr": null,
+    "km": 14.6
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Sinnar Taluka",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Aundhewadi"
+ }
+}

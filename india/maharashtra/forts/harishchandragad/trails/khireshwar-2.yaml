@@ -1,0 +1,14 @@
+# How this way is put together, by hand. The trail job reads it and writes khireshwar-2.geojson.
+id: khireshwar-2
+osm:
+  [
+    'way/1529160656',
+    'way/1351729092',
+    'way/1529319505',
+    'way/1151925908',
+    'way/864984586',
+    'way/1150903968',
+    'way/1350883479',
+    'way/1351729960',
+    'way/864984587'
+  ]

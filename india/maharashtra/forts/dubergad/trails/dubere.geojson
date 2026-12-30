@@ -1,0 +1,45 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Dubere",
+     "mr": null,
+     "ll": [73.96896, 19.7913],
+     "ele": 878,
+     "away": 1260
+    },
+    "km": 0,
+    "climb": 7,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [878, 874],
+    "toTop": [
+     [73.96905, 19.79139],
+     [73.96849, 19.79167]
+    ],
+    "bus": {
+     "name": "Nehru Nagar",
+     "mr": null,
+     "km": 24.5
+    },
+    "rail": {
+     "name": "Devlali",
+     "mr": null,
+     "km": 18.1
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.96896, 19.7913],
+     [73.96905, 19.79139]
+    ]
+   }
+  }
+ ]
+}

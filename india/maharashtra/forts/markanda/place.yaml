@@ -1,0 +1,8 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '148'
+kind: 'fort'
+notable: false
+location: [20.38497, 73.92728]
+locationAccuracy: 'close'
+wikidata: 'Q19811437'
+wikipedia: 'https://en.wikipedia.org/wiki/Markanda_Fort'

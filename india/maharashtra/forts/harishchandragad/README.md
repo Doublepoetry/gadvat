@@ -1,138 +1,12 @@
 ---
-id: '079'
-name: 'Harishchandragad'
-nameMarathi: 'हरिश्चंद्रगड'
-nameHindi: 'हरिश्चंद्रगढ़'
-coordinates: [19.39145, 73.79387]
-locationAccuracy: 'close'
-type: 'Hill Fort'
-district: 'Ahilyanagar'
-region: 'North Maharashtra'
-altitude: 1424
-notable: false
-# builder or period, as the page has it
-#   https://durgbharari.in/harishchandragad/: "The fort is believed to have been built in the 5th or 6th century during the Traikutaka or Kalchuri dynasties"
-builtByOrEra: 'Said to be 5th-6th c. Traikutaka or Kalachuri'
-builtByOrEraMr: '5व्या-6व्या शतकातील त्रैकूटक किंवा कलचुरींचा असल्याचे सांगतात'
-builtByOrEraHi: 'कहा जाता है कि 5वीं-6वीं सदी के त्रैकूटक या कलचुरियों का है'
-routes:
-  - ways: ['way/864997173', 'way/1150903965']
-    # OSM's way stops at the edge of the courtyard; the last step, on Esri World Imagery
-    tail: [[19.39158, 73.77972]]
-    end: 'Harishchandreshwar temple'
-    endMr: 'हरिश्चंद्रेश्वर मंदिर'
-    endHi: 'हरिश्चंद्रेश्वर मंदिर'
-  - ways:
-      [
-        'way/594173014',
-        'way/1150610520',
-        'way/1351729962',
-        'way/1529160654',
-        'way/1150610521',
-        'way/1150903971',
-        'way/1529160653',
-        'way/1150903965'
-      ]
-    # OSM's way stops at the edge of the courtyard; the last step, on Esri World Imagery
-    tail: [[19.39158, 73.77972]]
-    end: 'Harishchandreshwar temple'
-    endMr: 'हरिश्चंद्रेश्वर मंदिर'
-    endHi: 'हरिश्चंद्रेश्वर मंदिर'
-  - ways:
-      [
-        'way/1529160656',
-        'way/1351729092',
-        'way/1529319505',
-        'way/1151925908',
-        'way/864984586',
-        'way/1150903968',
-        'way/1350883479',
-        'way/1351729960',
-        'way/864984587'
-      ]
-    end: 'Bale Killa'
-    endMr: 'बालेकिल्ला'
-    endHi: 'बाला किला'
-    via: 'Junnar Darwaza'
-    viaMr: 'जुन्नर दरवाजा'
-    viaHi: 'जुन्नर दरवाज़ा'
-wikipediaLink: 'https://en.wikipedia.org/wiki/Harishchandragad'
-wikidata: 'Q3696257'
-commonsCategory: 'Harishchandragad'
-plan:
-  features:
-    - 'node/10706350151'
-    - 'node/13970069823'
-    - 'node/5666275400'
-    - 'node/9197143307'
-    - 'node/13983825787'
-    - 'node/9197143308'
-  paths:
-    - 'way/864984587'
-    - 'way/1350883479'
-    - 'way/1351729960'
-    - 'way/1351249110'
-    - 'way/1150903967'
-    - 'way/1150616780'
-    - 'way/1150903968'
-    - 'way/864984586'
-    - 'way/1150616779'
-    - 'way/864984588'
-    - 'way/1351729963'
-    - 'way/1150903971'
-    - 'way/1529160653'
-    - 'way/1150903965'
-    - 'way/864984589'
-    - 'way/1150903970'
-  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Harishchandragad-fort'
-  facts:
-    - kind: 'water'
-      name: 'Saptatirtha Lake'
-    - kind: 'cave'
-      name: 'Kedareshwar Cave'
-    - kind: 'other'
-      name: 'Konkan Kada'
-    - kind: 'other'
-      name: 'Taramati Peak'
-    - kind: 'cave'
-      name: 'Caves'
-    - kind: 'temple'
-      name: 'Harishchandreshwar Temple'
-    - kind: 'water'
-      name: 'Water tanks'
-    - kind: 'structure'
-      name: 'Tombs'
-    - kind: 'temple'
-      name: 'Kashitirtha Temple'
-images:
-  - file: 'Harishchandragad view from caves.jpg'
-    alt: 'Rocky stream running through bright green monsoon meadows on the Harishchandragad plateau under a blue sky'
-    caption: 'Harishchandragad view from caves'
-    captionMarathi: 'लेण्यांमधून दिसणारा हरिश्चंद्रगड'
-    captionHindi: 'गुफाओं से दिखता हरिश्चंद्रगढ़'
-  - file: 'Dahan (Marathi- दहाण) (6841494735).jpg'
-    alt: 'Harishchandragad: Asteraceae (aster, daisy, or sunflower family) » Tricholepis amplexicaulis C.B.Clarke try-ko-LEP-is --…'
-    caption: 'Asteraceae (aster, daisy, or sunflower family) » Tricholepis amplexicaulis C.B.Clarke try-ko-LEP-is -- hair-like, fine as hair ..'
-    captionMarathi: 'Asteraceae (ॲस्टर, डेझी किंवा सूर्यफूल कुळ) » Tricholepis amplexicaulis C.B.Clarke try-ko-LEP-is -- केसासारखे, केसासारखे बारीक ..'
-    captionHindi: 'Asteraceae (एस्टर, डेज़ी या सूरजमुखी कुल) » Tricholepis amplexicaulis C.B.Clarke try-ko-LEP-is -- बाल जैसा, बाल जितना बारीक ..'
-  - file: 'Conyza stricta (6841126081).jpg'
-    alt: 'Harishchandragad: Conyza stricta'
-    caption: 'Conyza stricta'
-    captionMarathi: 'Conyza stricta'
-    captionHindi: 'Conyza stricta'
-  - file: 'Conyza stricta (6841115131).jpg'
-    alt: 'Harishchandragad: Conyza stricta'
-    caption: 'Conyza stricta'
-    captionMarathi: 'Conyza stricta'
-    captionHindi: 'Conyza stricta'
-  - file: 'Thuvar (Gujarati- થૂવર) (6841096243).jpg'
-    alt: 'Harishchandragad: Euphorbiaceae (castor, euphorbia, or spurge family) » Euphorbia neriifolia L'
-    caption: 'Euphorbiaceae (castor, euphorbia, or spurge family) » Euphorbia neriifolia L'
-    captionMarathi: 'Euphorbiaceae (एरंड, युफोर्बिया किंवा स्पर्ज कुळ) » Euphorbia neriifolia L'
-    captionHindi: 'Euphorbiaceae (अरंडी, यूफोर्बिया या स्पर्ज कुल) » Euphorbia neriifolia L'
+name: Harishchandragad
+type: Hill Fort
+district: Ahilyanagar
+region: North Maharashtra
+built: Said to be 5th-6th c. Traikutaka or Kalachuri
 ---
 
-## Short description
+# Harishchandragad
 
 Konkan Kada cliff; Kedareshwar cave; Harishchandreshwar temple
 
@@ -140,22 +14,101 @@ Konkan Kada cliff; Kedareshwar cave; Harishchandreshwar temple
 
 Harishchandragad is far older than the Maratha forts around it. Its first fortification is said to go back to the Kalachuri period of the 6th century, and the Harishchandreshwar temple to Shiva, with its rock-cut caves and the Saptatirtha tank, is generally placed around the 10th century. Nearby, the Kedareshwar cave holds a lingam standing in water, another cave holds a seated Ganesha some eight feet tall, and Vishnu idols from the shrines round the tank are now kept in a cave behind the temple. Around 1300 the yogi Changdev, author of the Tattvasara, is said to have meditated here. The fort mattered for where it stands: on the crest of the Sahyadri above Malshej Ghat, watching the routes that climbed from the Konkan to the Deccan. It passed into Mughal hands and was taken by the Marathas in 1747. In May 1818, during the last Anglo-Maratha war, British troops captured it, and its killedar, a Joshi, died fighting. Today the plateau holds the Bale Killa citadel, the Junnar Darwaza, Taramati, its highest point, and on the western edge Konkan Kada, an overhanging cliff that falls sheer to the Konkan below.
 
-# Marathi
+## In short
 
-## Short description
+- Water: Plenty on top, the way can be dry
+- Stay: Caves on top, tents for a fee
+- Rules and closures: Entry fee was ₹30 at Pachnai
+- How to reach: Bus from Rajur to Pachnai
 
-कोकणकडा; केदारेश्वर गुहा; हरिश्चंद्रेश्वर मंदिर
+## Water
 
-## History
+- On top: Water is plentiful on the fort; the tanks by the caves and two cave tanks west of the Harishchandreshwar temple hold it.
+- On the way: On the Khireshwar route through Tolar Khind water gets scarce after December.
+- On the way, none: The Rajdarwaja route from Khireshwar has no water anywhere; the village well is the last source.
 
-हरिश्चंद्रगड आसपासच्या मराठाकालीन किल्ल्यांपेक्षा कितीतरी जुना आहे. त्याची पहिली तटबंदी सहाव्या शतकातील कलचुरी काळातील असल्याचे सांगितले जाते, आणि कातळात खोदलेल्या गुहा व सप्ततीर्थ पुष्करणीसह असलेले हरिश्चंद्रेश्वराचे शिवमंदिर साधारणपणे दहाव्या शतकातील मानले जाते. जवळच्या केदारेश्वर गुहेत पाण्यात उभे असलेले शिवलिंग आहे, दुसऱ्या एका गुहेत सुमारे आठ फूट उंचीची बसलेली गणेशमूर्ती आहे, आणि पुष्करणीभोवतीच्या देवळ्यांतील विष्णुमूर्ती आता मंदिरामागच्या एका गुहेत ठेवल्या आहेत. सुमारे 1300 मध्ये 'तत्त्वसार'चे कर्ते योगी चांगदेव यांनी येथे ध्यानधारणा केली असे सांगितले जाते. किल्ल्याचे महत्त्व त्याच्या जागेमुळे होते: माळशेज घाटाच्या वर सह्याद्रीच्या माथ्यावर, कोकणातून देशावर चढणाऱ्या वाटांवर नजर ठेवणारी जागा. तो मुघलांच्या हाती गेला आणि 1747 मध्ये मराठ्यांनी तो जिंकला. मे 1818 मध्ये, शेवटच्या इंग्रज-मराठा युद्धात, इंग्रज सैन्याने तो घेतला, आणि त्याचा किल्लेदार, एक जोशी, लढताना मारला गेला. आज पठारावर बालेकिल्ला, जुन्नर दरवाजा, सर्वात उंच टोक तारामती, आणि पश्चिम कडेला कोकणकडा आहे, खाली कोकणात सरळ कोसळणारा, पुढे झुकलेला कडा.
+## Best months
 
-# Hindi
+- January to December
 
-## Short description
+## Guide
 
-कोंकण कड़ा चट्टान; केदारेश्वर गुफा; हरिश्चंद्रेश्वर मंदिर
+- Needed: A guide is needed on the Rajdarwaja route from Khireshwar, which comes up to the Junnar gate.
 
-## History
+## Rules and closures
 
-हरिश्चंद्रगढ़ अपने आसपास के मराठा किलों से कहीं पुराना है। कहा जाता है कि इसकी पहली क़िलेबंदी छठी सदी के कलचुरी काल की है, और चट्टान में काटी गई गुफाओं और सप्ततीर्थ कुंड वाला शिव का हरिश्चंद्रेश्वर मंदिर आम तौर पर दसवीं सदी के आसपास का माना जाता है। पास की केदारेश्वर गुफा में पानी में खड़ा एक शिवलिंग है, एक और गुफा में लगभग आठ फ़ुट ऊँची बैठी हुई गणेश मूर्ति है, और कुंड के चारों ओर के देवालयों की विष्णु मूर्तियाँ अब मंदिर के पीछे एक गुफा में रखी हैं। कहा जाता है कि लगभग 1300 में 'तत्त्वसार' के रचयिता योगी चांगदेव ने यहाँ ध्यान किया था। किले का महत्व उसकी जगह के कारण था: मालशेज घाट के ऊपर सह्याद्रि की चोटी पर, कोंकण से दक्कन की ओर चढ़ने वाले रास्तों पर नज़र रखती जगह। यह मुग़लों के हाथ में गया और 1747 में मराठों ने इसे जीत लिया। मई 1818 में, आख़िरी आंग्ल-मराठा युद्ध के दौरान, अंग्रेज़ी सेना ने इस पर क़ब्ज़ा किया, और इसका किलेदार, एक जोशी, लड़ते हुए मारा गया। आज पठार पर बाला किला, जुन्नर दरवाज़ा, सबसे ऊँचा स्थान तारामती, और पश्चिमी किनारे पर कोंकण कड़ा है, नीचे कोंकण में सीधी गिरती, आगे को झुकी हुई चट्टान।
+- Fee: The forest department charged an entry fee of 30 rupees at Pachnai village.
+
+## Food
+
+- On top: Meals are available on the fort in summer and winter; in the monsoon bring your own.
+
+## Stay
+
+- On top: The caves on the fort sleep 50 to 60 people, and tents can be had for payment.
+- At the base: In Khireshwar the village school is used for a night's stay.
+
+## How to reach
+
+- By bus: A bus runs from Rajur to Pachnai, about 29 km.
+- By bus: For Khireshwar get off at Khubi Phata on the Malshej Ghat road and walk 5 km along the dam; some state buses run from Pune to Khireshwar.
+- By road: For Pachnai go to Ghoti on the Mumbai to Nashik highway, then to Rajur on the Sangamner road.
+- By road: Khubi Phata is reached from Pune through Alephata, or from Kalyan through Murbad and Malshej Ghat.
+
+## Ways up
+
+### Pachnai
+
+- Ends at: Harishchandreshwar temple
+
+### Khireshwar
+
+- Ends at: Harishchandreshwar temple
+- Time in the sources: 3 to 4 hours, one way. Khireshwar to the Harishchandreshwar temple through Tolar Khind, 3 to 4 hours.
+
+### Khireshwar, through Junnar Darwaza <!-- khireshwar-2 -->
+
+- Ends at: Bale Killa
+
+## Other walking times
+
+- Time in the sources: 1.5 hours, one way. Khireshwar village to Tolar Khind, about 1.5 hours.
+
+## On the fort
+
+- water: Saptatirtha Lake
+- cave: Kedareshwar Cave
+- other: Konkan Kada
+- other: Taramati Peak
+- cave: Caves
+- temple: Harishchandreshwar Temple
+- water: Water tanks
+- structure: Tombs
+- temple: Kashitirtha Temple
+
+## Photos
+
+- Harishchandragad view from caves.jpg: Harishchandragad view from caves
+  - Shows: Rocky stream running through bright green monsoon meadows on the Harishchandragad plateau under a blue sky
+- Dahan (Marathi- दहाण) (6841494735).jpg: Asteraceae (aster, daisy, or sunflower family) » Tricholepis amplexicaulis C.B.Clarke try-ko-LEP-is -- hair-like, fine as hair ..
+  - Shows: Harishchandragad: Asteraceae (aster, daisy, or sunflower family) » Tricholepis amplexicaulis C.B.Clarke try-ko-LEP-is --…
+- Conyza stricta (6841126081).jpg: Conyza stricta
+  - Shows: Harishchandragad: Conyza stricta
+- Conyza stricta (6841115131).jpg: Conyza stricta
+  - Shows: Harishchandragad: Conyza stricta
+- Thuvar (Gujarati- થૂવર) (6841096243).jpg: Euphorbiaceae (castor, euphorbia, or spurge family) » Euphorbia neriifolia L
+  - Shows: Harishchandragad: Euphorbiaceae (castor, euphorbia, or spurge family) » Euphorbia neriifolia L
+
+## Where sources disagree
+
+- Other walking times: Pachnai to the Harishchandreshwar temple: Trekshitiz says about 3 hours, Durgbharari and Nomads of India say about 2 hours.
+- Other walking times: Nalichi Vaat from Belpada to the Kokankada plateau: Trekshitiz says 8 to 12 hours, Nomads of India says 5 to 6 hours.
+- Rules and closures: Lokmat Times of 27 June 2025 says the forest department banned trekking and visits until 10 August 2025, with entry shut from Pachnai. That order has ended; no 2026 order is known, and it is not confirmed whether the ban returns each monsoon.
+
+## Not found yet
+
+- Rope
+- Food, at the base
+- Railway station
+- Airport
+- Mobile signal

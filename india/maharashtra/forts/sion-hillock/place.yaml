@@ -1,0 +1,13 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '224'
+kind: 'fort'
+notable: false
+locationAccuracy: 'close'
+wikidata: 'Q7525357'
+wikipedia: 'https://en.wikipedia.org/wiki/Sion_Hillock_Fort'
+commons: 'Sion Fort'
+startNames: [['Mumbai', 'Sion', 'सायन']]
+plan:
+  outline: 'way/431512593'
+  features: ['node/7192414641']

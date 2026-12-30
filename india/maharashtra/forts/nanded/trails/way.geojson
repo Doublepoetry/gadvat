@@ -1,0 +1,35 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": null,
+     "mr": null,
+     "ll": [77.32547, 19.14163],
+     "ele": 359
+    },
+    "km": 0.1,
+    "climb": 0,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [359, 359],
+    "rail": {
+     "name": "Hazur Sahib Nanded",
+     "mr": null,
+     "km": 2.6
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [77.32547, 19.14163],
+     [77.32491, 19.14149]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.58196, 73.66098],
+  "osm": "node/6832096258"
+ },
+ "around": {
+  "village": {
+   "name": "Ambewadi",
+   "mr": null,
+   "m": 3360,
+   "dir": "N"
+  },
+  "pathsKm": 35.4,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ghoti",
+   "mr": "घोटी",
+   "osm": "node/2081254499",
+   "km": 16
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 64
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.66154, 19.58168],
+   "ele": 1430,
+   "match": "name"
+  },
+  "ways": [
+   "ambewadi",
+   "ambewadi-2",
+   "ghatghar"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Akola",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District",
+  "village": "Udadavne"
+ }
+}

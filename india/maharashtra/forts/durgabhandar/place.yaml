@@ -1,0 +1,8 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '058'
+kind: 'fort'
+notable: false
+locationAccuracy: 'approx'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Durgabhandar'
+skipRoutesFrom: ['Metghar']

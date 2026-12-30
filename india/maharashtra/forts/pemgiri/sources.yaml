@@ -1,87 +1,43 @@
-short:
-  stay:
-    text: 'Shed on top, resident ascetic objects'
-    textMr: 'गडावर शेड, पण तिथल्या बाबाचा विरोध'
-    textHi: 'किले पर शेड, पर वहाँ के बाबा का विरोध'
-  reach:
-    text: 'Hourly bus from Sangamner to Pemgiri'
-    textMr: 'संगमनेरहून पेमगिरीला दर तासाला बस'
-    textHi: 'संगमनेर से पेमगिरी हर घंटे बस'
-food:
-  - at: 'top'
-    has: false
-    text: 'No food is available on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pemgiri', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Pemgiri', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    text: 'The shed beside the temple on top holds about 10 people; an ascetic living there objects to overnight stays.'
-    textMr: 'गडावरील मंदिराजवळच्या शेडमध्ये सुमारे 10 जण राहू शकतात; तिथे राहणारा बाबा रात्री राहण्यास विरोध करतो.'
-    textHi: 'गढ़ पर मंदिर के पास के शेड में लगभग 10 लोग ठहर सकते हैं; वहाँ रहने वाला बाबा रात में ठहरने का विरोध करता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pemgiri', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/pemgiri/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'A bus leaves Sangamner bus stand for Pemgiri village every hour; otherwise take an Akole or Rajur bus and get off at Kalas.'
-    textMr: 'संगमनेर बस स्थानकातून दर तासाला पेमगिरी गावासाठी बस आहे; नाहीतर अकोले किंवा राजूर बसने कळस येथे उतरावे.'
-    textHi: 'संगमनेर बस स्टैंड से हर घंटे पेमगिरी गाँव के लिए बस है; नहीं तो अकोले या राजूर की बस से कळस पर उतरें.'
-    sources:
-      - {
-          url: 'https://www.garvanemarathi.com/2020/04/Pemgiri-shahagad-bhimgad.html',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.garvanemarathi.com/2020/04/Pemgiri-shahagad-bhimgad.html',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'From Kalas on the Sangamner to Akole road a side road leads to Pemgiri village; a Forest Department road goes to the top of the fort.'
-    textMr: 'संगमनेर-अकोले रस्त्यावरील कळस गावातून पेमगिरी गावाला रस्ता जातो; वनविभागाने गडमाथ्यापर्यंत गाडीरस्ता केला आहे.'
-    textHi: 'संगमनेर-अकोले सड़क के कळस गाँव से पेमगिरी गाँव को सड़क जाती है; वन विभाग ने गढ़ के ऊपर तक गाड़ी की सड़क बनाई है.'
-    sources:
-      - { url: 'https://durgbharari.in/pemgiri/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/pemgiri/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'From Otur on the Malshej ghat road, go by Bamanwada, Kotul, Savarkol and Nimgaon to the fort.'
-    textMr: 'माळशेज घाटमार्गावरील ओतूरहून बामणवाडा, कोतूळ, सावरकोळ, निमगावमार्गे किल्ल्यावर जाता येते.'
-    textHi: 'माळशेज घाट मार्ग के ओतूर से बामणवाडा, कोतूळ, सावरकोळ, निमगाव होकर किले तक जा सकते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Pemgiri', checked: '2026-12-24' }
-walk:
-  - hours: [0.5, 0.75]
-    covers: 'one way'
-    text: 'The foot trail from the base takes 30 to 45 minutes; the last rock section has 25 carved steps with fixed ladders above them.'
-    textMr: 'पायथ्यापासून पायवाटेने 30 ते 45 मिनिटे लागतात; शेवटच्या कातळटप्प्यावर 25 खोदीव पायऱ्या व त्यावर शिड्या आहेत.'
-    textHi: 'तलहटी से पगडंडी से 30 से 45 मिनट लगते हैं; आखिरी चट्टानी हिस्से पर 25 खुदी सीढ़ियाँ हैं और उनके ऊपर शिड़ियाँ लगी हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pemgiri', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/pemgiri/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz and Durgbharari say the tanks in front of the Pemai temple have drinkable water. A 2020 blog, Garvane Marathi, says the three tanks it passed are not drinkable because nobody uses them.'
-    textMr: 'ट्रेकक्षितिज आणि दुर्गभरारीनुसार पेमाई मंदिरासमोरील टाक्यांचे पाणी पिण्यायोग्य आहे. गर्वाने मराठी या ब्लॉगनुसार (2020) वाटेत दिसलेल्या तीन टाक्यांचे पाणी वापर नसल्याने पिण्यायोग्य नाही.'
-    textHi: 'ट्रेकक्षितिज और दुर्गभरारी के अनुसार पेमाई मंदिर के सामने की टंकियों का पानी पीने लायक है. गर्वाने मराठी ब्लॉग (2020) के अनुसार रास्ते में दिखी तीन टंकियों का पानी इस्तेमाल न होने से पीने लायक नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pemgiri', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/pemgiri/', checked: '2026-12-24' }
-      - {
-          url: 'https://www.garvanemarathi.com/2020/04/Pemgiri-shahagad-bhimgad.html',
-          checked: '2026-12-24'
-        }
-notFound:
-  [
-    'water way',
-    'months',
-    'rope',
-    'guide',
-    'access',
-    'food base',
-    'stay base',
-    'station',
-    'airport',
-    'signal'
-  ]
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/pemgiri/'
+    quote: was built in the 12th century by the Yadav kings
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pemgiri'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Pemgiri'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pemgiri'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/pemgiri/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://www.garvanemarathi.com/2020/04/Pemgiri-shahagad-bhimgad.html'
+    checked: '2026-12-24'
+  - url: 'https://www.garvanemarathi.com/2020/04/Pemgiri-shahagad-bhimgad.html'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/pemgiri/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/pemgiri/'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Pemgiri'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pemgiri'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/pemgiri/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Pemgiri(Shahagad)-fort'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Pemgiri'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/pemgiri/'
+    checked: '2026-12-24'
+  - url: 'https://www.garvanemarathi.com/2020/04/Pemgiri-shahagad-bhimgad.html'
+    checked: '2026-12-24'

@@ -1,123 +1,60 @@
-short:
-  water:
-    text: 'No water at the fort'
-    textMr: 'किल्ल्यावर पाणी नाही'
-    textHi: 'किले पर पानी नहीं'
-  stay:
-    text: 'Hotels in Shirgaon, along the beach'
-    textMr: 'शिरगावात किनाऱ्यालगत हॉटेल'
-    textHi: 'शिरगाव में समुद्र तट के पास होटल'
-  reach:
-    text: 'Bus from Palghar to the Masjid stop'
-    textMr: 'पालघरहून मशीद स्टॉपपर्यंत बस'
-    textHi: 'पालघर से मशीद स्टॉप तक बस'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no water at the fort.'
-    textMr: 'किल्ल्यावर पाण्याची सोय नाही.'
-    textHi: 'किले पर पानी की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shirgaon-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shirgaon-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food at the fort.'
-    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shirgaon-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Meals can be had in Kelve village, and Palghar has hotels.'
-    textMr: 'केळवे गावात जेवणाची सोय होऊ शकते; पालघरमध्ये हॉटेल आहेत.'
-    textHi: 'केळवे गाँव में खाने की व्यवस्था हो सकती है; पालघर में होटल हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shirgaon-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'A stay can be arranged in the school beside the fort.'
-    textMr: 'किल्ल्याजवळील शाळेत राहण्याची सोय होऊ शकते.'
-    textHi: 'किले के पास के स्कूल में ठहरने की व्यवस्था हो सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shirgaon-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Shirgaon has many small and large hotels along the beach.'
-    textMr: 'शिरगावात समुद्रकिनाऱ्यालगत अनेक लहान-मोठी हॉटेल आहेत.'
-    textHi: 'शिरगाव में समुद्र तट के पास कई छोटे-बड़े होटल हैं.'
-    sources:
-      - {
-          url: 'https://www.pleasantpalghar.com/places/shirgaon-shrigram/14',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'Buses on the Satpati road leave Palghar every half hour; the Masjid stop is about 15 minutes away.'
-    textMr: 'पालघरहून सातपाटी मार्गावर दर अर्ध्या तासाने बस आहे; मशीद स्टॉप सुमारे 15 मिनिटांवर आहे.'
-    textHi: 'पालघर से सातपाटी मार्ग पर हर आधे घंटे में बस है; मशीद स्टॉप लगभग 15 मिनट दूर है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Rickshaws and six-seater rickshaws run from Palghar station to Shirgaon.'
-    textMr: 'पालघर स्थानकापासून शिरगावला रिक्षा आणि 6 आसनी रिक्षा मिळतात.'
-    textHi: 'पालघर स्टेशन से शिरगाव के लिए रिक्शा और 6 सीटों वाले रिक्शा मिलते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://www.pleasantpalghar.com/places/shirgaon-shrigram/14',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'The fort stands behind the primary school on the Shirgaon to Kelve road.'
-    textMr: 'किल्ला शिरगाव-केळवे रस्त्यावर प्राथमिक शाळेच्या मागे आहे.'
-    textHi: 'किला शिरगाव-केळवे सड़क पर प्राथमिक स्कूल के पीछे है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shirgaon-fort',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Beyond Virar take a shuttle or mail train and get off at Palghar.'
-    textMr: 'विरारच्या पुढे शटल किंवा मेल गाडीने पालघरला उतरावे.'
-    textHi: 'विरार के आगे शटल या मेल गाड़ी से पालघर उतरें.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://www.pleasantpalghar.com/places/shirgaon-shrigram/14',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.17, 0.17]
-    covers: 'one way'
-    text: 'From the Masjid stop the fort is a 10 minute walk.'
-    textMr: 'मशीद स्टॉपवरून किल्ला 10 मिनिटे चालत आहे.'
-    textHi: 'मशीद स्टॉप से किला 10 मिनट पैदल है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shirgaon-fort',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'rope', 'guide', 'access', 'stay top', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+First line:
+  - url: 'https://durgbharari.in/shirgaon/'
+    quote: The fort covers roughly one acre of land and has a total of five bastions
+  - url: 'https://durgbharari.in/shirgaon/'
+    quote: The watchtowers on the bastions give the fort the appearance of a small palace
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shirgaon-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shirgaon-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shirgaon-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shirgaon-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shirgaon-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort'
+    checked: '2026-12-24'
+Stay / At the base (2):
+  - url: 'https://www.pleasantpalghar.com/places/shirgaon-shrigram/14'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.pleasantpalghar.com/places/shirgaon-shrigram/14'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shirgaon-fort'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.pleasantpalghar.com/places/shirgaon-shrigram/14'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=shirgaon-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=shirgaon-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Shirgaon-fort'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'
+place.yaml / plan.outline:
+  - note: 'the walls and bastions, mapped in OpenStreetMap as ruins'

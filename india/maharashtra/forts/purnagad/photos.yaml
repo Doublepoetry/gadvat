@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Purnagad-pathway.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Purnagad-pathway.jpg/1280px-Purnagad-pathway.jpg"
+  width: 1280
+  height: 1920
+  credit: "ज्ञानदा गद्रे-फडके"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Purnagad-pathway.jpg"
+  taken: "2022-06"
+- file: "पूर्णगड किल्यावरुन दृश्य.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%97%E0%A4%A1_%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B5%E0%A4%B0%E0%A5%81%E0%A4%A8_%E0%A4%A6%E0%A5%83%E0%A4%B6%E0%A5%8D%E0%A4%AF.jpg/1280px-%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%97%E0%A4%A1_%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B5%E0%A4%B0%E0%A5%81%E0%A4%A8_%E0%A4%A6%E0%A5%83%E0%A4%B6%E0%A5%8D%E0%A4%AF.jpg"
+  width: 1280
+  height: 853
+  credit: "आर्या जोशी"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%97%E0%A4%A1_%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B5%E0%A4%B0%E0%A5%81%E0%A4%A8_%E0%A4%A6%E0%A5%83%E0%A4%B6%E0%A5%8D%E0%A4%AF.jpg"
+  taken: "2016-01"
+- file: "Purnagad.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Purnagad.jpg/1280px-Purnagad.jpg"
+  width: 1280
+  height: 853
+  credit: "ज्ञानदा गद्रे-फडके"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Purnagad.jpg"
+  taken: "2022-06"
+- file: "Fortress of Purnagad.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Fortress_of_Purnagad.jpg/1280px-Fortress_of_Purnagad.jpg"
+  width: 1280
+  height: 1707
+  credit: "Chetan9124"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fortress_of_Purnagad.jpg"
+  taken: "2023-08"
+- file: "Purnagad sea view.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Purnagad_sea_view.jpg/1280px-Purnagad_sea_view.jpg"
+  width: 1280
+  height: 960
+  credit: "Chetan9124"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Purnagad_sea_view.jpg"
+  taken: "2023-08"

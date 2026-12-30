@@ -1,97 +1,51 @@
-short:
-  stay:
-    text: 'Cave on top, for about 20 people'
-    textMr: 'गडावरील गुहेत सुमारे 20 जण'
-    textHi: 'किले की गुफा में लगभग 20 लोग'
-  reach:
-    text: 'ST bus from Sinnar to Aadwadi, 5 a day'
-    textMr: 'सिन्नरहून आडवाडीला दिवसात 5 एसटी'
-    textHi: 'सिन्नर से आडवाडी तक दिन में 5 एसटी'
-months:
-  best: [6, 2]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Food is available at Thangaon and Sinnar.'
-    textMr: 'जेवणाची सोय ठाणगाव आणि सिन्नर येथे आहे.'
-    textHi: 'खाने की व्यवस्था ठाणगाव और सिन्नर में है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'The cave on the fort holds about 20 people.'
-    textMr: 'गडावरील गुहेत सुमारे 20 जण राहू शकतात.'
-    textHi: 'गढ़ पर की गुफा में लगभग 20 लोग ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=aad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Five state buses a day run from Sinnar to Aadwadi.'
-    textMr: 'सिन्नरहून आडवाडीला दिवसातून 5 एसटी बस आहेत.'
-    textHi: 'सिन्नर से आडवाडी के लिए दिन में 5 एसटी बसें हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Private shared jeeps run from Sinnar to Thangaon, and a jeep goes on from Thangaon to Aadwadi.'
-    textMr: 'सिन्नर ते ठाणगाव खाजगी जीप (वडाप) धावतात; ठाणगावहून जीपने आडवाडी गाठता येते.'
-    textHi: 'सिन्नर से ठाणगाव तक निजी जीप चलती हैं; ठाणगाव से जीप से आडवाडी पहुँचा जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'From Ghoti take the Ghoti to Sinnar road to Harsul, then the road to Thangaon; a rough road from Aadwadi reaches the Hanuman temple at the foot.'
-    textMr: 'घोटीहून घोटी-सिन्नर रस्त्याने हरसूल, तिथून ठाणगाव; आडवाडीतून कच्चा रस्ता पायथ्याच्या हनुमान मंदिरापर्यंत जातो.'
-    textHi: 'घोटी से घोटी-सिन्नर सड़क से हरसूल, वहाँ से ठाणगाव; आडवाडी से कच्ची सड़क नीचे के हनुमान मंदिर तक जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.5, 0.5]
-    covers: 'one way'
-    text: 'From upper Aadwadi (Varchi Aadwadi) the steep short path takes about 30 minutes.'
-    textMr: 'वरच्या आडवाडीतून चढणीची जवळची वाट सुमारे 30 मिनिटांची आहे.'
-    textHi: 'ऊपरी आडवाडी से खड़ी, छोटी राह लगभग 30 मिनट की है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=aad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/aad-fort/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'The Marathi page of Trekshitiz says there is no drinking water on the fort. Its English page says there is water in the tanks, and Durgbharari tells of drinking water tanks beside the cave.'
-    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावर पिण्याचे पाणी नाही. त्यांच्या इंग्रजी पानानुसार टाक्यांत पाणी आहे, आणि दुर्गभरारी गुहेशेजारी पिण्याच्या पाण्याची टाकी असल्याचे सांगते.'
-    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार किले पर पीने का पानी नहीं है. उसके अंग्रेज़ी पन्ने के अनुसार टंकियों में पानी है, और दुर्गभरारी गुफा के बगल में पीने के पानी की टंकियाँ बताता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=aad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/aad-fort/', checked: '2026-12-24' }
-  - about: 'walk'
-    text: 'Aadwadi village route: Trekshitiz gives 30 minutes from the Hanuman temple at the foot to the top (1 hour from the village); Durgbharari gives an hour from the Hanuman temple'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/aad-fort/', checked: '2026-12-24' }
-notFound:
-  ['water way', 'rope', 'guide', 'access', 'food top', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://mr.wikipedia.org/wiki/%E0%A4%86%E0%A4%A1_%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE'
+    quote: यावरून अंदाज बांधता येतो कि हा किल्ला यादवांनीच बांधला असावा
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort'
+    quote: 'त्यामुळे सिन्नर जवळ आड, डुबेरगड या किल्ल्यांची निर्मिती झाली असावी'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=aad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=aad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/aad-fort/'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=aad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/aad-fort/'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/aad-fort/'
+    checked: '2026-12-24'
+place.yaml / startNames:
+  - note: the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+  - url: 'https://trekshitiz.com/fort/index.php?slug=aad-fort'
+    quote: It is an easy trek from the base village Aadwadi and usually takes about 30 mins.

@@ -1,140 +1,63 @@
-short:
-  water:
-    text: 'All year, only from the underground tank'
-    textMr: 'बारमाही, फक्त भुयारी टाक्यातले'
-    textHi: 'साल भर, सिर्फ़ भूमिगत टंकी का'
-  access:
-    text: 'Entry ₹25, foreigners ₹300'
-    textMr: 'प्रवेश ₹25, परदेशी पर्यटकांना ₹300'
-    textHi: 'प्रवेश ₹25, विदेशियों के लिए ₹300'
-  reach:
-    text: 'No ST bus, jeep from Lonavala'
-    textMr: 'एसटी नाही, लोणावळ्याहून जीप'
-    textHi: 'एसटी नहीं, लोणावळा से जीप'
-water:
-  - at: 'top'
-    text: 'Drinking water is there all year; the only drinkable source is the underground tank beside the octagonal pond.'
-    textMr: 'गडावर बारा महिने पिण्याचे पाणी असते; अष्टकोनी तळ्याशेजारचे भुयारी टाके हाच पिण्याच्या पाण्याचा एकमेव स्रोत आहे.'
-    textHi: 'गढ़ पर साल भर पीने का पानी रहता है; अष्टकोणी तालाब के पास की भूमिगत टंकी ही पीने के पानी का एकमात्र स्रोत है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/lohgad/', checked: '2026-12-24' }
-months:
-  best: [7, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
-        checked: '2026-12-24'
-      }
-access:
-  - kind: 'fee'
-    text: 'The entry ticket is Rs 25 for Indians above 15 years and Rs 300 for foreigners.'
-    textMr: 'प्रवेश तिकीट 15 वर्षांवरील भारतीयांसाठी 25 रुपये आणि परदेशी पर्यटकांसाठी 300 रुपये आहे.'
-    textHi: 'प्रवेश टिकट 15 साल से ऊपर के भारतीयों के लिए 25 रुपये और विदेशियों के लिए 300 रुपये है.'
-    sources:
-      - { url: 'https://mr.wikipedia.org/wiki/लोहगड', checked: '2026-12-24' }
-      - { url: 'https://mr.wikipedia.org/wiki/लोहगड', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Meals are available in Lohagadwadi, the village at the foot.'
-    textMr: 'पायथ्याच्या लोहगडवाडीत जेवणाची सोय होते.'
-    textHi: 'तलहटी के लोहगडवाडी गाँव में खाने की व्यवस्था हो जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/lohgad/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'No ST bus runs on the road from Lonavala to Lohagadwadi.'
-    textMr: 'लोणावळ्याहून लोहगडवाडीकडे जाणाऱ्या रस्त्यावर एसटी बस नाही.'
-    textHi: 'लोणावळा से लोहगडवाडी जाने वाली सड़क पर एसटी बस नहीं चलती.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Jeeps go from Lonavala to Lohagadwadi; the fare is about Rs 1000.'
-    textMr: 'लोणावळ्याहून लोहगडवाडीपर्यंत जीपने जाता येते; भाडे सुमारे 1000 रुपये.'
-    textHi: 'लोणावळा से लोहगडवाडी तक जीप से जा सकते हैं; किराया लगभग 1000 रुपये.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'From Lonavala take the Pawna dam road and turn left; Lohagadwadi is 3 to 4 km on, about half an hour up a steep road with dangerous bends.'
-    textMr: 'लोणावळ्याहून पवना धरणाच्या रस्त्याने जाऊन डावीकडे वळावे; तिथून लोहगडवाडी 3 ते 4 किमी, उभा चढ व धोकादायक वळणांचा सुमारे अर्ध्या तासाचा प्रवास.'
-    textHi: 'लोणावळा से पवना बाँध की सड़क पर जाकर बाएँ मुड़ें; वहाँ से लोहगडवाडी 3 से 4 किमी, खड़ी चढ़ाई और खतरनाक मोड़ों वाला लगभग आधे घंटे का सफ़र.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Trekkers from Pune or Mumbai get off at Malavli station, just past Lonavala, and walk through Bhaje village.'
-    textMr: 'पुणे किंवा मुंबईहून येणारे ट्रेकर्स लोणावळ्यापुढील मळवली स्थानकावर उतरून भाजे गावातून चालत जातात.'
-    textHi: 'पुणे या मुंबई से आने वाले ट्रेकर लोणावळा के आगे मळवली स्टेशन पर उतरकर भाजे गाँव से पैदल जाते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/lohgad/', checked: '2026-12-24' }
-walk:
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'From Bhaje village to the fort, about 2 hours.'
-    textMr: 'भाजे गावातून गडापर्यंत सुमारे 2 तास.'
-    textHi: 'भाजे गाँव से गढ़ तक लगभग 2 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
-          checked: '2026-12-24'
-        }
-  - hours: [0.5, 0.5]
-    covers: 'one way'
-    text: 'From Lohagadwadi to the fort, about 30 minutes.'
-    textMr: 'लोहगडवाडीतून गडापर्यंत सुमारे 30 मिनिटे.'
-    textHi: 'लोहगडवाडी से गढ़ तक लगभग 30 मिनट.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
-          checked: '2026-12-24'
-        }
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'From Kale Colony near Pawna dam, by the footpath to Lohagadwadi, about 2 hours to the fort.'
-    textMr: 'पवना धरणाजवळील काळे कॉलनीतून लोहगडवाडीकडे जाणाऱ्या पायवाटेने गडावर जाण्यास सुमारे 2 तास.'
-    textHi: 'पवना बाँध के पास काळे कॉलनी से लोहगडवाडी जाने वाली पगडंडी से गढ़ तक लगभग 2 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'stay'
-    text: 'Trekshitiz says Laxmi Kothi sleeps 30 to 40 people on its Marathi page, and 50 on its English page. Durgbharari (July 2025) says the Archaeological Department now bans night stays.'
-    textMr: 'लक्ष्मी कोठीत ट्रेकक्षितिजच्या मराठी पानानुसार 30 ते 40, तर इंग्रजी पानानुसार 50 जण राहू शकतात. दुर्गभरारीनुसार (जुलै 2025) पुरातत्त्व खात्याने आता रात्रीच्या मुक्कामाला बंदी केली आहे.'
-    textHi: 'लक्ष्मी कोठी में ट्रेकक्षितिज के मराठी पेज के अनुसार 30 से 40 और अंग्रेज़ी पेज के अनुसार 50 लोग ठहर सकते हैं. दुर्गभरारी (जुलाई 2025) के अनुसार पुरातत्त्व विभाग ने अब रात में ठहरने पर रोक लगा दी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/lohgad/', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'News24 Pune (11 June 2025) says the Pune collector put Lohagad under prohibitory orders until 31 August 2025 to control monsoon crowds. That order has ended, and no current one was found.'
-    textMr: 'न्यूज24 पुणेनुसार (11 जून 2025) पावसाळी गर्दी आवरण्यासाठी पुणे जिल्हाधिकाऱ्यांनी लोहगडावर 31 ऑगस्ट 2025 पर्यंत प्रतिबंधात्मक आदेश लागू केले होते. त्या आदेशाची मुदत संपली आहे; सध्याचा आदेश आढळला नाही.'
-    textHi: 'न्यूज़24 पुणे (11 जून 2025) के अनुसार बरसात की भीड़ को काबू करने के लिए पुणे के कलेक्टर ने लोहगढ़ पर 31 अगस्त 2025 तक निषेधाज्ञा लगाई थी. उस आदेश की अवधि खत्म हो चुकी है; अभी का कोई आदेश नहीं मिला.'
-    sources:
-      - {
-          url: 'https://news24pune.com/prohibitory-orders-on-tourist-spots-in-lonavala-area-till-august-31/',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'rope', 'guide', 'food top', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/lohgad/'
+    quote: 'Lohagad, among the two, is an ancient, strong, and towering fort'
+  - url: 'https://durgbharari.in/lohgad/'
+    quote: 'The fort has seen the rule of the Satavahana, Chalukya, Rashtrakut, and Yadav’s'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/lohgad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://mr.wikipedia.org/wiki/लोहगड'
+    checked: '2026-12-24'
+  - url: 'https://mr.wikipedia.org/wiki/लोहगड'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/lohgad/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/lohgad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (3):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort'
+    checked: '2026-12-24'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=lohgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/lohgad/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://news24pune.com/prohibitory-orders-on-tourist-spots-in-lonavala-area-till-august-31/'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: "The top is OSM's Lohgad peak: SRTM's highest point is below the rim, outside the walls on Esri World Imagery"
+place.yaml / plan.outline:
+  - note: 'our trace, in shared/patch.osc'
+place.yaml / plan.gates:
+  - note: 'OSM maps none of the gates; Maha Darwaza, at the top of the gate stairway, on Esri World Imagery'

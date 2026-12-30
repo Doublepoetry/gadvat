@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": null,
+     "mr": null,
+     "ll": [72.81706, 19.02364],
+     "ele": 8
+    },
+    "km": 0,
+    "climb": 0,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [8, 8],
+    "bus": {
+     "name": "Worli Village",
+     "mr": "वरळी गाव",
+     "km": 0.8
+    },
+    "rail": {
+     "name": "Prabhadevi",
+     "mr": "प्रभादेवी",
+     "km": 2.7
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [72.81706, 19.02364],
+     [72.81685, 19.02368]
+    ]
+   }
+  }
+ ]
+}

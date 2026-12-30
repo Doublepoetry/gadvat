@@ -1,0 +1,53 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.41659, 73.96795],
+  "osm": "node/10705805313"
+ },
+ "around": {
+  "village": {
+   "name": "Athambe",
+   "mr": null,
+   "m": 2740,
+   "dir": "N"
+  },
+  "pathsKm": 2.2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ugaon",
+   "osm": "node/6171506358",
+   "km": 37
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 34
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.96879, 20.41714],
+   "ele": 1073,
+   "match": "name"
+  },
+  "ways": [
+   "sadadvihir"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Kalwan Taluka",
+  "historic": "Kanhergad Fort",
+  "postcode": "423500",
+  "road": "MDR4",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Kalwan"
+ }
+}

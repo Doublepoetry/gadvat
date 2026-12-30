@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '279'
+kind: 'fort'
+notable: false
+locationAccuracy: 'approx'
+wikipedia: 'https://mr.wikipedia.org/wiki/%E0%A4%95%E0%A4%A3%E0%A5%8D%E0%A4%B9%E0%A5%87%E0%A4%B0%E0%A4%97%E0%A4%A1'
+startNames: [['Athambe', 'Sadadvihir', 'सादडविहीर']]
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

@@ -1,0 +1,16 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '006'
+kind: 'fort'
+notable: false
+locationAccuracy: 'approx'
+wikidata: 'Q3827841'
+wikipedia: 'https://en.wikipedia.org/wiki/Alang_Fort'
+commons: 'Alang Fort'
+checkFlag: 'Pin falls in Nashik district, listed as Ahilyanagar'
+startNames: [['Kanarwadi', 'Ghatghar', 'घाटघर']]
+skipRoutesFrom: ['Lavalwadi']
+keepRoutesAt: [[19.54553, 73.63996]]
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

@@ -1,0 +1,63 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.51881, 73.68661],
+  "osm": "node/13980592136"
+ },
+ "around": {
+  "village": {
+   "name": "Samrad",
+   "mr": null,
+   "m": 870,
+   "dir": "NW"
+  },
+  "pathsKm": 34.9,
+  "pathToTop": true,
+  "onFort": [
+   {
+    "name": "Karveli Ohol",
+    "mr": null,
+    "kind": "Place",
+    "ll": [73.68717, 19.51528]
+   }
+  ]
+ },
+ "nearest": {
+  "station": {
+   "name": "Igatpuri",
+   "mr": "इगतपुरी",
+   "hi": "इगतपुरी",
+   "osm": "node/4763212767",
+   "km": 23
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 70
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.68661, 19.51881],
+   "ele": 734,
+   "match": "pin"
+  },
+  "ways": [
+   "samrad-to-dehene",
+   "loop-by-karoli-ghat"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Akola",
+  "road": "Sandhan valley",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District",
+  "tourism": "Sandhan Valley",
+  "village": "Samrad"
+ }
+}

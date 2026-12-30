@@ -1,0 +1,52 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.74119, 73.9106],
+  "osm": "node/9197183460"
+ },
+ "around": {
+  "village": {
+   "name": "Dhondbar",
+   "mr": null,
+   "m": 4030,
+   "dir": "NW"
+  },
+  "pathsKm": 4.2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Lahavit",
+   "mr": "लहावीत",
+   "osm": "way/1476156589",
+   "km": 16
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 41
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.91032, 19.74203],
+   "ele": 1237,
+   "match": "name"
+  },
+  "ways": [
+   "aadwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Sinnar Taluka",
+  "historic": "Aad Fort",
+  "road": "MDR54",
+  "state": "Maharashtra",
+  "state_district": "Nashik District"
+ }
+}

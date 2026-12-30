@@ -1,0 +1,61 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Shindewadi",
+   "mr": "शिंदेवाडी",
+   "m": 2270,
+   "dir": "S"
+  },
+  "bus": {
+   "name": "Gujarwadi Phata (Katraj) PMPML Bus Stand",
+   "mr": null,
+   "m": 4800,
+   "dir": "N"
+  },
+  "onFort": [
+   {
+    "name": "Waghjai Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.85723, 18.39991]
+   }
+  ],
+  "pathsKm": 31,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Saswad Road Station",
+   "osm": "node/11760955738",
+   "km": 13
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 21
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.85536, 18.39805],
+   "ele": 981,
+   "match": "pin"
+  },
+  "ways": [
+   "katraj-to-sinhagad"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Bhor",
+  "postcode": "411041",
+  "road": "Katraj Ghat",
+  "state": "Maharashtra",
+  "state_district": "Pune District"
+ }
+}

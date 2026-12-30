@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Madh",
+     "mr": "मढ",
+     "ll": [72.79437, 19.13263],
+     "ele": 16
+    },
+    "km": 0,
+    "climb": 0,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [16, 15],
+    "bus": {
+     "name": "Madh Market",
+     "mr": null,
+     "km": 1.1
+    },
+    "rail": {
+     "name": "Andheri",
+     "mr": "अंधेरी",
+     "km": 5.7
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [72.79437, 19.13263],
+     [72.79462, 19.13247]
+    ]
+   }
+  }
+ ]
+}

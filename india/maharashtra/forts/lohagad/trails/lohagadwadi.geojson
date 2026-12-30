@@ -1,0 +1,170 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Lohagadwadi",
+     "mr": "लोहगडवाडी",
+     "ll": [73.47905, 18.70852],
+     "ele": 886,
+     "away": 50
+    },
+    "km": 0.6,
+    "climb": 93,
+    "min": 20,
+    "grade": "easy",
+    "roadNearTop": false,
+    "end": {
+     "name": "Maha Darwaza",
+     "mr": "महादरवाजा",
+     "ll": [73.47745, 18.70734],
+     "ele": 979
+    },
+    "endAt": 6,
+    "profile": [ 886, 902, 920, 939, 930, 966, 984, 1021, 1018, 1030 ],
+    "toTop": [
+     [73.47745, 18.70734],
+     [73.47735, 18.70764],
+     [73.47709, 18.70773],
+     [73.47693, 18.70806],
+     [73.47693, 18.70835],
+     [73.47707, 18.7086],
+     [73.47716, 18.70919],
+     [73.47715, 18.70941],
+     [73.47689, 18.70966]
+    ],
+    "bus": {
+     "name": "Lonavala Railway Station PMPML Bus Stop",
+     "mr": null,
+     "km": 9
+    },
+    "rail": {
+     "name": "Malavli",
+     "mr": "मळवली",
+     "km": 4
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.47905, 18.70852],
+     [73.47885, 18.70843],
+     [73.47876, 18.70809],
+     [73.47847, 18.70768],
+     [73.4784, 18.70746],
+     [73.47831, 18.70742],
+     [73.47834, 18.70713],
+     [73.47825, 18.70699],
+     [73.47817, 18.70705],
+     [73.47817, 18.70689],
+     [73.47807, 18.70692],
+     [73.47808, 18.70675],
+     [73.47802, 18.70674],
+     [73.47795, 18.70698],
+     [73.47785, 18.707],
+     [73.47783, 18.70717],
+     [73.47779, 18.70705],
+     [73.47789, 18.70681],
+     [73.47781, 18.70679],
+     [73.47762, 18.70696],
+     [73.47771, 18.70705],
+     [73.4778, 18.70757],
+     [73.47766, 18.70754],
+     [73.47763, 18.70731],
+     [73.47745, 18.70734]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gate",
+    "at": 424,
+    "name": "Ganesh Darwaza",
+    "mr": "गणेश दरवाजा"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.47773, 18.70711]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gate",
+    "at": 492,
+    "name": "Narayan Darwaza",
+    "mr": "नारायण दरवाजा"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.47765, 18.70753]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gate",
+    "at": 507,
+    "name": "Maha Darwaza",
+    "mr": "महा दरवाजा"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.47757, 18.7074]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gate",
+    "at": 523,
+    "name": "Hanuman Darwaza",
+    "mr": "हनुमान दरवाजा"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.47757, 18.70731]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 654,
+    "n": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.47677, 18.7082]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 737
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.47672, 18.70894]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 832,
+    "name": "Hatti Talav",
+    "mr": "हत्ती तलाव"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.47619, 18.70963]
+   }
+  }
+ ]
+}

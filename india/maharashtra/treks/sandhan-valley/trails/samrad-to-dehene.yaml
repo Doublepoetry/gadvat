@@ -1,0 +1,17 @@
+# How this way is put together, by hand. The trail job reads it and writes samrad-to-dehene.geojson.
+id: samrad-to-dehene
+headingIsName: true # its heading in README.md is shown as its name
+shape: 'crossing'
+from: [19.52381, 73.68434]
+# Down the gorge, then the mapped path and the village road into Dehene
+osm:
+  [
+    'way/1351208223',
+    'way/865922027',
+    'way/1528846644',
+    'way/1528846638',
+    'way/1350846998',
+    'way/1350846999',
+    'way/1351791880',
+    'way/1350846997'
+  ]

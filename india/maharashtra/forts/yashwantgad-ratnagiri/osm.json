@@ -1,0 +1,70 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [16.63095, 73.3568],
+  "osm": "way/1019628964"
+ },
+ "around": {
+  "village": {
+   "name": "Nate",
+   "mr": null,
+   "m": 650,
+   "dir": "NE"
+  },
+  "bus": {
+   "name": "Nate",
+   "mr": null,
+   "m": 850,
+   "dir": "NE"
+  },
+  "pathsKm": 1.3,
+  "outline": [
+   [73.35661, 16.63115],
+   [73.35659, 16.63067],
+   [73.35707, 16.63064],
+   [73.3571, 16.63112],
+   [73.35661, 16.63115]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Rajapur Road",
+   "osm": "node/6166954074",
+   "km": 29
+  },
+  "airport": {
+   "name": "Sindhudurg Airport",
+   "iata": "SDW",
+   "osm": "way/890926946",
+   "km": 72
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.3568, 16.63095],
+   "ele": 49,
+   "match": "name"
+  },
+  "ways": [
+   "nate"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Rajapur Taluka",
+  "historic": "Yashwantgad Fort",
+  "road": "Sagari Mahamarg",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri",
+  "village": "Nate"
+ }
+}

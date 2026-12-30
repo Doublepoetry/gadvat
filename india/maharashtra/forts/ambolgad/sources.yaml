@@ -1,122 +1,48 @@
-short:
-  water:
-    text: 'None on top, fill up at the ashram'
-    textMr: 'गडावर पाणी नाही, आश्रमात मिळते'
-    textHi: 'किले पर पानी नहीं, आश्रम में मिलता है'
-  stay:
-    text: 'No stay on top, ashram near the fort'
-    textMr: 'गडावर सोय नाही, जवळच्या आश्रमात मुक्काम'
-    textHi: 'किले पर नहीं, पास के आश्रम में ठहरें'
-  reach:
-    text: 'Bus from Ratnagiri to Ambolgad'
-    textMr: 'रत्नागिरीहून आंबोळगडला बस'
-    textHi: 'रत्नागिरी से आंबोळगड तक बस'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no water on the fort; its well is dry.'
-    textMr: 'गडावर पाण्याची सोय नाही; गडावरील विहीर कोरडी आहे.'
-    textHi: 'गढ़ पर पानी नहीं है; गढ़ का कुआँ सूखा है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/ambolgad/', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Drinking water is available at the Gagangiri Maharaj Ashram.'
-    textMr: 'गगनगिरी महाराज आश्रमात पिण्याचे पाणी मिळते.'
-    textHi: 'गगनगिरी महाराज आश्रम में पीने का पानी मिलता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ambolgad-fort', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Meals are available at Nate.'
-    textMr: 'नाटे येथे जेवणाची सोय होते.'
-    textHi: 'नाटे में खाने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ambolgad-fort', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Rishi Paryatan in the village can put visitors up.'
-    textMr: 'गावातील ऋषी पर्यटनात राहण्याची सोय होऊ शकते.'
-    textHi: 'गाँव के ऋषी पर्यटन में ठहरने की व्यवस्था हो सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'The Gagangiri Maharaj Ashram near the fort takes overnight visitors.'
-    textMr: 'गडाजवळील गगनगिरी महाराज आश्रमात मुक्काम करता येतो.'
-    textHi: 'गढ़ के पास गगनगिरी महाराज आश्रम में रात रुका जा सकता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ambolgad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'By road from Ratnagiri through Pawas, Adivare and Nate, or from Rajapur through Nate.'
-    textMr: 'रस्त्याने रत्नागिरीहून पावस, आडीवरे, नाटे मार्गे किंवा राजापूरहून नाटे मार्गे जाता येते.'
-    textHi: 'सड़क से रत्नागिरी से पावस, आडीवरे, नाटे होकर या राजापूर से नाटे होकर पहुँचा जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Ambolgad is 60 km from Ratnagiri through Adivare and Nate, and 36 km from Rajapur through Nate.'
-    textMr: 'आंबोळगड रत्नागिरीहून आडीवरे, नाटे मार्गे 60 किमी आणि राजापूरहून नाटे मार्गे 36 किमी आहे.'
-    textHi: 'आंबोळगड रत्नागिरी से आडीवरे, नाटे होकर 60 किमी और राजापूर से नाटे होकर 36 किमी है.'
-    sources:
-      - { url: 'https://durgbharari.in/ambolgad/', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'Buses run from Ratnagiri to Ambolgad.'
-    textMr: 'रत्नागिरीहून आंबोळगडासाठी बस आहेत.'
-    textHi: 'रत्नागिरी से आंबोळगड के लिए बसें हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.08, 0.08]
-    covers: 'one way'
-    text: 'The fort is 5 minutes from Ambolgad village.'
-    textMr: 'आंबोळगड गावातून गडावर जायला 5 मिनिटे लागतात.'
-    textHi: 'आंबोळगड गाँव से गढ़ तक 5 मिनट लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort',
-          checked: '2026-12-24'
-        }
-notFound: ['rope', 'guide', 'access', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/ambolgad/'
+    quote: 'It is not possible to say exactly when this fort was built, but around the 16th century, the Ambolgad fort must have been built'
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/ambolgad/'
+    checked: '2026-12-24'
+Water / At the base:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ambolgad-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ambolgad-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort'
+    checked: '2026-12-24'
+Stay / At the base (2):
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ambolgad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://durgbharari.in/ambolgad/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ambolgad-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ambolgad-fort'

@@ -1,0 +1,74 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.40594, 73.81024],
+  "osm": "node/9197197937"
+ },
+ "around": {
+  "village": {
+   "name": "Kothale",
+   "mr": null,
+   "m": 1120,
+   "dir": "E"
+  },
+  "onFort": [
+   {
+    "name": "Kothale Dongar",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.81049, 19.40556]
+   },
+   {
+    "name": "Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.81423, 19.40744]
+   },
+   {
+    "name": "Kothali",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.81345, 19.4099]
+   }
+  ],
+  "pathsKm": 34.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ghoti",
+   "mr": "घोटी",
+   "osm": "node/2081254499",
+   "km": 40
+  },
+  "airport": {
+   "name": "Shirdi Airport",
+   "iata": "SAG",
+   "osm": "way/477866775",
+   "km": 67
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.81024, 19.40594],
+   "ele": 1011,
+   "match": "pin"
+  },
+  "ways": [
+   "kothale",
+   "khireshwar"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Akola",
+  "historic": "Bhairavgad Fort, Kothale",
+  "road": "MDR20",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District",
+  "village": "Kothale"
+ }
+}

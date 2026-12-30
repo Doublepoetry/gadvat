@@ -1,0 +1,42 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Kala killa fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kala_killa_fort.jpg/1280px-Kala_killa_fort.jpg"
+  width: 1280
+  height: 960
+  credit: "सावंत योगेश ९७"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kala_killa_fort.jpg"
+  taken: "2022-05"
+- file: "Kala killa Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kala_killa_Fort.jpg/1280px-Kala_killa_Fort.jpg"
+  width: 1280
+  height: 960
+  credit: "सावंत योगेश ९७"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kala_killa_Fort.jpg"
+  taken: "2022-05"
+- file: "Kala killa ladder.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kala_killa_ladder.jpg/1280px-Kala_killa_ladder.jpg"
+  width: 1280
+  height: 960
+  credit: "सावंत योगेश ९७"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kala_killa_ladder.jpg"
+  taken: "2022-05"
+- file: "Kala killa fort foundation stone.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Kala_killa_fort_foundation_stone.jpg/1280px-Kala_killa_fort_foundation_stone.jpg"
+  width: 1280
+  height: 1707
+  credit: "सावंत योगेश ९७"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kala_killa_fort_foundation_stone.jpg"
+  taken: "2022-05"

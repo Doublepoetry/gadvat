@@ -1,181 +1,84 @@
-short:
-  water:
-    text: 'Drinking water on top all year'
-    textMr: 'गडावर बारमाही पिण्याचे पाणी'
-    textHi: 'किले पर साल भर पीने का पानी'
-  stay:
-    text: 'Building on top for 10 to 12 people'
-    textMr: 'गडावरील इमारतीत 10 ते 12 जण'
-    textHi: 'किले की इमारत में 10 से 12 लोग'
-  access:
-    text: 'May be shut, permit needed'
-    textMr: 'गड बंद असू शकतो, परवानगी लागते'
-    textHi: 'किला बंद हो सकता है, अनुमति ज़रूरी'
-  reach:
-    text: 'Bus from Igatpuri to Nirgudpada'
-    textMr: 'इगतपुरीहून निरगुडपाड्याला बस'
-    textHi: 'इगतपुरी से निरगुडपाडा की बस'
-water:
-  - at: 'top'
-    text: 'Tanks on the fort hold drinking water all year; the pond by the temple and one cistern near the two-room building are drinkable.'
-    textMr: 'गडावरील टाक्यांत बाराही महिने पिण्याचे पाणी असते; मंदिरासमोरील तलाव आणि दोन खोल्यांच्या इमारतीजवळील एका टाक्याचे पाणी पिण्यायोग्य आहे.'
-    textHi: 'गढ़ की टंकियों में साल भर पीने का पानी रहता है; मंदिर के सामने का तालाब और दो कमरों की इमारत के पास की एक टंकी का पानी पीने लायक है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Harihar-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/harihar/', checked: '2026-12-24' }
-access:
-  - kind: 'rule'
-    text: 'A forest department order of June 2026 allows 300 visitors a day and no entry after 2 PM.'
-    textMr: 'वन विभागाच्या जून 2026 च्या आदेशानुसार दिवसाला 300 पर्यटकांनाच प्रवेश मिळतो आणि दुपारी 2 नंतर प्रवेश बंद असतो.'
-    textHi: 'वन विभाग के जून 2026 के आदेश के अनुसार दिन में 300 पर्यटकों को ही प्रवेश मिलता है और दोपहर 2 बजे के बाद प्रवेश बंद रहता है.'
-    sources:
-      - {
-          url: 'https://www.freepressjournal.in/pune/nashik-restrictions-at-tourist-spots-following-heavy-rain-harihar-fort-limited-to-300-visitors-daily-heres-all-you-need-to-know',
-          checked: '2026-12-24'
-        }
-  - kind: 'rule'
-    text: "Alcohol is banned at Harihar Fort under the forest department's July 2026 rules."
-    textMr: 'वन विभागाच्या जुलै 2026 च्या नियमांनुसार हरिहर गडावर मद्यपानास बंदी आहे.'
-    textHi: 'वन विभाग के जुलाई 2026 के नियमों के अनुसार हरिहर गढ़ पर शराब पीना मना है.'
-    sources:
-      - {
-          url: 'https://www.freepressjournal.in/pune/nashik-forest-department-imposes-strict-curbs-at-harihar-fort-waterfalls-after-tourist-attack-near-bhavli-dam',
-          checked: '2026-12-24'
-        }
-  - kind: 'permit'
-    text: 'The June 2026 forest department order makes prior permission mandatory for entry.'
-    textMr: 'वन विभागाच्या जून 2026 च्या आदेशानुसार प्रवेशासाठी पूर्वपरवानगी बंधनकारक आहे.'
-    textHi: 'वन विभाग के जून 2026 के आदेश के अनुसार प्रवेश के लिए पहले से अनुमति लेना अनिवार्य है.'
-    sources:
-      - {
-          url: 'https://www.freepressjournal.in/pune/nashik-restrictions-at-tourist-spots-following-heavy-rain-harihar-fort-limited-to-300-visitors-daily-heres-all-you-need-to-know',
-          checked: '2026-12-24'
-        }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort itself; bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही; स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है; अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Harihar-fort', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'On the plateau below the rock-cut steps are ten to twelve stalls where villagers serve meals, snacks, tea and cold drinks.'
-    textMr: 'कातळातील जिन्याखालच्या पठारावर गावकऱ्यांची दहा ते बारा दुकाने आहेत; तिथे चहा, थंड पेये, नाश्ता आणि जेवण मिळते.'
-    textHi: 'चट्टान की सीढ़ियों के नीचे के पठार पर गाँववालों की दस से बारह दुकानें हैं; वहाँ चाय, ठंडे पेय, नाश्ता और खाना मिलता है.'
-    sources:
-      - { url: 'https://durgbharari.in/harihar/', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    text: 'The building on the fort holds 10 to 12 people.'
-    textMr: 'गडावरील इमारतीत 10 ते 12 जण राहू शकतात.'
-    textHi: 'गढ़ की इमारत में 10 से 12 लोग ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Harihar-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/harihar/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Buses from Igatpuri to Trimbakeshwar pass Nirgudpada, the base village.'
-    textMr: 'इगतपुरीहून त्र्यंबकेश्वरकडे जाणाऱ्या बस निरगुडपाडा या पायथ्याच्या गावावरून जातात.'
-    textHi: 'इगतपुरी से त्र्यंबकेश्वर जाने वाली बसें तलहटी के गाँव निरगुडपाडा से होकर जाती हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'The Igatpuri-Trimbakeshwar-Khodala bus stops at Kasurli, from where a climb over the hill leads to Harshewadi.'
-    textMr: 'इगतपुरी-त्र्यंबकेश्वर-खोडाळा बस कासुर्ली गावात थांबते; तिथून समोरचा डोंगर चढून हर्षेवाडीला जाता येते.'
-    textHi: 'इगतपुरी-त्र्यंबकेश्वर-खोडाळा बस कासुर्ली गाँव में रुकती है; वहाँ से सामने की पहाड़ी चढ़कर हर्षेवाडी पहुँचते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Nirgudpada is on the Khodala to Trimbakeshwar road, 20 km from Trimbakeshwar.'
-    textMr: 'निरगुडपाडा हे गाव खोडाळा-त्र्यंबकेश्वर रस्त्यावर, त्र्यंबकेश्वरपासून 20 किमीवर आहे.'
-    textHi: 'निरगुडपाडा गाँव खोडाळा-त्र्यंबकेश्वर सड़क पर, त्र्यंबकेश्वर से 20 किमी दूर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Harshewadi is 41 km from Nashik by way of Trimbak.'
-    textMr: 'हर्षेवाडी नाशिकपासून त्र्यंबकमार्गे 41 किमीवर आहे.'
-    textHi: 'हर्षेवाडी नाशिक से त्र्यंबक होकर 41 किमी दूर है.'
-    sources:
-      - { url: 'https://durgbharari.in/harihar/', checked: '2026-12-24' }
-walk:
-  - hours: [1, 1]
-    covers: 'one way'
-    text: 'Harshewadi to the fort, about 1 hour.'
-    textMr: 'हर्षेवाडी ते गड, सुमारे 1 तास.'
-    textHi: 'हर्षेवाडी से गढ़, लगभग 1 घंटा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Harihar-fort', checked: '2026-12-24' }
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'Nirgudpada to the fort, about 2 hours.'
-    textMr: 'निरगुडपाडा ते गड, सुमारे 2 तास.'
-    textHi: 'निरगुडपाडा से गढ़, लगभग 2 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Harihar-fort', checked: '2026-12-24' }
-checks:
-  - about: 'months'
-    text: 'Trekshitiz Marathi gives July to March as the best time; Durgbharari says to avoid the rainy season, and the forest department (Lokmat, 2022-07-14) said not to pick Harihar for monsoon treks.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/harihar/', checked: '2026-12-24' }
-      - {
-          url: 'https://www.lokmat.com/nashik/amateur-tourists-banned-at-harihar-fort-in-nashik-order-issued-by-the-forest-department-a893-c642/',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'Deshdoot and Lokmat say the forest department closed the fort to all visitors from 20 August 2026 until further orders, because of fog and slippery steps. No report of it reopening is known, though the closure may have ended after the monsoon.'
-    textMr: 'देशदूत आणि लोकमतनुसार धुके आणि निसरड्या पायऱ्यांमुळे वन विभागाने 20 ऑगस्ट 2026 पासून पुढील आदेशापर्यंत किल्ला सर्व पर्यटकांसाठी बंद केला. तो पुन्हा उघडल्याची बातमी मिळालेली नाही, पण पावसाळ्यानंतर बंदी संपली असू शकते.'
-    textHi: 'देशदूत और लोकमत के अनुसार कोहरे और फिसलन भरी सीढ़ियों के कारण वन विभाग ने 20 अगस्त 2026 से अगले आदेश तक किला सभी पर्यटकों के लिए बंद किया. इसके फिर खुलने की खबर नहीं मिली, पर बरसात के बाद रोक हट गई हो सकती है.'
-    sources:
-      - {
-          url: 'https://www.lokmat.com/nashik/harihar-fort-closed-for-tourists-indefinitely-due-to-safety-concerns-a-a1001/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://deshdoot.com/nashik-news-tourists-banned-from-entering-harihar-fort/',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'The Free Press Journal of 17 July 2026 speaks of official forest department fees but gives no amount. A 2024 trek guide on Mumbai Hikers says there is no entry fee.'
-    textMr: 'फ्री प्रेस जर्नलच्या 17 जुलै 2026 च्या बातमीत वन विभागाच्या अधिकृत शुल्काचा उल्लेख आहे, पण रक्कम दिलेली नाही. मुंबई हायकर्सच्या 2024 च्या ट्रेक माहितीनुसार प्रवेश शुल्क नाही.'
-    textHi: 'फ्री प्रेस जर्नल की 17 जुलाई 2026 की खबर में वन विभाग के आधिकारिक शुल्क का ज़िक्र है, पर रकम नहीं दी है. मुंबई हाइकर्स की 2024 की ट्रेक गाइड के अनुसार प्रवेश शुल्क नहीं है.'
-    sources:
-      - {
-          url: 'https://www.freepressjournal.in/pune/nashik-forest-department-imposes-strict-curbs-at-harihar-fort-waterfalls-after-tourist-attack-near-bhavli-dam',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://mumbaihikers.org/harihar-fort-guide/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Harihar-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/harihar/'
+    checked: '2026-12-24'
+Rules and closures / Rule:
+  - url: 'https://www.freepressjournal.in/pune/nashik-restrictions-at-tourist-spots-following-heavy-rain-harihar-fort-limited-to-300-visitors-daily-heres-all-you-need-to-know'
+    checked: '2026-12-24'
+Rules and closures / Rule (2):
+  - url: 'https://www.freepressjournal.in/pune/nashik-forest-department-imposes-strict-curbs-at-harihar-fort-waterfalls-after-tourist-attack-near-bhavli-dam'
+    checked: '2026-12-24'
+Rules and closures / Permit:
+  - url: 'https://www.freepressjournal.in/pune/nashik-restrictions-at-tourist-spots-following-heavy-rain-harihar-fort-limited-to-300-visitors-daily-heres-all-you-need-to-know'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Harihar-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://durgbharari.in/harihar/'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Harihar-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/harihar/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://durgbharari.in/harihar/'
+    checked: '2026-12-24'
+Ways up / Harshewadi / Time shown:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harihar-fort'
+    checked: '2026-12-24'
+  - note: 'Trekshitiz, in its time box: "हर्षेवाडी मार्गे १ तास तर निरगुडपाडा मार्गे २ तास लागतात" (an hour by Harshewadi)'
+Ways up / Harshewadi / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Harihar-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Harihar-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Harihar-fort'
+Where sources disagree / Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Harihar-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/harihar/'
+    checked: '2026-12-24'
+  - url: 'https://www.lokmat.com/nashik/amateur-tourists-banned-at-harihar-fort-in-nashik-order-issued-by-the-forest-department-a893-c642/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.lokmat.com/nashik/harihar-fort-closed-for-tourists-indefinitely-due-to-safety-concerns-a-a1001/'
+    checked: '2026-12-24'
+  - url: 'https://deshdoot.com/nashik-news-tourists-banned-from-entering-harihar-fort/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://www.freepressjournal.in/pune/nashik-forest-department-imposes-strict-curbs-at-harihar-fort-waterfalls-after-tourist-attack-near-bhavli-dam'
+    checked: '2026-12-24'
+  - url: 'https://mumbaihikers.org/harihar-fort-guide/'
+    checked: '2026-12-24'
+place.yaml / plan.outline:
+  - note: 'our trace, in shared/patch.osc'
+place.yaml / startNames:
+  - note: 'the base village the pages name; the road head is 190 m from it, and OpenStreetMap maps Kotmachiwadi 310 m off'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harihar-fort'
+    quote: वाटेत असणारे निरगुडपाडा हे हरिहरच्या पायथ्याचे गाव आहे.

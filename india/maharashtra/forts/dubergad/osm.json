@@ -1,0 +1,50 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Dubere",
+   "mr": null,
+   "m": 1270,
+   "dir": "SE"
+  },
+  "pathsKm": 2.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Devlali",
+   "osm": "node/6171526043",
+   "km": 18
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 36
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.96849, 19.79167],
+   "ele": 885,
+   "match": "pin"
+  },
+  "ways": [
+   "dubere"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Sinnar Taluka",
+  "historic": "Dubera fort",
+  "postcode": "422103",
+  "residential": "Dubere Gaon",
+  "road": "MDR52",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Dubere"
+ }
+}

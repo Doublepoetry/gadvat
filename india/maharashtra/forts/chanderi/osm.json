@@ -1,0 +1,56 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.06344, 73.24694],
+  "osm": "node/9196971652"
+ },
+ "around": {
+  "village": {
+   "name": "Dwelling",
+   "mr": null,
+   "m": 1080,
+   "dir": "S"
+  },
+  "pathsKm": 34.3,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Vangani",
+   "mr": "वांगणी",
+   "hi": "वांगनी",
+   "osm": "node/5764392819",
+   "km": 7
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 21
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.24608, 19.06406],
+   "ele": 701,
+   "match": "name"
+  },
+  "ways": [
+   "tamsai",
+   "chinchavli"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Panvel Subdistrict",
+  "historic": "Chanderi Fort",
+  "road": "Chanderi fort-Panvel route",
+  "state": "Maharashtra",
+  "state_district": "Raigad"
+ }
+}

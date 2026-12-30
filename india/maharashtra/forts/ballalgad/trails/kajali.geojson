@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Kajali",
+     "mr": "काजळी",
+     "ll": [72.88902, 20.20576],
+     "ele": 51
+    },
+    "km": 0.2,
+    "climb": 60,
+    "min": 10,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 51, 70, 102, 111 ],
+    "bus": {
+     "name": "sutrkar Kochai Road",
+     "mr": null,
+     "km": 5.7
+    },
+    "rail": {
+     "name": "Sanjan",
+     "mr": null,
+     "km": 7.2
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [72.88902, 20.20576],
+     [72.88692, 20.20548]
+    ]
+   }
+  }
+ ]
+}

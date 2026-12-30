@@ -1,144 +1,54 @@
-short:
-  water:
-    text: 'One tank on top, all year'
-    textMr: 'गडावर एका टाक्यात बारमाही पाणी'
-    textHi: 'किले पर एक टंकी में साल भर पानी'
-  stay:
-    text: 'Large cave on top'
-    textMr: 'गडावर मोठी गुहा'
-    textHi: 'किले पर बड़ी गुफा'
-  reach:
-    text: 'Shared jeep from Igatpuri to Tringalwadi'
-    textMr: 'इगतपुरीहून त्रिंगलवाडीला जीप'
-    textHi: 'इगतपुरी से त्रिंगलवाडी तक जीप'
-water:
-  - at: 'top'
-    text: 'One cistern on the fort holds drinking water all year.'
-    textMr: 'गडावरील एका टाक्यात बारा महिने पिण्याचे पाणी असते.'
-    textHi: 'गढ़ पर एक टंकी में साल भर पीने का पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/tringalwadi/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'A large cave on the fort can be used for a night stay.'
-    textMr: 'गडावरील मोठ्या गुहेत रात्री राहता येते.'
-    textHi: 'गढ़ पर की बड़ी गुफा में रात को ठहरा जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'jeep'
-    text: 'Shared jeeps run from Igatpuri to Tringalwadi village.'
-    textMr: 'इगतपुरीहून त्रिंगलवाडी गावापर्यंत जीप मिळतात.'
-    textHi: 'इगतपुरी से त्रिंगलवाडी गाँव तक जीप मिलती हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'For the Chincholi route, take any Jawhar, Mokhada or Khodala bus from Kasara and get off at Vihigaon phata.'
-    textMr: 'चिंचोली मार्गासाठी कसाऱ्याहून जव्हार, मोखाडा किंवा खोडाळा बस पकडून विहीगाव फाट्यावर उतरावे.'
-    textHi: 'चिंचोली मार्ग के लिए कसारा से जव्हार, मोखाडा या खोडाळा की बस लेकर विहीगाव फाटे पर उतरें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Take village is 9 km beyond Igatpuri; a road runs about 8 km from there to Talyachi Wadi at the foot.'
-    textMr: 'इगतपुरीच्या पुढे 9 किमीवर टाके गाव; तिथून सुमारे 8 किमी रस्ता पायथ्याच्या तळ्याची वाडीपर्यंत जातो.'
-    textHi: 'इगतपुरी से 9 किमी आगे टाके गाँव; वहाँ से लगभग 8 किमी सड़क नीचे की तळ्याची वाडी तक जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Igatpuri is the railway station; leave by the east side towards the bus stand.'
-    textMr: 'इगतपुरी हे रेल्वे स्थानक; पूर्वेकडून, एसटी स्टँडच्या बाजूने बाहेर पडावे.'
-    textHi: 'इगतपुरी रेलवे स्टेशन है; पूर्व की ओर, बस अड्डे की तरफ़ से बाहर निकलें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [1, 1]
-    covers: 'one way'
-    text: 'From Tringalwadi village to the top, about 1 hour.'
-    textMr: 'त्रिंगलवाडी गावापासून गडमाथ्यापर्यंत सुमारे 1 तास.'
-    textHi: 'त्रिंगलवाडी गाँव से गढ़ के ऊपर तक लगभग 1 घंटा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',
-          checked: '2026-12-24'
-        }
-  - hours: [2, 2.5]
-    covers: 'one way'
-    text: 'From the Vipassana centre gate at Igatpuri, about 2 hours to the foot of the fort and half an hour up.'
-    textMr: 'इगतपुरीच्या विपश्यना केंद्राच्या प्रवेशद्वारापासून गडाच्या पायथ्यापर्यंत सुमारे 2 तास, तिथून वर अर्धा तास.'
-    textHi: 'इगतपुरी के विपश्यना केंद्र के द्वार से गढ़ के नीचे तक लगभग 2 घंटे, वहाँ से ऊपर आधा घंटा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',
-          checked: '2026-12-24'
-        }
-  - hours: [3, 3]
-    covers: 'one way'
-    text: 'From Chincholi village about 3 hours; this path is slippery and easy to lose.'
-    textMr: 'चिंचोली गावापासून सुमारे 3 तास; ही वाट निसरडी आहे आणि चुकण्याची शक्यता आहे.'
-    textHi: 'चिंचोली गाँव से लगभग 3 घंटे; यह रास्ता फिसलन भरा है और भटकने की आशंका है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'stay'
-    text: 'Trekshitiz says the cave holds 15 people. Durgbharari says 20 to 25.'
-    textMr: 'ट्रेकक्षितिजनुसार गुहेत 15 जण राहू शकतात. दुर्गभरारीनुसार 20 ते 25.'
-    textHi: 'ट्रेकक्षितिज के अनुसार गुफा में 15 लोग ठहर सकते हैं. दुर्गभरारी के अनुसार 20 से 25.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/tringalwadi/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/tringalwadi/'
+    quote: 'From the 10th-century Jain caves at its base, it can be assumed the fort was built around that time.'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/tringalwadi/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (3):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Tringalwadi-fort'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tringalwadi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/tringalwadi/'
+    checked: '2026-12-24'

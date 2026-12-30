@@ -1,0 +1,93 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.04662, 72.86762],
+  "osm": "way/431512593"
+ },
+ "around": {
+  "bus": {
+   "name": "Highway Apartments",
+   "mr": null,
+   "m": 180,
+   "dir": "NE"
+  },
+  "onFort": [
+   {
+    "name": "Sion/Shiv Fort",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [72.86774, 19.04658]
+   }
+  ],
+  "pathsKm": 56.7,
+  "pathToTop": true,
+  "outline": [
+   [72.8677, 19.04682],
+   [72.86768, 19.04686],
+   [72.86762, 19.04684],
+   [72.86763, 19.04678],
+   [72.86759, 19.04673],
+   [72.86753, 19.04669],
+   [72.86748, 19.04662],
+   [72.86747, 19.04654],
+   [72.86751, 19.04649],
+   [72.86757, 19.04641],
+   [72.86757, 19.04637],
+   [72.86762, 19.04641],
+   [72.86772, 19.04645],
+   [72.86773, 19.04649],
+   [72.8677, 19.04654],
+   [72.86767, 19.0466],
+   [72.86766, 19.04667],
+   [72.8677, 19.04672],
+   [72.8677, 19.04682]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Sion",
+   "mr": "शीव",
+   "hi": "शीव",
+   "osm": "node/2663263713",
+   "km": 0
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 5
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.86762, 19.04662],
+   "ele": 57,
+   "match": "wikidata"
+  },
+  "ways": [
+   "sion"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city_district": "Mumbai Zone 2",
+  "country": "India",
+  "country_code": "in",
+  "neighbourhood": "Sion Koliwada",
+  "postcode": "400022",
+  "road": "Road No 1",
+  "state": "Maharashtra",
+  "state_district": "Mumbai City District",
+  "suburb": "Sion East",
+  "tourism": "Sion Fort"
+ }
+}

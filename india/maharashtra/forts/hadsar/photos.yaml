@@ -1,0 +1,48 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Hadsar fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hadsar_fort.jpg/1280px-Hadsar_fort.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Hadsar_fort.jpg"
+- file: "Hadsar fort- Monolithic Stone carved gate (Pratik Butte Patil).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Hadsar_fort-_Monolithic_Stone_carved_gate_%28Pratik_Butte_Patil%29.jpg/1280px-Hadsar_fort-_Monolithic_Stone_carved_gate_%28Pratik_Butte_Patil%29.jpg"
+  width: 1280
+  height: 1802
+  credit: "Pratikbuttepatil52"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Hadsar_fort-_Monolithic_Stone_carved_gate_(Pratik_Butte_Patil).jpg"
+  taken: "2011-03"
+- file: "Hadsar1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Hadsar1.jpg/1280px-Hadsar1.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Hadsar1.jpg"
+- file: "Hadsar2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Hadsar2.jpg/1280px-Hadsar2.jpg"
+  width: 1280
+  height: 2279
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Hadsar2.jpg"
+- file: "Hadsar3.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Hadsar3.jpg/1280px-Hadsar3.jpg"
+  width: 1280
+  height: 2279
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Hadsar3.jpg"

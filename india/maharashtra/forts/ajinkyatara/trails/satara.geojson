@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Satara",
+     "mr": "सातारा",
+     "ll": [73.99064, 17.67247],
+     "ele": 968,
+     "away": 2270
+    },
+    "km": 0.2,
+    "climb": 45,
+    "min": 10,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 968, 989, 1013 ],
+    "bus": {
+     "name": "Rajwada Bustand",
+     "mr": null,
+     "km": 1.2
+    },
+    "rail": {
+     "name": "Satara",
+     "mr": null,
+     "km": 7.9
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.99064, 17.67247],
+     [73.99239, 17.67252]
+    ]
+   }
+  }
+ ]
+}

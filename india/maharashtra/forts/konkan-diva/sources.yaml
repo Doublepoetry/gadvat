@@ -1,162 +1,78 @@
-short:
-  water:
-    text: 'Clean tank on top, village water unfit'
-    textMr: 'गडावर स्वच्छ टाके, गावातले पिऊ नये'
-    textHi: 'किले पर साफ़ टंकी, गाँव का पानी खराब'
-  stay:
-    text: 'Cave on top, temple in Garjaiwadi'
-    textMr: 'गडावर गुहा, गारजाईवाडीत मंदिर'
-    textHi: 'किले पर गुफा, गारजाईवाडी में मंदिर'
-  reach:
-    text: 'ST bus from Mahad to Sandoshi'
-    textMr: 'महाडहून सांदोशीला एसटी'
-    textHi: 'महाड से सांदोशी की एसटी'
-water:
-  - at: 'top'
-    text: 'One cistern outside the cave has clean drinking water.'
-    textMr: 'गुहेबाहेरील एका टाक्यातील पाणी स्वच्छ व पिण्यायोग्य आहे.'
-    textHi: 'गुफा के बाहर की एक टंकी का पानी साफ और पीने लायक है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/kokandiva/', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'The water in Garjaiwadi is not fit to drink.'
-    textMr: 'गारजाईवाडीतील पाणी पिण्यायोग्य नाही.'
-    textHi: 'गारजाईवाडी का पानी पीने लायक नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/kokandiva/', checked: '2026-12-24' }
-months:
-  best: [9, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort',
-        checked: '2026-12-24'
-      }
-rope:
-  needed: true
-  text: 'Carrying a small rope is advised in the monsoon, when the stretch from the cave to the top is slippery.'
-  textMr: 'पावसाळ्यात गुहेपासून माथ्यापर्यंतची वाट निसरडी होते; छोटा दोर सोबत ठेवण्याचा सल्ला आहे.'
-  textHi: 'बरसात में गुफा से चोटी तक का रास्ता फिसलन भरा हो जाता है; छोटी रस्सी साथ रखने की सलाह है.'
-  sources:
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort', checked: '2026-12-24' }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort', checked: '2026-12-24' }
-guide:
-  needed: true
-  text: 'A guide from the village is advised on the Sandoshi route through Kavlya ghat, where losing the way is likely.'
-  textMr: 'सांदोशीहून कावळ्या घाटाच्या वाटेवर चुकण्याची शक्यता जास्त आहे; गावातून वाटाड्या घेण्याचा सल्ला आहे.'
-  textHi: 'सांदोशी से कावळ्या घाट के रास्ते पर भटकने की आशंका ज़्यादा है; गाँव से मार्गदर्शक लेने की सलाह है.'
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'The cave on the fort sleeps 7 to 8 people.'
-    textMr: 'गडावरील गुहेत 7 ते 8 जण राहू शकतात.'
-    textHi: 'गढ़ की गुफा में 7 से 8 लोग ठहर सकते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/kokandiva/', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'The goddess temple in Garjaiwadi sleeps 10 people.'
-    textMr: 'गारजाईवाडीतील देवीच्या मंदिरात 10 जण राहू शकतात.'
-    textHi: 'गारजाईवाडी के देवी मंदिर में 10 लोग ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: 'From Pune drive via Panshet and Dapsar to Ghol, about 75 km.'
-    textMr: 'पुण्याहून पानशेत, दापसर मार्गे घोळ गाठावे; अंतर सुमारे 75 किमी.'
-    textHi: 'पुणे से पानशेत, दापसर होकर घोळ पहुँचें; दूरी लगभग 75 किमी.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'The road from Ghol to Garjaiwadi is very rough and unfit for ordinary cars.'
-    textMr: 'घोळ ते गारजाईवाडी रस्ता फार खराब आहे; साध्या मोटारींसाठी योग्य नाही.'
-    textHi: 'घोळ से गारजाईवाडी की सड़क बहुत खराब है; साधारण कारों के लायक नहीं.'
-    sources:
-      - {
-          url: 'https://punetrekss.blogspot.com/2015/06/konkandiva-fort-trek.html',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'ST buses run on the Mahad to Pachad to Sandoshi road, 32 km.'
-    textMr: 'महाड - पाचाड - सांदोशी या 32 किमी मार्गावर एसटी बस आहेत.'
-    textHi: 'महाड - पाचाड - सांदोशी के 32 किमी रास्ते पर एसटी बसें चलती हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Six-seater rickshaws run on the Mahad to Pachad to Sandoshi road.'
-    textMr: 'महाड - पाचाड - सांदोशी मार्गावर 6 आसनी रिक्षा मिळतात.'
-    textHi: 'महाड - पाचाड - सांदोशी रास्ते पर 6 सीट वाले रिक्शा मिलते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [1, 1]
-    covers: 'one way'
-    text: 'Ghol to Garjaiwadi, 2 to 3 km, about 1 hour.'
-    textMr: 'घोळ ते गारजाईवाडी 2 ते 3 किमी, सुमारे 1 तास.'
-    textHi: 'घोळ से गारजाईवाडी 2 से 3 किमी, लगभग 1 घंटा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort', checked: '2026-12-24' }
-  - hours: [3, 3]
-    covers: 'one way'
-    text: 'Sandoshi to the top by Kavlya ghat, 3 hours.'
-    textMr: 'सांदोशीतून कावळ्या घाटमार्गे गडावर 3 तास.'
-    textHi: 'सांदोशी से कावळ्या घाट होकर गढ़ तक 3 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort', checked: '2026-12-24' }
-checks:
-  - about: 'walk'
-    text: 'Garjaiwadi to the top: Trekshitiz Marathi says 2 hours from Garjaiwadi, Trekshitiz English gives the 2 hours from Ghol, and a 2015 write-up says 1 hour from the village.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://punetrekss.blogspot.com/2015/06/konkandiva-fort-trek.html',
-          checked: '2026-12-24'
-        }
-  - about: 'food'
-    text: 'A 2015 write-up says the base village has no food; Wikipedia says the villagers arrange food and a night stay.'
-    sources:
-      - {
-          url: 'https://punetrekss.blogspot.com/2015/06/konkandiva-fort-trek.html',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Konkan_Diva_Fort', checked: '2026-12-24' }
-notFound: ['access', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/kokandiva/'
+    quote: he created a chain of forts on all sides of Raigad and strengthened the old forts
+  - url: 'https://durgbharari.in/kokandiva/'
+    quote: 'One of these forts, Kokandiwa, stands on the top of Kavalya Ghat as the guardian fort of this Ghat and Raigad'
+Water / On top:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kokandiva/'
+    checked: '2026-12-24'
+Water / At the base:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kokandiva/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+Guide / Needed:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kokandiva/'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://punetrekss.blogspot.com/2015/06/konkandiva-fort-trek.html'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kokandiva-fort'
+    checked: '2026-12-24'
+  - url: 'https://punetrekss.blogspot.com/2015/06/konkandiva-fort-trek.html'
+    checked: '2026-12-24'
+Where sources disagree / Food:
+  - url: 'https://punetrekss.blogspot.com/2015/06/konkandiva-fort-trek.html'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Konkan_Diva_Fort'
+    checked: '2026-12-24'

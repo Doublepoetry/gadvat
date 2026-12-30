@@ -1,147 +1,72 @@
-short:
-  water:
-    text: 'No drinking water in the fort'
-    textMr: 'किल्ल्यात पिण्याचे पाणी नाही'
-    textHi: 'किले में पीने का पानी नहीं'
-  stay:
-    text: 'Lodges in Udgir town'
-    textMr: 'उदगीर गावात लॉज'
-    textHi: 'उदगीर शहर में लॉज'
-  access:
-    text: '9 am to 5 pm, may need permission'
-    textMr: 'सकाळी 9 ते 5, परवानगी लागू शकते'
-    textHi: 'सुबह 9 से 5, अनुमति लग सकती है'
-  reach:
-    text: 'ST bus from Latur, Pune or Mumbai'
-    textMr: 'लातूर, पुणे, मुंबईहून एसटी'
-    textHi: 'लातूर, पुणे, मुंबई से एसटी'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water inside the fort.'
-    textMr: 'किल्ल्यात पिण्याच्या पाण्याची सोय नाही.'
-    textHi: 'किले के अंदर पीने के पानी की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Udgir-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/udgir/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Udgir-fort',
-        checked: '2026-12-24'
-      }
-access:
-  - kind: 'hours'
-    text: 'The fort is open from 9 am to 5 pm; the gates stay shut outside those hours.'
-    textMr: 'किल्ला सकाळी 9 ते संध्याकाळी 5 या वेळेत खुला असतो; इतर वेळी दरवाजे बंद असतात.'
-    textHi: 'किला सुबह 9 से शाम 5 बजे तक खुला रहता है; बाकी समय दरवाजे बंद रहते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Udgir-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/udgir/', checked: '2026-12-24' }
-      - {
-          url: 'https://merwynsrucksack.blogspot.com/2017/11/udgir-fort-in-latur-district-in.html',
-          checked: '2026-12-24'
-        }
-  - kind: 'rule'
-    text: 'A signboard at the entrance says photography is prohibited inside the fort.'
-    textMr: 'प्रवेशद्वारावरील फलकानुसार किल्ल्यात छायाचित्रे काढण्यास मनाई आहे.'
-    textHi: 'प्रवेश द्वार के सूचना पट के अनुसार किले के अंदर तस्वीर लेना मना है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Udgir-fort', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food inside the fort.'
-    textMr: 'किल्ल्यात जेवणाची सोय नाही.'
-    textHi: 'किले के अंदर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://merwynsrucksack.blogspot.com/2017/11/udgir-fort-in-latur-district-in.html',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Food is available in Udgir town.'
-    textMr: 'उदगीर गावात जेवणाची सोय आहे.'
-    textHi: 'उदगीर शहर में खाने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Udgir-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/udgir/', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'Udgir town has some lodges.'
-    textMr: 'उदगीर गावात काही लॉज आहेत.'
-    textHi: 'उदगीर शहर में कुछ लॉज हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Udgir-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/udgir/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Direct state transport buses run to Udgir from Mumbai and Pune, and a Latur to Udgir bus covers the 68 km from Latur.'
-    textMr: 'मुंबई आणि पुण्याहून उदगीरला थेट एसटी बस आहे, आणि लातूरहून 68 किमीसाठी लातूर-उदगीर बस आहे.'
-    textHi: 'मुंबई और पुणे से उदगीर के लिए सीधी एसटी बस है, और लातूर से 68 किमी के लिए लातूर-उदगीर बस है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Udgir-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Udgir-fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'The fort is inside Udgir town; one can walk to it or drive right up to its entrance gate.'
-    textMr: 'किल्ला उदगीर गावातच आहे; चालत जाता येते किंवा गाडीने थेट प्रवेशद्वारापर्यंत जाता येते.'
-    textHi: 'किला उदगीर शहर में ही है; पैदल जा सकते हैं या गाड़ी से सीधे प्रवेश द्वार तक जा सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Udgir-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Udgir-fort', checked: '2026-12-24' }
-station:
-  - text: 'Udgir has its own railway station, so the town can be reached by train.'
-    textMr: 'उदगीरला स्वतःचे रेल्वे स्थानक आहे, त्यामुळे रेल्वेने येता येते.'
-    textHi: 'उदगीर का अपना रेलवे स्टेशन है, इसलिए रेल से आया जा सकता है.'
-    sources:
-      - { url: 'https://durgbharari.in/udgir/', checked: '2026-12-24' }
-walk:
-  - hours: [2, 2]
-    covers: 'whole route'
-    text: 'A full round of the fort takes about 2 hours.'
-    textMr: 'किल्ल्याची पूर्ण फेरी सुमारे 2 तासांची आहे.'
-    textHi: 'किले का पूरा चक्कर लगभग 2 घंटे का है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Udgir-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/udgir/', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: "The blog Merwyn's Rucksack (2017) says there is no entry fee. Trekshitiz says the staff ask visitors for money to let them in and to take photos."
-    textMr: 'मर्विन्स रकसॅक या ब्लॉगनुसार (2017) प्रवेश शुल्क नाही. ट्रेकक्षितिजनुसार तिथले कर्मचारी आत सोडण्यासाठी आणि फोटो काढण्यासाठी पैसे मागतात.'
-    textHi: 'मर्विन्स रकसैक ब्लॉग (2017) के अनुसार प्रवेश शुल्क नहीं है. ट्रेकक्षितिज के अनुसार वहाँ के कर्मचारी अंदर जाने देने और फ़ोटो लेने के लिए पैसे माँगते हैं.'
-    sources:
-      - {
-          url: 'https://merwynsrucksack.blogspot.com/2017/11/udgir-fort-in-latur-district-in.html',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Udgir-fort', checked: '2026-12-24' }
-  - about: 'access'
-    text: "Trekshitiz tells of a signboard saying you need permission from the archaeology department before a visit. The blog Merwyn's Rucksack (2017) and Durgbharari say it is open from 9 to 5 and mention no permission."
-    textMr: 'ट्रेकक्षितिजनुसार किल्ला पाहण्यासाठी पुरातत्त्व विभागाची पूर्वपरवानगी लागते असा फलक तिथे आहे. मर्विन्स रकसॅक ब्लॉग (2017) आणि दुर्गभरारी 9 ते 5 ही वेळ सांगतात, परवानगीचा उल्लेख करत नाहीत.'
-    textHi: 'ट्रेकक्षितिज के अनुसार वहाँ लगे सूचना पट पर लिखा है कि किला देखने के लिए पुरातत्व विभाग की पूर्व अनुमति चाहिए. मर्विन्स रकसैक ब्लॉग (2017) और दुर्गभरारी 9 से 5 का समय बताते हैं, अनुमति का ज़िक्र नहीं करते.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Udgir-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://merwynsrucksack.blogspot.com/2017/11/udgir-fort-in-latur-district-in.html',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'rope', 'guide', 'stay top', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=udgir-fort'
+    quote: This fort is believed to be built in the Chalukya era
+  - url: 'https://en.wikipedia.org/wiki/Udgir_Fort'
+    quote: 'is a fort built in pre- Bahamani age, dating from the twelfth century CE'
+First line:
+  - url: 'https://en.wikipedia.org/wiki/Udgir_Fort'
+    quote: 'It is famous for the historic Battle of Udgir of 1760, in which the Marathas , led by Sadashivrao Bhau , defeated the Nizam'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=udgir-fort'
+    quote: is protected by a 40 feet deep and 20 feet wide trench
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Udgir-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/udgir/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Udgir-fort'
+    checked: '2026-12-24'
+Rules and closures / Hours:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Udgir-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/udgir/'
+    checked: '2026-12-24'
+  - url: 'https://merwynsrucksack.blogspot.com/2017/11/udgir-fort-in-latur-district-in.html'
+    checked: '2026-12-24'
+Rules and closures / Rule:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Udgir-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://merwynsrucksack.blogspot.com/2017/11/udgir-fort-in-latur-district-in.html'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Udgir-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/udgir/'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Udgir-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/udgir/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Udgir-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Udgir-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Udgir-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Udgir-fort'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://durgbharari.in/udgir/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Udgir-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/udgir/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://merwynsrucksack.blogspot.com/2017/11/udgir-fort-in-latur-district-in.html'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Udgir-fort'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Udgir-fort'
+    checked: '2026-12-24'
+  - url: 'https://merwynsrucksack.blogspot.com/2017/11/udgir-fort-in-latur-district-in.html'
+    checked: '2026-12-24'

@@ -1,0 +1,58 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Kaathewadi",
+   "mr": null,
+   "m": 2230,
+   "dir": "SW"
+  },
+  "onFort": [
+   {
+    "name": "Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.67125, 19.29331]
+   }
+  ],
+  "pathsKm": 27.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Asangaon",
+   "mr": "आसनगांव",
+   "hi": "आसनगांव",
+   "osm": "node/823469588",
+   "km": 42
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 72
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.6755, 19.29207],
+   "ele": 772,
+   "match": "pin"
+  },
+  "ways": [
+   "vaishakhare"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Junnar",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "village": "Ghatghar"
+ }
+}

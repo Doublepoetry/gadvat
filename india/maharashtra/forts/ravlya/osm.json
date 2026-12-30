@@ -1,0 +1,47 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.37226, 73.97143],
+  "osm": "node/9196783424"
+ },
+ "around": {
+  "pathsKm": 14.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Niphad",
+   "osm": "node/2885258930",
+   "km": 33
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 29
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.97087, 20.37226],
+   "ele": 1232,
+   "match": "name"
+  },
+  "ways": [
+   "way",
+   "way-2",
+   "way-3"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Kalwan Taluka",
+  "historic": "Rawlya fort",
+  "road": "Rawlya fort",
+  "state": "Maharashtra",
+  "state_district": "Nashik District"
+ }
+}

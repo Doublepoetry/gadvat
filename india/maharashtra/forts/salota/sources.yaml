@@ -1,130 +1,61 @@
-short:
-  water:
-    text: 'One tank on top all year, little on way'
-    textMr: 'गडावर एका टाक्यात वर्षभर, वाटेत कमी'
-    textHi: 'किले की एक टंकी में साल भर, राह में कम'
-  stay:
-    text: 'No stay on top, many sleep on Salher'
-    textMr: 'गडावर नाही, बरेच जण साल्हेरवर राहतात'
-    textHi: 'किले पर नहीं, कई लोग साल्हेर रुकते हैं'
-  reach:
-    text: 'ST bus to Vaghambe'
-    textMr: 'वाघांबेपर्यंत एसटी'
-    textHi: 'वाघांबे तक एसटी'
-water:
-  - at: 'top'
-    text: 'A tank on the fort has drinking water all year; two rock-cut tanks beside the trail inside the gate are not drinkable.'
-    textMr: 'गडावरील एका टाक्यात वर्षभर पिण्याचे पाणी असते; दरवाजाच्या आतील वाटेलगतच्या दोन कातळटाक्यांचे पाणी पिण्यायोग्य नाही.'
-    textHi: 'किले की एक टंकी में साल भर पीने का पानी रहता है; दरवाज़े के अंदर रास्ते के पास की दो चट्टानी टंकियों का पानी पीने लायक नहीं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salota-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=salota-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/salota/', checked: '2026-12-24' }
-  - at: 'way'
-    has: false
-    text: 'There is no water on the way up from Vaghambe; fill bottles at the tank by the vehicle parking in the village.'
-    textMr: 'वाघांबेहून चढताना वाटेत पाणी नाही; गावातील वाहनतळाजवळच्या टाक्यातून बाटल्या भरून घ्याव्यात.'
-    textHi: 'वाघांबे से चढ़ते समय रास्ते में पानी नहीं है; गाँव में पार्किंग के पास की टंकी से बोतलें भर लें.'
-    sources:
-      - { url: 'https://durgbharari.in/salota/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=salota-fort', checked: '2026-12-24' }
-  - at: 'way'
-    text: 'Until January there is water in a small cistern cut in the rock, on the right a little before the pass.'
-    textMr: 'खिंडीच्या थोडे आधी उजवीकडे कातळात कोरलेल्या लहान टाक्यात जानेवारीपर्यंत पाणी असते.'
-    textHi: 'खिंड से थोड़ा पहले दाईं ओर चट्टान में खुदी छोटी टंकी में जनवरी तक पानी रहता है.'
-    sources:
-      - { url: 'https://durgbharari.in/salota/', checked: '2026-12-24' }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salota-fort',
-        checked: '2026-12-24'
-      }
-rope:
-  needed: true
-  text: 'Wikipedia says climbing equipment is required to climb to the top of Salota.'
-  textMr: 'विकिपीडियानुसार सालोट्याच्या माथ्यावर चढण्यासाठी गिर्यारोहणाचे साहित्य लागते.'
-  textHi: 'विकिपीडिया के अनुसार सालोटा की चोटी तक चढ़ने के लिए पर्वतारोहण के साधन चाहिए.'
-  sources:
-    - { url: 'https://en.wikipedia.org/wiki/Salota_fort', checked: '2026-12-24' }
-guide:
-  needed: true
-  text: 'Hiring a local from the village as guide is the better choice.'
-  textMr: 'गावातून स्थानिक वाटाड्या घेणे चांगले.'
-  textHi: 'गाँव से स्थानीय मार्गदर्शक लेना बेहतर है.'
-  sources:
-    - { url: 'https://en.wikipedia.org/wiki/Salota_fort', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own.'
-    textMr: 'किल्ल्यावर जेवणाची सोय नाही: स्वतःचे जेवण सोबत आणावे.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salota-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=salota-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on Salota; many trekkers leave their sacks at the pass, climb it, and sleep on Salher.'
-    textMr: 'सालोट्यावर राहण्याची सोय नाही; बरेच ट्रेकर्स सॅक खिंडीत ठेवून सालोटा पाहतात व साल्हेरवर मुक्काम करतात.'
-    textHi: 'सालोटा पर ठहरने की व्यवस्था नहीं; कई ट्रेकर बैग खिंड में रखकर सालोटा चढ़ते हैं और साल्हेर पर रात रुकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salota-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Salota_fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'ST buses run from Taharabad through Mulher to Vaghambe; Maldar, on the little-used route, has an ST bus from Satana.'
-    textMr: 'ताहराबादहून मुल्हेरमार्गे वाघांबेला एसटी आहे; फारशा वापरात नसलेल्या वाटेवरील माळदरला सटाण्याहून एसटी जाते.'
-    textHi: 'ताहराबाद से मुल्हेर होकर वाघांबे के लिए एसटी है; कम इस्तेमाल वाले रास्ते के माळदर के लिए सटाणा से एसटी जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salota-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=salota-fort', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Jeeps run from Taharabad through Mulher to Vaghambe.'
-    textMr: 'ताहराबादहून मुल्हेरमार्गे वाघांबेला जीप मिळतात.'
-    textHi: 'ताहराबाद से मुल्हेर होकर वाघांबे के लिए जीप मिलती हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=salota-fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: "Vaghambe, at Salota's northern foot, is about 134 km from Nashik and 45 km from Satana through Taharabad."
-    textMr: 'सालोट्याच्या उत्तर पायथ्याचे वाघांबे नाशिकपासून सुमारे 134 किमी व सटाण्याहून ताहराबादमार्गे 45 किमी आहे.'
-    textHi: 'सालोटा की उत्तरी तलहटी का वाघांबे नाशिक से लगभग 134 किमी और सटाणा से ताहराबाद होकर 45 किमी है.'
-    sources:
-      - { url: 'https://durgbharari.in/salota/', checked: '2026-12-24' }
-walk:
-  - hours: [1, 1.5]
-    covers: 'one way'
-    text: 'From Vaghambe to the Salher-Salota pass takes 1 to 1.5 hours.'
-    textMr: 'वाघांबेहून साल्हेर-सालोटा खिंडीत पोहोचण्यास 1 ते 1.5 तास लागतात.'
-    textHi: 'वाघांबे से साल्हेर-सालोटा खिंड तक 1 से 1.5 घंटे लगते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/salota/', checked: '2026-12-24' }
-      - {
-          url: 'https://deccanhikers.blogspot.com/2017/01/salher-salota.html',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'walk'
-    text: "From the pass to Salota's top: both Trekshitiz pages say 45 minutes; Durgbharari's Salota page says another 2.5 hours to reach the fort (the same figure its Salher page gives for Vaghambe to Salher)"
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salota-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=salota-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/salota/', checked: '2026-12-24' }
-notFound: ['access', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salota-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=salota-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/salota/'
+    checked: '2026-12-24'
+'Water / On the way, none':
+  - url: 'https://durgbharari.in/salota/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=salota-fort'
+    checked: '2026-12-24'
+Water / On the way:
+  - url: 'https://durgbharari.in/salota/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salota-fort'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://en.wikipedia.org/wiki/Salota_fort'
+    checked: '2026-12-24'
+Guide / Needed:
+  - url: 'https://en.wikipedia.org/wiki/Salota_fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salota-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=salota-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salota-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Salota_fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salota-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=salota-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=salota-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/salota/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://durgbharari.in/salota/'
+    checked: '2026-12-24'
+  - url: 'https://deccanhikers.blogspot.com/2017/01/salher-salota.html'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Salota-fort'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salota-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=salota-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/salota/'
+    checked: '2026-12-24'

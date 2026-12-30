@@ -1,0 +1,57 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Kombadipada",
+   "mr": null,
+   "m": 1780,
+   "dir": "NW"
+  },
+  "onFort": [
+   {
+    "name": "Bhopatgarh",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.29208, 19.81593]
+   }
+  ],
+  "pathsKm": 2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Umbermali",
+   "mr": "उंबरमाळी",
+   "hi": "उंबरमाली",
+   "osm": "node/3956215626",
+   "km": 25
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 71
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.29302, 19.81699],
+   "ele": 492,
+   "match": "pin"
+  },
+  "ways": [
+   "kombadipada"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Jawhar Taluka",
+  "postcode": "401603",
+  "state": "Maharashtra",
+  "state_district": "Palghar",
+  "village": "Kombadipada"
+ }
+}

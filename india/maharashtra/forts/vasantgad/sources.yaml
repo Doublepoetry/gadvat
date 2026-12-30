@@ -1,108 +1,53 @@
-short:
-  water:
-    text: 'No drinking water outside the monsoon'
-    textMr: 'पावसाळा सोडून पिण्याचे पाणी नाही'
-    textHi: 'बरसात के अलावा पीने का पानी नहीं'
-  stay:
-    text: 'Temple on top, for 10 to 12 people'
-    textMr: 'गडावरील मंदिरात 10 ते 12 जण'
-    textHi: 'किले के मंदिर में 10 से 12 लोग'
-  reach:
-    text: 'ST bus from Karad to Talbid'
-    textMr: 'कराडहून तळबीडला एसटी'
-    textHi: 'कराड से तळबीड तक एसटी'
-water:
-  - at: 'top'
-    has: false
-    text: 'Outside the monsoon there is no drinking water on the fort.'
-    textMr: 'पावसाळा सोडून गडावर पिण्याचे पाणी नाही.'
-    textHi: 'बरसात के अलावा गढ़ पर पीने का पानी नहीं है.'
-    sources:
-      - { url: 'https://durgbharari.in/vasantgad/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort; the nearest is in Karad.'
-    textMr: 'गडावर जेवणाची सोय नाही; कराडमध्ये आहे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं; कराड में है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'The Chandrasen temple sleeps 10 to 12.'
-    textMr: 'चंद्रसेन मंदिरात 10 ते 12 जणांची राहण्याची सोय होते.'
-    textHi: 'चंद्रसेन मंदिर में 10 से 12 लोग ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Vasantgad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'A state bus leaves the Karad bus stand for Talbid every half hour.'
-    textMr: 'कराड एसटी स्थानकावरून तळबीडला दर अर्ध्या तासाला एसटी बस आहे.'
-    textHi: 'कराड एसटी स्टैंड से तळबीड के लिए हर आधे घंटे में एसटी बस है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Vasantgad-fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'The Talbid turn is 8 km from Karad on the Karad to Satara road.'
-    textMr: 'तळबीडचा फाटा कराड-सातारा रस्त्यावर कराडपासून 8 किमीवर आहे.'
-    textHi: 'तळबीड का मोड़ कराड-सातारा सड़क पर कराड से 8 किमी पर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'The road to Vasantgad village leaves the Karad to Chiplun road 9 km from Karad.'
-    textMr: 'वसंतगड गावाचा रस्ता कराड-चिपळूण रस्त्यावर कराडपासून 9 किमीवर फुटतो.'
-    textHi: 'वसंतगड गाँव की सड़क कराड-चिपळूण सड़क से कराड से 9 किमी पर निकलती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.75, 1]
-    covers: 'one way'
-    text: 'Talbid to the top by a beaten path, 45 minutes to 1 hour.'
-    textMr: 'तळबीड ते गडमाथा, मळलेल्या वाटेने 45 मिनिटे ते 1 तास.'
-    textHi: 'तळबीड से गढ़ के ऊपर तक, चलते रास्ते से 45 मिनट से 1 घंटा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vasantgad/', checked: '2026-12-24' }
-  - hours: [1, 1]
-    covers: 'one way'
-    text: 'Vasantgad village to the top, about 1 hour.'
-    textMr: 'वसंतगड गाव ते गडमाथा, सुमारे 1 तास.'
-    textHi: 'वसंतगड गाँव से गढ़ के ऊपर तक, लगभग 1 घंटा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vasantgad/', checked: '2026-12-24' }
-notFound:
-  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort'
+    quote: या किल्ल्याची बांधणी १२ व्या शतकात शिलाघर राजा भोज याने केली
+  - url: 'https://durgbharari.in/vasantgad/'
+    quote: Vasantgad was built by the Shilahara king Bhoj in the 12th century
+'Water / On top, none':
+  - url: 'https://durgbharari.in/vasantgad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Vasantgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Vasantgad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vasantgad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vasantgad/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Vasantgad-fort'
+place.yaml / startNames:
+  - note: the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasantgad-fort'
+    quote: तळबीड गावातून गडावर जाणार्‍या पायवाटेने गड माथ्यावर प्रवेश करतांना भग्न अवस्थेतील उत्तराभिमुख प्रवेशद्वार आहे.
+  - url: 'https://durgbharari.in/vasantgad/'
+    quote: There are two paths to reach Vasantgad – one from Talbid and another from the village of Vasantgad itself.

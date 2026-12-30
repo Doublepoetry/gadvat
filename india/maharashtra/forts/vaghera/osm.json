@@ -1,0 +1,67 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.04577, 73.48191],
+  "osm": "node/9196813668"
+ },
+ "around": {
+  "village": {
+   "name": "Varasvihir",
+   "mr": null,
+   "m": 2220,
+   "dir": "W"
+  },
+  "pathsKm": 9.5
+ },
+ "nearest": {
+  "station": {
+   "name": "Padli",
+   "osm": "node/2520350322",
+   "km": 34
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 44
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.48191, 20.04549],
+   "ele": 1037,
+   "match": "name"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Varasvihir",
+    "mr": null,
+    "ll": [73.46109, 20.04154],
+    "ele": 516
+   },
+   "straightKm": 2.2,
+   "km": 3.2,
+   "climb": 521,
+   "min": 90,
+   "grade": "hard",
+   "bus": {
+    "name": "Trimbakeshwar Bus Depot",
+    "mr": null,
+    "km": 13.9
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Trimbakeshwar Subdistrict",
+  "historic": "Fort Vaghera",
+  "road": "Vaghera Fort",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Ilunja"
+ }
+}

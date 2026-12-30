@@ -1,0 +1,44 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.46495, 74.09276],
+  "osm": "node/9198729633"
+ },
+ "nearest": {
+  "station": {
+   "name": "Lahavit",
+   "mr": "लहावीत",
+   "osm": "way/1476156589",
+   "km": 51
+  },
+  "airport": {
+   "name": "Shirdi Airport",
+   "iata": "SAG",
+   "osm": "way/477866775",
+   "km": 39
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.09221, 19.4655],
+   "ele": 817,
+   "match": "name"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Sangamner",
+  "historic": "Pemgiri Fort",
+  "postcode": "422603",
+  "road": "SH46",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District",
+  "village": "Dhandharphal"
+ }
+}

@@ -1,72 +1,46 @@
-water:
-  - at: 'way'
-    has: false
-    text: 'There is no water anywhere on the route.'
-    textMr: 'या वाटेवर कुठेही पाणी नाही.'
-    textHi: 'इस रास्ते पर कहीं भी पानी नहीं है.'
-    sources:
-      - { url: 'https://trekbook.in/k2s-katraj-sinhgad-trek/', checked: '2026-12-24' }
-      - {
-          url: 'https://www.tripoto.com/kalyan/trips/katraj-to-sinhgad-trek-5cd2653694b0a',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'City buses from Swargate towards Khed Shivapur, Kalyan or Nasrapur stop at the old Katraj tunnel, about 40 minutes away.'
-    textMr: 'स्वारगेटहून खेड शिवापूर, कल्याण किंवा नसरापूरकडे जाणाऱ्या शहर बस जुन्या कात्रज बोगद्याजवळ थांबतात; सुमारे 40 मिनिटे लागतात.'
-    textHi: 'स्वारगेट से खेड शिवापुर, कल्याण या नसरापुर की ओर जाने वाली शहर बसें पुरानी कात्रज सुरंग पर रुकती हैं; लगभग 40 मिनट लगते हैं.'
-    sources:
-      - {
-          url: 'https://www.tripoto.com/kalyan/trips/katraj-to-sinhgad-trek-5cd2653694b0a',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.tripoto.com/kalyan/trips/katraj-to-sinhgad-trek-5cd2653694b0a',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'From the foot of Sinhagad, city buses go back to Swargate.'
-    textMr: 'सिंहगडाच्या पायथ्यापासून स्वारगेटला परत जाण्यासाठी शहर बस मिळतात.'
-    textHi: 'सिंहगढ़ के पायथे से स्वारगेट लौटने के लिए शहर बसें मिलती हैं.'
-    sources:
-      - {
-          url: 'https://www.tripoto.com/kalyan/trips/katraj-to-sinhgad-trek-5cd2653694b0a',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekbook.in/k2s-katraj-sinhgad-trek/', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Shared jeeps go from Katraj bus stand to the old tunnel, and local jeeps run down the Sinhagad road from where the walk ends.'
-    textMr: 'कात्रज बस स्थानकापासून जुन्या बोगद्यापर्यंत शेअर जीप मिळतात आणि ट्रेक संपतो तिथून सिंहगड रस्त्याने खाली जाण्यासाठी स्थानिक जीप मिळतात.'
-    textHi: 'कात्रज बस स्टैंड से पुरानी सुरंग तक शेयर जीप मिलती हैं और जहाँ ट्रेक ख़त्म होता है वहाँ से सिंहगढ़ सड़क से नीचे जाने के लिए स्थानीय जीप मिलती हैं.'
-    sources:
-      - { url: 'https://trekbook.in/k2s-katraj-sinhgad-trek/', checked: '2026-12-24' }
-      - {
-          url: 'https://www.tripoto.com/kalyan/trips/katraj-to-sinhgad-trek-5cd2653694b0a',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [6, 8]
-    covers: 'whole route'
-    text: 'From the old Katraj tunnel over the hills to the Sinhagad ghat road, 6 to 8 hours.'
-    textMr: 'जुन्या कात्रज बोगद्यापासून टेकड्यांवरून सिंहगड घाट रस्त्यापर्यंत 6 ते 8 तास.'
-    textHi: 'पुरानी कात्रज सुरंग से पहाड़ियों पर होते हुए सिंहगढ़ घाट सड़क तक 6 से 8 घंटे.'
-    sources:
-      - { url: 'https://trekbook.in/k2s-katraj-sinhgad-trek/', checked: '2026-12-24' }
-      - {
-          url: 'https://www.tripoto.com/kalyan/trips/katraj-to-sinhgad-trek-5cd2653694b0a',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://adventure-pulse.com/blog/katraj-to-sinhagad-night-trek/',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'guide'
-    text: 'Only a trek operator says the walk should be done with guides because the trail is not well defined; a blogger walked it with a phone map. No independent page says a guide is needed.'
-    sources:
-      - {
-          url: 'https://adventure-pulse.com/blog/katraj-to-sinhagad-night-trek/',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekbook.in/k2s-katraj-sinhgad-trek/', checked: '2026-12-24' }
-notFound: ['water top', 'months', 'rope', 'access', 'food', 'stay', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+'Water / On the way, none':
+  - url: 'https://trekbook.in/k2s-katraj-sinhgad-trek/'
+    checked: '2026-12-24'
+  - url: 'https://www.tripoto.com/kalyan/trips/katraj-to-sinhgad-trek-5cd2653694b0a'
+    checked: '2026-12-24'
+Best months:
+  - note: 'One operator says avoid the monsoon, another that it is ideal then, so no months are shown'
+How to reach / By bus:
+  - url: 'https://www.tripoto.com/kalyan/trips/katraj-to-sinhgad-trek-5cd2653694b0a'
+    checked: '2026-12-24'
+  - url: 'https://www.tripoto.com/kalyan/trips/katraj-to-sinhgad-trek-5cd2653694b0a'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://www.tripoto.com/kalyan/trips/katraj-to-sinhgad-trek-5cd2653694b0a'
+    checked: '2026-12-24'
+  - url: 'https://trekbook.in/k2s-katraj-sinhgad-trek/'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekbook.in/k2s-katraj-sinhgad-trek/'
+    checked: '2026-12-24'
+  - url: 'https://www.tripoto.com/kalyan/trips/katraj-to-sinhgad-trek-5cd2653694b0a'
+    checked: '2026-12-24'
+Ways up / Katraj to Sinhagad / Time shown:
+  - url: 'https://www.treksandtrails.org/tours/katraj-to-sinhagad-k2s'
+    checked: '2026-11-29'
+  - url: 'https://adventure-pulse.com/trek/katraj-to-sinhagad-night-trek/'
+    checked: '2026-11-29'
+  - note: 'Both time the walk from the Katraj tunnel to Sinhagad fort: "7-8 hours one way", and "anywhere between 6-10 hours"'
+Ways up / Katraj to Sinhagad / Time in the sources:
+  - url: 'https://trekbook.in/k2s-katraj-sinhgad-trek/'
+    checked: '2026-12-24'
+  - url: 'https://www.tripoto.com/kalyan/trips/katraj-to-sinhgad-trek-5cd2653694b0a'
+    checked: '2026-12-24'
+  - url: 'https://adventure-pulse.com/blog/katraj-to-sinhagad-night-trek/'
+    checked: '2026-12-24'
+Where sources disagree / Guide:
+  - url: 'https://adventure-pulse.com/blog/katraj-to-sinhagad-night-trek/'
+    checked: '2026-12-24'
+  - url: 'https://trekbook.in/k2s-katraj-sinhgad-trek/'
+    checked: '2026-12-24'
+place.yaml / location:
+  - note: 'The start of the trek: the road head on the old Katraj Ghat road, where OSM''s "Katraj to Sinhagad" hiking route begins. A trek that is the walk itself is pinned at its start'
+place.yaml / startNames:
+  - note: 'OSM maps Shindewadi nearest the road head, 2 km off; every source starts the walk at the Katraj tunnel on the ghat'

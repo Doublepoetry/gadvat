@@ -1,0 +1,61 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.3356, 74.25932],
+  "osm": "node/4555096719"
+ },
+ "around": {
+  "village": {
+   "name": "Chandvad",
+   "mr": "चांदवड",
+   "m": 2320,
+   "dir": "W"
+  },
+  "onFort": [
+   {
+    "name": "Killa Dongar",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [74.26043, 20.3366]
+   }
+  ],
+  "pathsKm": 4.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Summit",
+   "osm": "node/6171506365",
+   "km": 16
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 43
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.26099, 20.33698],
+   "ele": 1216,
+   "match": "name"
+  },
+  "ways": [
+   "chandvad"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Chandwad Taluka",
+  "historic": "Chandwad Fort",
+  "postcode": "423101",
+  "road": "Chandwad Fort",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "town": "Chandvad"
+ }
+}

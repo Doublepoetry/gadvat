@@ -1,178 +1,93 @@
-short:
-  water:
-    text: 'Lake and tank on top, found foul in 2015'
-    textMr: 'गडावर तलाव व टाके, 2015 मध्ये खराब आढळले'
-    textHi: 'किले पर तालाब, टंकी, 2015 में खराब मिले'
-  stay:
-    text: 'Homestays and a resort in Pachad'
-    textMr: 'पाचाडमध्ये होमस्टे आणि रिसॉर्ट'
-    textHi: 'पाचाड में होमस्टे और रिसॉर्ट'
-  access:
-    text: 'Steps may shut in rain, open in daylight'
-    textMr: 'पावसात पायरी मार्ग बंद शक्य, दिवसा खुला'
-    textHi: 'बारिश में सीढ़ी बंद संभव, दिन में खुला'
-  reach:
-    text: 'ST bus from Mahad to Raigad'
-    textMr: 'महाडहून रायगडासाठी एसटी'
-    textHi: 'महाड से रायगड के लिए एसटी'
-water:
-  - at: 'top'
-    text: 'Gangasagar lake and the Hanuman tank are the drinking water sources on the fort; both were found fouled in 2015.'
-    textMr: 'गडावर गंगासागर तलाव आणि हनुमान टाक्याचे पाणी पिण्यासाठी वापरतात; 2015 साली दोन्ही साठे खराब झालेले आढळले.'
-    textHi: 'गढ़ पर गंगासागर तालाब और हनुमान टंकी का पानी पीने के लिए इस्तेमाल होता है; 2015 में दोनों खराब पाए गए.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=raigad-fort', checked: '2026-12-24' }
-access:
-  - kind: 'closure'
-    text: 'In the 2025 and 2026 monsoons the district administration shut the step route on orange or red rain alert days and after a landslide.'
-    textMr: '2025 आणि 2026 च्या पावसाळ्यात ऑरेंज किंवा रेड अलर्टच्या दिवशी आणि दरड कोसळल्यावर जिल्हा प्रशासनाने पायरी मार्ग बंद ठेवला.'
-    textHi: '2025 और 2026 की बरसात में ऑरेंज या रेड अलर्ट के दिनों में और भूस्खलन के बाद जिला प्रशासन ने सीढ़ी मार्ग बंद रखा.'
-    sources:
-      - {
-          url: 'https://konkantoday.com/2025/07/%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%87-%E0%A4%B0%E0%A4%BE%E0%A4%AF%E0%A4%97%E0%A4%A1%E0%A4%BE%E0%A4%B5%E0%A4%B0-%E0%A4%AA%E0%A4%BE%E0%A4%AF%E0%A4%B0%E0%A5%80-%E0%A4%AE%E0%A4%BE/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.prahaar.in/2026/06/24/raigad-fort-steps-leading-to-raigad-fort-closed-until-june-25-due-to-a-landslide/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://smartichi.com/going-to-raigad-fort-in-the-rain-footpath-closed-for-two-days/',
-          checked: '2026-12-24'
-        }
-  - kind: 'hours'
-    text: 'The ropeway runs from 8 am to 5 pm and stops in strong wind, heavy rain or poor visibility.'
-    textMr: 'रोपवे सकाळी 8 ते संध्याकाळी 5 चालतो; जोरदार वारा, मुसळधार पाऊस किंवा कमी दृश्यमानतेत थांबतो.'
-    textHi: 'रोपवे सुबह 8 से शाम 5 बजे तक चलता है; तेज़ हवा, भारी बारिश या कम दृश्यता में रुक जाता है.'
-    sources:
-      - { url: 'https://www.raigadropeway.com/', checked: '2026-12-24' }
-      - { url: 'https://trekmaharashtra.com/raigad-fort/', checked: '2026-12-24' }
-  - kind: 'hours'
-    text: 'The fort is open every day in daylight, about 8 am to 6 pm.'
-    textMr: 'किल्ला रोज दिवसा, साधारण सकाळी 8 ते संध्याकाळी 6 खुला असतो.'
-    textHi: 'किला रोज़ दिन में, लगभग सुबह 8 से शाम 6 बजे तक खुला रहता है.'
-    sources:
-      - { url: 'https://trekmaharashtra.com/raigad-fort/', checked: '2026-12-24' }
-      - { url: 'https://www.citybit.in/blog/raigad-fort/', checked: '2026-12-24' }
-  - kind: 'fee'
-    text: 'Ropeway from 1 April 2026: Rs 325 return, Rs 225 one way, Rs 225 return for children aged 3 to 9 and for seniors.'
-    textMr: 'रोपवे, 1 एप्रिल 2026 पासून: जाऊन-येऊन 325 रुपये, एकेरी 225 रुपये, 3 ते 9 वयाची मुले आणि ज्येष्ठ नागरिकांना जाऊन-येऊन 225 रुपये.'
-    textHi: 'रोपवे, 1 अप्रैल 2026 से: आना-जाना 325 रुपये, एक तरफ़ 225 रुपये, 3 से 9 साल के बच्चों और वरिष्ठ नागरिकों के लिए आना-जाना 225 रुपये.'
-    sources:
-      - { url: 'https://trekmaharashtra.com/raigad-fort/', checked: '2026-12-24' }
-      - { url: 'https://navimumbai.com/raigad-fort-ropeway-guide/', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    text: 'There are eateries and stalls on the fort, and some guides there arrange meals at their homes.'
-    textMr: 'गडावर हॉटेले आणि टपऱ्या आहेत; काही गाईड त्यांच्या घरी जेवणाची सोय करतात.'
-    textHi: 'गढ़ पर होटल और ठेले हैं; कुछ गाइड अपने घर पर खाने का इंतज़ाम करते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=raigad-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekmaharashtra.com/raigad-fort/', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Pachad at the foot has an eatery, and homestays there serve home-cooked meals.'
-    textMr: 'पायथ्याच्या पाचाड गावात उपाहारगृह आहे आणि तिथल्या होमस्टेमध्ये घरगुती जेवण मिळते.'
-    textHi: 'तलहटी के पाचाड गाँव में भोजनालय है और वहाँ के होमस्टे में घर का खाना मिलता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekmaharashtra.com/raigad-fort/', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'Pachad has places to stay, with homestays in the village and an MTDC resort near the ropeway base.'
-    textMr: 'पाचाडमध्ये राहण्याची सोय आहे: गावात होमस्टे आणि रोपवेच्या पायथ्याजवळ एमटीडीसी रिसॉर्ट.'
-    textHi: 'पाचाड में ठहरने की व्यवस्था है: गाँव में होमस्टे और रोपवे के निचले स्टेशन के पास एमटीडीसी रिसॉर्ट.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekmaharashtra.com/raigad-fort/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'State buses for Raigad leave from Mahad bus stand on the Mumbai-Goa highway; buses from Mumbai and Pune run to Mahad.'
-    textMr: 'मुंबई-गोवा मार्गावरील महाड बस स्थानकातून रायगडासाठी एसटी बस सुटतात; मुंबई आणि पुण्याहून महाडला बस आहेत.'
-    textHi: 'मुंबई-गोवा मार्ग के महाड बस स्टैंड से रायगड के लिए एसटी बसें चलती हैं; मुंबई और पुणे से महाड के लिए बसें हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=raigad-fort', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Jeeps for Raigad leave from outside Mahad bus stand.'
-    textMr: 'महाड बस स्थानकाबाहेरून रायगडासाठी जीप मिळतात.'
-    textHi: 'महाड बस स्टैंड के बाहर से रायगड के लिए जीप मिलती हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'From Mumbai take the Mumbai-Goa highway (NH-66) to Mahad, then 25 km to Pachad; from Pune go by Varandha or Tamhini ghat.'
-    textMr: 'मुंबईहून मुंबई-गोवा महामार्गाने महाड आणि तिथून 25 किमी पाचाड; पुण्याहून वरंधा किंवा ताम्हिणी घाटाने यावे.'
-    textHi: 'मुंबई से मुंबई-गोवा राजमार्ग से महाड और वहाँ से 25 किमी पाचाड; पुणे से वरंधा या ताम्हिणी घाट से आएँ.'
-    sources:
-      - { url: 'https://trekmaharashtra.com/raigad-fort/', checked: '2026-12-24' }
-      - { url: 'https://trekmaharashtra.com/raigad-fort/', checked: '2026-12-24' }
-station:
-  - text: 'Veer or Mangaon on the Konkan Railway, then a jeep or taxi; Veer is the nearest station to Mahad.'
-    textMr: 'कोकण रेल्वेवरील वीर किंवा माणगाव स्थानक, तिथून जीप किंवा टॅक्सी; महाडला सर्वात जवळचे स्थानक वीर आहे.'
-    textHi: 'कोंकण रेलवे का वीर या माणगाव स्टेशन, वहाँ से जीप या टैक्सी; महाड के सबसे पास का स्टेशन वीर है.'
-    sources:
-      - { url: 'https://trekmaharashtra.com/raigad-fort/', checked: '2026-12-24' }
-      - { url: 'https://en.wikivoyage.org/wiki/Raigad', checked: '2026-12-24' }
-airport:
-  - text: 'Pune is the nearest airport, about 130 km away.'
-    textMr: 'सर्वात जवळचा विमानतळ पुणे, सुमारे 130 किमी.'
-    textHi: 'सबसे पास का हवाई अड्डा पुणे, लगभग 130 किमी.'
-    sources:
-      - { url: 'https://trekmaharashtra.com/raigad-fort/', checked: '2026-12-24' }
-walk:
-  - hours: [1.5, 2]
-    covers: 'one way'
-    text: 'The stone steps from the foot near Pachad to the top take 1.5 to 2 hours.'
-    textMr: 'पाचाडजवळच्या पायथ्यापासून पायऱ्यांनी गडावर जाण्यास 1.5 ते 2 तास लागतात.'
-    textHi: 'पाचाड के पास की तलहटी से सीढ़ियों से गढ़ पर पहुँचने में 1.5 से 2 घंटे लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=raigad-fort', checked: '2026-12-24' }
-      - { url: 'https://trekmaharashtra.com/raigad-fort/', checked: '2026-12-24' }
-checks:
-  - about: 'stay'
-    text: 'The Marathi page of Trekshitiz says there is nowhere to stay on the fort. Its English page says there are MTDC rooms and dormitories and Zilla Parishad rooms on the fort.'
-    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावर राहण्याची सोय नाही. त्याच्या इंग्रजी पानानुसार गडावर एमटीडीसीच्या खोल्या व डॉर्मिटरी आणि जिल्हा परिषदेच्या खोल्या आहेत.'
-    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार किले पर ठहरने की व्यवस्था नहीं है. उसके अंग्रेज़ी पन्ने के अनुसार किले पर एमटीडीसी के कमरे और डॉरमेट्री और जिला परिषद के कमरे हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=raigad-fort', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'Trek Maharashtra (November 2026) says fort entry is ₹25. Other pages give different amounts, and no official page was found to confirm any of them.'
-    textMr: 'ट्रेक महाराष्ट्रनुसार (नोव्हेंबर 2026) गडाचे प्रवेश शुल्क ₹25 आहे. इतर पानांवर वेगळ्या रकमा आहेत आणि दुजोरा देणारे अधिकृत पान सापडले नाही.'
-    textHi: 'ट्रेक महाराष्ट्र (नवंबर 2026) के अनुसार किले का प्रवेश शुल्क ₹25 है. दूसरे पन्नों पर अलग रकम है और पुष्टि करने वाला कोई आधिकारिक पन्ना नहीं मिला.'
-    sources:
-      - { url: 'https://trekmaharashtra.com/raigad-fort/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=raigad-fort'
+    checked: '2026-12-24'
+Rules and closures / Closure:
+  - url: 'https://konkantoday.com/2025/07/%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%87-%E0%A4%B0%E0%A4%BE%E0%A4%AF%E0%A4%97%E0%A4%A1%E0%A4%BE%E0%A4%B5%E0%A4%B0-%E0%A4%AA%E0%A4%BE%E0%A4%AF%E0%A4%B0%E0%A5%80-%E0%A4%AE%E0%A4%BE/'
+    checked: '2026-12-24'
+  - url: 'https://www.prahaar.in/2026/06/24/raigad-fort-steps-leading-to-raigad-fort-closed-until-june-25-due-to-a-landslide/'
+    checked: '2026-12-24'
+  - url: 'https://smartichi.com/going-to-raigad-fort-in-the-rain-footpath-closed-for-two-days/'
+    checked: '2026-12-24'
+Rules and closures / Hours:
+  - url: 'https://www.raigadropeway.com/'
+    checked: '2026-12-24'
+  - url: 'https://trekmaharashtra.com/raigad-fort/'
+    checked: '2026-12-24'
+Rules and closures / Hours (2):
+  - url: 'https://trekmaharashtra.com/raigad-fort/'
+    checked: '2026-12-24'
+  - url: 'https://www.citybit.in/blog/raigad-fort/'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://trekmaharashtra.com/raigad-fort/'
+    checked: '2026-12-24'
+  - url: 'https://navimumbai.com/raigad-fort-ropeway-guide/'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=raigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekmaharashtra.com/raigad-fort/'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekmaharashtra.com/raigad-fort/'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekmaharashtra.com/raigad-fort/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=raigad-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekmaharashtra.com/raigad-fort/'
+    checked: '2026-12-24'
+  - url: 'https://trekmaharashtra.com/raigad-fort/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekmaharashtra.com/raigad-fort/'
+    checked: '2026-12-24'
+  - url: 'https://en.wikivoyage.org/wiki/Raigad'
+    checked: '2026-12-24'
+Airport:
+  - url: 'https://trekmaharashtra.com/raigad-fort/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=raigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekmaharashtra.com/raigad-fort/'
+    checked: '2026-12-24'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=raigad-fort'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://trekmaharashtra.com/raigad-fort/'
+    checked: '2026-12-24'
+place.yaml / plan.sources:
+  - title: Plan of Raigad
+    year: '1883'
+    source: 'Bombay Gazetteer, Kolaba volume'
+    url: 'https://commons.wikimedia.org/wiki/File:Raigad_1896.jpg'
+    thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Raigad_1896.jpg/250px-Raigad_1896.jpg'
+place.yaml / plan.moveSpots:
+  - note: "OSM's point is off the thing it names; where it is, on Esri World Imagery"

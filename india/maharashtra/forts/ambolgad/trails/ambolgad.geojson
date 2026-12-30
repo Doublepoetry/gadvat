@@ -1,0 +1,36 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Ambolgad",
+     "mr": null,
+     "ll": [73.32883, 16.64216],
+     "ele": 8,
+     "away": 50
+    },
+    "km": 0.3,
+    "climb": 8,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 8, 6, 7, 16 ],
+    "bus": {
+     "name": "Nate",
+     "mr": null,
+     "km": 3.5
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.32883, 16.64216],
+     [73.32957, 16.64473]
+    ]
+   }
+  }
+ ]
+}

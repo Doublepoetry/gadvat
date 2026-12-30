@@ -1,0 +1,57 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [16.64307, 73.33096],
+  "osm": "node/9196972614"
+ },
+ "around": {
+  "village": {
+   "name": "Ambolgad",
+   "mr": null,
+   "m": 270,
+   "dir": "W"
+  },
+  "bus": {
+   "name": "Nate",
+   "mr": null,
+   "m": 3300,
+   "dir": "E"
+  },
+  "pathsKm": 1.3
+ },
+ "nearest": {
+  "station": {
+   "name": "Saundal",
+   "osm": "node/6166954075",
+   "km": 31
+  },
+  "airport": {
+   "name": "Sindhudurg Airport",
+   "iata": "SDW",
+   "osm": "way/890926946",
+   "km": 74
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.32957, 16.64473],
+   "ele": 16,
+   "match": "name"
+  },
+  "ways": [
+   "ambolgad"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Rajapur Taluka",
+  "historic": "Ambolgad",
+  "road": "Sagari Mahamarg",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri",
+  "village": "Nate"
+ }
+}

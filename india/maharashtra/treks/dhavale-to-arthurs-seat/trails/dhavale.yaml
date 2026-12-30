@@ -1,0 +1,13 @@
+# How this way is put together, by hand. The trail job reads it and writes dhavale.geojson.
+# From the road head at Dhavale up past Chandragad on OSM's "Chandragad-Mahableshwar" path
+id: dhavale
+headingIsName: true # its heading in README.md is shown as its name
+osm:
+  [
+    'way/1235861538',
+    'way/1235861536',
+    'way/1151176117',
+    'way/1235861535',
+    'way/870240919',
+    'way/1151180245'
+  ]

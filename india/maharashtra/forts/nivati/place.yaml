@@ -1,0 +1,14 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '165'
+kind: 'fort'
+notable: false
+location: [15.93891, 73.51167]
+locationAccuracy: 'close'
+summit: [15.93896, 73.51172]
+wikidata: 'Q13118330'
+wikipedia: 'https://en.wikipedia.org/wiki/Nivati_fort'
+skipRoutesFrom: ['Kille Nivati']
+plan:
+  outline: 'way/439990884'
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

@@ -1,0 +1,51 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.86356, 72.68212],
+  "osm": "node/9196962012"
+ },
+ "around": {
+  "village": {
+   "name": "Tarapur",
+   "mr": null,
+   "m": 1400,
+   "dir": "N"
+  },
+  "pathsKm": 0.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Vangaon",
+   "mr": "वाणगांव",
+   "hi": "वानगांव",
+   "osm": "node/5498811103",
+   "km": 9
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 88
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.68157, 19.86356],
+   "ele": 20,
+   "match": "name"
+  },
+  "ways": [
+   "tarapur"
+  ],
+  "flags": []
+ },
+ "address": {
+  "county": "Palghar Subdistrict",
+  "postcode": "401503",
+  "src": "photon",
+  "village": "Tarapur Village Main Road"
+ }
+}

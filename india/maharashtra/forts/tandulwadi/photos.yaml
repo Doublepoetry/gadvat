@@ -1,0 +1,49 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Tandulwadi fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Tandulwadi_fort.jpg/1280px-Tandulwadi_fort.jpg"
+  width: 1280
+  height: 717
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tandulwadi_fort.jpg"
+  taken: "2015-08"
+- file: "Tandulwadi5.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Tandulwadi5.jpg/1280px-Tandulwadi5.jpg"
+  width: 1280
+  height: 717
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tandulwadi5.jpg"
+- file: "Tandulwadi Vaitarna.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Tandulwadi_Vaitarna.jpg/1280px-Tandulwadi_Vaitarna.jpg"
+  width: 1280
+  height: 960
+  credit: "Pradeep717"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tandulwadi_Vaitarna.jpg"
+  taken: "2026-08"
+- file: "Tandulwadi6.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Tandulwadi6.jpg/1280px-Tandulwadi6.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tandulwadi6.jpg"
+- file: "Tandulwadi4.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Tandulwadi4.jpg/1280px-Tandulwadi4.jpg"
+  width: 1280
+  height: 717
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tandulwadi4.jpg"

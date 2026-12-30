@@ -1,0 +1,74 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [17.84953, 73.60454],
+  "osm": "node/9197007206"
+ },
+ "around": {
+  "village": {
+   "name": "Ghonaspur",
+   "mr": null,
+   "m": 780,
+   "dir": "SE"
+  },
+  "onFort": [
+   {
+    "name": "Shiv Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.60481, 17.8496]
+   },
+   {
+    "name": "Madhu Makarand Gad",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.60506, 17.84949]
+   },
+   {
+    "name": "Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.60579, 17.84886]
+   }
+  ],
+  "pathsKm": 30.8,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Diwankhavati",
+   "osm": "node/6166925934",
+   "km": 20
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 88
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.60454, 17.84953],
+   "ele": 1215,
+   "match": "name"
+  },
+  "ways": [
+   "ghonaspur",
+   "hatlot"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mahabaleshwar",
+  "hamlet": "Ghonaspur",
+  "historic": "Makrandgad",
+  "road": "Makarandgad",
+  "state": "Maharashtra",
+  "state_district": "Satara",
+  "village": "Hatlot"
+ }
+}

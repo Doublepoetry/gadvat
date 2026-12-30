@@ -1,0 +1,14 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '012'
+kind: 'fort'
+notable: false
+location: [19.466, 72.733]
+locationAccuracy: 'close'
+summit: 'pin'
+wikidata: 'Q3778583'
+wikipedia: 'https://en.wikipedia.org/wiki/Arnala_fort'
+commons: 'Fort Arnala'
+plan:
+  outline: 'way/122375460'
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

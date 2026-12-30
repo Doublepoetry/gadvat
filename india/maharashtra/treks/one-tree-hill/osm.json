@@ -1,0 +1,65 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "NigdiChi Patti",
+   "mr": null,
+   "m": 620,
+   "dir": "S"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 3260,
+   "dir": "SE"
+  },
+  "onFort": [
+   {
+    "name": "Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.26283, 18.96127]
+   }
+  ],
+  "pathsKm": 75.3,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Chowk",
+   "hi": "चौक",
+   "osm": "node/960296252",
+   "km": 7
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 21
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.26301, 18.96338],
+   "ele": 713,
+   "match": "pin"
+  },
+  "ways": [
+   "ambewadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Karjat Taluka",
+  "postcode": "410102",
+  "road": "Dugar Naal",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "tourism": "One Tree Hill Point"
+ }
+}

@@ -1,80 +1,42 @@
-short:
-  water:
-    text: 'Drinking water on top all year'
-    textMr: 'गडावर बारमाही पिण्याचे पाणी'
-    textHi: 'किले पर साल भर पीने का पानी'
-  stay:
-    text: 'Temple on top, for 8 to 10 people'
-    textMr: 'गडावरील मंदिरात 8 ते 10 जण'
-    textHi: 'किले के मंदिर में 8 से 10 लोग'
-water:
-  - at: 'top'
-    text: 'Drinking water is available all year; there are 5 to 6 cisterns to the left of the entrance gate.'
-    textMr: 'गडावर बारमाही पिण्याचे पाणी आहे; प्रवेशद्वाराच्या डावीकडे 5 ते 6 पाण्याची टाकी आहेत.'
-    textHi: 'गढ़ पर साल भर पीने का पानी है; प्रवेशद्वार के बाईं ओर 5 से 6 पानी की टंकियाँ हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vairatgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Vairatgad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/vairatgad/', checked: '2026-12-24' }
-months:
-  best: [7, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vairatgad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    text: 'Disciples of Gagangiri Maharaj living on the fort can feed a few people; larger groups bring their own food.'
-    textMr: 'गडावर राहणारे गगनगिरी महाराजांचे शिष्य थोड्या जणांच्या जेवणाची सोय करू शकतात; जास्त लोकांनी जेवण स्वतः आणावे.'
-    textHi: 'गढ़ पर रहने वाले गगनगिरी महाराज के शिष्य कुछ लोगों को खाना दे सकते हैं; बड़ा समूह अपना खाना लाए.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Vairatgad-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vairatgad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'The Maruti temple on the fort sleeps about 8 to 10 people.'
-    textMr: 'गडावरील मारुती मंदिरात अंदाजे 8 ते 10 जण राहू शकतात.'
-    textHi: 'गढ़ के मारुती मंदिर में लगभग 8 से 10 लोग ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vairatgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Vairatgad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'Get down at Kadegaon bridge, 4 km along the Wai to Satara road, and go on to Vyajwadi; Vyajwadi is 8 km from Pachwad via Kadegaon.'
-    textMr: 'वाई-सातारा रस्त्यावर 4 किमीवरील कडेगाव पुलावर उतरून व्याजवाडीला यावे; पाचवडहून कडेगावमार्गे व्याजवाडी 8 किमी आहे.'
-    textHi: 'वाई-सातारा सड़क पर 4 किमी पर कडेगाव पुल पर उतरकर व्याजवाडी आएँ; पाचवड से कडेगाव होकर व्याजवाडी 8 किमी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vairatgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vairatgad/', checked: '2026-12-24' }
-walk:
-  - hours: [1, 1.5]
-    covers: 'one way'
-    text: 'From Vyajwadi the climb takes one to one and a half hours; the last stretch below the top is very slippery.'
-    textMr: 'व्याजवाडीतून गडावर जाण्यास एक ते दीड तास लागतो; शेवटच्या टप्प्यातील वाट फार निसरडी आहे.'
-    textHi: 'व्याजवाडी से गढ़ तक एक से डेढ़ घंटा लगता है; आख़िरी हिस्से का रास्ता बहुत फिसलन भरा है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vairatgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vairatgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vairatgad/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Vairatgad-fort', checked: '2026-12-24' }
-notFound:
-  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/vairatgad/'
+    quote: the fort was built by Shilahar king Bhoj II between 1178 and 1193 in the late 12th century
+  - url: 'https://mr.wikipedia.org/wiki/वैराटगड'
+    quote: स्थापना ११७८ ते ९३ शिलाहार राजा भोज
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vairatgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Vairatgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vairatgad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vairatgad-fort'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Vairatgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vairatgad-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vairatgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Vairatgad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vairatgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vairatgad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vairatgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vairatgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vairatgad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Vairatgad-fort'
+    checked: '2026-12-24'

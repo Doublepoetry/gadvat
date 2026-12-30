@@ -1,57 +1,11 @@
 ---
-id: '197'
-name: 'Ratangad'
-nameMarathi: 'रतनगड'
-nameHindi: 'रतनगढ़'
-locationAccuracy: 'close'
-type: 'Hill Fort'
-district: 'Ahilyanagar'
-region: 'North Maharashtra'
-notable: false
-routes:
-  - ways: ['way/865219034', 'way/1351791884']
-    end: 'Ganesh Darwaza'
-    endMr: 'गणेश दरवाजा'
-    endHi: 'गणेश दरवाज़ा'
-  - ways: ['way/865047083', 'way/1528846639']
-    end: 'Trimbak Darwaza'
-    endMr: 'त्र्यंबक दरवाजा'
-    endHi: 'त्र्यंबक दरवाज़ा'
-wikipediaLink: 'https://en.wikipedia.org/wiki/Ratangad'
-wikidata: 'Q3632669'
-commonsCategory: 'Ratangad'
-plan:
-  outline: 'way/20000000352'
-  features:
-    - 'node/12555764102'
-    - 'node/12555764104'
-  paths:
-    - 'way/1150890106'
-    - 'way/1351791883'
-    - 'way/1150890105'
-    - 'way/1351791884'
-    - 'way/1528846639'
-  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Ratangad-fort'
-  facts:
-    - kind: 'gate'
-      name: 'Ganesh Darwaza'
-    - kind: 'cave'
-      name: 'Caves'
-    - kind: 'bastion'
-      name: 'Round bastion'
-    - kind: 'water'
-      name: 'Water tanks'
-    - kind: 'gate'
-      name: 'Konkan Darwaza'
-    - kind: 'other'
-      name: 'Nedhe (needle eye)'
-    - kind: 'water'
-      name: 'Source of the Pravara'
-    - kind: 'gate'
-      name: 'Rock-cut gate'
+name: Ratangad
+type: Hill Fort
+district: Ahilyanagar
+region: North Maharashtra
 ---
 
-## Short description
+# Ratangad
 
 Source of the Pravara river; Nedhe rock window
 
@@ -59,22 +13,76 @@ Source of the Pravara river; Nedhe rock window
 
 Ratangad rises on the crest of the Sahyadri above the Bhandardara lake, and the Pravara river, also known as the Amrutvahini, has its source in a tank near the fort's caves. A local legend ties that second name to the nectar that ran when Vishnu beheaded the demon Rahu, whose head is said to have fallen here. Little is recorded of the fort before the 18th century. Under the Peshwas it was the seat of the Rajur hill country, the headquarters of five divisions of villages on both sides of the range. In the 1760s the Koli leader Javji Bamble, in revolt against the Peshwa, seized it. The British took it in 1818 and cut its approaches, but in the 1820s its former killedar Govindrao Khade, with the rebel Ramji Bhangre, rose to win it back before the British put the rising down. Four gates remain, Ganesh, Hanuman, Konkan and Trimbak. Just inside the Ganesh gate a cave holds the shrine of Ratnadevi, the fort goddess, worshipped as a tandala. On top are the round tower called Rani cha Huda, many rock-cut cisterns and the Nedhe, a rock pierced right through at the summit.
 
-# Marathi
+## In short
 
-## Short description
+- Water: On top all year, none on Samrad route
+- Rules and closures: Monsoon entry bans in 2025 and 2026
+- How to reach: Bus to Shendi, then boat to Ratanwadi
 
-प्रवरा नदीचा उगम; नेढे ही कातळातील खिडकी
+## Water
 
-## History
+- On top: Drinking water is available in tanks on the fort all year.
+- On the way, none: There is no water on the route from Samrad.
 
-रतनगड भंडारदरा जलाशयाच्या वर सह्याद्रीच्या माथ्यावर उभा आहे, आणि अमृतवाहिनी या नावानेही ओळखल्या जाणाऱ्या प्रवरा नदीचा उगम किल्ल्याच्या गुहांजवळील एका कुंडात होतो. एका स्थानिक दंतकथेनुसार हे दुसरे नाव विष्णूने राहू दैत्याचे मस्तक छेदले तेव्हा वाहिलेल्या अमृताशी जोडलेले आहे; राहूचे मस्तक येथेच पडले असे सांगितले जाते. 18 व्या शतकापूर्वीच्या किल्ल्याच्या इतिहासाची फारशी नोंद नाही. पेशव्यांच्या काळात तो राजूरच्या डोंगरी मुलखाचे ठाणे होता, म्हणजे रांगेच्या दोन्ही बाजूंच्या गावांच्या पाच विभागांचे मुख्यालय. 1760 च्या दशकात पेशव्यांविरुद्ध बंड केलेल्या कोळी नेता जावजी बांबळे याने तो ताब्यात घेतला. 1818 मध्ये इंग्रजांनी तो घेतला आणि त्याच्या वाटा तोडल्या, पण 1820 च्या दशकात त्याचा पूर्वीचा किल्लेदार गोविंदराव खाडे बंडखोर रामजी भांगरे याच्यासह तो परत मिळवण्यासाठी उठला; पुढे इंग्रजांनी तो उठाव मोडून काढला. गणेश, हनुमान, कोकण आणि त्र्यंबक असे चार दरवाजे शिल्लक आहेत. गणेश दरवाजातून आत येताच एका गुहेत किल्ल्याची देवी रत्नादेवी हिचे स्थान आहे; तिची तांदळा रूपात पूजा होते. माथ्यावर राणीचा हुडा नावाचा गोल बुरूज, अनेक कातळकोरीव टाकी आणि नेढे, म्हणजे शिखरावरील आरपार छिद्र पडलेला कातळ, आहेत.
+## Best months
 
-# Hindi
+- July to March
 
-## Short description
+## Guide
 
-प्रवरा नदी का उद्गम; नेढे, चट्टान की खिड़की
+- Needed: A guide is needed on the route from Samrad.
 
-## History
+## Rules and closures
 
-रतनगढ़ भंडारदरा झील के ऊपर सह्याद्रि की चोटी पर स्थित है, और अमृतवाहिनी नाम से भी जानी जाने वाली प्रवरा नदी का उद्गम किले की गुफाओं के पास एक कुंड में होता है। एक स्थानीय किंवदंती इस दूसरे नाम को उस अमृत से जोड़ती है जो विष्णु द्वारा राहु दैत्य का सिर काटे जाने पर बहा था; कहा जाता है कि राहु का सिर यहीं गिरा था। 18वीं शताब्दी से पहले के किले के बारे में बहुत कम दर्ज है। पेशवाओं के समय यह राजूर के पहाड़ी इलाके का केंद्र था, यानी श्रेणी के दोनों ओर के गाँवों के पाँच विभागों का मुख्यालय। 1760 के दशक में पेशवा के विरुद्ध विद्रोह करने वाले कोली नेता जावजी बांबले ने इस पर कब्ज़ा कर लिया। 1818 में अंग्रेज़ों ने इसे ले लिया और इसके रास्ते काट दिए, पर 1820 के दशक में इसके पूर्व किलेदार गोविंदराव खाडे विद्रोही रामजी भांगरे के साथ इसे वापस लेने के लिए उठ खड़े हुए, जिसके बाद अंग्रेज़ों ने विद्रोह को कुचल दिया। चार द्वार बचे हैं, गणेश, हनुमान, कोंकण और त्र्यंबक। गणेश द्वार के ठीक भीतर एक गुफा में किले की देवी रत्नादेवी का स्थान है, जिनकी पूजा तांदला के रूप में होती है। ऊपर रानी का हुडा नामक गोल बुर्ज, चट्टान में कटे कई जलकुंड और नेढे हैं, जो शिखर पर आर-पार छिदी हुई एक चट्टान है।
+- Closure: The Forest Department banned entry to Ratangad in the monsoon of 2025, until 10 August, and of 2026, at first until 31 July.
+
+## Food
+
+- On top, none: There is no food on the fort: bring your own.
+
+## How to reach
+
+- By road: Ratanwadi and Samrad are each about 70 km by the Igatpuri, Ghoti and Shendi road; the roads to both part at Shendi.
+- By boat: Small boats cross from Shendi to Ratanwadi in 30 minutes; the first leaves Shendi at 8 am.
+- By bus: A bus from Kasara reaches Shendi in 2.5 hours; buses from Shendi to Ratanwadi take a very long route.
+- By jeep: Shared jeeps run Kasara to Ghoti and Ghoti to Shendi; from Shendi to Ratanwadi, about an hour, they are not frequent.
+
+## Railway station
+
+- Trekkers take a Mumbai local train to Kasara and go on to Shendi by bus or shared jeep.
+
+## Ways up
+
+### Ratanwadi
+
+- Ends at: Ganesh Darwaza
+
+### Samrad
+
+- Ends at: Trimbak Darwaza
+- Time in the sources: 1.5 to 2 hours, one way. From Samrad, round the Khutta pinnacle to the rock wall below Trimbak Darwaza takes 1.5 to 2 hours; two small iron ladders on the way.
+
+## On the fort
+
+- gate: Ganesh Darwaza
+- cave: Caves
+- bastion: Round bastion
+- water: Water tanks
+- gate: Konkan Darwaza
+- other: Nedhe (needle eye)
+- water: Source of the Pravara
+- gate: Rock-cut gate
+
+## Where sources disagree
+
+- Other walking times: Ratanwadi ladder route: Trekshitiz says 2 hours to the fort; a 2022 blog says about 3 hours to the foot of the ladders (3 to 3.5 hours in all).
+- Stay: The caves are by the gate above the ladders. Trekshitiz says three caves hold 70 to 75 people, Durgbharari says two caves hold 20 to 25.
+- Rules and closures: Lokmat and My Pune Pulse carry older orders that may have lapsed. Night stays on forts in the sanctuary were banned in July 2022, and in June 2025 overnight visitors were refused entry to the sanctuary after 3 pm.
+
+## Not found yet
+
+- Rope
+- Food, at the base
+- Stay, at the base
+- Airport
+- Mobile signal

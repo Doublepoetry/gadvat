@@ -1,132 +1,85 @@
-water:
-  - at: 'top'
-    text: 'Rock-cut tanks beside the cave at the top hold drinking water.'
-    textMr: 'माथ्यावरील गुहेशेजारच्या खोदीव टाक्यांत पिण्याचे पाणी आहे.'
-    textHi: 'ऊपर गुफा के पास की खुदी हुई टंकियों में पीने का पानी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Naneghat-fort', checked: '2026-12-24' }
-  - at: 'way'
-    text: 'In the monsoon a stream about 20 minutes from the start at the road has drinkable water.'
-    textMr: 'पावसाळ्यात रस्त्यावरील सुरुवातीपासून सुमारे 20 मिनिटांवर असलेल्या ओढ्याचे पाणी पिण्यायोग्य असते.'
-    textHi: 'बरसात में सड़क पर शुरुआत से लगभग 20 मिनट पर मिलने वाले नाले का पानी पीने लायक होता है.'
-    sources:
-      - { url: 'https://asoulwindow.com/naneghat-trek/', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    text: 'The cave at the top of the pass sleeps about 40 to 50 people.'
-    textMr: 'घाटमाथ्यावरील गुहेत सुमारे 40 ते 50 जण राहू शकतात.'
-    textHi: 'घाट के ऊपर की गुफा में लगभग 40 से 50 लोग ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Naneghat-fort', checked: '2026-12-24' }
-  - at: 'top'
-    text: 'There is a homestay near the pass.'
-    textMr: 'घाटमाथ्याजवळ घरगुती निवासाची सोय आहे.'
-    textHi: 'घाट के ऊपर के पास होमस्टे है.'
-    sources:
-      - { url: 'https://asoulwindow.com/naneghat-trek/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'State buses from Kalyan by Murbad towards Malshej Ghat stop on request at the Naneghat board, 2 km past Vaishakhare.'
-    textMr: 'कल्याणहून मुरबाडमार्गे माळशेज घाटाकडे जाणाऱ्या एसटी बस, वैशाखरेच्या पुढे 2 किमीवरील नाणेघाट फलकाजवळ सांगितल्यावर थांबतात.'
-    textHi: 'कल्याण से मुरबाड होकर माळशेज घाट की ओर जाने वाली एसटी बसें, वैशाखरे से 2 किमी आगे नाणेघाट बोर्ड के पास कहने पर रुकती हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://asoulwindow.com/naneghat-trek/', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'From Pune, a bus to Junnar and another from Junnar to Ghatghar, then a walk to the top of the pass.'
-    textMr: 'पुण्याहून जुन्नरला आणि जुन्नरहून घाटघरला एसटी बस, तिथून घाटमाथ्यापर्यंत चालत.'
-    textHi: 'पुणे से जुन्नर और जुन्नर से घाटघर तक एसटी बस, वहाँ से घाट के ऊपर तक पैदल.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://asoulwindow.com/naneghat-trek/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Cars and bikes can drive up to the top of the pass on the plateau side.'
-    textMr: 'पठाराच्या बाजूने गाड्या आणि दुचाकी थेट घाटमाथ्यापर्यंत जातात.'
-    textHi: 'पठार की ओर से गाड़ियाँ और बाइक सीधे घाट के ऊपर तक जाती हैं.'
-    sources:
-      - { url: 'https://asoulwindow.com/naneghat-trek/', checked: '2026-12-24' }
-      - { url: 'https://asoulwindow.com/naneghat-trek/', checked: '2026-12-24' }
-station:
-  - text: 'Trekkers from Mumbai come by local train to Kalyan and take the bus from there.'
-    textMr: 'मुंबईहून येणारे ट्रेकर्स लोकल रेल्वेने कल्याणला येतात आणि तिथून बस घेतात.'
-    textHi: 'मुंबई से आने वाले ट्रेकर लोकल ट्रेन से कल्याण आते हैं और वहाँ से बस लेते हैं.'
-    sources:
-      - { url: 'https://asoulwindow.com/naneghat-trek/', checked: '2026-12-24' }
-      - { url: 'https://asoulwindow.com/naneghat-trek/', checked: '2026-12-24' }
-      - { url: 'https://asoulwindow.com/naneghat-trek/', checked: '2026-12-24' }
-walk:
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'From the Naneghat board on the road beyond Vaishakhare to the top of the pass, about 2 hours.'
-    textMr: 'वैशाखरेपुढील रस्त्यावरच्या नाणेघाट फलकापासून घाटमाथ्यापर्यंत सुमारे 2 तास.'
-    textHi: 'वैशाखरे से आगे सड़क पर नाणेघाट बोर्ड से घाट के ऊपर तक लगभग 2 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'food'
-    text: "Trekshitiz says there is no food of any kind at Naneghat; a blogger found a farmer's tea stall near the pass serving poha and meals on request."
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://asoulwindow.com/naneghat-trek/', checked: '2026-12-24' }
-  - about: 'access'
-    text: "A blogger says no entry fee is charged at the top or the bottom; Sakal (11 July 2022) reports a 'nuisance fee' collected from 3 July 2022 at the Ghatghar check post on the plateau road by the joint forest management committee, amount not given."
-    sources:
-      - { url: 'https://asoulwindow.com/naneghat-trek/', checked: '2026-12-24' }
-      - {
-          url: 'https://www.esakal.com/pune/junnar-naneghat-rainy-season-tourism-rsn93',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'Sakal (11 July 2022) reports alcohol banned in the Naneghat area when the Ghatghar check post opened; may no longer be in force as a separate rule.'
-    sources:
-      - {
-          url: 'https://www.esakal.com/pune/junnar-naneghat-rainy-season-tourism-rsn93',
-          checked: '2026-12-24'
-        }
-  - about: 'months'
-    text: 'A page says: July to March.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'A page says: A July 2026 order during heavy rain barred entering fast water, standing under falls, filming at risky spots and alcohol at the Naneghat reverse waterfall.'
-    sources:
-      - {
-          url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/',
-          checked: '2026-12-24'
-        }
-notFound: ['rope', 'guide', 'food base', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Naneghat-fort'
+    checked: '2026-12-24'
+Water / On the way:
+  - url: 'https://asoulwindow.com/naneghat-trek/'
+    checked: '2026-12-24'
+Best months:
+  - note: 'One operator gives "the peak monsoon season (July to September)", another "June to February", so no months are shown'
+Rules and closures / Rule:
+  - url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/'
+    checked: '2026-11-29'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Naneghat-fort'
+    checked: '2026-12-24'
+Stay / On top (2):
+  - url: 'https://asoulwindow.com/naneghat-trek/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort'
+    checked: '2026-12-24'
+  - url: 'https://asoulwindow.com/naneghat-trek/'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort'
+    checked: '2026-12-24'
+  - url: 'https://asoulwindow.com/naneghat-trek/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://asoulwindow.com/naneghat-trek/'
+    checked: '2026-12-24'
+  - url: 'https://asoulwindow.com/naneghat-trek/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://asoulwindow.com/naneghat-trek/'
+    checked: '2026-12-24'
+  - url: 'https://asoulwindow.com/naneghat-trek/'
+    checked: '2026-12-24'
+  - url: 'https://asoulwindow.com/naneghat-trek/'
+    checked: '2026-12-24'
+Ways up / Vaishakhare / Time shown:
+  - url: 'https://www.mischieftreks.com/tours/naneghat-waterfall-trek'
+    checked: '2026-11-29'
+  - url: 'https://mumbaitreks.com/naneghat-trek-mumbai/'
+    checked: '2026-11-29'
+  - note: '"The ascent to the Naneghat summit typically takes 2.5 to 3 hours", and "2-3 hours one way", both from Vaishakhare'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort'
+    checked: '2026-12-24'
+Where sources disagree / Food:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort'
+    checked: '2026-12-24'
+  - url: 'https://asoulwindow.com/naneghat-trek/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://asoulwindow.com/naneghat-trek/'
+    checked: '2026-12-24'
+  - url: 'https://www.esakal.com/pune/junnar-naneghat-rainy-season-tourism-rsn93'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://www.esakal.com/pune/junnar-naneghat-rainy-season-tourism-rsn93'
+    checked: '2026-12-24'
+Where sources disagree / Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Naneghat-fort'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (3):
+  - url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/'
+    checked: '2026-12-24'
+  - url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/'
+    checked: '2026-12-24'
+  - url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/'
+    checked: '2026-12-24'
+place.yaml / location:
+  - note: 'The top of the pass, where OSM''s path up from the Konkan ends on the plateau road. OSM''s own "Naneghat" point is 90 m to the north-east, Wikidata''s 50 m to the east'
+place.yaml / startNames:
+  - note: OSM maps Umbarwadi nearest the road head; every source starts the walk from Vaishakhare
+place.yaml / skipRoutesFrom:
+  - note: 'The plateau road reaches the top, and the other mapped way up starts on it: no source describes either'

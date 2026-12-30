@@ -1,0 +1,8 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '147'
+kind: 'fort'
+notable: false
+location: [16.0494, 73.9665]
+locationAccuracy: 'approx'
+wikidata: 'Q13119641'
+wikipedia: 'https://en.wikipedia.org/wiki/Mansantoshgad'

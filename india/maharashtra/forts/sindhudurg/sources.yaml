@@ -1,142 +1,67 @@
-short:
-  water:
-    text: 'Sweet-water wells on the fort'
-    textMr: 'किल्ल्यावर गोड्या पाण्याच्या विहिरी'
-    textHi: 'किले पर मीठे पानी के कुएँ'
-  stay:
-    text: 'No stay on the fort, hotels in Malvan'
-    textMr: 'किल्ल्यावर नाही, मालवणात हॉटेल'
-    textHi: 'किले पर नहीं, मालवण में होटल'
-  access:
-    text: 'No boats to the fort in the monsoon'
-    textMr: 'पावसाळ्यात किल्ल्यावर होडी बंद'
-    textHi: 'बरसात में किले की नाव बंद'
-  reach:
-    text: 'ST bus to Malvan, then a boat'
-    textMr: 'मालवणपर्यंत एसटी, पुढे बोट'
-    textHi: 'मालवण तक एसटी, फिर नाव'
-water:
-  - at: 'top'
-    text: 'The fort has sweet-water wells with drinking water.'
-    textMr: 'किल्ल्यावर गोड्या पाण्याच्या विहिरी आहेत; पिण्याचे पाणी मिळते.'
-    textHi: 'किले पर मीठे पानी के कुएँ हैं; पीने का पानी मिलता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://dwiep.ncscm.res.in/Island/IslandDetails/INMH053', checked: '2026-12-24' }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort', checked: '2026-12-24' }
-access:
-  - kind: 'closure'
-    closed: [5, 8]
-    text: 'Passenger boats to the fort stop every monsoon; the 2026 Maritime Board order ran from 26 May to 31 August.'
-    textMr: 'किल्ल्याची प्रवासी होडी वाहतूक दर पावसाळ्यात बंद असते; 2026 चा सागरी मंडळाचा आदेश 26 मे ते 31 ऑगस्ट होता.'
-    textHi: 'किले की यात्री नाव सेवा हर बरसात में बंद रहती है; 2026 का सागरी मंडल का आदेश 26 मई से 31 अगस्त तक था.'
-    sources:
-      - { url: 'https://thodkyaat.com/malvan-tourism-closed-from-may-26/', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Sindhudurg_Fort', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food is available on the fort.'
-    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Meals are available in Malvan town.'
-    textMr: 'मालवण शहरात जेवणाची सोय आहे.'
-    textHi: 'मालवण शहर में खाने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Malvan town has hotels and homestays.'
-    textMr: 'मालवण शहरात हॉटेल आणि होम स्टे आहेत.'
-    textHi: 'मालवण शहर में होटल और होम स्टे हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'boat'
-    text: 'Boats from Malvan jetty reach the fort in about 15 minutes.'
-    textMr: 'मालवण जेटीवरून बोटीने सुमारे 15 मिनिटांत किल्ल्यावर पोहोचता येते.'
-    textHi: 'मालवण जेटी से नाव से लगभग 15 मिनट में किले पर पहुँचते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort', checked: '2026-12-24' }
-  - by: 'boat'
-    text: 'The same boat comes back an hour after it drops visitors at the fort.'
-    textMr: 'किल्ल्यावर सोडल्यानंतर एक तासाने तीच बोट परत न्यायला येते.'
-    textHi: 'किले पर छोड़ने के एक घंटे बाद वही नाव वापस लेने आती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'ST and private buses run to Malvan from Mumbai and Pune.'
-    textMr: 'मुंबई आणि पुण्याहून एसटी आणि खाजगी बस मालवणला जातात.'
-    textHi: 'मुंबई और पुणे से एसटी और निजी बसें मालवण जाती हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Kudal or Sindhudurg on the Konkan Railway; rickshaws and ST buses go on to Malvan.'
-    textMr: 'कोकण रेल्वेवरील कुडाळ किंवा सिंधुदुर्ग स्थानक; तिथून रिक्षा किंवा एसटीने मालवणला जाता येते.'
-    textHi: 'कोंकण रेलवे का कुडाळ या सिंधुदुर्ग स्टेशन; वहाँ से रिक्शा या एसटी से मालवण जाते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'For the boat fare, the government island database (undated) says ₹50 for Indians and ₹200 for foreigners. The travel guide Visit My Konkan says about ₹70 to ₹100 for the round trip.'
-    textMr: 'बोटीचे भाडे सरकारी बेट माहितीकोश (तारीख नाही) भारतीयांसाठी ₹50 आणि परदेशी पर्यटकांसाठी ₹200 सांगतो. व्हिजिट माय कोकण ही प्रवास मार्गदर्शिका जाऊन-येऊन सुमारे ₹70 ते ₹100 सांगते.'
-    textHi: 'नाव का किराया सरकारी द्वीप डेटाबेस (तारीख नहीं) भारतीयों के लिए ₹50 और विदेशियों के लिए ₹200 बताता है. यात्रा गाइड विज़िट माय कोंकण आने-जाने का लगभग ₹70 से ₹100 बताती है.'
-    sources:
-      - { url: 'https://dwiep.ncscm.res.in/Island/IslandDetails/INMH053', checked: '2026-12-24' }
-      - { url: 'https://visitmykonkan.com/attractions/sindhudurg-fort', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'For boat hours, the government island database says 8 am to 5:30 pm and Visit My Konkan says 9 am to 5 pm. Neither gives a date.'
-    textMr: 'बोटीची वेळ सरकारी बेट माहितीकोश सकाळी 8 ते संध्याकाळी 5:30 सांगतो आणि व्हिजिट माय कोकण सकाळी 9 ते संध्याकाळी 5 सांगते. दोन्हींवर तारीख नाही.'
-    textHi: 'नाव का समय सरकारी द्वीप डेटाबेस सुबह 8 से शाम 5:30 बताता है और विज़िट माय कोंकण सुबह 9 से शाम 5 बजे. दोनों पर तारीख नहीं है.'
-    sources:
-      - { url: 'https://dwiep.ncscm.res.in/Island/IslandDetails/INMH053', checked: '2026-12-24' }
-      - { url: 'https://visitmykonkan.com/attractions/sindhudurg-fort', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'airport', 'signal', 'walk']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://dwiep.ncscm.res.in/Island/IslandDetails/INMH053'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort'
+    checked: '2026-12-24'
+'Rules and closures / Closure, May to August':
+  - url: 'https://thodkyaat.com/malvan-tourism-closed-from-may-26/'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Sindhudurg_Fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort'
+    checked: '2026-12-24'
+How to reach / By boat:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort'
+    checked: '2026-12-24'
+How to reach / By boat (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sindhudurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sindhudurg-fort'
+Where sources disagree / Rules and closures:
+  - url: 'https://dwiep.ncscm.res.in/Island/IslandDetails/INMH053'
+    checked: '2026-12-24'
+  - url: 'https://visitmykonkan.com/attractions/sindhudurg-fort'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://dwiep.ncscm.res.in/Island/IslandDetails/INMH053'
+    checked: '2026-12-24'
+  - url: 'https://visitmykonkan.com/attractions/sindhudurg-fort'
+    checked: '2026-12-24'
+place.yaml / plan.sources:
+  - title: View and plan of Sinderdroo or Melundy
+    year: '1765'
+    source: 'J. Watson, BnF'
+    url: 'https://commons.wikimedia.org/wiki/File:View_and_plan_of_Sinderdroo_or_Melundy%2C_on_the_Malabar_coast_-_by_Co._John_Watson%2C_1765_%3B_View_and_plan_engraved_by_P._Begbie_%3B_the_writing_%26_c._by_W._Witchurch_-_btv1b532583381.jpg'
+    thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/View_and_plan_of_Sinderdroo_or_Melundy%2C_on_the_Malabar_coast_-_by_Co._John_Watson%2C_1765_%3B_View_and_plan_engraved_by_P._Begbie_%3B_the_writing_%26_c._by_W._Witchurch_-_btv1b532583381.jpg/250px-thumbnail.jpg'

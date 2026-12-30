@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Revdanda Fort outer walls 01.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Revdanda_Fort_outer_walls_01.JPG/1280px-Revdanda_Fort_outer_walls_01.JPG"
+  width: 1280
+  height: 1707
+  credit: "Damitr"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Revdanda_Fort_outer_walls_01.JPG"
+  taken: "2015-12"
+- file: "Cheul.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Cheul.jpg/1280px-Cheul.jpg"
+  width: 1280
+  height: 1904
+  credit: "Various"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Cheul.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Cheul.jpg"
+  taken: "1896"
+- file: "Portuguese Fortress of Chaul.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Portuguese_Fortress_of_Chaul.jpg/1280px-Portuguese_Fortress_of_Chaul.jpg"
+  width: 1280
+  height: 883
+  credit: "Pedro Barreto de Resende; António Bocarro."
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Portuguese_Fortress_of_Chaul.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Portuguese_Fortress_of_Chaul.jpg"
+  taken: "1635"
+- file: "Revdanda Fort outer walls 03.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Revdanda_Fort_outer_walls_03.JPG/1280px-Revdanda_Fort_outer_walls_03.JPG"
+  width: 1280
+  height: 960
+  credit: "Damitr"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Revdanda_Fort_outer_walls_03.JPG"
+  taken: "2015-12"
+- file: "Revdanda fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Revdanda_fort.jpg/1280px-Revdanda_fort.jpg"
+  width: 1280
+  height: 1920
+  credit: "Shahid709"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Revdanda_fort.jpg"
+  taken: "2025-05"

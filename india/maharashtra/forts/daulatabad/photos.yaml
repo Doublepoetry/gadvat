@@ -1,0 +1,51 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Daulatabad Fort -Aurangabad -Maharastra -DSC001.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Daulatabad_Fort_-Aurangabad_-Maharastra_-DSC001.jpg/1280px-Daulatabad_Fort_-Aurangabad_-Maharastra_-DSC001.jpg"
+  width: 1280
+  height: 848
+  credit: "Aman.arch"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Daulatabad_Fort_-Aurangabad_-Maharastra_-DSC001.jpg"
+  taken: "2020-01"
+- file: "Daulatabad Fort a view.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Daulatabad_Fort_a_view.JPG/1280px-Daulatabad_Fort_a_view.JPG"
+  width: 1280
+  height: 768
+  credit: "Aak.jain54"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Daulatabad_Fort_a_view.JPG"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Daulatabad_Fort_a_view.JPG"
+  taken: "2012-08"
+- file: "Daulatabad, Aurangabad - panoramio (227).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Daulatabad%2C_Aurangabad_-_panoramio_%28227%29.jpg/1280px-Daulatabad%2C_Aurangabad_-_panoramio_%28227%29.jpg"
+  width: 1280
+  height: 852
+  credit: "Udaykumar PR"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Daulatabad,_Aurangabad_-_panoramio_(227).jpg"
+  taken: "2013-08"
+- file: "Aurangabad - Daulatabad Fort (95).JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Aurangabad_-_Daulatabad_Fort_%2895%29.JPG/1280px-Aurangabad_-_Daulatabad_Fort_%2895%29.JPG"
+  width: 1280
+  height: 960
+  credit: "Jonathanawhite at English Wikipedia"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Aurangabad_-_Daulatabad_Fort_(95).JPG"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Aurangabad_-_Daulatabad_Fort_(95).JPG"
+- file: "Daulatabad Fort Geography.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Daulatabad_Fort_Geography.jpg/1280px-Daulatabad_Fort_Geography.jpg"
+  width: 1280
+  height: 853
+  credit: "VA Photography"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Daulatabad_Fort_Geography.jpg"
+  taken: "2016-08"

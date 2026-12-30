@@ -1,0 +1,14 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '168'
+kind: 'fort'
+notable: false
+location: [18.32203, 72.93263]
+locationAccuracy: 'close'
+summit: 'pin'
+wikidata: 'Q7123842'
+wikipedia: 'https://en.wikipedia.org/wiki/Padmadurg'
+commons: 'Padmadurg'
+plan:
+  outline: 'way/19798559'
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

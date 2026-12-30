@@ -1,0 +1,12 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Salotafort.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Salotafort.JPG/1280px-Salotafort.JPG"
+  width: 1280
+  height: 960
+  credit: "Ccmarathe at English Wikipedia"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Salotafort.JPG"
+  taken: "2015-12"

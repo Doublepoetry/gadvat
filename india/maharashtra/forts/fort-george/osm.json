@@ -1,0 +1,78 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Koli Nagar",
+   "mr": null,
+   "m": 3040,
+   "dir": "S"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 90,
+   "dir": "S"
+  },
+  "pathsKm": 25.3,
+  "pathToTop": true,
+  "outline": [
+   [72.83842, 18.94135],
+   [72.83861, 18.94133],
+   [72.83857, 18.94115],
+   [72.83853, 18.94115],
+   [72.83851, 18.94103],
+   [72.83846, 18.94104],
+   [72.83848, 18.94115],
+   [72.8384, 18.94116],
+   [72.83842, 18.94135]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Mumbai CSMT",
+   "mr": "मुंबई सीएसएमटी",
+   "hi": "मुंबई सीएसएमटी",
+   "osm": "node/12176277888",
+   "km": 0
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 17
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.83657, 18.94008],
+   "ele": 20,
+   "match": "pin"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city": "Mumbai",
+  "city_district": "Mumbai Zone 1",
+  "country": "India",
+  "country_code": "in",
+  "historic": "Bombay Fort Wall Remnant",
+  "neighbourhood": "Ballard Estate",
+  "postcode": "400001",
+  "road": "P D Mello Road",
+  "state": "Maharashtra",
+  "state_district": "Mumbai City District",
+  "suburb": "Fort"
+ }
+}

@@ -1,117 +1,59 @@
-short:
-  water:
-    text: 'Freshwater wells on the fort'
-    textMr: 'गडावर गोड्या पाण्याच्या विहिरी'
-    textHi: 'किले पर मीठे पानी के कुएँ'
-  stay:
-    text: 'No place to stay on the fort'
-    textMr: 'गडावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की जगह नहीं'
-  reach:
-    text: 'ST bus to Arnala, then only by boat'
-    textMr: 'अर्नाळ्यापर्यंत एसटी, पुढे फक्त बोट'
-    textHi: 'अर्नाळा तक एसटी, आगे सिर्फ़ नाव'
-water:
-  - at: 'top'
-    text: 'The wells on the fort have fresh water.'
-    textMr: 'गडावर गोड्या पाण्याच्या विहिरी आहेत.'
-    textHi: 'गढ़ पर मीठे पानी के कुएँ हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort', checked: '2026-12-24' }
-      - { url: 'https://palghar.gov.in/en/tourist-place/arnala-fort/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food is available on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://palghar.gov.in/en/tourist-place/arnala-fort/', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'ST buses and municipal buses run from Virar to Arnala.'
-    textMr: 'विरारहून अर्नाळ्यासाठी एसटी बस आणि पालिकेच्या बस आहेत.'
-    textHi: 'विरार से अर्नाळा के लिए एसटी बसें और नगरपालिका की बसें हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Auto-rickshaws run from Virar station to Arnala village.'
-    textMr: 'विरार स्थानकाहून अर्नाळा गावासाठी रिक्षा मिळतात.'
-    textHi: 'विरार स्टेशन से अर्नाळा गाँव के लिए रिक्शा मिलते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/arnala/', checked: '2026-12-24' }
-  - by: 'boat'
-    text: 'The fort is reached only by boat from the Arnala shore; the crossing takes 5 to 10 minutes.'
-    textMr: 'किल्ल्यावर अर्नाळा किनाऱ्यावरून फक्त बोटीनेच जाता येते; बोटीने 5 ते 10 मिनिटे लागतात.'
-    textHi: 'किले तक अर्नाळा के किनारे से केवल नाव से ही जा सकते हैं; नाव से 5 से 10 मिनट लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort', checked: '2026-12-24' }
-  - by: 'boat'
-    text: 'The island has no jetty, so people walk between the boat and the shore.'
-    textMr: 'बेटावर जेटी नाही, त्यामुळे बोट आणि किनारा यांमध्ये चालत जावे लागते.'
-    textHi: 'टापू पर जेटी नहीं है, इसलिए नाव और किनारे के बीच पैदल चलना पड़ता है.'
-    sources:
-      - { url: 'https://durgbharari.in/arnala/', checked: '2026-12-24' }
-station:
-  - text: 'Virar on the Western Railway; Arnala is about 10 km from the station.'
-    textMr: 'पश्चिम रेल्वेवरील विरार; स्थानकापासून अर्नाळा सुमारे 10 किमी.'
-    textHi: 'पश्चिम रेलवे का विरार; स्टेशन से अर्नाळा लगभग 10 किमी.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort', checked: '2026-12-24' }
-      - { url: 'https://palghar.gov.in/en/tourist-place/arnala-fort/', checked: '2026-12-24' }
-walk:
-  - hours: [0.17, 0.17]
-    covers: 'one way'
-    text: 'From Arnala village to the jetty, 10 minutes on foot.'
-    textMr: 'अर्नाळा गावातून जेटीपर्यंत चालत 10 मिनिटे लागतात.'
-    textHi: 'अर्नाळा गाँव से जेटी तक पैदल 10 मिनट लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'access'
-    text: 'The Marathi Trekshitiz page says boats run from 6 am to 7 pm. Its English page and Durgbharari say 6 am to 12.30 pm and 4 pm to 7 pm. None of them gives a date.'
-    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार बोटी सकाळी 6 ते संध्याकाळी 7 चालतात. त्याच्या इंग्रजी पानानुसार आणि दुर्गभरारीनुसार सकाळी 6 ते दुपारी 12.30 आणि दुपारी 4 ते संध्याकाळी 7. कोणीही तारीख दिलेली नाही.'
-    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार नावें सुबह 6 से शाम 7 तक चलती हैं. उसके अंग्रेज़ी पन्ने और दुर्गभरारी के अनुसार सुबह 6 से दोपहर 12.30 और शाम 4 से 7 तक. किसी ने तारीख नहीं दी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/arnala/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'food base', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://palghar.gov.in/en/tourist-place/arnala-fort/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://palghar.gov.in/en/tourist-place/arnala-fort/'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/arnala/'
+    checked: '2026-12-24'
+How to reach / By boat:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort'
+    checked: '2026-12-24'
+How to reach / By boat (2):
+  - url: 'https://durgbharari.in/arnala/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://palghar.gov.in/en/tourist-place/arnala-fort/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort'
+Where sources disagree / Rules and closures:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Arnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Arnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/arnala/'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'
+place.yaml / plan.outline:
+  - note: OpenStreetMap's city wall

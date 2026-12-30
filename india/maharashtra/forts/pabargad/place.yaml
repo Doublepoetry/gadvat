@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '166'
+kind: 'fort'
+notable: false
+location: [19.51363, 73.7783]
+locationAccuracy: 'close'
+wikidata: 'Q13118675'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Pabargad'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

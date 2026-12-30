@@ -1,0 +1,48 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Sakharkherda",
+   "mr": "साखरखेर्डा",
+   "m": 30,
+   "dir": "NE"
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Khamgaon",
+   "osm": "node/1069082556",
+   "km": 59
+  },
+  "airport": {
+   "name": "Chhatrapati Sambhajinagar Airport",
+   "mr": "छत्रपती संभाजीनगर विमानतळ",
+   "hi": "छत्रपती संभाजीनगर विमानक्षेत्र",
+   "iata": "IXU",
+   "osm": "way/120132718",
+   "km": 111
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [76.39762, 20.20331],
+   "ele": 590,
+   "match": "pin"
+  },
+  "ways": [
+   "sakharkherda"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Sindkhed Raja",
+  "postcode": "443202",
+  "road": "SH173",
+  "state": "Maharashtra",
+  "state_district": "Buldhana District",
+  "village": "Sakharkherda"
+ }
+}

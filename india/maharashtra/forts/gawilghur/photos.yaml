@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Gavilgad4.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Gavilgad4.jpg/1280px-Gavilgad4.jpg"
+  width: 1280
+  height: 718
+  credit: "Hrishikesh Mahajan"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Gavilgad4.jpg"
+  taken: "2008-02"
+- file: "Gavilgad3.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Gavilgad3.jpg/1280px-Gavilgad3.jpg"
+  width: 1280
+  height: 718
+  credit: "Hrishikesh Mahajan"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Gavilgad3.jpg"
+  taken: "2008-02"
+- file: "Gavligad2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Gavligad2.jpg/1280px-Gavligad2.jpg"
+  width: 1280
+  height: 718
+  credit: "Hrishikesh Mahajan"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Gavligad2.jpg"
+  taken: "2008-02"
+- file: "Gavilgad1.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Gavilgad1.jpg"
+  width: 1280
+  height: 719
+  credit: "Hrishikesh Mahajan"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Gavilgad1.jpg"
+  taken: "2008-02"
+- file: "Assault of Fort Gawilghur by Jean Duplessis-Bertaux.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/b/b6/Assault_of_Fort_Gawilghur_by_Jean_Duplessis-Bertaux.jpg"
+  width: 1280
+  height: 873
+  credit: "Jean Duplessis-Bertaux"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Assault_of_Fort_Gawilghur_by_Jean_Duplessis-Bertaux.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Assault_of_Fort_Gawilghur_by_Jean_Duplessis-Bertaux.jpg"
+  taken: "1817"

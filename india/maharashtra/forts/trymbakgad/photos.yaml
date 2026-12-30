@@ -1,0 +1,42 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Bhandardurg Trek in Nashik.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Bhandardurg_Trek_in_Nashik.jpg/1280px-Bhandardurg_Trek_in_Nashik.jpg"
+  width: 1280
+  height: 960
+  credit: "Dhanwantpatil1699"
+  license: "CC BY 4.0"
+  licenseCode: "cc-by-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bhandardurg_Trek_in_Nashik.jpg"
+  taken: "2025-05"
+- file: "Lord Hanuman Stone Image.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Lord_Hanuman_Stone_Image.jpg/1280px-Lord_Hanuman_Stone_Image.jpg"
+  width: 1280
+  height: 1707
+  credit: "Dhanwantpatil1699"
+  license: "CC BY 4.0"
+  licenseCode: "cc-by-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Lord_Hanuman_Stone_Image.jpg"
+  taken: "2025-05"
+- file: "Bhandardurg Fort Water Tank.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Bhandardurg_Fort_Water_Tank.jpg/1280px-Bhandardurg_Fort_Water_Tank.jpg"
+  width: 1280
+  height: 960
+  credit: "Dhanwantpatil1699"
+  license: "CC BY 4.0"
+  licenseCode: "cc-by-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bhandardurg_Fort_Water_Tank.jpg"
+  taken: "2025-05"
+- file: "Bhandardurg - Trymbakgad.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Bhandardurg_-_Trymbakgad.jpg/1280px-Bhandardurg_-_Trymbakgad.jpg"
+  width: 1280
+  height: 720
+  credit: "Dhanwantpatil1699"
+  license: "CC BY 4.0"
+  licenseCode: "cc-by-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bhandardurg_-_Trymbakgad.jpg"
+  taken: "2025-05"

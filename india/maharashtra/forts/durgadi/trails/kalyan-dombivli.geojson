@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Kalyan-Dombivli",
+     "mr": "कल्याण-डोंबिवली",
+     "ll": [73.11844, 19.24509],
+     "ele": 15,
+     "away": 1320
+    },
+    "km": 0.1,
+    "climb": 5,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [15, 20],
+    "bus": {
+     "name": "Kalyan Bus Stand",
+     "mr": null,
+     "km": 1.6
+    },
+    "rail": {
+     "name": "Kalyan Junction",
+     "mr": "कल्याण जंक्शन",
+     "km": 1.7
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.11844, 19.24509],
+     [73.1184, 19.24557]
+    ]
+   }
+  }
+ ]
+}

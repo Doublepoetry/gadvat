@@ -1,0 +1,52 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Tinvira",
+   "mr": "तिनवीरा",
+   "m": 4350,
+   "dir": "N"
+  },
+  "pathsKm": 7.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kasu",
+   "osm": "node/6166853068",
+   "km": 13
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 39
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.95895, 18.65504],
+   "ele": 401,
+   "match": "name"
+  },
+  "ways": [
+   "talavli",
+   "talavli-2"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Alibag Taluka",
+  "historic": "Sagargad Fort",
+  "postcode": "402204",
+  "road": "SH90",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "village": "Navedar Beli"
+ }
+}

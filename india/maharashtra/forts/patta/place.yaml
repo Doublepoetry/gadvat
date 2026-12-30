@@ -1,0 +1,10 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '177'
+kind: 'fort'
+notable: false
+location: [19.70318, 73.83943]
+locationAccuracy: 'close'
+wikidata: 'Q14917566'
+wikipedia: 'https://en.wikipedia.org/wiki/Patta_Fort'
+commons: 'Patta Fort'
+startNames: [[null, 'Pattawadi', 'पट्टावाडी']]

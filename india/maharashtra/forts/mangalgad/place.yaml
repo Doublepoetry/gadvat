@@ -1,0 +1,13 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '140'
+kind: 'fort'
+notable: false
+location: [18.05114, 73.57937]
+locationAccuracy: 'approx'
+wikidata: 'Q6748699'
+wikipedia: 'https://en.wikipedia.org/wiki/Mangalgad'
+commons: 'Mangalgad'
+filename: '140-mangalgadkangori-fort.md'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

@@ -1,0 +1,10 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '288'
+kind: 'trek'
+notable: false
+location: [18.50963, 73.42515]
+locationAccuracy: 'close'
+wikidata: 'Q136522668'
+commons: 'Andharban'
+plan:
+  features: ['way/680526932', 'node/10738822445']

@@ -1,0 +1,10 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '062'
+kind: 'fort'
+notable: false
+location: [16.54451, 73.81605]
+locationAccuracy: 'close'
+wikidata: 'Q24910495'
+wikipedia: 'https://en.wikipedia.org/wiki/Gagangad'
+plan:
+  outline: 'way/1019486640'

@@ -1,0 +1,47 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "pathsKm": 3.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Umroli",
+   "mr": "उमरोळी",
+   "osm": "node/1149274390",
+   "km": 6
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 75
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.8146, 19.76035],
+   "ele": 319,
+   "match": "pin"
+  },
+  "ways": [
+   "baripada"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Palghar Subdistrict",
+  "historic": "Asaavagad Fort",
+  "postcode": "401405",
+  "road": "SH32",
+  "state": "Maharashtra",
+  "state_district": "Palghar",
+  "suburb": "Tata Housing",
+  "town": "Boisar"
+ }
+}

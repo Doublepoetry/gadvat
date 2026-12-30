@@ -1,110 +1,36 @@
-short:
-  water:
-    text: 'No water on top'
-    textMr: 'गडावर पाणी नाही'
-    textHi: 'किले पर पानी नहीं'
-  stay:
-    text: 'Lodging in Velneshwar and Hedvi'
-    textMr: 'वेळणेश्वर आणि हेदवी येथे सोय'
-    textHi: 'वेलणेश्वर और हेदवी में व्यवस्था'
-  reach:
-    text: 'ST bus to Narvan, then rickshaw 6 km'
-    textMr: 'एसटीने नरवण, मग रिक्षाने 6 किमी'
-    textHi: 'एसटी से नरवण, फिर रिक्शा से 6 किमी'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no water on the fort.'
-    textMr: 'किल्ल्यावर पाणी नाही.'
-    textHi: 'किले पर पानी नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [11, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'base'
-    text: 'Meals are available at Velneshwar and Hedvi.'
-    textMr: 'जेवणाची सोय वेळणेश्वर आणि हेदवी येथे आहे.'
-    textHi: 'खाने की व्यवस्था वेलणेश्वर और हेदवी में है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'base'
-    text: 'Lodging is available at Velneshwar and Hedvi.'
-    textMr: 'राहण्याची सोय वेळणेश्वर आणि हेदवी येथे आहे.'
-    textHi: 'ठहरने की व्यवस्था वेलणेश्वर और हेदवी में है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: 'Drive Chiplun, Shringartali, Tavsal; the bastion is on the right as the road drops to Tavsal jetty.'
-    textMr: 'चिपळूण - शृंगारतळी - तवसाळ असे यावे; तवसाळ जेट्टीकडे घाट उतरताना उजवीकडे किल्ल्याचा बुरूज दिसतो.'
-    textHi: 'चिपलूण - शृंगारतली - तवसाल होकर आएँ; तवसाल जेट्टी की ओर घाट उतरते समय दाईं ओर किले का बुर्ज दिखता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vijaygad/', checked: '2026-12-24' }
-  - by: 'boat'
-    text: 'From Jaigad a boat, which also carries cars, crosses the creek to Tavsal; the fort is 1 km from Tavsal jetty.'
-    textMr: 'जयगडहून बोटीने, गाडीसह, खाडी ओलांडून तवसाळला येता येते; तवसाळ जेट्टीपासून किल्ला 1 किमी आहे.'
-    textHi: 'जयगढ़ से नाव से, गाड़ी समेत, खाड़ी पार कर तवसाल आ सकते हैं; तवसाल जेट्टी से किला 1 किमी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'ST buses run every hour from Guhagar to Narvan.'
-    textMr: 'गुहागर ते नरवण दर तासाला एसटी बस आहेत.'
-    textHi: 'गुहागर से नरवण के लिए हर घंटे एसटी बस है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'From Narvan a rickshaw covers the 6 km to the bastion on the Tavsal jetty road.'
-    textMr: 'नरवणहून रिक्षाने तवसाळ जेट्टीच्या रस्त्यावरील बुरुजापर्यंत 6 किमी जाता येते.'
-    textHi: 'नरवण से रिक्शा से तवसाल जेट्टी की सड़क पर बने बुर्ज तक 6 किमी जा सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort',
-          checked: '2026-12-24'
-        }
-notFound:
-  [
-    'water way',
-    'rope',
-    'guide',
-    'access',
-    'food top',
-    'stay top',
-    'station',
-    'airport',
-    'signal',
-    'walk'
-  ]
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/vijaygad/'
+    quote: 'The exact date and builder of Vijaygad are unknown, but its construction predates Shivaji'
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vijaygad/'
+    checked: '2026-12-24'
+How to reach / By boat:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vijaygad-fort'
+    checked: '2026-12-24'

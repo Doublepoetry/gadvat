@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Main Entrance, Naldurg fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Main_Entrance%2C_Naldurg_fort.jpg/1280px-Main_Entrance%2C_Naldurg_fort.jpg"
+  width: 1280
+  height: 1707
+  credit: "Damitr"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Main_Entrance,_Naldurg_fort.jpg"
+  taken: "2006-10"
+- file: "View from top of Upali Buruj, Naldurg fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/View_from_top_of_Upali_Buruj%2C_Naldurg_fort.jpg/1280px-View_from_top_of_Upali_Buruj%2C_Naldurg_fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Damitr"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:View_from_top_of_Upali_Buruj,_Naldurg_fort.jpg"
+  taken: "2006-10"
+- file: "Inner reservoir with fortifications, Naldurg fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Inner_reservoir_with_fortifications%2C_Naldurg_fort.jpg/1280px-Inner_reservoir_with_fortifications%2C_Naldurg_fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Damitr"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Inner_reservoir_with_fortifications,_Naldurg_fort.jpg"
+  taken: "2006-10"
+- file: "Naldurga Fort.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Naldurga_Fort.JPG/1280px-Naldurga_Fort.JPG"
+  width: 1280
+  height: 960
+  credit: "Upadhye Guruji"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Naldurga_Fort.JPG"
+  taken: "2008-01"
+- file: "Main Entrance detail, Naldurg fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Main_Entrance_detail%2C_Naldurg_fort.jpg/1280px-Main_Entrance_detail%2C_Naldurg_fort.jpg"
+  width: 1280
+  height: 1707
+  credit: "Damitr"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Main_Entrance_detail,_Naldurg_fort.jpg"
+  taken: "2006-10"

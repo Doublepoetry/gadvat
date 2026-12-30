@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Pune ShaniwarWada DelhiGate.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Pune_ShaniwarWada_DelhiGate.jpg/1280px-Pune_ShaniwarWada_DelhiGate.jpg"
+  width: 1280
+  height: 1689
+  credit: "No machine-readable author provided. QuartierLatin1968 assumed (based on copyright claims)."
+  license: "CC BY 2.5"
+  licenseCode: "cc-by-2.5"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.5"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Pune_ShaniwarWada_DelhiGate.jpg"
+  taken: "2005-11"
+- file: "Front view of Shaniwar Wada illuminated.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Front_view_of_Shaniwar_Wada_illuminated.jpg/1280px-Front_view_of_Shaniwar_Wada_illuminated.jpg"
+  width: 1280
+  height: 960
+  credit: "DesiBoy101"
+  license: "CC BY 4.0"
+  licenseCode: "cc-by-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Front_view_of_Shaniwar_Wada_illuminated.jpg"
+  taken: "2024-08"
+- file: "The entrance of Shaniwar Wada..JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/The_entrance_of_Shaniwar_Wada..JPG/1280px-The_entrance_of_Shaniwar_Wada..JPG"
+  width: 1280
+  height: 853
+  credit: "Aakash.gautam"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:The_entrance_of_Shaniwar_Wada..JPG"
+  taken: "2012-08"
+- file: "Statue of Bajirao I.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Statue_of_Bajirao_I.jpg/1280px-Statue_of_Bajirao_I.jpg"
+  width: 1280
+  height: 853
+  credit: "Aakash.gautam"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Statue_of_Bajirao_I.jpg"
+  taken: "2012-08"
+- file: "SHANIWAR WADA.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/SHANIWAR_WADA.jpg/1280px-SHANIWAR_WADA.jpg"
+  width: 1280
+  height: 853
+  credit: "Haripriya 12"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:SHANIWAR_WADA.jpg"
+  taken: "2016-09"

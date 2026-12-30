@@ -1,101 +1,44 @@
-short:
-  water:
-    text: 'No drinking water in the fort'
-    textMr: 'किल्ल्यात पिण्याचे पाणी नाही'
-    textHi: 'किले में पीने का पानी नहीं'
-  stay:
-    text: 'Lodging in Ahilyanagar city'
-    textMr: 'अहिल्यानगर शहरात राहण्याची सोय'
-    textHi: 'अहिल्यानगर शहर में ठहरने की जगह'
-  access:
-    text: 'Photo ID needed, open 9 am to 5 pm'
-    textMr: 'फोटो ओळखपत्र लागते, सकाळी 9 ते सायं. 5'
-    textHi: 'फोटो पहचान पत्र ज़रूरी, सुबह 9 से शाम 5'
-  reach:
-    text: 'ST bus to Nagar, then bus or rickshaw'
-    textMr: 'नगरपर्यंत एसटी, पुढे बस किंवा रिक्षा'
-    textHi: 'नगर तक एसटी, आगे बस या रिक्शा'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water inside the fort.'
-    textMr: 'किल्ल्यात पिण्याच्या पाण्याची सोय नाही.'
-    textHi: 'किले के अंदर पीने के पानी की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nagar', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nagar', checked: '2026-12-24' }
-access:
-  - kind: 'hours'
-    text: 'The army holds the fort and lets visitors in only from 9 am to 5 pm.'
-    textMr: 'किल्ला लष्कराच्या ताब्यात आहे आणि तो फक्त सकाळी 9 ते संध्याकाळी 5 या वेळेत पाहता येतो.'
-    textHi: 'किला सेना के कब्ज़े में है और केवल सुबह 9 से शाम 5 बजे तक देखा जा सकता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nagar', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/nagar-fort/', checked: '2026-12-24' }
-  - kind: 'rule'
-    text: 'Visitors may walk only on the ramparts; the ways down into the fort are fenced off.'
-    textMr: 'किल्ला फक्त तटबंदीवरून पाहता येतो; आत उतरणारे मार्ग कुंपण घालून बंद केले आहेत.'
-    textHi: 'किला केवल परकोटे पर चलकर देखा जा सकता है; अंदर उतरने वाले रास्ते बाड़ लगाकर बंद हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/nagar-fort/', checked: '2026-12-24' }
-  - kind: 'rule'
-    text: 'A photo identity card issued by the state or central government is needed to enter.'
-    textMr: 'प्रवेशासाठी राज्य किंवा केंद्र सरकारने दिलेले फोटो ओळखपत्र जवळ असणे आवश्यक आहे.'
-    textHi: 'प्रवेश के लिए राज्य या केंद्र सरकार का दिया हुआ फोटो पहचान पत्र साथ होना ज़रूरी है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nagar', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/nagar-fort/', checked: '2026-12-24' }
-  - kind: 'fee'
-    text: 'A visitor in May 2016 found no entry fee.'
-    textMr: 'मे 2016 मध्ये गेलेल्या पर्यटकाला प्रवेश शुल्क लागले नाही.'
-    textHi: 'मई 2016 में गए एक पर्यटक को प्रवेश शुल्क नहीं देना पड़ा.'
-    sources:
-      - {
-          url: 'https://merwynsrucksack.blogspot.com/2016/05/ahmednagar-fort-in-ahmednagar.html',
-          checked: '2026-12-24'
-        }
-food:
-  - at: 'base'
-    text: 'Meals are available in Ahilyanagar city.'
-    textMr: 'अहिल्यानगर शहरात जेवणाची सोय आहे.'
-    textHi: 'अहिल्यानगर शहर में भोजन की व्यवस्था है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nagar', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'Lodging is available in Ahilyanagar city.'
-    textMr: 'अहिल्यानगर शहरात राहण्याची सोय आहे.'
-    textHi: 'अहिल्यानगर शहर में ठहरने की व्यवस्था है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nagar', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'State buses run to Nagar from all major cities of Maharashtra; the fort is 2 km from the bus stand on the Nagar to Nanded road.'
-    textMr: 'महाराष्ट्रातील सर्व महत्त्वाच्या शहरांतून नगरसाठी एसटी बस आहेत; किल्ला नगर-नांदेड रस्त्यावर एसटी स्थानकापासून 2 किमीवर आहे.'
-    textHi: 'महाराष्ट्र के सभी प्रमुख शहरों से नगर के लिए एसटी बसें हैं; किला नगर-नांदेड सड़क पर एसटी स्टैंड से 2 किमी दूर है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nagar', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Auto-rickshaws and buses run to the fort gate.'
-    textMr: 'किल्ल्याच्या दरवाजापर्यंत रिक्षा आणि बस मिळतात.'
-    textHi: 'किले के दरवाज़े तक ऑटो रिक्शा और बसें मिलती हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/nagar-fort/', checked: '2026-12-24' }
-station:
-  - text: 'Ahmednagar station on the Manmad to Daund line is about 5 km from the fort.'
-    textMr: 'मनमाड-दौंड मार्गावरील अहमदनगर स्थानक किल्ल्यापासून सुमारे 5 किमीवर आहे.'
-    textHi: 'मनमाड-दौंड लाइन का अहमदनगर स्टेशन किले से लगभग 5 किमी दूर है.'
-    sources:
-      - { url: 'https://durgbharari.in/nagar-fort/', checked: '2026-12-24' }
-walk:
-  - hours: [2, 2]
-    covers: 'whole route'
-    text: 'A round of the ramparts takes about 2 hours.'
-    textMr: 'तटबंदीवरून पूर्ण फेरी मारायला सुमारे 2 तास लागतात.'
-    textHi: 'परकोटे का पूरा चक्कर लगाने में लगभग 2 घंटे लगते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/nagar-fort/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'food top', 'stay top', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nagar'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nagar'
+    checked: '2026-12-24'
+Rules and closures / Hours:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nagar'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/nagar-fort/'
+    checked: '2026-12-24'
+Rules and closures / Rule:
+  - url: 'https://durgbharari.in/nagar-fort/'
+    checked: '2026-12-24'
+Rules and closures / Rule (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nagar'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/nagar-fort/'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://merwynsrucksack.blogspot.com/2016/05/ahmednagar-fort-in-ahmednagar.html'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nagar'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nagar'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nagar'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://durgbharari.in/nagar-fort/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://durgbharari.in/nagar-fort/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://durgbharari.in/nagar-fort/'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'where the road from the west gate ends inside the walls, on OpenStreetMap and Esri World Imagery'

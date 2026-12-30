@@ -1,0 +1,68 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [17.97341, 73.04245],
+  "osm": "node/8329493609"
+ },
+ "around": {
+  "village": {
+   "name": "Killawadi",
+   "mr": "किल्लावाडी",
+   "m": 260,
+   "dir": "E"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 1330,
+   "dir": "SW"
+  },
+  "pathsKm": 2.7
+ },
+ "nearest": {
+  "station": {
+   "name": "Veer",
+   "hi": "वीर",
+   "osm": "node/4518506289",
+   "km": 34
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 113
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.04245, 17.97341],
+   "ele": 137,
+   "match": "name"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Killawadi",
+    "mr": "किल्लावाडी",
+    "ll": [73.04482, 17.97413],
+    "ele": 129
+   },
+   "at": [73.04258, 17.97355]
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mandangad Taluka",
+  "hamlet": "Boudhawadi",
+  "historic": "Bankot Fort",
+  "road": "Umaroli Bankot killa Road",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri",
+  "village": "Gudeghar"
+ }
+}

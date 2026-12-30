@@ -1,0 +1,32 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Vairatgad from Bhuinj 01.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Vairatgad_from_Bhuinj_01.jpg/1280px-Vairatgad_from_Bhuinj_01.jpg"
+  width: 1280
+  height: 960
+  credit: "Pratishkhedekar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vairatgad_from_Bhuinj_01.jpg"
+  taken: "2021-08"
+- file: "Vairatgad from Bhuinj 02.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Vairatgad_from_Bhuinj_02.jpg/1280px-Vairatgad_from_Bhuinj_02.jpg"
+  width: 1280
+  height: 960
+  credit: "Pratishkhedekar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vairatgad_from_Bhuinj_02.jpg"
+  taken: "2021-08"
+- file: "Vairatgad from Bhuinj 03.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Vairatgad_from_Bhuinj_03.jpg/1280px-Vairatgad_from_Bhuinj_03.jpg"
+  width: 1280
+  height: 960
+  credit: "Pratishkhedekar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vairatgad_from_Bhuinj_03.jpg"
+  taken: "2021-08"

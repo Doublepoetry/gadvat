@@ -1,0 +1,43 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "pathsKm": 2.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Chinchpada",
+   "osm": "node/5055628531",
+   "km": 49
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 88
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.2218, 20.85184],
+   "ele": 1065,
+   "match": "pin"
+  },
+  "ways": [
+   "wadi-pisol"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Baglan Taluka",
+  "historic": "Nandin fort",
+  "postcode": "423303",
+  "road": "ODR5",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Jaikhed"
+ }
+}

@@ -1,0 +1,11 @@
+# How this way is put together, by hand. The trail job reads it and writes kandhar.geojson.
+# OSM maps no way in: from the village road at the north tip, over the causeway across the moat to
+# the round outwork at the entrance, on Esri World Imagery. The moat rings the rest of the fort
+id: kandhar
+osm: []
+traced:
+  - [18.87539, 77.2015]
+  - [18.87522, 77.20153]
+  - [18.87501, 77.20153]
+  - [18.87488, 77.20156]
+  - [18.8748, 77.20158]

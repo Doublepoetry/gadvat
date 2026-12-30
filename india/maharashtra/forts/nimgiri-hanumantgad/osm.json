@@ -1,0 +1,67 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Umberwadi",
+   "mr": null,
+   "m": 650,
+   "dir": "NW"
+  },
+  "onFort": [
+   {
+    "name": "Maruti Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.77349, 19.29198]
+   },
+   {
+    "name": "Veergahl",
+    "mr": null,
+    "kind": "Stone",
+    "ll": [73.7734, 19.29196]
+   }
+  ],
+  "pathsKm": 40.2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Igatpuri",
+   "mr": "इगतपुरी",
+   "hi": "इगतपुरी",
+   "osm": "node/4763212767",
+   "km": 50
+  },
+  "airport": {
+   "name": "Shirdi Airport",
+   "iata": "SAG",
+   "osm": "way/477866775",
+   "km": 77
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.77328, 19.29524],
+   "ele": 1087,
+   "match": "pin"
+  },
+  "ways": [
+   "khandichiwadi",
+   "talmachiwadi",
+   "pethchiwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Junnar",
+  "hamlet": "Umberwadi",
+  "historic": "Nimgiri Fort",
+  "road": "Hanumantgad and Nimgiri fort",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "village": "Khandichiwadi"
+ }
+}

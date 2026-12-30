@@ -1,0 +1,104 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "bus": {
+   "name": "Father Agnel Ashram",
+   "mr": null,
+   "m": 290,
+   "dir": "N"
+  },
+  "onFort": [
+   {
+    "name": "Bandra Fort",
+    "mr": null,
+    "kind": "Ruins",
+    "ll": [72.81861, 19.04206]
+   }
+  ],
+  "pathsKm": 19.3,
+  "pathToTop": true,
+  "outline": [
+   [72.81849, 19.04193],
+   [72.8184, 19.04199],
+   [72.8183, 19.04188],
+   [72.81818, 19.04185],
+   [72.81822, 19.04171],
+   [72.81833, 19.04174],
+   [72.81836, 19.04181],
+   [72.81862, 19.0419],
+   [72.81884, 19.04203],
+   [72.81876, 19.04204],
+   [72.81849, 19.04193]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [
+    {
+     "k": "ruins",
+     "ll": [72.81861, 19.04206]
+    }
+   ],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Bandra",
+   "mr": "वांद्रे",
+   "hi": "बांद्रा",
+   "osm": "node/2630075000",
+   "km": 3
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 7
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.81861, 19.04206],
+   "ele": 4,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Mumbai",
+    "mr": "मुंबई",
+    "ll": [72.81863, 19.04186],
+    "ele": 4
+   },
+   "at": [72.81863, 19.04186],
+   "bus": {
+    "name": "Father Agnel Ashram",
+    "mr": null,
+    "km": 0.3
+   },
+   "rail": {
+    "name": "Bandra",
+    "mr": "वांद्रे",
+    "km": 2.7
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city": "Mumbai",
+  "city_district": "Mumbai Zone 3",
+  "country": "India",
+  "country_code": "in",
+  "historic": "Bandra Fort",
+  "neighbourhood": "Land's End",
+  "postcode": "400035",
+  "road": "Land's End Promenade",
+  "state": "Maharashtra",
+  "state_district": "Mumbai Suburban District",
+  "suburb": "H/W Ward"
+ }
+}

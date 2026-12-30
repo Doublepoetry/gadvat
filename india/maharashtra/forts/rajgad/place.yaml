@@ -1,0 +1,45 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '190'
+kind: 'fort'
+notable: false
+location: [18.246, 73.682]
+locationAccuracy: 'close'
+summit: [18.24576, 73.68217]
+wikidata: 'Q7286112'
+wikipedia: 'https://en.wikipedia.org/wiki/Rajgad'
+commons: 'Rajgad Fort'
+plan:
+  outline: 'way/20000000243'
+  features:
+    [
+      'node/13299455335',
+      'way/1056222957',
+      'way/1056222953',
+      'way/1056222952',
+      'way/1056222956',
+      'node/12875048042',
+      'node/12875048043',
+      'node/9717368766',
+      'node/14251347888',
+      'way/1056222954',
+      'way/1450009803',
+      'way/1450009809'
+    ]
+  paths:
+    [
+      'way/1151105637',
+      'way/772034047',
+      'way/868208162',
+      'way/1530537234',
+      'way/1565104363',
+      'way/1151102843',
+      'way/1450009813',
+      'way/1450009815',
+      'way/897141529',
+      'way/1390919395',
+      'way/772034048'
+    ]
+  machis:
+    padmavati-machi: [18.25143, 73.68382]
+    suvela-machi: [18.24076, 73.69416]
+    sanjivani-machi: [18.24, 73.6715]

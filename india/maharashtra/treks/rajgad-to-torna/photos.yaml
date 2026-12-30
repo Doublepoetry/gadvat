@@ -1,0 +1,32 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Way to Rajgad from Torna.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Way_to_Rajgad_from_Torna.jpg/1280px-Way_to_Rajgad_from_Torna.jpg"
+  width: 1280
+  height: 720
+  credit: "Sopan Patil"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Way_to_Rajgad_from_Torna.jpg"
+  taken: "2017-06"
+- file: "Torna fort view from Rajgad.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Torna_fort_view_from_Rajgad.jpg/1280px-Torna_fort_view_from_Rajgad.jpg"
+  width: 1280
+  height: 853
+  credit: "Tokendra"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Torna_fort_view_from_Rajgad.jpg"
+  taken: "2016-05"
+- file: "Western Ghats Rajgad view from Torna fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Western_Ghats_Rajgad_view_from_Torna_fort.jpg/1280px-Western_Ghats_Rajgad_view_from_Torna_fort.jpg"
+  width: 1280
+  height: 960
+  credit: "NayanaGaikwad"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Western_Ghats_Rajgad_view_from_Torna_fort.jpg"
+  taken: "2015-12"

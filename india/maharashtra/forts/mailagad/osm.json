@@ -1,0 +1,62 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Wadwanal",
+   "mr": null,
+   "m": 900,
+   "dir": "N"
+  },
+  "pathsKm": 4.3
+ },
+ "nearest": {
+  "station": {
+   "name": "Biswa Bridge",
+   "osm": "node/2138009505",
+   "km": 23
+  },
+  "airport": {
+   "name": "Jalgaon Airport",
+   "iata": "JLG",
+   "osm": "way/1011950712",
+   "km": 84
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [76.42346, 21.07807],
+   "ele": 556,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Wadwanal",
+    "mr": null,
+    "ll": [76.42616, 21.086],
+    "ele": 403
+   },
+   "straightKm": 0.9,
+   "km": 1.3,
+   "climb": 153,
+   "min": 30,
+   "grade": "easy",
+   "rail": {
+    "name": "Biswa Bridge",
+    "mr": null,
+    "km": 24.1
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city_district": "Raipur",
+  "country": "India",
+  "country_code": "in",
+  "county": "Jalgaon Jamod",
+  "hamlet": "Wadwanal",
+  "state": "Maharashtra",
+  "state_district": "Buldhana District"
+ }
+}

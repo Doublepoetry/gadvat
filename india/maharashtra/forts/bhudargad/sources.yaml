@@ -1,118 +1,58 @@
-short:
-  water:
-    text: 'Hand pump on top, wells not drinkable'
-    textMr: 'गडावर हातपंप, विहिरींचे पाणी पिऊ नये'
-    textHi: 'किले पर हैंडपंप, कुओं का पानी न पिएँ'
-  stay:
-    text: 'Temple on top, no lodges nearby'
-    textMr: 'गडावरील मंदिरात, जवळपास लॉज नाही'
-    textHi: 'किले के मंदिर में, आसपास लॉज नहीं'
-  reach:
-    text: 'ST bus to Peth Shivapur'
-    textMr: 'पेठशिवापूरपर्यंत एसटी'
-    textHi: 'पेठशिवापूर तक एसटी'
-water:
-  - at: 'top'
-    text: 'A hand pump behind the Bhairavnath temple gives drinking water; the wells and ponds on the fort are not fit to drink.'
-    textMr: 'भैरवनाथ मंदिरामागे पिण्याच्या पाण्याचा हातपंप आहे; गडावरील विहिरी व तलावांचे पाणी पिण्यास अयोग्य आहे.'
-    textHi: 'भैरवनाथ मंदिर के पीछे पीने के पानी का हैंडपंप है; गढ़ के कुओं और तालाबों का पानी पीने योग्य नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Bhudargad-fort', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=Bhudargad-fort', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची व्यवस्था नाही.'
-    textHi: 'गढ़ पर भोजन की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'The Bhairavnath temple on the fort is suitable for a night stay; the Shiva temple may do too.'
-    textMr: 'गडावरील भैरवनाथ मंदिर मुक्कामासाठी योग्य आहे; शिवमंदिरातही सोय होऊ शकते.'
-    textHi: 'गढ़ का भैरवनाथ मंदिर रात रुकने के लिए ठीक है; शिव मंदिर में भी रुकना हो सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bhudargad/', checked: '2026-12-24' }
-  - at: 'base'
-    has: false
-    text: 'There are no resorts or lodges nearby.'
-    textMr: 'जवळपास लॉज किंवा रिसॉर्ट नाहीत.'
-    textHi: 'आसपास कोई लॉज या रिसॉर्ट नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Bhudargad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Many state buses run from Kolhapur to Gargoti; a bus also reaches Peth Shivapur at the foot.'
-    textMr: 'कोल्हापूरहून गारगोटीला अनेक एसटी बस आहेत; पायथ्याच्या पेठशिवापूरपर्यंतही एसटी बस जाते.'
-    textHi: 'कोल्हापुर से गारगोटी के लिए कई एसटी बसें हैं; तलहटी के पेठशिवापूर तक भी एसटी बस जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bhudargad/', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'A jeep or six-seater runs from Gargoti to Pal village, 5 km away; Peth Shivapur is half an hour from Pal by vehicle.'
-    textMr: 'गारगोटीहून 5 किमीवरील पाल गावापर्यंत जीप किंवा 6 आसनी रिक्षा मिळते; पालपासून पेठशिवापूर वाहनाने अर्ध्या तासावर आहे.'
-    textHi: 'गारगोटी से 5 किमी दूर पाल गाँव तक जीप या 6 सीट वाला रिक्शा मिलता है; पाल से पेठशिवापूर वाहन से आधे घंटे पर है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Bhudargad-fort', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Bhudargad-fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'The fort is 65 km from Kolhapur via Gargoti and 12 km from Gargoti; a paved road runs from Peth Shivapur to the Bhairavnath temple on top.'
-    textMr: 'गड कोल्हापूरपासून गारगोटी मार्गे 65 किमी व गारगोटीपासून 12 किमी आहे; पेठशिवापूरहून गडावरील भैरवनाथ मंदिरापर्यंत पक्का रस्ता आहे.'
-    textHi: 'गढ़ कोल्हापुर से गारगोटी होकर 65 किमी और गारगोटी से 12 किमी है; पेठशिवापूर से गढ़ के भैरवनाथ मंदिर तक पक्की सड़क है.'
-    sources:
-      - { url: 'https://durgbharari.in/bhudargad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/bhudargad/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.5, 0.5]
-    covers: 'one way'
-    text: 'On foot from the base at Peth Shivapur to the fort, about 30 minutes.'
-    textMr: 'पायथ्याच्या पेठशिवापूरहून गडावर चालत सुमारे 30 मिनिटे.'
-    textHi: 'तलहटी के पेठशिवापूर से गढ़ तक पैदल लगभग 30 मिनट.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bhudargad/', checked: '2026-12-24' }
-  - hours: [3, 5]
-    covers: 'whole route'
-    text: 'Seeing the whole fort takes 3 to 4 hours on one page and 4 to 5 hours on another.'
-    textMr: 'संपूर्ण गड पाहण्यास एका पानानुसार 3 ते 4 तास, तर दुसऱ्यानुसार 4 ते 5 तास लागतात.'
-    textHi: 'पूरा गढ़ देखने में एक पन्ने के अनुसार 3 से 4 घंटे और दूसरे के अनुसार 4 से 5 घंटे लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bhudargad/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort'
+    quote: 'हा अजुनही चांगल्या स्थितीत असलेला गड, शिलाहार राजा भोज (दुसरा) यांने बांधला होता'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bhudargad-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bhudargad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhudargad/'
+    checked: '2026-12-24'
+'Stay / At the base, none':
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bhudargad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhudargad/'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bhudargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bhudargad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/bhudargad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhudargad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhudargad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhudargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhudargad/'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'

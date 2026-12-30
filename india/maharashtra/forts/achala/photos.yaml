@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Achal Killa.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Achal_Killa.jpg/1280px-Achal_Killa.jpg"
+  width: 1280
+  height: 720
+  credit: "Chirag1745"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Achal_Killa.jpg"
+  taken: "2018-03"
+- file: "Achal Fort Nashik.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Achal_Fort_Nashik.jpg/1280px-Achal_Fort_Nashik.jpg"
+  width: 1280
+  height: 720
+  credit: "Chirag1745"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Achal_Fort_Nashik.jpg"
+  taken: "2018-03"
+- file: "Achal Durg.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Achal_Durg.jpg/1280px-Achal_Durg.jpg"
+  width: 1280
+  height: 720
+  credit: "Chirag1745"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Achal_Durg.jpg"
+  taken: "2018-03"
+- file: "Nice Achal Killa.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Nice_Achal_Killa.jpg/1280px-Nice_Achal_Killa.jpg"
+  width: 1280
+  height: 720
+  credit: "Chirag1745"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Nice_Achal_Killa.jpg"
+  taken: "2018-03"
+- file: "Nice Achal Durg.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Nice_Achal_Durg.jpg/1280px-Nice_Achal_Durg.jpg"
+  width: 1280
+  height: 720
+  credit: "Chirag1745"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Nice_Achal_Durg.jpg"
+  taken: "2018-03"

@@ -1,0 +1,40 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "pathsKm": 8,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kadavai",
+   "osm": "node/10251610509",
+   "km": 15
+  },
+  "airport": {
+   "name": "Kolhapur Airport",
+   "iata": "KLH",
+   "osm": "way/974689352",
+   "km": 89
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.69151, 17.2264],
+   "ele": 914,
+   "match": "name"
+  },
+  "ways": [
+   "shringarpur"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Sangameshwar Taluka",
+  "road": "Prachitgad",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri"
+ }
+}

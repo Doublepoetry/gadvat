@@ -1,0 +1,60 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Khandala",
+   "mr": "खंडाळा",
+   "m": 2310,
+   "dir": "NE"
+  },
+  "onFort": [
+   {
+    "name": "Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.36127, 18.73833]
+   }
+  ],
+  "pathsKm": 18,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Khandala",
+   "mr": "खंडाळा बोगदा",
+   "hi": "खंडाला",
+   "osm": "node/533754608",
+   "km": 2
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 42
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.35951, 18.74078],
+   "ele": 736,
+   "match": "name"
+  },
+  "ways": [
+   "khandala"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mawal Subdistrict",
+  "postcode": "410300",
+  "road": "Duke's nose",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "village": "Khandala"
+ }
+}

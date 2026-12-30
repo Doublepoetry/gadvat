@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Baitulwadi Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Baitulwadi_Fort.jpg/1280px-Baitulwadi_Fort.jpg"
+  width: 1280
+  height: 853
+  credit: "Sharvarism"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Baitulwadi_Fort.jpg"
+  taken: "2024-09"
+- file: "Vetal fort.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Vetal_fort.jpg"
+  width: 1280
+  height: 960
+  credit: "प्रा.डॉ.दिलीप बिरुटे"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vetal_fort.jpg"
+  taken: "2020-01"
+- file: "वेताळगडावरील तोफ़.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/c/c1/%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B3%E0%A4%97%E0%A4%A1%E0%A4%BE%E0%A4%B5%E0%A4%B0%E0%A5%80%E0%A4%B2_%E0%A4%A4%E0%A5%8B%E0%A4%AB%E0%A4%BC.jpg"
+  width: 1280
+  height: 960
+  credit: "प्रा.डॉ.दिलीप बिरुटे"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B3%E0%A4%97%E0%A4%A1%E0%A4%BE%E0%A4%B5%E0%A4%B0%E0%A5%80%E0%A4%B2_%E0%A4%A4%E0%A5%8B%E0%A4%AB%E0%A4%BC.jpg"
+  taken: "2020-01"
+- file: "Vetalwadi Fort, Aurangabad, Maharashtra-03.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Vetalwadi_Fort%2C_Aurangabad%2C_Maharashtra-03.jpg/1280px-Vetalwadi_Fort%2C_Aurangabad%2C_Maharashtra-03.jpg"
+  width: 1280
+  height: 853
+  credit: "Biswas Dibyendu"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vetalwadi_Fort,_Aurangabad,_Maharashtra-03.jpg"
+  taken: "2025-01"
+- file: "Vetalwadi Fort, Aurangabad, Maharashtra-04.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Vetalwadi_Fort%2C_Aurangabad%2C_Maharashtra-04.jpg/1280px-Vetalwadi_Fort%2C_Aurangabad%2C_Maharashtra-04.jpg"
+  width: 1280
+  height: 853
+  credit: "Biswas Dibyendu"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vetalwadi_Fort,_Aurangabad,_Maharashtra-04.jpg"
+  taken: "2025-01"

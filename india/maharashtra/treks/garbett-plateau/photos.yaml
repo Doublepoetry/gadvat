@@ -1,0 +1,22 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Garbett plateau seen from Garbett Point (52790307688).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Garbett_plateau_seen_from_Garbett_Point_%2852790307688%29.jpg/1280px-Garbett_plateau_seen_from_Garbett_Point_%2852790307688%29.jpg"
+  width: 1280
+  height: 853
+  credit: "Dinesh Valke from Thane, India"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Garbett_plateau_seen_from_Garbett_Point_(52790307688).jpg"
+  taken: "2023-04"
+- file: "Dhom lake, seen from Garbett trail (52787281402).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Dhom_lake%2C_seen_from_Garbett_trail_%2852787281402%29.jpg/1280px-Dhom_lake%2C_seen_from_Garbett_trail_%2852787281402%29.jpg"
+  width: 1280
+  height: 853
+  credit: "Dinesh Valke from Thane, India"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Dhom_lake,_seen_from_Garbett_trail_(52787281402).jpg"
+  taken: "2023-04"

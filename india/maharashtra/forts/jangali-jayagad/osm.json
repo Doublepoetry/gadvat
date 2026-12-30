@@ -1,0 +1,55 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Navja",
+   "mr": null,
+   "m": 3310,
+   "dir": "SE"
+  },
+  "onFort": [
+   {
+    "name": "Jangli Jaygad",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.69287, 17.45379]
+   }
+  ],
+  "pathsKm": 2.1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kamathe",
+   "osm": "node/6166925252",
+   "km": 19
+  },
+  "airport": {
+   "name": "Kolhapur Airport",
+   "iata": "KLH",
+   "osm": "way/974689352",
+   "km": 108
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.69322, 17.45328],
+   "ele": 888,
+   "match": "pin"
+  },
+  "ways": [
+   "navja"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Chiplun Taluka",
+  "road": "Jangli Jaygad",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri",
+  "village": "Navja"
+ }
+}

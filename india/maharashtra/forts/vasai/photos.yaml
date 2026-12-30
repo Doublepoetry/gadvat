@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Bassein Fort entrance.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bassein_Fort_entrance.jpg/1280px-Bassein_Fort_entrance.jpg"
+  width: 1280
+  height: 960
+  credit: "Himanshu Sarpotdar"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bassein_Fort_entrance.jpg"
+  taken: "2007-01"
+- file: "Vasai fort facade.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Vasai_fort_facade.jpg/1280px-Vasai_fort_facade.jpg"
+  width: 1280
+  height: 1707
+  credit: "Gladson Machado"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vasai_fort_facade.jpg"
+  taken: "2011-10"
+- file: "Vasai Fort Panorama 01.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Vasai_Fort_Panorama_01.jpg/1280px-Vasai_Fort_Panorama_01.jpg"
+  width: 1280
+  height: 720
+  credit: "Gladson777"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vasai_Fort_Panorama_01.jpg"
+  taken: "2016-02"
+- file: "Baobab-sea-gate-vasai-fort.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Baobab-sea-gate-vasai-fort.JPG/1280px-Baobab-sea-gate-vasai-fort.JPG"
+  width: 1280
+  height: 960
+  credit: "Damitr"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Baobab-sea-gate-vasai-fort.JPG"
+  taken: "2008-03"
+- file: "Bassein Fort corner.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Bassein_Fort_corner.jpg/1280px-Bassein_Fort_corner.jpg"
+  width: 1280
+  height: 960
+  credit: "Himanshu Sarpotdar"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bassein_Fort_corner.jpg"
+  taken: "2007-01"

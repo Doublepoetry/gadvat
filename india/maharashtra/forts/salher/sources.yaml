@@ -1,200 +1,97 @@
-short:
-  water:
-    text: 'On top until March, little on the way'
-    textMr: 'गडावर मार्चपर्यंत, वाटेत फारसे नाही'
-    textHi: 'किले पर मार्च तक, रास्ते में न के बराबर'
-  stay:
-    text: 'Caves on top, forest permission first'
-    textMr: 'गडावर गुहा, आधी वन विभागाची परवानगी'
-    textHi: 'किले पर गुफाएँ, पहले वन विभाग की अनुमति'
-  access:
-    text: 'Permit needed, 6 am to 6 pm'
-    textMr: 'वन पावती लागते, सकाळी 6 ते संध्याकाळी 6'
-    textHi: 'वन विभाग की रसीद ज़रूरी, सुबह 6 से शाम 6'
-  reach:
-    text: 'ST bus to Vaghambe'
-    textMr: 'वाघांबेपर्यंत एसटी'
-    textHi: 'वाघांबे तक एसटी'
-water:
-  - at: 'top'
-    text: 'The small Sanjeevani cistern beside the Renuka temple, fed by a spring, has drinking water until March.'
-    textMr: 'रेणुका मंदिराशेजारील झऱ्याचे लहान संजीवन टाके मार्चपर्यंत पिण्याचे पाणी देते.'
-    textHi: 'रेणुका मंदिर के पास झरने वाला छोटा संजीवन टाँका मार्च तक पीने का पानी देता है.'
-    sources:
-      - { url: 'https://durgbharari.in/salher/', checked: '2026-12-24' }
-      - { url: 'https://mr.wikipedia.org/wiki/साल्हेर', checked: '2026-12-24' }
-  - at: 'way'
-    has: false
-    text: 'There is no water on the Vaghambe or Salherwadi routes; fill bottles at the tank by the vehicle parking in Vaghambe.'
-    textMr: 'वाघांबे व साल्हेरवाडी या दोन्ही वाटांवर पाणी नाही; वाघांबे येथील वाहनतळाजवळच्या टाक्यातून बाटल्या भरून घ्याव्यात.'
-    textHi: 'वाघांबे और साल्हेरवाडी दोनों रास्तों पर पानी नहीं है; वाघांबे में पार्किंग के पास की टंकी से बोतलें भर लें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/salher/', checked: '2026-12-24' }
-  - at: 'way'
-    text: 'Until January there is water in a small tank cut in the rock, on the right just before the pass.'
-    textMr: 'खिंडीच्या थोडे आधी उजवीकडे कातळात कोरलेल्या लहान टाक्यात जानेवारीपर्यंत पाणी असते.'
-    textHi: 'खिंड से ठीक पहले दाईं ओर चट्टान में खुदी छोटी टंकी में जनवरी तक पानी रहता है.'
-    sources:
-      - { url: 'https://durgbharari.in/salher/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort',
-        checked: '2026-12-24'
-      }
-access:
-  - kind: 'hours'
-    text: 'Visitors are allowed up only between 6 am and 6 pm.'
-    textMr: 'पर्यटकांना सकाळी 6 ते संध्याकाळी 6 या वेळेतच गडावर जाण्याची परवानगी आहे.'
-    textHi: 'पर्यटकों को सुबह 6 से शाम 6 बजे के बीच ही किले पर जाने की अनुमति है.'
-    sources:
-      - { url: 'https://mr.wikipedia.org/wiki/साल्हेर', checked: '2026-12-24' }
-  - kind: 'permit'
-    text: "A forest department receipt from Salher village is needed to go up; an overnight stay needs the department's prior permission."
-    textMr: 'गडावर जाण्यासाठी साल्हेर गावातून वन विभागाची पावती लागते; मुक्कामासाठी वन विभागाची पूर्वपरवानगी लागते.'
-    textHi: 'किले पर जाने के लिए साल्हेर गाँव से वन विभाग की रसीद चाहिए; रात रुकने के लिए वन विभाग की पूर्व अनुमति चाहिए.'
-    sources:
-      - { url: 'https://mr.wikipedia.org/wiki/साल्हेर', checked: '2026-12-24' }
-      - { url: 'https://mr.wikipedia.org/wiki/साल्हेर', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Salher village has home-run eateries serving meals and breakfast.'
-    textMr: 'साल्हेर गावात जेवण व नाश्ता देणाऱ्या घरगुती खानावळी आहेत.'
-    textHi: 'साल्हेर गाँव में खाना और नाश्ता देने वाले घरेलू भोजनालय हैं.'
-    sources:
-      - { url: 'https://mr.wikipedia.org/wiki/साल्हेर', checked: '2026-12-24' }
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे जेवण सोबत आणावे.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=salher-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    text: 'The caves on top of the fort can be slept in.'
-    textMr: 'गडावरील गुहांमध्ये मुक्काम करता येतो.'
-    textHi: 'किले के ऊपर की गुफाओं में ठहरा जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/salher/', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Salherwadi has a forest department guesthouse, bookable in advance, and a temple at the foot where trekkers sleep.'
-    textMr: 'साल्हेरवाडीत वन विभागाचे गेस्ट हाऊस आहे, त्याची पूर्वनोंदणी करावी लागते; पायथ्याच्या मंदिरातही मुक्काम करता येतो.'
-    textHi: 'साल्हेरवाडी में वन विभाग का गेस्ट हाउस है, जिसकी पहले से बुकिंग करनी होती है; तलहटी के मंदिर में भी ठहर सकते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/salher/', checked: '2026-12-24' }
-      - { url: 'https://mr.wikipedia.org/wiki/साल्हेर', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'ST buses run from Taharabad through Mulher to Vaghambe; a Satana to Manur bus leaves Satana about 8 am and passes Vaghambe.'
-    textMr: 'ताहराबादहून मुल्हेरमार्गे वाघांबेला एसटी आहे; सटाणा-मानूर बस सकाळी सुमारे 8 वाजता सटाण्याहून सुटते व वाघांबेमार्गे जाते.'
-    textHi: 'ताहराबाद से मुल्हेर होकर वाघांबे के लिए एसटी है; सटाणा-मानूर बस सुबह लगभग 8 बजे सटाणा से छूटती है और वाघांबे होकर जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://mr.wikipedia.org/wiki/साल्हेर', checked: '2026-12-24' }
-      - {
-          url: 'https://ontheedgeofsahyadris.blogspot.com/2012/03/salher-salota-trek.html',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'Maldar, the start of the little-used third route, is reached by ST bus from Satana.'
-    textMr: 'फारशी वापरात नसलेल्या तिसऱ्या वाटेचे गाव माळदर येथे सटाण्याहून एसटीने जाता येते.'
-    textHi: 'कम इस्तेमाल होने वाले तीसरे रास्ते के गाँव माळदर तक सटाणा से एसटी से जा सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Jeeps run from Taharabad through Mulher to Vaghambe.'
-    textMr: 'ताहराबादहून मुल्हेरमार्गे वाघांबेला जीप मिळतात.'
-    textHi: 'ताहराबाद से मुल्हेर होकर वाघांबे के लिए जीप मिलती हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://mr.wikipedia.org/wiki/साल्हेर', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Vaghambe is about 134 km from Nashik and 45 km from Satana through Taharabad; Salherwadi is 7 km beyond Vaghambe.'
-    textMr: 'वाघांबे नाशिकपासून सुमारे 134 किमी व सटाण्याहून ताहराबादमार्गे 45 किमी; साल्हेरवाडी वाघांबेच्या पुढे 7 किमी.'
-    textHi: 'वाघांबे नाशिक से लगभग 134 किमी और सटाणा से ताहराबाद होकर 45 किमी; साल्हेरवाडी वाघांबे से 7 किमी आगे.'
-    sources:
-      - { url: 'https://durgbharari.in/salher/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [2.5, 2.5]
-    covers: 'one way'
-    text: 'From Vaghambe through the Salher-Salota pass and four gates to the top takes about 2.5 hours; the pass is 1.5 hours.'
-    textMr: 'वाघांबेहून साल्हेर-सालोटा खिंडीतून चार दरवाजे पार करून गडावर पोहोचण्यास सुमारे 2.5 तास लागतात; खिंड 1.5 तासावर आहे.'
-    textHi: 'वाघांबे से साल्हेर-सालोटा खिंड होकर चार दरवाज़े पार कर ऊपर पहुँचने में लगभग 2.5 घंटे लगते हैं; खिंड 1.5 घंटे पर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/salher/', checked: '2026-12-24' }
-  - hours: [3, 3]
-    covers: 'one way'
-    text: 'From Salherwadi through six gates to the top takes about 3 hours.'
-    textMr: 'साल्हेरवाडीहून सहा दरवाजे पार करून गडावर पोहोचण्यास सुमारे 3 तास लागतात.'
-    textHi: 'साल्हेरवाडी से छह दरवाज़े पार कर ऊपर पहुँचने में लगभग 3 घंटे लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/salher/', checked: '2026-12-24' }
-  - hours: [3, 3]
-    covers: 'one way'
-    text: 'The little-used route from Maldar through the pass takes about 3 hours.'
-    textMr: 'माळदरहून खिंडीमार्गे जाणाऱ्या, फारशा वापरात नसलेल्या वाटेने सुमारे 3 तास लागतात.'
-    textHi: 'माळदर से खिंड होकर जाने वाले, कम इस्तेमाल होने वाले रास्ते से लगभग 3 घंटे लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort',
-          checked: '2026-12-24'
-        }
-  - hours: [8, 8]
-    covers: 'whole route'
-    text: 'Up from Vaghambe, round all the main points and down to the base takes about 8 hours.'
-    textMr: 'वाघांबेहून चढून, सर्व प्रमुख ठिकाणे पाहून पायथ्याशी उतरण्यास सुमारे 8 तास लागतात.'
-    textHi: 'वाघांबे से चढ़कर, सभी मुख्य जगहें देखकर तलहटी तक उतरने में लगभग 8 घंटे लगते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/salher/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says Gangasagar lake and the two tanks beside it are drinkable, Durgbharari says all three are greenish and unfit. Marathi Wikipedia says the lake is unfit but the two tanks are drinkable.'
-    textMr: 'ट्रेकक्षितिज म्हणते की गंगासागर तलाव आणि शेजारच्या दोन टाक्यांचे पाणी पिण्यायोग्य आहे, दुर्गभरारी म्हणते की तिन्हींचे पाणी हिरवट आणि पिण्यास अयोग्य आहे. मराठी विकिपीडिया म्हणते की तलावाचे पाणी अयोग्य, पण दोन टाक्यांचे पिण्यायोग्य आहे.'
-    textHi: 'ट्रेकक्षितिज कहता है कि गंगासागर तालाब और पास की दो टंकियों का पानी पीने लायक है, दुर्गभरारी कहता है कि तीनों का पानी हरा-सा और पीने लायक नहीं है. मराठी विकिपीडिया कहता है कि तालाब का पानी पीने लायक नहीं, पर दोनों टंकियों का है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/salher/', checked: '2026-12-24' }
-      - { url: 'https://mr.wikipedia.org/wiki/साल्हेर', checked: '2026-12-24' }
-notFound: ['rope', 'guide', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/salher/'
+    quote: suggests that Salher existed as early as the Satavahana period
+Water / On top:
+  - url: 'https://durgbharari.in/salher/'
+    checked: '2026-12-24'
+  - url: 'https://mr.wikipedia.org/wiki/साल्हेर'
+    checked: '2026-12-24'
+'Water / On the way, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/salher/'
+    checked: '2026-12-24'
+Water / On the way:
+  - url: 'https://durgbharari.in/salher/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort'
+    checked: '2026-12-24'
+Rules and closures / Hours:
+  - url: 'https://mr.wikipedia.org/wiki/साल्हेर'
+    checked: '2026-12-24'
+Rules and closures / Permit:
+  - url: 'https://mr.wikipedia.org/wiki/साल्हेर'
+    checked: '2026-12-24'
+  - url: 'https://mr.wikipedia.org/wiki/साल्हेर'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://mr.wikipedia.org/wiki/साल्हेर'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=salher-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/salher/'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://durgbharari.in/salher/'
+    checked: '2026-12-24'
+  - url: 'https://mr.wikipedia.org/wiki/साल्हेर'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort'
+    checked: '2026-12-24'
+  - url: 'https://mr.wikipedia.org/wiki/साल्हेर'
+    checked: '2026-12-24'
+  - url: 'https://ontheedgeofsahyadris.blogspot.com/2012/03/salher-salota-trek.html'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort'
+    checked: '2026-12-24'
+  - url: 'https://mr.wikipedia.org/wiki/साल्हेर'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/salher/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/salher/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/salher/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (3):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (4):
+  - url: 'https://durgbharari.in/salher/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Salher-fort'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=salher-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/salher/'
+    checked: '2026-12-24'
+  - url: 'https://mr.wikipedia.org/wiki/साल्हेर'
+    checked: '2026-12-24'
+place.yaml / plan.moveSpots:
+  - note: "OSM's point is off the thing it names; where it is, on Esri World Imagery"

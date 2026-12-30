@@ -1,157 +1,73 @@
-short:
-  water:
-    text: 'Hand pump where the path starts'
-    textMr: 'वाट सुरू होते तिथे हातपंप'
-    textHi: 'जहाँ रास्ता शुरू होता है वहाँ हैंडपंप'
-  stay:
-    text: 'Caves on top, good stay in Chavandwadi'
-    textMr: 'गडावरील गुहांत किंवा चावंडवाडीत'
-    textHi: 'किले की गुफाओं में या चावंडवाडी में'
-  reach:
-    text: 'ST bus from Junnar to Chavandwadi'
-    textMr: 'जुन्नरहून चावंडवाडीला एसटी'
-    textHi: 'जुन्नर से चावंडवाडी तक एसटी'
-water:
-  - at: 'base'
-    text: 'A hand pump stands in front of the Prasannagad restaurant in Chavandwadi, where the path starts.'
-    textMr: 'चावंडवाडीत वाट सुरू होते तिथल्या प्रसन्नगड उपाहारगृहासमोर हातपंप आहे.'
-    textHi: 'चावंडवाडी में जहाँ रास्ता शुरू होता है, वहाँ प्रसन्नगड भोजनालय के सामने हैंडपंप है.'
-    sources:
-      - { url: 'https://durgbharari.in/chawand/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/chawand/', checked: '2026-12-24' }
-months:
-  best: [7, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Meals can be had in Chavand village.'
-    textMr: 'चावंड गावात जेवणाची सोय होऊ शकते.'
-    textHi: 'चावंड गाँव में खाने की व्यवस्था हो सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=chavand-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    text: 'The storehouse caves on the fort can sleep 15 to 20 people; rats can be a nuisance.'
-    textMr: 'गडावरील कोठारांच्या गुहांत 15 ते 20 जण राहू शकतात; उंदरांचा त्रास होऊ शकतो.'
-    textHi: 'गढ़ की कोठार गुफाओं में 15 से 20 लोग ठहर सकते हैं; चूहे परेशान कर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/chawand/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=chavand-fort', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Chavandwadi has good places to stay; trekkers also sleep in the village school.'
-    textMr: 'चावंडवाडीत राहण्याची उत्तम सोय होते; ट्रेकर्स गावातील शाळेतही राहतात.'
-    textHi: 'चावंडवाडी में ठहरने की अच्छी व्यवस्था है; ट्रेकर गाँव के स्कूल में भी ठहरते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=chavand-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'State transport buses go from Pune (Shivajinagar) and from Kalyan to Junnar, and from Junnar to Chavandwadi.'
-    textMr: 'पुणे (शिवाजीनगर) आणि कल्याणहून जुन्नरला, आणि जुन्नरहून चावंडवाडीला एसटी बस आहेत.'
-    textHi: 'पुणे (शिवाजीनगर) और कल्याण से जुन्नर तक, और जुन्नर से चावंडवाडी तक एसटी बसें हैं.'
-    sources:
-      - {
-          url: 'https://fortsandtreks.blogspot.com/2015/06/ChavandfortaRemarkabletrekinJunnarTaluka.html',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://fortsandtreks.blogspot.com/2015/06/ChavandfortaRemarkabletrekinJunnarTaluka.html',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://fortsandtreks.blogspot.com/2015/06/ChavandfortaRemarkabletrekinJunnarTaluka.html',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Shared rickshaws and jeeps run from Junnar to Chavandwadi.'
-    textMr: 'जुन्नरहून चावंडवाडीला शेअर रिक्षा आणि जीप मिळतात.'
-    textHi: 'जुन्नर से चावंडवाडी के लिए शेयर रिक्शा और जीपें मिलती हैं.'
-    sources:
-      - {
-          url: 'https://fortsandtreks.blogspot.com/2015/06/ChavandfortaRemarkabletrekinJunnarTaluka.html',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Mumbai, Kalyan, Malshej Ghat, Junnar is 160 km; Chavandwadi is 15 km from Junnar.'
-    textMr: 'मुंबई, कल्याण, माळशेज घाट, जुन्नर हे अंतर 160 किमी; जुन्नरहून चावंडवाडी 15 किमीवर आहे.'
-    textHi: 'मुंबई, कल्याण, माळशेज घाट, जुन्नर 160 किमी है; जुन्नर से चावंडवाडी 15 किमी पर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/chawand/', checked: '2026-12-24' }
-walk:
-  - hours: [5, 5]
-    covers: 'whole route'
-    text: 'From the foot of the hill, up and round the whole fort, 5 hours.'
-    textMr: 'पायथ्यापासून चढून संपूर्ण गड फिरायला 5 तास लागतात.'
-    textHi: 'तलहटी से चढ़कर पूरा गढ़ घूमने में 5 घंटे लगते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/chawand/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz (Marathi page) says many tanks hold drinking water all year. Durgbharari says the cistern water is not fit to drink. The blog Forts and Treks (2015) says water runs short in summer.'
-    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार अनेक टाक्यांत वर्षभर पिण्याचे पाणी असते. दुर्गभरारीनुसार टाक्यांचे पाणी पिण्यायोग्य नाही. फोर्ट्स अँड ट्रेक्स ब्लॉगनुसार (2015) उन्हाळ्यात पाणी कमी पडते.'
-    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार कई टंकियों में साल भर पीने का पानी रहता है. दुर्गभरारी के अनुसार टंकियों का पानी पीने लायक नहीं है. फोर्ट्स एंड ट्रेक्स ब्लॉग (2015) के अनुसार गर्मी में पानी कम पड़ जाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/chawand/', checked: '2026-12-24' }
-      - {
-          url: 'https://fortsandtreks.blogspot.com/2015/06/ChavandfortaRemarkabletrekinJunnarTaluka.html',
-          checked: '2026-12-24'
-        }
-  - about: 'walk'
-    text: 'Climb from Chavandwadi: Trekshitiz Marathi says 1.5 hours in the text and 1 hour in its summary line; Trekshitiz English says 45 minutes to the entrance door.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=chavand-fort', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'Punekar News (7 July 2026) says the Forest Department extended a temporary entry ban on the fort during heavy rain, to be reviewed as the rain eased. It gives no end date. No later news was found, and the ban has probably ended.'
-    textMr: 'पुणेकर न्यूजनुसार (7 जुलै 2026) वनविभागाने मुसळधार पावसामुळे किल्ल्यावरील तात्पुरती प्रवेशबंदी वाढवली, आणि पाऊस ओसरल्यावर फेरविचार होणार होता. शेवटची तारीख दिलेली नाही. नंतरची बातमी सापडली नाही, बंदी बहुधा संपली असावी.'
-    textHi: 'पुणेकर न्यूज़ (7 जुलाई 2026) के अनुसार वन विभाग ने भारी बारिश के कारण किले पर अस्थायी प्रवेश बंदी बढ़ाई, जिस पर बारिश घटने पर फिर विचार होना था. आखिरी तारीख नहीं दी गई है. बाद की कोई खबर नहीं मिली, बंदी शायद खत्म हो चुकी है.'
-    sources:
-      - {
-          url: 'https://www.punekarnews.in/landslides-trigger-temporary-closure-of-shivneri-fort-and-popular-tourist-spots-amid-heavy-rain/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.punekarnews.in/landslides-trigger-temporary-closure-of-shivneri-fort-and-popular-tourist-spots-amid-heavy-rain/',
-          checked: '2026-12-24'
-        }
-notFound: ['rope', 'guide', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/chawand/'
+    quote: 'During the reign of Satvahan, forts were built on the shoulders of Sahyadri in Maharashtra and the whole Sahyadri was adorned with forts. One of these forts is Chavand'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort'
+    quote: येथील अवशेषांना पाहता आणि राजमार्ग अभ्यासता चावंड सातवाहनकालीन असल्याची चिन्हे दिसतात
+Water / At the base:
+  - url: 'https://durgbharari.in/chawand/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/chawand/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=chavand-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/chawand/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=chavand-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=chavand-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://fortsandtreks.blogspot.com/2015/06/ChavandfortaRemarkabletrekinJunnarTaluka.html'
+    checked: '2026-12-24'
+  - url: 'https://fortsandtreks.blogspot.com/2015/06/ChavandfortaRemarkabletrekinJunnarTaluka.html'
+    checked: '2026-12-24'
+  - url: 'https://fortsandtreks.blogspot.com/2015/06/ChavandfortaRemarkabletrekinJunnarTaluka.html'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://fortsandtreks.blogspot.com/2015/06/ChavandfortaRemarkabletrekinJunnarTaluka.html'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/chawand/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://durgbharari.in/chawand/'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/chawand/'
+    checked: '2026-12-24'
+  - url: 'https://fortsandtreks.blogspot.com/2015/06/ChavandfortaRemarkabletrekinJunnarTaluka.html'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chavand-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=chavand-fort'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.punekarnews.in/landslides-trigger-temporary-closure-of-shivneri-fort-and-popular-tourist-spots-amid-heavy-rain/'
+    checked: '2026-12-24'
+  - url: 'https://www.punekarnews.in/landslides-trigger-temporary-closure-of-shivneri-fort-and-popular-tourist-spots-amid-heavy-rain/'
+    checked: '2026-12-24'

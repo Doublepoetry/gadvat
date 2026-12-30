@@ -1,0 +1,8 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '181'
+kind: 'fort'
+notable: false
+location: [21.18663, 76.6347]
+locationAccuracy: 'approx'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Pimpaldoh%20Fort%20%28Buldhana%29'
+skipRoutesFrom: ['Malvihir']

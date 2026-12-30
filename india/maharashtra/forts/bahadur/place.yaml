@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '017'
+kind: 'fort'
+notable: false
+location: [18.50784, 74.70437]
+locationAccuracy: 'close'
+wikidata: 'Q76834606'
+wikipedia: 'https://en.wikipedia.org/wiki/Bahadur_Fort'
+commons: 'Bahadurgad'
+plan:
+  outline: 'way/1246450985'

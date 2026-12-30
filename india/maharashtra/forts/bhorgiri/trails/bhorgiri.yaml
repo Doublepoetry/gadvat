@@ -1,0 +1,4 @@
+# How this way is put together, by hand. The trail job reads it and writes bhorgiri.geojson.
+# OSM's paths from the village up to the cave cut in the fort's rock, on Esri World Imagery
+id: bhorgiri
+osm: ['way/1150673990', 'way/1150673989']

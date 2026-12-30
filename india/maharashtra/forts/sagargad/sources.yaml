@@ -1,116 +1,65 @@
-short:
-  water:
-    text: 'One tank on top has it all year'
-    textMr: 'गडावरील एका टाक्यात वर्षभर'
-    textHi: 'गढ़ की एक टंकी में साल भर'
-  stay:
-    text: 'Khandale hall, or temple on the way'
-    textMr: 'खंडाळे समाजमंदिर, किंवा वाटेत मंदिर'
-    textHi: 'खंडाळे समाज मंदिर, या रास्ते का मंदिर'
-  reach:
-    text: 'Boat from Mumbai to Alibag'
-    textMr: 'मुंबईहून अलिबागला बोट'
-    textHi: 'मुंबई से अलीबाग तक नाव'
-water:
-  - at: 'top'
-    text: 'Of three cisterns on the fort, the third holds drinkable spring water all year.'
-    textMr: 'गडावरील तीन टाक्यांपैकी तिसऱ्या टाक्यात झऱ्याचे पिण्यायोग्य पाणी वर्षभर असते.'
-    textHi: 'गढ़ की तीन टंकियों में से तीसरी में झरने का पीने योग्य पानी साल भर रहता है.'
-    sources:
-      - { url: 'https://durgbharari.in/sagargad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/sagargad/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort', checked: '2026-12-24' }
-  - at: 'way'
-    text: 'The ashram at the Siddheshwar temple on the way up has water.'
-    textMr: 'वाटेवरील सिद्धेश्वर मंदिराजवळच्या आश्रमात पाणी मिळते.'
-    textHi: 'रास्ते के सिद्धेश्वर मंदिर के आश्रम में पानी मिलता है.'
-    sources:
-      - { url: 'https://durgbharari.in/sagargad/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sagargad-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort', checked: '2026-12-24' }
-    - { url: 'https://en.wikipedia.org/wiki/Sagargad', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort; tea may be had at the Siddheshwar math on the way.'
-    textMr: 'गडावर जेवणाची सोय नाही; वाटेवरील सिद्धेश्वर मठात चहा मिळू शकतो.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं; रास्ते के सिद्धेश्वर मठ में चाय मिल सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sagargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: "The community hall in Khandale village can be used for a night's stay."
-    textMr: 'खंडाळे गावातील समाजमंदिरात रात्री मुक्काम करता येतो.'
-    textHi: 'खंडाळे गाँव के समाज मंदिर में रात को ठहरा जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sagargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort', checked: '2026-12-24' }
-  - at: 'way'
-    text: 'On the way up, a stay is possible at the Siddheshwar temple or the school at Sagargad Machi.'
-    textMr: 'वाटेवर सिद्धेश्वर मंदिरात किंवा सागरगड माचीवरील शाळेत राहता येते.'
-    textHi: 'रास्ते में सिद्धेश्वर मंदिर या सागरगड माची की शाला में ठहरा जा सकता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/sagargad/', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'The main route starts at Khandale on the Mumbai to Alibag road, after the Karla pass and short of Alibag.'
-    textMr: 'मुख्य वाट मुंबई-अलिबाग रस्त्यावरील खंडाळे गावातून आहे; कार्ला खिंड ओलांडल्यावर अलिबागच्या अलीकडे हे गाव लागते.'
-    textHi: 'मुख्य रास्ता मुंबई-अलीबाग सड़क के खंडाळे गाँव से है; कार्ला खिंड पार करने पर अलीबाग से पहले यह गाँव आता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sagargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'The road from Khandale to the foot of the hill is partly unpaved; a car can reach the foot except in the monsoon.'
-    textMr: 'खंडाळेहून डोंगराच्या पायथ्यापर्यंतचा रस्ता अर्धा कच्चा आहे; पावसाळा सोडल्यास गाडी पायथ्यापर्यंत जाते.'
-    textHi: 'खंडाळे से पहाड़ी के पायथे तक की सड़क आधी कच्ची है; बरसात छोड़कर गाड़ी पायथे तक जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sagargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/sagargad/', checked: '2026-12-24' }
-  - by: 'boat'
-    text: 'The Gateway of India in Mumbai has boats to Alibag, which take about an hour and a half.'
-    textMr: 'मुंबईच्या गेटवे ऑफ इंडियाहून बोटीने अलिबाग सुमारे दीड तासावर आहे.'
-    textHi: 'मुंबई के गेटवे ऑफ इंडिया से नाव से अलीबाग लगभग डेढ़ घंटे में पहुँचते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/sagargad/', checked: '2026-12-24' }
-walk:
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'Khandale to the fort, about 2 hours.'
-    textMr: 'खंडाळे ते गड, सुमारे 2 तास.'
-    textHi: 'खंडाळे से गढ़, लगभग 2 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sagargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Sagargad', checked: '2026-12-24' }
-checks:
-  - about: 'stay'
-    text: 'Trekshitiz says there is no place to stay on the fort. Durgbharari says 5 to 6 people can sleep in the temple on the fort and 5 in its gallery.'
-    textMr: 'ट्रेकक्षितिज म्हणते की गडावर राहण्याची सोय नाही. दुर्गभरारी म्हणते की गडावरील मंदिरात 5 ते 6 जण आणि त्याच्या सज्जात 5 जण राहू शकतात.'
-    textHi: 'ट्रेकक्षितिज कहता है कि गढ़ पर ठहरने की व्यवस्था नहीं है. दुर्गभरारी कहता है कि गढ़ के मंदिर में 5 से 6 लोग और उसकी गैलरी में 5 लोग ठहर सकते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/sagargad/', checked: '2026-12-24' }
-notFound: ['rope', 'guide', 'access', 'food base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/sagargad/'
+    quote: The fort may have been built during the Bahamani or Nizamshahi period
+Water / On top:
+  - url: 'https://durgbharari.in/sagargad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sagargad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort'
+    checked: '2026-12-24'
+Water / On the way:
+  - url: 'https://durgbharari.in/sagargad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sagargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Sagargad'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sagargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sagargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort'
+    checked: '2026-12-24'
+Stay / On the way:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sagargad/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sagargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sagargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sagargad/'
+    checked: '2026-12-24'
+How to reach / By boat:
+  - url: 'https://durgbharari.in/sagargad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sagargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Sagargad'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sagargad/'
+    checked: '2026-12-24'

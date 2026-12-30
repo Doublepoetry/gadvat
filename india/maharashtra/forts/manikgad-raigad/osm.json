@@ -1,0 +1,74 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.82618, 73.1935],
+  "osm": "node/9196987271"
+ },
+ "around": {
+  "village": {
+   "name": "Thakurwadi",
+   "mr": null,
+   "m": 3600,
+   "dir": "N"
+  },
+  "pathsKm": 7.4
+ },
+ "nearest": {
+  "station": {
+   "name": "Apta",
+   "osm": "node/506820481",
+   "km": 6
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 23
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.1935, 18.82535],
+   "ele": 530,
+   "match": "name"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Thakurwadi",
+    "mr": null,
+    "ll": [73.18665, 18.85789],
+    "ele": 202
+   },
+   "straightKm": 3.7,
+   "km": 5.3,
+   "climb": 328,
+   "min": 100,
+   "grade": "hard",
+   "bus": {
+    "name": "Siddheswari",
+    "mr": null,
+    "km": 3.2
+   },
+   "rail": {
+    "name": "Apta",
+    "mr": null,
+    "km": 3.6
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Panvel Subdistrict",
+  "hamlet": "Thakurwadi",
+  "historic": "Manikgad Fort",
+  "road": "Manikgad trail",
+  "state": "Maharashtra",
+  "state_district": "Raigad"
+ }
+}

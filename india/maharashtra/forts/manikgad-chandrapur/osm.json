@@ -1,0 +1,109 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.67392, 79.12481],
+  "osm": "way/846758341"
+ },
+ "around": {
+  "village": {
+   "name": "Hanumannagar",
+   "mr": null,
+   "m": 1670,
+   "dir": "SW"
+  },
+  "outline": [
+   [79.12274, 19.67174],
+   [79.12156, 19.67262],
+   [79.1213, 19.67312],
+   [79.12194, 19.67431],
+   [79.12252, 19.67421],
+   [79.12308, 19.6749],
+   [79.12443, 19.67508],
+   [79.12495, 19.67565],
+   [79.1245, 19.67577],
+   [79.12426, 19.67676],
+   [79.12454, 19.67702],
+   [79.12535, 19.67668],
+   [79.12656, 19.6767],
+   [79.1292, 19.67761],
+   [79.12902, 19.6767],
+   [79.12881, 19.67615],
+   [79.12881, 19.67532],
+   [79.12842, 19.67478],
+   [79.12797, 19.67448],
+   [79.12746, 19.67336],
+   [79.12636, 19.67209],
+   [79.12525, 19.67151],
+   [79.12435, 19.67114],
+   [79.12335, 19.67116],
+   [79.12311, 19.67138],
+   [79.12295, 19.67131],
+   [79.12287, 19.67137],
+   [79.12284, 19.67145],
+   [79.12295, 19.67151],
+   [79.12274, 19.67174]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Gadchandur",
+   "osm": "node/6232957690",
+   "km": 9
+  },
+  "airport": {
+   "name": "Dr. Babasaheb Ambedkar International Airport",
+   "hi": "डॉ॰ बाबासाहेब आंबेडकर अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "NAG",
+   "osm": "way/128552031",
+   "km": 158
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [79.12758, 19.67614],
+   "ele": 514,
+   "match": "wikidata"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Hanumannagar",
+    "mr": null,
+    "ll": [79.11436, 19.66258],
+    "ele": 505
+   },
+   "straightKm": 2,
+   "km": 3,
+   "climb": 9,
+   "min": 40,
+   "grade": "easy",
+   "bus": {
+    "name": "GADHCHANDUR",
+    "mr": null,
+    "km": 9.8
+   },
+   "rail": {
+    "name": "Gadchandur",
+    "mr": null,
+    "km": 10.7
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Rajura Taluka",
+  "hamlet": "Sitaguda",
+  "state": "Maharashtra",
+  "state_district": "Chandrapur",
+  "village": "Patan"
+ }
+}

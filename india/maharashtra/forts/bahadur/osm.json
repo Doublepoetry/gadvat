@@ -1,0 +1,77 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Pedgaon",
+   "mr": null,
+   "m": 720,
+   "dir": "NE"
+  },
+  "pathsKm": 0.8,
+  "outline": [
+   [74.70246, 18.50864],
+   [74.70209, 18.50961],
+   [74.70206, 18.51036],
+   [74.70224, 18.51098],
+   [74.70306, 18.51172],
+   [74.70373, 18.51192],
+   [74.70516, 18.51173],
+   [74.70606, 18.5114],
+   [74.70717, 18.51107],
+   [74.7086, 18.51083],
+   [74.70911, 18.51042],
+   [74.71002, 18.51009],
+   [74.70998, 18.50879],
+   [74.70979, 18.50852],
+   [74.70803, 18.50785],
+   [74.707, 18.50707],
+   [74.70674, 18.50658],
+   [74.70563, 18.50679],
+   [74.70489, 18.50714],
+   [74.70341, 18.50802],
+   [74.70337, 18.50832],
+   [74.70246, 18.50864]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Kashti",
+   "osm": "node/6171411917",
+   "km": 11
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 83
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.70393, 18.51189],
+   "ele": 523,
+   "match": "wikidata"
+  },
+  "ways": [
+   "pedgaon"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Shrigonda",
+  "historic": "Dharmaveergad",
+  "road": "Pedgaon Ajanuj Road",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District",
+  "village": "Pedgaon"
+ }
+}

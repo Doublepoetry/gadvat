@@ -1,187 +1,93 @@
-short:
-  water:
-    text: 'None on the way up from Shringarpur'
-    textMr: 'शृंगारपूरहून वर जाताना पाणी नाही'
-    textHi: 'शृंगारपुर से ऊपर जाते समय पानी नहीं'
-  stay:
-    text: 'Stay in Shringarpur, little room on top'
-    textMr: 'शृंगारपूरला सोय, गडावर फार कमी जागा'
-    textHi: 'शृंगारपुर में व्यवस्था, ऊपर जगह बहुत कम'
-  access:
-    text: 'Limits in tiger reserve, register first'
-    textMr: 'व्याघ्र प्रकल्पात निर्बंध, आधी नोंद करा'
-    textHi: 'बाघ अभयारण्य में रोक, पहले नाम लिखाएँ'
-  reach:
-    text: 'ST bus from Sangameshwar to Shringarpur'
-    textMr: 'संगमेश्वरहून शृंगारपूरला एसटी'
-    textHi: 'संगमेश्वर से शृंगारपुर तक एसटी'
-water:
-  - at: 'way'
-    has: false
-    text: 'There is no water on the way up from Shringarpur.'
-    textMr: 'शृंगारपूरहून गडावर जाताना वाटेत पाणी नाही.'
-    textHi: 'शृंगारपुर से ऊपर जाते समय रास्ते में पानी नहीं है.'
-    sources:
-      - { url: 'https://durgbharari.in/prachitgad/', checked: '2026-12-24' }
-      - { url: 'https://www.misalpav.com/tourism/40894', checked: '2026-12-24' }
-months:
-  best: [11, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort',
-        checked: '2026-12-24'
-      }
-guide:
-  needed: true
-  text: 'A guide from Shringarpur village is needed: the path runs through forest that villagers rarely use.'
-  textMr: 'शृंगारपूर गावातून वाटाड्या नेणे आवश्यक आहे: वाट जंगलातून जाते आणि तिथे गावकऱ्यांचा वावर फार कमी आहे.'
-  textHi: 'शृंगारपुर गाँव से गाइड ले जाना ज़रूरी है: रास्ता जंगल से जाता है और वहाँ गाँव वाले बहुत कम आते-जाते हैं.'
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort',
-        checked: '2026-12-24'
-      }
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://durgbharari.in/prachitgad/', checked: '2026-12-24' }
-access:
-  - kind: 'rule'
-    text: 'Trekkers must sign the register kept at the Shringarpur gram panchayat before going up.'
-    textMr: 'गडावर जाण्यापूर्वी शृंगारपूर ग्रामपंचायतीत ठेवलेल्या नोंदवहीत नोंद करणे आवश्यक आहे.'
-    textHi: 'किले पर जाने से पहले शृंगारपुर ग्राम पंचायत में रखे रजिस्टर में नाम दर्ज करना ज़रूरी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort',
-          checked: '2026-12-24'
-        }
-  - kind: 'closure'
-    text: 'The Patharpunj and Chandoli approaches lie in the tiger reserve: entry is restricted and night stays are banned.'
-    textMr: 'पाथरपुंज आणि चांदोलीकडील वाटा व्याघ्र प्रकल्पात येतात: तिथे प्रवेशावर निर्बंध आहेत आणि रात्रीचा मुक्काम बंद आहे.'
-    textHi: 'पाथरपुंज और चांदोली की ओर के रास्ते बाघ अभयारण्य में आते हैं: वहाँ प्रवेश पर रोक है और रात में रुकना मना है.'
-    sources:
-      - { url: 'https://durgbharari.in/prachitgad/', checked: '2026-12-24' }
-      - { url: 'https://www.misalpav.com/tourism/40894', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Some homes in Shringarpur provide meals.'
-    textMr: 'शृंगारपूर गावातील काही घरांत जेवणाची सोय होते.'
-    textHi: 'शृंगारपुर गाँव के कुछ घरों में खाने की व्यवस्था हो जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/prachitgad/', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'In Shringarpur one can stay in some homes, the school or the temple.'
-    textMr: 'शृंगारपूर गावात काही घरांत, शाळेत आणि मंदिरात राहण्याची सोय होते.'
-    textHi: 'शृंगारपुर गाँव में कुछ घरों, स्कूल और मंदिर में ठहरने की व्यवस्था हो जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/prachitgad/', checked: '2026-12-24' }
-  - at: 'top'
-    text: 'There is little room to camp on the fort: only the small flat at its southern end.'
-    textMr: 'गडावर मुक्कामाला फार कमी जागा आहे: फक्त दक्षिण टोकाकडील लहान सपाटीवर मुक्काम करता येतो.'
-    textHi: 'किले पर रुकने की जगह बहुत कम है: केवल दक्षिणी सिरे की छोटी समतल जगह पर ही रुका जा सकता है.'
-    sources:
-      - { url: 'https://www.misalpav.com/tourism/40894', checked: '2026-12-24' }
-      - {
-          url: 'https://theorophileyogi.wordpress.com/2019/12/21/prachitgad-the-offbeat-adventure-trek/',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: 'Leave the Mumbai to Goa highway at Kasba Sangameshwar; Shringarpur, the base village, is about 16 km in.'
-    textMr: 'मुंबई-गोवा महामार्ग कसबा संगमेश्वर येथे सोडावा; पायथ्याचे शृंगारपूर गाव तिथून सुमारे 16 किमी आत आहे.'
-    textHi: 'मुंबई-गोवा राजमार्ग कसबा संगमेश्वर पर छोड़ें; आधार गाँव शृंगारपुर वहाँ से लगभग 16 किमी अंदर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/prachitgad/', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'ST buses run from Sangameshwar stand to Shringarpur; the first leaves at 7.45 am and arrives at 9.'
-    textMr: 'संगमेश्वर एसटी स्थानकातून शृंगारपूरला बस आहेत; पहिली सकाळी 7.45 ला सुटते आणि 9 वाजता पोहोचते.'
-    textHi: 'संगमेश्वर एसटी स्टैंड से शृंगारपुर के लिए बसें हैं; पहली सुबह 7.45 पर छूटती है और 9 बजे पहुँचती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Sangameshwar on the Konkan Railway, then an ST bus to Shringarpur.'
-    textMr: 'कोकण रेल्वेने संगमेश्वरपर्यंत येऊन पुढे एसटीने शृंगारपूरला जाता येते.'
-    textHi: 'कोंकण रेलवे से संगमेश्वर तक आकर आगे एसटी से शृंगारपुर जा सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [4, 5]
-    covers: 'one way'
-    text: 'Shringarpur to the fort takes 4 to 5 hours; the big iron ladder below the north gate has broken steps and railing.'
-    textMr: 'शृंगारपूरहून गडावर जाण्यास 4 ते 5 तास लागतात; उत्तर दरवाजाखालील मोठ्या लोखंडी शिडीच्या पायऱ्या आणि कठडा तुटलेला आहे.'
-    textHi: 'शृंगारपुर से किले तक 4 से 5 घंटे लगते हैं; उत्तरी दरवाज़े के नीचे की बड़ी लोहे की सीढ़ी के पायदान और रेलिंग टूटी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://theorophileyogi.wordpress.com/2019/12/21/prachitgad-the-offbeat-adventure-trek/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/prachitgad/', checked: '2026-12-24' }
-  - hours: [8, 10]
-    covers: 'whole route'
-    text: 'Shringarpur to the fort, a round of the fort and back to the village takes 8 to 10 hours.'
-    textMr: 'शृंगारपूरहून गडावर जाऊन, गड पाहून गावात परत येण्यास 8 ते 10 तास लागतात.'
-    textHi: 'शृंगारपुर से किले पर जाकर, किला देखकर गाँव लौटने में 8 से 10 घंटे लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/prachitgad/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says the tanks have water until March. Durgbharari says they have drinkable water all year.'
-    textMr: 'ट्रेकक्षितिजनुसार टाक्यांत मार्चपर्यंत पाणी असते. दुर्गभरारीनुसार त्यांत वर्षभर पिण्यायोग्य पाणी असते.'
-    textHi: 'ट्रेकक्षितिज के अनुसार टंकियों में मार्च तक पानी रहता है. दुर्गभरारी के अनुसार उनमें साल भर पीने लायक पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/prachitgad/', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'A 2018 Sakal report says going to Prachitgad from Bhairavgad is banned. A 2017 Misalpav post and Pudhari say the fort is outside the tiger reserve and needs no permission; no dated forest department order was found.'
-    textMr: 'सकाळच्या 2018 च्या बातमीनुसार भैरवगडाकडून प्रचितगडावर जाण्यास बंदी आहे. मिसळपाववरील 2017 चा लेख आणि पुढारीनुसार गड व्याघ्र प्रकल्पाबाहेर आहे आणि परवानगी लागत नाही; वन विभागाचा तारीख असलेला आदेश सापडला नाही.'
-    textHi: 'सकाळ की 2018 की ख़बर के अनुसार भैरवगड की ओर से प्रचितगड जाने पर रोक है. मिसळपाव के 2017 के लेख और पुढारी के अनुसार किला बाघ अभयारण्य के बाहर है और अनुमति नहीं लगती; वन विभाग का तारीख़ वाला कोई आदेश नहीं मिला.'
-    sources:
-      - {
-          url: 'https://www.esakal.com/paschim-maharashtra/kokan-coastal-line-unsafe-sahyadree-vyaghra-project-113838',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.misalpav.com/tourism/40894', checked: '2026-12-24' }
-      - {
-          url: 'https://pudhari.news/latest/the-amazing-fort-of-sahyadri-prachitgad',
-          checked: '2026-12-24'
-        }
-notFound: ['rope', 'food top', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/prachitgad/'
+    quote: 'Though exact construction details are unknown, the rock-cut tanks and cisterns suggest a pre-Shivaji era origin.'
+  - url: 'https://durgbharari.in/prachitgad/'
+    quote: Prachitgad history becomes prominent with the Surve family of Shringarpur.
+'Water / On the way, none':
+  - url: 'https://durgbharari.in/prachitgad/'
+    checked: '2026-12-24'
+  - url: 'https://www.misalpav.com/tourism/40894'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort'
+    checked: '2026-12-24'
+Guide / Needed:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/prachitgad/'
+    checked: '2026-12-24'
+Rules and closures / Rule:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort'
+    checked: '2026-12-24'
+Rules and closures / Closure:
+  - url: 'https://durgbharari.in/prachitgad/'
+    checked: '2026-12-24'
+  - url: 'https://www.misalpav.com/tourism/40894'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/prachitgad/'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/prachitgad/'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://www.misalpav.com/tourism/40894'
+    checked: '2026-12-24'
+  - url: 'https://theorophileyogi.wordpress.com/2019/12/21/prachitgad-the-offbeat-adventure-trek/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/prachitgad/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://theorophileyogi.wordpress.com/2019/12/21/prachitgad-the-offbeat-adventure-trek/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/prachitgad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/prachitgad/'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/prachitgad/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.esakal.com/paschim-maharashtra/kokan-coastal-line-unsafe-sahyadree-vyaghra-project-113838'
+    checked: '2026-12-24'
+  - url: 'https://www.misalpav.com/tourism/40894'
+    checked: '2026-12-24'
+  - url: 'https://pudhari.news/latest/the-amazing-fort-of-sahyadri-prachitgad'
+    checked: '2026-12-24'
+place.yaml / startNames:
+  - note: the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=prachitgad-fort'
+    quote: शृंगारपूर हे किल्ल्याच्या पायथ्याचे गाव आहे.
+  - url: 'https://durgbharari.in/prachitgad/'
+    quote: 'the only viable route to the fort is from the Konkan side, starting from the village of Shringarpur'
+place.yaml / plan.features:
+  - note: "OSM's one named thing here is the fort's own ruins node, misspelt, on open grass 50 m off the pin with nothing under it on Esri World Imagery"

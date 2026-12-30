@@ -1,0 +1,45 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.58554, 72.74533],
+  "osm": "node/9196971610"
+ },
+ "nearest": {
+  "station": {
+   "name": "Kelve Road",
+   "mr": "केळवे रोड",
+   "hi": "केलवे रोड",
+   "osm": "node/1149274800",
+   "km": 6
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 56
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.7456, 19.58498],
+   "ele": 42,
+   "match": "name"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Palghar Subdistrict",
+  "postcode": "401102",
+  "state": "Maharashtra",
+  "state_district": "Palghar",
+  "town": "Saphale"
+ }
+}

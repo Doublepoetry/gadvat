@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '269'
+kind: 'fort'
+notable: false
+location: [20.43172, 73.81525]
+locationAccuracy: 'approx'
+wikidata: 'Q38251137'
+wikipedia: 'https://en.wikipedia.org/wiki/Achala_Fort'
+commons: 'Achala Fort'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

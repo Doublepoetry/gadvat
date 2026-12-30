@@ -1,0 +1,83 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Babupeth",
+   "mr": null,
+   "m": 2860,
+   "dir": "SE"
+  },
+  "bus": {
+   "name": "shivaji chauk",
+   "mr": null,
+   "m": 180,
+   "dir": "N"
+  },
+  "pathsKm": 6.1,
+  "outline": [
+   [79.30009, 19.94425],
+   [79.29844, 19.94434],
+   [79.29847, 19.94529],
+   [79.30017, 19.94515],
+   [79.30009, 19.94425]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Chanda Fort",
+   "osm": "node/1177114540",
+   "km": 1
+  },
+  "airport": {
+   "name": "Dr. Babasaheb Ambedkar International Airport",
+   "hi": "डॉ॰ बाबासाहेब आंबेडकर अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "NAG",
+   "osm": "way/128552031",
+   "km": 130
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [79.29921, 19.94528],
+   "ele": 195,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Chandrapur",
+    "mr": "चंद्रपूर",
+    "ll": [79.29867, 19.95082],
+    "ele": 185
+   },
+   "at": [79.29832, 19.946],
+   "bus": {
+    "name": "shivaji chauk",
+    "mr": null,
+    "km": 0.5
+   },
+   "rail": {
+    "name": "Chandrapur",
+    "mr": null,
+    "km": 1.1
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city": "Chandrapur",
+  "country": "India",
+  "country_code": "in",
+  "county": "Chandrapur Taluka",
+  "postcode": "442401",
+  "state": "Maharashtra",
+  "state_district": "Chandrapur"
+ }
+}

@@ -1,0 +1,38 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '185'
+kind: 'fort'
+notable: false
+location: [17.9356, 73.5781]
+locationAccuracy: 'close'
+wikidata: 'Q3582929'
+wikipedia: 'https://en.wikipedia.org/wiki/Pratapgad'
+commons: 'Pratapgad'
+plan:
+  moveSpots:
+    - name: 'Tehelni Buruj (Jiva Mahala Buruj)'
+      at: [17.93361, 73.58053]
+  outline: 'way/1569578753'
+  features:
+    [
+      'way/1494563058',
+      'way/1494563057',
+      'way/1494563059',
+      'way/1494563056',
+      'node/13694982842',
+      'node/13694982841',
+      'node/13649044497',
+      'way/1494563054',
+      'node/13694982858'
+    ]
+  paths:
+    [
+      'way/1494563061',
+      'way/1151182994',
+      'way/1494563060',
+      'way/1151182987',
+      'way/1494563064',
+      'way/1494563065',
+      'way/1151182995',
+      'way/1429135117',
+      'way/871662684'
+    ]

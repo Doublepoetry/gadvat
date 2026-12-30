@@ -1,0 +1,10 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '100'
+kind: 'fort'
+notable: false
+locationAccuracy: 'approx'
+summit: [20.3732, 74.10931]
+wikidata: 'Q97486855'
+wikipedia: 'https://en.wikipedia.org/wiki/Kanchana_Fort'
+skipRoutesAt: [[20.37408, 74.14457]]

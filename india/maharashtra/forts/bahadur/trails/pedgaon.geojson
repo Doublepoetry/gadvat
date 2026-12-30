@@ -1,0 +1,36 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Pedgaon",
+     "mr": null,
+     "ll": [74.7038, 18.51399],
+     "ele": 524,
+     "away": 500
+    },
+    "km": 0.2,
+    "climb": 0,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 524, 524, 522, 523 ],
+    "rail": {
+     "name": "Kashti",
+     "mr": null,
+     "km": 11.1
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [74.7038, 18.51399],
+     [74.70393, 18.51189]
+    ]
+   }
+  }
+ ]
+}

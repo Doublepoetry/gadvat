@@ -1,29 +1,28 @@
-station:
-  - text: 'The nearest metro station is PMC Bhavan on the Aqua Line, about 460 m away; Kasba Peth on the Purple Line is about 490 m away.'
-    textMr: 'सर्वात जवळचे मेट्रो स्थानक ॲक्वा मार्गावरील पीएमसी भवन, सुमारे 460 मी; पर्पल मार्गावरील कसबा पेठ सुमारे 490 मी.'
-    textHi: 'सबसे पास का मेट्रो स्टेशन एक्वा लाइन का पीएमसी भवन है, लगभग 460 मी; पर्पल लाइन का कसबा पेठ लगभग 490 मी.'
-    sources:
-      - { url: 'https://metrodost.com/pune/places/shaniwar-wada/', checked: '2026-12-24' }
-      - { url: 'https://metrodost.com/pune/places/shaniwar-wada/', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'Audiala and The Open Handbook give different daily hours, one 8 am to 6:30 pm and the other 9 am to 5:30 pm. No official hours were found.'
-    textMr: 'ऑडिआला आणि द ओपन हँडबुक रोजच्या वेगळ्या वेळा देतात, एक सकाळी 8 ते संध्याकाळी 6:30 आणि दुसरे सकाळी 9 ते संध्याकाळी 5:30. अधिकृत वेळ आढळली नाही.'
-    textHi: 'ऑडिआला और द ओपन हैंडबुक रोज़ के अलग समय देते हैं, एक सुबह 8 से शाम 6:30 और दूसरा सुबह 9 से शाम 5:30. कोई आधिकारिक समय नहीं मिला.'
-    sources:
-      - {
-          url: 'https://theopenhandbook.com/shaniwar-wada-information-35-questions-answered-complete-faq/',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://audiala.com/en/india/pune/shaniwar-wada', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'Audiala and The Open Handbook say ₹25 for Indian adults and ₹300 for foreigners, older pages say ₹5 and ₹125, and one listing mentions ₹20 online, with no official rate found. The evening light and sound show has its own ticket, and its price also differs from page to page.'
-    textMr: 'ऑडिआला आणि द ओपन हँडबुक भारतीय प्रौढांसाठी ₹25 आणि परदेशी पर्यटकांसाठी ₹300 सांगतात, जुनी पाने ₹5 आणि ₹125 सांगतात, आणि एका ठिकाणी ऑनलाइन ₹20 चा उल्लेख आहे, अधिकृत दर आढळला नाही. संध्याकाळच्या लाइट अँड साउंड शोचे तिकीट वेगळे आहे, त्याचे दरही पानागणिक वेगळे आहेत.'
-    textHi: 'ऑडिआला और द ओपन हैंडबुक भारतीय वयस्कों के लिए ₹25 और विदेशियों के लिए ₹300 बताते हैं, पुराने पन्ने ₹5 और ₹125 बताते हैं, और एक जगह ऑनलाइन ₹20 का ज़िक्र है, आधिकारिक दर नहीं मिली. शाम के लाइट एंड साउंड शो का टिकट अलग है, उसके दाम भी हर पन्ने पर अलग हैं.'
-    sources:
-      - {
-          url: 'https://theopenhandbook.com/shaniwar-wada-information-35-questions-answered-complete-faq/',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://audiala.com/en/india/pune/shaniwar-wada', checked: '2026-12-24' }
-notFound: ['water', 'months', 'rope', 'guide', 'food', 'stay', 'reach', 'airport', 'signal', 'walk']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+hi.md / name:
+  - note: the spelling the pages use
+  - url: 'https://hi.wikipedia.org/wiki/शनिवार_वाड़ा'
+    quote: भारत के महाराष्ट्र राज्य के पुणे शहर में स्थित एक दुर्ग है
+  - url: 'https://hi.wikipedia.org/wiki/पुणे'
+    quote: पेशवा ने मुठा नदी के किनारे शनिवार वाड़ा बनाया
+History:
+  - url: 'https://hi.wikipedia.org/wiki/पुणे'
+    quote: पेशवा ने मुठा नदी के किनारे शनिवार वाड़ा बनाया
+Railway station:
+  - url: 'https://metrodost.com/pune/places/shaniwar-wada/'
+    checked: '2026-12-24'
+  - url: 'https://metrodost.com/pune/places/shaniwar-wada/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://theopenhandbook.com/shaniwar-wada-information-35-questions-answered-complete-faq/'
+    checked: '2026-12-24'
+  - url: 'https://audiala.com/en/india/pune/shaniwar-wada'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://theopenhandbook.com/shaniwar-wada-information-35-questions-answered-complete-faq/'
+    checked: '2026-12-24'
+  - url: 'https://audiala.com/en/india/pune/shaniwar-wada'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: inside the walls; without it the top falls on the street south of them

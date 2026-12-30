@@ -1,0 +1,15 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '259'
+kind: 'fort'
+notable: false
+locationAccuracy: 'approx'
+wikidata: 'Q7916886'
+wikipedia: 'https://en.wikipedia.org/wiki/Vasota_Fort'
+filename: '259-vasota-fortvyaghragad.md'
+startNames: [['Tambi', 'Met Indavli', 'मेट इंदवली']]
+plan:
+  sources: 'sources.yaml'
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'
+  paths: ['way/1151186469', 'way/158629511', 'way/871713450']

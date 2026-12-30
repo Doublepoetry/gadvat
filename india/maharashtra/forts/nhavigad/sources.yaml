@@ -1,128 +1,51 @@
-short:
-  water:
-    text: 'Only one drinkable tank, on the way up'
-    textMr: 'पिण्याचे एकच टाके, चढाईच्या वाटेवर'
-    textHi: 'पीने की एक ही टंकी, चढ़ाई के रास्ते पर'
-  stay:
-    text: 'No stay on the fort'
-    textMr: 'गडावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
-  reach:
-    text: 'ST bus only as far as Bhilwadi'
-    textMr: 'एसटी फक्त भिलवाडीपर्यंत'
-    textHi: 'एसटी सिर्फ़ भिलवाडी तक'
-water:
-  - at: 'way'
-    text: 'On the ridge up, a rock-cut tank just past the Saptashrungi carving holds drinkable water, the only drinking source on the fort.'
-    textMr: 'चढाईच्या सोंडेवर सप्तशृंगी देवीच्या शिल्पाच्या थोडे पुढे खडकातील टाक्यात पिण्यायोग्य पाणी आहे; गडावरील पिण्याच्या पाण्याचा हा एकमेव स्रोत आहे.'
-    textHi: 'चढ़ाई की धार पर सप्तशृंगी देवी की मूर्ति से थोड़ा आगे चट्टान की टंकी में पीने योग्य पानी है; गढ़ पर पीने के पानी का यही एक स्रोत है.'
-    sources:
-      - { url: 'https://durgbharari.in/nhavigad/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [7, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'base'
-    text: 'Meals can be arranged in Patalwadi village.'
-    textMr: 'पाताळवाडी गावात जेवणाची सोय होते.'
-    textHi: 'पाताळवाडी गाँव में भोजन की व्यवस्था हो जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Nhavigad-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is nowhere to stay on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Nhavigad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'ST and other buses run from Taharabad as far as Bhilwadi, the Mangi-Tungi base village.'
-    textMr: 'ताहाराबादहून मांगीतुंगीच्या पायथ्याच्या भिलवाडीपर्यंत एसटी आणि इतर बस आहेत.'
-    textHi: 'ताहाराबाद से मांगीतुंगी की तलहटी के भिलवाडी तक एसटी और दूसरी बसें हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Shared rickshaws run from Taharabad to Bhilwad, 2 hours on foot from Patalwadi; to reach Vadakhel a whole rickshaw must be hired.'
-    textMr: 'ताहाराबाद ते भिलवड सीटप्रमाणे रिक्षा चालतात, तिथून पाताळवाडी चालत 2 तास; वडाखेलपर्यंत जाण्यासाठी पूर्ण रिक्षा भाड्याने घ्यावी लागते.'
-    textHi: 'ताहाराबाद से भिलवड तक सीट के हिसाब से रिक्शा चलते हैं, वहाँ से पाताळवाडी पैदल 2 घंटे; वडाखेल तक जाने के लिए पूरा रिक्शा किराये पर लेना पड़ता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'From Taharabad take the Pimpalner road 7 km, turn left through Bhilwad, then left again past Vadakhel to Patalwadi at the foot.'
-    textMr: 'ताहाराबादहून पिंपळनेर रस्त्यावर 7 किमी, डावीकडे भिलवड मार्गे, पुढे डावीकडील रस्ता वडाखेल मार्गे पायथ्याच्या पाताळवाडीला जातो.'
-    textHi: 'ताहाराबाद से पिंपळनेर रोड पर 7 किमी, बाएँ भिलवड होकर, फिर बायाँ रास्ता वडाखेल होकर तलहटी की पाताळवाडी जाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Patalwadi, about 5 km from Bhilwadi, can be reached directly by private vehicle.'
-    textMr: 'भिलवाडीपासून सुमारे 5 किमीवरील पाताळवाडीपर्यंत खाजगी वाहन थेट जाते.'
-    textHi: 'भिलवाडी से लगभग 5 किमी दूर पाताळवाडी तक निजी वाहन सीधे जाता है.'
-    sources:
-      - { url: 'https://durgbharari.in/nhavigad/', checked: '2026-12-24' }
-walk:
-  - hours: [1.5, 1.5]
-    covers: 'one way'
-    text: 'Patalwadi up the northern ridge to the top, 1.5 hours; soil on the last rock-cut steps makes them slippery and a 30 ft rope is advised.'
-    textMr: 'पाताळवाडीतून उत्तर सोंडेने माथ्यावर दीड तास; शेवटच्या कातळ पायऱ्यांवर माती साचल्याने घसरण होते, 30 फुटी दोर बाळगल्यास उत्तम.'
-    textHi: 'पाताळवाडी से उत्तरी धार से चोटी तक डेढ़ घंटा; आखिरी चट्टानी सीढ़ियों पर मिट्टी जमने से फिसलन रहती है, 30 फुट की रस्सी साथ रखना अच्छा है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/nhavigad/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'rope'
-    text: 'No page says a rope is needed. Trekshitiz says a 30 ft rope is best carried for the soil-covered steps; Durgbharari says the direct steps to the bastion are broken and need rock climbing, with a safer path round to the left.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/nhavigad/', checked: '2026-12-24' }
-notFound: ['water top', 'guide', 'access', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On the way:
+  - url: 'https://durgbharari.in/nhavigad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Nhavigad-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Nhavigad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangi-tungi-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://durgbharari.in/nhavigad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/nhavigad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Nhavigad-fort'
+Where sources disagree / Rope:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nhavigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/nhavigad/'
+    checked: '2026-12-24'

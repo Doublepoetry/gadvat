@@ -1,0 +1,9 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '011'
+kind: 'fort'
+notable: false
+location: [20.42896, 75.23479]
+locationAccuracy: 'close'
+wikidata: 'Q24908268'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Antur%20Fort'
+commons: 'Antur Fort'

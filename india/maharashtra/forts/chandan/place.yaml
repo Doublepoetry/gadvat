@@ -1,0 +1,13 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '041'
+kind: 'fort'
+notable: false
+location: [17.84638, 74.04387]
+locationAccuracy: 'close'
+wikidata: 'Q24951772'
+wikipedia: 'https://en.wikipedia.org/wiki/Chandan_Fort'
+commons: 'Chandan Fort'
+startNames: [[null, 'Belmachi', 'बेलमाची']]
+plan:
+  outline: 'way/1216323730'
+  features: ['node/5458502403']

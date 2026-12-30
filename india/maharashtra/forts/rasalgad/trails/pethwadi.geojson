@@ -1,0 +1,50 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Pethwadi",
+     "mr": null,
+     "ll": [73.50945, 17.76914],
+     "ele": 439,
+     "away": 120
+    },
+    "km": 0.6,
+    "climb": 97,
+    "min": 20,
+    "grade": "easy",
+    "roadNearTop": false,
+    "profile": [ 439, 445, 483, 497, 510, 519, 536, 536 ],
+    "toTop": [
+     [73.51193, 17.76524],
+     [73.51155, 17.76461]
+    ],
+    "bus": {
+     "name": "Khed ST Bus Stand",
+     "mr": null,
+     "km": 13
+    },
+    "rail": {
+     "name": "Kalambani Budruk",
+     "mr": "कळंबणी बुद्रुक",
+     "km": 9.4
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.50945, 17.76914],
+     [73.51006, 17.76854],
+     [73.5104, 17.76778],
+     [73.51101, 17.7674],
+     [73.51153, 17.76676],
+     [73.51159, 17.7657],
+     [73.51193, 17.76524]
+    ]
+   }
+  }
+ ]
+}

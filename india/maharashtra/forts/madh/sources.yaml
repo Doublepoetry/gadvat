@@ -1,68 +1,65 @@
-short:
-  access:
-    text: 'No public entry, view from outside only'
-    textMr: 'आत प्रवेश नाही, फक्त बाहेरून पाहता येतो'
-    textHi: 'अंदर प्रवेश नहीं, सिर्फ़ बाहर से देखें'
-  reach:
-    text: 'BEST bus 271 from Malad West to Madh'
-    textMr: 'मालाड पश्चिमेहून मढला बेस्ट बस 271'
-    textHi: 'मालाड पश्चिम से मढ की बेस्ट बस 271'
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Madh', checked: '2026-12-24' }
-access:
-  - kind: 'permit'
-    text: 'The fort is held by the armed forces and cannot be seen from inside without their permission.'
-    textMr: 'किल्ला सशस्त्र दलाच्या ताब्यात आहे; त्यांच्या परवानगीशिवाय तो आतून पाहता येत नाही.'
-    textHi: 'किला सशस्त्र बलों के कब्ज़े में है; उनकी अनुमति के बिना इसे भीतर से नहीं देखा जा सकता.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Madh', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/madh-vesova/', checked: '2026-12-24' }
-  - kind: 'rule'
-    text: 'The public may not enter; the fort can only be seen from outside, and photography is banned.'
-    textMr: 'सामान्य लोकांना आत प्रवेश नाही; किल्ला फक्त बाहेरून पाहता येतो आणि छायाचित्रणास मनाई आहे.'
-    textHi: 'आम लोगों को भीतर प्रवेश नहीं है; किला केवल बाहर से देखा जा सकता है और फ़ोटो खींचना मना है.'
-    sources:
-      - { url: 'https://durgbharari.in/madh-vesova/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/madh-vesova/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Madh', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'BEST bus 271 from Malad West runs 15 km to Madh; from the stop walk towards the Killeshwar Mahadev temple to reach the back of the fort.'
-    textMr: 'मालाड पश्चिमेहून बेस्टची 271 क्रमांकाची बस 15 किमीवरील मढला जाते; थांब्यावरून किल्लेश्वर महादेव मंदिराकडे चालत गेल्यास किल्ल्याच्या मागच्या बाजूस पोहोचता येते.'
-    textHi: 'मालाड पश्चिम से बेस्ट की 271 नंबर बस 15 किमी दूर मढ जाती है; बस स्टॉप से किल्लेश्वर महादेव मंदिर की ओर चलने पर किले के पिछले हिस्से तक पहुँचते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Madh', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/madh-vesova/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Madh', checked: '2026-12-24' }
-  - by: 'boat'
-    text: 'A passenger ferry crosses the creek between Versova jetty and Madh jetty all year.'
-    textMr: 'वर्सोवा जेटी आणि मढ जेटी यांच्यामध्ये खाडी ओलांडणारी प्रवासी बोट वर्षभर चालते.'
-    textHi: 'वर्सोवा जेट्टी और मढ जेट्टी के बीच खाड़ी पार करने वाली यात्री नाव साल भर चलती है.'
-    sources:
-      - { url: 'https://madhlocal.in/ferry/', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Madh_Island', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'By road from Malad West, the Malad-Marve road leads to Marve and the Marve-Madh road runs south past Aksa and Erangal to Madh.'
-    textMr: 'मालाड पश्चिमेहून मालाड-मार्वे रस्त्याने मार्वेला जावे; तिथून मार्वे-मढ रस्ता अक्सा आणि एरंगळमार्गे दक्षिणेकडे मढला जातो.'
-    textHi: 'मालाड पश्चिम से मालाड-मार्वे सड़क मार्वे तक जाती है; वहाँ से मार्वे-मढ सड़क अक्सा और एरंगल होकर दक्षिण में मढ पहुँचती है.'
-    sources:
-      - { url: 'https://madhlocal.in/explore/', checked: '2026-12-24' }
-station:
-  - text: 'Malad station, about 13 to 14 km from Madh village.'
-    textMr: 'मालाड स्थानक, मढ गावापासून सुमारे 13 ते 14 किमी.'
-    textHi: 'मालाड स्टेशन, मढ गाँव से लगभग 13 से 14 किमी.'
-    sources:
-      - { url: 'https://madhlocal.in/explore/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/madh-vesova/', checked: '2026-12-24' }
-walk:
-  - hours: [0.5, 0.5]
-    covers: 'whole route'
-    text: 'Seeing the fort from outside, along the path round its walls, takes about half an hour.'
-    textMr: 'तटबंदीच्या कडेने जाणाऱ्या पायवाटेने किल्ला बाहेरून पाहायला सुमारे अर्धा तास लागतो.'
-    textHi: 'दीवारों के किनारे की पगडंडी से किले को बाहर से देखने में लगभग आधा घंटा लगता है.'
-    sources:
-      - { url: 'https://durgbharari.in/madh-vesova/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/madh-vesova/', checked: '2026-12-24' }
-notFound: ['water', 'rope', 'guide', 'food', 'stay', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+hi.md / name:
+  - note: the spelling the pages use
+  - url: 'https://hi.wikipedia.org/wiki/मढ़_दुर्ग'
+    quote: मुम्बई के उत्तरी भाग में मढ़ द्वीप पर स्थित एक छोटा सा किला है
+  - url: 'https://navbharatlive.com/maharashtra/mumbai/madh-versova-bridge-project-piyush-goyal-1393387.html'
+    quote: मढ़ किला और आसपास के समुद्र तटों तक पहुंच आसान होगी
+History:
+  - url: 'https://navbharatlive.com/maharashtra/mumbai/madh-versova-bridge-project-piyush-goyal-1393387.html'
+    quote: मढ़ किला और आसपास के समुद्र तटों तक पहुंच आसान होगी
+  - url: 'https://hi.wikipedia.org/wiki/मढ़_दुर्ग'
+    quote: मुम्बई के उत्तरी भाग में मढ़ द्वीप पर स्थित एक छोटा सा किला है
+  - url: 'https://hi.wikipedia.org/wiki/मढ़_दुर्ग'
+    quote: यह किला मढ़ गाँव के पास स्थित है
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Madh'
+    checked: '2026-12-24'
+Rules and closures / Permit:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Madh'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/madh-vesova/'
+    checked: '2026-12-24'
+Rules and closures / Rule:
+  - url: 'https://durgbharari.in/madh-vesova/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/madh-vesova/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Madh'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Madh'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/madh-vesova/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Madh'
+    checked: '2026-12-24'
+How to reach / By boat:
+  - url: 'https://madhlocal.in/ferry/'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Madh_Island'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://madhlocal.in/explore/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://madhlocal.in/explore/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/madh-vesova/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://durgbharari.in/madh-vesova/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/madh-vesova/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Madh%20Fort%20(Varsova%20Fort)-fort'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'
+place.yaml / startNames:
+  - note: the base village the pages name
+  - url: 'https://durgbharari.in/madh-vesova/'
+    quote: 'From Malad West, BEST bus number 271 takes you 15 km to Madh village.'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Madh'
+    quote: 'From there, we reach the back side of the fort walking towards Killeshwar temple.'

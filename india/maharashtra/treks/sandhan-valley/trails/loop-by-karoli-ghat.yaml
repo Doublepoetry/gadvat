@@ -1,0 +1,6 @@
+# How this way is put together, by hand. The trail job reads it and writes loop-by-karoli-ghat.geojson.
+id: loop-by-karoli-ghat
+headingIsName: true # its heading in README.md is shown as its name
+shape: 'loop'
+from: [19.52381, 73.68434]
+osm: ['way/1351208223', 'way/865922026']

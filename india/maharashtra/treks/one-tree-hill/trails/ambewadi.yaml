@@ -1,0 +1,4 @@
+# How this way is put together, by hand. The trail job reads it and writes ambewadi.geojson.
+id: ambewadi
+headingIsName: true # its heading in README.md is shown as its name
+osm: ['way/1448011880', 'way/1150661638', 'way/1530041087', 'way/1530041092', 'way/1530041086']

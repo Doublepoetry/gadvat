@@ -1,69 +1,43 @@
-months:
-  best: [7, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Vardhangad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'Vardhangad village is 30 km from Satara on the Satara to Pandharpur road.'
-    textMr: 'वर्धनगड गाव सातारा-पंढरपूर रस्त्यावर साताऱ्यापासून 30 किमी आहे.'
-    textHi: 'वर्धनगड गाँव सातारा-पंढरपुर सड़क पर सातारा से 30 किमी है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Vardhangad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/vardhangad/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'From Phaltan, Pusegaon is 41 km by Molghat and Vardhangad village is 7 km further.'
-    textMr: 'फलटणहून मोळघाट मार्गे पुसेगाव 41 किमी आणि तिथून वर्धनगड गाव 7 किमी आहे.'
-    textHi: 'फलटण से मोळघाट होकर पुसेगाव 41 किमी और वहाँ से वर्धनगड गाँव 7 किमी है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Vardhangad-fort', checked: '2026-12-24' }
-walk:
-  - hours: [0.5, 0.5]
-    covers: 'one way'
-    text: 'Vardhangad village to the fort gate by a broad path, about half an hour.'
-    textMr: 'वर्धनगड गावातून प्रशस्त वाटेने गडाच्या दरवाजापर्यंत सुमारे अर्धा तास.'
-    textHi: 'वर्धनगड गाँव से चौड़े रास्ते से गढ़ के दरवाज़े तक लगभग आधा घंटा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vardhangad/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says there is drinking water all year. Durgbharari says the cistern by the Shiva temple is drinkable and the main source, while Wikipedia says the two ponds south of the temple are not fit to drink from. They may mean different tanks.'
-    textMr: 'ट्रेकक्षितिजनुसार वर्षभर पिण्याचे पाणी असते. दुर्गभरारीनुसार शिवमंदिराजवळचे टाके पिण्यायोग्य आणि पाण्याचा मुख्य स्रोत आहे, तर विकिपीडियानुसार मंदिराच्या दक्षिणेकडील दोन तळ्यांचे पाणी पिण्यायोग्य नाही. ही वेगवेगळी टाकी असू शकतात.'
-    textHi: 'ट्रेकक्षितिज के अनुसार साल भर पीने का पानी रहता है. दुर्गभरारी के अनुसार शिव मंदिर के पास की टंकी का पानी पीने लायक है और वही मुख्य स्रोत है, जबकि विकिपीडिया के अनुसार मंदिर के दक्षिण के दो तालाबों का पानी पीने लायक नहीं है. हो सकता है ये अलग-अलग टंकियाँ हों.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vardhangad/', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Vardhangad_Fort', checked: '2026-12-24' }
-  - about: 'stay'
-    text: 'Trekshitiz says there is no place to stay on the fort. Durgbharari says the hall of the Vardhani Mata temple takes 8 to 10 people, and the priest locks it at dusk if nobody is there.'
-    textMr: 'ट्रेकक्षितिजनुसार गडावर राहण्याची सोय नाही. दुर्गभरारीनुसार वर्धनी माता मंदिराच्या सभामंडपात 8 ते 10 जण राहू शकतात, आणि कोणी नसेल तर पुजारी संध्याकाळी त्याला कुलूप लावतात.'
-    textHi: 'ट्रेकक्षितिज के अनुसार किले पर ठहरने की जगह नहीं है. दुर्गभरारी के अनुसार वर्धनी माता मंदिर के सभामंडप में 8 से 10 लोग ठहर सकते हैं, और कोई न हो तो पुजारी शाम को ताला लगा देते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vardhangad/', checked: '2026-12-24' }
-notFound:
-  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://en.wikipedia.org/wiki/Vardhangad_Fort'
+    quote: The construction of the fort was undertaken in 1673 by Chhatrapati Shivaji Maharaj and was finished in 1674.
+  - url: 'https://durgbharari.in/vardhangad/'
+    quote: It is believed that Chhatrapati Shivaji Maharaj built Vardhangad after the killing of Afzal Khan.
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Vardhangad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Vardhangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vardhangad/'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Vardhangad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vardhangad/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Vardhangad-fort'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vardhangad/'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Vardhangad_Fort'
+    checked: '2026-12-24'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vardhangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vardhangad/'
+    checked: '2026-12-24'

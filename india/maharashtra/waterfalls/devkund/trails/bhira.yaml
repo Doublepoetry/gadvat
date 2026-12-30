@@ -1,0 +1,6 @@
+# How this way is put together, by hand. The trail job reads it and writes bhira.geojson.
+# From the road at Bhira Camp, OSM's "Bedgaon to Bhira" path to the start of the "Devkund trail";
+# the three ways are walked whole and meet end to end
+id: bhira
+headingIsName: true # its heading in README.md is shown as its name
+osm: ['way/1530121067', 'way/1151244271', 'way/867015699']

@@ -1,0 +1,26 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '257'
+kind: 'fort'
+notable: false
+location: [19.32895, 72.81495]
+locationAccuracy: 'close'
+wikidata: 'Q3230299'
+wikipedia: 'https://en.wikipedia.org/wiki/Fort_Vasai'
+commons: 'Vasai Fort'
+filename: '257-vasai-fortbassein-fort.md'
+skipRoutesFrom: ['Pachu Bandar']
+plan:
+  gates:
+    - at: [19.32882, 72.81552]
+  outline: 'way/122375191'
+  features: ['node/1203395725']
+  sources: 'sources.yaml'
+  paths:
+    [
+      'way/104294988',
+      'way/213708092',
+      'way/104294987',
+      'way/104295545',
+      'way/1228233435',
+      'way/1228233436'
+    ]

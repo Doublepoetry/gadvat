@@ -1,0 +1,71 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Uran",
+   "mr": "उरण",
+   "m": 910,
+   "dir": "E"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 590,
+   "dir": "E"
+  },
+  "pathsKm": 16.2
+ },
+ "nearest": {
+  "station": {
+   "name": "Uran City",
+   "osm": "node/5442005137",
+   "km": 2
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 19
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.92944, 18.87806],
+   "ele": 14,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Uran",
+    "mr": "उरण",
+    "ll": [72.9386, 18.8808],
+    "ele": 9
+   },
+   "at": [72.92958, 18.87816],
+   "bus": {
+    "name": "New Customs House",
+    "mr": null,
+    "km": 12
+   },
+   "rail": {
+    "name": "Uran City",
+    "mr": null,
+    "km": 1.5
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Uran Subdistrict",
+  "postcode": "400702",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "town": "Uran"
+ }
+}

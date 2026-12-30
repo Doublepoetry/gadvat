@@ -1,0 +1,50 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Korigad sometimes.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Korigad_sometimes.jpg/1280px-Korigad_sometimes.jpg"
+  width: 1280
+  height: 960
+  credit: "Amogh Sarpotdar"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Korigad_sometimes.jpg"
+  taken: "2007-06"
+- file: "Korigad from Lonavla.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Korigad_from_Lonavla.JPG/1280px-Korigad_from_Lonavla.JPG"
+  width: 1280
+  height: 855
+  credit: "Rishabh Tatiraju"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Korigad_from_Lonavla.JPG"
+  taken: "2015-12"
+- file: "Korigad bastion.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Korigad_bastion.jpg/1280px-Korigad_bastion.jpg"
+  width: 1280
+  height: 960
+  credit: "Amogh Sarpotdar"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Korigad_bastion.jpg"
+  taken: "2007-06"
+- file: "Korigad1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Korigad1.jpg/1280px-Korigad1.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Korigad1.jpg"
+- file: "Korigad2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Korigad2.jpg/1280px-Korigad2.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Korigad2.jpg"

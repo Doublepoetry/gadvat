@@ -1,27 +1,7 @@
-short:
-  access:
-    text: 'Closed to the public, naval base'
-    textMr: 'लोकांसाठी बंद, नौदलाचा तळ'
-    textHi: 'जनता के लिए बंद, नौसेना का अड्डा'
-access:
-  - kind: 'rule'
-    text: 'The castle is inside the naval station INS Angre and is not open to the public.'
-    textMr: 'हा किल्ला आयएनएस आंग्रे या नौदल तळाच्या आत आहे आणि लोकांसाठी खुला नाही.'
-    textHi: 'यह किला आईएनएस आंग्रे नौसेना अड्डे के भीतर है और जनता के लिए खुला नहीं है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Bombay_Castle', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Bombay_Castle', checked: '2026-12-24' }
-notFound:
-  [
-    'water',
-    'months',
-    'rope',
-    'guide',
-    'food',
-    'stay',
-    'reach',
-    'station',
-    'airport',
-    'signal',
-    'walk'
-  ]
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Rules and closures / Rule:
+  - url: 'https://en.wikipedia.org/wiki/Bombay_Castle'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Bombay_Castle'
+    checked: '2026-12-24'

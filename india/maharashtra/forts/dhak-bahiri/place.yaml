@@ -1,0 +1,15 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '051'
+kind: 'fort'
+notable: false
+location: [18.87489, 73.42833]
+locationAccuracy: 'approx'
+wikidata: 'Q24945465'
+wikipedia: 'https://en.wikipedia.org/wiki/Dhak_Bahiri'
+commons: 'Dhak Bahiri'
+checkFlag: 'Pin falls in Raigad district, listed as Pune'
+startNames: [['Vadap', 'Vadap', 'वदप']]
+keepRoutesAt: [[18.9136, 73.37732]]
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

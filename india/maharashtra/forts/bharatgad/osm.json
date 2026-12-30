@@ -1,0 +1,46 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Masure",
+   "mr": null,
+   "m": 320,
+   "dir": "E"
+  },
+  "pathsKm": 2.4
+ },
+ "nearest": {
+  "station": {
+   "name": "Sindhudurg",
+   "osm": "node/6166996097",
+   "km": 20
+  },
+  "airport": {
+   "name": "Sindhudurg Airport",
+   "iata": "SDW",
+   "osm": "way/890926946",
+   "km": 19
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.49914, 16.17139],
+   "ele": 76,
+   "match": "pin"
+  },
+  "ways": [
+   "masure"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Malvan Taluka",
+  "postcode": "416608",
+  "state": "Maharashtra",
+  "state_district": "Sindhudurg",
+  "village": "Masure"
+ }
+}

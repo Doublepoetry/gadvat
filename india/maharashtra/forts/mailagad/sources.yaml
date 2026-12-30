@@ -1,73 +1,56 @@
-short:
-  water:
-    text: 'None drinkable on top, pump at the foot'
-    textMr: 'किल्ल्यावर नाही, खालच्या वस्तीत हातपंप'
-    textHi: 'किले पर नहीं, नीचे बस्ती में हैंडपंप'
-  stay:
-    text: 'No stay on the fort'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की जगह नहीं'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water on the fort; the water in its tanks is not fit to drink.'
-    textMr: 'किल्ल्यावर पिण्याचे पाणी नाही; टाक्यांतील पाणी पिण्यायोग्य नाही.'
-    textHi: 'किले पर पीने का पानी नहीं है; टंकियों का पानी पीने लायक नहीं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/mailgad/', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'A hand pump in the small settlement below the fort gives water.'
-    textMr: 'किल्ल्याखालील छोट्या वस्तीत हातपंपाचे पाणी मिळते.'
-    textHi: 'किले के नीचे की छोटी बस्ती में हैंडपंप का पानी मिलता है.'
-    sources:
-      - { url: 'https://durgbharari.in/mailgad/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Meals can be had in Jalgaon Jamod, the taluka town.'
-    textMr: 'जेवणाची सोय जळगाव जामोद या तालुक्याच्या गावात होते.'
-    textHi: 'खाने की व्यवस्था तालुका मुख्यालय जळगाव जामोद में हो जाती है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'Raipur, the base village, is 68 km from Shegaon, about one and a half hours by private vehicle.'
-    textMr: 'पायथ्याचे रायपूर गाव शेगावपासून 68 किमी आहे; खाजगी वाहनाने सुमारे दीड तास लागतो.'
-    textHi: 'तलहटी का रायपूर गाँव शेगाव से 68 किमी है; निजी वाहन से लगभग डेढ़ घंटा लगता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Raipur is 18 km from Jalgaon Jamod and 50 km from Khamgaon via Nandura; with little transport, a private vehicle suits best.'
-    textMr: 'रायपूर जळगाव जामोदपासून 18 किमी आणि नांदुरामार्गे खामगावपासून 50 किमी आहे; वाहतूक कमी असल्याने खाजगी वाहन सोयीचे.'
-    textHi: 'रायपूर जळगाव जामोद से 18 किमी और नांदुरा होकर खामगाव से 50 किमी है; साधन कम होने से निजी वाहन सुविधाजनक है.'
-    sources:
-      - { url: 'https://durgbharari.in/mailgad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/mailgad/', checked: '2026-12-24' }
-station:
-  - text: 'Shegaon, on the Mumbai to Nagpur railway line, is the nearby big town and station used for this fort.'
-    textMr: 'मुंबई-नागपूर लोहमार्गावरील शेगाव हे या किल्ल्यासाठी जवळचे मोठे शहर आणि स्थानक आहे.'
-    textHi: 'मुंबई-नागपूर रेलमार्ग पर शेगाव इस किले के लिए पास का बड़ा शहर और स्टेशन है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad', checked: '2026-12-24' }
-walk:
-  - hours: [0.75, 1]
-    covers: 'one way'
-    text: 'From the Raipur Mahalgad settlement the climb to the fort takes 45 minutes to 1 hour.'
-    textMr: 'रायपूर महालगड वस्तीतून किल्ला चढायला पाऊण ते 1 तास लागतो.'
-    textHi: 'रायपूर महालगड बस्ती से किले की चढ़ाई में पौन से 1 घंटा लगता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/mailgad/', checked: '2026-12-24' }
-notFound: ['rope', 'guide', 'access', 'food top', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+mr.md / name:
+  - note: the spelling the pages use
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad'
+    quote: बुलढाणा जिल्ह्यात असलेला मैलगड हा एकमेव डोंगरी किल्ला आहे
+  - url: 'https://durgbharari.in/मैलगड/'
+    quote: बुलढाणा जिल्ह्यात असलेला एकमेव गिरीदुर्ग म्हणजे मैलगड
+hi.md / name:
+  - note: the spelling the pages use
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad'
+    quote: बुलढाणा जिल्ह्यात असलेला मैलगड हा एकमेव डोंगरी किल्ला आहे
+  - url: 'https://durgbharari.in/मैलगड/'
+    quote: बुलढाणा जिल्ह्यात असलेला एकमेव गिरीदुर्ग म्हणजे मैलगड
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://www.livehistoryindia.com/story/monuments/mailgad-fort-pride-of-the-nawabs'
+    quote: 'the fort was built by the Nawabs of Achalpur – probably, the first Nawab, Ismail Khan – around 1757'
+First line:
+  - url: 'https://durgbharari.in/mailgad/'
+    quote: Mailgad is the only hill fort in the Buldhana district
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad'
+    quote: सातपुडा डोंगर रांगेत मैलगड (महलगड) नावाचा किल्ला आहे
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/mailgad/'
+    checked: '2026-12-24'
+Water / At the base:
+  - url: 'https://durgbharari.in/mailgad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://durgbharari.in/mailgad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/mailgad/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mailgad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/mailgad/'
+    checked: '2026-12-24'

@@ -1,91 +1,53 @@
-short:
-  water:
-    text: 'In Rajmachi village below the citadel'
-    textMr: 'बालेकिल्ल्याखालील राजमाची गावात'
-    textHi: 'बालेकिले के नीचे राजमाची गाँव में'
-  stay:
-    text: 'In Udhewadi village, temple or cave'
-    textMr: 'उधेवाडी गावात, मंदिरात किंवा गुहेत'
-    textHi: 'उधेवाडी गाँव, मंदिर या गुफा में'
-  reach:
-    text: 'Bus or rickshaw, Karjat to Kondivade'
-    textMr: 'कर्जतहून कोंदीवडेला बस किंवा रिक्षा'
-    textHi: 'कर्जत से कोंदीवडे तक बस या रिक्शा'
-water:
-  - at: 'base'
-    text: 'Water is available in Rajmachi (Udhewadi) village on the plateau below the citadel.'
-    textMr: 'बालेकिल्ल्याखालील माचीवरच्या राजमाची (उधेवाडी) गावात पाण्याची सोय होते.'
-    textHi: 'बालेकिले के नीचे माची पर के राजमाची (उधेवाडी) गाँव में पानी मिलता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rajmachi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rajmachi-fort', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rajmachi-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'base'
-    text: 'Meals are available in Udhewadi (Rajmachi) village.'
-    textMr: 'उधेवाडी (राजमाची) गावात जेवणाची सोय होते.'
-    textHi: 'उधेवाडी (राजमाची) गाँव में खाने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rajmachi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/rajmachi/', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'Udhewadi village offers stay, as do the Bhairavnath temple, the cave on the way to the citadel and the rooms of a rural aid programme.'
-    textMr: 'उधेवाडी गावात राहण्याची सोय होते; भैरवनाथाच्या मंदिरात, बालेकिल्ल्याच्या वाटेवरील गुहेत आणि ग्रामविकास संस्थेच्या खोल्यांतही राहता येते.'
-    textHi: 'उधेवाडी गाँव में ठहरने की व्यवस्था है; भैरवनाथ मंदिर, बालेकिले के रास्ते की गुफा और ग्रामविकास संस्था के कमरों में भी ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rajmachi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rajmachi-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/rajmachi/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'A bus or rickshaw runs from Karjat to Kondivade village, the start of the Karjat-side climb.'
-    textMr: 'कर्जतहून कोंदीवडे गावापर्यंत बस किंवा रिक्षा मिळते; तिथून कर्जत बाजूची चढाई सुरू होते.'
-    textHi: 'कर्जत से कोंदीवडे गाँव तक बस या रिक्शा मिलता है; वहाँ से कर्जत की ओर की चढ़ाई शुरू होती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rajmachi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Rajmachi-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/rajmachi/', checked: '2026-12-24' }
-walk:
-  - hours: [3, 4]
-    covers: 'one way'
-    text: 'From Kondivade on the Karjat side, 3 to 4 hours up to Udhewadi and the fort.'
-    textMr: 'कर्जत बाजूच्या कोंदीवडे गावातून उधेवाडी व गडापर्यंत 3 ते 4 तास.'
-    textHi: 'कर्जत की ओर के कोंदीवडे गाँव से उधेवाडी और गढ़ तक 3 से 4 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rajmachi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/rajmachi/', checked: '2026-12-24' }
-      - { url: 'https://mr.wikipedia.org/wiki/राजमाची', checked: '2026-12-24' }
-checks:
-  - about: 'walk'
-    text: 'Lonavala via Tungarli: Trekshitiz says 19 km and 5 hours, Durgbharari about 15 km and roughly 5 hours, Marathi Wikipedia 15 km and 3 to 4 hours.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rajmachi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/rajmachi/', checked: '2026-12-24' }
-      - { url: 'https://mr.wikipedia.org/wiki/राजमाची', checked: '2026-12-24' }
-notFound:
-  ['water top', 'rope', 'guide', 'access', 'food top', 'stay top', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/shriwardhan/'
+    quote: The fort has been situated on the ancient wharves since the Satvahan period
+Water / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rajmachi-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Rajmachi-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rajmachi-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rajmachi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/rajmachi/'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rajmachi-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Rajmachi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/rajmachi/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rajmachi-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Rajmachi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/rajmachi/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rajmachi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/rajmachi/'
+    checked: '2026-12-24'
+  - url: 'https://mr.wikipedia.org/wiki/राजमाची'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Rajmachi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/rajmachi/'
+    checked: '2026-12-24'
+  - url: 'https://mr.wikipedia.org/wiki/राजमाची'
+    checked: '2026-12-24'
+place.yaml / plan.sources:
+  - title: Plan of Rajmachi (Shrivardhan and Manaranjan)
+    year: '1880'
+    source: Bombay Gazetteer
+    url: 'https://commons.wikimedia.org/wiki/File:Rajmachi_Maharashtra_India_forts_map.jpg'
+    thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Rajmachi_Maharashtra_India_forts_map.jpg/250px-Rajmachi_Maharashtra_India_forts_map.jpg'

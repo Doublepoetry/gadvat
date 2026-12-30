@@ -1,0 +1,53 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.85237, 74.28458],
+  "osm": "node/9196769121"
+ },
+ "around": {
+  "village": {
+   "name": "Pratappur",
+   "mr": null,
+   "m": 3620,
+   "dir": "NW"
+  },
+  "pathsKm": 12.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Dhule",
+   "hi": "धुले",
+   "osm": "node/1224887450",
+   "km": 50
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 90
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.28625, 20.85098],
+   "ele": 1065,
+   "match": "pin"
+  },
+  "ways": [
+   "tinghari"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Baglan Taluka",
+  "historic": "Dermal fort baglan",
+  "residential": "Bilpuri",
+  "road": "ODR4",
+  "state": "Maharashtra",
+  "state_district": "Nashik District"
+ }
+}

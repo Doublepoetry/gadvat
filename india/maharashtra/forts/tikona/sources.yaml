@@ -1,142 +1,66 @@
-short:
-  water:
-    text: 'Drinking water tanks on top all year'
-    textMr: 'गडावर टाक्यांत बारमाही पिण्याचे पाणी'
-    textHi: 'किले पर साल भर पीने का पानी'
-  stay:
-    text: 'Cave on top, not in the monsoon'
-    textMr: 'गडावर गुहा, पण पावसाळ्यात नाही'
-    textHi: 'किले पर गुफा, पर बरसात में नहीं'
-  reach:
-    text: 'Bus from Kamshet to Tikonapeth'
-    textMr: 'कामशेतहून तिकोनापेठला बस'
-    textHi: 'कामशेत से तिकोनापेठ तक बस'
-water:
-  - at: 'top'
-    text: 'Tanks on the fort hold drinking water all year.'
-    textMr: 'गडावरील टाक्यांत बारमाही पिण्याचे पाणी असते.'
-    textHi: 'गढ़ की टंकियों में साल भर पीने का पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Tikona-fort', checked: '2026-12-24' }
-  - at: 'top'
-    text: 'A rock-cut tank just right of the first gate of the citadel has good drinking water.'
-    textMr: 'बालेकिल्ल्याच्या पहिल्या दरवाजाच्या लगेच उजवीकडे खडकात खोदलेल्या टाक्यात पिण्याचे चांगले पाणी आहे.'
-    textHi: 'बालेकिल्ले के पहले दरवाज़े के ठीक दाईं ओर चट्टान में खुदी टंकी में पीने का अच्छा पानी है.'
-    sources:
-      - { url: 'https://durgbharari.in/tikona/', checked: '2026-12-24' }
-months:
-  best: [7, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Small eateries at Tikonapeth and Kale Colony serve tea and snacks.'
-    textMr: 'तिकोनापेठ आणि काळे कॉलनी येथील छोट्या हॉटेलांत चहा-नाश्ता मिळतो.'
-    textHi: 'तिकोनापेठ और काळे कॉलनी के छोटे होटलों में चाय-नाश्ता मिलता है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Tikona', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    text: 'The cave on the fort holds 10 to 15 people, but not in the monsoon.'
-    textMr: 'गडावरील गुहेत 10 ते 15 जण राहू शकतात, पण पावसाळ्यात नाही.'
-    textHi: 'गढ़ की गुफा में 10 से 15 लोग ठहर सकते हैं, पर बरसात में नहीं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/tikona/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'From Kamshet the 8.30 am Paud bus and the Morse bus stop at Tikonapeth.'
-    textMr: 'कामशेतहून सकाळी 8.30 ची पौड बस आणि मोर्से बस तिकोनापेठला थांबतात.'
-    textHi: 'कामशेत से सुबह 8.30 की पौड बस और मोर्से बस तिकोनापेठ पर रुकती हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'A Parel to Tikonapeth bus leaves Parel bus stand at 6 am and reaches Tikonapeth at 11 am.'
-    textMr: 'परेल-तिकोनापेठ बस परेल बस स्थानकातून सकाळी 6 वाजता सुटते आणि 11 वाजता तिकोनापेठला पोहोचते.'
-    textHi: 'परेल-तिकोनापेठ बस परेल बस अड्डे से सुबह 6 बजे छूटती है और 11 बजे तिकोनापेठ पहुँचती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Shared jeeps run from Kamshet to Kale Colony and from Kale Colony to Tikonapeth.'
-    textMr: 'कामशेत ते काळे कॉलनी आणि काळे कॉलनी ते तिकोनापेठ अशी जीपसेवा आहे.'
-    textHi: 'कामशेत से काळे कॉलनी और काळे कॉलनी से तिकोनापेठ तक जीप चलती हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'boat'
-    text: 'Coming from Tung, a launch crosses from Kevre to Brahmanoli, a 30 minute walk from Tikonapeth.'
-    textMr: 'तुंगहून येताना केवरे येथून लाँचने ब्राम्हणोलीला जाता येते; तिथून तिकोनापेठ 30 मिनिटे चालत.'
-    textHi: 'तुंग से आते हुए केवरे से नाव द्वारा ब्राम्हणोली पहुँचें; वहाँ से तिकोनापेठ 30 मिनट पैदल.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Tikonapeth, the base village, is 26 km from Kamshet, which is 51 km from Pune.'
-    textMr: 'पायथ्याचे तिकोनापेठ गाव कामशेतपासून 26 किमी आहे; कामशेत पुण्यापासून 51 किमी.'
-    textHi: 'आधार गाँव तिकोनापेठ कामशेत से 26 किमी है; कामशेत पुणे से 51 किमी.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Tikona', checked: '2026-12-24' }
-station:
-  - text: 'Kamshet station, two stops past Lonavala, is where trekkers get off.'
-    textMr: 'लोणावळ्याच्या दोन स्टेशन पुढचे कामशेत स्टेशन येथे उतरावे.'
-    textHi: 'लोणावळा से दो स्टेशन आगे कामशेत स्टेशन पर उतरें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.75, 1]
-    covers: 'one way'
-    text: 'Tikonapeth to the fort takes 45 minutes to 1 hour.'
-    textMr: 'तिकोनापेठहून गडावर जायला पाऊण ते एक तास लागतो.'
-    textHi: 'तिकोनापेठ से गढ़ तक 45 मिनट से 1 घंटा लगता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Tikona-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/tikona/', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'Two monsoon orders by the Pune Collector are reported, both now over. My Pune Pulse says the June 2025 one, until 31 August 2025, named Tikona and banned risky acts but not the trek; Go Plan Ready says a ban on visits from 6 July to 31 August 2026 was lifted in mid-July.'
-    textMr: 'पुणे जिल्हाधिकाऱ्यांच्या पावसाळ्यातील दोन आदेशांची माहिती मिळते, दोन्ही आता संपले आहेत. माय पुणे पल्सनुसार जून 2025 च्या, 31 ऑगस्ट 2025 पर्यंतच्या आदेशात तिकोनाचे नाव होते आणि धोकादायक कृत्यांवर बंदी होती, ट्रेकवर नाही; गो प्लॅन रेडीनुसार 6 जुलै ते 31 ऑगस्ट 2026 ची भेटीवरील बंदी जुलैच्या मध्यात उठवली गेली.'
-    textHi: 'पुणे कलेक्टर के बरसात के दो आदेशों की जानकारी मिलती है, दोनों अब खत्म हो चुके हैं. माय पुणे पल्स के अनुसार जून 2025 के, 31 अगस्त 2025 तक के आदेश में तिकोना का नाम था और जोखिम भरे कामों पर रोक थी, ट्रेक पर नहीं; गो प्लान रेडी के अनुसार 6 जुलाई से 31 अगस्त 2026 तक जाने पर लगी रोक जुलाई के मध्य में हटा ली गई.'
-    sources:
-      - {
-          url: 'https://www.mypunepulse.com/pune-prohibitory-orders-imposed-at-these-lonavala-tourist-spots-till-august-31-to-ensure-public-safety/',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://goplanready.com/picnic-spots-near-pune/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/tikona/'
+    quote: the fort was likely built between 800–1000 CE.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Tikona-fort'
+    checked: '2026-12-24'
+Water / On top (2):
+  - url: 'https://durgbharari.in/tikona/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://en.wikipedia.org/wiki/Tikona'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/tikona/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort'
+    checked: '2026-12-24'
+How to reach / By boat:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://en.wikipedia.org/wiki/Tikona'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Tikona-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Tikona-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/tikona/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.mypunepulse.com/pune-prohibitory-orders-imposed-at-these-lonavala-tourist-spots-till-august-31-to-ensure-public-safety/'
+    checked: '2026-12-24'
+  - url: 'https://goplanready.com/picnic-spots-near-pune/'
+    checked: '2026-12-24'
+place.yaml / plan.moveSpots:
+  - note: "OSM's point is off the thing it names; where it is, on Esri World Imagery"
+place.yaml / startNames:
+  - note: the base village the pages name
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tikona-fort'
+    quote: गडावर जाणारी मुख्य वाट ही तिकोनापेठ या गावातून जाते.
+  - url: 'https://durgbharari.in/tikona/'
+    quote: Paths to the fort start from Gevhande and Tikona Peth.

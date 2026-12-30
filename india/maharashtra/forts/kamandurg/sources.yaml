@@ -1,92 +1,40 @@
-short:
-  water:
-    text: 'Tanks on top only until January'
-    textMr: 'गडावरील टाक्यांत जानेवारीपर्यंतच'
-    textHi: 'किले की टंकियों में जनवरी तक ही'
-  stay:
-    text: 'No stay on the fort'
-    textMr: 'गडावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
-  reach:
-    text: 'Rickshaws from Naigaon to Kaman'
-    textMr: 'नायगावहून कामणगावला रिक्षा'
-    textHi: 'नायगाव से कामणगाव तक रिक्शा'
-water:
-  - at: 'top'
-    text: 'The tanks on the fort hold water only until January.'
-    textMr: 'गडावरील टाक्यांत फक्त जानेवारीपर्यंत पाणी असते.'
-    textHi: 'गड की टंकियों में केवल जनवरी तक पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamandurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=kamandurg-fort', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamandurg-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    text: 'Trekkers have to bring their own food.'
-    textMr: 'जेवणाची व्यवस्था स्वतःच करावी लागते.'
-    textHi: 'खाने की व्यवस्था खुद करनी पड़ती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamandurg-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गड पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamandurg-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'jeep'
-    text: 'Rickshaws run from Naigaon station to Chinchpada, and from there to Kaman village.'
-    textMr: 'नायगाव स्थानकाहून रिक्षाने चिंचपाडा आणि तिथून रिक्षाने कामणगावात जाता येते.'
-    textHi: 'नायगाव स्टेशन से रिक्शा से चिंचपाडा और वहाँ से रिक्शा से कामणगाव जा सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamandurg-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Kaman village is on the Bhiwandi-Vasai road, 22 km from Bhiwandi; from it a road leads to Belkundi.'
-    textMr: 'कामणगाव भिवंडी-वसई रस्त्यावर भिवंडीपासून 22 किमीवर आहे; तिथून एक रस्ता बेलकुंडीला जातो.'
-    textHi: 'कामणगाव भिवंडी-वसई सड़क पर भिवंडी से 22 किमी पर है; वहाँ से एक सड़क बेलकुंडी जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamandurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=kamandurg-fort', checked: '2026-12-24' }
-station:
-  - text: 'Trekkers get off at Kaman station on the Diva-Vasai railway line.'
-    textMr: 'दिवा-वसई रेल्वेमार्गावरील कामण स्थानकात उतरावे.'
-    textHi: 'दिवा-वसई रेलमार्ग के कामण स्टेशन पर उतरें.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=kamandurg-fort', checked: '2026-12-24' }
-walk:
-  - hours: [2.5, 3]
-    covers: 'one way'
-    text: 'Belkundi or Devkundi to the fort, 2.5 to 3 hours; the last stretch climbs steps cut in bare rock.'
-    textMr: 'बेलकुंडी किंवा देवकुंडी ते गड, 2.5 ते 3 तास; शेवटचा टप्पा उघड्या कातळातील पायऱ्यांनी चढावा लागतो.'
-    textHi: 'बेलकुंडी या देवकुंडी से गड, 2.5 से 3 घंटे; आख़िरी हिस्सा खुली चट्टान में कटी सीढ़ियों से चढ़ना पड़ता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamandurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Kamandurg_Fort', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=kamandurg-fort', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kamandurg-fort'
+    quote: A reference to this fort can be found in “Mahakavti Bakhar” of the 11th century which states it as “Kamvandurg”
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamandurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kamandurg-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamandurg-fort'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamandurg-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamandurg-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamandurg-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamandurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kamandurg-fort'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kamandurg-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kamandurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Kamandurg_Fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kamandurg-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kamandurg-fort'

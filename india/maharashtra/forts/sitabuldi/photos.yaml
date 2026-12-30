@@ -1,0 +1,12 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Sitabuldi fort gate.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Sitabuldi_fort_gate.JPG/1280px-Sitabuldi_fort_gate.JPG"
+  width: 1280
+  height: 960
+  credit: "Gppande"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sitabuldi_fort_gate.JPG"
+  taken: "2008-10"

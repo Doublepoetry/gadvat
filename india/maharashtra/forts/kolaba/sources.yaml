@@ -1,142 +1,54 @@
-short:
-  water:
-    text: 'Water available in Alibag'
-    textMr: 'अलिबागमध्ये पाणी मिळते'
-    textHi: 'अलिबाग में पानी मिलता है'
-  stay:
-    text: 'No stay in the fort, stay in Alibag'
-    textMr: 'किल्ल्यात नाही, अलिबागला सोय'
-    textHi: 'किले में नहीं, अलिबाग में व्यवस्था'
-  access:
-    text: 'Entry fee at the fort'
-    textMr: 'किल्ल्यावर प्रवेश शुल्क'
-    textHi: 'किले पर प्रवेश शुल्क'
-  reach:
-    text: 'Bus to Alibag, on foot only at low tide'
-    textMr: 'अलिबागला बस, पायी फक्त ओहोटीला'
-    textHi: 'अलिबाग तक बस, पैदल सिर्फ़ भाटे में'
-water:
-  - at: 'base'
-    text: 'Water is available in Alibag.'
-    textMr: 'पाण्याची सोय अलिबागमध्ये आहे.'
-    textHi: 'पानी की व्यवस्था अलिबाग में है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
-        checked: '2026-12-24'
-      }
-access:
-  - kind: 'fee'
-    text: 'An entry fee is paid to the Archaeological Department at the fort; the amount is not known.'
-    textMr: 'किल्ला पाहण्यासाठी पुरातत्त्व खात्याला प्रवेश शुल्क द्यावे लागते; रक्कम माहीत नाही.'
-    textHi: 'किला देखने के लिए पुरातत्व विभाग को प्रवेश शुल्क देना पड़ता है; रकम पता नहीं है.'
-    sources:
-      - { url: 'https://durgbharari.in/kulaba/', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food in the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'किले में खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Food is available in Alibag.'
-    textMr: 'जेवणाची सोय अलिबागमध्ये आहे.'
-    textHi: 'खाने की व्यवस्था अलिबाग में है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay in the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'किले में ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Stay is available in Alibag.'
-    textMr: 'राहण्याची सोय अलिबागमध्ये आहे.'
-    textHi: 'ठहरने की व्यवस्था अलिबाग में है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: 'The fort is reached on foot from Alibag beach at low tide.'
-    textMr: 'ओहोटीच्या वेळी अलिबागच्या समुद्रकिनाऱ्यावरून किल्ल्यात चालत जाता येते.'
-    textHi: 'भाटे के समय अलिबाग के समुद्र तट से किले तक पैदल जाया जाता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Colaba-fort', checked: '2026-12-24' }
-  - by: 'boat'
-    text: 'When the tide is high, the fort can only be reached by boat.'
-    textMr: 'भरतीच्या वेळी किल्ल्यावर बोटीनेच जावे लागते.'
-    textHi: 'ज्वार के समय किले तक नाव से ही जाना पड़ता है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Kolaba_Fort', checked: '2026-12-24' }
-  - by: 'boat'
-    text: 'From Mumbai a boat goes to Mandwa, and the same ticket covers the ride on to Alibag ST stand.'
-    textMr: 'मुंबईहून बोटीने मांडव्याला जाता येते; त्याच तिकिटात अलिबाग एसटी स्थानकापर्यंत सोडतात.'
-    textHi: 'मुंबई से नाव मांडवा जाती है; उसी टिकट में अलिबाग एसटी स्टैंड तक छोड़ते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'Direct buses run from Mumbai and Pune to Alibag.'
-    textMr: 'मुंबई आणि पुण्याहून अलिबागला थेट बस आहेत.'
-    textHi: 'मुंबई और पुणे से अलिबाग के लिए सीधी बसें हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/kulaba/', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Rickshaws run from Alibag ST stand to the shore.'
-    textMr: 'अलिबाग एसटी स्थानकातून किनाऱ्यावर जाण्यासाठी रिक्षा मिळतात.'
-    textHi: 'अलिबाग एसटी स्टैंड से किनारे तक रिक्शा मिलते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.25, 0.25]
-    covers: 'one way'
-    text: 'From Alibag beach to the fort at low tide, 15 minutes on foot.'
-    textMr: 'ओहोटीच्या वेळी अलिबागच्या किनाऱ्यावरून किल्ल्यात चालत 15 मिनिटे.'
-    textHi: 'भाटे के समय अलिबाग के किनारे से किले तक पैदल 15 मिनट.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says there is no water in the fort. Durgbharari and Wikipedia describe freshwater wells inside it.'
-    textMr: 'ट्रेकक्षितिजनुसार किल्ल्यात पाणी नाही. दुर्गभरारी आणि विकिपीडियानुसार किल्ल्यात गोड्या पाण्याच्या विहिरी आहेत.'
-    textHi: 'ट्रेकक्षितिज के अनुसार किले में पानी नहीं है. दुर्गभरारी और विकिपीडिया के अनुसार किले में मीठे पानी के कुएँ हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/kulaba/', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Kolaba_Fort', checked: '2026-12-24' }
-notFound: ['rope', 'guide', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://en.wikipedia.org/wiki/Kolaba_Fort'
+    quote: The work of constructing the fort started on 19 March 1680
+  - url: 'https://en.wikipedia.org/wiki/Kolaba_Fort'
+    quote: The fort was completed in June 1681 by Chhatrapati Sambhaji Raje after the death (in 1680) of Shivaji
+Water / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://durgbharari.in/kulaba/'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Colaba-fort'
+    checked: '2026-12-24'
+How to reach / By boat:
+  - url: 'https://en.wikipedia.org/wiki/Kolaba_Fort'
+    checked: '2026-12-24'
+How to reach / By boat (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://durgbharari.in/kulaba/'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Colaba-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kulaba/'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Kolaba_Fort'
+    checked: '2026-12-24'

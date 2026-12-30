@@ -1,0 +1,9 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '024'
+kind: 'fort'
+notable: false
+location: [19.46899, 73.78051]
+locationAccuracy: 'close'
+summit: [19.46907, 73.78066]
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Bhairavgad%20%28Shirpunje%29'
+skipRoutesFrom: ['Moroshiwadi']

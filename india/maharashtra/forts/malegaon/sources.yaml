@@ -1,94 +1,53 @@
-short:
-  water:
-    text: 'Drinking water in Malegaon town'
-    textMr: 'मालेगाव शहरात पाणी मिळते'
-    textHi: 'मालेगाव शहर में पीने का पानी'
-  stay:
-    text: 'Lodges in Malegaon town'
-    textMr: 'मालेगाव शहरात लॉज'
-    textHi: 'मालेगाव शहर में लॉज'
-  access:
-    text: 'Permit needed, a school runs inside'
-    textMr: 'परवानगी लागते, आत शाळा भरते'
-    textHi: 'अनुमति ज़रूरी, अंदर स्कूल चलता है'
-  reach:
-    text: 'ST bus from Nashik to Malegaon'
-    textMr: 'नाशिकहून मालेगावला एसटी'
-    textHi: 'नाशिक से मालेगाव की एसटी'
-water:
-  - at: 'base'
-    text: 'Drinking water is available in Malegaon town.'
-    textMr: 'मालेगाव शहरात पाण्याची सोय आहे.'
-    textHi: 'मालेगाव शहर में पानी की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malegaon',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Malegaon', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malegaon', checked: '2026-12-24' }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=Malegaon', checked: '2026-12-24' }
-access:
-  - kind: 'permit'
-    text: 'Kakani school runs inside the fort, so entry is only with permission.'
-    textMr: 'किल्ल्यात काकाणी विद्यालय भरते, त्यामुळे परवानगी घेऊनच किल्ल्यात प्रवेश मिळतो.'
-    textHi: 'किले के अंदर काकाणी विद्यालय चलता है, इसलिए अनुमति लेकर ही किले में प्रवेश मिलता है.'
-    sources:
-      - { url: 'https://durgbharari.in/malegaon/', checked: '2026-12-24' }
-      - { url: 'https://www.misalpav.com/tourism/42671', checked: '2026-12-24' }
-      - { url: 'https://www.lokmat.com/maharashtra/forts-malegaon/', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Meals are available in Malegaon; the Camp area before the ST stand has good eating places.'
-    textMr: 'मालेगावात जेवणाची सोय आहे; एसटी स्टँडच्या अलीकडील कँप भागात चांगली हॉटेल आहेत.'
-    textHi: 'मालेगाव में भोजन की व्यवस्था है; एसटी स्टैंड से पहले कैंप इलाके में अच्छे होटल हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malegaon',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.misalpav.com/tourism/42671', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'Malegaon has places to stay; the Camp area before the ST stand has good lodges.'
-    textMr: 'मालेगावात राहण्याची सोय आहे; एसटी स्टँडच्या अलीकडील कँप भागात चांगले लॉज आहेत.'
-    textHi: 'मालेगाव में ठहरने की व्यवस्था है; एसटी स्टैंड से पहले कैंप इलाके में अच्छे लॉज हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malegaon',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.misalpav.com/tourism/42671', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Many ST buses run from Nashik to Malegaon; the fort is in the town, 15 minutes from the ST stand.'
-    textMr: 'नाशिकहून मालेगावला भरपूर एसटी बस आहेत; किल्ला शहरातच, एसटी स्थानकापासून 15 मिनिटांवर आहे.'
-    textHi: 'नाशिक से मालेगाव के लिए बहुत एसटी बसें हैं; किला शहर में ही, एसटी स्टैंड से 15 मिनट पर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malegaon',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'ST buses also reach Malegaon from Dhule, Jalgaon, Chalisgaon and Aurangabad.'
-    textMr: 'धुळे, जळगाव, चाळीसगाव आणि औरंगाबाद येथूनही मालेगावला एसटी बस आहेत.'
-    textHi: 'धुळे, जळगाव, चाळीसगाव और औरंगाबाद से भी मालेगाव के लिए एसटी बसें हैं.'
-    sources:
-      - { url: 'https://www.misalpav.com/tourism/42671', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'An autorickshaw from Malegaon town drops you in front of the fort, beside the Mosam bridge.'
-    textMr: 'मालेगावातून रिक्षाने किल्ल्यासमोर जाता येते; किल्ला मोसम पुलाच्या काठावर आहे.'
-    textHi: 'मालेगाव से रिक्शा से किले के सामने पहुँचते हैं; किला मोसम पुल के किनारे है.'
-    sources:
-      - { url: 'https://www.lokmat.com/maharashtra/forts-malegaon/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Malegaon is on the Mumbai-Agra highway (NH3), 108 km from Nashik city.'
-    textMr: 'मालेगाव मुंबई-आग्रा महामार्गावर, नाशिक शहरापासून 108 किमीवर आहे.'
-    textHi: 'मालेगाव मुंबई-आगरा राजमार्ग पर, नाशिक शहर से 108 किमी दूर है.'
-    sources:
-      - { url: 'https://durgbharari.in/malegaon/', checked: '2026-12-24' }
-notFound:
-  ['water top', 'rope', 'guide', 'food top', 'stay top', 'station', 'airport', 'signal', 'walk']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malegaon'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Malegaon'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malegaon'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Malegaon'
+    checked: '2026-12-24'
+Rules and closures / Permit:
+  - url: 'https://durgbharari.in/malegaon/'
+    checked: '2026-12-24'
+  - url: 'https://www.misalpav.com/tourism/42671'
+    checked: '2026-12-24'
+  - url: 'https://www.lokmat.com/maharashtra/forts-malegaon/'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malegaon'
+    checked: '2026-12-24'
+  - url: 'https://www.misalpav.com/tourism/42671'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malegaon'
+    checked: '2026-12-24'
+  - url: 'https://www.misalpav.com/tourism/42671'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=malegaon'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://www.misalpav.com/tourism/42671'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://www.lokmat.com/maharashtra/forts-malegaon/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/malegaon/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Malegaon%20Fort-fort'
+place.yaml / plan.sources:
+  - title: Plan of the fort of Malligaum
+    year: '1825'
+    source: 'Lake, Sieges of the Madras Army'
+    url: 'https://commons.wikimedia.org/wiki/File:Plan_of_the_fort_of_Malligaum.jpg'
+    thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Plan_of_the_fort_of_Malligaum.jpg/250px-Plan_of_the_fort_of_Malligaum.jpg'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'
+place.yaml / plan.outline:
+  - note: 'our trace, in shared/patch.osc'

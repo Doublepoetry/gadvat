@@ -1,0 +1,8 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '296'
+kind: 'trek'
+notable: false
+location: [19.07201, 73.53604]
+locationAccuracy: 'close'
+summit: [19.07201, 73.53604]
+startNames: [['Kadhewadi', 'Khandas', 'खांडस']]

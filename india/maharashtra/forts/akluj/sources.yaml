@@ -1,70 +1,43 @@
-short:
-  water:
-    text: 'No water in the fort'
-    textMr: 'किल्ल्यात पाणी नाही'
-    textHi: 'किले में पानी नहीं'
-  stay:
-    text: 'No place to stay in the fort'
-    textMr: 'किल्ल्यात राहण्याची सोय नाही'
-    textHi: 'किले में ठहरने की जगह नहीं'
-  access:
-    text: 'Entry ₹20, children up to 12 ₹15'
-    textMr: 'प्रवेश ₹20, 12 वर्षांपर्यंत ₹15'
-    textHi: 'प्रवेश ₹20, 12 साल तक ₹15'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no water in the fort.'
-    textMr: 'गडावर पाण्याची सोय नाही.'
-    textHi: 'किले में पानी की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj', checked: '2026-12-24' }
-months:
-  best: [7, 3]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj', checked: '2026-12-24' }
-access:
-  - kind: 'fee'
-    text: 'Entry ticket: Rs 20 for adults and Rs 15 for children up to 12.'
-    textMr: 'प्रवेश तिकीट: मोठ्यांसाठी 20 रुपये आणि 12 वर्षांपर्यंतच्या मुलांसाठी 15 रुपये.'
-    textHi: 'प्रवेश टिकट: बड़ों के लिए 20 रुपये और 12 साल तक के बच्चों के लिए 15 रुपये.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Akluj', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/akluj/', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food is available in the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'किले में खाने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay in the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले में ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'Akluj is 160 to 166 km from Pune; the road to it leaves the Pune to Solapur highway at Indapur.'
-    textMr: 'अकलूज पुण्यापासून 160 ते 166 किमी आहे; पुणे-सोलापूर मार्गावर इंदापूर येथून अकलूजचा फाटा आहे.'
-    textHi: 'अकलूज पुणे से 160 से 166 किमी है; पुणे-सोलापुर मार्ग पर इंदापुर से अकलूज का रास्ता निकलता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/akluj/', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'Trekshitiz says the fort is open from 10 am to 1.30 pm and from 2.30 pm to 6.30 pm. Durgbharari (2020) and Wikipedia say 10 am to 6 pm.'
-    textMr: 'ट्रेकक्षितिजनुसार किल्ला सकाळी 10 ते दुपारी 1.30 आणि दुपारी 2.30 ते संध्याकाळी 6.30 खुला असतो. दुर्गभरारी (2020) आणि विकिपीडियानुसार सकाळी 10 ते संध्याकाळी 6.'
-    textHi: 'ट्रेकक्षितिज के अनुसार किला सुबह 10 से दोपहर 1.30 और दोपहर 2.30 से शाम 6.30 तक खुला रहता है. दुर्गभरारी (2020) और विकिपीडिया के अनुसार सुबह 10 से शाम 6 तक.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/akluj/', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Akluj_Fort', checked: '2026-12-24' }
-notFound:
-  ['water way', 'rope', 'guide', 'food base', 'stay base', 'station', 'airport', 'signal', 'walk']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://en.wikipedia.org/wiki/Akluj_Fort'
+    quote: This fort was built by Yadav king Raja Singhan in the 13th century
+  - url: 'https://durgbharari.in/akluj/'
+    quote: the city and fort of Akluj were built by the Singhan king of the Yadav dynasty in 1211
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Akluj'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/akluj/'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/akluj/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Akluj'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/akluj/'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Akluj_Fort'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'

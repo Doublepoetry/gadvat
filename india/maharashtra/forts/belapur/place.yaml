@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '021'
+kind: 'fort'
+notable: false
+location: [19.00503, 73.02838]
+locationAccuracy: 'close'
+wikidata: 'Q4881907'
+wikipedia: 'https://en.wikipedia.org/wiki/Belapur_Fort'
+commons: 'Belapur Fort'
+plan:
+  outline: 'way/708635268'

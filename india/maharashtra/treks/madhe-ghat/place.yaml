@@ -1,0 +1,10 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '294'
+kind: 'trek'
+notable: false
+location: [18.19746, 73.57444]
+locationAccuracy: 'close'
+summit: [18.19746, 73.57444]
+wikidata: 'Q6727336'
+wikipedia: 'https://en.wikipedia.org/wiki/Madhe_Ghat'
+skipRoutesFrom: ['Karanavdi', 'Dhangarwadi']

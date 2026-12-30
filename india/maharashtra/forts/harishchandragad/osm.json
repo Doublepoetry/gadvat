@@ -1,0 +1,87 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Pachnai",
+   "mr": null,
+   "m": 2780,
+   "dir": "NW"
+  },
+  "onFort": [
+   {
+    "name": "Bale Killa",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.79376, 19.39148]
+   },
+   {
+    "name": "Junnar Darwaza",
+    "mr": null,
+    "kind": "Gate",
+    "ll": [73.79722, 19.3879]
+   },
+   {
+    "name": "Harishchandragad Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.77958, 19.39156]
+   },
+   {
+    "name": "Kedareshwar Cave",
+    "mr": null,
+    "kind": "Cave",
+    "ll": [73.77955, 19.39202]
+   },
+   {
+    "name": "Taramati Peak",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.77939, 19.38713]
+   },
+   {
+    "name": "Konkan Kada",
+    "mr": null,
+    "kind": "Place",
+    "ll": [73.77072, 19.39172]
+   }
+  ],
+  "pathsKm": 55.3,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ghoti",
+   "mr": "घोटी",
+   "osm": "node/2081254499",
+   "km": 40
+  },
+  "airport": {
+   "name": "Shirdi Airport",
+   "iata": "SAG",
+   "osm": "way/477866775",
+   "km": 69
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.79332, 19.39173],
+   "ele": 1384,
+   "match": "name"
+  },
+  "ways": [
+   "pachnai",
+   "khireshwar",
+   "khireshwar-2"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Akola",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District",
+  "village": "Kothale"
+ }
+}

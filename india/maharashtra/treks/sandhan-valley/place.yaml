@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '289'
+kind: 'trek'
+notable: false
+locationAccuracy: 'close'
+wikipedia: 'https://en.wikipedia.org/wiki/Sandhan_Valley'
+commons: 'Sandhan Valley'
+skipRoutesFrom: ['Ghatgam', 'Bholewadi']
+plan:
+  features: ['node/13980592136', 'way/1534271326']

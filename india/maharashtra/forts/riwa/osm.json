@@ -1,0 +1,78 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.05099, 72.86017],
+  "osm": "node/537762970"
+ },
+ "around": {
+  "bus": {
+   "name": "Dharavi Depot",
+   "mr": null,
+   "m": 210,
+   "dir": "W"
+  },
+  "onFort": [
+   {
+    "name": "Kala Qila",
+    "mr": null,
+    "kind": "Ruins",
+    "ll": [72.86017, 19.05099]
+   },
+   {
+    "name": "Ganesh Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [72.86159, 19.04757]
+   },
+   {
+    "name": "Jay Hunuman Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [72.86316, 19.0476]
+   }
+  ],
+  "pathsKm": 62.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Sion",
+   "mr": "शीव",
+   "hi": "शीव",
+   "osm": "node/2663263713",
+   "km": 1
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 4
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.85933, 19.0496],
+   "ele": 15,
+   "match": "wikidata"
+  },
+  "ways": [
+   "sion"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city_district": "Mumbai Zone 2",
+  "country": "India",
+  "country_code": "in",
+  "historic": "Riwa Fort",
+  "neighbourhood": "Kala Qila",
+  "postcode": "400051",
+  "road": "Dharavi Depot Road",
+  "state": "Maharashtra",
+  "state_district": "Mumbai City District",
+  "suburb": "G/N Ward"
+ }
+}

@@ -1,0 +1,10 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '131'
+kind: 'fort'
+notable: false
+location: [19.8372, 77.9272]
+locationAccuracy: 'close'
+wikidata: 'Q96391538'
+wikipedia: 'https://en.wikipedia.org/wiki/Mahur_Fort'
+commons: 'Mahur Fort'
+skipRoutesFrom: ['Mahur']

@@ -1,0 +1,85 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Koli Nagar",
+   "mr": null,
+   "m": 2000,
+   "dir": "SW"
+  },
+  "bus": {
+   "name": "R.B.I. (Fort)",
+   "mr": null,
+   "m": 170,
+   "dir": "NW"
+  },
+  "onFort": [
+   {
+    "name": "Main Portuguese Gate to Bombay Castle",
+    "mr": null,
+    "kind": "Gate",
+    "ll": [72.83776, 18.93198]
+   }
+  ],
+  "pathsKm": 26.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Mumbai CSMT",
+   "mr": "मुंबई सीएसएमटी",
+   "hi": "मुंबई सीएसएमटी",
+   "osm": "node/12176277888",
+   "km": 1
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 18
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.83519, 18.93108],
+   "ele": 21,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Mumbai",
+    "mr": "मुंबई",
+    "ll": [72.82951, 18.91526],
+    "ele": 7
+   },
+   "at": [72.83492, 18.93099],
+   "bus": {
+    "name": "Strand Cinema",
+    "mr": null,
+    "km": 0.3
+   },
+   "rail": {
+    "name": "Churchgate",
+    "mr": "चर्चगेट",
+    "km": 2.3
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city_district": "Mumbai Zone 1",
+  "country": "India",
+  "country_code": "in",
+  "historic": "Bombay Castle",
+  "neighbourhood": "Bora Bazaar",
+  "postcode": "400038",
+  "road": "Shahid Bhagat Singh Marg",
+  "state": "Maharashtra",
+  "state_district": "Mumbai City District",
+  "suburb": "Fort"
+ }
+}

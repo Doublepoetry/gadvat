@@ -1,0 +1,11 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Akola Fort.png"
+  src: "https://upload.wikimedia.org/wikipedia/commons/3/30/Akola_Fort.png"
+  width: 1280
+  height: 739
+  credit: "Ashish Wankhade"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Akola_Fort.png"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Akola_Fort.png"

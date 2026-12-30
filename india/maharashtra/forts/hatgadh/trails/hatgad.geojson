@@ -1,0 +1,63 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Hatgad",
+     "mr": null,
+     "ll": [73.76027, 20.54177],
+     "ele": 966,
+     "away": 450
+    },
+    "km": 0.4,
+    "climb": 57,
+    "min": 10,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 966, 986, 994, 998, 1023, 1023 ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.76027, 20.54177],
+     [73.75914, 20.54279],
+     [73.75918, 20.54301],
+     [73.75931, 20.54299],
+     [73.75933, 20.54289],
+     [73.75964, 20.54284],
+     [73.75961, 20.54256],
+     [73.7598, 20.54241],
+     [73.76004, 20.54239],
+     [73.76061, 20.54212],
+     [73.76069, 20.54226]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 188
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.75909, 20.54313]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 412,
+    "n": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.76098, 20.54236]
+   }
+  }
+ ]
+}

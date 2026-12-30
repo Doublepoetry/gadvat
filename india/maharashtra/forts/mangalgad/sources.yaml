@@ -1,94 +1,47 @@
-short:
-  water:
-    text: 'One cistern below the citadel, all year'
-    textMr: 'बालेकिल्ल्याखाली एका टाक्यात बारमाही'
-    textHi: 'बालेकिले के नीचे एक टंकी में साल भर'
-  stay:
-    text: 'Temple on top, but not in the rains'
-    textMr: 'गडावर देवळात, पावसाळा सोडून'
-    textHi: 'किले के मंदिर में, बरसात छोड़कर'
-  reach:
-    text: 'ST bus from Thane to Dudhanewadi'
-    textMr: 'ठाण्याहून दुधाणेवाडीला एसटी'
-    textHi: 'ठाणे से दुधाणेवाडी की एसटी'
-water:
-  - at: 'top'
-    text: 'One of the two pillared rock-cut cisterns below the citadel has drinking water all year.'
-    textMr: 'बालेकिल्ल्याच्या पोटातील दोन खांबटाक्यांपैकी एकात वर्षभर पिण्याचे पाणी असते.'
-    textHi: 'बालेकिले के नीचे की दो खंभों वाली टंकियों में से एक में साल भर पीने का पानी रहता है.'
-    sources:
-      - { url: 'https://durgbharari.in/mangalgad/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangalgad-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangalgad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangalgad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'The temple on the fort sleeps 10, except in the monsoon.'
-    textMr: 'पावसाळा सोडून इतर वेळी गडावरील देवळात 10 जण राहू शकतात.'
-    textHi: 'बरसात छोड़कर बाकी समय गढ़ के मंदिर में 10 लोग ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=mangalgad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'The Thane to Pimpalwadi state bus stops at Dudhanewadi/Kangorigad, where the climb starts.'
-    textMr: 'ठाणे-पिंपळवाडी एसटी बस दुधाणेवाडी/कांगोरीगड थांब्यावर थांबते, तिथून चढाई सुरू होते.'
-    textHi: 'ठाणे-पिंपळवाडी एसटी बस दुधाणेवाडी/कांगोरीगड स्टॉप पर रुकती है, वहीं से चढ़ाई शुरू होती है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=mangalgad-fort', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'From Mahad go to Birwadi; a Birwadi to Pimpalwadi bus runs every two hours.'
-    textMr: 'महाडहून बिरवाडीला जावे; बिरवाडी-पिंपळवाडी बस दर दोन तासांनी आहे.'
-    textHi: 'महाड से बिरवाडी जाएँ; बिरवाडी-पिंपळवाडी बस हर दो घंटे में है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=mangalgad-fort', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Jeeps and ten-seat rickshaws run from Birwadi to Dudhanewadi at Rs 20 a head.'
-    textMr: 'बिरवाडीहून दुधाणेवाडीला जीप आणि 10 आसनी रिक्षा माणशी 20 रुपयांत मिळतात.'
-    textHi: 'बिरवाडी से दुधाणेवाडी के लिए जीप और 10 सीट वाले रिक्शा प्रति व्यक्ति 20 रुपये में मिलते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=mangalgad-fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Turn right at Dhalkathi on the Mahad to Bhor road for Pimpalwadi at the foot of the fort, 25 km from Mahad.'
-    textMr: 'महाड-भोर रस्त्यावरील ढालकाठी गावातून उजवीकडे वळून पायथ्याच्या पिंपळवाडीला जावे; ते महाडपासून 25 किमी आहे.'
-    textHi: 'महाड-भोर सड़क के ढालकाठी गाँव से दाएँ मुड़कर तलहटी के पिंपळवाडी पहुँचें; यह महाड से 25 किमी है.'
-    sources:
-      - { url: 'https://durgbharari.in/mangalgad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/mangalgad/', checked: '2026-12-24' }
-walk:
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'Dudhanewadi to the fort takes 2 hours, with a small rock patch below the western bastion.'
-    textMr: 'दुधाणेवाडीतून किल्ल्यावर जाण्यास 2 तास लागतात; पश्चिम बुरुजाखाली छोटा दगडांचा टप्पा आहे.'
-    textHi: 'दुधाणेवाडी से किले तक 2 घंटे लगते हैं; पश्चिमी बुर्ज के नीचे चट्टान का छोटा हिस्सा है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=mangalgad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/mangalgad/', checked: '2026-12-24' }
-notFound:
-  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://en.wikipedia.org/wiki/Mangalgad'
+    quote: Mangalgad was built by Chandrarao More of Jawli
+  - url: 'https://durgbharari.in/mangalgad/'
+    quote: 'Although the exact date of construction of this fort is not known, it is said that this fort was built by Chandrarao.'
+Water / On top:
+  - url: 'https://durgbharari.in/mangalgad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangalgad-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangalgad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangalgad-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=mangalgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=mangalgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://trekshitiz.com/fort/index.php?slug=mangalgad-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=mangalgad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/mangalgad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/mangalgad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mangalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=mangalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/mangalgad/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Mangalgad-fort'

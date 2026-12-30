@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Raigad Fort Tak Mak Tok The famous cliff.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Raigad_Fort_Tak_Mak_Tok_The_famous_cliff.JPG/1280px-Raigad_Fort_Tak_Mak_Tok_The_famous_cliff.JPG"
+  width: 1280
+  height: 853
+  credit: "Chetan Karkhanis"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Raigad_Fort_Tak_Mak_Tok_The_famous_cliff.JPG"
+  taken: "2010-08"
+- file: "Mahadarwaja, Raigad Fort, India.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Mahadarwaja%2C_Raigad_Fort%2C_India.jpg/1280px-Mahadarwaja%2C_Raigad_Fort%2C_India.jpg"
+  width: 1280
+  height: 795
+  credit: "Sagargandhre"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mahadarwaja,_Raigad_Fort,_India.jpg"
+  taken: "2013-12"
+- file: "Raigad Fort-Raigad -Maharashtra-002.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Raigad_Fort-Raigad_-Maharashtra-002.jpg/1280px-Raigad_Fort-Raigad_-Maharashtra-002.jpg"
+  width: 1280
+  height: 2276
+  credit: "Shirsathdurgesh21"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Raigad_Fort-Raigad_-Maharashtra-002.jpg"
+  taken: "2017-12"
+- file: "Raigad fort towers.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Raigad_fort_towers.jpg/1280px-Raigad_fort_towers.jpg"
+  width: 1280
+  height: 960
+  credit: "rohit gowaikar"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Raigad_fort_towers.jpg"
+  taken: "2007-09"
+- file: "Raigad Fort-Rigad.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Raigad_Fort-Rigad.JPG/1280px-Raigad_Fort-Rigad.JPG"
+  width: 1280
+  height: 721
+  credit: "Gbaadkar"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Raigad_Fort-Rigad.JPG"
+  taken: "2011-01"

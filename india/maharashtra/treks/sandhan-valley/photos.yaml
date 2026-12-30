@@ -1,0 +1,42 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Sandan3.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Sandan3.jpg/1280px-Sandan3.jpg"
+  width: 1280
+  height: 960
+  credit: "Dr.sachin23"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sandan3.jpg"
+  taken: "2010-01"
+- file: "Welcome to Vally of Shadow...!.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/f/f7/Welcome_to_Vally_of_Shadow...%21.jpg"
+  width: 1280
+  height: 2276
+  credit: "Benchmark3"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Welcome_to_Vally_of_Shadow...!.jpg"
+  taken: "2017-06"
+- file: "Waterfall rapplling ..!.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/2/22/Waterfall_rapplling_..%21.jpg"
+  width: 1280
+  height: 2276
+  credit: "Benchmark3"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Waterfall_rapplling_..!.jpg"
+  taken: "2017-06"
+- file: "Sandhan Vally..!.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sandhan_Vally..%21.jpg"
+  width: 1280
+  height: 2276
+  credit: "Benchmark3"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sandhan_Vally..!.jpg"
+  taken: "2017-06"

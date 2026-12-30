@@ -1,0 +1,42 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Mahipalgad",
+     "mr": null,
+     "ll": [74.38659, 15.90283],
+     "ele": 992,
+     "away": 110
+    },
+    "km": 0,
+    "climb": 4,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [992, 996]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [74.38659, 15.90283],
+     [74.38645, 15.9028]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [74.3865, 15.90198]
+   }
+  }
+ ]
+}

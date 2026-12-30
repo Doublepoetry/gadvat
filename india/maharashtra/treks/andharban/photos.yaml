@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Andharban Jungle Pune.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Andharban_Jungle_Pune.jpg/1280px-Andharban_Jungle_Pune.jpg"
+  width: 1280
+  height: 960
+  credit: "Rushikesh Convirza"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Andharban_Jungle_Pune.jpg"
+  taken: "2025-06"
+- file: "Andharban Jungle Valley Pune.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Andharban_Jungle_Valley_Pune.jpg/1280px-Andharban_Jungle_Valley_Pune.jpg"
+  width: 1280
+  height: 963
+  credit: "Rushikesh Convirza"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Andharban_Jungle_Valley_Pune.jpg"
+  taken: "2025-06"
+- file: "AndharBan View.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/AndharBan_View.jpg/1280px-AndharBan_View.jpg"
+  width: 1280
+  height: 960
+  credit: "Rahul0n1ine"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:AndharBan_View.jpg"
+  taken: "2016-07"
+- file: "Andharban Jungle trek.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Andharban_Jungle_trek.jpg/1280px-Andharban_Jungle_trek.jpg"
+  width: 1280
+  height: 2276
+  credit: "Lokesh2343"
+  license: "CC BY 4.0"
+  licenseCode: "cc-by-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Andharban_Jungle_trek.jpg"
+  taken: "2024-07"
+- file: "Andharban Jungle Waterfall Pune.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Andharban_Jungle_Waterfall_Pune.jpg"
+  width: 1280
+  height: 1701
+  credit: "Rushikesh Convirza"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Andharban_Jungle_Waterfall_Pune.jpg"
+  taken: "2025-06"

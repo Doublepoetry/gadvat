@@ -1,0 +1,73 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.00062, 72.86015],
+  "osm": "way/626249301"
+ },
+ "around": {
+  "bus": {
+   "name": "P.Thakre Bus Station",
+   "mr": null,
+   "m": 870,
+   "dir": "W"
+  },
+  "pathsKm": 15.9,
+  "outline": [
+   [72.86026, 19.00092],
+   [72.86054, 19.00065],
+   [72.86042, 19.00009],
+   [72.86017, 19.00017],
+   [72.85996, 19.00048],
+   [72.85971, 19.00058],
+   [72.85986, 19.00093],
+   [72.86013, 19.00081],
+   [72.86026, 19.00092]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Sewri",
+   "hi": "शिवड़ी",
+   "osm": "node/700886180",
+   "km": 1
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 10
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.85987, 19.00089],
+   "ele": 14,
+   "match": "wikidata"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city_district": "Mumbai Zone 2",
+  "country": "India",
+  "country_code": "in",
+  "neighbourhood": "Rajiv Gandhi Nagar",
+  "postcode": "400015",
+  "road": "Sewri Fort Road",
+  "state": "Maharashtra",
+  "state_district": "Mumbai City District",
+  "suburb": "Sewri",
+  "tourism": "Sewri Fort"
+ }
+}

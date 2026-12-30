@@ -1,0 +1,83 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.96704, 72.8429],
+  "osm": "node/4343426454"
+ },
+ "around": {
+  "bus": {
+   "name": "Dockyard Road Bus Stop",
+   "mr": null,
+   "m": 160,
+   "dir": "NE"
+  },
+  "onFort": [
+   {
+    "name": "Mazagaon Fort",
+    "mr": null,
+    "kind": "Ruins",
+    "ll": [72.8429, 18.96704]
+   },
+   {
+    "name": "Gaondevi Mandir",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [72.84378, 18.96642]
+   },
+   {
+    "name": "Mosque",
+    "mr": null,
+    "kind": "Mosque",
+    "ll": [72.83997, 18.96464]
+   },
+   {
+    "name": "Kwan Tai Shek Temple",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [72.84677, 18.96605]
+   }
+  ],
+  "pathsKm": 19,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Dockyard Road",
+   "hi": "डॉकयार्ड रोड",
+   "osm": "node/2443092123",
+   "km": 0
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 14
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.84373, 18.96676],
+   "ele": 43,
+   "match": "wikidata"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city_district": "Mumbai Zone 1",
+  "country": "India",
+  "country_code": "in",
+  "historic": "Mazagaon Fort",
+  "neighbourhood": "Ekta Nagar",
+  "postcode": "200008",
+  "road": "Mazgoun Hill",
+  "state": "Maharashtra",
+  "state_district": "Mumbai City District",
+  "suburb": "Chinch Bunder"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Dhangarwadi",
+   "mr": null,
+   "m": 2710,
+   "dir": "E"
+  },
+  "pathsKm": 20.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Karanjadi",
+   "osm": "node/4692486463",
+   "km": 25
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 73
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.6369, 17.98109],
+   "ele": 1231,
+   "match": "pin"
+  },
+  "ways": [
+   "dhavale"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Poladpur Taluka",
+  "road": "Chandragad-Mahableshwar",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "tourism": "Arthur's Seat"
+ }
+}

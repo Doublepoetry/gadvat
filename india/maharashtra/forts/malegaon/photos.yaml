@@ -1,0 +1,49 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Malegaon Malegaon fortFort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Malegaon_Malegaon_fortFort.jpg/1280px-Malegaon_Malegaon_fortFort.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Malegaon_Malegaon_fortFort.jpg"
+- file: "Malegaon Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Malegaon_Fort.jpg/1280px-Malegaon_Fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Zaki.anwar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Malegaon_Fort.jpg"
+  taken: "2009-05"
+- file: "Malegaon fort 1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Malegaon_fort_1.jpg/1280px-Malegaon_fort_1.jpg"
+  width: 1280
+  height: 2279
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Malegaon_fort_1.jpg"
+- file: "Malegaon fort7.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Malegaon_fort7.jpg/1280px-Malegaon_fort7.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Malegaon_fort7.jpg"
+- file: "Malegaon Fort 10 11 2012.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Malegaon_Fort_10_11_2012.jpg/1280px-Malegaon_Fort_10_11_2012.jpg"
+  width: 1280
+  height: 960
+  credit: "Nihal9762202300"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Malegaon_Fort_10_11_2012.jpg"
+  taken: "2012-11"

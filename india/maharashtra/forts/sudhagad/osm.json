@@ -1,0 +1,73 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Buddhawada",
+   "mr": null,
+   "m": 1940,
+   "dir": "SW"
+  },
+  "onFort": [
+   {
+    "name": "Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.32252, 18.54014]
+   },
+   {
+    "name": "Shri Bhorai Maata Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.32358, 18.54159]
+   },
+   {
+    "name": "Bajrang Bali Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.3239, 18.5416]
+   }
+  ],
+  "pathsKm": 25.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kolad",
+   "hi": "कोलाड",
+   "osm": "node/4255635419",
+   "km": 20
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 57
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.32063, 18.54039],
+   "ele": 574,
+   "match": "name"
+  },
+  "ways": [
+   "thakurwadi",
+   "telbaila"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "amenity": "Mandir",
+  "country": "India",
+  "country_code": "in",
+  "county": "Sudhagad Taluka",
+  "hamlet": "Buddhawada",
+  "road": "Sudhagad fort",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "village": "Thakurwadi"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Waaghmaalwadi",
+   "mr": null,
+   "m": 240,
+   "dir": "NW"
+  },
+  "pathsKm": 23.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Shelu",
+   "mr": "शेलुू",
+   "hi": "शेलु",
+   "osm": "node/1078212032",
+   "km": 29
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 56
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.56485, 19.17493],
+   "ele": 916,
+   "match": "pin"
+  },
+  "ways": [
+   "khopivali"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Ambegaon",
+  "hamlet": "Waaghmaalwadi",
+  "state": "Maharashtra",
+  "state_district": "Pune"
+ }
+}

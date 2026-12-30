@@ -1,0 +1,49 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Gunjavane",
+   "mr": null,
+   "m": 110,
+   "dir": "SE"
+  },
+  "pathsKm": 12.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Shivajinagar",
+   "mr": "शिवाजीनगर",
+   "osm": "node/763549837",
+   "km": 35
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 43
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.70251, 18.25531],
+   "ele": 783,
+   "match": "pin"
+  },
+  "ways": [
+   "rajgad-to-torna"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Velhe",
+  "hamlet": "Dardewadi",
+  "road": "Dardewadi",
+  "state": "Maharashtra",
+  "state_district": "Pune",
+  "village": "Gunjavane"
+ }
+}

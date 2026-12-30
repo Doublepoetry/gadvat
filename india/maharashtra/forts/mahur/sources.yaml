@@ -1,119 +1,55 @@
-short:
-  water:
-    text: 'No drinkable water on the fort'
-    textMr: 'किल्ल्यावर पिण्यायोग्य पाणी नाही'
-    textHi: 'किले पर पीने लायक पानी नहीं'
-  stay:
-    text: 'No stay on top, hotels in Mahur'
-    textMr: 'किल्ल्यावर नाही, माहूर गावात हॉटेल'
-    textHi: 'किले पर नहीं, माहूर गाँव में होटल'
-  reach:
-    text: 'Bus to Mahur from Kinwat or Nanded'
-    textMr: 'किनवट, नांदेडहून माहूरला बस'
-    textHi: 'किनवट, नांदेड से माहूर की बस'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinkable water on the fort.'
-    textMr: 'किल्ल्यावर पिण्यायोग्य पाणी नाही.'
-    textHi: 'किले पर पीने लायक पानी नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [9, 2]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Mahur village has many eateries.'
-    textMr: 'माहूर गावात अनेक हॉटेल आहेत.'
-    textHi: 'माहूर गाँव में कई भोजनालय हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Mahur village has many hotels.'
-    textMr: 'माहूर गावात अनेक हॉटेल आहेत.'
-    textHi: 'माहूर गाँव में कई होटल हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'State transport buses run from Kinwat to Mahur, and frequent buses leave Nanded bus stand.'
-    textMr: 'किनवटहून माहूरला एसटी बस आहेत आणि नांदेड बस स्थानकावरून वारंवार बस सुटतात.'
-    textHi: 'किनवट से माहूर के लिए एसटी बसें हैं और नांदेड बस अड्डे से बार-बार बसें चलती हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/mahurgad/', checked: '2026-12-24' }
-      - { url: 'https://nanded.gov.in/en/tourist-place/mahur/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'The fort is 8 km from Mahur village.'
-    textMr: 'माहूर गावापासून किल्ला 8 किमीवर आहे.'
-    textHi: 'माहूर गाँव से किला 8 किमी पर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/mahurgad/', checked: '2026-12-24' }
-station:
-  - text: 'Kinwat is the railhead, 50 km from Mahur; the Nandigram Express from Mumbai goes there.'
-    textMr: 'किनवट हे जवळचे रेल्वे स्थानक, माहूरपासून 50 किमी; मुंबईहून नंदिग्राम एक्सप्रेस तिथे जाते.'
-    textHi: 'किनवट पास का रेलवे स्टेशन है, माहूर से 50 किमी; मुंबई से नंदिग्राम एक्सप्रेस वहाँ जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Mahur_Fort', checked: '2026-12-24' }
-      - { url: 'https://nanded.gov.in/en/tourist-place/mahur/', checked: '2026-12-24' }
-airport:
-  - text: 'Nanded is the nearest airport.'
-    textMr: 'नांदेड हे सर्वात जवळचे विमानतळ आहे.'
-    textHi: 'नांदेड सबसे पास का हवाई अड्डा है.'
-    sources:
-      - { url: 'https://nanded.gov.in/en/tourist-place/mahur/', checked: '2026-12-24' }
-checks:
-  - about: 'walk'
-    text: 'Climb: Trekshitiz and Durgbharari say 10 minutes from the base to the Mahakali bastion, Wikipedia 20 minutes from the Renuka temple to the fort entrance. Seeing the whole fort: Durgbharari 5 hours, Wikipedia one more hour.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/mahurgad/', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Mahur_Fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/mahurgad/', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Mahur_Fort', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://mr.wikipedia.org/wiki/माहूरगड'
+    quote: यादव काळाच्या आधीपासून हा किल्ला अस्तित्वात होता.
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://durgbharari.in/mahurgad/'
+    checked: '2026-12-24'
+  - url: 'https://nanded.gov.in/en/tourist-place/mahur/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/mahurgad/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Mahur_Fort'
+    checked: '2026-12-24'
+  - url: 'https://nanded.gov.in/en/tourist-place/mahur/'
+    checked: '2026-12-24'
+Airport:
+  - url: 'https://nanded.gov.in/en/tourist-place/mahur/'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahurgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/mahurgad/'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Mahur_Fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/mahurgad/'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Mahur_Fort'
+    checked: '2026-12-24'

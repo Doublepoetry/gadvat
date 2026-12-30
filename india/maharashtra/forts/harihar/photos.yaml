@@ -1,0 +1,47 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Hariharfort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hariharfort.jpg/1280px-Hariharfort.jpg"
+  width: 1280
+  height: 857
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Hariharfort.jpg"
+- file: "Harihar4.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Harihar4.jpg/1280px-Harihar4.jpg"
+  width: 1280
+  height: 792
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Harihar4.jpg"
+- file: "Harihar5.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Harihar5.jpg/1280px-Harihar5.jpg"
+  width: 1280
+  height: 2276
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Harihar5.jpg"
+- file: "Harihar fort 1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Harihar_fort_1.jpg/1280px-Harihar_fort_1.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Harihar_fort_1.jpg"
+- file: "Harihar2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Harihar2.jpg/1280px-Harihar2.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Harihar2.jpg"

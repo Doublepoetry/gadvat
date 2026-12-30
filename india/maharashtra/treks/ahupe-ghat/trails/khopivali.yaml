@@ -1,0 +1,6 @@
+# How this way is put together, by hand. The trail job reads it and writes khopivali.geojson.
+# OSM's "Ahupe Yetoba" path, from the road at Khopivli to the plateau road; both ways are walked
+# whole and meet end to end
+id: khopivali
+headingIsName: true # its heading in README.md is shown as its name
+osm: ['way/1351179433', 'way/862912379']

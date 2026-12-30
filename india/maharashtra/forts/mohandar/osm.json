@@ -1,0 +1,49 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "onFort": [
+   {
+    "name": "Bundla",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.89797, 20.44402]
+   }
+  ],
+  "pathsKm": 5.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Niphad",
+   "osm": "node/2885258930",
+   "km": 43
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 37
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.89636, 20.44367],
+   "ele": 1074,
+   "match": "pin"
+  },
+  "ways": [
+   "mohandari",
+   "mohandari-2"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Kalwan Taluka",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Abhona"
+ }
+}

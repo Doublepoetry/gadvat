@@ -1,0 +1,67 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Bhopewadi",
+   "mr": null,
+   "m": 2740,
+   "dir": "NW"
+  },
+  "pathsKm": 0.3
+ },
+ "nearest": {
+  "station": {
+   "name": "Kajgaon",
+   "osm": "node/6173569361",
+   "km": 19
+  },
+  "airport": {
+   "name": "Chhatrapati Sambhajinagar Airport",
+   "mr": "छत्रपती संभाजीनगर विमानतळ",
+   "hi": "छत्रपती संभाजीनगर विमानक्षेत्र",
+   "iata": "IXU",
+   "osm": "way/120132718",
+   "km": 65
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [75.23479, 20.42896],
+   "ele": 818,
+   "match": "wikidata"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Bhopewadi",
+    "mr": null,
+    "ll": [75.21987, 20.44921],
+    "ele": 358
+   },
+   "straightKm": 2.7,
+   "km": 4,
+   "climb": 460,
+   "min": 90,
+   "grade": "hard",
+   "rail": {
+    "name": "Kajgaon",
+    "mr": null,
+    "km": 16.1
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Kannad",
+  "hamlet": "Pimpri (Sutonda)",
+  "historic": "Antur Fort",
+  "postcode": "431147",
+  "road": "SH24",
+  "state": "Maharashtra",
+  "state_district": "Chhatrapati Sambhajinagar District",
+  "village": "Mukhed"
+ }
+}

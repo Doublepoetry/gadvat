@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Bankot Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Bankot_Fort.jpg/1280px-Bankot_Fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Khalil Sawant"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bankot_Fort.jpg"
+  taken: "2008-07"
+- file: "Admiralty Chart No 788 Bancoot River Entrance, with a View, Published 1789.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Admiralty_Chart_No_788_Bancoot_River_Entrance%2C_with_a_View%2C_Published_1789.jpg/1280px-Admiralty_Chart_No_788_Bancoot_River_Entrance%2C_with_a_View%2C_Published_1789.jpg"
+  width: 1280
+  height: 1144
+  credit: "United Kingdom Hydrographic Office"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_788_Bancoot_River_Entrance,_with_a_View,_Published_1789.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_788_Bancoot_River_Entrance,_with_a_View,_Published_1789.jpg"
+  taken: "1789-11"
+- file: "View of the Arabian Sea from Bankot Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/View_of_the_Arabian_Sea_from_Bankot_Fort.jpg/1280px-View_of_the_Arabian_Sea_from_Bankot_Fort.jpg"
+  width: 1280
+  height: 357
+  credit: "Mohsin Dadarkar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:View_of_the_Arabian_Sea_from_Bankot_Fort.jpg"
+  taken: "2021-04"
+- file: "Bankot Fort Panorama.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bankot_Fort_Panorama.jpg/1280px-Bankot_Fort_Panorama.jpg"
+  width: 1280
+  height: 387
+  credit: "Mohsin Dadarkar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bankot_Fort_Panorama.jpg"
+  taken: "2021-04"
+- file: "Bankot Fort Renovation.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Bankot_Fort_Renovation.jpg/1280px-Bankot_Fort_Renovation.jpg"
+  width: 1280
+  height: 601
+  credit: "Mohsin Dadarkar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bankot_Fort_Renovation.jpg"
+  taken: "2021-04"

@@ -1,0 +1,50 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Bali Khila Rajgad Maharashtra.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bali_Khila_Rajgad_Maharashtra.jpg/1280px-Bali_Khila_Rajgad_Maharashtra.jpg"
+  width: 1280
+  height: 666
+  credit: "Cj.samson"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bali_Khila_Rajgad_Maharashtra.jpg"
+  taken: "2012-12"
+- file: "Suvela machi,Rajgad fort, Maharashtra,India July2015.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Suvela_machi%2CRajgad_fort%2C_Maharashtra%2CIndia_July2015.jpg/1280px-Suvela_machi%2CRajgad_fort%2C_Maharashtra%2CIndia_July2015.jpg"
+  width: 1280
+  height: 854
+  credit: "Rohan sangodkar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Suvela_machi,Rajgad_fort,_Maharashtra,India_July2015.jpg"
+  taken: "2015-08"
+- file: "Rajgad after monsoon.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/8/83/Rajgad_after_monsoon.jpg"
+  width: 1280
+  height: 856
+  credit: "Goldengoof"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Rajgad_after_monsoon.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rajgad_after_monsoon.jpg"
+- file: "Kille Rajgad from Pabe Ghat.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kille_Rajgad_from_Pabe_Ghat.jpg/1280px-Kille_Rajgad_from_Pabe_Ghat.jpg"
+  width: 1280
+  height: 853
+  credit: "Kppethe"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kille_Rajgad_from_Pabe_Ghat.jpg"
+- file: ".... Rajgad 16.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/...._Rajgad_16.JPG/1280px-...._Rajgad_16.JPG"
+  width: 1280
+  height: 960
+  credit: "Abhijeet Safai"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:...._Rajgad_16.JPG"
+  taken: "2011-10"

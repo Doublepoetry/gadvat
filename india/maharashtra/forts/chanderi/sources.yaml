@@ -1,99 +1,52 @@
-short:
-  reach:
-    text: 'Rickshaw from Badlapur or Vangani'
-    textMr: 'बदलापूर किंवा वांगणीहून रिक्षा'
-    textHi: 'बदलापूर या वांगणी से रिक्शा'
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
-        checked: '2026-12-24'
-      }
-rope:
-  needed: true
-  text: 'Rope and climbing gear are needed above the cave: for the climb to the top and a 30 to 40 ft descent above a gorge.'
-  textMr: 'गुहेच्या पुढे दोर आणि गिर्यारोहण साहित्य लागते: माथ्याकडील चढाईसाठी आणि दरीवरील 30 ते 40 फूट उतरणीसाठी.'
-  textHi: 'गुफा के आगे रस्सी और पर्वतारोहण के उपकरण चाहिए: शिखर की चढ़ाई के लिए और खाई के ऊपर 30 से 40 फुट की उतराई के लिए.'
-  sources:
-    - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
-    - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=Chanderi-fort', checked: '2026-12-24' }
-guide:
-  needed: true
-  text: 'A guide is advised for first-time trekkers on the climb from Chincholi to the cave.'
-  textMr: 'चिंचोलीहून गुहेपर्यंतच्या चढाईसाठी नवख्या ट्रेकर्सनी वाटाड्या नेण्याचा सल्ला दिला जातो.'
-  textHi: 'चिंचोली से गुफा तक की चढ़ाई के लिए नए ट्रेकरों को मार्गदर्शक साथ लेने की सलाह दी जाती है.'
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort; bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही; स्वतःचे जेवण सोबत आणावे.'
-    textHi: 'गढ़ पर भोजन की व्यवस्था नहीं; अपना भोजन साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Chanderi-fort', checked: '2026-12-24' }
-reach:
-  - by: 'jeep'
-    text: 'Rickshaws run to Chinchavli from Badlapur station, 11 km, and from Vangani station, 8 km.'
-    textMr: 'बदलापूर स्थानकापासून 11 किमी आणि वांगणी स्थानकापासून 8 किमीवरील चिंचवलीला रिक्षा मिळतात.'
-    textHi: 'बदलापूर स्थानक से 11 किमी और वांगणी स्थानक से 8 किमी दूर चिंचवली के लिए रिक्शा मिलते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
-station:
-  - text: 'Trekkers get off at Vangani station on the Mumbai to Karjat line, or at Badlapur station.'
-    textMr: 'ट्रेकर्स मुंबई-कर्जत लोहमार्गावरील वांगणी स्थानकावर किंवा बदलापूर स्थानकावर उतरतात.'
-    textHi: 'ट्रेकर मुंबई-कर्जत रेलमार्ग के वांगणी स्थानक पर या बदलापूर स्थानक पर उतरते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'For the cistern near the cave, Trekshitiz says it has water only until the end of October, Durgbharari says until February. Durgbharari also tells of cisterns higher up, past the stretch that needs a rope, with water all year.'
-    textMr: 'गुहेजवळच्या टाक्यात ट्रेकक्षितिजनुसार फक्त ऑक्टोबर अखेरपर्यंत पाणी असते, दुर्गभरारीनुसार फेब्रुवारीपर्यंत. दुर्गभरारीनुसार दोर लागणाऱ्या टप्प्याच्या पुढे, वरच्या टाक्यांत वर्षभर पाणी असते.'
-    textHi: 'गुफा के पास की टंकी में ट्रेकक्षितिज के अनुसार केवल अक्टूबर के अंत तक पानी रहता है, दुर्गभरारी के अनुसार फ़रवरी तक. दुर्गभरारी के अनुसार रस्सी वाले हिस्से के आगे, ऊपर की टंकियों में साल भर पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
-  - about: 'stay'
-    text: 'Trekshitiz says the cave holds 8 to 10 people. Durgbharari says 30 to 40.'
-    textMr: 'ट्रेकक्षितिजनुसार गुहेत 8 ते 10 जण राहू शकतात. दुर्गभरारीनुसार 30 ते 40.'
-    textHi: 'ट्रेकक्षितिज के अनुसार गुफा में 8 से 10 लोग ठहर सकते हैं. दुर्गभरारी के अनुसार 30 से 40.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
-  - about: 'walk'
-    text: 'From the base village: Trekshitiz says 1.5 hours from Chincholi, Durgbharari 2.5 hours from Chinchavli to the cave.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/chanderi/', checked: '2026-12-24' }
-  - about: 'access'
-    text: "Navarashtra reported on 4 July 2024 that the Thane collector's monsoon order kept tourists out of Chanderi and other places around Ambernath. It is not known if the order holds now or comes back every year."
-    textMr: 'नवराष्ट्रच्या 4 जुलै 2024 च्या बातमीनुसार ठाणे जिल्हाधिकाऱ्यांच्या पावसाळ्यातील आदेशाने चंदेरी आणि अंबरनाथ परिसरातील इतर ठिकाणी पर्यटकांना बंदी होती. तो आदेश आता लागू आहे का किंवा दरवर्षी निघतो का, हे माहीत नाही.'
-    textHi: 'नवराष्ट्र की 4 जुलाई 2024 की ख़बर के अनुसार ठाणे कलेक्टर के बरसात के आदेश से चंदेरी और अंबरनाथ इलाके की दूसरी जगहों पर पर्यटकों के जाने पर रोक थी. वह आदेश अभी लागू है या हर साल आता है, यह मालूम नहीं.'
-    sources:
-      - {
-          url: 'https://www.navarashtra.com/latest-news/ban-on-monsoon-tourist-spots-in-thane-district-orders-of-collectors-562376.html',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'food base', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/chanderi/'
+    quote: 'Considering these two cisterns in this part of the fort, this fort must have existed before Shivaji Maharaj’s era'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://durgbharari.in/chanderi/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/chanderi/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Chanderi-fort'
+    checked: '2026-12-24'
+Guide / Needed:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Chanderi-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://durgbharari.in/chanderi/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/chanderi/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Chanderi-fort'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/chanderi/'
+    checked: '2026-12-24'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/chanderi/'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Chanderi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/chanderi/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.navarashtra.com/latest-news/ban-on-monsoon-tourist-spots-in-thane-district-orders-of-collectors-562376.html'
+    checked: '2026-12-24'

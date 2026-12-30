@@ -1,0 +1,7 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '169'
+kind: 'fort'
+notable: false
+locationAccuracy: 'none'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Padmdurang%20fort'
+maps: 'https://www.google.com/maps/search/?api=1&query=Padmdurang%20fort%20Maharashtra'

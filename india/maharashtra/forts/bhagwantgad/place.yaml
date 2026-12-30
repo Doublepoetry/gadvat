@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '022'
+kind: 'fort'
+notable: false
+location: [16.18247, 73.49678]
+locationAccuracy: 'approx'
+wikidata: 'Q55605318'
+wikipedia: 'https://en.wikipedia.org/wiki/Bhagwantgad'
+startNames: [['Masure', 'Bhagwantgad', 'भगवंतगड']]
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

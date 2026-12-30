@@ -1,0 +1,72 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Dwelling",
+   "mr": null,
+   "m": 720,
+   "dir": "NW"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 2430,
+   "dir": "W"
+  },
+  "onFort": [
+   {
+    "name": "Ganesh Mandir Prabalgad",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.22382, 18.97182]
+   }
+  ],
+  "pathsKm": 42.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Mohope",
+   "osm": "node/4769702080",
+   "km": 4
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 17
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.22161, 18.97937],
+   "ele": 715,
+   "match": "wikidata"
+  },
+  "ways": [
+   "thakurwadi",
+   "thakurwadi-2",
+   "bakulwadi"
+  ],
+  "flags": [
+   {
+    "reason": "pin-far",
+    "m": 1110
+   }
+  ]
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "amenity": "Ganesh Mandir Prabalgad",
+  "country": "India",
+  "country_code": "in",
+  "county": "Khalapur Taluka",
+  "postcode": "410102",
+  "road": "Irshalgad to prabalgad",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "village": "Prabalgad Machi"
+ }
+}

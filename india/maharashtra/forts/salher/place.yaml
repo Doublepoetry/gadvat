@@ -1,0 +1,17 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '207'
+kind: 'fort'
+notable: false
+location: [20.72213, 73.94587]
+locationAccuracy: 'close'
+wikidata: 'Q7404420'
+wikipedia: 'https://en.wikipedia.org/wiki/Salher'
+commons: 'Salher Fort'
+plan:
+  moveSpots:
+    - name: 'Parshuram Temple'
+      at: [20.72215, 73.94578]
+  features: ['node/9196751404']
+  paths: ['way/1151984984', 'way/1151984985', 'way/1151984987']
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

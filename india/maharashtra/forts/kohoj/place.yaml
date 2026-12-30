@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '109'
+kind: 'fort'
+notable: false
+location: [19.66966, 72.98863]
+locationAccuracy: 'approx'
+wikidata: 'Q13116668'
+wikipedia: 'https://en.wikipedia.org/wiki/Kohoj'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

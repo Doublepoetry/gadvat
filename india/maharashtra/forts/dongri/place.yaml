@@ -1,0 +1,9 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '055'
+kind: 'fort'
+notable: false
+location: [18.9412, 72.8385]
+locationAccuracy: 'approx'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Dongri%20Fort'
+plan:
+  features: []

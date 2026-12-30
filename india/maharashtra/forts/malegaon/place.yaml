@@ -1,0 +1,16 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '135'
+kind: 'fort'
+notable: false
+location: [20.54545, 74.53003]
+locationAccuracy: 'close'
+summit: 'pin'
+wikidata: 'Q38251139'
+wikipedia: 'https://en.wikipedia.org/wiki/Malegaon_Fort'
+commons: 'Malegaon Fort'
+skipRoutesFrom: ['Malegaon']
+plan:
+  outline: 'way/20000000527'
+  sources: 'sources.yaml'
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

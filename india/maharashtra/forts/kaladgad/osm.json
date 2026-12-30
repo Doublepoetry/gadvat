@@ -1,0 +1,56 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Pethechiwadi",
+   "mr": null,
+   "m": 1430,
+   "dir": "NW"
+  },
+  "onFort": [
+   {
+    "name": "Bhairoba Dongar",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.75889, 19.42054]
+   }
+  ],
+  "pathsKm": 40.4,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ghoti",
+   "mr": "घोटी",
+   "osm": "node/2081254499",
+   "km": 36
+  },
+  "airport": {
+   "name": "Shirdi Airport",
+   "iata": "SAG",
+   "osm": "way/477866775",
+   "km": 71
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.75833, 19.41971],
+   "ele": 1084,
+   "match": "pin"
+  },
+  "ways": [
+   "pethechiwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Akola",
+  "hamlet": "Pethechiwadi",
+  "road": "Kaladgad (Bhairoba Dongar)",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District"
+ }
+}

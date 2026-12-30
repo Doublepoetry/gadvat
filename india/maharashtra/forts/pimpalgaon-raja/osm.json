@@ -1,0 +1,62 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Bhendi",
+   "mr": null,
+   "m": 890,
+   "dir": "SE"
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Khamgaon",
+   "osm": "node/1069082556",
+   "km": 19
+  },
+  "airport": {
+   "name": "Jalgaon Airport",
+   "iata": "JLG",
+   "osm": "way/1011950712",
+   "km": 88
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [76.39778, 20.65],
+   "ele": 346,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Bhendi",
+    "mr": null,
+    "ll": [76.40736, 20.64597],
+    "ele": 337
+   },
+   "straightKm": 1.1,
+   "km": 1.6,
+   "climb": 9,
+   "min": 20,
+   "grade": "easy",
+   "rail": {
+    "name": "Khamgaon",
+    "mr": null,
+    "km": 18.4
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city_district": "Bhendi",
+  "country": "India",
+  "country_code": "in",
+  "county": "Khamgaon",
+  "hamlet": "Bhendi",
+  "state": "Maharashtra",
+  "state_district": "Buldhana District",
+  "village": "Belkhed"
+ }
+}

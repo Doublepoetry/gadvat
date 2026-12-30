@@ -1,0 +1,69 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [17.85286, 74.44145],
+  "osm": "way/1217176072"
+ },
+ "around": {
+  "village": {
+   "name": "Varugad",
+   "mr": null,
+   "m": 190,
+   "dir": "SE"
+  },
+  "pathsKm": 3.3,
+  "pathToTop": true,
+  "outline": [
+   [74.44101, 17.85236],
+   [74.44078, 17.8527],
+   [74.44088, 17.85294],
+   [74.44148, 17.85351],
+   [74.4419, 17.85353],
+   [74.44215, 17.85322],
+   [74.44209, 17.85296],
+   [74.44176, 17.85258],
+   [74.44143, 17.85247],
+   [74.44101, 17.85236]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Phaltan",
+   "osm": "node/1604806184",
+   "km": 18
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 98
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.44145, 17.85286],
+   "ele": 957,
+   "match": "wikidata"
+  },
+  "ways": [
+   "varugad"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Man",
+  "hamlet": "Varugad",
+  "historic": "Varugad Fort",
+  "state": "Maharashtra",
+  "state_district": "Satara"
+ }
+}

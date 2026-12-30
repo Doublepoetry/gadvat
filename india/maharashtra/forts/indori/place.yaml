@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '081'
+kind: 'fort'
+notable: false
+location: [18.736, 73.71418]
+locationAccuracy: 'close'
+wikidata: 'Q85769387'
+wikipedia: 'https://en.wikipedia.org/wiki/Indori_fort'
+commons: 'Indori Fort'
+skipRoutesFrom: ['Induri']
+plan:
+  outline: 'way/1158269265'

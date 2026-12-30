@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Kalsubai Temple FrontView.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kalsubai_Temple_FrontView.jpg/1280px-Kalsubai_Temple_FrontView.jpg"
+  width: 1280
+  height: 955
+  credit: "Pradeep717"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kalsubai_Temple_FrontView.jpg"
+  taken: "2021-11"
+- file: "Kalsubai - Ladders (16201336371).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Kalsubai_-_Ladders_%2816201336371%29.jpg/1280px-Kalsubai_-_Ladders_%2816201336371%29.jpg"
+  width: 1280
+  height: 853
+  credit: "Elroy Serrao"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kalsubai_-_Ladders_(16201336371).jpg"
+  taken: "2015-01"
+- file: "Kalasubai from base.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Kalasubai_from_base.jpg/1280px-Kalasubai_from_base.jpg"
+  width: 1280
+  height: 960
+  credit: "Mvkulkarni23"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kalasubai_from_base.jpg"
+  taken: "2010-12"
+- file: "Kalasubai steps.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kalasubai_steps.jpg/1280px-Kalasubai_steps.jpg"
+  width: 1280
+  height: 960
+  credit: "Mvkulkarni23"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kalasubai_steps.jpg"
+  taken: "2010-12"
+- file: "Kalsubai summit.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kalsubai_summit.jpg/1280px-Kalsubai_summit.jpg"
+  width: 1280
+  height: 801
+  credit: "rohit gowaikar"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kalsubai_summit.jpg"
+  taken: "2008-10"

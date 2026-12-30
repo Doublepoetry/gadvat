@@ -1,71 +1,24 @@
-short:
-  water:
-    text: 'Drinking water tanks on top'
-    textMr: 'गडावर पिण्याच्या पाण्याची टाकी'
-    textHi: 'किले पर पीने के पानी की टंकियाँ'
-  stay:
-    text: 'Hotels, dharamshalas in Trimbakeshwar'
-    textMr: 'त्र्यंबकेश्वरला धर्मशाळा आणि हॉटेल'
-    textHi: 'त्र्यंबकेश्वर में धर्मशालाएँ और होटल'
-water:
-  - at: 'top'
-    text: 'There are drinking water tanks on the fort.'
-    textMr: 'गडावर पिण्याच्या पाण्याची टाकी आहेत.'
-    textHi: 'गढ़ पर पीने के पानी की टंकियाँ हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Trimbakgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/trimbakgad/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Trimbakgad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'base'
-    text: 'Food is available in Trimbakeshwar.'
-    textMr: 'त्र्यंबकेश्वर गावात जेवणाची सोय आहे.'
-    textHi: 'त्र्यंबकेश्वर में खाने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Trimbakgad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'base'
-    text: 'Trimbakeshwar has dharamshalas and hotels.'
-    textMr: 'त्र्यंबकेश्वर गावात धर्मशाळा आणि हॉटेल आहेत.'
-    textHi: 'त्र्यंबकेश्वर में धर्मशालाएँ और होटल हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Trimbakgad-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [1.5, 1.5]
-    covers: 'one way'
-    text: 'From the Trimbakeshwar temple to the top by the steps, about 1.5 hours.'
-    textMr: 'त्र्यंबकेश्वर मंदिरापासून पायऱ्यांनी गडमाथ्यापर्यंत सुमारे 1.5 तास.'
-    textHi: 'त्र्यंबकेश्वर मंदिर से सीढ़ियों से गढ़ के ऊपर तक लगभग 1.5 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Trimbakgad-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'stay'
-    text: 'Trekshitiz says there is no place to stay on the fort. Wikipedia says you can spend the night in the temple there.'
-    textMr: 'ट्रेकक्षितिजनुसार गडावर राहण्याची सोय नाही. विकिपीडियानुसार गडावरील मंदिरात रात्री राहता येते.'
-    textHi: 'ट्रेकक्षितिज के अनुसार किले पर ठहरने की जगह नहीं है. विकिपीडिया के अनुसार वहाँ के मंदिर में रात बिताई जा सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Trimbakgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Trymbakgad', checked: '2026-12-24' }
-notFound:
-  ['water way', 'rope', 'guide', 'access', 'food top', 'reach', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Trimbakgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/trimbakgad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Trimbakgad-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Trimbakgad-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Trimbakgad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Trimbakgad-fort'
+    checked: '2026-12-24'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Trimbakgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Trymbakgad'
+    checked: '2026-12-24'

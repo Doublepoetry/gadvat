@@ -1,73 +1,43 @@
-short:
-  water:
-    text: 'No water in the fort'
-    textMr: 'किल्ल्यात पाण्याची सोय नाही'
-    textHi: 'किले में पानी की व्यवस्था नहीं'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no water arrangement in the fort.'
-    textMr: 'किल्ल्यात पाण्याची सोय नाही.'
-    textHi: 'किले में पानी की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Meals are available at Takli Dhokeshwar.'
-    textMr: 'टाकळी ढोकेश्वरला जेवणाची सोय होते.'
-    textHi: 'टाकळी ढोकेश्वर में खाना मिलता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Palashi', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'A road from Takli Dhokeshwar on the Kalyan to Nagar road runs through Vasunde and Khadakwadi to Palashi; the fort is beside it.'
-    textMr: 'कल्याण-नगर रस्त्यावरील टाकळी ढोकेश्वरहून वासुंदे, खडकवाडीमार्गे रस्ता पळशीला जातो; किल्ला रस्त्याला लागून आहे.'
-    textHi: 'कल्याण-नगर सड़क के टाकळी ढोकेश्वर से वासुंदे, खडकवाडी होकर सड़क पळशी जाती है; किला सड़क से लगा है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/palshi/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'From Pune the route is Shirur, Parner, Takli Dhokeshwar and Palashi, 133 km.'
-    textMr: 'पुण्याहून शिरूर, पारनेर, टाकळी ढोकेश्वर, पळशी असा 133 किमीचा मार्ग आहे.'
-    textHi: 'पुणे से शिरूर, पारनेर, टाकळी ढोकेश्वर, पळशी होकर 133 किमी का रास्ता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi', checked: '2026-12-24' }
-checks:
-  - about: 'stay'
-    text: 'Trekshitiz says there is no stay in the fort, and Pilgrim Data says there is none nearby. Durgbharari says food and a place to sleep can be arranged at the temples in the village inside the fort.'
-    textMr: 'ट्रेकक्षितिजनुसार किल्ल्यात राहण्याची सोय नाही आणि पिलग्रिम डेटानुसार जवळपासही नाही. दुर्गभरारीनुसार किल्ल्यातील गावातल्या मंदिरांत जेवणाची आणि राहण्याची सोय होऊ शकते.'
-    textHi: 'ट्रेकक्षितिज के अनुसार किले में ठहरने की व्यवस्था नहीं है और पिलग्रिम डेटा के अनुसार आसपास भी नहीं है. दुर्गभरारी के अनुसार किले के अंदर के गाँव के मंदिरों में खाने और ठहरने का इंतज़ाम हो सकता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi', checked: '2026-12-24' }
-      - {
-          url: 'https://pilgrimdata.in/temple/vitthal-mandir-palashi-parner-distt-ahmednagar/',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/palshi/', checked: '2026-12-24' }
-  - about: 'reach'
-    text: "Only Pilgrim Data mentions a bus, from Parner to Palashi, and it names Gujarat's state transport as the operator. No Maharashtra ST page about it was found."
-    textMr: 'पारनेर ते पळशी बसचा उल्लेख फक्त पिलग्रिम डेटावर आहे आणि तिथे ती गुजरात राज्य परिवहनाची असल्याचे म्हटले आहे. महाराष्ट्र एसटीचे तसे पान सापडले नाही.'
-    textHi: 'पारनेर से पळशी की बस का ज़िक्र सिर्फ़ पिलग्रिम डेटा पर है और वहाँ उसे गुजरात राज्य परिवहन की बताया गया है. महाराष्ट्र एसटी का ऐसा कोई पन्ना नहीं मिला.'
-    sources:
-      - {
-          url: 'https://pilgrimdata.in/temple/vitthal-mandir-palashi-parner-distt-ahmednagar/',
-          checked: '2026-12-24'
-        }
-notFound:
-  [
-    'water way',
-    'rope',
-    'guide',
-    'access',
-    'food top',
-    'stay top',
-    'station',
-    'airport',
-    'signal',
-    'walk'
-  ]
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/palshi/'
+    quote: 'Construction of Palshi Nagardurg commenced in Shaka 1709, in the year of Plavanga, on Shravan Shukla 13 (Trayodashi), and completed in Shaka 1719'
+  - url: 'https://durgbharari.in/palshi/'
+    quote: 'stands a ground fort built by Ramaji Kamble-Palshikar, the Diwan of the Holkar'
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Palashi'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/palshi/'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Palashi%20Fort-fort'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Palashi'
+    checked: '2026-12-24'
+  - url: 'https://pilgrimdata.in/temple/vitthal-mandir-palashi-parner-distt-ahmednagar/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/palshi/'
+    checked: '2026-12-24'
+Where sources disagree / How to reach:
+  - url: 'https://pilgrimdata.in/temple/vitthal-mandir-palashi-parner-distt-ahmednagar/'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'
+place.yaml / plan.outline:
+  - note: 'our trace, in shared/patch.osc'

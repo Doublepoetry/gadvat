@@ -1,0 +1,36 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Udgir",
+     "mr": "उदगीर",
+     "ll": [77.11813, 18.40191],
+     "ele": 621,
+     "away": 1100
+    },
+    "km": 0.1,
+    "climb": 10,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [621, 631],
+    "rail": {
+     "name": "Udgir",
+     "mr": null,
+     "km": 1.5
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [77.11813, 18.40191],
+     [77.11765, 18.40256]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '277'
+kind: 'fort'
+notable: false
+location: [17.33341, 73.85554]
+locationAccuracy: 'close'
+wikidata: 'Q13116907'
+wikipedia: 'https://mr.wikipedia.org/wiki/%E0%A4%97%E0%A5%81%E0%A4%A3%E0%A4%B5%E0%A4%82%E0%A4%A4%E0%A4%97%E0%A4%A1'
+startNames: [[null, 'Morgiri', 'मोरगिरी']]
+plan:
+  outline: 'way/1216307465'
+  paths: ['way/1150729973', 'way/1150729971', 'way/1150729970', 'way/1150729972']

@@ -1,0 +1,113 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Ratnagiri",
+   "mr": "रत्नागिरि",
+   "m": 2700,
+   "dir": "E"
+  },
+  "bus": {
+   "name": "Ratnagiri Bus Depot",
+   "mr": null,
+   "m": 2050,
+   "dir": "E"
+  },
+  "onFort": [
+   {
+    "name": "Shri Devi Bhagvati Mandir",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.27035, 16.99641]
+   }
+  ],
+  "outline": [
+   [73.27021, 16.99574],
+   [73.2694, 16.99526],
+   [73.2692, 16.9953],
+   [73.26907, 16.99579],
+   [73.26906, 16.996],
+   [73.26945, 16.9964],
+   [73.26986, 16.99666],
+   [73.26979, 16.99682],
+   [73.27013, 16.99721],
+   [73.2703, 16.99729],
+   [73.27044, 16.99734],
+   [73.27056, 16.9973],
+   [73.27065, 16.99718],
+   [73.2707, 16.99711],
+   [73.27073, 16.99711],
+   [73.27078, 16.99708],
+   [73.27078, 16.99703],
+   [73.27073, 16.99699],
+   [73.27077, 16.99684],
+   [73.27079, 16.99673],
+   [73.27083, 16.99662],
+   [73.27084, 16.99651],
+   [73.27102, 16.99619],
+   [73.27091, 16.99596],
+   [73.27067, 16.99594],
+   [73.27021, 16.99574]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Ratnagiri",
+   "osm": "node/2555396673",
+   "km": 9
+  },
+  "airport": {
+   "name": "Sindhudurg Airport",
+   "iata": "SDW",
+   "osm": "way/890926946",
+   "km": 114
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.2703, 16.99626],
+   "ele": 65,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Ratnagiri",
+    "mr": "रत्नागिरि",
+    "ll": [73.29544, 16.99335],
+    "ele": 18
+   },
+   "at": [73.27041, 16.99616],
+   "bus": {
+    "name": "Gita Bhavan",
+    "mr": null,
+    "km": 0.6
+   },
+   "rail": {
+    "name": "Ratnagiri",
+    "mr": null,
+    "km": 6.8
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "amenity": "Shri Devi Bhagvati Mandir",
+  "country": "India",
+  "country_code": "in",
+  "county": "Ratnagiri Taluka",
+  "postcode": "415612",
+  "road": "Mirkarwada Village Road",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri",
+  "suburb": "Pethkilla",
+  "town": "Ratnagiri"
+ }
+}

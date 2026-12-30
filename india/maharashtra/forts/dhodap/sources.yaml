@@ -1,117 +1,56 @@
-short:
-  water:
-    text: 'Drinking water on top all year'
-    textMr: 'गडावर बारमाही पिण्याचे पाणी'
-    textHi: 'किले पर साल भर पीने का पानी'
-  stay:
-    text: 'Two caves on top, or ask in the village'
-    textMr: 'गडावर दोन गुहा, किंवा गावात विचारा'
-    textHi: 'किले पर दो गुफाएँ, या गाँव में पूछें'
-  reach:
-    text: 'No bus to Hatti, ST only to Dhodambe'
-    textMr: 'हट्टीला बस नाही, एसटी धोडांबेपर्यंतच'
-    textHi: 'हट्टी तक बस नहीं, एसटी धोडांबे तक ही'
-water:
-  - at: 'top'
-    text: 'Rock-cut tanks on the fort hold drinking water all year.'
-    textMr: 'गडावरील खोदीव टाक्यांत बारमाही पिण्याचे पाणी असते.'
-    textHi: 'गढ़ की खुदी हुई टंकियों में साल भर पीने का पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/dhodap/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/dhodap/', checked: '2026-12-24' }
-months:
-  best: [7, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    text: 'Trekkers have to arrange their own food on the fort.'
-    textMr: 'गडावर जेवणाची सोय स्वतःच करावी लागते.'
-    textHi: 'गढ़ पर खाने की व्यवस्था खुद करनी पड़ती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'Two caves on the fort give shelter; some say for 30 to 40 people, others 40 to 50.'
-    textMr: 'गडावरील दोन गुहांत राहता येते; काहींच्या मते 30 ते 40, तर काहींच्या मते 40 ते 50 जण.'
-    textHi: 'गढ़ की दो गुफाओं में ठहरा जा सकता है; कुछ के अनुसार 30 से 40, कुछ के अनुसार 40 से 50 लोग.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/dhodap/', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'A stay in the base village can be arranged with the help of villagers.'
-    textMr: 'पायथ्याच्या गावात गावकऱ्यांच्या मदतीने राहण्याची सोय होऊ शकते.'
-    textHi: 'तलहटी के गाँव में गाँववालों की मदद से ठहरने की व्यवस्था हो सकती है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Dhodap', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'ST buses go as far as Dhodambe, about 5 km short of Hatti; no bus runs to Hatti.'
-    textMr: 'एसटी बस धोडांबेपर्यंत जाते, हट्टीच्या सुमारे 5 किमी अलीकडे; हट्टीला बस नाही.'
-    textHi: 'एसटी बस धोडांबे तक जाती है, हट्टी से लगभग 5 किमी पहले; हट्टी तक बस नहीं है.'
-    sources:
-      - { url: 'https://durgbharari.in/dhodap/', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Jeeps and six-seater rickshaws run from Vadalibhoi junction to Dhodambe, 9 km.'
-    textMr: 'वडाळीभोई फाट्यावरून धोडांबेला (9 किमी) जीप आणि सहा आसनी रिक्षा मिळतात.'
-    textHi: 'वडाळीभोई फाटे से धोडांबे (9 किमी) के लिए जीप और छह सीट वाले रिक्शा मिलते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'A vehicle from Dhodambe to Hatti, 5 km, is hard to get unless you pay the fare for all its seats.'
-    textMr: 'धोडांबेहून हट्टीला (5 किमी) वाहन मिळणे कठीण; सर्व सीटचे भाडे दिल्यास मिळते.'
-    textHi: 'धोडांबे से हट्टी (5 किमी) के लिए गाड़ी मिलना कठिन है; सभी सीटों का किराया देने पर मिलती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Vadalibhoi junction is 55 km past Nashik on the Mumbai-Agra highway; Hatti, the base village, is 5 km beyond Dhodambe.'
-    textMr: 'मुंबई-आग्रा महामार्गावर नाशिकच्या पुढे 55 किमीवर वडाळीभोई फाटा; पायथ्याचे हट्टी गाव धोडांबेच्या पुढे 5 किमी.'
-    textHi: 'मुंबई-आगरा राजमार्ग पर नाशिक से 55 किमी आगे वडाळीभोई फाटा; तलहटी का हट्टी गाँव धोडांबे से 5 किमी आगे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'A vehicle can go past Hatti to the Hanuman shrine at the foot of the fort, a 20-minute walk from the village.'
-    textMr: 'हट्टीच्या पुढे गडाच्या पायथ्याच्या हनुमान मूर्तीपर्यंत गाडी जाते; गावातून ते 20 मिनिटे चालत.'
-    textHi: 'हट्टी से आगे गढ़ की तलहटी की हनुमान मूर्ति तक गाड़ी जाती है; गाँव से वह 20 मिनट पैदल है.'
-    sources:
-      - { url: 'https://durgbharari.in/dhodap/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/dhodap/', checked: '2026-12-24' }
-walk:
-  - hours: [2.5, 3]
-    covers: 'one way'
-    text: 'Hatti to the fort, 2.5 to 3 hours; an iron ladder and safety cages are fixed at the cliff edge on the climb to the citadel.'
-    textMr: 'हट्टी ते गड, 2.5 ते 3 तास; बालेकिल्ल्याच्या चढावर कड्याच्या काठावर लोखंडी शिडी आणि सुरक्षा जाळ्या बसवल्या आहेत.'
-    textHi: 'हट्टी से गढ़, 2.5 से 3 घंटे; बालेकिले की चढ़ाई में कगार के किनारे लोहे की सीढ़ी और सुरक्षा जालियाँ लगी हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/dhodap/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/dhodap/'
+    quote: it is first mentioned in the 16th century during the Nizam Shahi period as Dharab
+History:
+  - url: 'https://durgbharari.in/dhodap/'
+    quote: the conquest of 14 forts in four months by Alavardi Khan
+  - url: 'https://durgbharari.in/dhodap/'
+    quote: 'Among these forts were Dhodap, Chandor, Indrai'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/dhodap/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/dhodap/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/dhodap/'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://en.wikipedia.org/wiki/Dhodap'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://durgbharari.in/dhodap/'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort'
+    checked: '2026-12-24'
+How to reach / By jeep (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://durgbharari.in/dhodap/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/dhodap/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dhodap-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/dhodap/'
+    checked: '2026-12-24'

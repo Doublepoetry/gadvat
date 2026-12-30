@@ -1,0 +1,55 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.42428, 73.04121],
+  "osm": "node/9196998665"
+ },
+ "around": {
+  "village": {
+   "name": "Birwadi",
+   "mr": null,
+   "m": 560,
+   "dir": "W"
+  },
+  "pathsKm": 1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Nidi",
+   "mr": "निडी",
+   "hi": "निडी",
+   "osm": "node/6166890387",
+   "km": 9
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 63
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.04121, 18.42428],
+   "ele": 166,
+   "match": "name"
+  },
+  "ways": [
+   "birwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mahad Taluka",
+  "postcode": "402302",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "suburb": "MIDC Mahad"
+ }
+}

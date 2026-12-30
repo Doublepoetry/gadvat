@@ -1,136 +1,70 @@
-short:
-  water:
-    text: 'On top all year'
-    textMr: 'गडावर बारमाही'
-    textHi: 'गढ़ पर साल भर'
-  stay:
-    text: 'Rooms and a dharamshala on top'
-    textMr: 'गडावर खोल्या आणि धर्मशाळा'
-    textHi: 'गढ़ पर कमरे और धर्मशाला'
-  reach:
-    text: 'Bus or rickshaw from Rajwada, Satara'
-    textMr: 'साताऱ्यात राजवाड्याहून बस किंवा रिक्षा'
-    textHi: 'सातारा के राजवाडा से बस या रिक्शा'
-water:
-  - at: 'top'
-    text: 'Drinking water is available on the fort all year; the Sonale pond opposite the dharamshala is used for drinking.'
-    textMr: 'गडावर बारमाही पिण्याचे पाणी आहे; धर्मशाळेसमोरील सोनाळे तळ्याचे पाणी पिण्यासाठी वापरतात.'
-    textHi: 'गढ़ पर साल भर पीने का पानी है; धर्मशाला के सामने सोनाळे तालाब का पानी पीने के काम आता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/sajjangad/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    text: 'The fort serves meals; prasad is free for devotees, in the afternoon and again at night.'
-    textMr: 'गडावर जेवणाची सोय होते; भाविकांना दुपारी आणि रात्री मोफत प्रसाद मिळतो.'
-    textHi: 'गढ़ पर खाने की व्यवस्था है; भक्तों को दोपहर और रात में निःशुल्क प्रसाद मिलता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Sajjangad', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    text: 'Rooms on the fort are given out through the Shri Samarth Seva Mandal office, and there is a dharamshala as well.'
-    textMr: 'गडावर श्री समर्थ सेवा मंडळ कार्यालयातर्फे खोल्या मिळतात, तसेच धर्मशाळाही आहे.'
-    textHi: 'गढ़ पर श्री समर्थ सेवा मंडळ कार्यालय की ओर से कमरे मिलते हैं, और धर्मशाला भी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/sajjangad/', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'A motor road leaves the Satara to Parali road at Gajwadi, 3 km before Parali, and goes up to the rock plateau just below the fort.'
-    textMr: 'सातारा-परळी रस्त्यावर परळीच्या अलीकडे 3 किमीवरील गजवाडीहून गाडीरस्ता गडाखालच्या कातळपठारापर्यंत जातो.'
-    textHi: 'सातारा-परळी सड़क पर परळी से 3 किमी पहले गजवाडी से गाड़ी की सड़क गढ़ के ठीक नीचे चट्टानी पठार तक जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/sajjangad/', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'A bus or autorickshaw can be taken from the Rajwada area of Satara.'
-    textMr: 'साताऱ्यातील राजवाडा भागातून बस किंवा रिक्षा मिळते.'
-    textHi: 'सातारा के राजवाडा इलाके से बस या रिक्शा मिलता है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Sajjangad', checked: '2026-12-24' }
-walk:
-  - hours: [1, 1]
-    covers: 'one way'
-    text: 'From Parali village the stepped path takes about one hour to the fort.'
-    textMr: 'परळी गावातून पायऱ्यांच्या वाटेने गडावर जाण्यास सुमारे 1 तास लागतो.'
-    textHi: 'परळी गाँव से सीढ़ियों के रास्ते गढ़ तक लगभग 1 घंटा लगता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sajjangad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/sajjangad/', checked: '2026-12-24' }
-  - hours: [0.25, 0.25]
-    covers: 'one way'
-    text: 'From the end of the motor road the steps reach the fort in 15 minutes.'
-    textMr: 'गाडीरस्ता संपतो तिथून पायऱ्यांनी गडावर जाण्यास 15 मिनिटे लागतात.'
-    textHi: 'गाड़ी की सड़क के छोर से सीढ़ियों से गढ़ तक 15 मिनट लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/sajjangad/', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'Wikipedia says the fort is open 5 am to 9 pm, with entry and exit restricted outside those hours. Durgbharari says both gates close at 10 pm.'
-    textMr: 'विकिपीडिया म्हणते की गड पहाटे 5 ते रात्री 9 उघडा असतो आणि इतर वेळी ये-जा करण्यावर निर्बंध असतात. दुर्गभरारी म्हणते की दोन्ही दरवाजे रात्री 10 वाजता बंद होतात.'
-    textHi: 'विकिपीडिया कहता है कि गढ़ सुबह 5 से रात 9 बजे तक खुला रहता है और बाकी समय आने-जाने पर पाबंदी रहती है. दुर्गभरारी कहता है कि दोनों दरवाज़े रात 10 बजे बंद होते हैं.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Sajjangad', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/sajjangad/', checked: '2026-12-24' }
-  - about: 'reach'
-    text: 'Trekshitiz says Satara to Parali is 10 km. Wikipedia says the fort is 18 km from Satara city.'
-    textMr: 'ट्रेकक्षितिज म्हणते की सातारा ते परळी 10 किमी आहे. विकिपीडिया म्हणते की गड सातारा शहरापासून 18 किमी आहे.'
-    textHi: 'ट्रेकक्षितिज कहता है कि सातारा से परळी 10 किमी है. विकिपीडिया कहता है कि गढ़ सातारा शहर से 18 किमी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Sajjangad', checked: '2026-12-24' }
-  - about: 'walk'
-    text: 'Step counts differ. Parali side: Trekshitiz about 780, Durgbharari about 200. Road end: Trekshitiz 100, Wikipedia about 230. Times agree.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/sajjangad/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Sajjangad', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'Only Wikipedia says devotees can stay overnight free of cost, and it gives no source.'
-    textMr: 'भक्तांना रात्रीचा मुक्काम मोफत आहे असे फक्त विकिपीडिया म्हणते, आणि त्याला संदर्भ दिलेला नाही.'
-    textHi: 'भक्तों के लिए रात का ठहरना मुफ़्त है, ऐसा केवल विकिपीडिया कहता है, और उसका कोई संदर्भ नहीं दिया है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Sajjangad', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/sajjangad/'
+    quote: The fort is said to have been built in the 11th century by Shilahara king Bhoj
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort'
+    quote: या किल्ल्याची उभारणी शिलाहार राजा भोज ह्याने ११व्या शतकात केली
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sajjangad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Sajjangad'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sajjangad/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sajjangad/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://en.wikipedia.org/wiki/Sajjangad'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sajjangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sajjangad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sajjangad/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://en.wikipedia.org/wiki/Sajjangad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sajjangad/'
+    checked: '2026-12-24'
+Where sources disagree / How to reach:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Sajjangad'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sajjangad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sajjangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Sajjangad'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://en.wikipedia.org/wiki/Sajjangad'
+    checked: '2026-12-24'

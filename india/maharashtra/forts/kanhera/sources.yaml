@@ -1,141 +1,53 @@
-short:
-  stay:
-    text: 'No stay on the fort'
-    textMr: 'गडावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की जगह नहीं'
-  access:
-    text: 'Shut 1 Jul to 15 Sep, gate 6 am to 6 pm'
-    textMr: '1 जुलै ते 15 सप्टेंबर बंद, गेट 6 ते 6'
-    textHi: '1 जुलाई से 15 सितंबर बंद, गेट 6 से 6'
-  reach:
-    text: 'ST bus from Chalisgaon to Patnadevi'
-    textMr: 'चाळीसगावहून पाटणादेवीला एसटी'
-    textHi: 'चाळीसगाव से पाटणादेवी की एसटी'
-access:
-  - kind: 'hours'
-    text: 'The Gautala sanctuary gate on the Patnadevi road is open from 6 am to 6 pm.'
-    textMr: 'पाटणादेवी रस्त्यावरील गौताळा अभयारण्याचे गेट सकाळी 6 ते संध्याकाळी 6 पर्यंत उघडे असते.'
-    textHi: 'पाटणादेवी मार्ग पर गौताळा अभयारण्य का गेट सुबह 6 से शाम 6 बजे तक खुला रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/kanhergad/', checked: '2026-12-24' }
-  - kind: 'closure'
-    closed: [7, 9]
-    text: 'Gautala sanctuary bars tourists every year from 1 July to 15 September, as reported in August 2026.'
-    textMr: 'गौताळा अभयारण्यात दरवर्षी 1 जुलै ते 15 सप्टेंबर पर्यटकांना प्रवेशबंदी असते, असे ऑगस्ट 2026 च्या बातमीत आहे.'
-    textHi: 'गौताळा अभयारण्य में हर साल 1 जुलाई से 15 सितंबर तक पर्यटकों का प्रवेश बंद रहता है, ऐसा अगस्त 2026 की खबर में है.'
-    sources:
-      - {
-          url: 'https://pudhari.news/maharashtra/marathwada/chhatrapati-sambhajinagar/tourist-footfall-increases-in-the-restricted-gautala-sanctuary-np88',
-          checked: '2026-12-24'
-        }
-food:
-  - at: 'base'
-    text: 'Meals are available in Chalisgaon.'
-    textMr: 'चाळीसगावात जेवणाची सोय आहे.'
-    textHi: 'चाळीसगाव में भोजन की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'State buses run from Chalisgaon to Patnadevi every half hour from 6 am.'
-    textMr: 'चाळीसगावहून पाटणादेवीला सकाळी 6 पासून दर अर्ध्या तासाने एसटी बस आहे.'
-    textHi: 'चाळीसगाव से पाटणादेवी के लिए सुबह 6 बजे से हर आधे घंटे में एसटी बस है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Six-seater rickshaws also run from Chalisgaon to Patnadevi.'
-    textMr: 'चाळीसगावहून पाटणादेवीला 6 आसनी रिक्षाही मिळतात.'
-    textHi: 'चाळीसगाव से पाटणादेवी के लिए 6 सीट वाले रिक्शा भी मिलते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Patnadevi is 18 km from Chalisgaon; 1.5 km past the sanctuary gate a Mahadev temple signboard marks the turn, and the fort is behind that temple.'
-    textMr: 'पाटणादेवी चाळीसगावपासून 18 किमी आहे; अभयारण्याच्या गेटपासून 1.5 किमीवर महादेव मंदिराची पाटी आहे व त्या मंदिरामागे गड आहे.'
-    textHi: 'पाटणादेवी चाळीसगाव से 18 किमी है; अभयारण्य के गेट से 1.5 किमी पर महादेव मंदिर का बोर्ड है और उस मंदिर के पीछे गढ़ है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Chalisgaon is linked by rail to the major cities.'
-    textMr: 'चाळीसगाव रेल्वेने महत्त्वाच्या शहरांशी जोडलेले आहे.'
-    textHi: 'चाळीसगाव रेल से प्रमुख शहरों से जुड़ा है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [1, 1.5]
-    covers: 'one way'
-    text: 'From the foot to the top takes 1 to 1.5 hours; the fort is entered by climbing a 20 to 25 ft rock patch.'
-    textMr: 'पायथ्यापासून गडावर जाण्यास 1 ते 1.5 तास लागतात; 20 ते 25 फुटांचा कातळकडा चढून गडात प्रवेश होतो.'
-    textHi: 'तलहटी से गढ़ तक 1 से 1.5 घंटे लगते हैं; 20 से 25 फुट की चट्टान चढ़कर गढ़ में प्रवेश होता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)',
-          checked: '2026-12-24'
-        }
-  - hours: [3, 3]
-    covers: 'whole route'
-    text: 'Seeing the whole fort and its three caves takes about 3 hours.'
-    textMr: 'संपूर्ण गड व त्याची 3 लेणी पाहण्यास सुमारे 3 तास लागतात.'
-    textHi: 'पूरा गढ़ और उसकी 3 गुफाएँ देखने में लगभग 3 घंटे लगते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/kanhergad/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says there is no drinking water on the fort. Durgbharari says one pillared cistern below the citadel has drinkable water.'
-    textMr: 'ट्रेकक्षितिजनुसार गडावर पिण्याचे पाणी नाही. दुर्गभरारीनुसार बालेकिल्ल्याखालच्या एका खांब टाक्यातील पाणी पिण्यायोग्य आहे.'
-    textHi: 'ट्रेकक्षितिज के अनुसार किले पर पीने का पानी नहीं है. दुर्गभरारी के अनुसार बालेकिले के नीचे खंभों वाली एक टंकी का पानी पीने लायक है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/kanhergad/', checked: '2026-12-24' }
-  - about: 'months'
-    text: 'Trekshitiz gives July to February as the best time, but news of August 2026 says the sanctuary is shut to tourists from 1 July to 15 September every year.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://pudhari.news/maharashtra/marathwada/chhatrapati-sambhajinagar/tourist-footfall-increases-in-the-restricted-gautala-sanctuary-np88',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'rope', 'guide', 'food top', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+History:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)'
+    quote: या ठिकाणी गोविंदस्वामी यांनी देवीची तपश्चर्या केली
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)'
+    quote: या गोविंदस्वामींची समाधी मंदिरा समोर आहे
+Rules and closures / Hours:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kanhergad/'
+    checked: '2026-12-24'
+'Rules and closures / Closure, July to September':
+  - url: 'https://pudhari.news/maharashtra/marathwada/chhatrapati-sambhajinagar/tourist-footfall-increases-in-the-restricted-gautala-sanctuary-np88'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://durgbharari.in/kanhergad/'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kanhergad/'
+    checked: '2026-12-24'
+Where sources disagree / Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanhergad(chalisgaon)'
+    checked: '2026-12-24'
+  - url: 'https://pudhari.news/maharashtra/marathwada/chhatrapati-sambhajinagar/tourist-footfall-increases-in-the-restricted-gautala-sanctuary-np88'
+    checked: '2026-12-24'

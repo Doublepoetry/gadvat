@@ -1,0 +1,58 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [17.31331, 74.23341],
+  "osm": "node/9197004782"
+ },
+ "around": {
+  "village": {
+   "name": "Khambale",
+   "mr": null,
+   "m": 4940,
+   "dir": "SE"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 4860,
+   "dir": "W"
+  },
+  "pathsKm": 1.1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Karad",
+   "osm": "node/654165911",
+   "km": 2
+  },
+  "airport": {
+   "name": "Kolhapur Airport",
+   "iata": "KLH",
+   "osm": "way/974689352",
+   "km": 72
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.2323, 17.31386],
+   "ele": 846,
+   "match": "name"
+  },
+  "ways": [
+   "hajarmachi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Karad",
+  "historic": "Sadashivgad Fort",
+  "postcode": "415105",
+  "road": "Karad Vita Road",
+  "state": "Maharashtra",
+  "state_district": "Satara"
+ }
+}

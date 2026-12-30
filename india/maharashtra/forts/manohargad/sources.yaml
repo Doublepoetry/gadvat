@@ -1,152 +1,65 @@
-short:
-  water:
-    text: 'One well on top, water all year'
-    textMr: 'गडावर एकच विहीर, पाणी वर्षभर'
-    textHi: 'किले पर एक ही कुआँ, पानी साल भर'
-  stay:
-    text: 'No shelter on top, take a tent'
-    textMr: 'गडावर सोय नाही, तंबू न्या'
-    textHi: 'किले पर व्यवस्था नहीं, तंबू ले जाएँ'
-  reach:
-    text: 'Few ST buses to Gothavevadi, Shivapur'
-    textMr: 'गोठवेवाडी, शिवापूरला मोजक्याच एसटी'
-    textHi: 'गोठवेवाडी, शिवापूर के लिए कम एसटी'
-water:
-  - at: 'top'
-    text: 'The stone well on the fort has drinking water all year; it is the only reliable source.'
-    textMr: 'गडावरील दगडी विहिरीत बारमाही पिण्याचे पाणी असते; तोच एकमेव खात्रीचा स्रोत आहे.'
-    textHi: 'गढ़ के पत्थर के कुएँ में साल भर पीने का पानी रहता है; वही एकमात्र भरोसेमंद स्रोत है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/manohargad/', checked: '2026-12-24' }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort',
-        checked: '2026-12-24'
-      }
-    - {
-        url: 'https://trekshitiz.com/fort/index.php?slug=manohar-mansantoshgad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: जेवण स्वतः सोबत आणावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: खाना अपने साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no shelter on the fort; carry a tent to stay the night.'
-    textMr: 'गडावर राहण्याची सोय नाही; मुक्कामासाठी सोबत तंबू न्यावा.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं; रात रुकने के लिए तंबू साथ ले जाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'The school verandas at Gothavevadi and Shivapur can serve as shelter for the night.'
-    textMr: 'गोठवेवाडी व शिवापूरच्या शाळेच्या व्हरांड्यात राहण्याची सोय होऊ शकते.'
-    textHi: 'गोठवेवाडी और शिवापूर के विद्यालय के बरामदे में रात ठहरने की व्यवस्था हो सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'ST buses run to Shivapur from Kudal (37 km) and Sawantwadi (36 km), and from Sawantwadi to Gothavevadi.'
-    textMr: 'कुडाळ (37 किमी) व सावंतवाडी (36 किमी) येथून शिवापूरला, तसेच सावंतवाडीहून गोठवेवाडीला एसटी बस आहेत.'
-    textHi: 'कुडाळ (37 किमी) और सावंतवाडी (36 किमी) से शिवापूर के लिए, और सावंतवाडी से गोठवेवाडी के लिए एसटी बसें हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'ST buses to the base villages are few, so a private vehicle to Gothavevadi is more convenient.'
-    textMr: 'पायथ्याच्या गावांना एसटी बस मोजक्याच आहेत, त्यामुळे गोठवेवाडीपर्यंत खाजगी वाहन सोयीचे पडते.'
-    textHi: 'आधार गाँवों के लिए एसटी बसें कम हैं, इसलिए गोठवेवाडी तक निजी वाहन सुविधाजनक है.'
-    sources:
-      - { url: 'https://durgbharari.in/manohargad/', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'A jeep-type vehicle can go 4 km beyond Gothavevadi on the rough Shivapur road, to where the footpath starts.'
-    textMr: 'गोठवेवाडीपुढे शिवापूरच्या कच्च्या रस्त्याने 4 किमी, पायवाट सुरू होते तिथपर्यंत, जीपसारखे वाहन जाते.'
-    textHi: 'गोठवेवाडी से आगे शिवापूर के कच्चे रास्ते पर 4 किमी, जहाँ पगडंडी शुरू होती है वहाँ तक, जीप जैसा वाहन जाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/manohargad/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'From the Sawantwadi to Amboli road turn left at Khalchi Dhabakadi, 10 km from Sawantwadi, for Shirshinge and Gothavevadi; tar road.'
-    textMr: 'सावंतवाडी-आंबोली मार्गावर सावंतवाडीपासून 10 किमीवरील खालची धबकडी येथून डावीकडे शिरशिंगे व गोठवेवाडीकडे जावे; पक्का रस्ता आहे.'
-    textHi: 'सावंतवाडी-आंबोली मार्ग पर सावंतवाडी से 10 किमी दूर खालची धबकडी से बाएँ शिरशिंगे और गोठवेवाडी की ओर मुड़ें; पक्की सड़क है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [2, 2.5]
-    covers: 'one way'
-    text: 'Shivapur village to the top by the worn footpath, 2 to 2.5 hours.'
-    textMr: 'शिवापूर गावातून मळलेल्या पायवाटेने गडमाथा, 2 ते 2.5 तास.'
-    textHi: 'शिवापूर गाँव से पगडंडी से गढ़ के ऊपर तक, 2 से 2.5 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/manohargad/', checked: '2026-12-24' }
-  - hours: [1.5, 2]
-    covers: 'one way'
-    text: 'From the footpath start 4 km past Gothavevadi to the top, 1.5 to 2 hours; the last steps are covered in debris and need care.'
-    textMr: 'गोठवेवाडीपुढे 4 किमीवरील पायवाटेपासून गडमाथा, 1.5 ते 2 तास; शेवटच्या पायऱ्यांवर माती पडली आहे, जपून चढावे लागते.'
-    textHi: 'गोठवेवाडी से 4 किमी आगे पगडंडी की शुरुआत से गढ़ के ऊपर तक, 1.5 से 2 घंटे; आख़िरी सीढ़ियों पर मलबा है, सँभलकर चढ़ना पड़ता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=manohar-mansantoshgad-fort',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/manohargad/'
+    quote: the Manohar–Mansantosh twin forts were constructed at the base during pre-Shivaji times
+  - url: 'https://durgbharari.in/manohargad/'
+    quote: 'Though the original builders of the fort are unknown, it came under Adilshahi rule after the Bahamani era.'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/manohargad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://durgbharari.in/manohargad/'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/manohargad/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/manohargad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=manohar-mansantoshgad-fort'
+    checked: '2026-12-24'
+place.yaml / plan.features:
+  - note: "OSM's one named thing here is the fort's own ruins node, on open ground at the pin with nothing under it on Esri World Imagery"

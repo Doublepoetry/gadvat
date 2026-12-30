@@ -1,0 +1,54 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.04578, 73.72072],
+  "osm": "node/9197024757"
+ },
+ "around": {
+  "village": {
+   "name": "Pudchewadi",
+   "mr": null,
+   "m": 350,
+   "dir": "NE"
+  },
+  "pathsKm": 46.4,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Karanjadi",
+   "osm": "node/4692486463",
+   "km": 34
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 63
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.71849, 18.04605],
+   "ele": 1350,
+   "match": "name"
+  },
+  "ways": [
+   "pudchewadi",
+   "jambhali",
+   "dhanivali-lower"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Bhor",
+  "hamlet": "Pudchewadi",
+  "historic": "Raireshwar Fort",
+  "road": "Kukarne Daara",
+  "state": "Maharashtra",
+  "state_district": "Pune District"
+ }
+}

@@ -1,55 +1,12 @@
 ---
-id: '107'
-name: 'Khanderi'
-nameMarathi: 'खांदेरी'
-nameHindi: 'खांदेरी'
-locationAccuracy: 'close'
-type: 'Sea Fort'
-boatFrom: ['Thal', 'थळ']
-district: 'Raigad'
-region: 'Konkan'
-builtByOrEra: 'Shivaji Maharaj, 1679'
-builtByOrEraMr: 'शिवाजी महाराज, 1679'
-builtByOrEraHi: 'शिवाजी महाराज, 1679'
-notable: false
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Khanderi'
-wikidata: 'Q3827817'
-commonsCategory: 'Khanderi'
-plan:
-  outline: 'way/281255137'
-  paths:
-    - 'way/1185701039'
-    - 'way/1484469973'
-    - 'way/1484469977'
-images:
-  - file: 'The Lighthouse, Khanderi Fort.jpg'
-    alt: 'Stone lighthouse tower with an orange dome rising from a white two-storey building at Khanderi Fort'
-    caption: 'Khanderi Fort, Mumbai'
-    captionMarathi: 'खांदेरी किल्ला, मुंबई'
-    captionHindi: 'खांदेरी किला, मुंबई'
-  - file: 'Khanderi-Underi 03.jpg'
-    alt: 'Seaweed-covered rocks and tidal pools at low tide, with the Khanderi island a faint shape on the horizon'
-    caption: 'The island forts of Khanderi & Underi as seen from Thal village coast'
-    captionMarathi: 'थळ गावाच्या किनाऱ्यावरून दिसणारे खांदेरी आणि उंदेरी हे जलदुर्ग'
-    captionHindi: 'थल गाँव के तट से दिखते खांदेरी और उंदेरी के द्वीप किले'
-  - file: 'Abandoned cannon at Khanderi 01.jpg'
-    alt: 'Long black iron cannon lying on dry grass and flat stones at Khanderi'
-    caption: 'Abandoned cannon at Khanderi'
-    captionMarathi: 'खांदेरीवरील पडून असलेली तोफ'
-    captionHindi: 'खांदेरी पर पड़ी लावारिस तोप'
-  - file: 'Cannon Bollards at Khanderi island 03.jpg'
-    alt: 'Rusty cannon barrel set upright among dark boulders as a mooring post on Khanderi island'
-    caption: 'Cannon Bollards at Khanderi island'
-    captionMarathi: 'खांदेरी बेटावरील तोफांचे बोलार्ड'
-    captionHindi: 'खांदेरी द्वीप पर तोपों के बोलार्ड'
-  - file: 'Khanderi-Underi 01.jpg'
-    alt: 'Wet stone causeway through tidal rocks leading out to sea, two low islands far off on the horizon'
-    caption: 'The island forts of Khanderi & Underi as seen from Thal village coast'
-    captionMarathi: 'थळ गावाच्या किनाऱ्यावरून दिसणारे खांदेरी आणि उंदेरी हे जलदुर्ग'
-    captionHindi: 'थल गाँव के तट से दिखते खांदेरी और उंदेरी के द्वीप किले'
+name: Khanderi
+type: Sea Fort
+district: Raigad
+region: Konkan
+built: 'Shivaji Maharaj, 1679'
 ---
 
-## Short description
+# Khanderi
 
 Island fort with lighthouse; fought over with the British and Siddis
 
@@ -57,22 +14,61 @@ Island fort with lighthouse; fought over with the British and Siddis
 
 Khanderi, officially Kanhoji Angre island, lies in the sea off Thal near Alibag near its twin Underi, and was fortified to watch the British trade route to Bombay and the Siddis of Janjira. Shivaji began building in 1672 but withdrew under British pressure. In August 1679 he sent Maynak Bhandari with soldiers and workmen to resume the work in the monsoon. The British blockaded the island with the warships Revenge and Hunter, but shallow Maratha gallivats, supplied from Thal by Daulat Khan, slipped past them, and a treaty in January 1680 left the fort standing. The Siddis then fortified Underi and fought the Marathas over both islands. Siddi Yakut Khan was beaten off in 1701, and in 1718 Mankoji Suryavanshi held Khanderi with 500 men for a month against a British fleet sent by Governor Charles Boone. The Peshwas took it from the Angres in 1814, the Angres won it back in 1817, and in 1818 it passed to the British. Bastions, cannons, wells and a lighthouse of 1867 survive, beside the shrine of Vetal, worshipped by fishermen with a fair at Holi, an old Shiva temple and the tomb of the saint Daud Pir.
 
-# Marathi
+## In short
 
-## Short description
+- Water: Drinking-water tank on the fort
+- Stay: No stay on the fort, resorts in Alibag
+- How to reach: ST bus from Alibag to Thal, then boat
 
-दीपगृह असलेला बेटावरचा किल्ला; इंग्रज आणि सिद्दींशी त्यासाठी लढाया झाल्या
+## Water
 
-## History
+- On top: Khanderi has a drinking-water tank.
 
-खांदेरी, अधिकृत नाव कान्होजी आंग्रे बेट, अलिबागजवळ थळच्या समुद्रात आपल्या जोडीदार उंदेरीजवळ आहे; मुंबईकडे जाणाऱ्या इंग्रजांच्या व्यापारी मार्गावर आणि जंजिऱ्याच्या सिद्दींवर नजर ठेवण्यासाठी त्याची तटबंदी झाली. शिवाजी महाराजांनी 1672 मध्ये बांधकाम सुरू केले, पण इंग्रजांच्या दबावामुळे ते थांबवले. ऑगस्ट 1679 मध्ये त्यांनी पावसाळ्यातच काम पुन्हा सुरू करण्यासाठी मायनाक भंडारी यांना सैनिक आणि कारागिरांसह पाठवले. इंग्रजांनी रिव्हेंज आणि हंटर या युद्धनौकांनी बेटाची नाकेबंदी केली, पण दौलतखान थळहून रसद पुरवत असलेली मराठ्यांची उथळ गलबते त्यांना चुकवून आत जात राहिली, आणि जानेवारी 1680 मधील तहात किल्ला कायम राहू देण्यात आला. त्यानंतर सिद्दींनी उंदेरीची तटबंदी केली आणि दोन्ही बेटांसाठी मराठ्यांशी लढा दिला. 1701 मध्ये सिद्दी याकूतखानाला मागे हटवण्यात आले, आणि 1718 मध्ये गव्हर्नर चार्ल्स बून याने पाठवलेल्या इंग्रज आरमारासमोर मानकोजी सूर्यवंशी यांनी 500 लोकांनिशी महिनाभर खांदेरी लढवला. 1814 मध्ये पेशव्यांनी तो आंग्र्यांकडून घेतला, 1817 मध्ये आंग्र्यांनी तो परत मिळवला, आणि 1818 मध्ये तो इंग्रजांकडे गेला. बुरूज, तोफा, विहिरी आणि 1867 चे दीपगृह शिल्लक आहेत; त्यांच्याशेजारी कोळी लोक पुजत असलेले वेताळाचे स्थान, जेथे होळीला जत्रा भरते, एक जुने शिवमंदिर आणि दाऊद पीर या संतांची कबर आहे.
+## Best months
 
-# Hindi
+- October to May
 
-## Short description
+## Food
 
-प्रकाशस्तंभ वाला द्वीप-किला; इसके लिए अंग्रेज़ों और सिद्दियों से लड़ाइयाँ हुईं
+- At the base: Alibag and Thal have restaurants.
+- On top: Bring your own food.
 
-## History
+## Stay
 
-खांदेरी, आधिकारिक नाम कान्होजी आंग्रे द्वीप, अलीबाग के पास थल के सामने समुद्र में अपने जोड़ीदार उंदेरी के पास है, और इसकी क़िलेबंदी मुंबई जाने वाले अंग्रेज़ों के व्यापारी मार्ग और जंजीरा के सिद्दियों पर नज़र रखने के लिए हुई। शिवाजी ने 1672 में निर्माण शुरू किया, पर अंग्रेज़ों के दबाव में पीछे हट गए। अगस्त 1679 में उन्होंने बरसात में ही काम फिर शुरू करने के लिए मायनाक भंडारी को सैनिकों और कारीगरों के साथ भेजा। अंग्रेज़ों ने रिवेंज और हंटर नाम के युद्धपोतों से द्वीप की नाकेबंदी की, पर मराठों की उथली गलबतें, जिन्हें दौलत ख़ान थल से रसद पहुँचाते थे, उन्हें चकमा देकर निकलती रहीं, और जनवरी 1680 की एक संधि ने किले को खड़ा रहने दिया। इसके बाद सिद्दियों ने उंदेरी की क़िलेबंदी की और दोनों द्वीपों के लिए मराठों से लड़े। 1701 में सिद्दी याक़ूत ख़ान को खदेड़ दिया गया, और 1718 में मानकोजी सूर्यवंशी ने 500 आदमियों के साथ गवर्नर चार्ल्स बून के भेजे अंग्रेज़ी बेड़े के सामने एक महीने तक खांदेरी को बचाए रखा। 1814 में पेशवाओं ने इसे आंग्रे परिवार से ले लिया, 1817 में आंग्रे इसे वापस ले आए, और 1818 में यह अंग्रेज़ों के पास चला गया। बुर्ज, तोपें, कुएँ और 1867 का प्रकाशस्तंभ बचे हैं; उनके पास मछुआरों द्वारा पूजे जाने वाले वेताल का स्थान है, जहाँ होली पर मेला लगता है, साथ ही एक पुराना शिव मंदिर और संत दाऊद पीर की क़ब्र।
+- On top, none: There is no place to stay on the fort.
+- At the base: Alibag and Thal have resorts.
+
+## How to reach
+
+- By bus: ST buses run from Alibag to Thal, the village the boats leave from.
+- By road: The Thal turn is 4 km from Alibag on the Alibag to Revas road.
+- By boat: Fishermen's boats go to the fort from the shore near Thal market; most leave to fish by about 6 am, so come early.
+- By boat: Khanderi has a jetty, so boats can land at high or low tide.
+- Boats from: Thal
+
+## Photos
+
+- The Lighthouse, Khanderi Fort.jpg: Khanderi Fort, Mumbai
+  - Shows: Stone lighthouse tower with an orange dome rising from a white two-storey building at Khanderi Fort
+- Khanderi-Underi 03.jpg: The island forts of Khanderi & Underi as seen from Thal village coast
+  - Shows: Seaweed-covered rocks and tidal pools at low tide, with the Khanderi island a faint shape on the horizon
+- Abandoned cannon at Khanderi 01.jpg: Abandoned cannon at Khanderi
+  - Shows: Long black iron cannon lying on dry grass and flat stones at Khanderi
+- Cannon Bollards at Khanderi island 03.jpg: Cannon Bollards at Khanderi island
+  - Shows: Rusty cannon barrel set upright among dark boulders as a mooring post on Khanderi island
+- Khanderi-Underi 01.jpg: The island forts of Khanderi & Underi as seen from Thal village coast
+  - Shows: Wet stone causeway through tidal rocks leading out to sea, two low islands far off on the horizon
+
+## Where sources disagree
+
+- Rules and closures: A 2023 article says Mumbai Port Trust permission is needed and the island is not open to tourists. A December 2025 news report says tourists come by boat from Thal and the Gateway of India with nobody controlling them, and Trekshitiz mentions no permission.
+
+## Not found yet
+
+- Water, on the way
+- Rope
+- Guide
+- Railway station
+- Airport
+- Mobile signal
+- Other walking times

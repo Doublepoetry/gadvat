@@ -1,0 +1,47 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Ghosale7.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ghosale7.jpg/1280px-Ghosale7.jpg"
+  width: 1280
+  height: 2279
+  credit: "Ccmarathe (talk) (Uploads)"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ghosale7.jpg"
+- file: "Ghosale5.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ghosale5.jpg/1280px-Ghosale5.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ghosale5.jpg"
+- file: "Ghosale3.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Ghosale3.jpg/1280px-Ghosale3.jpg"
+  width: 1280
+  height: 2279
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ghosale3.jpg"
+- file: "Ghosale2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ghosale2.jpg/1280px-Ghosale2.jpg"
+  width: 1280
+  height: 2279
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ghosale2.jpg"
+- file: "Ghosale4.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ghosale4.jpg/1280px-Ghosale4.jpg"
+  width: 1280
+  height: 2279
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ghosale4.jpg"

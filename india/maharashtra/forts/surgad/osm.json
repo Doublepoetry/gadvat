@@ -1,0 +1,52 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Khamb",
+   "mr": "खांब",
+   "m": 2570,
+   "dir": "W"
+  },
+  "pathsKm": 3.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kolad",
+   "hi": "कोलाड",
+   "osm": "node/4255635419",
+   "km": 7
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 62
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.2265, 18.45409],
+   "ele": 282,
+   "match": "pin"
+  },
+  "ways": [
+   "khamb"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Roha Taluka",
+  "historic": "Ghera Surgad Fort",
+  "postcode": "402126",
+  "road": "Ghera Surgad Fort Trail",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "village": "Khamb"
+ }
+}

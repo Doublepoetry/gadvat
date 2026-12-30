@@ -1,164 +1,65 @@
-short:
-  water:
-    text: 'None after Upper Deck, then in Udhewadi'
-    textMr: 'अपर डेकनंतर नाही, मग थेट उधेवाडीत'
-    textHi: 'अपर डेक के बाद नहीं, फिर उधेवाडी में'
-  stay:
-    text: 'Rooms and a temple in Udhewadi village'
-    textMr: 'उधेवाडी गावात खोल्या आणि मंदिर'
-    textHi: 'उधेवाडी गाँव में कमरे और मंदिर'
-  access:
-    text: 'Entry ₹10, no camping on the citadels'
-    textMr: 'शुल्क ₹10, बालेकिल्ल्यांवर तंबूला मनाई'
-    textHi: 'शुल्क ₹10, बालेकिलों पर तंबू मना'
-  reach:
-    text: 'Bus from Karjat to Kondivade'
-    textMr: 'कर्जतहून कोंदीवडेला बस'
-    textHi: 'कर्जत से कोंदीवडे की बस'
-water:
-  - at: 'base'
-    text: 'Water is available in Rajmachi (Udhewadi) village at the foot of the citadel.'
-    textMr: 'बालेकिल्ल्याच्या पायथ्याच्या राजमाची (उधेवाडी) गावात पाण्याची सोय होते.'
-    textHi: 'बालेकिल्ले की तलहटी के राजमाची (उधेवाडी) गाँव में पानी मिल जाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'way'
-    has: false
-    text: 'On the Lonavala route there is no drinking water after the Upper Deck resort.'
-    textMr: 'लोणावळा मार्गावर अपर डेक रिसॉर्टनंतर पिण्याचे पाणी मिळत नाही.'
-    textHi: 'लोणावळा के रास्ते पर अपर डेक रिसॉर्ट के बाद पीने का पानी नहीं मिलता.'
-    sources:
-      - {
-          url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india',
-          checked: '2026-12-24'
-        }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort',
-        checked: '2026-12-24'
-      }
-access:
-  - kind: 'rule'
-    text: 'Camping is not allowed on either citadel; it is possible near Udhewadi village.'
-    textMr: 'दोन्ही बालेकिल्ल्यांवर तंबू ठोकून राहण्यास परवानगी नाही; उधेवाडी गावाजवळ ते करता येते.'
-    textHi: 'दोनों बालेकिल्लों पर तंबू लगाकर रुकने की अनुमति नहीं है; उधेवाडी गाँव के पास यह किया जा सकता है.'
-    sources:
-      - {
-          url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india',
-          checked: '2026-12-24'
-        }
-  - kind: 'fee'
-    text: 'A visiting fee of Rs 10 a head is collected, with a separate charge for vehicles.'
-    textMr: 'दर माणशी 10 रुपये भेट शुल्क घेतले जाते; वाहनांसाठी वेगळे शुल्क आहे.'
-    textHi: 'प्रति व्यक्ति 10 रुपये का शुल्क लिया जाता है; वाहनों के लिए अलग शुल्क है.'
-    sources:
-      - {
-          url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india',
-          checked: '2026-12-24'
-        }
-food:
-  - at: 'base'
-    text: "Good meals are available in Udhewadi (Rajmachi) village, in villagers' houses."
-    textMr: 'उधेवाडी (राजमाची) गावात गावकऱ्यांच्या घरी जेवणाची उत्तम सोय होते.'
-    textHi: 'उधेवाडी (राजमाची) गाँव में गाँववालों के घरों में खाने की अच्छी व्यवस्था हो जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'base'
-    text: 'Udhewadi village has good lodging; the Bhairavnath temple and rooms built by a rural aid society also take trekkers.'
-    textMr: 'उधेवाडी गावात राहण्याची उत्तम सोय होते; भैरवनाथ मंदिरात आणि ग्रामविकास संस्थेने बांधलेल्या खोल्यांमध्येही राहता येते.'
-    textHi: 'उधेवाडी गाँव में रहने की अच्छी व्यवस्था है; भैरवनाथ मंदिर में और एक ग्राम विकास संस्था के बनाए कमरों में भी रुका जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/manranjan/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'From Karjat a bus or rickshaw goes to Kondivade village, where the climb starts.'
-    textMr: 'कर्जतहून कोंदीवडे गावापर्यंत बस किंवा रिक्षा जाते; तिथून चढाई सुरू होते.'
-    textHi: 'कर्जत से कोंदीवडे गाँव तक बस या रिक्शा जाती है; वहाँ से चढ़ाई शुरू होती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/manranjan/', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Private jeeps run from Lonavala station to Udhewadi; in the monsoon they go only as far as Fanasrai village.'
-    textMr: 'लोणावळा स्थानकापासून उधेवाडीपर्यंत खाजगी जीप मिळते; पावसाळ्यात ती फक्त फणसराई गावापर्यंतच जाते.'
-    textHi: 'लोणावळा स्टेशन से उधेवाडी तक निजी जीप मिलती है; बरसात में वह केवल फणसराई गाँव तक ही जाती है.'
-    sources:
-      - {
-          url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Trekkers use Lonavala station for the Tungarli route and Karjat station for the Kondivade route.'
-    textMr: 'तुंगार्ली मार्गासाठी लोणावळा स्थानक आणि कोंदीवडे मार्गासाठी कर्जत स्थानक वापरले जाते.'
-    textHi: 'तुंगार्ली मार्ग के लिए लोणावळा स्टेशन और कोंदीवडे मार्ग के लिए कर्जत स्टेशन इस्तेमाल होता है.'
-    sources:
-      - {
-          url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [5, 5]
-    covers: 'one way'
-    text: 'From Lonavala through Tungarli to Rajmachi (Udhewadi) village, about 5 hours.'
-    textMr: 'लोणावळ्याहून तुंगार्लीमार्गे राजमाची (उधेवाडी) गावापर्यंत सुमारे 5 तास.'
-    textHi: 'लोणावळा से तुंगार्ली होकर राजमाची (उधेवाडी) गाँव तक लगभग 5 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/manranjan/', checked: '2026-12-24' }
-  - hours: [3, 4]
-    covers: 'one way'
-    text: 'From Kondivade village up to Udhewadi, about 3 to 4 hours.'
-    textMr: 'कोंदीवडे गावातून उधेवाडीपर्यंत चढण्यास सुमारे 3 ते 4 तास.'
-    textHi: 'कोंदीवडे गाँव से उधेवाडी तक चढ़ने में लगभग 3 से 4 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/manranjan/', checked: '2026-12-24' }
-  - hours: [0.5, 0.5]
-    covers: 'one way'
-    text: 'From the Bhairavnath temple above Udhewadi, an easy path reaches the Manaranjan gate in about half an hour.'
-    textMr: 'उधेवाडीवरील भैरवनाथ मंदिरापासून सोप्या वाटेने मनरंजनच्या प्रवेशद्वारापर्यंत सुमारे अर्धा तास.'
-    textHi: 'उधेवाडी के ऊपर भैरवनाथ मंदिर से आसान रास्ते से मनरंजन के प्रवेशद्वार तक लगभग आधा घंटा.'
-    sources:
-      - { url: 'https://durgbharari.in/manranjan/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort',
-          checked: '2026-12-24'
-        }
-notFound: ['water top', 'rope', 'guide', 'food top', 'stay top', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort'
+    checked: '2026-12-24'
+'Water / On the way, none':
+  - url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort'
+    checked: '2026-12-24'
+Rules and closures / Rule:
+  - url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/manranjan/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/manranjan/'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india'
+    checked: '2026-12-24'
+  - url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india'
+    checked: '2026-12-24'
+  - url: 'https://www.treksandtrails.org/blog/rajmachi-trek-blog-treks-and-trails-india'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/manranjan/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/manranjan/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (3):
+  - url: 'https://durgbharari.in/manranjan/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=rajmachi-fort'
+    checked: '2026-12-24'
+place.yaml / plan.sources:
+  - title: Plan of Rajmachi (Shrivardhan and Manaranjan)
+    year: '1880'
+    source: Bombay Gazetteer
+    url: 'https://commons.wikimedia.org/wiki/File:Rajmachi_Maharashtra_India_forts_map.jpg'
+    thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Rajmachi_Maharashtra_India_forts_map.jpg/250px-Rajmachi_Maharashtra_India_forts_map.jpg'

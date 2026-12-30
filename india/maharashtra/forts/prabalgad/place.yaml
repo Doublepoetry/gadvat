@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '183'
+kind: 'fort'
+notable: false
+location: [18.97182, 73.22382]
+locationAccuracy: 'approx'
+wikidata: 'Q7237204'
+wikipedia: 'https://en.wikipedia.org/wiki/Prabalgad'
+commons: 'Prabalgad'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

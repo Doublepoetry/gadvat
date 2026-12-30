@@ -1,97 +1,78 @@
 ---
-id: '290'
-name: 'Kalsubai Peak'
-nameMarathi: 'कळसूबाई शिखर'
-nameHindi: 'कलसूबाई शिखर'
-# The summit temple's roof as it appears on Esri World Imagery. Bing shows it 50 m to the north-west
-# and OpenStreetMap draws the temple 65 m to the south-east, so the pin is approx
-coordinates: [19.60178, 73.70957]
-locationAccuracy: 'approx'
-type: 'Trek'
-district: 'Ahilyanagar'
-region: 'North Maharashtra'
-notable: false
-# SRTM reads about 200 m low on this summit
-summit: [19.60178, 73.70957]
-summitHeight: 1646
-# A mapped path from Udadavne that no source describes as a way up
-skipRoutesFrom: ['Udadavne']
-# The road head of the Bari route sits beside OSM's Karanda point; every source names it for Bari
-startNames: [['Karanda', 'Bari', 'बारी']]
-place:
-  goesTo: 'peak'
-  months: [9, 2]
-  access:
-    - kind: closure
-      text: 'Was closed by the Forest Department in the 2025 monsoon, until 10 August. Check before a monsoon trip.'
-      textMr: '2025 च्या पावसाळ्यात 10 ऑगस्टपर्यंत वन विभागाने बंद ठेवले होते. पावसाळ्यात जाण्याआधी चौकशी करा.'
-      textHi: '2025 की बरसात में 10 अगस्त तक वन विभाग ने बंद रखा था. बरसात में जाने से पहले पता कर लें.'
-      short: '2025 monsoon, until 10 August'
-      shortMr: '2025 चा पावसाळा, 10 ऑगस्टपर्यंत'
-      shortHi: '2025 की बरसात, 10 अगस्त तक'
-      closed: [6, 8]
-      source: 'https://www.mypunepulse.com/entry-banned-at-popular-maharashtra-trekking-spots-till-august-10-check-details/'
-      checked: '2026-11-12'
-  sources:
-    months:
-      { url: 'https://maharashtratourism.gov.in/nature/kalsubai-peak/', checked: '2026-11-12' }
-routeTimes:
-  - from: 'Bari'
-    hours: [3.5, 4]
-    covers: 'one way'
-    sources:
-      - { url: 'https://indiahikes.com/documented-trek/kalsubai-peak-trek', checked: '2026-11-13' }
-wikipediaLink: 'https://en.wikipedia.org/wiki/Kalsubai'
-wikidata: 'Q3629166'
-commonsCategory: 'Kalsubai'
-plan:
-  # The temple is the roof the pin sits on; OSM's point for it is the roof as Bing shows it
-  moveSpots:
-    - name: 'Kalsubai Devi Temple'
-      at: [19.60178, 73.70957]
-  features:
-    - 'node/2084413111'
-    - 'node/12875175791'
-images:
-  - file: 'Kalsubai Temple FrontView.jpg'
-    alt: 'The small orange temple of Kalsubai on the summit, behind an iron railing'
-    caption: 'The temple on the summit'
-    captionMarathi: 'शिखरावरील कळसूबाईचे मंदिर'
-    captionHindi: 'शिखर पर कलसूबाई का मंदिर'
-  - file: 'Kalsubai - Ladders (16201336371).jpg'
-    alt: 'Walkers climbing an iron ladder fixed to a rock face'
-    caption: 'One of the iron ladders on the climb'
-    captionMarathi: 'चढाईतील एक लोखंडी शिडी'
-    captionHindi: 'चढ़ाई की एक लोहे की सीढ़ी'
-  - file: 'Kalasubai from base.jpg'
-    alt: 'The long ridge of Kalsubai seen from the village at its foot'
-    caption: 'The mountain from the base'
-    captionMarathi: 'पायथ्यापासून दिसणारा डोंगर'
-    captionHindi: 'तलहटी से दिखता पहाड़'
-  - file: 'Kalasubai steps.jpg'
-    alt: 'Steps with a railing cut along a rocky slope'
-    caption: 'Steps and railing on the path'
-    captionMarathi: 'वाटेवरील पायऱ्या आणि कठडा'
-    captionHindi: 'रास्ते की सीढ़ियाँ और रेलिंग'
-  - file: 'Kalsubai summit.jpg'
-    alt: 'The top rock of Kalsubai with a flag and railings against a clear sky'
-    caption: 'The top rock'
-    captionMarathi: 'शिखराचा कातळ'
-    captionHindi: 'शिखर की चट्टान'
+name: Kalsubai Peak
+type: Trek
+goes to: peak
+district: Ahilyanagar
+region: North Maharashtra
+height: 1646 m
 ---
 
-## Short description
+# Kalsubai Peak
 
 The highest peak in Maharashtra at 1,646 m, climbed by steps and iron ladders to a small temple on the top
 
-# Marathi
+## Water
 
-## Short description
+- On the way: There is a well on the last stretch just before the ladder; the rest of the route has no water.
+- At the base: Water bottles can be filled in Bari village before the climb.
 
-1,646 मीटर उंचीचे महाराष्ट्रातील सर्वोच्च शिखर; पायऱ्या आणि लोखंडी शिड्यांनी माथ्यावरील छोट्या मंदिरापर्यंत चढाई
+## Best months
 
-# Hindi
+- September to February
 
-## Short description
+## Rules and closures
 
-1,646 मीटर ऊँचा महाराष्ट्र का सबसे ऊँचा शिखर; सीढ़ियों और लोहे की सीढ़ियों से चोटी के छोटे मंदिर तक चढ़ाई
+- Closure, June to August: Was closed by the Forest Department in the 2025 monsoon, until 10 August. Check before a monsoon trip.
+  - In short: 2025 monsoon, until 10 August
+
+## Food
+
+- At the base: Meals can be arranged in Bari village or at Bhandardara.
+
+## Stay
+
+- On top, none: There is nowhere to stay on the summit; a shed below the summit can be used.
+- At the base: Stay is possible at Bhandardara, 6 km from Bari.
+
+## How to reach
+
+- By bus: From Igatpuri on the Mumbai to Nashik route, a state bus drops you at Bari.
+- By road: From Ghoti take the Sinnar road to the Bhandardara turn; Bari is 6 km before Bhandardara.
+
+## Ways up
+
+### Bari
+
+- Time shown: 3.5 to 4 hours, one way
+- Time in the sources: 3 hours, one way. Bari village to the summit takes 3 hours, with iron ladders fixed at three places on the way.
+- Time in the sources: 5 to 6 hours, there and back. Bari to the summit and back takes 5 to 6 hours if bags are left in the village.
+
+## Photos
+
+- Kalsubai Temple FrontView.jpg: The temple on the summit
+  - Shows: The small orange temple of Kalsubai on the summit, behind an iron railing
+- Kalsubai - Ladders (16201336371).jpg: One of the iron ladders on the climb
+  - Shows: Walkers climbing an iron ladder fixed to a rock face
+- Kalasubai from base.jpg: The mountain from the base
+  - Shows: The long ridge of Kalsubai seen from the village at its foot
+- Kalasubai steps.jpg: Steps and railing on the path
+  - Shows: Steps with a railing cut along a rocky slope
+- Kalsubai summit.jpg: The top rock
+  - Shows: The top rock of Kalsubai with a flag and railings against a clear sky
+
+## Where sources disagree
+
+- Best months: Trekshitiz (Marathi) gives July to March; Triphippies gives October to March.
+- Rules and closures: Forest Department ban on entry to Kalsubai until 10 August 2025 (news of 25 June 2025); the order has ended. A July 2026 blog says the peak stayed open in the 2026 monsoon. No current order found.
+- Rules and closures: Triphippies says no forest permission is needed, only telling the Bari sarpanch; StayVista speaks of a permit sign-off at Bari that is refused to solo climbers.
+- Rules and closures: Triphippies lists no entry fee; other pages speak of a Rs 50 charge at Bari. Not settled.
+
+## Not found yet
+
+- Water, on top
+- Rope
+- Guide
+- Food, on top
+- Railway station
+- Airport
+- Mobile signal

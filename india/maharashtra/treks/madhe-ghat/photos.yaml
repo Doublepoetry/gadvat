@@ -1,0 +1,12 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Madhe ghat clear view.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Madhe_ghat_clear_view.jpg/1280px-Madhe_ghat_clear_view.jpg"
+  width: 1280
+  height: 852
+  credit: "Apoorv.agarwal"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Madhe_ghat_clear_view.jpg"
+  taken: "2015-08"

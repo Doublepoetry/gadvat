@@ -1,0 +1,54 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.66497, 73.42032],
+  "osm": "node/8076810904"
+ },
+ "around": {
+  "village": {
+   "name": "Nandgaon",
+   "mr": null,
+   "m": 3570,
+   "dir": "SW"
+  },
+  "pathsKm": 8.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Lonavala",
+   "mr": "लोणावळा",
+   "hi": "लोनावला",
+   "osm": "node/276569986",
+   "km": 10
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 52
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.42032, 18.66497],
+   "ele": 1077,
+   "match": "name"
+  },
+  "ways": [
+   "nandgaon"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mulshi Subdistrict",
+  "road": "Morgiri fort",
+  "state": "Maharashtra",
+  "state_district": "Pune District"
+ }
+}

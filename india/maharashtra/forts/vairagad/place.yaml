@@ -1,0 +1,10 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '251'
+kind: 'fort'
+notable: false
+location: [20.43247, 80.09205]
+locationAccuracy: 'close'
+wikidata: 'Q60786586'
+wikipedia: 'https://en.wikipedia.org/wiki/Vairagad_Fort'
+plan:
+  outline: 'way/626731282'

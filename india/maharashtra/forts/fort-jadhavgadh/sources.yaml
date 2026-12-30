@@ -1,63 +1,34 @@
-short:
-  stay:
-    text: 'Heritage hotel inside the fort'
-    textMr: 'किल्ल्यातच हेरिटेज हॉटेल'
-    textHi: 'किले के अंदर हेरिटेज होटल'
-food:
-  - at: 'top'
-    text: 'The hotel in the fort has three restaurants: Payatha (Maharashtrian), Chhajja and the Aangan courtyard cafe.'
-    textMr: 'किल्ल्यातील हॉटेलमध्ये तीन उपाहारगृहे आहेत: पायथा (मराठी जेवण), छज्जा आणि आंगण.'
-    textHi: 'किले के होटल में तीन भोजनालय हैं: पायथा (महाराष्ट्रीय भोजन), छज्जा और आंगन.'
-    sources:
-      - {
-          url: 'https://www.fortjadhavgadh.com/blogs/heritage-resort-near-pune-guide/',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'The fort is run as a heritage hotel with 58 rooms inside its walls; check-in is from 1 pm.'
-    textMr: 'किल्ला हेरिटेज हॉटेल म्हणून चालवला जातो; तटाच्या आत 58 खोल्या आहेत आणि प्रवेश दुपारी 1 पासून.'
-    textHi: 'किला हेरिटेज होटल के रूप में चलता है; दीवारों के भीतर 58 कमरे हैं और प्रवेश दोपहर 1 बजे से.'
-    sources:
-      - { url: 'https://www.fortjadhavgadh.com/', checked: '2026-12-24' }
-      - {
-          url: 'https://www.fortjadhavgadh.com/blogs/heritage-resort-near-pune-guide/',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: "The fort is at Jadhavwadi on the Hadapsar to Saswad road, 27.3 km from Pune, about an hour's drive."
-    textMr: 'किल्ला हडपसर-सासवड रस्त्यावर जाधववाडी येथे आहे, पुण्यापासून 27.3 किमी, गाडीने सुमारे एक तास.'
-    textHi: 'किला हडपसर-सासवड सड़क पर जाधववाडी में है, पुणे से 27.3 किमी, गाड़ी से लगभग एक घंटा.'
-    sources:
-      - { url: 'https://www.fortjadhavgadh.com/', checked: '2026-12-24' }
-      - {
-          url: 'https://www.fortjadhavgadh.com/blogs/heritage-resort-near-pune-guide/',
-          checked: '2026-12-24'
-        }
-airport:
-  - text: 'Pune Airport is 30.9 km from the fort.'
-    textMr: 'पुणे विमानतळ किल्ल्यापासून 30.9 किमी आहे.'
-    textHi: 'पुणे हवाई अड्डा किले से 30.9 किमी है.'
-    sources:
-      - { url: 'https://www.fortjadhavgadh.com/', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: "Trawell, in an undated listing, gives an entry fee of ₹500 per person that can be redeemed at the hotel restaurant. The hotel's own site in 2026 names no walk-in ticket: it offers overnight stays and a day picnic package, and says the Aai Museum is open to resort guests."
-    textMr: 'ट्रॅवेलवरील तारीख नसलेल्या माहितीनुसार प्रवेश शुल्क प्रतिव्यक्ती ₹500 असून ते हॉटेलच्या रेस्टॉरंटमध्ये वळते करता येते. हॉटेलच्या 2026 मधील संकेतस्थळावर नुसत्या प्रवेशाचे तिकीट दिलेले नाही: तिथे मुक्काम आणि एक दिवसाचे सहल पॅकेज आहे, आणि आई संग्रहालय रिसॉर्टच्या पाहुण्यांसाठी खुले असल्याचे म्हटले आहे.'
-    textHi: 'ट्रैवेल की बिना तारीख वाली जानकारी के अनुसार प्रवेश शुल्क प्रति व्यक्ति ₹500 है, जो होटल के रेस्टोरेंट में वापस इस्तेमाल हो सकता है. होटल की अपनी साइट पर 2026 में सिर्फ़ प्रवेश का टिकट नहीं दिया है: वहाँ रात ठहरने और दिन की पिकनिक का पैकेज है, और आई संग्रहालय रिसॉर्ट के मेहमानों के लिए खुला बताया है.'
-    sources:
-      - { url: 'https://www.trawell.in/maharashtra/pune/fort-jadhavgadh', checked: '2026-12-24' }
-      - { url: 'https://www.fortjadhavgadh.com/', checked: '2026-12-24' }
-      - {
-          url: 'https://www.fortjadhavgadh.com/blogs/heritage-resort-near-pune-guide/',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: "Trawell, in an undated listing, gives visiting hours of 8 am to 8 pm. The hotel's own site gives no visiting hours for people who are not staying there."
-    textMr: 'ट्रॅवेलवरील तारीख नसलेल्या माहितीनुसार भेटीची वेळ सकाळी 8 ते रात्री 8 आहे. हॉटेलच्या संकेतस्थळावर मुक्कामाला नसलेल्यांसाठी वेळ दिलेली नाही.'
-    textHi: 'ट्रैवेल की बिना तारीख वाली जानकारी के अनुसार घूमने का समय सुबह 8 से रात 8 बजे है. होटल की अपनी साइट पर वहाँ न ठहरने वालों के लिए कोई समय नहीं दिया है.'
-    sources:
-      - { url: 'https://www.trawell.in/maharashtra/pune/fort-jadhavgadh', checked: '2026-12-24' }
-notFound:
-  ['water', 'months', 'rope', 'guide', 'food base', 'stay base', 'station', 'signal', 'walk']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://explore.levistay.com/hotels/beyond-rajasthan/the-vibrant-west/fort-jadhavgadh-pune/'
+    quote: Commissioned in 1710 by Pillaji Jadhavrao—a distinguished general in the Maratha army under Chhatrapati Shahu Maharaj
+Food / On top:
+  - url: 'https://www.fortjadhavgadh.com/blogs/heritage-resort-near-pune-guide/'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://www.fortjadhavgadh.com/'
+    checked: '2026-12-24'
+  - url: 'https://www.fortjadhavgadh.com/blogs/heritage-resort-near-pune-guide/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://www.fortjadhavgadh.com/'
+    checked: '2026-12-24'
+  - url: 'https://www.fortjadhavgadh.com/blogs/heritage-resort-near-pune-guide/'
+    checked: '2026-12-24'
+Airport:
+  - url: 'https://www.fortjadhavgadh.com/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.trawell.in/maharashtra/pune/fort-jadhavgadh'
+    checked: '2026-12-24'
+  - url: 'https://www.fortjadhavgadh.com/'
+    checked: '2026-12-24'
+  - url: 'https://www.fortjadhavgadh.com/blogs/heritage-resort-near-pune-guide/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://www.trawell.in/maharashtra/pune/fort-jadhavgadh'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'

@@ -1,0 +1,68 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Songvir",
+   "mr": null,
+   "m": 280,
+   "dir": "SE"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 3560,
+   "dir": "S"
+  },
+  "pathsKm": 14.1
+ },
+ "nearest": {
+  "station": {
+   "name": "Nardana",
+   "osm": "node/6177947519",
+   "km": 12
+  },
+  "airport": {
+   "name": "Jalgaon Airport",
+   "iata": "JLG",
+   "osm": "way/1011950712",
+   "km": 88
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.78552, 21.0823],
+   "ele": 292,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Songvir",
+    "mr": null,
+    "ll": [74.78756, 21.08038],
+    "ele": 248
+   },
+   "straightKm": 0.3,
+   "km": 0.4,
+   "climb": 44,
+   "min": 10,
+   "grade": "easy",
+   "rail": {
+    "name": "Nardana",
+    "mr": null,
+    "km": 11.7
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Dhule Taluka",
+  "postcode": "424309",
+  "state": "Maharashtra",
+  "state_district": "Dhule District",
+  "village": "Songvir"
+ }
+}

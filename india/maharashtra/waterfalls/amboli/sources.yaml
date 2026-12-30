@@ -1,45 +1,34 @@
-months:
-  best: [6, 9]
-  sources:
-    - { url: 'https://sindhudurg.nic.in/en/tourist-place/amboli/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Direct ST buses run from Sawantwadi to Amboli; Sawantwadi has ST buses from Mumbai, Goa, Pune, Kolhapur and Belgaum.'
-    textMr: 'सावंतवाडीहून आंबोलीला थेट एसटी बस आहेत; सावंतवाडीला मुंबई, गोवा, पुणे, कोल्हापूर आणि बेळगावहून एसटी बस येतात.'
-    textHi: 'सावंतवाडी से आंबोली के लिए सीधी एसटी बसें हैं; सावंतवाडी के लिए मुंबई, गोवा, पुणे, कोल्हापुर और बेलगाँव से एसटी बसें आती हैं.'
-    sources:
-      - { url: 'https://sindhudurg.nic.in/en/tourist-place/amboli/', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'On 5 August 2026 the Forest Department shut the path to the fall for a time in heavy rain; the news does not say when it reopened.'
-    sources:
-      - {
-          url: 'https://www.lokmat.com/maharashtra/amboli-waterfall-alert-amboli-waterfall-closed-for-tourists-view-from-the-road-only-due-to-heavy-rain-a-a607/',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'A page says: The main fall charges Rs 20 for anyone over 14 and Rs 10 for children over 5, taken by the Parpoli forest committee.'
-    sources:
-      - {
-          url: 'https://www.lokmat.com/sindhudurga/nuisance-charges-now-for-tourists-coming-to-amboli-legal-action-if-trespassing-in-government-forest-a-a746/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://pudhari.news/maharashtra/kokan/588055/tourists-visiting-amboli-falls-are-now-charged/ar',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'A page says: On Saturdays and Sundays entry to the main fall is stopped after 5 in the evening, under a June 2025 decision.'
-    sources:
-      - {
-          url: 'https://kokanai.in/2025/06/01/amidst-increasing-accidents-the-administration-takes-a-big-decision-regarding-amboli-waterfall/',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'A page says: Littering, feeding monkeys and smoking around Amboli carry a Rs 1000 fine from the forest department.'
-    sources:
-      - {
-          url: 'https://saamtv.esakal.com/maharashtra/forest-department-fines-13-tourists-collects-11-thousand-rupees-at-amboli-ghat-waterfall-sml80',
-          checked: '2026-12-24'
-        }
-notFound: ['water', 'rope', 'guide', 'food', 'stay', 'station', 'airport', 'signal', 'walk']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+flows:
+  - url: 'https://maharashtratourism.gov.in/nature/amboli-ghat/'
+    checked: '2026-11-29'
+  - note: '"During the monsoons, Amboli Ghat ... adorned with numerous waterfalls", and "The monsoon months (June to September)"'
+Best months:
+  - url: 'https://sindhudurg.nic.in/en/tourist-place/amboli/'
+    checked: '2026-12-24'
+Rules and closures / Closure:
+  - url: 'https://www.lokmat.com/maharashtra/amboli-waterfall-alert-amboli-waterfall-closed-for-tourists-view-from-the-road-only-due-to-heavy-rain-a-a607/'
+    checked: '2026-11-29'
+Rules and closures / Hours:
+  - url: 'https://kokanai.in/2025/06/01/amidst-increasing-accidents-the-administration-takes-a-big-decision-regarding-amboli-waterfall/'
+    checked: '2026-11-29'
+How to reach / By bus:
+  - url: 'https://sindhudurg.nic.in/en/tourist-place/amboli/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.lokmat.com/maharashtra/amboli-waterfall-alert-amboli-waterfall-closed-for-tourists-view-from-the-road-only-due-to-heavy-rain-a-a607/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://www.lokmat.com/sindhudurga/nuisance-charges-now-for-tourists-coming-to-amboli-legal-action-if-trespassing-in-government-forest-a-a746/'
+    checked: '2026-12-24'
+  - url: 'https://pudhari.news/maharashtra/kokan/588055/tourists-visiting-amboli-falls-are-now-charged/ar'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (3):
+  - url: 'https://kokanai.in/2025/06/01/amidst-increasing-accidents-the-administration-takes-a-big-decision-regarding-amboli-waterfall/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (4):
+  - url: 'https://saamtv.esakal.com/maharashtra/forest-department-fines-13-tourists-collects-11-thousand-rupees-at-amboli-ghat-waterfall-sml80'
+    checked: '2026-12-24'
+place.yaml / location:
+  - note: 'OSM''s "Amboli Waterfall", at the bend of the ghat road where the stream passes under it and the cars and stalls stand on Esri World Imagery, 3.4 km from Amboli village (the official page: "3 kilometers from the bus stand"). OSM''s other "Amboli waterfalls" point, 1.3 km north, is in the forest off the road'

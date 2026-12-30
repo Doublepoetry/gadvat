@@ -1,0 +1,68 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Bhorgiri",
+   "mr": "भोरगिरी",
+   "m": 710,
+   "dir": "S"
+  },
+  "bus": {
+   "name": "Bhimashankar Bus Stand",
+   "mr": null,
+   "m": 4590,
+   "dir": "NW"
+  },
+  "onFort": [
+   {
+    "name": "Cave",
+    "mr": null,
+    "kind": "Cave",
+    "ll": [73.56896, 19.04894]
+   }
+  ],
+  "pathsKm": 26.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Shelu",
+   "mr": "शेलुू",
+   "hi": "शेलु",
+   "osm": "node/1078212032",
+   "km": 26
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 53
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.56841, 19.04979],
+   "ele": 758,
+   "match": "name"
+  },
+  "ways": [
+   "bhorgiri",
+   "bhimashankar"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Khed",
+  "hamlet": "Yelawali",
+  "natural": "Cave",
+  "road": "LoBhi",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "village": "Bhorgiri"
+ }
+}

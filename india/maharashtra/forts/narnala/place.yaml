@@ -1,0 +1,19 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '161'
+kind: 'fort'
+notable: false
+location: [21.23521, 77.02377]
+locationAccuracy: 'close'
+wikidata: 'Q3824064'
+wikipedia: 'https://en.wikipedia.org/wiki/Narnala'
+commons: 'Narnala Fort'
+skipRoutesFrom: ['Shahanur']
+plan:
+  gates:
+    - id: 'mahakali-gateway'
+      at: [21.23245, 77.02945]
+    - id: 'mendha-gateway'
+      at: [21.23169, 77.02933]
+    - id: 'shahapur-gateway'
+      at: [21.23225, 77.03094]
+  outline: 'way/1098608504'

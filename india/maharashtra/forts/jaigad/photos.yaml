@@ -1,0 +1,49 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Jaigad-Fort-Ratnagiri.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Jaigad-Fort-Ratnagiri.JPG/1280px-Jaigad-Fort-Ratnagiri.JPG"
+  width: 1280
+  height: 960
+  credit: "Pradeep717"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Jaigad-Fort-Ratnagiri.JPG"
+  taken: "2014-02"
+- file: "Jaigadh fort 4.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/7/75/Jaigadh_fort_4.jpg"
+  width: 1280
+  height: 720
+  credit: "Nilesh2 str"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Jaigadh_fort_4.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Jaigadh_fort_4.jpg"
+- file: "Jaigad-Fort-Ratnagiri2.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Jaigad-Fort-Ratnagiri2.JPG/1280px-Jaigad-Fort-Ratnagiri2.JPG"
+  width: 1280
+  height: 960
+  credit: "Pradeep717"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Jaigad-Fort-Ratnagiri2.JPG"
+  taken: "2014-02"
+- file: "Jaigadh fort 3.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Jaigadh_fort_3.jpg"
+  width: 1280
+  height: 720
+  credit: "Nilesh2 str"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Jaigadh_fort_3.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Jaigadh_fort_3.jpg"
+- file: "Jaigadh fort 7.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/6/66/Jaigadh_fort_7.jpg"
+  width: 1280
+  height: 720
+  credit: "Nilesh2 str"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Jaigadh_fort_7.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Jaigadh_fort_7.jpg"

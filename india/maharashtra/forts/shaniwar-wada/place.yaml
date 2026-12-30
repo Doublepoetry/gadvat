@@ -1,0 +1,21 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '215'
+kind: 'fort'
+notable: false
+locationAccuracy: 'close'
+summit: [18.51944, 73.85522]
+wikidata: 'Q1351060'
+wikipedia: 'https://en.wikipedia.org/wiki/Shaniwar_Wada'
+commons: 'Shaniwar Wada'
+plan:
+  outline: 'way/1145089204'
+  features:
+    [
+      'node/10696603208',
+      'node/13130497968',
+      'node/13130497973',
+      'node/13130497975',
+      'node/2868930214',
+      'way/327073026'
+    ]

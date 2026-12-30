@@ -1,0 +1,49 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.43506, 73.03812],
+  "osm": "node/9196971613"
+ },
+ "around": {
+  "pathsKm": 16.3,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kharbhav",
+   "osm": "node/30518361",
+   "km": 16
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 43
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.0384, 19.43561],
+   "ele": 575,
+   "match": "name"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Bhiwandi Subdistrict",
+  "historic": "Gumtara Fort",
+  "postcode": "401204",
+  "road": "Vajreshwari Rd",
+  "state": "Maharashtra",
+  "state_district": "Thane",
+  "village": "Vajreshwari"
+ }
+}

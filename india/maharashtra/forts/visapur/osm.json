@@ -1,0 +1,56 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.72176, 73.49276],
+  "osm": "node/810377780"
+ },
+ "around": {
+  "village": {
+   "name": "Malewadi",
+   "mr": null,
+   "m": 1750,
+   "dir": "E"
+  },
+  "pathsKm": 22.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Malavli",
+   "mr": "मळवली",
+   "osm": "node/506280911",
+   "km": 3
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 48
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.49276, 18.72176],
+   "ele": 1064,
+   "match": "wikidata"
+  },
+  "ways": [
+   "lohagadwadi",
+   "lohagadwadi-2",
+   "malewadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mawal Subdistrict",
+  "historic": "Visapur Fort",
+  "postcode": "410405",
+  "road": "Bhatrishi peak",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "village": "Patan"
+ }
+}

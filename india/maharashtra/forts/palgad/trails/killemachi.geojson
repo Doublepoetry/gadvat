@@ -1,0 +1,44 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Killemachi",
+     "mr": "किल्लेमाची",
+     "ll": [73.35311, 17.81419],
+     "ele": 310
+    },
+    "km": 0.3,
+    "climb": 79,
+    "min": 10,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 310, 335, 373, 387 ],
+    "toTop": [
+     [73.351, 17.8152],
+     [73.35072, 17.8152]
+    ],
+    "bus": {
+     "name": "Khed ST Bus Stand",
+     "mr": null,
+     "km": 11.5
+    },
+    "rail": {
+     "name": "Diwankhavati",
+     "mr": null,
+     "km": 8.3
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.35311, 17.81419],
+     [73.351, 17.8152]
+    ]
+   }
+  }
+ ]
+}

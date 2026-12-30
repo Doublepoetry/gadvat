@@ -1,0 +1,51 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": null,
+     "mr": null,
+     "ll": [72.84454, 18.96643],
+     "ele": 17
+    },
+    "km": 0.1,
+    "climb": 26,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [17, 43],
+    "bus": {
+     "name": "Mazgaon Dock (Mazgaon)",
+     "mr": null,
+     "km": 0.1
+    },
+    "rail": {
+     "name": "Dockyard Road",
+     "mr": null,
+     "km": 0.1
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [72.84454, 18.96643],
+     [72.84373, 18.96676]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 93
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [72.84353, 18.96638]
+   }
+  }
+ ]
+}

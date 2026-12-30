@@ -1,0 +1,35 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '244'
+kind: 'fort'
+notable: false
+location: [18.276, 73.623]
+locationAccuracy: 'close'
+wikidata: 'Q7825964'
+wikipedia: 'https://en.wikipedia.org/wiki/Torna_Fort'
+commons: 'Torna Fort'
+plan:
+  outline: 'way/20000000318'
+  features:
+    [
+      'way/1450013139',
+      'way/1450013140',
+      'way/1450013152',
+      'way/1450013143',
+      'node/13299504398',
+      'node/14251182591'
+    ]
+  paths:
+    [
+      'way/860650105',
+      'way/1450013149',
+      'way/1450013148',
+      'way/1450013144',
+      'way/1450013146',
+      'way/1565101681',
+      'way/1151102844',
+      'way/1530537235',
+      'way/868283903'
+    ]
+  machis:
+    zunjar-machi: [18.2769, 73.627]
+    budhla-machi: [18.271, 73.6179]

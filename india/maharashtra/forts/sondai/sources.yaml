@@ -1,149 +1,64 @@
-short:
-  water:
-    text: 'All year below the top, rope in summer'
-    textMr: 'माथ्याखाली वर्षभर, उन्हाळ्यात दोर हवा'
-    textHi: 'चोटी के नीचे साल भर, गर्मी में रस्सी'
-  stay:
-    text: 'No stay on top, ask at village schools'
-    textMr: 'गडावर नाही, गावच्या शाळेत विचारून'
-    textHi: 'गढ़ पर नहीं, गाँव की शाला में पूछकर'
-  reach:
-    text: 'ST bus to Borgaon phata, then 4 km walk'
-    textMr: 'बोरगाव फाट्यापर्यंत एसटी, मग 4 किमी चाल'
-    textHi: 'बोरगाव फाटे तक एसटी, फिर 4 किमी पैदल'
-water:
-  - at: 'way'
-    text: 'The plateau below the summit has two cisterns cut in the rock with water all year; in summer the water can only be drawn with a rope.'
-    textMr: 'माथ्याखालच्या पठारावरील कातळात कोरलेल्या दोन टाक्यांत वर्षभर पाणी असते; उन्हाळ्यात ते काढायला दोर लागतो.'
-    textHi: 'चोटी के नीचे के पठार पर चट्टान में कटी दो टंकियों में साल भर पानी रहता है; गर्मी में निकालने के लिए रस्सी चाहिए.'
-    sources:
-      - { url: 'https://durgbharari.in/sondai/', checked: '2026-12-24' }
-  - at: 'top'
-    text: 'Of the two tanks on the summit, the smaller one holds drinkable water; the large pillared one does not.'
-    textMr: 'माथ्यावरील दोन टाक्यांपैकी लहान टाक्यातील पाणी पिण्यायोग्य आहे; खांब असलेल्या मोठ्या टाक्यातील नाही.'
-    textHi: 'चोटी की दो टंकियों में से छोटी का पानी पीने योग्य है; खंभों वाली बड़ी टंकी का नहीं.'
-    sources:
-      - { url: 'https://durgbharari.in/sondai/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sondai-fort', checked: '2026-12-24' }
-months:
-  best: [7, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort',
-        checked: '2026-12-24'
-      }
-rope:
-  needed: true
-  text: 'In the rains a rope of at least 30 ft is advised on the final 15 ft rock face, which has cut footholds and an iron ladder.'
-  textMr: 'पावसाळ्यात शेवटच्या 15 फूट कातळकड्यावर किमान 30 फूट दोर सोबत ठेवण्याचा सल्ला आहे; तिथे कातळात खोबण्या आणि लोखंडी शिडी आहे.'
-  textHi: 'बरसात में आख़िरी 15 फुट की चट्टान पर कम से कम 30 फुट की रस्सी साथ रखने की सलाह है; वहाँ चट्टान में खाँचे और लोहे की सीढ़ी है.'
-  sources:
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=Sondai-fort', checked: '2026-12-24' }
-    - { url: 'https://durgbharari.in/sondai/', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort; meals can be had in Karjat town.'
-    textMr: 'गडावर जेवणाची सोय नाही; कर्जत गावात जेवणाची सोय होऊ शकते.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं; कर्जत में खाना मिल सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'No place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sondai-fort', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'The schools at Vavarle Thakarwadi and Sondewadi can be used for a stay, by asking the villagers.'
-    textMr: 'वावर्ले ठाकरवाडी आणि सोंडेवाडी येथील शाळेत गावकऱ्यांना विचारून राहता येते.'
-    textHi: 'वावर्ले ठाकरवाडी और सोंडेवाडी की शाला में गाँववालों से पूछकर ठहरा जा सकता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sondai-fort', checked: '2026-12-24' }
-reach:
-  - by: 'jeep'
-    text: 'A rickshaw from Karjat station goes to Sondewadi, 9 km away.'
-    textMr: 'कर्जत स्थानकाहून रिक्षाने 9 किमीवरील सोंडेवाडीला जाता येते.'
-    textHi: 'कर्जत स्टेशन से रिक्शा से 9 किमी दूर सोंडेवाडी जाया जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'Six-seater rickshaws and ST buses on the Karjat to Chowk road stop at Borgaon phata, 6 km; Sondewadi is a 4 km walk from there.'
-    textMr: 'कर्जत-चौक मार्गावरील सहा आसनी रिक्षा किंवा एसटीने 6 किमीवरील बोरगाव फाट्यावर उतरावे; तिथून सोंडेवाडी 4 किमी चालत.'
-    textHi: 'कर्जत-चौक मार्ग की छह सीट वाली रिक्शा या एसटी से 6 किमी दूर बोरगाव फाटे पर उतरें; वहाँ से सोंडेवाडी 4 किमी पैदल.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: "The same rickshaws and ST buses stop at the Vavarle turn-off, 4 km from Karjat; the Vavarle dam is half an hour's walk from it."
-    textMr: 'त्याच रिक्षा आणि एसटी कर्जतपासून 4 किमीवरील वावर्ले फाट्यावर थांबतात; तिथून वावर्ले धरण अर्धा तास चालत.'
-    textHi: 'वही रिक्शा और एसटी कर्जत से 4 किमी दूर वावर्ले फाटे पर रुकती हैं; वहाँ से वावर्ले बाँध आधा घंटा पैदल.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'By car come to Chowk via Mumbai and Panvel; on the Chowk to Karjat road Borgaon phata is 6 km and Vavarle phata 8 km from Chowk.'
-    textMr: 'स्वतःच्या वाहनाने मुंबई-पनवेलमार्गे चौक गाठावे; चौक-कर्जत मार्गावर बोरगाव फाटा चौकपासून 6 किमी, वावर्ले फाटा 8 किमी.'
-    textHi: 'अपनी गाड़ी से मुंबई-पनवेल होकर चौक पहुँचें; चौक-कर्जत मार्ग पर बोरगाव फाटा चौक से 6 किमी, वावर्ले फाटा 8 किमी.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/sondai/', checked: '2026-12-24' }
-station:
-  - text: 'Karjat is the railway station used; leave it on the east side.'
-    textMr: 'कर्जत रेल्वे स्थानकावर उतरून पूर्वेला बाहेर पडावे.'
-    textHi: 'कर्जत रेलवे स्टेशन पर उतरकर पूर्व की ओर बाहर निकलें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [2, 3]
-    covers: 'one way'
-    text: 'Vavarle village to the top, 2 to 3 hours; this route is harder and longer than the one from Sondewadi.'
-    textMr: 'वावर्ले गावातून गडावर 2 ते 3 तास; ही वाट सोंडेवाडीच्या वाटेपेक्षा कठीण आणि वेळखाऊ आहे.'
-    textHi: 'वावर्ले गाँव से गढ़ तक 2 से 3 घंटे; यह रास्ता सोंडेवाडी के रास्ते से कठिन और लंबा है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sondai-fort', checked: '2026-12-24' }
-checks:
-  - about: 'walk'
-    text: 'Sondewadi to the top: Trekshitiz Marathi says 1 to 1.5 hours (and 1 hour in its summary), Trekshitiz English says 2 hours; Durgbharari gives 45 minutes to the plateau below the summit.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sondai-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/sondai/', checked: '2026-12-24' }
-notFound: ['guide', 'access', 'food base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On the way:
+  - url: 'https://durgbharari.in/sondai/'
+    checked: '2026-12-24'
+Water / On top:
+  - url: 'https://durgbharari.in/sondai/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sondai/'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sondai/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sondai-fort'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sondai-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sondai/'
+    checked: '2026-12-24'

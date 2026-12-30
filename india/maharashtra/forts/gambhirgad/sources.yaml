@@ -1,113 +1,60 @@
-short:
-  water:
-    text: 'Tank on top, bring a rope to draw it'
-    textMr: 'गडावर टाके, पाणी काढायला दोर लागतो'
-    textHi: 'किले पर टांका, पानी निकालने को रस्सी लें'
-  stay:
-    text: 'No stay on the fort'
-    textMr: 'गडावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
-  reach:
-    text: 'Irregular ST bus from Boisar to Kasa'
-    textMr: 'बोईसर ते कासा एसटी, नियमित नाही'
-    textHi: 'बोईसर से कासा एसटी, नियमित नहीं'
-water:
-  - at: 'top'
-    text: 'A rock-cut tank below the citadel has drinking water, but a rope is needed to draw it, more so after Diwali.'
-    textMr: 'बालेकिल्ल्याखालील खोदीव टाक्यात पिण्याचे पाणी आहे, पण ते काढण्यास दोर लागतो, दिवाळीनंतर अधिकच.'
-    textHi: 'बालेकिल्ले के नीचे खुदे टाके में पीने का पानी है, पर निकालने के लिए रस्सी चाहिए, दिवाली के बाद और भी.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gambhirgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=gambhirgad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/gambhirgad/', checked: '2026-12-24' }
-  - at: 'way'
-    text: 'A well beside the stream at the start of the path from Patilwadi has water.'
-    textMr: 'पाटीलवाडीतून वाट सुरू होते तिथे ओढ्याजवळ एक विहीर आहे; तिथे पाणी मिळते.'
-    textHi: 'पाटीलवाडी से रास्ता जहाँ शुरू होता है वहाँ नाले के पास एक कुआँ है; वहाँ पानी मिलता है.'
-    sources:
-      - { url: 'https://durgbharari.in/gambhirgad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/gambhirgad/', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort; bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही; स्वतःचे जेवण सोबत घ्यावे.'
-    textHi: 'गड पर खाने की व्यवस्था नहीं; अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gambhirgad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गड पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gambhirgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=gambhirgad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'From Boisar an ST bus goes to Kasa village.'
-    textMr: 'बोईसरहून एसटीने कासा गावात पोहोचता येते.'
-    textHi: 'बोईसर से एसटी बस कासा गाँव तक जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gambhirgad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'ST buses are not regular in this area; a private vehicle is easier.'
-    textMr: 'या भागात एसटी बस नियमित नाही; खाजगी वाहन सोयीचे.'
-    textHi: 'इस इलाके में एसटी बस नियमित नहीं; निजी वाहन सुविधाजनक है.'
-    sources:
-      - { url: 'https://durgbharari.in/gambhirgad/', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Rickshaws run from Saiwan to Patilwadi, the hamlet at the foot of the fort.'
-    textMr: 'सायवनहून गडाच्या पायथ्याच्या पाटीलवाडीपर्यंत रिक्षा मिळतात.'
-    textHi: 'सायवन से गड के पायथे की पाटीलवाडी तक रिक्शा मिलते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/gambhirgad/', checked: '2026-12-24' }
-station:
-  - text: 'Trekkers come by Western Railway to Boisar or Dahanu station.'
-    textMr: 'पश्चिम रेल्वेने बोईसर किंवा डहाणू स्थानकात उतरावे.'
-    textHi: 'पश्चिम रेलवे से बोईसर या डहाणू स्टेशन पर उतरें.'
-    sources:
-      - { url: 'https://durgbharari.in/gambhirgad/', checked: '2026-12-24' }
-checks:
-  - about: 'months'
-    text: 'Trekshitiz (Marathi) says the fort can be visited all year except the four monsoon months; Mumbai Trekkers gives June to February and calls the monsoon months good'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gambhirgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.mumbaitrekkers.com/archive-1/gambhirgad', checked: '2026-12-24' }
-  - about: 'walk'
-    text: 'Patilwadi to the top is 2 hours on Trekshitiz and Durgbharari, 3 hours up on Mumbai Trekkers, and 2.5 to 3 hours to the gate on Wikipedia'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gambhirgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/gambhirgad/', checked: '2026-12-24' }
-      - { url: 'https://www.mumbaitrekkers.com/archive-1/gambhirgad', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Gambhirgad', checked: '2026-12-24' }
-  - about: 'reach'
-    text: 'Trekshitiz puts Aslon 8 km from Kasa, and Patilwadi 3 km further on an unpaved road. Durgbharari puts Vyahali (Patilwadi) 21 km from Charoti (Kasa) naka, with Saiwan on the way at 16 km.'
-    textMr: 'ट्रेकक्षितिजनुसार कासापासून आसलोन 8 किमी आणि तिथून कच्च्या रस्त्याने पाटीलवाडी 3 किमी आहे. दुर्गभरारीनुसार चारोटी (कासा) नाक्यापासून व्याहाळी (पाटीलवाडी) 21 किमी असून वाटेत 16 किमीवर सायवन लागते.'
-    textHi: 'ट्रेकक्षितिज के अनुसार कासा से आसलोन 8 किमी और वहाँ से कच्ची सड़क से पाटीलवाडी 3 किमी है. दुर्गभरारी के अनुसार चारोटी (कासा) नाके से व्याहाळी (पाटीलवाडी) 21 किमी है और रास्ते में 16 किमी पर सायवन आता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gambhirgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/gambhirgad/', checked: '2026-12-24' }
-notFound: ['rope', 'guide', 'access', 'food base', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+First line:
+  - url: 'https://durgbharari.in/gambhirgad/'
+    quote: Gambhirgad fort is situated in Dahanu taluka on the border of East Thane (now Palghar) district and Dadra Nagar Haveli in North Konkan
+  - url: 'https://durgbharari.in/gambhirgad/'
+    quote: 'there is a large dry water cistern with pillars and at the bottom of this cistern, there is a cave'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gambhirgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=gambhirgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/gambhirgad/'
+    checked: '2026-12-24'
+Water / On the way:
+  - url: 'https://durgbharari.in/gambhirgad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/gambhirgad/'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gambhirgad-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gambhirgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=gambhirgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gambhirgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://durgbharari.in/gambhirgad/'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://durgbharari.in/gambhirgad/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://durgbharari.in/gambhirgad/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Gambhirgad-fort'
+Where sources disagree / Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gambhirgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.mumbaitrekkers.com/archive-1/gambhirgad'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gambhirgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/gambhirgad/'
+    checked: '2026-12-24'
+  - url: 'https://www.mumbaitrekkers.com/archive-1/gambhirgad'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Gambhirgad'
+    checked: '2026-12-24'
+Where sources disagree / How to reach:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=gambhirgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/gambhirgad/'
+    checked: '2026-12-24'

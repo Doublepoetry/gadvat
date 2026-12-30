@@ -1,0 +1,57 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.69137, 72.81713],
+  "osm": "node/5664142682"
+ },
+ "around": {
+  "bus": {
+   "name": "Palghar bus stand",
+   "mr": null,
+   "m": 4810,
+   "dir": "W"
+  },
+  "pathsKm": 1.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Palghar",
+   "mr": "पालघर",
+   "hi": "पालघर",
+   "osm": "node/30520640",
+   "km": 5
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 67
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.81713, 19.69137],
+   "ele": 475,
+   "match": "wikidata"
+  },
+  "ways": [
+   "waghoba-khind"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Palghar Subdistrict",
+  "historic": "Kaldurg Fort",
+  "postcode": "401404",
+  "road": "Palghar-Manor Road",
+  "state": "Maharashtra",
+  "state_district": "Palghar",
+  "town": "Palghar"
+ }
+}

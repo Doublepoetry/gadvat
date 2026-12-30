@@ -1,27 +1,23 @@
 ---
-id: '169'
-name: 'Padmdurang Fort'
-nameMarathi: 'पद्मदुरंग'
-nameHindi: 'पद्मदुरंग'
-locationAccuracy: 'none'
-type: 'Hill Fort'
-notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=Padmdurang%20fort%20Maharashtra'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Padmdurang%20fort'
+name: Padmdurang Fort
+type: Hill Fort
 ---
 
-## Short description
+# Padmdurang Fort
 
 Location not confirmed
 
-# Marathi
+## Not found yet
 
-## Short description
-
-ठिकाण निश्चित झालेले नाही
-
-# Hindi
-
-## Short description
-
-स्थान की पुष्टि नहीं हुई
+- Water
+- Best months
+- Rope
+- Guide
+- Rules and closures
+- Food
+- Stay
+- How to reach
+- Railway station
+- Airport
+- Mobile signal
+- Other walking times

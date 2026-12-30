@@ -1,0 +1,59 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Harnai",
+   "mr": null,
+   "m": 310,
+   "dir": "E"
+  },
+  "pathsKm": 2.1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Vinhere",
+   "hi": "विन्हेरे",
+   "osm": "node/6166925965",
+   "km": 33
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 122
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.0896, 17.81244],
+   "ele": 16,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Harnai",
+    "mr": null,
+    "ll": [73.09248, 17.81257],
+    "ele": 10
+   },
+   "at": [73.08997, 17.81192]
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Dapoli Taluka",
+  "hamlet": "Murud",
+  "historic": "Fattedurg Fort",
+  "neighbourhood": "Mothi Godibav",
+  "postcode": "415713",
+  "road": "MSH4",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri",
+  "village": "Pajpandhari"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Koli Nagar",
+   "mr": null,
+   "m": 3040,
+   "dir": "S"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 90,
+   "dir": "S"
+  },
+  "pathsKm": 25.3,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Mumbai CSMT",
+   "mr": "मुंबई सीएसएमटी",
+   "hi": "मुंबई सीएसएमटी",
+   "osm": "node/12176277888",
+   "km": 0
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 17
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.83656, 18.94009],
+   "ele": 20,
+   "match": "pin"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city_district": "Mumbai Zone 1",
+  "country": "India",
+  "country_code": "in",
+  "neighbourhood": "Ballard Estate",
+  "postcode": "400038",
+  "road": "P D Mello Road",
+  "state": "Maharashtra",
+  "state_district": "Mumbai City District",
+  "suburb": "Fort"
+ }
+}

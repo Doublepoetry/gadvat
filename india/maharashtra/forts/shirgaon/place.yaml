@@ -1,0 +1,15 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '216'
+kind: 'fort'
+notable: false
+location: [19.69626, 72.71353]
+locationAccuracy: 'close'
+summit: 'pin'
+wikidata: 'Q6493909'
+wikipedia: 'https://en.wikipedia.org/wiki/Shirgaon_Fort'
+commons: 'Shirgaon Fort'
+skipRoutesFrom: ['Shirgaon']
+plan:
+  outline: 'way/204932906'
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

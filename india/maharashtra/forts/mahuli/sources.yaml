@@ -1,150 +1,70 @@
-short:
-  water:
-    text: 'Tank at the main gate, pump in Mahuli'
-    textMr: 'महादरवाजाजवळ टाके, माहुलीत हातपंप'
-    textHi: 'महादरवाज़े पर टंकी, माहुली में हैंडपंप'
-  stay:
-    text: 'In Mahuli, on top except in the rains'
-    textMr: 'माहुली गावात, गडावर पावसाळा सोडून'
-    textHi: 'माहुली गाँव में, किले पर बरसात छोड़कर'
-  access:
-    text: 'Closed 4 Jul to 3 Sep in 2026, entry ₹20'
-    textMr: '2026 ला 4 जुलै-3 सप्टें. बंद, शुल्क ₹20'
-    textHi: '2026 में 4 जुलाई-3 सितं. बंद, शुल्क ₹20'
-  reach:
-    text: 'Rickshaw from Asangaon to Mahuli'
-    textMr: 'आसनगावहून माहुलीला रिक्षा'
-    textHi: 'आसनगाव से माहुली तक रिक्शा'
-water:
-  - at: 'base'
-    text: 'A hand pump in front of the Ganesh temple in Mahuli village gives drinking water.'
-    textMr: 'माहुली गावातील गणेश मंदिरासमोरील हातपंपावर पिण्याचे पाणी मिळते.'
-    textHi: 'माहुली गाँव के गणेश मंदिर के सामने के हैंडपंप पर पीने का पानी मिलता है.'
-    sources:
-      - { url: 'https://durgbharari.in/mahuli/', checked: '2026-12-24' }
-  - at: 'top'
-    text: "The cistern in front of the guards' rooms at the main gate has drinking water; there is none on Bhandargad."
-    textMr: 'महादरवाजाजवळ पहारेकऱ्यांच्या देवड्यांसमोरील टाक्यात पिण्याचे पाणी आहे; भंडारगडावर पिण्याचे पाणी नाही.'
-    textHi: 'महादरवाज़े के पास पहरेदारों की देवड़ियों के सामने की टंकी में पीने का पानी है; भंडारगड पर पीने का पानी नहीं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/mahuli/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort',
-        checked: '2026-12-24'
-      }
-rope:
-  needed: true
-  text: 'Rock-climbing gear is needed on the Kalyan Darwaja route from Vashind.'
-  textMr: 'वाशिंदहून कल्याण दरवाजाच्या वाटेवर प्रस्तरारोहणाचे साहित्य आवश्यक आहे.'
-  textHi: 'वाशिंद से कल्याण दरवाज़े के रास्ते पर चट्टान चढ़ाई का सामान ज़रूरी है.'
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort',
-        checked: '2026-12-24'
-      }
-access:
-  - kind: 'fee'
-    text: 'The Forest Department tourist centre at Mahuli village charges an entry fee of Rs 20 per person.'
-    textMr: 'माहुली गावातील वन विभागाच्या पर्यटन केंद्रावर प्रत्येकी 20 रुपये प्रवेश शुल्क घेतले जाते.'
-    textHi: 'माहुली गाँव के वन विभाग के पर्यटन केंद्र पर प्रति व्यक्ति 20 रुपये प्रवेश शुल्क लिया जाता है.'
-    sources:
-      - { url: 'https://durgbharari.in/mahuli/', checked: '2026-12-24' }
-  - kind: 'closure'
-    text: 'In 2026 a police order barred visitors from the foot of Mahuli fort from 4 July to 3 September.'
-    textMr: '2026 मध्ये पोलिसांच्या आदेशाने 4 जुलै ते 3 सप्टेंबर माहुली गडाच्या पायथ्याशी पर्यटकांना बंदी होती.'
-    textHi: '2026 में पुलिस के आदेश से 4 जुलाई से 3 सितंबर तक माहुली गढ़ की तलहटी में पर्यटकों के जाने पर रोक थी.'
-    sources:
-      - {
-          url: 'https://pudhari.news/maharashtra/thane/monsoon-safety-alert-thane-closes-waterfalls-dams-riverbanks-to-tourists-until-september-3-rg84',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://pudhari.news/maharashtra/thane/monsoon-safety-alert-thane-closes-waterfalls-dams-riverbanks-to-tourists-until-september-3-rg84',
-          checked: '2026-12-24'
-        }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort.'
-    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'base'
-    text: 'Mahuli village has tourist accommodation, and the Ganapati and Mahadev temples can be used for a night.'
-    textMr: 'माहुली गावात पर्यटक निवास आहे; गणपती आणि महादेव मंदिरातही रात्री राहता येते.'
-    textHi: 'माहुली गाँव में पर्यटक निवास है; गणपति और महादेव मंदिर में भी रात रुका जा सकता है.'
-    sources:
-      - { url: 'https://durgbharari.in/mahuli/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'top'
-    text: "The guards' rooms at the main gate hold 10 to 12 people outside the rains; no stay on Bhandargad."
-    textMr: 'महादरवाजाजवळील पहारेकऱ्यांच्या देवड्यांत पावसाळा सोडून 10 ते 12 जण राहू शकतात; भंडारगडावर राहण्याची सोय नाही.'
-    textHi: 'महादरवाज़े के पास पहरेदारों की देवड़ियों में बरसात छोड़कर 10 से 12 लोग रह सकते हैं; भंडारगड पर ठहरने की व्यवस्था नहीं.'
-    sources:
-      - { url: 'https://durgbharari.in/mahuli/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahuli-fort', checked: '2026-12-24' }
-reach:
-  - by: 'jeep'
-    text: 'Mahuli village at the foot is 5 km from Asangaon, on foot or by rickshaw.'
-    textMr: 'पायथ्याचे माहुली गाव आसनगावहून 5 किमीवर आहे; पायी किंवा रिक्षाने जाता येते.'
-    textHi: 'तलहटी का माहुली गाँव आसनगाव से 5 किमी पर है; पैदल या रिक्शा से जाया जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Mahuli village is reached from Asangaon on the Thane to Nashik highway, 77 km from Mumbai and 55 km from Thane.'
-    textMr: 'ठाणे-नाशिक महामार्गावरील आसनगावहून माहुली गावात जाता येते; मुंबईहून 77 किमी, ठाण्याहून 55 किमी.'
-    textHi: 'ठाणे-नासिक राजमार्ग के आसनगाव से माहुली गाँव पहुँचा जाता है; मुंबई से 77 किमी, ठाणे से 55 किमी.'
-    sources:
-      - { url: 'https://durgbharari.in/mahuli/', checked: '2026-12-24' }
-station:
-  - text: 'Asangaon on the Mumbai to Nashik line is the railway station for the fort.'
-    textMr: 'मुंबई-नाशिक लोहमार्गावरील आसनगाव हे किल्ल्यासाठीचे रेल्वे स्थानक आहे.'
-    textHi: 'मुंबई-नासिक रेलमार्ग का आसनगाव किले के लिए रेलवे स्टेशन है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Mahuli', checked: '2026-12-24' }
-walk:
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'From Mahuli village the steep path, with an iron ladder at the rampart, reaches the fort in about 2 hours.'
-    textMr: 'माहुली गावातून खड्या चढणीच्या वाटेने, तटाजवळील लोखंडी शिडी चढून, सुमारे 2 तासांत गडावर पोहोचता येते.'
-    textHi: 'माहुली गाँव से खड़ी चढ़ाई के रास्ते से, परकोटे के पास लोहे की सीढ़ी चढ़कर, लगभग 2 घंटे में गढ़ पर पहुँचा जाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/mahuli/', checked: '2026-12-24' }
-  - hours: [6, 8]
-    covers: 'one way'
-    text: 'From Vashind by Kalyan Darwaja, a hard route, 6 to 8 hours.'
-    textMr: 'वाशिंदहून कल्याण दरवाजामार्गे, अवघड वाट, 6 ते 8 तास.'
-    textHi: 'वाशिंद से कल्याण दरवाज़े होकर, कठिन रास्ता, 6 से 8 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mahuli-fort', checked: '2026-12-24' }
-notFound: ['guide', 'food base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=mahuli-fort'
+    quote: The creator of this fort is unknown. In 1485 this place came under rule of Malik Ahmed who was the founder of Nijamshahi.
+Water / At the base:
+  - url: 'https://durgbharari.in/mahuli/'
+    checked: '2026-12-24'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/mahuli/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://durgbharari.in/mahuli/'
+    checked: '2026-12-24'
+Rules and closures / Closure:
+  - url: 'https://pudhari.news/maharashtra/thane/monsoon-safety-alert-thane-closes-waterfalls-dams-riverbanks-to-tourists-until-september-3-rg84'
+    checked: '2026-12-24'
+  - url: 'https://pudhari.news/maharashtra/thane/monsoon-safety-alert-thane-closes-waterfalls-dams-riverbanks-to-tourists-until-september-3-rg84'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://durgbharari.in/mahuli/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://durgbharari.in/mahuli/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Mahuli-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/mahuli/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Mahuli'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/mahuli/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahuli-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Mahuli-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Mahuli-fort'
+place.yaml / startNames:
+  - note: the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=mahuli-fort'
+    quote: इथून ५ किमी अंतरावरील गडाच्या पायथ्याशी असणार्‍या माहुली या गावी पायी अथवा रिक्षाने जाता येते.
+  - url: 'https://durgbharari.in/mahuli/'
+    quote: one has to reach Mahuli village at the foot of the fort from Asangaon on the Thane-Nashik highway

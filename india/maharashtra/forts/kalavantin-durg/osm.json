@@ -1,0 +1,61 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.98285, 73.21985],
+  "osm": "node/1218984241"
+ },
+ "around": {
+  "village": {
+   "name": "Prabalgad Machi",
+   "mr": null,
+   "m": 340,
+   "dir": "SW"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 2220,
+   "dir": "SW"
+  },
+  "pathsKm": 36.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Mohope",
+   "osm": "node/4769702080",
+   "km": 5
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 16
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.21985, 18.98285],
+   "ele": 574,
+   "match": "wikidata"
+  },
+  "ways": [
+   "thakurwadi",
+   "bakulwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Panvel Subdistrict",
+  "isolated_dwelling": "Dwelling",
+  "postcode": "410102",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "village": "Prabalgad Machi"
+ }
+}

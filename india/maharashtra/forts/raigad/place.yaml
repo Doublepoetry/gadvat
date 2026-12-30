@@ -1,0 +1,45 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '188'
+kind: 'fort'
+notable: false
+location: [18.2339, 73.4413]
+locationAccuracy: 'close'
+wikidata: 'Q3626515'
+wikipedia: 'https://en.wikipedia.org/wiki/Raigad_Fort'
+commons: 'Raigad Fort'
+plan:
+  moveSpots:
+    - name: 'Takmak Tok'
+      at: [18.23955, 73.44195]
+  outline: 'way/604528475'
+  features:
+    [
+      'node/13678601875',
+      'node/13678601851',
+      'node/5719275591',
+      'way/1389889872',
+      'way/1389894807',
+      'node/2857750315',
+      'way/265623002',
+      'node/13678601862',
+      'node/5719275596',
+      'node/5719275594',
+      'node/13678601871',
+      'node/13678601857'
+    ]
+  paths:
+    [
+      'way/601923670',
+      'way/1122473932',
+      'way/601923668',
+      'way/601923669',
+      'way/1122473933',
+      'way/601923673',
+      'way/1122477083',
+      'way/601923671',
+      'way/1122477084',
+      'way/626407313',
+      'way/1122477085',
+      'way/1122473935'
+    ]
+  sources: 'sources.yaml'

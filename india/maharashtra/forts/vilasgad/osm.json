@@ -1,0 +1,72 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [16.95627, 74.30548],
+  "osm": "node/9197004777"
+ },
+ "around": {
+  "village": {
+   "name": "Malewadi",
+   "mr": null,
+   "m": 2480,
+   "dir": "SW"
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Kirloskarvadi",
+   "osm": "node/6164422416",
+   "km": 18
+  },
+  "airport": {
+   "name": "Kolhapur Airport",
+   "iata": "KLH",
+   "osm": "way/974689352",
+   "km": 32
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.30548, 16.95627],
+   "ele": 822,
+   "match": "name"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Malewadi",
+    "mr": null,
+    "ll": [74.29582, 16.93601],
+    "ele": 584
+   },
+   "straightKm": 2.5,
+   "km": 3.6,
+   "climb": 238,
+   "min": 70,
+   "grade": "moderate",
+   "bus": {
+    "name": "WATHAR",
+    "mr": null,
+    "km": 9.4
+   },
+   "rail": {
+    "name": "Kirloskarvadi",
+    "mr": null,
+    "km": 20.8
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Walwa",
+  "historic": "Vilasgad",
+  "postcode": "416008",
+  "road": "ODR",
+  "state": "Maharashtra",
+  "state_district": "Sangli District",
+  "village": "Bavchi"
+ }
+}

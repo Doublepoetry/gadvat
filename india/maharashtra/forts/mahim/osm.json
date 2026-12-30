@@ -1,0 +1,60 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "bus": {
+   "name": "Mahim Bus Depot",
+   "mr": null,
+   "m": 290,
+   "dir": "NE"
+  },
+  "onFort": [
+   {
+    "name": "St, Michael's Church",
+    "mr": null,
+    "kind": "Church",
+    "ll": [72.84073, 19.04278]
+   }
+  ],
+  "pathsKm": 48.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Mahim Junction",
+   "mr": "माहिम जंक्शन",
+   "hi": "माहिम जंक्शन",
+   "osm": "node/2630075005",
+   "km": 1
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 6
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.838, 19.042],
+   "ele": 5,
+   "match": "wikidata"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city_district": "Mumbai Zone 2",
+  "country": "India",
+  "country_code": "in",
+  "neighbourhood": "Mahim Parsi Colony",
+  "postcode": "400016",
+  "state": "Maharashtra",
+  "state_district": "Mumbai City District",
+  "suburb": "Mahim"
+ }
+}

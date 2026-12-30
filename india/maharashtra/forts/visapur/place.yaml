@@ -1,0 +1,24 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '264'
+kind: 'fort'
+notable: false
+locationAccuracy: 'approx'
+wikidata: 'Q14238582'
+wikipedia: 'https://en.wikipedia.org/wiki/Visapur_Fort'
+commons: 'Visapur Fort'
+plan:
+  gates:
+    - at: [18.72046, 73.49017]
+  paths:
+    [
+      'way/1395123184',
+      'way/1395123182',
+      'way/1395123183',
+      'way/42789933',
+      'way/504663613',
+      'way/42789897',
+      'way/42789827'
+    ]
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

@@ -1,106 +1,48 @@
-short:
-  water:
-    text: 'No drinking water on the fort'
-    textMr: 'गडावर पिण्याचे पाणी नाही'
-    textHi: 'किले पर पीने का पानी नहीं'
-  stay:
-    text: 'No stay on top, possible in Malvan'
-    textMr: 'गडावर नाही, मालवणमध्ये सोय होऊ शकते'
-    textHi: 'किले पर नहीं, मालवण में ठहरना संभव'
-  reach:
-    text: 'Bus from Malvan to Masure'
-    textMr: 'मालवणहून मसुरे गावाला बस'
-    textHi: 'मालवण से मसुरे गाँव तक बस'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water on the fort.'
-    textMr: 'गडावर पिण्याच्या पाण्याची सोय नाही.'
-    textHi: 'गढ़ पर पीने के पानी की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Meals can be had in Masure village and in Malvan.'
-    textMr: 'जेवणाची सोय मसुरे गावात व मालवणमध्ये होऊ शकते.'
-    textHi: 'खाने की व्यवस्था मसुरे गाँव और मालवण में हो सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=bharatgad-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Stay is possible in Malvan.'
-    textMr: 'मालवणमध्ये राहण्याची सोय होऊ शकते.'
-    textHi: 'मालवण में ठहरने की व्यवस्था हो सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=bharatgad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Buses and rickshaws run regularly from Malvan to Masure village.'
-    textMr: 'मालवणहून मसुरे गावाला जाण्यासाठी बस व रिक्षा नियमित मिळतात.'
-    textHi: 'मालवण से मसुरे गाँव के लिए बस और रिक्शा नियमित मिलते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=bharatgad-fort', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'ST buses run to Malvan from Mumbai, Pune and Kolhapur.'
-    textMr: 'मुंबई, पुणे व कोल्हापूरहून मालवणला एसटी बस आहेत.'
-    textHi: 'मुंबई, पुणे और कोल्हापुर से मालवण के लिए एसटी बसें हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=bharatgad-fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Masure is 35 km from Kankavli via Anganewadi; a vehicle can go right up to the fort gate.'
-    textMr: 'मसुरे कणकवलीपासून आंगणेवाडीमार्गे 35 किमी आहे; वाहन थेट गडाच्या दरवाजापर्यंत जाते.'
-    textHi: 'मसुरे कणकवली से आंगणेवाडी होकर 35 किमी है; वाहन सीधे गढ़ के दरवाज़े तक जाता है.'
-    sources:
-      - { url: 'https://durgbharari.in/bharatgad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/bharatgad/', checked: '2026-12-24' }
-walk:
-  - hours: [0.08, 0.17]
-    covers: 'one way'
-    text: 'The stone steps from Masure village reach the fort in 5 to 10 minutes.'
-    textMr: 'मसुरे गावातून चिरेबंदी पायऱ्यांची वाट 5 ते 10 मिनिटांत गडावर पोहोचते.'
-    textHi: 'मसुरे गाँव से पत्थर की सीढ़ियों का रास्ता 5 से 10 मिनट में गढ़ पर पहुँचाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bharatgad/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort'
+    quote: फोंड सावंतांनी मसुरे गावाजवळील डोंगरावर किल्ला बांधण्याचे ठरविले
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort'
+    quote: त्यानंतर १७०१ साली किल्ला बांधून झाला
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bharatgad-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bharatgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bharatgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bharatgad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/bharatgad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bharatgad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bharatgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bharatgad/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bharatgad-fort'

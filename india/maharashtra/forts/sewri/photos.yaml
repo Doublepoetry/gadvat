@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Sewri fort courtyard.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sewri_fort_courtyard.jpg/1280px-Sewri_fort_courtyard.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sewri_fort_courtyard.jpg"
+  taken: "2008-01"
+- file: "Sewree fort passage.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Sewree_fort_passage.jpg/1280px-Sewree_fort_passage.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sewree_fort_passage.jpg"
+  taken: "2008-01"
+- file: "Sewri Fort Inside 12.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sewri_Fort_Inside_12.jpg/1280px-Sewri_Fort_Inside_12.jpg"
+  width: 1280
+  height: 960
+  credit: "Pradeep717"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sewri_Fort_Inside_12.jpg"
+  taken: "2018-11"
+- file: "Sewri fort bay view.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Sewri_fort_bay_view.jpg/1280px-Sewri_fort_bay_view.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sewri_fort_bay_view.jpg"
+  taken: "2008-01"
+- file: "Sewri fort wall.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sewri_fort_wall.jpg/1280px-Sewri_fort_wall.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sewri_fort_wall.jpg"
+  taken: "2008-01"

@@ -1,0 +1,56 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Tikametta",
+   "mr": null,
+   "m": 4720,
+   "dir": "E"
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Dalli Rajhara",
+   "hi": "दल्लीराझरा",
+   "osm": "node/8864106214",
+   "km": 57
+  },
+  "airport": {
+   "name": "Swami Vivekananda Airport",
+   "hi": "स्वामी विवेकानंद हवाई अड्डा",
+   "iata": "RPR",
+   "osm": "way/119483501",
+   "km": 148
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [80.52921, 20.48955],
+   "ele": 660,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Tikametta",
+    "mr": null,
+    "ll": [80.57322, 20.499],
+    "ele": 416
+   },
+   "straightKm": 4.7,
+   "km": 6.8,
+   "climb": 244,
+   "min": 110,
+   "grade": "hard"
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Korchi Taluka",
+  "state": "Maharashtra",
+  "state_district": "Gadchiroli"
+ }
+}

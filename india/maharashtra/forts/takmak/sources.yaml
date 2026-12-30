@@ -1,123 +1,68 @@
-short:
-  water:
-    text: 'Hand pump in Sakwar village'
-    textMr: 'सकवार गावात हातपंप'
-    textHi: 'सकवार गाँव में हैंडपंप'
-  stay:
-    text: 'No stay on the fort'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
-  reach:
-    text: 'City bus to Shirsad Naka, then rickshaw'
-    textMr: 'शिरसाड नाक्यापर्यंत बस, पुढे रिक्षा'
-    textHi: 'शिरसाड नाका तक बस, फिर रिक्शा'
-water:
-  - at: 'base'
-    text: 'A hand pump stands just past the school in Sakwar, opposite the start of the trail.'
-    textMr: 'सकवार गावात शाळेच्या थोडे पुढे, पायवाटेच्या सुरुवातीसमोर हातपंप आहे.'
-    textHi: 'सकवार गाँव में स्कूल से थोड़ा आगे, पगडंडी की शुरुआत के सामने हैंडपंप है.'
-    sources:
-      - { url: 'https://www.lifeofaash.com/tak-mak-fort-trek', checked: '2026-12-24' }
-guide:
-  needed: true
-  text: 'A guide from Sakwar is advised for the first stretch across the fields, where the trail is confusing.'
-  textMr: 'शेतांमधून जाणाऱ्या सुरुवातीच्या टप्प्यात वाट गोंधळात टाकते, त्यासाठी सकवार गावातून वाटाड्या घेण्याचा सल्ला आहे.'
-  textHi: 'खेतों से गुज़रने वाले शुरुआती हिस्से में रास्ता उलझाता है, इसलिए सकवार गाँव से गाइड लेने की सलाह है.'
-  sources:
-    - { url: 'https://durgbharari.in/takmakgad/', checked: '2026-12-24' }
-    - { url: 'https://www.lifeofaash.com/tak-mak-fort-trek', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे जेवण सोबत घ्यावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'jeep'
-    text: 'Shared six-seater rickshaws run from Vasai or Virar to the highway, and from there to the Ramkrishna Math at Sakwar.'
-    textMr: 'वसई किंवा विरारहून 6 आसनी शेअर रिक्षाने महामार्ग गाठावा; तिथून सकवारच्या रामकृष्ण मठापर्यंत शेअर रिक्षा मिळतात.'
-    textHi: 'वसई या विरार से 6 सीट वाली शेयर रिक्शा से राजमार्ग पहुँचें; वहाँ से सकवार के रामकृष्ण मठ तक शेयर रिक्शा मिलती हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'From the bus stand outside Virar station (east) a city bus goes to Shirsad Naka on the highway.'
-    textMr: 'विरार स्थानकाच्या पूर्वेकडील बस स्थानकातून महामार्गावरील शिरसाड नाक्यापर्यंत शहर बस जाते.'
-    textHi: 'विरार स्टेशन के पूर्व की ओर के बस अड्डे से राजमार्ग पर शिरसाड नाका तक शहर बस जाती है.'
-    sources:
-      - { url: 'https://www.lifeofaash.com/tak-mak-fort-trek', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Sakwar is 500 m off the Mumbai-Ahmedabad highway, at the turnoff signed Waghad Gurukul, Sakwar.'
-    textMr: 'मुंबई-अहमदाबाद महामार्गावर वाघाड गुरुकुल, सकवार असा फलक असलेल्या फाट्यापासून सकवार 500 मीटरवर आहे.'
-    textHi: 'मुंबई-अहमदाबाद राजमार्ग पर वाघाड गुरुकुल, सकवार के बोर्ड वाले मोड़ से सकवार 500 मीटर पर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Trekkers get off at Vasai or Virar on the Western Railway.'
-    textMr: 'पश्चिम रेल्वेवरील वसई किंवा विरार स्थानकात उतरावे.'
-    textHi: 'पश्चिम रेलवे के वसई या विरार स्टेशन पर उतरें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/takmakgad/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says the first cistern has drinking water all year, Durgbharari says the tanks hold it only until February. A 2014 post on the blog Life of Aash found water at the end of October.'
-    textMr: 'ट्रेकक्षितिज म्हणते की पहिल्या टाक्यात बारमाही पिण्याचे पाणी आहे, दुर्गभरारी म्हणते की टाक्यांत ते फक्त फेब्रुवारीपर्यंत असते. लाइफ ऑफ आश ब्लॉगच्या 2014 च्या नोंदीत ऑक्टोबरअखेर पाणी आढळले.'
-    textHi: 'ट्रेकक्षितिज कहता है कि पहली टंकी में साल भर पीने का पानी रहता है, दुर्गभरारी कहता है कि टंकियों में वह सिर्फ फरवरी तक रहता है. लाइफ ऑफ आश ब्लॉग की 2014 की पोस्ट में अक्टूबर के अंत में पानी मिला.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/takmakgad/', checked: '2026-12-24' }
-      - { url: 'https://www.lifeofaash.com/tak-mak-fort-trek', checked: '2026-12-24' }
-  - about: 'walk'
-    text: 'Sakwar to the top: Trekshitiz says 3 to 4 hours, a 2014 blog took 3 hours 15 minutes, Durgbharari says about 1.5 hours to the pinnacle plus ten minutes.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/takmakgad/', checked: '2026-12-24' }
-      - { url: 'https://www.lifeofaash.com/tak-mak-fort-trek', checked: '2026-12-24' }
-  - about: 'months'
-    text: 'Trekshitiz (Marathi) says any time except the four monsoon months; a 2014 blog says monsoon is the best time and to avoid summer and October-November heat.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.lifeofaash.com/tak-mak-fort-trek', checked: '2026-12-24' }
-notFound: ['rope', 'access', 'food base', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort'
+    quote: 'बिंबदेव राजाचा पुत्र, राजा भीमदेवाने १२ व्या शतकात टकमक गडाची उभारणी केली'
+First line:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=takmak-fort'
+    quote: The fort is naturally separated from main hill and surrounded by dense forest. It was built in the 12th century
+Water / At the base:
+  - url: 'https://www.lifeofaash.com/tak-mak-fort-trek'
+    checked: '2026-12-24'
+Guide / Needed:
+  - url: 'https://durgbharari.in/takmakgad/'
+    checked: '2026-12-24'
+  - url: 'https://www.lifeofaash.com/tak-mak-fort-trek'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://www.lifeofaash.com/tak-mak-fort-trek'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/takmakgad/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Takmak-fort'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/takmakgad/'
+    checked: '2026-12-24'
+  - url: 'https://www.lifeofaash.com/tak-mak-fort-trek'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/takmakgad/'
+    checked: '2026-12-24'
+  - url: 'https://www.lifeofaash.com/tak-mak-fort-trek'
+    checked: '2026-12-24'
+Where sources disagree / Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=takmak-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.lifeofaash.com/tak-mak-fort-trek'
+    checked: '2026-12-24'
+place.yaml / startNames:
+  - note: the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+  - url: 'https://trekshitiz.com/fort/index.php?slug=takmak-fort'
+    quote: 3 to 4 hours from Sakwar Village
+  - url: 'https://durgbharari.in/takmakgad/'
+    quote: 'Its southern spur descends toward the village, and the route to the fort runs along this spur.'

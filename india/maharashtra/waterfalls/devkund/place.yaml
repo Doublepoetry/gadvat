@@ -1,0 +1,9 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '301'
+kind: 'waterfall'
+notable: false
+location: [18.47955, 73.40685]
+locationAccuracy: 'approx'
+wikidata: 'Q48730469'
+wikipedia: 'https://en.wikipedia.org/wiki/Devkund_Waterfall'
+commons: 'Devkund Waterfall (Maharashtra)'

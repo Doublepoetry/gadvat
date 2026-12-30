@@ -1,0 +1,42 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Ghodbunder Fort courtyard.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Ghodbunder_Fort_courtyard.jpg/1280px-Ghodbunder_Fort_courtyard.jpg"
+  width: 1280
+  height: 960
+  credit: "Himanshu Sarpotdar"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ghodbunder_Fort_courtyard.jpg"
+  taken: "2007-04"
+- file: "Ghodbander Fort, Ghodbunder Village at Mira Bhayandar, Maharashtra 401107.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Ghodbander_Fort%2C_Ghodbunder_Village_at_Mira_Bhayandar%2C_Maharashtra_401107.jpg/1280px-Ghodbander_Fort%2C_Ghodbunder_Village_at_Mira_Bhayandar%2C_Maharashtra_401107.jpg"
+  width: 1280
+  height: 960
+  credit: "MiraBhayndar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ghodbander_Fort,_Ghodbunder_Village_at_Mira_Bhayandar,_Maharashtra_401107.jpg"
+  taken: "2025-06"
+- file: "Ghodbunder Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Ghodbunder_Fort.jpg/1280px-Ghodbunder_Fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Himanshu Sarpotdar"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ghodbunder_Fort.jpg"
+  taken: "2007-04"
+- file: "Gorabunder.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Gorabunder.jpg/1280px-Gorabunder.jpg"
+  width: 1280
+  height: 778
+  credit: "RIGHT REV. REGINALD HEBER, D.D."
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Gorabunder.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Gorabunder.jpg"
+  taken: "1828"

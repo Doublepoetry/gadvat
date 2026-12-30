@@ -1,0 +1,13 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '200'
+kind: 'fort'
+notable: false
+location: [18.54664, 72.9248]
+locationAccuracy: 'approx'
+wikidata: 'Q24909257'
+wikipedia: 'https://en.wikipedia.org/wiki/Revdanda_Fort'
+commons: 'Revdanda Fort'
+skipRoutesFrom: ['Revadanda']
+plan:
+  outline: 'way/658563498'
+  sources: 'sources.yaml'

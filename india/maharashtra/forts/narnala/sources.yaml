@@ -1,150 +1,70 @@
-short:
-  water:
-    text: 'Lake water on top is drinkable'
-    textMr: 'गडावरील तलावाचे पाणी पिण्यायोग्य'
-    textHi: 'किले के तालाब का पानी पीने लायक'
-  stay:
-    text: 'No stay on top, book in Shahanur'
-    textMr: 'गडावर नाही, शहानुरला आगाऊ आरक्षण'
-    textHi: 'किले पर नहीं, शहानुर में पहले बुक करें'
-  access:
-    text: 'Shut Tuesdays, 8 am to 5 pm (2019 rules)'
-    textMr: 'मंगळवारी बंद, 8 ते 5 (2019 चे नियम)'
-    textHi: 'मंगलवार को बंद, 8 से 5 (2019 के नियम)'
-  reach:
-    text: 'Forest vehicle to the fort, for a fee'
-    textMr: 'शुल्क भरून वनखात्याचे वाहन गडापर्यंत'
-    textHi: 'शुल्क देकर वन विभाग का वाहन किले तक'
-water:
-  - at: 'top'
-    text: 'The water of the lake on the fort is drinkable.'
-    textMr: 'गडावरील तलावातील पाणी पिण्यायोग्य आहे.'
-    textHi: 'गढ़ के तालाब का पानी पीने योग्य है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Narnala-fort', checked: '2026-12-24' }
-months:
-  best: [11, 2]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=Narnala-fort', checked: '2026-12-24' }
-guide:
-  needed: true
-  text: 'Under the rules of January 2019 visitors go up by vehicle with a forest department guide.'
-  textMr: 'जानेवारी 2019 च्या नियमांनुसार पर्यटकांना वनखात्याच्या वाटाड्यासह वाहनाने गडावर जावे लागते.'
-  textHi: 'जनवरी 2019 के नियमों के अनुसार पर्यटकों को वन विभाग के गाइड के साथ वाहन से गढ़ पर जाना होता है.'
-  sources:
-    - { url: 'https://durgbharari.in/narnala/', checked: '2026-12-24' }
-access:
-  - kind: 'fee'
-    text: 'An entry fee is paid at the forest department post in Shahanur village.'
-    textMr: 'शहानुर गावातील वनखात्याच्या चौकीवर प्रवेश शुल्क भरावे लागते.'
-    textHi: 'शहानुर गाँव की वन विभाग चौकी पर प्रवेश शुल्क देना होता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/narnala/', checked: '2026-12-24' }
-  - kind: 'hours'
-    text: 'Under the rules of January 2019 the fort is closed on Tuesdays and sanctuary entry runs from 8 am to 5 pm.'
-    textMr: 'जानेवारी 2019 च्या नियमांनुसार किल्ला मंगळवारी बंद असतो आणि अभयारण्यात प्रवेश सकाळी 8 ते सायंकाळी 5 पर्यंत असतो.'
-    textHi: 'जनवरी 2019 के नियमों के अनुसार किला मंगलवार को बंद रहता है और अभयारण्य में प्रवेश सुबह 8 से शाम 5 बजे तक होता है.'
-    sources:
-      - { url: 'https://durgbharari.in/narnala/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/narnala/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/narnala/', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर भोजन की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Food is available in Shahanur village.'
-    textMr: 'शहानुर गावात जेवणाची सोय आहे.'
-    textHi: 'शहानुर गाँव में भोजन की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Narnala-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is nowhere to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Shahanur has forest department and private rooms, to be booked in advance; Akola and Akot also have stay.'
-    textMr: 'शहानुर गावात वनखात्याची व खाजगी निवासाची सोय आहे, आगाऊ आरक्षण लागते; अकोला व अकोट येथेही निवास मिळतो.'
-    textHi: 'शहानुर गाँव में वन विभाग और निजी आवास हैं, अग्रिम आरक्षण ज़रूरी है; अकोला और अकोट में भी ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Narnala-fort', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'From Akola go to Akot, then through Popatkhed to Shahanur, about 20 km; the fort is 6 km past the forest post.'
-    textMr: 'अकोल्याहून अकोट, तिथून पोपटखेड मार्गे शहानुर सुमारे 20 किमी; वनखात्याच्या चौकीपासून किल्ला 6 किमी.'
-    textHi: 'अकोला से अकोट, वहाँ से पोपटखेड होकर शहानुर लगभग 20 किमी; वन चौकी से किला 6 किमी आगे है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Narnala-fort', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Without your own vehicle, a forest department vehicle takes you up for a combined vehicle, guide and entry fee.'
-    textMr: 'स्वतःचे वाहन नसल्यास वनखात्याच्या वाहनाने, वाहन, वाटाड्या व प्रवेश यांचे एकत्र शुल्क भरून गडावर जाता येते.'
-    textHi: 'अपना वाहन न हो तो वन विभाग के वाहन से, वाहन, गाइड और प्रवेश का संयुक्त शुल्क देकर गढ़ पर जाया जा सकता है.'
-    sources:
-      - { url: 'https://durgbharari.in/narnala/', checked: '2026-12-24' }
-station:
-  - text: 'Akola station on the Mumbai to Nagpur line is 66 km from Narnala.'
-    textMr: 'मुंबई-नागपूर मार्गावरील अकोला स्थानक नरनाळ्यापासून 66 किमीवर आहे.'
-    textHi: 'मुंबई-नागपुर मार्ग का अकोला स्टेशन नरनाळा से 66 किमी दूर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'walk'
-    text: 'Trekshitiz says Shahanur to the fort is 2 to 2.5 hours on foot; Durgbharari (rules of January 2019) says nobody except locals may now go up on foot.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/narnala/', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'Big Cats India, a tour operator, lists these rates for the Narnala gate, without a date: vehicle ₹100, adult ₹40, child ₹15, safari and guide ₹300. The table is muddled and no official page confirms it.'
-    textMr: 'बिग कॅट्स इंडिया या सहल कंपनीच्या पानावर नरनाळा गेटचे दर तारखेशिवाय दिले आहेत: वाहन ₹100, प्रौढ ₹40, मूल ₹15, सफारी व गाइड ₹300. तक्ता विस्कळीत आहे आणि अधिकृत पानावर त्याला दुजोरा नाही.'
-    textHi: 'टूर कंपनी बिग कैट्स इंडिया के पन्ने पर नरनाला गेट के दाम बिना तारीख़ के दिए हैं: वाहन ₹100, वयस्क ₹40, बच्चा ₹15, सफ़ारी और गाइड ₹300. तालिका गड़बड़ है और किसी आधिकारिक पन्ने से इसकी पुष्टि नहीं होती.'
-    sources:
-      - { url: 'https://bigcatsindia.com/melghat-tiger-reserve/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+district:
+  - note: the district the pages give; the pin is on the district line
+  - url: 'https://en.wikipedia.org/wiki/Narnala'
+    quote: 'The fort is located in the Akot Taluka of Akola district, Berar'
+  - url: 'https://mr.wikipedia.org/wiki/नरनाळा'
+    quote: अकोला जिल्ह्यातील हा अतिशय दुर्गम गिरिदुर्ग आहे.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+Guide / Needed:
+  - url: 'https://durgbharari.in/narnala/'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/narnala/'
+    checked: '2026-12-24'
+Rules and closures / Hours:
+  - url: 'https://durgbharari.in/narnala/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/narnala/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/narnala/'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://durgbharari.in/narnala/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Narnala-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/narnala/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://bigcatsindia.com/melghat-tiger-reserve/'
+    checked: '2026-12-24'

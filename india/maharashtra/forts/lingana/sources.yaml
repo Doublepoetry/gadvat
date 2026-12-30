@@ -1,159 +1,82 @@
-short:
-  water:
-    text: 'Tanks near the cave below the pinnacle'
-    textMr: 'सुळक्याखालील गुहेजवळ टाकी'
-    textHi: 'सुळके के नीचे की गुफा के पास टंकियाँ'
-  stay:
-    text: 'Only the cave below the pinnacle'
-    textMr: 'फक्त सुळक्याखालच्या गुहेत'
-    textHi: 'सिर्फ़ सुळके के नीचे की गुफा में'
-  reach:
-    text: 'Bus from Mahad to Pane, 11 am and 4 pm'
-    textMr: 'महाडहून पानेला बस, सकाळी 11, सायं. 4'
-    textHi: 'महाड से पाने की बस, सुबह 11, शाम 4'
-water:
-  - at: 'top'
-    text: 'Drinking-water cisterns lie just beyond the cave below the pinnacle.'
-    textMr: 'सुळक्याखालील गुहेच्या पुढे पिण्याच्या पाण्याची टाकी आहेत.'
-    textHi: 'सुळके के नीचे की गुफा के आगे पीने के पानी की टंकियाँ हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Lingana-fort', checked: '2026-12-24' }
-  - at: 'way'
-    text: 'On the Pane route, water can be filled at Lingana machi.'
-    textMr: 'पाने गावाच्या वाटेवर लिंगाणा माचीवर पाणी भरून घेता येते.'
-    textHi: 'पाने गाँव के रास्ते पर लिंगाणा माची पर पानी भरा जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'On the Mohri route the rock-cut well at the village edge is the last water until halfway up the pinnacle.'
-    textMr: 'मोहरीच्या वाटेवर गावाबाहेरील खडकात खोदलेल्या विहिरीनंतर सुळक्याच्या अर्ध्या उंचीपर्यंत पाणी नाही.'
-    textHi: 'मोहरी के रास्ते पर गाँव के बाहर चट्टान में खुदे कुएँ के बाद सुळके की आधी ऊँचाई तक पानी नहीं है.'
-    sources:
-      - { url: 'https://durgbharari.in/lingana/', checked: '2026-12-24' }
-months:
-  best: [11, 2]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort',
-        checked: '2026-12-24'
-      }
-rope:
-  needed: true
-  text: 'Reaching the top needs rock-climbing skill, a 100 ft rope and other climbing gear.'
-  textMr: 'गडमाथा गाठण्यासाठी प्रस्तरारोहणाचे तंत्र, 100 फुटी दोर व इतर गिर्यारोहण साहित्य आवश्यक आहे.'
-  textHi: 'गढ़ की चोटी तक पहुँचने के लिए चट्टान चढ़ने का कौशल, 100 फुट की रस्सी और दूसरा पर्वतारोहण सामान ज़रूरी है.'
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://durgbharari.in/lingana/', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    text: 'Bring your own food.'
-    textMr: 'जेवणाची सोय स्वतः करावी.'
-    textHi: 'खाने की व्यवस्था खुद करें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Lingana-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    text: 'The cave below the pinnacle sleeps 30 to 40 and is the only place to stay.'
-    textMr: 'सुळक्याखालील गुहेत 30 ते 40 जण राहू शकतात; राहण्याचे हे एकमेव ठिकाण आहे.'
-    textHi: 'सुळके के नीचे की गुफा में 30 से 40 लोग ठहर सकते हैं; ठहरने की यही एक जगह है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'Two buses a day run from Mahad depot to Pane, at 11 am and 4 pm.'
-    textMr: 'महाड आगारातून पाने गावासाठी दिवसात दोन बस आहेत: सकाळी 11 आणि सायंकाळी 4 वाजता.'
-    textHi: 'महाड डिपो से पाने गाँव के लिए दिन में दो बसें हैं: सुबह 11 बजे और शाम 4 बजे.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Lingana-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Pane is reached by the road from Mahad through Birwadi, Mangrun and Valankond.'
-    textMr: 'महाडहून बिरवाडी, मांगरूण, वाळणकोंड मार्गे पाने गावात रस्ता जातो.'
-    textHi: 'महाड से बिरवाडी, मांगरूण, वाळणकोंड होकर पाने गाँव तक सड़क जाती है.'
-    sources:
-      - { url: 'https://durgbharari.in/lingana/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Mohri is reached from Pune via Nasrapur and Velhe; the last 10 km were very bad and unpaved in December 2022.'
-    textMr: 'मोहरी गावात पुण्याहून नसरापूर, वेल्हे मार्गे जाता येते; डिसेंबर 2022 मध्ये शेवटचे 10 किमी फार खराब व कच्चे होते.'
-    textHi: 'मोहरी गाँव पुणे से नसरापूर, वेल्हे होकर पहुँचा जाता है; दिसंबर 2022 में आखिरी 10 किमी बहुत खराब और कच्चे थे.'
-    sources:
-      - { url: 'https://durgbharari.in/lingana/', checked: '2026-12-24' }
-      - {
-          url: 'https://samir.palnitkar.com/lingana-rock-climbing-and-rappelling-dec-15-2022/',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'A jeep-type vehicle is better for the unpaved road to Mohri; otherwise it is about an hour on foot.'
-    textMr: 'मोहरीच्या कच्च्या रस्त्यासाठी जीपसारखे वाहन बरे; नाहीतर सुमारे एक तास चालावे लागते.'
-    textHi: 'मोहरी की कच्ची सड़क के लिए जीप जैसा वाहन बेहतर है; नहीं तो लगभग एक घंटा पैदल चलना पड़ता है.'
-    sources:
-      - { url: 'https://durgbharari.in/lingana/', checked: '2026-12-24' }
-walk:
-  - hours: [0.75, 1]
-    covers: 'one way'
-    text: 'Pane village to Lingana machi, 45 minutes to 1 hour of climbing.'
-    textMr: 'पाने गावातून लिंगाणा माचीपर्यंत 45 मिनिटे ते 1 तास चढण.'
-    textHi: 'पाने गाँव से लिंगाणा माची तक 45 मिनट से 1 घंटे की चढ़ाई.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/lingana/', checked: '2026-12-24' }
-  - hours: [1, 1.5]
-    covers: 'one way'
-    text: 'Lingana machi to the cave and remains below the pinnacle, 1 to 1.5 hours, the last part on a slippery path.'
-    textMr: 'लिंगाणा माचीवरून सुळक्याखालील गुहा व अवशेषांपर्यंत 1 ते 1.5 तास; शेवटचा भाग घसरड्या वाटेचा.'
-    textHi: 'लिंगाणा माची से सुळके के नीचे की गुफा और अवशेषों तक 1 से 1.5 घंटे; आखिरी हिस्सा फिसलन भरा रास्ता.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Lingana-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/lingana/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort',
-          checked: '2026-12-24'
-        }
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'Mohri village down Boratyachi Nal to the col between Raylingi plateau and Lingana, about 2 hours.'
-    textMr: 'मोहरी गावातून बोराट्याच्या नाळेने उतरून रायलिंग पठार व लिंगाणा यांमधील खिंडीपर्यंत सुमारे 2 तास.'
-    textHi: 'मोहरी गाँव से बोराट्याची नाळ उतरकर रायलिंग पठार और लिंगाणा के बीच की खिंड तक लगभग 2 घंटे.'
-    sources:
-      - { url: 'https://durgbharari.in/lingana/', checked: '2026-12-24' }
-  - hours: [5, 5]
-    covers: 'one way'
-    text: 'Mohri village to the top of the pinnacle, about 5 hours, 3 of them climbing from the col.'
-    textMr: 'मोहरी गावातून सुळक्याच्या माथ्यापर्यंत सुमारे 5 तास; त्यांपैकी 3 तास खिंडीपासूनची चढाई.'
-    textHi: 'मोहरी गाँव से सुळके की चोटी तक लगभग 5 घंटे; उनमें 3 घंटे खिंड से चढ़ाई के.'
-    sources:
-      - { url: 'https://durgbharari.in/lingana/', checked: '2026-12-24' }
-checks:
-  - about: 'walk'
-    text: 'Trekshitiz Marathi gives 8 to 9 hours from the base without saying whether that is one way or return; the stages on Durgbharari add up to less.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/lingana/', checked: '2026-12-24' }
-notFound: ['guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+height:
+  - note: the height two sites give; the terrain model reads 741 m here
+  - url: 'https://durgbharari.in/lingana/'
+    quote: 'The top of the pinnacle is 2969 feet above sea level and a saffron flag is hoisted on the '
+  - url: 'https://trekshitiz.com/fort/index.php?slug=lingana-fort'
+    quote: It is about 2969 feet high
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=lingana-fort'
+    quote: Shivaji built it with Raigad after he defeated Chandrarao More
+  - url: 'https://en.wikipedia.org/wiki/Lingana'
+    quote: Lingana fort was built by Chhatrapati Shivaji Maharaj in 1648 to secure central Konkan against the Sidis
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Lingana-fort'
+    checked: '2026-12-24'
+Water / On the way:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort'
+    checked: '2026-12-24'
+Water / At the base:
+  - url: 'https://durgbharari.in/lingana/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/lingana/'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Lingana-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Lingana-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/lingana/'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://durgbharari.in/lingana/'
+    checked: '2026-12-24'
+  - url: 'https://samir.palnitkar.com/lingana-rock-climbing-and-rappelling-dec-15-2022/'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://durgbharari.in/lingana/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/lingana/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Lingana-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/lingana/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (3):
+  - url: 'https://durgbharari.in/lingana/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (4):
+  - url: 'https://durgbharari.in/lingana/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Lingana-fort'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Lingana-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/lingana/'
+    checked: '2026-12-24'

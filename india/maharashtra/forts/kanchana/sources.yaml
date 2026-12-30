@@ -1,89 +1,51 @@
-short:
-  water:
-    text: 'Cave tanks on top, only some drinkable'
-    textMr: 'गडावर गुहेत टाकी, मोजकीच पिण्यायोग्य'
-    textHi: 'गुफा में टंकियाँ, कुछ ही पीने लायक'
-  stay:
-    text: 'No stay on the fort'
-    textMr: 'गडावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की जगह नहीं'
-  reach:
-    text: 'Satana bus from Nashik to Kheldari'
-    textMr: 'नाशिकहून सटाणा बसने खेळदरी'
-    textHi: 'नाशिक से सटाणा की बस, खेळदरी उतरें'
-water:
-  - at: 'top'
-    text: 'A cave beneath the pinnacle of Kanchana has ten rock-cut tanks, some with drinkable water.'
-    textMr: 'कांचना सुळक्याखालच्या गुहेत कातळात खोदलेली दहा टाकी आहेत; त्यांपैकी काहींचे पाणी पिण्यायोग्य आहे.'
-    textHi: 'कांचना की चोटी के नीचे की गुफा में चट्टान में खुदी दस टंकियाँ हैं; उनमें से कुछ का पानी पीने लायक है.'
-    sources:
-      - { url: 'https://durgbharari.in/kanchana/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kanchan-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kanchan-fort',
-        checked: '2026-12-24'
-      }
-rope:
-  needed: true
-  text: 'Beginners are advised not to climb the final rock-cut steps with handholds to the top without rope support.'
-  textMr: 'कातळातील खोबण्या असलेल्या शेवटच्या पायऱ्या नवख्यांनी दोराच्या आधाराशिवाय चढू नयेत, असा सल्ला आहे.'
-  textHi: 'चट्टान में कटी, हाथ टिकाने की खाँचों वाली आख़िरी सीढ़ियाँ नौसिखिए रस्सी के सहारे के बिना न चढ़ें, ऐसी सलाह है.'
-  sources:
-    - { url: 'https://durgbharari.in/kanchana/', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kanchan-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kanchan-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'From the central bus stand in Nashik take a bus towards Satana and get off at Kheldari.'
-    textMr: 'नाशिकच्या मध्यवर्ती बस स्थानकातून सटाण्याकडे जाणारी बस पकडून खेळदरी गावात उतरावे.'
-    textHi: 'नाशिक के केंद्रीय बस अड्डे से सटाणा जाने वाली बस पकड़कर खेळदरी गाँव में उतरें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kanchan-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kanchan-fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'The fort is about 100 km from Nashik and 14 km from Deola; past Kanchanbari pass a left road leads towards Kheldari, 6 km away.'
-    textMr: 'गड नाशिकपासून सुमारे 100 किमी आणि देवळ्यापासून 14 किमीवर आहे; कांचनबारी खिंडीपुढे डावीकडचा रस्ता 6 किमीवरील खेळदरीकडे जातो.'
-    textHi: 'गढ़ नाशिक से लगभग 100 किमी और देवळा से 14 किमी दूर है; कांचनबारी खिंड के आगे बाईं ओर की सड़क 6 किमी दूर खेळदरी की ओर जाती है.'
-    sources:
-      - { url: 'https://durgbharari.in/kanchana/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/kanchana/', checked: '2026-12-24' }
-checks:
-  - about: 'walk'
-    text: 'Trekshitiz gives 3 hours from Kheldari village; Durgbharari gives about one and a half hours from the Kheldari side to the cave below the pinnacle (its start is a farmhouse on a dirt track short of the village).'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kanchan-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kanchan-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/kanchana/', checked: '2026-12-24' }
-notFound: ['water way', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+height:
+  - note: the height two sites give; the terrain model reads 1088 m here
+  - url: 'https://durgbharari.in/kanchana/'
+    quote: 'The summit stands at 3,710 feet above sea level'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kanchan-fort'
+    quote: समुद्र सपाटीपासून उंची (फ़ूट) 3772
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/kanchana/'
+    quote: forts may have been built in ancient times to control trade passing through the Kanchanbari pass in Baglan
+First line:
+  - url: 'https://durgbharari.in/kanchana/'
+    quote: 'Kanchana and Manchana are two separate peaks on the same hill. Some consider them a single fort, while others see them as twin forts'
+  - url: 'https://durgbharari.in/kanchana/'
+    quote: 'reached the Kanchanbari area. On 17 October 1670, the battle began in the morning'
+Water / On top:
+  - url: 'https://durgbharari.in/kanchana/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kanchan-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kanchan-fort'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://durgbharari.in/kanchana/'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kanchan-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kanchan-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kanchan-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kanchan-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/kanchana/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kanchana/'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kanchan-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kanchan-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kanchana/'
+    checked: '2026-12-24'

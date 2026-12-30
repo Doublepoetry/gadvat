@@ -1,0 +1,48 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Chandwad Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Chandwad_Fort.jpg/1280px-Chandwad_Fort.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Chandwad_Fort.jpg"
+- file: "Chandwad 1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Chandwad_1.jpg/1280px-Chandwad_1.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Chandwad_1.jpg"
+- file: "Chandwad4.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Chandwad4.jpg/1280px-Chandwad4.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Chandwad4.jpg"
+- file: "View atop Chanwad fort.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/d/dc/View_atop_Chanwad_fort.jpg"
+  width: 1280
+  height: 865
+  credit: "Aditya mihir"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:View_atop_Chanwad_fort.jpg"
+  taken: "1991-12"
+- file: "Chandwad5.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Chandwad5.jpg/1280px-Chandwad5.jpg"
+  width: 1280
+  height: 2276
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Chandwad5.jpg"

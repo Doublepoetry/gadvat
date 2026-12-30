@@ -1,23 +1,12 @@
 ---
-id: '217'
-name: 'Shivgad'
-nameMarathi: 'शिवगड'
-nameHindi: 'शिवगढ़'
-coordinates: [16.413, 73.84231]
-locationAccuracy: 'close'
-type: 'Hill Fort'
-district: 'Sindhudurg'
-region: 'Konkan'
-notable: false
-# builder or period, as the page has it
-#   https://durgbharari.in/shivgad/: "the Chhatrapati sent ministers to take control of the area and built Shivgad"
-builtByOrEra: 'Karveer Chhatrapati, 1732'
-builtByOrEraMr: 'करवीर छत्रपती, 1732'
-builtByOrEraHi: 'करवीर छत्रपति, 1732'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Shivgad'
+name: Shivgad
+type: Hill Fort
+district: Sindhudurg
+region: Konkan
+built: 'Karveer Chhatrapati, 1732'
 ---
 
-## Short description
+# Shivgad
 
 Kankavli side of the ghats
 
@@ -25,22 +14,54 @@ Kankavli side of the ghats
 
 Shivgad is a small outpost fort on the Sahyadri edge where Kolhapur meets Sindhudurg, in the forest of the Dajipur sanctuary, built to watch the Phonda Ghat, the route by which goods landed at Malvan and Achra climbed to the plateau. The records that mention it are mostly of the Peshwa period, and its hurried construction points to a date later than Shivaji. In June 1732, when the Phond Sawants tried to fortify the hills of Bolwan and Ghonasari, the Chhatrapati of Karvir sent his ministers to take the area and had Shivgad built. Fifteen guards were placed at the Shivgad pass by Amritrao Bhagwant Pratinidhi, a letter of 1739 says. Writing to Chimaji Appa in 1740, Tanajirao Khanvilkar reported Bavda, Balwantgad and Shivgad secured, and the Karvir records of 1800 show the guard reinforced when the Sawants stirred again. The fort's goddess is Ugvai Devi, worshipped in a carved sati stone near a bastion, and to the east, at Jhanjeche Pani, stands a temple where the saint Gagangiri Maharaj is said to have meditated. Double walls of unmortared stone survive, with a ruined main gate whose two bastions and guard rooms stand behind a moat and a screening wall, a mansion's ruins and silted cisterns.
 
-# Marathi
+## In short
 
-## Short description
+- Water: No drinking water on the fort
+- Stay: No stay on top, stay at Dajipur
+- Rules and closures: Closed Jun to Oct, entry 9 am to 2:30 pm
+- How to reach: ST bus from Kolhapur to Dajipur
 
-घाटाच्या कणकवलीकडील बाजूला
+## Water
 
-## History
+- On top, none: There is no drinking water on the fort; its cisterns are silted and dry.
 
-शिवगड हा कोल्हापूर आणि सिंधुदुर्ग जिथे मिळतात तिथे सह्याद्रीच्या कडेवर, दाजीपूर अभयारण्याच्या जंगलात असलेला एक लहान चौकीवजा किल्ला आहे. मालवण आणि आचरा येथे उतरलेला माल ज्या फोंडा घाटाने पठारावर जात असे, त्या घाटावर लक्ष ठेवण्यासाठी तो बांधला गेला. त्याचा उल्लेख असलेल्या नोंदी बहुतेक पेशवेकालीन आहेत, आणि त्याच्या घाईघाईच्या बांधकामावरून तो शिवाजी महाराजांनंतरच्या काळातील असावा असे दिसते. जून 1732 मध्ये फोंड सावंतांनी बोळवण आणि घोणसरीच्या डोंगरांवर तटबंदी करण्याचा प्रयत्न केला, तेव्हा करवीरच्या छत्रपतींनी तो भाग ताब्यात घेण्यासाठी आपले मंत्री पाठवले आणि शिवगड बांधून घेतला. 1739 च्या एका पत्रानुसार अमृतराव भगवंत प्रतिनिधींनी शिवगडच्या घाटावर पंधरा पहारेकरी ठेवले. 1740 मध्ये चिमाजी अप्पांना लिहिलेल्या पत्रात तानाजीराव खानविलकरांनी बावडा, बळवंतगड आणि शिवगड ताब्यात आल्याचे कळवले, आणि सावंतांनी पुन्हा उचल खाल्ली तेव्हा पहारा वाढवल्याचे 1800 च्या करवीर दप्तरात दिसते. किल्ल्याची देवता उगवाई देवी; एका बुरुजाजवळील कोरीव सतीशिळेत तिची पूजा होते, आणि पूर्वेला झांजेचे पाणी येथे एक मंदिर आहे, जिथे संत गगनगिरी महाराजांनी ध्यान केले असे म्हणतात. चुन्याशिवाय रचलेल्या दगडांची दुहेरी तटबंदी टिकून आहे; खंदक आणि आडोशाच्या भिंतीमागे दोन बुरूज आणि देवड्या असलेला पडका मुख्य दरवाजा, एका वाड्याचे अवशेष आणि गाळाने भरलेली टाकी आहेत.
+## Rules and closures
 
-# Hindi
+- Closure, June to October: Dajipur sanctuary, which the fort lies in, is closed from June to October every year.
+- Hours: Entry to the sanctuary is allowed from 9 AM to 2:30 PM; on request, visitors to the fort may be let in until 4 PM.
+- Fee: The fort is reached only after paying the sanctuary entry fee; private vehicles pay an extra fee to drive to the Ugvai plateau.
 
-## Short description
+## Food
 
-घाट की कणकवली वाली ओर
+- On top, none: There is no food on the fort.
+- At the base: Meals can be had in Dajipur village.
 
-## History
+## Stay
 
-शिवगढ़ सह्याद्रि के किनारे, जहाँ कोल्हापुर और सिंधुदुर्ग मिलते हैं, दाजीपुर अभयारण्य के जंगल में एक छोटा चौकी-किला है, जिसे फोंडा घाट पर नज़र रखने के लिए बनाया गया था; मालवण और आचरा में उतरा माल इसी रास्ते से पठार पर चढ़ता था। जिन अभिलेखों में इसका उल्लेख है, वे अधिकतर पेशवा काल के हैं, और इसके जल्दबाज़ी में हुए निर्माण से लगता है कि यह शिवाजी के बाद का है। जून 1732 में जब फोंड सावंतों ने बोलवण और घोणसरी की पहाड़ियों की किलेबंदी की कोशिश की, तब करवीर के छत्रपति ने इलाका क़ब्ज़े में लेने के लिए अपने मंत्री भेजे और शिवगढ़ बनवाया। 1739 के एक पत्र के अनुसार अमृतराव भगवंत प्रतिनिधि ने शिवगढ़ के घाट पर पंद्रह पहरेदार तैनात किए। 1740 में चिमाजी अप्पा को लिखे पत्र में तानाजीराव खानविलकर ने बावडा, बलवंतगढ़ और शिवगढ़ के सुरक्षित होने की सूचना दी, और 1800 के करवीर अभिलेखों में सावंतों के फिर सिर उठाने पर पहरा बढ़ाए जाने का उल्लेख है। किले की देवी उगवाई देवी हैं, जिनकी पूजा एक बुर्ज के पास उकेरी गई सती-शिला में होती है, और पूर्व में झांजेचे पाणी में एक मंदिर है जहाँ संत गगनगिरी महाराज के ध्यान करने की बात कही जाती है। बिना गारे के पत्थरों की दोहरी दीवारें बची हैं, साथ ही खाई और ओट की दीवार के पीछे दो बुर्जों और पहरा कक्षों वाला टूटा मुख्य दरवाज़ा, एक हवेली के खंडहर और गाद से भरे कुंड।
+- On top, none: There is no place to stay on the fort.
+- At the base: Stay is available at Dajipur, inside the sanctuary.
+
+## How to reach
+
+- By bus: ST buses from Kolhapur to Malvan, Kudal, Kankavli and Vengurle reach Dajipur in about 2.5 hours.
+- By road: A dirt track from the sanctuary gate to the Ugvai plateau, in front of the fort, can be driven in a private vehicle.
+- By road: Gadgesakhal, the base village on the Konkan side, is 6 km from Fonda at the foot of Fonda ghat.
+
+## Other walking times
+
+- Time in the sources: 1 to 1.25 hours, one way. From the Dajipur sanctuary gate, about an hour on foot along the track, then a 15 minute trail across a small valley to the fort.
+- Time in the sources: 2 hours, one way. From Gadgesakhal village the route enters the fort below the south bastion in 2 hours.
+
+## Where sources disagree
+
+- Rules and closures: For the sanctuary entry fee, Trekshitiz (undated) says ₹20 a person at the gate. The sanctuary's own site says ₹100 for adults and ₹50 for children aged 6 to 12.
+- Best months: The Trekshitiz season line says all year except the four monsoon months, but the same page says the sanctuary is shut June to October, so October is in doubt.
+
+## Not found yet
+
+- Water, on the way
+- Rope
+- Guide
+- Railway station
+- Airport
+- Mobile signal

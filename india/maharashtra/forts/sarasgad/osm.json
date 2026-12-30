@@ -1,0 +1,69 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.54287, 73.22804],
+  "osm": "node/9196998663"
+ },
+ "around": {
+  "village": {
+   "name": "Vile",
+   "mr": null,
+   "m": 830,
+   "dir": "W"
+  },
+  "bus": {
+   "name": "Pali ST Stand",
+   "mr": null,
+   "m": 1100,
+   "dir": "W"
+  },
+  "pathsKm": 1.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Nidi",
+   "mr": "निडी",
+   "hi": "निडी",
+   "osm": "node/6166890387",
+   "km": 15
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 53
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.22804, 18.5426],
+   "ele": 443,
+   "match": "name"
+  },
+  "ways": [
+   "pali"
+  ],
+  "flags": [
+   {
+    "reason": "ele-mismatch",
+    "srtm": 324,
+    "osm": 443
+   }
+  ]
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Sudhagad Taluka",
+  "historic": "Sarasgad Fort",
+  "postcode": "410205",
+  "road": "Sarasgad trail",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "village": "Vile"
+ }
+}

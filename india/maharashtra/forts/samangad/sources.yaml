@@ -1,84 +1,35 @@
-short:
-  water:
-    text: 'No drinkable water on the fort'
-    textMr: 'गडावर पिण्यायोग्य पाणी नाही'
-    textHi: 'गढ़ पर पीने लायक पानी नहीं'
-  stay:
-    text: 'No stay on the fort'
-    textMr: 'गडावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
-water:
-  - at: 'top'
-    has: false
-    text: 'The water in the wells and the pond on the fort is not drinkable.'
-    textMr: 'गडावरील विहिरीत किंवा तलावात पिण्यायोग्य पाणी नाही.'
-    textHi: 'गढ़ के कुओं या तालाब का पानी पीने लायक नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Samangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Samangad-fort', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Samangad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Samangad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Samangad-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: 'By car go from Gadhinglaj by Bhadgaon, Chennakupi and Chinchewadi; private vehicles drive right up to the fort.'
-    textMr: 'स्वतःच्या गाडीने गडहिंग्लजहून भडगाव, चेन्नकुपी, चिंचवाडीमार्गे; खाजगी गाडी थेट गडापर्यंत जाते.'
-    textHi: 'अपनी गाड़ी से गडहिंग्लज से भडगाव, चेन्नकुपी, चिंचवाडी होकर; निजी गाड़ी सीधे गढ़ तक जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Samangad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Samangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/samangad/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'The fort can also be reached by Sankeshwar on the Pune to Bengaluru highway.'
-    textMr: 'पुणे-बेंगळुरू महामार्गावरील संकेश्वरमार्गेही गडावर जाता येते.'
-    textHi: 'पुणे-बेंगलुरु राजमार्ग के संकेश्वर होकर भी गढ़ पहुँचा जा सकता है.'
-    sources:
-      - { url: 'https://durgbharari.in/samangad/', checked: '2026-12-24' }
-walk:
-  - hours: [1.5, 2]
-    covers: 'whole route'
-    text: 'Seeing the fort takes about 1.5 to 2 hours.'
-    textMr: 'गड पाहायला सुमारे 1.5 ते 2 तास लागतात.'
-    textHi: 'गढ़ देखने में लगभग 1.5 से 2 घंटे लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Samangad-fort',
-          checked: '2026-12-24'
-        }
-notFound:
-  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/samangad/'
+    quote: dates back to the 12th century when it was constructed by King Bhoj II
+  - url: 'https://trekshitiz.com/fort/index.php?slug=samangad-fort'
+    quote: The Shilahar king Bhoj II built this fort
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Samangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Samangad-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Samangad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Samangad-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Samangad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Samangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Samangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/samangad/'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://durgbharari.in/samangad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Samangad-fort'
+    checked: '2026-12-24'

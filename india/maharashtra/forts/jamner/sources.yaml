@@ -1,15 +1,7 @@
-notFound:
-  [
-    'water',
-    'months',
-    'rope',
-    'guide',
-    'access',
-    'food',
-    'stay',
-    'reach',
-    'station',
-    'airport',
-    'signal',
-    'walk'
-  ]
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+First line:
+  - url: 'https://web.archive.org/web/2012/http://cultural.maharashtra.gov.in/english/gazetteer/JALGAON/places_Jamner.html'
+    quote: 'Formerly, it was surrounded with walls and with a good fort which is not in existence now'
+  - url: 'https://web.archive.org/web/2012/http://cultural.maharashtra.gov.in/english/gazetteer/JALGAON/places_Jamner.html'
+    quote: speaks of it as a village by a stream with a walled fort in good repair

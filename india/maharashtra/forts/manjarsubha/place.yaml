@@ -1,0 +1,10 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '144'
+kind: 'fort'
+notable: false
+location: [19.2516, 74.7489]
+locationAccuracy: 'close'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Manjarsubha%20Fort'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

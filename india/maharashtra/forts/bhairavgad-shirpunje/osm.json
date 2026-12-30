@@ -1,0 +1,49 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Shirpunje Budruk",
+   "mr": null,
+   "m": 1000,
+   "dir": "N"
+  },
+  "pathsKm": 26.1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ghoti",
+   "mr": "घोटी",
+   "osm": "node/2081254499",
+   "km": 32
+  },
+  "airport": {
+   "name": "Shirdi Airport",
+   "iata": "SAG",
+   "osm": "way/477866775",
+   "km": 67
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.78066, 19.46907],
+   "ele": 1260,
+   "match": "name"
+  },
+  "ways": [
+   "shirpunje-budruk",
+   "shirpunje-khurd"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Akola",
+  "road": "Bhairavgad(Shirpunji)",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District",
+  "village": "Shirpunje Budruk"
+ }
+}

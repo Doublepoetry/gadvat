@@ -1,0 +1,14 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '255'
+kind: 'fort'
+notable: false
+location: [17.72636, 74.26334]
+locationAccuracy: 'close'
+wikidata: 'Q19813839'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Vardhangad%20Fort'
+plan:
+  gates:
+    - id: 'main-gate'
+      at: [17.726, 74.26595]
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

@@ -1,0 +1,100 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [17.3006, 73.22152],
+  "osm": "way/197388521"
+ },
+ "around": {
+  "village": {
+   "name": "Jaigarh",
+   "mr": "जयगड",
+   "m": 610,
+   "dir": "S"
+  },
+  "bus": {
+   "name": "Free Vehicle Service Karhateshwar Temple",
+   "mr": null,
+   "m": 1990,
+   "dir": "W"
+  },
+  "pathsKm": 4.4,
+  "pathToTop": true,
+  "outline": [
+   [73.22099, 17.30015],
+   [73.22067, 17.3008],
+   [73.22091, 17.30167],
+   [73.2213, 17.3019],
+   [73.22179, 17.30143],
+   [73.222, 17.30086],
+   [73.22236, 17.30025],
+   [73.22222, 17.30009],
+   [73.22189, 17.3],
+   [73.22178, 17.29999],
+   [73.22138, 17.29994],
+   [73.22099, 17.30015]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {},
+   "paths": [
+    [
+     [73.2218, 17.29997],
+     [73.22201, 17.29966],
+     [73.22207, 17.29958],
+     [73.2222, 17.29947],
+     [73.22236, 17.29934],
+     [73.2225, 17.29921],
+     [73.22259, 17.29907]
+    ],
+    [
+     [73.22169, 17.29995],
+     [73.22174, 17.29992],
+     [73.2218, 17.29997]
+    ],
+    [
+     [73.22259, 17.29907],
+     [73.22268, 17.29898],
+     [73.22287, 17.29888]
+    ]
+   ]
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Ukshi",
+   "osm": "node/6123882592",
+   "km": 31
+  },
+  "airport": {
+   "name": "Kolhapur Airport",
+   "iata": "KLH",
+   "osm": "way/974689352",
+   "km": 134
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.22152, 17.3006],
+   "ele": 62,
+   "match": "wikidata"
+  },
+  "ways": [
+   "jaigarh"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Ratnagiri Taluka",
+  "natural": "Bartondi",
+  "postcode": "415614",
+  "road": "way to Jaigarh Fort",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri",
+  "town": "Jaigarh"
+ }
+}

@@ -1,115 +1,52 @@
-short:
-  water:
-    text: 'No water on top'
-    textMr: 'गडावर पाण्याची सोय नाही'
-    textHi: 'किले पर पानी नहीं'
-  stay:
-    text: 'None on top, maybe in Ambolgad village'
-    textMr: 'गडावर नाही, आंबोळगड गावात शक्य'
-    textHi: 'किले पर नहीं, आंबोलगढ़ गाँव में संभव'
-  reach:
-    text: 'Ambolgad ST bus stops at the fort'
-    textMr: 'आंबोळगडची एसटी किल्ल्यासमोर थांबते'
-    textHi: 'आंबोलगढ़ वाली एसटी से किले के सामने तक'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no water on the fort.'
-    textMr: 'गडावर पाण्याची सोय नाही.'
-    textHi: 'किले पर पानी की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=yashwantgad', checked: '2026-12-24' }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=yashwantgad', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Meals are available in Nate.'
-    textMr: 'नाटे येथे जेवणाची सोय होते.'
-    textHi: 'नाटे में खाने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=yashwantgad', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is nowhere to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Lodging is possible at Rushi Paryatan in Ambolgad village.'
-    textMr: 'आंबोळगड गावातील ऋषी पर्यटनात राहण्याची सोय होऊ शकते.'
-    textHi: 'आंबोलगढ़ गाँव के ऋषि पर्यटन में ठहरने की व्यवस्था हो सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=yashwantgad', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'Nate is reached from Ratnagiri through Pawas and Adivare, or from Rajapur, which is about 30 km away.'
-    textMr: 'नाटे येथे रत्नागिरीहून पावस - आडीवरे मार्गे किंवा राजापूरहून जाता येते; राजापूर सुमारे 30 किमी आहे.'
-    textHi: 'नाटे रत्नागिरी से पावस - आडीवरे होकर या राजापुर से पहुँचा जाता है; राजापुर लगभग 30 किमी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/yashwantgad/', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'ST buses run to Nate from Ratnagiri and from Rajapur; a bus bound for Ambolgad stops right in front of the fort.'
-    textMr: 'रत्नागिरी आणि राजापूर येथून नाटेला एसटी बस आहेत; आंबोळगडला जाणारी एसटी थेट किल्ल्यासमोर थांबते.'
-    textHi: 'रत्नागिरी और राजापुर से नाटे के लिए एसटी बसें हैं; आंबोलगढ़ जाने वाली एसटी सीधे किले के सामने रुकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=yashwantgad', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'A rickshaw from Nate village goes up to the fort.'
-    textMr: 'नाटे गावातून रिक्षाने गडापर्यंत जाता येते.'
-    textHi: 'नाटे गाँव से रिक्शा से किले तक जा सकते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=yashwantgad', checked: '2026-12-24' }
-walk:
-  - hours: [0.25, 0.25]
-    covers: 'one way'
-    text: 'Nate village to the fort is a 15 minute walk.'
-    textMr: 'नाटे गावातून गडावर चालत जाण्यास 15 मिनिटे लागतात.'
-    textHi: 'नाटे गाँव से किले तक पैदल 15 मिनट लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=yashwantgad', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/yashwantgad/'
+    quote: it is believed that the Bijapur rulers constructed it in the 16th century
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/yashwantgad/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=yashwantgad'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'

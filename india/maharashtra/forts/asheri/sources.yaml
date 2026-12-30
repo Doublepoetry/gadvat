@@ -1,144 +1,98 @@
-short:
-  water:
-    text: 'None on the way, tanks on top all year'
-    textMr: 'वाटेत नाही, गडावर टाक्यांत वर्षभर'
-    textHi: 'रास्ते में नहीं, किले पर साल भर'
-  stay:
-    text: 'Paid stay and food with villagers'
-    textMr: 'गावात पैसे देऊन मुक्काम आणि जेवण'
-    textHi: 'गाँव में पैसे देकर ठहरना और खाना'
-  reach:
-    text: 'ST bus from Palghar to Khodkona'
-    textMr: 'पालघरहून खोडकोनाला एसटी'
-    textHi: 'पालघर से खोडकोना तक एसटी'
-water:
-  - at: 'base'
-    text: 'Fill up at the well in Khodkona; there is no drinking water on the way up.'
-    textMr: 'खोडकोना गावातील विहिरीवर पाणी भरून घ्यावे; वाटेत पिण्याचे पाणी नाही.'
-    textHi: 'खोडकोना गाँव के कुएँ से पानी भर लें; रास्ते में पीने का पानी नहीं है.'
-    sources:
-      - { url: 'https://durgbharari.in/asherigad/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Asherigad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'top'
-    text: 'The cisterns on the fort have drinking water all year.'
-    textMr: 'गडावरील टाक्यांत बाराही महिने पिण्याचे पाणी असते.'
-    textHi: 'गढ़ की टंकियों में बारहों महीने पीने का पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Asherigad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Asherigad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/asherigad/', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Mastan Naka and Charoti Naka have hotels, and small places on the highway sell tea and snacks.'
-    textMr: 'मस्तान नाका आणि चारोटी नाका येथे हॉटेले आहेत; महामार्गावरील छोट्या टपऱ्यांत चहा-नाश्ता मिळतो.'
-    textHi: 'मस्तान नाका और चारोटी नाका पर होटल हैं; राजमार्ग की छोटी दुकानों में चाय-नाश्ता मिलता है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Asheri_fort', checked: '2026-12-24' }
-  - at: 'top'
-    text: 'Trekkers have to arrange their own food on the fort.'
-    textMr: 'गडावर जेवणाची सोय स्वतःच करावी लागते.'
-    textHi: 'गढ़ पर खाने की व्यवस्था खुद करनी पड़ती है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Asherigad-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    text: 'The cave on the fort can be used for a night stay.'
-    textMr: 'गडावरील गुहेत रात्री मुक्काम करता येतो.'
-    textHi: 'गढ़ की गुफा में रात को ठहरा जा सकता है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Asheri_fort', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Villagers arrange a night stay and food for a charge.'
-    textMr: 'गावकरी मोबदला घेऊन मुक्काम आणि जेवणाची सोय करतात.'
-    textHi: 'गाँव वाले पैसे लेकर ठहरने और खाने की व्यवस्था करते हैं.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Asheri_fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'ST buses from Palghar towards Kasa stop at Khodkona, 10 to 11 km beyond Mastan Naka; the village is a little inside from the highway.'
-    textMr: 'पालघरहून कासाकडे जाणाऱ्या एसटी बस मस्तान नाक्यापासून 10 ते 11 किमीवरील खोडकोना थांब्यावर थांबतात; गाव महामार्गापासून थोडे आत आहे.'
-    textHi: 'पालघर से कासा की ओर जाने वाली एसटी बसें मस्तान नाका से 10 से 11 किमी आगे खोडकोना पर रुकती हैं; गाँव राजमार्ग से थोड़ा अंदर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Asherigad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Asherigad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Local rickshaws run to Khodkona from Mastan Naka and from Charoti Naka.'
-    textMr: 'मस्तान नाका आणि चारोटी नाका येथून खोडकोनासाठी रिक्षा मिळतात.'
-    textHi: 'मस्तान नाका और चारोटी नाका से खोडकोना के लिए रिक्शा मिलते हैं.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Asheri_fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Khodkona is 11 km from Manor Naka on the Mumbai to Ahmedabad highway; a forest department board marks the turn, 1 km from the village.'
-    textMr: 'खोडकोना मुंबई-अहमदाबाद महामार्गावर मनोर नाक्यापासून 11 किमीवर आहे; फाट्यावर वन विभागाचा फलक आहे, तिथून गाव 1 किमी.'
-    textHi: 'खोडकोना मुंबई-अहमदाबाद राजमार्ग पर मनोर नाका से 11 किमी पर है; मोड़ पर वन विभाग का बोर्ड है, वहाँ से गाँव 1 किमी.'
-    sources:
-      - { url: 'https://durgbharari.in/asherigad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/asherigad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/asherigad/', checked: '2026-12-24' }
-station:
-  - text: 'Dahanu on the Western Railway; Khodkona is 24 km from the station through Chilhar Fata.'
-    textMr: 'पश्चिम रेल्वेवरील डहाणू; स्थानकापासून चिल्हार फाटामार्गे खोडकोना 24 किमी.'
-    textHi: 'पश्चिम रेलवे का डहाणू; स्टेशन से चिल्हार फाटा होकर खोडकोना 24 किमी.'
-    sources:
-      - { url: 'https://durgbharari.in/asherigad/', checked: '2026-12-24' }
-  - text: 'Palghar station, from where an ST bus or a six-seater auto goes to Mastan Naka.'
-    textMr: 'पालघर स्थानक; तिथून एसटी बस किंवा सहा आसनी रिक्षा मस्तान नाक्याला जाते.'
-    textHi: 'पालघर स्टेशन; वहाँ से एसटी बस या छह सीट वाला रिक्शा मस्तान नाका जाता है.'
-    sources:
-      - {
-          url: 'https://mountaintamers.blogspot.com/2013/06/trek-to-asherigad-complete-guide.html',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [3, 3]
-    covers: 'one way'
-    text: 'Khodkona to the cave on top, about 3 hours; a forest department iron ladder now climbs the blasted gate.'
-    textMr: 'खोडकोना ते गडावरील गुहा सुमारे 3 तास; सुरुंगाने फोडलेल्या दरवाजापाशी आता वन विभागाची लोखंडी शिडी आहे.'
-    textHi: 'खोडकोना से गढ़ की गुफा तक लगभग 3 घंटे; बारूद से तोड़े गए दरवाज़े पर अब वन विभाग की लोहे की सीढ़ी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Asherigad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/asherigad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/asherigad/', checked: '2026-12-24' }
-checks:
-  - about: 'months'
-    text: 'Marathi page says July to March, English page says throughout the year; the Marathi page adds that the rock climb can be dangerous in the monsoon'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Asherigad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Asherigad-fort', checked: '2026-12-24' }
-  - about: 'guide'
-    text: 'Trekshitiz wants experienced trekkers along for the rock stretch at the gate; a 2013 write-up says no guide or villager is needed. Durgbharari says a ladder now stands there.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Asherigad-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://mountaintamers.blogspot.com/2013/06/trek-to-asherigad-complete-guide.html',
-          checked: '2026-12-24'
-        }
-  - about: 'stay'
-    text: 'Trekshitiz says the cave and the platforms outside it hold 10 to 12 people. Durgbharari says 5 to 6, and not in the rains.'
-    textMr: 'ट्रेकक्षितिजनुसार गुहेत आणि बाहेरच्या ओट्यांवर मिळून 10 ते 12 जण राहू शकतात. दुर्गभरारीनुसार 5 ते 6 जण, तेही पावसाळ्यात नाही.'
-    textHi: 'ट्रेकक्षितिज के अनुसार गुफा और बाहर के चबूतरों पर मिलाकर 10 से 12 लोग रुक सकते हैं. दुर्गभरारी के अनुसार 5 से 6 लोग, और बरसात में नहीं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Asherigad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/asherigad/', checked: '2026-12-24' }
-notFound: ['rope', 'access', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+mr.md / name:
+  - note: the spelling the pages use
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=asherigad-fort'
+    quote: अशेरीगड शिलाहारवंशीय भोजराजाने बांधला असा उल्लेख आहे
+  - url: 'https://mr.wikipedia.org/wiki/अशेरीगड'
+    quote: अशेरीगड हा पालघर जिल्ह्यातील गड आहे
+hi.md / name:
+  - note: the spelling the pages use
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=asherigad-fort'
+    quote: अशेरीगड शिलाहारवंशीय भोजराजाने बांधला असा उल्लेख आहे
+  - url: 'https://mr.wikipedia.org/wiki/अशेरीगड'
+    quote: अशेरीगड हा पालघर जिल्ह्यातील गड आहे
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=asherigad-fort'
+    quote: 'History mentions that Bhojraj, a descendant of the Shilahar Dynasty built this fort'
+  - url: 'https://durgbharari.in/asherigad/'
+    quote: 'When the fort was captured, the Portuguese rebuilt the fort and built various new buildings'
+First line:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=asherigad-fort'
+    quote: 'Of all the small forts scattered around the Palghar region, Asheri can be termed as the'
+  - url: 'https://durgbharari.in/asherigad/'
+    quote: the entire fort covers an area of more than 50 acres
+Water / At the base:
+  - url: 'https://durgbharari.in/asherigad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Asherigad-fort'
+    checked: '2026-12-24'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Asherigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Asherigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/asherigad/'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://en.wikipedia.org/wiki/Asheri_fort'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Asherigad-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://en.wikipedia.org/wiki/Asheri_fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://en.wikipedia.org/wiki/Asheri_fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Asherigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Asherigad-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://en.wikipedia.org/wiki/Asheri_fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/asherigad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/asherigad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/asherigad/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://durgbharari.in/asherigad/'
+    checked: '2026-12-24'
+Railway station (2):
+  - url: 'https://mountaintamers.blogspot.com/2013/06/trek-to-asherigad-complete-guide.html'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Asherigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/asherigad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/asherigad/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Asherigad-fort'
+Where sources disagree / Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Asherigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Asherigad-fort'
+    checked: '2026-12-24'
+Where sources disagree / Guide:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Asherigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://mountaintamers.blogspot.com/2013/06/trek-to-asherigad-complete-guide.html'
+    checked: '2026-12-24'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Asherigad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/asherigad/'
+    checked: '2026-12-24'
+place.yaml / startNames:
+  - note: the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+  - url: 'https://durgbharari.in/asherigad/'
+    quote: The only way to reach Asheri fort is through Khodkona village.

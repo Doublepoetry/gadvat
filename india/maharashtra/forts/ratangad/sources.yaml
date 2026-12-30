@@ -1,158 +1,67 @@
-short:
-  water:
-    text: 'On top all year, none on Samrad route'
-    textMr: 'गडावर बारमाही, साम्रद वाटेवर नाही'
-    textHi: 'गढ़ पर साल भर, साम्रद रास्ते पर नहीं'
-  access:
-    text: 'Monsoon entry bans in 2025 and 2026'
-    textMr: '2025 व 2026 च्या पावसाळ्यात बंदी'
-    textHi: '2025 और 2026 की बरसात में रोक'
-  reach:
-    text: 'Bus to Shendi, then boat to Ratanwadi'
-    textMr: 'शेंडीपर्यंत बस, पुढे रतनवाडीला होडी'
-    textHi: 'शेंडी तक बस, फिर रतनवाडी तक नाव'
-water:
-  - at: 'top'
-    text: 'Drinking water is available in tanks on the fort all year.'
-    textMr: 'गडावरील टाक्यांत बारमाही पिण्याचे पाणी असते.'
-    textHi: 'गढ़ की टंकियों में साल भर पीने का पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratangad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ratangad', checked: '2026-12-24' }
-  - at: 'way'
-    has: false
-    text: 'There is no water on the route from Samrad.'
-    textMr: 'साम्रदच्या वाटेवर पाणी नाही.'
-    textHi: 'साम्रद के रास्ते पर पानी नहीं है.'
-    sources:
-      - { url: 'https://durgbharari.in/ratangad/', checked: '2026-12-24' }
-months:
-  best: [7, 3]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratangad', checked: '2026-12-24' }
-guide:
-  needed: true
-  text: 'A guide is needed on the route from Samrad.'
-  textMr: 'साम्रदहून जाणाऱ्या वाटेवर वाटाड्या आवश्यक आहे.'
-  textHi: 'साम्रद से जाने वाले रास्ते पर गाइड ज़रूरी है.'
-  sources:
-    - { url: 'https://durgbharari.in/ratangad/', checked: '2026-12-24' }
-access:
-  - kind: 'closure'
-    text: 'The Forest Department banned entry to Ratangad in the monsoon of 2025, until 10 August, and of 2026, at first until 31 July.'
-    textMr: 'वनविभागाने 2025 च्या पावसाळ्यात 10 ऑगस्टपर्यंत आणि 2026 च्या पावसाळ्यात आधी 31 जुलैपर्यंत रतनगडावर प्रवेशबंदी घातली.'
-    textHi: 'वन विभाग ने 2025 की बरसात में 10 अगस्त तक और 2026 की बरसात में पहले 31 जुलाई तक रतनगढ़ पर प्रवेश बंद रखा.'
-    sources:
-      - {
-          url: 'https://www.mypunepulse.com/entry-banned-at-popular-maharashtra-trekking-spots-till-august-10-check-details/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://deshdoot.com/brakes-put-on-tourist-rowdiness-for-safety-trekking-points-and-waterfalls-in-nashik-and-ahilyanagar-districts-closed-until-further-orders/',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://nashikcalling.com/nashik-district-news-24072026-1/', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratangad',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: 'Ratanwadi and Samrad are each about 70 km by the Igatpuri, Ghoti and Shendi road; the roads to both part at Shendi.'
-    textMr: 'रतनवाडी व साम्रद इगतपुरी-घोटी-शेंडी मार्गे सुमारे 70 किमी आहेत; दोन्ही गावांचे रस्ते शेंडीहून वेगळे होतात.'
-    textHi: 'रतनवाडी और साम्रद इगतपुरी-घोटी-शेंडी मार्ग से लगभग 70 किमी हैं; दोनों गाँवों की सड़कें शेंडी से अलग होती हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/ratangad/', checked: '2026-12-24' }
-  - by: 'boat'
-    text: 'Small boats cross from Shendi to Ratanwadi in 30 minutes; the first leaves Shendi at 8 am.'
-    textMr: 'शेंडीहून रतनवाडीला लहान होड्या 30 मिनिटांत जातात; पहिली होडी शेंडीहून सकाळी 8 वाजता सुटते.'
-    textHi: 'शेंडी से रतनवाडी छोटी नावें 30 मिनट में पहुँचाती हैं; पहली नाव शेंडी से सुबह 8 बजे छूटती है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ratangad', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'A bus from Kasara reaches Shendi in 2.5 hours; buses from Shendi to Ratanwadi take a very long route.'
-    textMr: 'कसाऱ्याहून बस 2.5 तासांत शेंडीला पोहोचते; शेंडीहून रतनवाडीची बस खूप लांबच्या मार्गाने जाते.'
-    textHi: 'कसारा से बस 2.5 घंटे में शेंडी पहुँचती है; शेंडी से रतनवाडी की बस बहुत लंबे रास्ते से जाती है.'
-    sources:
-      - {
-          url: 'https://www.roamingwithroads.com/ratangad-a-hidden-gem-in-the-sahyadris/',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ratangad', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Shared jeeps run Kasara to Ghoti and Ghoti to Shendi; from Shendi to Ratanwadi, about an hour, they are not frequent.'
-    textMr: 'कसारा-घोटी व घोटी-शेंडी शेअर जीप चालतात; शेंडीहून रतनवाडीला, सुमारे एक तास, जीप वारंवार मिळत नाहीत.'
-    textHi: 'कसारा-घोटी और घोटी-शेंडी शेयर जीप चलती हैं; शेंडी से रतनवाडी, लगभग एक घंटा, जीप कम मिलती हैं.'
-    sources:
-      - {
-          url: 'https://www.roamingwithroads.com/ratangad-a-hidden-gem-in-the-sahyadris/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.roamingwithroads.com/ratangad-a-hidden-gem-in-the-sahyadris/',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Trekkers take a Mumbai local train to Kasara and go on to Shendi by bus or shared jeep.'
-    textMr: 'ट्रेकर मुंबईहून लोकलने कसाऱ्याला येतात व पुढे बस किंवा शेअर जीपने शेंडीला जातात.'
-    textHi: 'ट्रेकर मुंबई से लोकल ट्रेन से कसारा आते हैं और आगे बस या शेयर जीप से शेंडी जाते हैं.'
-    sources:
-      - {
-          url: 'https://www.roamingwithroads.com/ratangad-a-hidden-gem-in-the-sahyadris/',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [1.5, 2]
-    covers: 'one way'
-    text: 'From Samrad, round the Khutta pinnacle to the rock wall below Trimbak Darwaza takes 1.5 to 2 hours; two small iron ladders on the way.'
-    textMr: 'साम्रदहून खुट्ट्याला वळसा घालून त्र्यंबक दरवाजाखालच्या कड्यापर्यंत 1.5 ते 2 तास लागतात; वाटेत दोन लहान लोखंडी शिड्या आहेत.'
-    textHi: 'साम्रद से खुट्टा सुळके का चक्कर लगाकर त्र्यंबक दरवाज़े के नीचे की चट्टान तक 1.5 से 2 घंटे लगते हैं; रास्ते में लोहे की दो छोटी सीढ़ियाँ हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/ratangad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/ratangad/', checked: '2026-12-24' }
-checks:
-  - about: 'walk'
-    text: 'Ratanwadi ladder route: Trekshitiz says 2 hours to the fort; a 2022 blog says about 3 hours to the foot of the ladders (3 to 3.5 hours in all).'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratangad',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.roamingwithroads.com/ratangad-a-hidden-gem-in-the-sahyadris/',
-          checked: '2026-12-24'
-        }
-  - about: 'stay'
-    text: 'The caves are by the gate above the ladders. Trekshitiz says three caves hold 70 to 75 people, Durgbharari says two caves hold 20 to 25.'
-    textMr: 'या गुहा शिड्यांच्या वरच्या दरवाजाजवळ आहेत. ट्रेकक्षितिज म्हणते की तीन गुहांत 70 ते 75 जण राहू शकतात, दुर्गभरारी म्हणते की दोन गुहांत 20 ते 25.'
-    textHi: 'ये गुफाएँ सीढ़ियों के ऊपर वाले दरवाज़े के पास हैं. ट्रेकक्षितिज कहता है कि तीन गुफाओं में 70 से 75 लोग ठहर सकते हैं, दुर्गभरारी कहता है कि दो गुफाओं में 20 से 25.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratangad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/ratangad/', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'Lokmat and My Pune Pulse carry older orders that may have lapsed. Night stays on forts in the sanctuary were banned in July 2022, and in June 2025 overnight visitors were refused entry to the sanctuary after 3 pm.'
-    textMr: 'लोकमत आणि माय पुणे पल्समध्ये जुने आदेश आहेत, ते आता लागू नसतीलही. जुलै 2022 मध्ये अभयारण्यातील गडांवर रात्रीच्या मुक्कामाला बंदी होती, आणि जून 2025 मध्ये मुक्कामी पर्यटकांना दुपारी 3 नंतर अभयारण्यात प्रवेश नव्हता.'
-    textHi: 'लोकमत और माय पुणे पल्स में पुराने आदेश हैं, जो शायद अब लागू न हों. जुलाई 2022 में अभयारण्य के किलों पर रात रुकने पर रोक थी, और जून 2025 में रात रुकने वालों को दोपहर 3 बजे के बाद अभयारण्य में प्रवेश नहीं था.'
-    sources:
-      - {
-          url: 'https://www.lokmat.com/nashik/sandan-valley-closed-for-5-months-restrictions-imposed-by-wildlife-department-in-kalsubai-sanctuary-a642/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.mypunepulse.com/entry-banned-at-popular-maharashtra-trekking-spots-till-august-10-check-details/',
-          checked: '2026-12-24'
-        }
-notFound: ['rope', 'food base', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratangad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ratangad'
+    checked: '2026-12-24'
+'Water / On the way, none':
+  - url: 'https://durgbharari.in/ratangad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratangad'
+    checked: '2026-12-24'
+Guide / Needed:
+  - url: 'https://durgbharari.in/ratangad/'
+    checked: '2026-12-24'
+Rules and closures / Closure:
+  - url: 'https://www.mypunepulse.com/entry-banned-at-popular-maharashtra-trekking-spots-till-august-10-check-details/'
+    checked: '2026-12-24'
+  - url: 'https://deshdoot.com/brakes-put-on-tourist-rowdiness-for-safety-trekking-points-and-waterfalls-in-nashik-and-ahilyanagar-districts-closed-until-further-orders/'
+    checked: '2026-12-24'
+  - url: 'https://nashikcalling.com/nashik-district-news-24072026-1/'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratangad'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/ratangad/'
+    checked: '2026-12-24'
+How to reach / By boat:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ratangad'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://www.roamingwithroads.com/ratangad-a-hidden-gem-in-the-sahyadris/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ratangad'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://www.roamingwithroads.com/ratangad-a-hidden-gem-in-the-sahyadris/'
+    checked: '2026-12-24'
+  - url: 'https://www.roamingwithroads.com/ratangad-a-hidden-gem-in-the-sahyadris/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://www.roamingwithroads.com/ratangad-a-hidden-gem-in-the-sahyadris/'
+    checked: '2026-12-24'
+Ways up / Samrad / Time in the sources:
+  - url: 'https://durgbharari.in/ratangad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/ratangad/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ratangad-fort'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratangad'
+    checked: '2026-12-24'
+  - url: 'https://www.roamingwithroads.com/ratangad-a-hidden-gem-in-the-sahyadris/'
+    checked: '2026-12-24'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratangad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/ratangad/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.lokmat.com/nashik/sandan-valley-closed-for-5-months-restrictions-imposed-by-wildlife-department-in-kalsubai-sanctuary-a642/'
+    checked: '2026-12-24'
+  - url: 'https://www.mypunepulse.com/entry-banned-at-popular-maharashtra-trekking-spots-till-august-10-check-details/'
+    checked: '2026-12-24'

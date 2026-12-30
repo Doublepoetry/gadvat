@@ -1,0 +1,46 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [17.46495, 74.40662],
+  "osm": "node/9197037555"
+ },
+ "around": {
+  "pathsKm": 0.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Karad",
+   "osm": "node/654165911",
+   "km": 27
+  },
+  "airport": {
+   "name": "Kolhapur Airport",
+   "iata": "KLH",
+   "osm": "way/974689352",
+   "km": 90
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.40662, 17.46495],
+   "ele": 890,
+   "match": "name"
+  },
+  "ways": [
+   "bhushangadwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Khatav",
+  "historic": "Bhushangad Fort",
+  "postcode": "415538",
+  "road": "SH76",
+  "state": "Maharashtra",
+  "state_district": "Satara"
+ }
+}

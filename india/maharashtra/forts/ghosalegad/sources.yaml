@@ -1,86 +1,46 @@
-short:
-  stay:
-    text: 'No stay on the fort'
-    textMr: 'गडावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
-  reach:
-    text: 'Bus from Roha to Ghosalgad'
-    textMr: 'रोह्याहून घोसाळगडाला बस'
-    textHi: 'रोहा से घोसाळगड की बस'
-months:
-  best: [7, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghosalgad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghosalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=ghosalgad-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghosalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=ghosalgad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Buses for Ghosalgad leave from the Roha ST stand.'
-    textMr: 'रोहा एसटी स्थानकातून घोसाळगडासाठी बस मिळतात.'
-    textHi: 'रोहा एसटी स्टैंड से घोसाळगड के लिए बसें मिलती हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/ghosalgad/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Ghosale, the base village, is 10 km from Roha on the Roha to Bhalgaon to Murud road.'
-    textMr: 'पायथ्याचे घोसाळे गाव रोहा-भालगाव-मुरुड रस्त्यावर रोह्यापासून 10 किमी वर आहे.'
-    textHi: 'तल का घोसाळे गाँव रोहा-भालगाव-मुरुड सड़क पर रोहा से 10 किमी दूर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghosalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=ghosalgad-fort', checked: '2026-12-24' }
-station:
-  - text: 'Roha, on the Konkan Railway, is the railway station for the fort.'
-    textMr: 'कोकण रेल्वेवरील रोहा हे किल्ल्यासाठीचे रेल्वे स्थानक आहे.'
-    textHi: 'कोंकण रेलवे का रोहा इस किले के लिए रेलवे स्टेशन है.'
-    sources:
-      - { url: 'https://durgbharari.in/ghosalgad/', checked: '2026-12-24' }
-walk:
-  - hours: [1, 1]
-    covers: 'one way'
-    text: 'From the foot at Ghosale to the fort, about 1 hour.'
-    textMr: 'पायथ्याच्या घोसाळे गावातून गडावर, सुमारे 1 तास.'
-    textHi: 'तल के घोसाळे गाँव से गढ़ तक, लगभग 1 घंटा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghosalgad-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'water'
-    text: 'The Marathi page of Trekshitiz says there is no drinking water on the fort. Its English page says drinking water is available.'
-    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावर पिण्याचे पाणी नाही. त्याच्याच इंग्रजी पानानुसार पिण्याचे पाणी मिळते.'
-    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार गढ़ पर पीने का पानी नहीं है. उसी के अंग्रेज़ी पन्ने के अनुसार पीने का पानी मिलता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghosalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=ghosalgad-fort', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/ghosalgad/'
+    quote: 'this fort, which has existed since before Shivaji Maharaj’s period'
+  - url: 'https://durgbharari.in/ghosalgad/'
+    quote: 'In the 16th century, the fort was in the possession of the Nizam Shah'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghosalgad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghosalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=ghosalgad-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghosalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=ghosalgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://durgbharari.in/ghosalgad/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghosalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=ghosalgad-fort'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://durgbharari.in/ghosalgad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghosalgad-fort'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghosalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=ghosalgad-fort'
+    checked: '2026-12-24'
+place.yaml / startNames:
+  - note: the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+  - url: 'https://trekshitiz.com/fort/index.php?slug=ghosalgad-fort'
+    quote: 'On this route, Ghosale which is the base village is 10 kms from Roha.'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ghosalgad-fort'
+    quote: घोसाळा गावातून गडावर जाताना तटबंदी लागते.

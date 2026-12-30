@@ -1,0 +1,50 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Remotest Rampart on Panhala.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Remotest_Rampart_on_Panhala.jpg/1280px-Remotest_Rampart_on_Panhala.jpg"
+  width: 1280
+  height: 960
+  credit: "Ankur P"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Remotest_Rampart_on_Panhala.jpg"
+  taken: "2007-11"
+- file: "Baji Prabhu Deshpande Statue in Panhala Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Baji_Prabhu_Deshpande_Statue_in_Panhala_Fort.jpg/1280px-Baji_Prabhu_Deshpande_Statue_in_Panhala_Fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Ankur P"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Baji_Prabhu_Deshpande_Statue_in_Panhala_Fort.jpg"
+  taken: "2007-11"
+- file: "Panhala.13.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/7/78/Panhala.13.jpg"
+  width: 1280
+  height: 896
+  credit: "Nilesh2 str at English Wikipedia"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "http://creativecommons.org/licenses/by-sa/3.0/"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Panhala.13.jpg"
+- file: "Panhala walls (2065387115).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Panhala_walls_%282065387115%29.jpg/1280px-Panhala_walls_%282065387115%29.jpg"
+  width: 1280
+  height: 960
+  credit: "Ankur P from Pune, India"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Panhala_walls_(2065387115).jpg"
+  taken: "2007-11"
+- file: "Panhala.10.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/3/38/Panhala.10.jpg"
+  width: 1280
+  height: 896
+  credit: "Nilesh2 str"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "http://creativecommons.org/licenses/by-sa/3.0/"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Panhala.10.jpg"

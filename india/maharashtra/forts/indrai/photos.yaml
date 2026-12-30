@@ -1,0 +1,47 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Indrai Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Indrai_Fort.jpg/1280px-Indrai_Fort.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Indrai_Fort.jpg"
+- file: "Indrai fort 1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Indrai_fort_1.jpg/1280px-Indrai_fort_1.jpg"
+  width: 1280
+  height: 2276
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Indrai_fort_1.jpg"
+- file: "Indrai4.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Indrai4.jpg/1280px-Indrai4.jpg"
+  width: 1280
+  height: 2276
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Indrai4.jpg"
+- file: "Indrai5.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Indrai5.jpg/1280px-Indrai5.jpg"
+  width: 1280
+  height: 2276
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Indrai5.jpg"
+- file: "Indrai2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Indrai2.jpg/1280px-Indrai2.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Indrai2.jpg"

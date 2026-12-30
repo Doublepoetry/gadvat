@@ -1,0 +1,64 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.13247, 72.79462],
+  "osm": "node/649025707"
+ },
+ "around": {
+  "village": {
+   "name": "Sunder Wadi",
+   "mr": null,
+   "m": 2310,
+   "dir": "E"
+  },
+  "bus": {
+   "name": "Madh Market",
+   "mr": null,
+   "m": 1150,
+   "dir": "NW"
+  },
+  "pathsKm": 11.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Andheri",
+   "mr": "अंधेरी",
+   "hi": "अन्धेरी",
+   "osm": "node/5696928866",
+   "km": 6
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 9
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.79462, 19.13247],
+   "ele": 15,
+   "match": "name"
+  },
+  "ways": [
+   "madh"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city": "Mumbai",
+  "city_district": "Mumbai Zone 3",
+  "country": "India",
+  "country_code": "in",
+  "historic": "Madh Fort",
+  "postcode": "400061",
+  "road": "Killeshwar Mahadev Mandir Marg",
+  "state": "Maharashtra",
+  "state_district": "Mumbai Suburban District",
+  "suburb": "Madh"
+ }
+}

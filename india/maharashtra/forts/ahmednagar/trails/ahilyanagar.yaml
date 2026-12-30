@@ -1,0 +1,4 @@
+# How this way is put together, by hand. The trail job reads it and writes ahilyanagar.geojson.
+id: ahilyanagar
+osm: ['way/435093308']
+stop: [19.09547, 74.75306] # the gate with the round outwork, the one the old road crosses the moat to

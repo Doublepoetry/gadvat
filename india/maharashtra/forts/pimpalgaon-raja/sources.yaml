@@ -1,21 +1,23 @@
-reach:
-  - by: 'road'
-    text: 'Pimpalgaon Raja village is 14 km from Khamgaon.'
-    textMr: 'पिंपळगाव राजा गाव खामगावपासून 14 किमी आहे.'
-    textHi: 'पिंपळगाव राजा गाँव खामगाव से 14 किमी है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Pimpalgaon_Raja', checked: '2026-12-24' }
-notFound:
-  [
-    'water',
-    'months',
-    'rope',
-    'guide',
-    'access',
-    'food',
-    'stay',
-    'station',
-    'airport',
-    'signal',
-    'walk'
-  ]
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+First line:
+  - url: 'https://en.wikipedia.org/wiki/Pimpalgaon_Raja'
+    quote: situated on bank of Dnyanganga River . It is 14 km from Khamgaon.
+History:
+  - url: 'https://www.lokmat.com/jarahatke/gondhanapur-fort-grip-encroachment-a310/'
+    quote: पिंपळगाव राजा हा मोठा परगणा होता. पिंपळगाव राजामध्ये सुद्धा किल्ला होता.
+  - url: 'https://web.archive.org/web/2023/https://gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/BULDHANA/places_Pimpalgaon%20Raja.html'
+    quote: is said to have been founded about 900 years ago by a Raja or prince of the cowherd caste named Piratsingh
+  - url: 'https://web.archive.org/web/2023/https://gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/BULDHANA/places_Pimpalgaon%20Raja.html'
+    quote: Another tradition is that a Raja and his family were buried alive in order to ensure the successful building of the fort.
+  - url: 'https://web.archive.org/web/2023/https://gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/BULDHANA/places_Pimpalgaon%20Raja.html'
+    quote: In the 18th century this was an important town and the headquarters of a paragana; but it was harassed by the Pendharis about 1787 A.D.
+  - url: 'https://www.etvbharat.com/mr/!state/buldhana-gondhanapur-fort-in-nimgaon-know-the-history-in-marathi-watch-the-video-maharashtra-news-mhs25010203665'
+    quote: मुघलांना या भागातून सर्वाधिक महसूल मिळत असे.
+  - url: 'https://www.etvbharat.com/mr/!state/buldhana-gondhanapur-fort-in-nimgaon-know-the-history-in-marathi-watch-the-video-maharashtra-news-mhs25010203665'
+    quote: 1795 मध्ये या किल्ल्याचं बांधकाम पूर्ण झाल्यावर
+  - url: 'https://www.lokmat.com/jarahatke/gondhanapur-fort-grip-encroachment-a310/'
+    quote: नागपूरचे रघुजी राजे भोसले दुसरे यांनी सन १७९१ मध्ये दिवाण वैद्य यांच्या देखरेखीखाली या किल्ल्याचे बांधकाम पूर्ण केले.
+How to reach / By road:
+  - url: 'https://en.wikipedia.org/wiki/Pimpalgaon_Raja'
+    checked: '2026-12-24'

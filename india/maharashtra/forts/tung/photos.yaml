@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Peek a boo.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Peek_a_boo.jpg"
+  width: 1280
+  height: 1707
+  credit: "rohit gowaikar"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Peek_a_boo.jpg"
+  taken: "2007-04"
+- file: "Tung Fort.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/3/31/Tung_Fort.jpg"
+  width: 1280
+  height: 780
+  credit: "Smukherjee6"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tung_Fort.jpg"
+  taken: "2015-07"
+- file: "Begonia concanensis A.DC. (5997688595).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Begonia_concanensis_A.DC._%285997688595%29.jpg/1280px-Begonia_concanensis_A.DC._%285997688595%29.jpg"
+  width: 1280
+  height: 960
+  credit: "Dinesh Valke from Thane, India"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Begonia_concanensis_A.DC._(5997688595).jpg"
+  taken: "2011-07"
+- file: "Crotalaria ¿ mysorensis ? (8090353641).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Crotalaria_%C2%BF_mysorensis_%3F_%288090353641%29.jpg/1280px-Crotalaria_%C2%BF_mysorensis_%3F_%288090353641%29.jpg"
+  width: 1280
+  height: 961
+  credit: "Dinesh Valke from Thane, India"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Crotalaria_%C2%BF_mysorensis_%3F_(8090353641).jpg"
+  taken: "2012-10"
+- file: "Iphigenia indica (L.) Kunth (5994330613).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Iphigenia_indica_%28L.%29_Kunth_%285994330613%29.jpg/1280px-Iphigenia_indica_%28L.%29_Kunth_%285994330613%29.jpg"
+  width: 1280
+  height: 960
+  credit: "Dinesh Valke from Thane, India"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Iphigenia_indica_(L.)_Kunth_(5994330613).jpg"
+  taken: "2011-07"

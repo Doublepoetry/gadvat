@@ -1,120 +1,57 @@
-short:
-  water:
-    text: 'No water on the climb from Vaghote'
-    textMr: 'वाघोटेहून चढताना वाटेत पाणी नाही'
-    textHi: 'वाघोटे से चढ़ाई में पानी नहीं'
-  stay:
-    text: 'No stay on the fort'
-    textMr: 'गडावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की जगह नहीं'
-  reach:
-    text: 'Rickshaw from Manor to Vaghote or Nane'
-    textMr: 'मनोरहून वाघोटे किंवा नाणेला रिक्षा'
-    textHi: 'मनोर से वाघोटे या नाणे तक रिक्शा'
-water:
-  - at: 'way'
-    has: false
-    text: 'There is no water on the climb from Vaghote.'
-    textMr: 'वाघोटेहून चढताना वाटेत पाणी नाही.'
-    textHi: 'वाघोटे से चढ़ते समय रास्ते में पानी नहीं है.'
-    sources:
-      - { url: 'https://durgbharari.in/kohoj/', checked: '2026-12-24' }
-months:
-  best: [7, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort',
-        checked: '2026-12-24'
-      }
-guide:
-  needed: true
-  text: 'Take a guide from the village: the paths are broken and many cattle tracks make it easy to lose the way.'
-  textMr: 'गावातून वाटाड्या घेऊनच जावे: वाटा मोडलेल्या आहेत आणि अनेक ढोरवाटांमुळे वाट चुकण्याची शक्यता जास्त आहे.'
-  textHi: 'गाँव से मार्गदर्शक लेकर ही जाएँ: रास्ते टूटे हैं और कई ढोरवाटों के कारण रास्ता भटकने की संभावना ज़्यादा है.'
-  sources:
-    - {
-        url: 'https://www.pleasantpalghar.com/places/kohojgarh-fort-of-kohoj/33',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://durgbharari.in/kohoj/', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    text: 'Trekkers have to bring their own food.'
-    textMr: 'जेवणाची सोय स्वतःच करावी लागते.'
-    textHi: 'खाने की व्यवस्था खुद करनी पड़ती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=kohoj-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort; the Shiva temple barely holds two people.'
-    textMr: 'गडावर राहण्याची सोय नाही; शंकराच्या मंदिरात जेमतेम दोन जण मावतात.'
-    textHi: 'गड पर ठहरने की व्यवस्था नहीं; शंकर मंदिर में मुश्किल से दो लोग समाते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=kohoj-fort', checked: '2026-12-24' }
-reach:
-  - by: 'jeep'
-    text: 'Rickshaws run from Mastan Naka in Manor to Vaghote and to Nane.'
-    textMr: 'मनोरच्या मस्तान नाक्यावरून वाघोटे आणि नाणेसाठी रिक्षा मिळतात.'
-    textHi: 'मनोर के मस्तान नाके से वाघोटे और नाणे के लिए रिक्शा मिलते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/kohoj/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Manor is 90 km from Mumbai on the Ahmedabad highway; Vaghote is on the Manor-Wada road and the Nane turn-off is 3 km from Manor.'
-    textMr: 'मनोर मुंबई-अहमदाबाद महामार्गावर मुंबईपासून 90 किमी; वाघोटे मनोर-वाडा रस्त्यावर आहे आणि नाणे फाटा मनोरपासून 3 किमीवर.'
-    textHi: 'मनोर मुंबई-अहमदाबाद राजमार्ग पर मुंबई से 90 किमी; वाघोटे मनोर-वाडा सड़क पर है और नाणे फाटा मनोर से 3 किमी पर.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Palghar on the Western Railway is the station for Kohoj.'
-    textMr: 'कोहोजसाठी पश्चिम रेल्वेवरील पालघर हे स्थानक आहे.'
-    textHi: 'कोहोज के लिए पश्चिम रेलवे का पालघर स्टेशन है.'
-    sources:
-      - { url: 'https://durgbharari.in/kohoj/', checked: '2026-12-24' }
-walk:
-  - hours: [3, 3]
-    covers: 'one way'
-    text: 'Nane to the fort, 3 hours.'
-    textMr: 'नाणे ते गड, 3 तास.'
-    textHi: 'नाणे से गड, 3 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz in Marathi and the district tourism page say the pillared tanks have drinking water until March. Trekshitiz in English and Mumbai Trekkers say they have water all year.'
-    textMr: 'ट्रेकक्षितिजचे मराठी पान आणि जिल्हा पर्यटनाच्या पानानुसार खांब टाक्यांत मार्चपर्यंत पिण्याचे पाणी असते. ट्रेकक्षितिजचे इंग्रजी पान आणि मुंबई ट्रेकर्सनुसार तिथे बारमाही पाणी असते.'
-    textHi: 'ट्रेकक्षितिज के मराठी पेज और ज़िला पर्यटन के पेज के अनुसार खंभों वाली टंकियों में मार्च तक पीने का पानी रहता है. ट्रेकक्षितिज के अंग्रेज़ी पेज और मुंबई ट्रेकर्स के अनुसार वहाँ साल भर पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=kohoj-fort', checked: '2026-12-24' }
-  - about: 'walk'
-    text: 'Vaghote to the fort: 3 hours on Trekshitiz (Marathi), about 2 hours on its English page and Durgbharari, 3.5 to 4 hours up on Mumbai Trekkers'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=kohoj-fort', checked: '2026-12-24' }
-      - { url: 'https://www.mumbaitrekkers.com/archive-1/kohoj', checked: '2026-12-24' }
-notFound: ['rope', 'access', 'food base', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kohoj-fort'
+    quote: 'In 16th century, Portuguese captured this fort from the King of Gujarat. They constructed fortifications and bastions on this fort'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort'
+    quote: १६ व्या शतकाच्या सुरुवातीला पोर्तुगीजांनी गुजरातच्या राजाकडून हा प्रदेश जिंकून घेतला व या गडावर तट बुरूज चढवले
+'Water / On the way, none':
+  - url: 'https://durgbharari.in/kohoj/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort'
+    checked: '2026-12-24'
+Guide / Needed:
+  - url: 'https://www.pleasantpalghar.com/places/kohojgarh-fort-of-kohoj/33'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kohoj/'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kohoj-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kohoj-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://durgbharari.in/kohoj/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://durgbharari.in/kohoj/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kohoj-fort'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kohoj-fort'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kohoj-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kohoj-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.mumbaitrekkers.com/archive-1/kohoj'
+    checked: '2026-12-24'

@@ -1,0 +1,12 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Naneghat Junnar Pune (1) 12.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Naneghat_Junnar_Pune_%281%29_12.jpg/1280px-Naneghat_Junnar_Pune_%281%29_12.jpg"
+  width: 1280
+  height: 853
+  credit: "Nikhil More"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Naneghat_Junnar_Pune_(1)_12.jpg"
+  taken: "2020-10"

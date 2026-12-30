@@ -1,0 +1,60 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.58964, 73.64925],
+  "osm": "node/5549544321"
+ },
+ "around": {
+  "village": {
+   "name": "Ambewadi",
+   "mr": null,
+   "m": 3140,
+   "dir": "NE"
+  },
+  "pathsKm": 36.8,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Igatpuri",
+   "mr": "इगतपुरी",
+   "hi": "इगतपुरी",
+   "osm": "node/4763212767",
+   "km": 15
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 64
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.64925, 19.58936],
+   "ele": 1494,
+   "match": "wikidata"
+  },
+  "ways": [
+   "ambewadi",
+   "ambewadi-2",
+   "ghatghar"
+  ],
+  "flags": [
+   {
+    "reason": "ele-mismatch",
+    "srtm": 1339,
+    "osm": 1494
+   }
+  ]
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Igatpuri Subdistrict",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Ambewadi"
+ }
+}

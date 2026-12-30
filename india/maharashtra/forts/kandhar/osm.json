@@ -1,0 +1,85 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Navrangpura",
+   "mr": null,
+   "m": 800,
+   "dir": "N"
+  },
+  "bus": {
+   "name": "Kandhar Bus Stop",
+   "mr": null,
+   "m": 1940,
+   "dir": "W"
+  },
+  "pathsKm": 0.6,
+  "outline": [
+   [77.20098, 18.87481],
+   [77.20116, 18.87484],
+   [77.20138, 18.87481],
+   [77.20166, 18.87478],
+   [77.20175, 18.87457],
+   [77.20206, 18.87454],
+   [77.20234, 18.87457],
+   [77.20244, 18.87425],
+   [77.2025, 18.87407],
+   [77.20256, 18.87366],
+   [77.20256, 18.87331],
+   [77.2026, 18.87296],
+   [77.20262, 18.87281],
+   [77.20237, 18.87266],
+   [77.20213, 18.8726],
+   [77.20194, 18.87252],
+   [77.2016, 18.87246],
+   [77.20151, 18.87266],
+   [77.20132, 18.87296],
+   [77.20107, 18.87319],
+   [77.20098, 18.87354],
+   [77.20093, 18.87401],
+   [77.20085, 18.87442],
+   [77.2009, 18.87463],
+   [77.20098, 18.87481]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Wanegaon",
+   "osm": "node/6282564761",
+   "km": 33
+  },
+  "airport": {
+   "name": "Shri Guru Gobind Singh Ji Airport",
+   "iata": "NDC",
+   "osm": "way/110356237",
+   "km": 37
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [77.20166, 18.87358],
+   "ele": 413,
+   "match": "pin"
+  },
+  "ways": [
+   "kandhar"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Kandhar",
+  "postcode": "431714",
+  "state": "Maharashtra",
+  "state_district": "Nanded District",
+  "town": "Kandhar"
+ }
+}

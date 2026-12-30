@@ -1,101 +1,59 @@
-water:
-  - at: 'way'
-    text: "The old cistern called Jorache Pani, just before Bahirichi Ghumti, has drinkable water; it is about 7 hours' walk from Dhavale."
-    textMr: "बहिरीच्या घुमटीच्या थोडे आधी असलेल्या 'जोरचे पाणी' या जुन्या टाक्यात पिण्यायोग्य पाणी आहे; ढवळेपासून ते सुमारे 7 तासांच्या चालीवर आहे."
-    textHi: "बहिरीची घुमटी से थोड़ा पहले 'जोरचे पाणी' नाम की पुरानी टंकी में पीने लायक पानी है; ढवळे से वह लगभग 7 घंटे की पैदल दूरी पर है."
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandragad-to-arthur-seat-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=chandragad-to-arthur-seat-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://prasadpardeshi23.blogspot.com/2011/01/chandragad-to-arthurs-seat.html',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: 'From Poladpur on the Mumbai-Goa highway take the Mahabaleshwar road 8 km to Kapade junction; Dhavale is 18 km from the junction.'
-    textMr: 'मुंबई-गोवा महामार्गावरील पोलादपूरहून महाबळेश्वर रस्त्याने 8 किमीवर कापडे फाटा आहे; फाट्यापासून ढवळे गाव 18 किमी आहे.'
-    textHi: 'मुंबई-गोवा राजमार्ग के पोलादपुर से महाबळेश्वर सड़क पर 8 किमी पर कापडे फाटा है; फाटे से ढवळे गाँव 18 किमी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandragad-to-arthur-seat-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'water'
-    text: 'Water on Chandragad, on the way: the Marathi Trekshitiz page says the cisterns there are dry or hold bad water; the English page and a 2011 blog say one cistern has drinkable water'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandragad-to-arthur-seat-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=chandragad-to-arthur-seat-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://prasadpardeshi23.blogspot.com/2011/01/chandragad-to-arthurs-seat.html',
-          checked: '2026-12-24'
-        }
-  - about: 'walk'
-    text: "Dhavale by Chandragad to Arthur's Seat, one way: Trekshitiz says about 10 to 11 hours (1 to 2 hours either way by group); an operator says 8 hours and a 2011 blog 9 hours"
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandragad-to-arthur-seat-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=chandragad-to-arthur-seat-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://explorersgroup.in/package/chandragad-to-arthur-seat-trek/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://prasadpardeshi23.blogspot.com/2011/01/chandragad-to-arthurs-seat.html',
-          checked: '2026-12-24'
-        }
-  - about: 'months'
-    text: 'A page says: September to March.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandragad-to-arthur-seat-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=chandragad-to-arthur-seat-fort',
-          checked: '2026-12-24'
-        }
-  - about: 'rope'
-    text: 'A page says: A 50 or 100 ft rope is advised for safety on the one small and one large rock patch; both are easy and need no climbing gear.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandragad-to-arthur-seat-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=chandragad-to-arthur-seat-fort',
-          checked: '2026-12-24'
-        }
-  - about: 'guide'
-    text: 'A page says: A guide from Dhavale is needed, as the path is little used; guides often come only as far as Jorache Pani and charge more to go on.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandragad-to-arthur-seat-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=chandragad-to-arthur-seat-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://prasadpardeshi23.blogspot.com/2011/01/chandragad-to-arthurs-seat.html',
-          checked: '2026-12-24'
-        }
-notFound: ['water top', 'access', 'food', 'stay', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+district:
+  - note: "Arthur's Seat is a Mahabaleshwar point, but OSM's district line puts the viewpoint in Poladpur taluka, and Dhavale and the whole climb below it lie in Raigad too"
+Water / On the way:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandragad-to-arthur-seat-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=chandragad-to-arthur-seat-fort'
+    checked: '2026-12-24'
+  - url: 'https://prasadpardeshi23.blogspot.com/2011/01/chandragad-to-arthurs-seat.html'
+    checked: '2026-12-24'
+Best months:
+  - note: 'The one source with a season says "Except Monsoon Months", which gives no months to show'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandragad-to-arthur-seat-fort'
+    checked: '2026-12-24'
+Ways up / Dhavale / Time shown:
+  - url: 'https://explorersgroup.in/package/chandragad-to-arthur-seat-trek/'
+    checked: '2026-11-29'
+  - url: 'https://prasadpardeshi23.blogspot.com/2011/01/chandragad-to-arthurs-seat.html'
+    checked: '2026-11-29'
+  - note: 'Both time the walk one way, Dhavale by Chandragad to Arthur''s Seat: "Eight Hours Walk (One Side Only)" and "a wonderful trek of 9 hours"'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandragad-to-arthur-seat-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=chandragad-to-arthur-seat-fort'
+    checked: '2026-12-24'
+  - url: 'https://prasadpardeshi23.blogspot.com/2011/01/chandragad-to-arthurs-seat.html'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandragad-to-arthur-seat-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=chandragad-to-arthur-seat-fort'
+    checked: '2026-12-24'
+  - url: 'https://explorersgroup.in/package/chandragad-to-arthur-seat-trek/'
+    checked: '2026-12-24'
+  - url: 'https://prasadpardeshi23.blogspot.com/2011/01/chandragad-to-arthurs-seat.html'
+    checked: '2026-12-24'
+Where sources disagree / Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandragad-to-arthur-seat-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=chandragad-to-arthur-seat-fort'
+    checked: '2026-12-24'
+Where sources disagree / Rope:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandragad-to-arthur-seat-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=chandragad-to-arthur-seat-fort'
+    checked: '2026-12-24'
+Where sources disagree / Guide:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=chandragad-to-arthur-seat-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=chandragad-to-arthur-seat-fort'
+    checked: '2026-12-24'
+  - url: 'https://prasadpardeshi23.blogspot.com/2011/01/chandragad-to-arthurs-seat.html'
+    checked: '2026-12-24'
+place.yaml / location:
+  - note: "OSM's Arthur's Seat viewpoint, where the walk from Dhavale tops out on the Mahabaleshwar plateau"
+place.yaml / summit:
+  - note: 'The viewpoint is the top: the walk ends there, not on higher ground behind it'

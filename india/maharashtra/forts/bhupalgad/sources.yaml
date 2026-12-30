@@ -1,89 +1,47 @@
-short:
-  water:
-    text: 'Drinking water tank on top, all year'
-    textMr: 'गडावर बारमाही पिण्याचे पाणी'
-    textHi: 'किले पर साल भर पीने का पानी'
-  reach:
-    text: 'ST bus from Vita to Banurgad'
-    textMr: 'विट्याहून बाणूरगडावर एसटी'
-    textHi: 'विटा से बाणूरगढ़ तक एसटी'
-water:
-  - at: 'top'
-    text: 'A cistern on the fort holds drinking water all year.'
-    textMr: 'गडावर बारमाही पिण्याच्या पाण्याचे टाके आहे.'
-    textHi: 'किले पर साल भर पीने के पानी की टंकी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhupalgad', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort; bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही; स्वतः करावी.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं है; अपना इंतज़ाम खुद करें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhupalgad', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'From Karad go 42 km to Vita, 22 km on to Khanapur and 12 km to the Palshi turn; a car reaches the Mahadev temple on the fort.'
-    textMr: 'कराडहून 42 किमी विटा, पुढे 22 किमी खानापूर आणि 12 किमी पळशी फाटा; गडावरील महादेव मंदिरापर्यंत गाडी जाते.'
-    textHi: 'कराड से 42 किमी विटा, आगे 22 किमी खानापुर और 12 किमी पलशी मोड़; किले के महादेव मंदिर तक गाड़ी जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhupalgad', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhupalgad', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'ST buses run from Vita straight to Banurgad, and one bus a day comes direct from Tasgaon.'
-    textMr: 'विटा येथून थेट बाणूरगडावर एसटी बस आहेत, आणि तासगावहून दिवसातून एकदा थेट एसटी आहे.'
-    textHi: 'विटा से सीधे बाणूरगढ़ के लिए एसटी बसें हैं, और तासगाँव से दिन में एक सीधी एसटी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.5, 0.75]
-    covers: 'one way'
-    text: 'From Banur village the walk up to the fort takes half to three quarters of an hour.'
-    textMr: 'बाणूर गावातून किल्ल्यावर चालत जाण्यास अर्धा ते पाऊण तास लागतो.'
-    textHi: 'बाणूर गाँव से किले तक पैदल आधा से पौन घंटा लगता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'stay'
-    text: 'The Marathi page of Trekshitiz says you can stay in the Mahadev temple grounds on the fort. Its English page says there is no place to stay.'
-    textMr: 'ट्रेकक्षितिजच्या मराठी पानानुसार गडावरील महादेव मंदिराच्या आवारात राहता येते. त्यांच्या इंग्रजी पानानुसार राहण्याची सोय नाही.'
-    textHi: 'ट्रेकक्षितिज के मराठी पन्ने के अनुसार किले पर महादेव मंदिर के परिसर में ठहरा जा सकता है. उसके अंग्रेज़ी पन्ने के अनुसार ठहरने की जगह नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=bhupalgad', checked: '2026-12-24' }
-notFound:
-  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://mr.wikipedia.org/wiki/भूपाळगड'
+    quote: छत्रपती शिवरायानी मांजऱ्यानजीकच्या पर्वतावर एक मजबूत किल्ला बांधून त्यास भूपाळगड नाव दिले
+  - url: 'https://durgbharari.in/bhupalgad/'
+    quote: Bhupalgad is a historical fort from Shivaji
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bhupalgad'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bhupalgad'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bhupalgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bhupalgad'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bhupalgad%20(Banurgad)-fort'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhupalgad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bhupalgad'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'the walled temple compound; OSM''s "Bhupalgad" peak is another plateau, 2.3 km off'

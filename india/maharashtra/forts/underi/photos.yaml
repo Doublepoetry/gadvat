@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Cannons at Underi fort 12.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cannons_at_Underi_fort_12.jpg/1280px-Cannons_at_Underi_fort_12.jpg"
+  width: 1280
+  height: 1707
+  credit: "Pratishkhedekar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Cannons_at_Underi_fort_12.jpg"
+  taken: "2013-12"
+- file: "Cannons at Underi fort 01.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Cannons_at_Underi_fort_01.jpg/1280px-Cannons_at_Underi_fort_01.jpg"
+  width: 1280
+  height: 960
+  credit: "Pratishkhedekar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Cannons_at_Underi_fort_01.jpg"
+  taken: "2013-12"
+- file: "Cannons at Underi fort 10.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Cannons_at_Underi_fort_10.jpg/1280px-Cannons_at_Underi_fort_10.jpg"
+  width: 1280
+  height: 1707
+  credit: "Pratishkhedekar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Cannons_at_Underi_fort_10.jpg"
+  taken: "2013-12"
+- file: "Cannons at Underi fort 13.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Cannons_at_Underi_fort_13.jpg/1280px-Cannons_at_Underi_fort_13.jpg"
+  width: 1280
+  height: 1707
+  credit: "Pratishkhedekar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Cannons_at_Underi_fort_13.jpg"
+  taken: "2013-12"
+- file: "Cannons at Underi fort 03.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Cannons_at_Underi_fort_03.jpg/1280px-Cannons_at_Underi_fort_03.jpg"
+  width: 1280
+  height: 1707
+  credit: "Pratishkhedekar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Cannons_at_Underi_fort_03.jpg"
+  taken: "2013-12"

@@ -1,0 +1,4 @@
+# How this way is put together, by hand. The trail job reads it and writes korlai.geojson.
+# OSM's path from the end of the village road up the east side of the ridge to the citadel gate
+id: korlai
+osm: ['way/368820382']

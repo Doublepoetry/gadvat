@@ -1,0 +1,49 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Narayanpur",
+     "mr": "नारायणपूर",
+     "ll": [73.98436, 18.28111],
+     "ele": 1215,
+     "away": 2480
+    },
+    "km": 0.7,
+    "climb": 140,
+    "min": 20,
+    "grade": "easy",
+    "roadNearTop": false,
+    "profile": [ 1215, 1190, 1198, 1213, 1188, 1217, 1237, 1323, 1323 ],
+    "toTop": [
+     [73.98871, 18.28295],
+     [73.98859, 18.28438]
+    ],
+    "bus": {
+     "name": "Prati Balaji Mandir (Ketkawale)",
+     "mr": null,
+     "km": 6.2
+    },
+    "rail": {
+     "name": "Phursungi",
+     "mr": null,
+     "km": 19.7
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.98436, 18.28111],
+     [73.9851, 18.28138],
+     [73.98579, 18.28201],
+     [73.98744, 18.28271],
+     [73.98823, 18.28241],
+     [73.98871, 18.28295]
+    ]
+   }
+  }
+ ]
+}

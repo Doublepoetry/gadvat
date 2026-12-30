@@ -1,108 +1,65 @@
-short:
-  water:
-    text: 'Fill up at the Waghoba temple hand pump'
-    textMr: 'वाघोबा मंदिरामागे हातपंपाचे पाणी'
-    textHi: 'वाघोबा मंदिर के पीछे हैंडपंप का पानी'
-  stay:
-    text: 'No stay on the fort'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
-  reach:
-    text: 'Bus from Palghar to Waghoba Khind'
-    textMr: 'पालघरहून वाघोबा खिंडीत बस'
-    textHi: 'पालघर से वाघोबा खिंड की बस'
-water:
-  - at: 'base'
-    text: 'A hand pump behind the Waghoba temple in the pass gives water before the climb.'
-    textMr: 'वाघोबा खिंडीतील वाघोबा मंदिरामागे हातपंप आहे; चढाईपूर्वी तिथे पाणी मिळते.'
-    textHi: 'वाघोबा खिंड के वाघोबा मंदिर के पीछे हैंडपंप है; चढ़ाई से पहले वहाँ पानी मिलता है.'
-    sources:
-      - { url: 'https://durgbharari.in/kaldurg/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    text: 'Trekkers have to bring their own food.'
-    textMr: 'जेवणाची सोय स्वतःच करावी लागते.'
-    textHi: 'खाने की व्यवस्था खुद करनी पड़ती है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=kaldurg-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=kaldurg-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'From Palghar take a bus going to Manor and get off at the Waghoba temple stop in Waghoba Khind.'
-    textMr: 'पालघरहून मनोरला जाणाऱ्या बसने वाघोबा खिंडीतील वाघोबा देवळाच्या थांब्यावर उतरावे.'
-    textHi: 'पालघर से मनोर जाने वाली बस से वाघोबा खिंड के वाघोबा मंदिर के स्टॉप पर उतरें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=kaldurg-fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Waghoba Khind is on the Palghar-Manor road, 7 km from Palghar station and 14 km from Manor on the Mumbai-Ahmedabad highway.'
-    textMr: 'वाघोबा खिंड पालघर-मनोर रस्त्यावर आहे: पालघर स्थानकापासून 7 किमी, मुंबई-अहमदाबाद महामार्गावरील मनोरपासून 14 किमी.'
-    textHi: 'वाघोबा खिंड पालघर-मनोर सड़क पर है: पालघर स्टेशन से 7 किमी, मुंबई-अहमदाबाद राजमार्ग के मनोर से 14 किमी.'
-    sources:
-      - { url: 'https://durgbharari.in/kaldurg/', checked: '2026-12-24' }
-station:
-  - text: 'Palghar on the Western Railway is the station for Kaldurg.'
-    textMr: 'काळदुर्गसाठी पश्चिम रेल्वेवरील पालघर हे स्थानक आहे.'
-    textHi: 'काळदुर्ग के लिए पश्चिम रेलवे का पालघर स्टेशन है.'
-    sources:
-      - { url: 'https://durgbharari.in/kaldurg/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [1.5, 2]
-    covers: 'one way'
-    text: 'Waghoba Khind to the top of the fort, 1.5 to 2 hours.'
-    textMr: 'वाघोबा खिंड ते गडमाथा, 1.5 ते 2 तास.'
-    textHi: 'वाघोबा खिंड से गडमाथा, 1.5 से 2 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/kaldurg/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=kaldurg-fort', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says a tank on the fort has drinking water all year. Durgbharari says there is no water on the fort and the cistern water is not drinkable.'
-    textMr: 'ट्रेकक्षितिजनुसार गडावरील एका टाक्यात वर्षभर पिण्याचे पाणी असते. दुर्गभरारीनुसार गडावर पाणी नाही आणि टाक्यातील पाणी पिण्यायोग्य नाही.'
-    textHi: 'ट्रेकक्षितिज के अनुसार गढ़ की एक टंकी में साल भर पीने का पानी रहता है. दुर्गभरारी के अनुसार गढ़ पर पानी नहीं है और टंकी का पानी पीने लायक नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/kaldurg/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/kaldurg/', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'Pudhari of 15 July 2026 says the Palghar sub-divisional magistrate banned entry to the waterfall at Waghoba Khind from 15 to 31 July 2026. That order has ended and names the waterfall, not the fort path; a similar order may come in another monsoon.'
-    textMr: 'पुढारीच्या 15 जुलै 2026 च्या बातमीनुसार पालघरच्या उपविभागीय दंडाधिकाऱ्यांनी वाघोबा खिंडीतील धबधब्यावर 15 ते 31 जुलै 2026 प्रवेशबंदी केली होती. तो आदेश संपला आहे आणि त्यात धबधब्याचे नाव आहे, गडाच्या वाटेचे नाही; पुढच्या पावसाळ्यात असा आदेश पुन्हा येऊ शकतो.'
-    textHi: 'पुढारी की 15 जुलाई 2026 की खबर के अनुसार पालघर के उपविभागीय दंडाधिकारी ने वाघोबा खिंड के झरने पर 15 से 31 जुलाई 2026 तक प्रवेश बंद किया था. वह आदेश खत्म हो चुका है और उसमें झरने का नाम है, किले के रास्ते का नहीं; आगे किसी बरसात में ऐसा आदेश फिर आ सकता है.'
-    sources:
-      - {
-          url: 'https://pudhari.news/maharashtra/palghar/palghar-imposes-tourist-ban-at-waterfalls-and-dam-during-monsoon-sb97',
-          checked: '2026-12-24'
-        }
-notFound: ['rope', 'guide', 'food base', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/kaldurg/'
+    quote: the fort belonging to the Bimb king of Mahim may have been built during his reign or earlier
+First line:
+  - url: 'https://durgbharari.in/kaldurg/'
+    quote: The top of the fort is square and has slopes on all four sides
+  - url: 'https://durgbharari.in/kaldurg/'
+    quote: a watchtower called Kaldurg was built near the confluence of the Surya and Vaitarna rivers in the Chahad ghat on the Palghar-Manor road
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort'
+    quote: गडमाथा म्हणजे चौकोनी आकाराचा कातळकडा आहे
+Water / At the base:
+  - url: 'https://durgbharari.in/kaldurg/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kaldurg-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kaldurg-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kaldurg-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/kaldurg/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://durgbharari.in/kaldurg/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kaldurg/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kaldurg-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kaldurg-fort'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kaldurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kaldurg/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kaldurg/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://pudhari.news/maharashtra/palghar/palghar-imposes-tourist-ban-at-waterfalls-and-dam-during-monsoon-sb97'
+    checked: '2026-12-24'
+place.yaml / startNames:
+  - note: the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kaldurg-fort'
+    quote: 'Taking ST to Manore, we get down at Waghoba temple. The small way to the right of the temple takes us to the fort.'
+  - url: 'https://durgbharari.in/kaldurg/'
+    quote: but we cross the 400 feet high hill up to Waghoba gorge by car.

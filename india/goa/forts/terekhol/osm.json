@@ -1,0 +1,96 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [15.72134, 73.6865],
+  "osm": "way/1157983652"
+ },
+ "around": {
+  "village": {
+   "name": "Tiracol",
+   "mr": null,
+   "m": 390,
+   "dir": "NE"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 720,
+   "dir": "E"
+  },
+  "pathsKm": 21.1,
+  "pathToTop": true,
+  "outline": [
+   [73.68623, 15.72124],
+   [73.68626, 15.72131],
+   [73.68629, 15.72132],
+   [73.68626, 15.7216],
+   [73.68635, 15.72157],
+   [73.68637, 15.72149],
+   [73.68665, 15.7215],
+   [73.68666, 15.72159],
+   [73.68674, 15.72155],
+   [73.68678, 15.72135],
+   [73.68682, 15.72135],
+   [73.68684, 15.72125],
+   [73.68672, 15.72128],
+   [73.68663, 15.72128],
+   [73.68662, 15.72125],
+   [73.68658, 15.72125],
+   [73.68656, 15.72128],
+   [73.68651, 15.72127],
+   [73.68649, 15.72124],
+   [73.68646, 15.72123],
+   [73.68645, 15.72124],
+   [73.68644, 15.72127],
+   [73.68633, 15.72127],
+   [73.68633, 15.72125],
+   [73.68623, 15.72124]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Pernem",
+   "mr": "पेडणे",
+   "hi": "पेडणे",
+   "osm": "node/2093284065",
+   "km": 14
+  },
+  "airport": {
+   "name": "Manohar International Airport",
+   "hi": "मनोहर अंतर्राष्ट्रीय हवाईअड्डा",
+   "iata": "GOX",
+   "osm": "way/952223958",
+   "km": 19
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.68623, 15.72162],
+   "ele": 29,
+   "match": "wikidata"
+  },
+  "ways": [
+   "tiracol"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-GA",
+  "country": "India",
+  "country_code": "in",
+  "county": "Pernem",
+  "postcode": "403524",
+  "road": "Mototrack",
+  "state": "Goa",
+  "state_district": "North Goa",
+  "suburb": "Arambol",
+  "tourism": "Fort Tiracol",
+  "village": "Querim"
+ }
+}

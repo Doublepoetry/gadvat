@@ -1,0 +1,49 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Worli Fort Mumbai.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Worli_Fort_Mumbai.jpg/1280px-Worli_Fort_Mumbai.jpg"
+  width: 1280
+  height: 901
+  credit: "Pradeep717"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Worli_Fort_Mumbai.jpg"
+- file: "'Worli Portuguese Fort' receiving a face-lift.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%27Worli_Portuguese_Fort%27_receiving_a_face-lift.JPG/1280px-%27Worli_Portuguese_Fort%27_receiving_a_face-lift.JPG"
+  width: 1280
+  height: 960
+  credit: "Rudolph.A.furtado"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:%27Worli_Portuguese_Fort%27_receiving_a_face-lift.JPG"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%27Worli_Portuguese_Fort%27_receiving_a_face-lift.JPG"
+- file: "Worli fort, 2013-10-06 15-43.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Worli_fort%2C_2013-10-06_15-43.jpg"
+  width: 1280
+  height: 960
+  credit: "User:Siddworli"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Worli_fort,_2013-10-06_15-43.jpg"
+- file: "Worli Fort..jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Worli_Fort..jpg/1280px-Worli_Fort..jpg"
+  width: 1280
+  height: 960
+  credit: "Rudolph.A.furtado"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Worli_Fort..jpg"
+  taken: "2011-07"
+- file: "Worli Fort Entrance.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Worli_Fort_Entrance.jpg/1280px-Worli_Fort_Entrance.jpg"
+  width: 1280
+  height: 590
+  credit: "Pradeep717"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Worli_Fort_Entrance.jpg"
+  taken: "2020-11"

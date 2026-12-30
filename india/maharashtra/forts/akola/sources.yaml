@@ -1,69 +1,36 @@
-short:
-  water:
-    text: 'No drinking water on the fort'
-    textMr: 'किल्ल्यावर पिण्याचे पाणी नाही'
-    textHi: 'किले पर पीने का पानी नहीं'
-  stay:
-    text: 'Hotels in Akola city'
-    textMr: 'अकोला शहरात हॉटेल'
-    textHi: 'अकोला शहर में होटल'
-  reach:
-    text: 'Bus or rickshaw from Akola station'
-    textMr: 'अकोला स्थानकावरून बस किंवा रिक्षा'
-    textHi: 'अकोला स्टेशन से बस या रिक्शा'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water on the fort.'
-    textMr: 'किल्ल्यावर पिण्याचे पाणी नाही.'
-    textHi: 'किले पर पीने का पानी नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=akola', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=akola', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Akola city has many places to eat.'
-    textMr: 'अकोला शहरात जेवणासाठी अनेक हॉटेले आहेत.'
-    textHi: 'अकोला शहर में खाने के लिए कई होटल हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=akola', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'Hotels in Akola city offer rooms.'
-    textMr: 'अकोला शहरातील हॉटेलांत राहण्याची सोय आहे.'
-    textHi: 'अकोला शहर के होटलों में ठहरने की व्यवस्था है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=akola', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'A rickshaw or a bus runs from Akola railway station to the fort.'
-    textMr: 'अकोला रेल्वे स्थानकापासून किल्ल्याकडे रिक्षा किंवा बसने जाता येते.'
-    textHi: 'अकोला रेलवे स्टेशन से किले तक रिक्शा या बस से जाया जा सकता है.'
-    sources:
-      - { url: 'https://durgbharari.in/akola/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Get down at the Old Akola police station; steps beside it go up to the bastion, opposite the Rajrajeshwar temple.'
-    textMr: 'जुने अकोला पोलिस स्टेशनजवळ उतरावे; त्याच्या बाजूच्या पायऱ्या बुरुजावर जातात, समोर राजराजेश्वर मंदिर आहे.'
-    textHi: 'पुराने अकोला पुलिस स्टेशन पर उतरें; उसके बगल की सीढ़ियाँ बुर्ज पर जाती हैं, सामने राजराजेश्वर मंदिर है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=akola', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/akola/', checked: '2026-12-24' }
-station:
-  - text: 'Akola station on the Mumbai to Nagpur line is 3 km from the fort.'
-    textMr: 'मुंबई-नागपूर लोहमार्गावरील अकोला स्थानक किल्ल्यापासून 3 किमीवर आहे.'
-    textHi: 'मुंबई-नागपुर रेलमार्ग का अकोला स्टेशन किले से 3 किमी दूर है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=akola', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/akola/', checked: '2026-12-24' }
-walk:
-  - hours: [0.17, 0.17]
-    covers: 'one way'
-    text: 'The steps up to the bastion take 10 minutes.'
-    textMr: 'पायऱ्यांनी बुरुजावर जाण्यास 10 मिनिटे लागतात.'
-    textHi: 'सीढ़ियों से बुर्ज तक पहुँचने में 10 मिनट लगते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=akola', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'food top', 'stay top', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/akola/'
+    quote: Abdul Latif completed the construction of the fort in 1698 under the supervision of Asad Khan
+  - url: 'https://durgbharari.in/akola/'
+    quote: 'In 1697, Asad Khan, the Diwan of Aurangzeb, received the Akola Village as an Award and he built strong fortifications'
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=akola'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=akola'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=akola'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=akola'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://durgbharari.in/akola/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=akola'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/akola/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=akola'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/akola/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=akola'
+    checked: '2026-12-24'

@@ -1,0 +1,59 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Garbut",
+   "mr": null,
+   "m": 310,
+   "dir": "W"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 4010,
+   "dir": "S"
+  },
+  "pathsKm": 88.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Bhivpuri Road",
+   "mr": "भिवपुरी रोड",
+   "hi": "भिवपुरी रोड",
+   "osm": "node/1078211630",
+   "km": 5
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 24
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.28917, 18.98443],
+   "ele": 701,
+   "match": "pin"
+  },
+  "ways": [
+   "diksal"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Khalapur Taluka",
+  "hamlet": "Garbut",
+  "postcode": "410102",
+  "road": "Tokhar Vaat",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "tourism": "Garbut Point"
+ }
+}

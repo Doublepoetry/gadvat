@@ -1,0 +1,22 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Thoseghar Waterfalls - Satara, Pune.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/7/79/Thoseghar_Waterfalls_-_Satara%2C_Pune.jpg"
+  width: 1280
+  height: 960
+  credit: "Challiyan at Malayalam Wikipedia"
+  license: "CC BY-SA 2.5"
+  licenseCode: "cc-by-sa-2.5"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.5"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Thoseghar_Waterfalls_-_Satara,_Pune.jpg"
+  taken: "2007-11"
+- file: "Thoseghar Falls1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Thoseghar_Falls1.jpg/1280px-Thoseghar_Falls1.jpg"
+  width: 1280
+  height: 829
+  credit: "Neha173"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Thoseghar_Falls1.jpg"
+  taken: "2013-09"

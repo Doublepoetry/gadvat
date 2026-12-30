@@ -1,46 +1,28 @@
-short:
-  water:
-    text: 'A well inside the fort'
-    textMr: 'किल्ल्यात एक विहीर'
-    textHi: 'किले के अंदर एक कुआँ'
-  reach:
-    text: 'BEST bus from Dadar to Worli Koliwada'
-    textMr: 'दादरहून वरळी कोळीवाड्याला बेस्ट बस'
-    textHi: 'दादर से वरली कोलीवाडा तक बेस्ट बस'
-water:
-  - at: 'top'
-    text: 'There is a well inside the fort.'
-    textMr: 'किल्ल्याच्या आत एक विहीर आहे.'
-    textHi: 'किले के अंदर एक कुआँ है.'
-    sources:
-      - { url: 'https://durgbharari.in/worli/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Worli', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'BEST bus 169 or 56 from Dadar goes to Worli Koliwada; get down at the last stop.'
-    textMr: 'दादरहून बेस्टची 169 किंवा 56 क्रमांकाची बस वरळी कोळीवाड्यात जाते; शेवटच्या थांब्यावर उतरावे.'
-    textHi: 'दादर से बेस्ट की 169 या 56 नंबर की बस वरली कोलीवाडा जाती है; आख़िरी स्टॉप पर उतरें.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Worli', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Worli', checked: '2026-12-24' }
-walk:
-  - hours: [0.17, 0.17]
-    covers: 'one way'
-    text: 'From the bus stop in Worli Koliwada it is a 10 minute walk through the fishing colony lane to the fort.'
-    textMr: 'वरळी कोळीवाड्यातील बस थांब्यापासून मच्छिमार वसाहतीच्या गल्लीतून किल्ल्यापर्यंत 10 मिनिटे चालावे लागते.'
-    textHi: 'वरली कोलीवाडा के बस स्टॉप से मछुआरों की बस्ती की गली से किले तक 10 मिनट पैदल.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Worli', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/worli/', checked: '2026-12-24' }
-  - hours: [0.5, 0.5]
-    covers: 'whole route'
-    text: 'The fort is small; seeing all of it takes about half an hour.'
-    textMr: 'किल्ला लहान आहे; पूर्ण पाहायला सुमारे अर्धा तास लागतो.'
-    textHi: 'किला छोटा है; पूरा देखने में लगभग आधा घंटा लगता है.'
-    sources:
-      - { url: 'https://durgbharari.in/worli/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Worli', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'food', 'stay', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+History:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=worli-fort'
+    quote: वरळी बेटाच्या भूशिरावर असलेल्या छोट्याश्या टेकडीवर इंग्रजांनी
+Water / On top:
+  - url: 'https://durgbharari.in/worli/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Worli'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Worli'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Worli'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Worli'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/worli/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://durgbharari.in/worli/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Worli'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'

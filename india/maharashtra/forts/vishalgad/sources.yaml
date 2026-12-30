@@ -1,128 +1,63 @@
-short:
-  water:
-    text: 'Drinking water tank by temple on top'
-    textMr: 'गडावर मंदिरासमोर पिण्यायोग्य टाके'
-    textHi: 'मंदिर के सामने टंकी में पीने का पानी'
-  stay:
-    text: 'School in Gajapur, 3 km away'
-    textMr: '3 किमीवरील गजापूरच्या शाळेत'
-    textHi: '3 किमी दूर गजापूर के विद्यालय में'
-  reach:
-    text: 'ST bus from Kolhapur to Vishalgad'
-    textMr: 'कोल्हापूरहून विशाळगडला एसटी'
-    textHi: 'कोल्हापुर से विशाळगड तक एसटी'
-water:
-  - at: 'top'
-    text: 'Water is available on the fort; the rock-cut tank in front of the Amruteshwar temple is drinkable.'
-    textMr: 'गडावर पाण्याची व्यवस्था आहे; अमृतेश्वर मंदिरासमोरील खडकात खोदलेल्या टाक्याचे पाणी पिण्यायोग्य आहे.'
-    textHi: 'गढ़ पर पानी की व्यवस्था है; अमृतेश्वर मंदिर के सामने चट्टान में खुदी टंकी का पानी पीने लायक है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vishalgad/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    text: 'Food is available on the fort.'
-    textMr: 'गडावर जेवणाची व्यवस्था आहे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vishalgad/', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'Those not staying on the fort can be put up in the school at Gajapur (3 km) or at Pandharpani (15 km).'
-    textMr: 'गडावर न राहणाऱ्यांची सोय गजापूर (3 किमी) येथील शाळेत किंवा पांढरपाणी (15 किमी) येथे होऊ शकते.'
-    textHi: 'गढ़ पर न रुकने वालों की व्यवस्था गजापूर (3 किमी) के विद्यालय में या पांढरपाणी (15 किमी) में हो सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'Many state transport buses run from Kolhapur bus stand to Vishalgad; buses also come from Malkapur by Gajapur to the foot.'
-    textMr: 'कोल्हापूर बस स्थानकातून विशाळगडला भरपूर एसटी बस आहेत; मलकापूरहून गजापूरमार्गेही बस पायथ्याशी येते.'
-    textHi: 'कोल्हापुर बस अड्डे से विशाळगड के लिए बहुत एसटी बसें हैं; मलकापूर से गजापूर होकर भी बस तलहटी तक आती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vishalgad/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Kolhapur to Vishalgad is 80 km: by Malkapur, Pandharpani (Pavankhind), Bhattali and Gajapur, or by Malkapur, Amba and Gajapur.'
-    textMr: 'कोल्हापूर ते विशाळगड 80 किमी: मलकापूर, पांढरपाणी (पावनखिंड), भाततळी, गजापूरमार्गे किंवा मलकापूर, अंबा, गजापूरमार्गे.'
-    textHi: 'कोल्हापुर से विशाळगड 80 किमी: मलकापूर, पांढरपाणी (पावनखिंड), भाततळी, गजापूर होकर या मलकापूर, अंबा, गजापूर होकर.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.25, 0.5]
-    covers: 'one way'
-    text: 'From the parking area at the foot to the fort, 15 to 30 minutes; the straight way climbs fixed ladders, the path to the right winds to the main gate.'
-    textMr: 'पायथ्याच्या वाहनतळापासून गडावर 15 ते 30 मिनिटे; सरळ वाट बसवलेल्या शिड्यांनी चढते, उजवीकडची वाट वळसा घेऊन मुख्य दरवाजाकडे जाते.'
-    textHi: 'तलहटी के वाहन स्थल से गढ़ पर 15 से 30 मिनट; सीधा रास्ता लगी हुई सीढ़ियों से चढ़ता है, दाईं ओर का रास्ता घूमकर मुख्य दरवाजे तक जाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vishalgad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/vishalgad/', checked: '2026-12-24' }
-  - hours: [2.5, 2.5]
-    covers: 'one way'
-    text: 'From Machal village in the Konkan up through the Konkan Darwaja, a longer and steeper climb of about 2.5 hours.'
-    textMr: 'कोकणातील माचाळ गावातून कोकण दरवाजामार्गे, लांब आणि जास्त चढाची वाट, सुमारे 2.5 तास.'
-    textHi: 'कोंकण के माचाळ गाँव से कोंकण दरवाजे होकर, लंबा और ज़्यादा खड़ा रास्ता, लगभग 2.5 घंटे.'
-    sources:
-      - { url: 'https://durgbharari.in/vishalgad/', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'Pudhari and Saamana report different hours after the violence of July 2024, when the fort was shut for about six months. A temporary order reported on 7 January 2025 gave 10 am to 5 pm; a report of 9 June 2025 gives 9 am to 5 pm, with police checking every vehicle. The hours today are not known.'
-    textMr: 'जुलै 2024 च्या हिंसाचारानंतर गड सुमारे सहा महिने बंद होता, आणि त्यानंतरच्या पुढारी आणि सामनाच्या बातम्यांत वेळा वेगळ्या आहेत. 7 जानेवारी 2025 च्या बातमीतील तात्पुरत्या आदेशानुसार सकाळी 10 ते संध्याकाळी 5, तर 9 जून 2025 च्या बातमीनुसार सकाळी 9 ते संध्याकाळी 5, आणि पोलीस प्रत्येक गाडी तपासतात. आजच्या वेळा माहीत नाहीत.'
-    textHi: 'जुलाई 2024 की हिंसा के बाद किला लगभग छह महीने बंद था, और उसके बाद की पुढारी और सामना की ख़बरों में समय अलग-अलग है. 7 जनवरी 2025 की ख़बर के अस्थायी आदेश में सुबह 10 से शाम 5, जबकि 9 जून 2025 की ख़बर में सुबह 9 से शाम 5, और पुलिस हर गाड़ी की जाँच करती है. आज का समय मालूम नहीं है.'
-    sources:
-      - {
-          url: 'https://pudhari.news/maharashtra/kolhapur/vishalgad-fort-open-for-tourists-in-kolhapur',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.saamana.com/crowd-of-tourists-and-devotees-at-vishalgad-fort/',
-          checked: '2026-12-24'
-        }
-  - about: 'stay'
-    text: 'Trekshitiz and Durgbharari name hotels and temples to stay in on the fort. The reopening order of January 2025, reported by Pudhari, let nobody up after 5 pm and allowed no night stay.'
-    textMr: 'ट्रेकक्षितिज आणि दुर्गभरारी गडावर राहण्यासाठी हॉटेल आणि मंदिरे सांगतात. पुढारीच्या बातमीनुसार जानेवारी 2025 मध्ये गड पुन्हा उघडण्याच्या आदेशात संध्याकाळी 5 नंतर वर जाण्यास आणि रात्री मुक्कामास मनाई होती.'
-    textHi: 'ट्रेकक्षितिज और दुर्गभरारी किले पर ठहरने के लिए होटल और मंदिर बताते हैं. पुढारी की ख़बर के अनुसार जनवरी 2025 में किला फिर खोलने के आदेश में शाम 5 बजे के बाद ऊपर जाना और रात में रुकना मना था.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://pudhari.news/maharashtra/kolhapur/vishalgad-fort-open-for-tourists-in-kolhapur',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'rope', 'guide', 'food base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/vishalgad/'
+    quote: 'The construction of Vishalgad is attributed to Shilahara King Marsinha in 1058 CE, though some historians believe that Shilahara King Bhoj II (1175–1212 CE) built this fort'
+  - url: 'https://en.wikipedia.org/wiki/Vishalgad'
+    quote: The fort was built by the last Shilahara dynasty ruler Bhoja II between 1178 and 1209 CE
+First line:
+  - url: 'https://durgbharari.in/vishalgad/'
+    quote: 'To protect the Anuskura Ghat and Amba Ghat, which connected the ports in Konkan with the markets on the plateau'
+  - url: 'https://durgbharari.in/vishalgad/'
+    quote: 'Shivaji Maharaj broke out of the Panhala siege and, after the heroic stand of Baji Prabhu Deshpande at Pavan Khind, reached Vishalgad'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vishalgad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vishalgad/'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vishalgad/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vishalgad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vishalgad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://durgbharari.in/vishalgad/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Vishalgad-fort'
+Where sources disagree / Rules and closures:
+  - url: 'https://pudhari.news/maharashtra/kolhapur/vishalgad-fort-open-for-tourists-in-kolhapur'
+    checked: '2026-12-24'
+  - url: 'https://www.saamana.com/crowd-of-tourists-and-devotees-at-vishalgad-fort/'
+    checked: '2026-12-24'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Vishalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://pudhari.news/maharashtra/kolhapur/vishalgad-fort-open-for-tourists-in-kolhapur'
+    checked: '2026-12-24'

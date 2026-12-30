@@ -1,0 +1,75 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Methgar Killa",
+   "mr": null,
+   "m": 1260,
+   "dir": "S"
+  },
+  "bus": {
+   "name": "బస్టేషన్",
+   "mr": "त्र्यंबक",
+   "m": 2300,
+   "dir": "N"
+  },
+  "onFort": [
+   {
+    "name": "Durg Bhandar",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.52127, 19.91444]
+   },
+   {
+    "name": "Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.52598, 19.91167]
+   },
+   {
+    "name": "Gomukh Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.51805, 19.91563]
+   }
+  ],
+  "pathsKm": 38.5
+ },
+ "nearest": {
+  "station": {
+   "name": "Padli",
+   "osm": "node/2520350322",
+   "km": 20
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 45
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.52499, 19.91352],
+   "ele": 1052,
+   "match": "pin"
+  },
+  "ways": [
+   "trimbak"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Trimbakeshwar Subdistrict",
+  "hamlet": "Vinayak Met",
+  "historic": "Brahmagiri",
+  "postcode": "422212",
+  "road": "Durg bhandar",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "town": "Trimbak"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.37348, 74.10931],
+  "osm": "node/8076578586"
+ },
+ "around": {
+  "onFort": [
+   {
+    "name": "Cave",
+    "mr": null,
+    "kind": "Cave",
+    "ll": [74.11408, 20.3745]
+   }
+  ],
+  "pathsKm": 13.1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Lasalgaon",
+   "osm": "node/3655333654",
+   "km": 27
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 35
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.10931, 20.3732],
+   "ele": 1150,
+   "match": "name"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Deola Taluka",
+  "road": "Kanchan fort",
+  "state": "Maharashtra",
+  "state_district": "Nashik District"
+ }
+}

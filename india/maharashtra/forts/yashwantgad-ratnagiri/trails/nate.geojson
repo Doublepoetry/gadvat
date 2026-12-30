@@ -1,0 +1,36 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Nate",
+     "mr": null,
+     "ll": [73.35739, 16.63209],
+     "ele": 45,
+     "away": 540
+    },
+    "km": 0.1,
+    "climb": 4,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 45, 48, 49 ],
+    "bus": {
+     "name": "Nate",
+     "mr": null,
+     "km": 0.7
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.35739, 16.63209],
+     [73.3568, 16.63095]
+    ]
+   }
+  }
+ ]
+}

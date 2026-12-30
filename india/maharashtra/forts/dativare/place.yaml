@@ -1,0 +1,9 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '047'
+kind: 'fort'
+notable: false
+location: [19.51417, 72.77222]
+locationAccuracy: 'approx'
+wikidata: 'Q13117922'
+wikipedia: 'https://en.wikipedia.org/wiki/Dativare_fort'
+skipRoutesAt: [[19.51418, 72.77229]]

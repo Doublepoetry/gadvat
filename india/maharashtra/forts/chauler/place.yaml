@@ -1,0 +1,9 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '044'
+kind: 'fort'
+notable: false
+location: [20.57515, 74.09993]
+locationAccuracy: 'close'
+wikidata: 'Q13117230'
+wikipedia: 'https://en.wikipedia.org/wiki/Chauler_Fort'
+startNames: [[null, 'Wadi Chaulher', 'वाडी चौल्हेर']]

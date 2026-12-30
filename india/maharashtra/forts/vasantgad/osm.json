@@ -1,0 +1,39 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "pathsKm": 2.8,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Shirvade",
+   "osm": "node/654165845",
+   "km": 7
+  },
+  "airport": {
+   "name": "Kolhapur Airport",
+   "iata": "KLH",
+   "osm": "way/974689352",
+   "km": 77
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.10482, 17.33085],
+   "ele": 899,
+   "match": "name"
+  },
+  "ways": [
+   "talbid"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Karad",
+  "state": "Maharashtra",
+  "state_district": "Satara"
+ }
+}

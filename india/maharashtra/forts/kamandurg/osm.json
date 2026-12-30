@@ -1,0 +1,77 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.38215, 72.95661],
+  "osm": "node/5928770058"
+ },
+ "around": {
+  "onFort": [
+   {
+    "name": "Kaman Durg",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [72.95661, 19.38215]
+   }
+  ],
+  "pathsKm": 6.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kaman Road",
+   "mr": "कामण रोड",
+   "hi": "कामन रोड",
+   "osm": "node/5580577254",
+   "km": 6
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 34
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.95661, 19.38243],
+   "ele": 632,
+   "match": "name"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": null,
+    "mr": null,
+    "ll": [72.9834, 19.37857],
+    "ele": 38
+   },
+   "straightKm": 2.8,
+   "km": 4.1,
+   "climb": 594,
+   "min": 110,
+   "grade": "hard",
+   "bus": {
+    "name": "Chinchoti Naka",
+    "mr": null,
+    "km": 9.1
+   },
+   "rail": {
+    "name": "Kaman Road",
+    "mr": "कामण रोड",
+    "km": 8.2
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city": "Vasai-Virar",
+  "country": "India",
+  "country_code": "in",
+  "county": "Vasai Subdistrict",
+  "state": "Maharashtra",
+  "state_district": "Palghar"
+ }
+}

@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '182'
+kind: 'fort'
+notable: false
+location: [20.85101, 74.22236]
+locationAccuracy: 'close'
+wikidata: 'Q51764657'
+wikipedia: 'https://en.wikipedia.org/wiki/Pisola_fort'
+commons: 'Pisola Fort'
+startNames: [[null, 'Wadi Pisol', 'वाडी पिसोळ']]
+skipRoutesFrom: ['Bilote']

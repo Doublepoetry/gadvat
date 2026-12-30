@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Castella de Aguada 7.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Castella_de_Aguada_7.jpg/1280px-Castella_de_Aguada_7.jpg"
+  width: 1280
+  height: 1707
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Castella_de_Aguada_7.jpg"
+  taken: "2008-09"
+- file: "Bandra-fort-mumbai.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Bandra-fort-mumbai.jpg/1280px-Bandra-fort-mumbai.jpg"
+  width: 1280
+  height: 640
+  credit: "Asheshshah"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bandra-fort-mumbai.jpg"
+  taken: "2016-06"
+- file: "Castella de Aguada 3.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Castella_de_Aguada_3.jpg/1280px-Castella_de_Aguada_3.jpg"
+  width: 1280
+  height: 960
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Castella_de_Aguada_3.jpg"
+  taken: "2008-09"
+- file: "Castella de Aguada 4.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Castella_de_Aguada_4.jpg/1280px-Castella_de_Aguada_4.jpg"
+  width: 1280
+  height: 1707
+  credit: "Nicholas (Nichalp)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Castella_de_Aguada_4.jpg"
+  taken: "2008-09"
+- file: "Entrance to Bandra Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Entrance_to_Bandra_Fort.jpg/1280px-Entrance_to_Bandra_Fort.jpg"
+  width: 1280
+  height: 960
+  credit: "AlishaAWM"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Entrance_to_Bandra_Fort.jpg"
+  taken: "2022-03"

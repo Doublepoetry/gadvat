@@ -1,0 +1,8 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '243'
+kind: 'fort'
+notable: false
+location: [20.48983, 80.52893]
+locationAccuracy: 'approx'
+wikidata: 'Q60787172'
+wikipedia: 'https://en.wikipedia.org/wiki/Tipagad_(Gadchiroli)'

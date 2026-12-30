@@ -1,50 +1,13 @@
 ---
-id: '220'
-name: 'Siddhagad'
-nameMarathi: 'सिद्धगड'
-nameHindi: 'सिद्धगढ़'
-locationAccuracy: 'approx'
-summit: [19.15981, 73.52139]
-# the height two sites give; the terrain model reads 800 m here
-#   https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort: "समुद्र सपाटीपासून उंची (फ़ूट) 3250"
-#   https://durgbharari.in/siddhgad/: "DISTRICT : THANE HEIGHT : 3215 FEET"
-summitHeight: 991
-type: 'Hill Fort'
-district: 'Thane'
-region: 'Konkan'
-notable: false
-# builder or period, as the page has it
-#   https://durgbharari.in/siddhgad/: "the Shilahara dynasty likely built this fort in the 9th century to guard the Gaydara pass"
-builtByOrEra: 'Likely Shilahara, 9th century'
-builtByOrEraMr: 'बहुधा शिलाहार, 9वे शतक'
-builtByOrEraHi: 'संभवतः शिलाहार, 9वीं सदी'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Siddhagad'
-# Durgbharari: "It takes about three hours to reach the machi from Narivali or Borwadi and an additional
-# hour and a half to ascend to the Balekilla", and "about three hours to reach the machi from Dhaptapada"
-routeTimes:
-  - from: 'Borwadi'
-    hours: [4.5, 4.5]
-    covers: 'one way'
-    sources:
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-  - from: 'Dhaapadpaada'
-    hours: [4.5, 4.5]
-    covers: 'one way'
-    sources:
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-  - from: 'Narivali'
-    hours: [4.5, 4.5]
-    covers: 'one way'
-    sources:
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-# the route most trekkers take, from the village the bus reaches; OpenStreetMap spells it Nanvali
-#   https://durgbharari.in/siddhgad/: "Since public transport is available up to Narivali, most trekkers prefer this route."
-#   https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort: "जांबुर्डे गावाच्या पुढे ६ किलोमीटरवर असलेल्या नारिवली गावातून सिध्दगडवर जाण्याचा मार्ग आहे."
-keepRoutesAt: [[19.19203, 73.51005]]
-startNames: [['Nanvali', 'Narivali', 'नारिवली']]
+name: Siddhagad
+type: Hill Fort
+district: Thane
+region: Konkan
+height: 991 m
+built: 'Likely Shilahara, 9th century'
 ---
 
-## Short description
+# Siddhagad
 
 Murbad taluka
 
@@ -52,22 +15,78 @@ Murbad taluka
 
 Siddhagad rises on a spur of the Bhimashankar range in Murbad taluka, with Narivali to its north and Borwadi to its south. It lies beside the Gaydhara pass, and traders using that route are said to have halted below the fort at a spot called Bhivacha Akhada. Its builder is unknown, but its caves point to an early date. Shivaji captured it during his 1657 to 1658 campaign in the Konkan, and on 20 October 1693 it fell to the Mughals. The Peshwas' records mention Maratha soldiers stationed here during a Vasai campaign, and later British guns shelled the fort and left it badly damaged. At its foot, on 2 January 1943, during the Quit India movement, the revolutionaries Bhai Kotwal and Hiraji Patil were killed; a memorial at Borwadi remembers them. The machi is home to Siddhagadwadi, a hamlet of Mahadev Kolis, and to the temple of the goddess Naramata. Around twenty hero stones stand in the temple court, along with Shiva lingas, Nandis, figures of Ganesha and Bhairav, and a cannon whose muzzle has split. Further up are a cave, a Nandi and a linga cut in the rock on the summit, and at the far tip of the spur a tall bastion with a gateway.
 
-# Marathi
+## In short
 
-## Short description
+- Water: Summit water unfit, wells on the machi
+- Stay: School on the machi, cave higher up
+- Rules and closures: Permit needed on the Jamburde route
+- How to reach: Bus from Murbad to Narivali
 
-मुरबाड तालुका
+## Water
 
-## History
+- On the way: On the climb from Dhaptapada, a rock-cut tank on the left, reached by rock-cut steps below the machi gate, has drinkable water.
+- On top: Siddhagadwadi on the machi has wells with drinking water.
+- On top: No drinking water between the machi and the Balekilla except one tank left of the cave; the summit tanks are not drinkable.
 
-सिद्धगड मुरबाड तालुक्यात भीमाशंकर डोंगररांगेच्या एका सोंडेवर उभा आहे; त्याच्या उत्तरेला नारिवली आणि दक्षिणेला बोरवाडी आहे. तो गायधरा घाटाशेजारी आहे, आणि त्या वाटेने जाणारे व्यापारी किल्ल्याखालील भिवाचा आखाडा नावाच्या जागी विसावा घेत असत असे सांगतात. तो कोणी बांधला हे माहीत नाही, पण त्याच्या गुहा तो प्राचीन असल्याचे सुचवतात. शिवाजी महाराजांनी 1657 ते 1658 च्या कोकण मोहिमेत तो जिंकला, आणि 20 ऑक्टोबर 1693 रोजी तो मुघलांच्या हाती गेला. पेशवे दप्तरात वसईवरील एका मोहिमेच्या वेळी येथे मराठा सैनिक ठेवल्याची नोंद आहे, आणि पुढे इंग्रजांनी किल्ल्यावर तोफांचा मारा करून त्याचे मोठे नुकसान केले. 2 जानेवारी 1943 रोजी, चले जाव आंदोलनाच्या काळात, किल्ल्याच्या पायथ्याशी क्रांतिकारक भाई कोतवाल आणि हिराजी पाटील मारले गेले; बोरवाडी येथे त्यांचे स्मारक आहे. माचीवर महादेव कोळ्यांची सिद्धगडवाडी ही वस्ती आणि नारमाता देवीचे मंदिर आहे. मंदिराच्या आवारात सुमारे वीस वीरगळ आहेत, तसेच शिवलिंगे, नंदी, गणेश आणि भैरवाच्या मूर्ती आणि तोंड फुटलेली एक तोफ. वर एक गुहा आहे, माथ्यावर नंदी आणि कातळात कोरलेले शिवलिंग आहे, आणि सोंडेच्या अगदी टोकाला दरवाजा असलेला एक उंच बुरूज आहे.
+## Best months
 
-# Hindi
+- January to December
 
-## Short description
+## Guide
 
-मुरबाड तालुका
+- Needed: A guide is advised for the climb from the machi to the Balekilla, at least for the first stretch through little-used forest.
 
-## History
+## Rules and closures
 
-सिद्धगढ़ मुरबाड तालुका में भीमाशंकर पर्वतमाला की एक धार पर खड़ा है; इसके उत्तर में नारिवली और दक्षिण में बोरवाडी है। यह गायधरा घाट के पास है, और कहा जाता है कि उस रास्ते के व्यापारी किले के नीचे भिवाचा आखाडा नाम की जगह पर रुकते थे। इसे किसने बनवाया यह ज्ञात नहीं, पर इसकी गुफाएँ इसके प्राचीन होने का संकेत देती हैं। शिवाजी ने 1657 से 1658 के अपने कोंकण अभियान में इसे जीता, और 20 अक्टूबर 1693 को यह मुग़लों के हाथ चला गया। पेशवा दफ़्तर के अभिलेखों में वसई पर एक अभियान के दौरान यहाँ मराठा सैनिक तैनात होने का उल्लेख है, और बाद में अंग्रेज़ों ने तोपों से गोले बरसाकर किले को भारी नुकसान पहुँचाया। 2 जनवरी 1943 को, भारत छोड़ो आंदोलन के दौरान, किले की तलहटी में क्रांतिकारी भाई कोतवाल और हिराजी पाटिल मारे गए; बोरवाडी में उनका स्मारक है। माची पर महादेव कोलियों की बस्ती सिद्धगडवाडी और देवी नारमाता का मंदिर है। मंदिर के प्रांगण में लगभग बीस वीर-शिलाएँ हैं, साथ ही शिवलिंग, नंदी, गणेश और भैरव की मूर्तियाँ और फटे मुँह वाली एक तोप। ऊपर एक गुफा है, शिखर पर एक नंदी और चट्टान में तराशा गया लिंग है, और धार के ठीक सिरे पर दरवाज़े वाला एक ऊँचा बुर्ज है।
+- Permit: The Jamburde route crosses the Bhimashankar sanctuary and needs the forest department's permission.
+
+## Food
+
+- At the base: Bhakri may be had at Narivali.
+- On top: Meals can be arranged in Siddhagadwadi on the machi.
+
+## Stay
+
+- On top: The small school at the entrance of Siddhagadwadi can sleep 15 to 20 people.
+- On top: The rock-cut cave on the way up to the Balekilla can sleep 15 to 20 people.
+
+## How to reach
+
+- By bus: State buses run from Kalyan to Murbad; from Murbad a bus or jeep goes to Mhasa, and a rickshaw, jeep or bus on to Jamburde, 5 km.
+- By bus: Public transport runs as far as Narivali; buses to it leave from the Murbad bus stand.
+- By jeep: A private jeep can drive through Uchale to Dhaptapada, which shortens the walk by about an hour.
+- By road: By road it is Kalyan, Murbad, Mhasa, Narivali, Uchale, Dhaptapada, about 60 km, or Kalyan, Murbad, Mhasa, Jamburde, Borwadi, about 70 km.
+
+## Ways up
+
+### Borwadi
+
+- Time shown: 4.5 hours, one way
+
+### Dhaapadpaada
+
+- Time shown: 4.5 hours, one way
+
+### Narivali
+
+- Time shown: 4.5 hours, one way
+
+## Other walking times
+
+- Time in the sources: 3 hours, one way. Jamburde to Siddhagadwadi on the machi, 3 hours.
+- Time in the sources: 3 hours, one way. Dhaptapada to the machi, about 3 hours.
+- Time in the sources: 1.5 hours, one way. The machi to the Balekilla, a steep climb of about 1.5 hours.
+
+## Where sources disagree
+
+- Other walking times: Narivali to the machi: Trekshitiz says 4 hours, Durgbharari about 3 hours, TrekFORTS (2006) 2.5 to 3 hours.
+- Stay: Trekshitiz says the temple on the machi sleeps 10 to 15 people. Durgbharari says 20 to 25.
+- Rules and closures: The Thane collector's monsoon orders named Siddhagad from 8 June 2021 until further orders, and news of 4 July 2024 again reported a ban on tourists. It is not known whether an order is in force now or comes every year.
+
+## Not found yet
+
+- Rope
+- Stay, at the base
+- Railway station
+- Airport
+- Mobile signal

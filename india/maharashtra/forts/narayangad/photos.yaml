@@ -1,0 +1,29 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Narayangad.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Narayangad.jpg/1280px-Narayangad.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Narayangad.jpg"
+- file: "Steps of Narayangad.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Steps_of_Narayangad.jpg/1280px-Steps_of_Narayangad.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Steps_of_Narayangad.jpg"
+- file: "Top of Narayangad.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Top_of_Narayangad.jpg/1280px-Top_of_Narayangad.jpg"
+  width: 1280
+  height: 2279
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Top_of_Narayangad.jpg"

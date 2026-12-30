@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Fort Janjira Unconquered.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Fort_Janjira_Unconquered.JPG/1280px-Fort_Janjira_Unconquered.JPG"
+  width: 1280
+  height: 853
+  credit: "Sagar Jadhav"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fort_Janjira_Unconquered.JPG"
+  taken: "2012-03"
+- file: "Murud Janjira Fort.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Murud_Janjira_Fort.JPG/1280px-Murud_Janjira_Fort.JPG"
+  width: 1280
+  height: 853
+  credit: "Chirag Upadhyay"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Murud_Janjira_Fort.JPG"
+  taken: "2015-10"
+- file: "Janjira Fort bastions 3.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Janjira_Fort_bastions_3.jpg/1280px-Janjira_Fort_bastions_3.jpg"
+  width: 1280
+  height: 960
+  credit: "Himanshu Sarpotdar"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Janjira_Fort_bastions_3.jpg"
+  taken: "2007-11"
+- file: "Murud Janjira Panoramic View.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Murud_Janjira_Panoramic_View.jpg/1280px-Murud_Janjira_Panoramic_View.jpg"
+  width: 1280
+  height: 370
+  credit: "Shomdev Pal"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Murud_Janjira_Panoramic_View.jpg"
+  taken: "2013-11"
+- file: "Fort Murud-Janjira Gemälde.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/2/24/Fort_Murud-Janjira_Gem%C3%A4lde.jpg"
+  width: 1280
+  height: 960
+  credit: "Tervlugt"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fort_Murud-Janjira_Gem%C3%A4lde.jpg"
+  taken: "2009-08"

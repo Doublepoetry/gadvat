@@ -1,111 +1,67 @@
-short:
-  stay:
-    text: 'Dargah on top, or ashram at the foot'
-    textMr: 'गडावर दर्गा, पायथ्याला आश्रम'
-    textHi: 'किले पर दरगाह, तलहटी में आश्रम'
-  reach:
-    text: 'ST bus to Dongrale, a few km short'
-    textMr: 'डोंगराळेपर्यंत एसटी, पुढे काही किमी'
-    textHi: 'डोंगराळे तक एसटी, आगे कुछ किमी'
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'base'
-    text: 'Meals can be arranged in Galna village, at the Gorakhnath temple ashram at the foot of the fort.'
-    textMr: 'गाळणा गावात, किल्ल्याच्या पायथ्याच्या गोरखनाथ मंदिराच्या आश्रमात जेवणाची सोय होऊ शकते.'
-    textHi: 'गाळणा गाँव में, किले की तलहटी के गोरखनाथ मंदिर के आश्रम में भोजन की व्यवस्था हो सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/galana/', checked: '2026-12-24' }
-      - { url: 'https://www.misalpav.com/tourism/42495', checked: '2026-12-24' }
-  - at: 'top'
-    text: 'Those who stay on the fort should carry their own rations.'
-    textMr: 'किल्ल्यावर राहायचे असल्यास स्वतःचा शिधा सोबत असावा.'
-    textHi: 'किले पर रुकना हो तो अपना राशन साथ रखें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'base'
-    text: 'The Nath-sect ashram at the Gorakhnath temple at the foot of the fort can put trekkers up.'
-    textMr: 'किल्ल्याच्या पायथ्याच्या नाथपंथीय गोरखनाथ मंदिराच्या आश्रमात राहण्याची सोय होऊ शकते.'
-    textHi: 'किले की तलहटी के नाथपंथी गोरखनाथ मंदिर के आश्रम में ठहरने की व्यवस्था हो सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/galana/', checked: '2026-12-24' }
-  - at: 'top'
-    text: 'Trekkers can stay the night in the dargah on the fort.'
-    textMr: 'गडावरील दर्ग्यात मुक्काम करता येतो.'
-    textHi: 'गढ़ की दरगाह में रात रुका जा सकता है.'
-    sources:
-      - { url: 'https://www.misalpav.com/tourism/42495', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'ST buses from Malegaon (about 30 km) and from Dhule (about 35 km) stop at Dongrale; Galna is a few km on from there.'
-    textMr: 'मालेगावहून (सुमारे 30 किमी) आणि धुळ्याहून (सुमारे 35 किमी) एसटी बस डोंगराळेला थांबते; तिथून गाळणा काही किमी पुढे.'
-    textHi: 'मालेगाव से (लगभग 30 किमी) और धुळे से (लगभग 35 किमी) एसटी बस डोंगराळे रुकती है; वहाँ से गाळणा कुछ किमी आगे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.misalpav.com/tourism/42495', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Galna_Fort', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'In 2018 a direct Dhule to Galna bus was also running.'
-    textMr: '2018 मध्ये थेट धुळे-गाळणा बसही चालू होती.'
-    textHi: '2018 में सीधी धुळे-गाळणा बस भी चल रही थी.'
-    sources:
-      - { url: 'https://www.misalpav.com/tourism/42495', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Private jeeps also run on the road from Malegaon through Dongrale to Galna.'
-    textMr: 'मालेगाव-डोंगराळे-गाळणा मार्गावर खाजगी जीपही धावतात.'
-    textHi: 'मालेगाव-डोंगराळे-गाळणा मार्ग पर निजी जीपें भी चलती हैं.'
-    sources:
-      - { url: 'https://www.misalpav.com/tourism/42495', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Roads reach Galna from both Malegaon and Dhule, and a vehicle can drive up to the ashram at the foot of the fort.'
-    textMr: 'मालेगाव आणि धुळे दोन्ही बाजूंनी गाळण्याला रस्ते आहेत; किल्ल्याच्या पायथ्याच्या आश्रमापर्यंत गाडी जाते.'
-    textHi: 'मालेगाव और धुळे दोनों ओर से गाळणा तक सड़कें हैं; किले की तलहटी के आश्रम तक गाड़ी जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.misalpav.com/tourism/42495', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz and a 2018 Misalpav write-up say there is no drinkable water on the fort at present, though the same write-up calls the mosque tank undrinkable and a spring-fed tank sweet all year. Durgbharari says the pond behind the mosque is the one drinking-water cistern, and a spring flows all year.'
-    textMr: 'ट्रेकक्षितिज आणि मिसळपाववरील 2018 च्या लेखानुसार सध्या गडावर पिण्यायोग्य पाणी नाही; पण त्याच लेखात मशिदीजवळच्या टाक्याचे पाणी पिण्यायोग्य नाही आणि झऱ्याच्या एका टाक्याचे पाणी वर्षभर गोड असते असेही म्हटले आहे. दुर्गभरारीनुसार मशिदीमागील तलाव हेच पिण्याच्या पाण्याचे एकमेव टाके आहे आणि एक झरा वर्षभर वाहतो.'
-    textHi: 'ट्रेकक्षितिज और मिसळपाव के 2018 के लेख के अनुसार अभी गढ़ पर पीने लायक पानी नहीं है; पर उसी लेख में यह भी है कि मस्जिद की टंकी का पानी पीने लायक नहीं और झरने की एक टंकी का पानी साल भर मीठा रहता है. दुर्गभरारी के अनुसार मस्जिद के पीछे का तालाब ही पीने के पानी की एकमात्र टंकी है और एक झरना साल भर बहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/galana/', checked: '2026-12-24' }
-      - { url: 'https://www.misalpav.com/tourism/42495', checked: '2026-12-24' }
-      - { url: 'https://www.misalpav.com/tourism/42495', checked: '2026-12-24' }
-  - about: 'walk'
-    text: 'Trekshitiz says 10 minutes from Galna village; Durgbharari says half an hour to climb the fort (10 minutes to the first gate); the 2018 write-up says half to three-quarters of an hour.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/galana/', checked: '2026-12-24' }
-      - { url: 'https://www.misalpav.com/tourism/42495', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/galana/'
+    quote: 'According to historians, the fort was built in the 13th century by the Rathod dynasty of Baglan'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/galana/'
+    checked: '2026-12-24'
+  - url: 'https://www.misalpav.com/tourism/42495'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/galana/'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://www.misalpav.com/tourism/42495'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.misalpav.com/tourism/42495'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Galna_Fort'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://www.misalpav.com/tourism/42495'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://www.misalpav.com/tourism/42495'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.misalpav.com/tourism/42495'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/galana/'
+    checked: '2026-12-24'
+  - url: 'https://www.misalpav.com/tourism/42495'
+    checked: '2026-12-24'
+  - url: 'https://www.misalpav.com/tourism/42495'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/galana/'
+    checked: '2026-12-24'
+  - url: 'https://www.misalpav.com/tourism/42495'
+    checked: '2026-12-24'
+place.yaml / startNames:
+  - note: the base village the pages name; OpenStreetMap maps no place within 3 km of the start
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=galna-fort'
+    quote: गाळणा गावातून १० मिनिटे लागतात.
+  - url: 'https://durgbharari.in/galana/'
+    quote: Galna is the village at the foot of the fort.

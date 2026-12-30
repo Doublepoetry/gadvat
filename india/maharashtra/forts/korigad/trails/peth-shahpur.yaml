@@ -1,0 +1,3 @@
+# How this way is put together, by hand. The trail job reads it and writes peth-shahpur.geojson.
+id: peth-shahpur
+osm: ['way/96974836', 'way/96974863', 'way/96974917']

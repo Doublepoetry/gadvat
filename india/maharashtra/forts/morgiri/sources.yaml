@@ -1,129 +1,55 @@
-short:
-  stay:
-    text: 'No stay on the fort'
-    textMr: 'गडावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
-  reach:
-    text: 'ST bus to the Aamby Valley turnoff'
-    textMr: 'ॲम्बी व्हॅली फाट्यापर्यंत एसटी'
-    textHi: 'ॲम्बी व्हॅली मोड़ तक एसटी'
-months:
-  best: [11, 4]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://durgbharari.in/morgiri/', checked: '2026-12-24' }
-rope:
-  needed: true
-  text: 'The pages advise a rope for safety on the two hard rock patches below the top; 2025-26 reports found ropes fixed there. An iron ladder replaces broken steps.'
-  textMr: 'माथ्याखालील दोन अवघड कातळटप्प्यांवर सुरक्षेसाठी दोर वापरावा असे पाने सांगतात; 2025 व 2026 च्या वृत्तांनुसार तिथे दोर लावलेले आहेत. तुटलेल्या पायऱ्यांच्या जागी लोखंडी शिडी आहे.'
-  textHi: 'चोटी के नीचे के दो कठिन चट्टानी हिस्सों पर सुरक्षा के लिए रस्सी इस्तेमाल करने की सलाह पन्ने देते हैं; 2025 और 2026 के वृत्तांतों के अनुसार वहाँ रस्सियाँ लगी हैं. टूटी सीढ़ियों की जगह लोहे की सीढ़ी है.'
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://durgbharari.in/morgiri/', checked: '2026-12-24' }
-    - {
-        url: 'https://www.vinodkamble.com/2025/09/morgiri-fort-trek-jambhulne-maval-pune.html',
-        checked: '2026-12-24'
-      }
-    - {
-        url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/21/morgiri-fort-thanale-caves-and-ghangad-fort-trek/',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर रहने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'Take the Lonavala to Bhamburde ST bus to the Aamby Valley turnoff, 16 km out; Jambhulne is 1.5 km down the Tung fort road.'
-    textMr: 'लोणावळ्याहून भांबुर्डेकडे जाणाऱ्या एसटीने 16 किमीवरील ॲम्बी व्हॅली फाट्यावर उतरावे; तिथून तुंग किल्ल्याच्या रस्त्यावर जांभुळणे 1.5 किमी आहे.'
-    textHi: 'लोणावळा से भांबुर्डे जाने वाली एसटी बस से 16 किमी पर ॲम्बी व्हॅली मोड़ पर उतरें; वहाँ से तुंग किले की सड़क पर जांभुळणे 1.5 किमी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'Talegaon has buses to Morave by way of Kamshet, Pawnanagar and Javan at 9 am, 12 noon and 5 pm; one leaves Swargate at 12 noon.'
-    textMr: 'मोरवेसाठी तळेगावहून सकाळी 9, दुपारी 12 आणि संध्याकाळी 5 वाजता कामशेत, पवनानगर, जवणमार्गे बस सुटते; स्वारगेटहून दुपारी 12 वाजता एक बस आहे.'
-    textHi: 'मोरवे के लिए तळेगाव से सुबह 9, दोपहर 12 और शाम 5 बजे कामशेत, पवनानगर, जवण होकर बस चलती है; स्वारगेट से दोपहर 12 बजे एक बस है.'
-    sources:
-      - { url: 'https://durgbharari.in/morgiri/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/morgiri/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'A private vehicle can drive into Jambhulne, 1.5 km from the Aamby Valley turnoff on the Tung fort road.'
-    textMr: 'खाजगी गाडीने थेट जांभुळणे गावात जाता येते; ते ॲम्बी व्हॅली फाट्यापासून तुंग किल्ल्याच्या रस्त्यावर 1.5 किमी आहे.'
-    textHi: 'निजी गाड़ी से सीधे जांभुळणे गाँव तक जा सकते हैं; वह ॲम्बी व्हॅली मोड़ से तुंग किले की सड़क पर 1.5 किमी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Morave is 23 km from Lonavala through Ghusalkhamb, 33 km from Kamshet and 63 km from Pune through Paud and Javan.'
-    textMr: 'मोरवे लोणावळ्याहून घुसळखांबमार्गे 23 किमी, कामशेतहून 33 किमी आणि पुण्याहून पौड, जवणमार्गे 63 किमी आहे.'
-    textHi: 'मोरवे लोणावळा से घुसळखांब होकर 23 किमी, कामशेत से 33 किमी और पुणे से पौड, जवण होकर 63 किमी है.'
-    sources:
-      - { url: 'https://durgbharari.in/morgiri/', checked: '2026-12-24' }
-walk:
-  - hours: [1.5, 1.5]
-    covers: 'one way'
-    text: 'On the Morave side, from the end of the dirt road at the foot of the hill to the top, about 1.5 hours.'
-    textMr: 'मोरवे बाजूने, डोंगराच्या पायथ्याशी कच्चा रस्ता संपतो तिथून माथ्यापर्यंत सुमारे 1.5 तास.'
-    textHi: 'मोरवे की ओर से, पहाड़ी की तलहटी में जहाँ कच्ची सड़क खत्म होती है वहाँ से चोटी तक लगभग 1.5 घंटे.'
-    sources:
-      - { url: 'https://durgbharari.in/morgiri/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says there is no drinking water on the fort. Durgbharari (2025) says the tank in the Jakhmata cave just below the top is drinkable, but the other tanks are not.'
-    textMr: 'ट्रेकक्षितिजनुसार गडावर पिण्याचे पाणी नाही. दुर्गभरारीनुसार (2025) माथ्याच्या थोडे खाली जाखमाता गुहेतील टाक्याचे पाणी पिण्यायोग्य आहे, पण इतर टाक्यांचे नाही.'
-    textHi: 'ट्रेकक्षितिज के अनुसार किले पर पीने का पानी नहीं है. दुर्गभरारी (2025) के अनुसार चोटी से थोड़ा नीचे जाखमाता गुफा की टंकी का पानी पीने लायक है, पर बाकी टंकियों का नहीं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/morgiri/', checked: '2026-12-24' }
-  - about: 'walk'
-    text: 'From Jambhulne: Trekshitiz says 3 hours from the base; two trip reports (2025-09, 2026-03) say about 2 hours from the village.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/21/morgiri-fort-thanale-caves-and-ghangad-fort-trek/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.vinodkamble.com/2025/09/morgiri-fort-trek-jambhulne-maval-pune.html',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/morgiri/'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/morgiri/'
+    checked: '2026-12-24'
+  - url: 'https://www.vinodkamble.com/2025/09/morgiri-fort-trek-jambhulne-maval-pune.html'
+    checked: '2026-12-24'
+  - url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/21/morgiri-fort-thanale-caves-and-ghangad-fort-trek/'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://durgbharari.in/morgiri/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/morgiri/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://durgbharari.in/morgiri/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://durgbharari.in/morgiri/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Morgiri-fort'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/morgiri/'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=morgiri-fort'
+    checked: '2026-12-24'
+  - url: 'https://maharashtrafortsexplore.wordpress.com/2026/03/21/morgiri-fort-thanale-caves-and-ghangad-fort-trek/'
+    checked: '2026-12-24'
+  - url: 'https://www.vinodkamble.com/2025/09/morgiri-fort-trek-jambhulne-maval-pune.html'
+    checked: '2026-12-24'

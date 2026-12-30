@@ -1,0 +1,15 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '197'
+kind: 'fort'
+notable: false
+locationAccuracy: 'close'
+wikidata: 'Q3632669'
+wikipedia: 'https://en.wikipedia.org/wiki/Ratangad'
+commons: 'Ratangad'
+plan:
+  outline: 'way/20000000352'
+  features: ['node/12555764102', 'node/12555764104']
+  paths: ['way/1150890106', 'way/1351791883', 'way/1150890105', 'way/1351791884', 'way/1528846639']
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

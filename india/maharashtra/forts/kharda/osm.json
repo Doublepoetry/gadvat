@@ -1,0 +1,76 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Kharda",
+   "mr": null,
+   "m": 460,
+   "dir": "N"
+  },
+  "outline": [
+   [75.47386, 18.63266],
+   [75.47379, 18.63383],
+   [75.47412, 18.63397],
+   [75.47587, 18.63379],
+   [75.47571, 18.63284],
+   [75.47562, 18.63226],
+   [75.47403, 18.6324],
+   [75.47393, 18.63249],
+   [75.47386, 18.63266]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Amalner Bhandyache",
+   "mr": "अमळनेर भांड्याचे",
+   "hi": "अमलनेर भांड्याचे",
+   "osm": "node/12205185453",
+   "km": 37
+  },
+  "airport": {
+   "name": "Solapur Airport",
+   "iata": "SSE",
+   "osm": "way/372421803",
+   "km": 122
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [75.47475, 18.6332],
+   "ele": 620,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Kharda",
+    "mr": null,
+    "ll": [75.4752, 18.63733],
+    "ele": 605
+   },
+   "straightKm": 0.5,
+   "km": 0.7,
+   "climb": 15,
+   "min": 10,
+   "grade": "easy"
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Jamkhed",
+  "postcode": "413204",
+  "road": "Pardi Osmanabad Road",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District",
+  "village": "Kharda"
+ }
+}

@@ -1,0 +1,49 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Jivdhan fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Jivdhan_fort.jpg/1280px-Jivdhan_fort.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Jivdhan_fort.jpg"
+  taken: "2015-11"
+- file: "Jivdhan storage building.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Jivdhan_storage_building.jpg/1280px-Jivdhan_storage_building.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe at English Wikipedia"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Jivdhan_storage_building.jpg"
+- file: "Jivdhan 3.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Jivdhan_3.JPG/1280px-Jivdhan_3.JPG"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Jivdhan_3.JPG"
+- file: "Jivdhan 2.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jivdhan_2.JPG/1280px-Jivdhan_2.JPG"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Jivdhan_2.JPG"
+- file: "Jivdhan Fort fort of Maharashtra India (1) 02.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Jivdhan_Fort_fort_of_Maharashtra_India_%281%29_02.jpg/1280px-Jivdhan_Fort_fort_of_Maharashtra_India_%281%29_02.jpg"
+  width: 1280
+  height: 853
+  credit: "Nikhil More"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Jivdhan_Fort_fort_of_Maharashtra_India_(1)_02.jpg"
+  taken: "2020-10"

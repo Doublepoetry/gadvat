@@ -1,0 +1,45 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Ramtek",
+     "mr": "रामटेक",
+     "ll": [79.33378, 21.39841],
+     "ele": 447,
+     "away": 880
+    },
+    "km": 0.2,
+    "climb": 23,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 447, 458, 461 ],
+    "toTop": [
+     [79.33228, 21.3987],
+     [79.33145, 21.39898]
+    ],
+    "bus": {
+     "name": "Bus stop Sangrampur",
+     "mr": null,
+     "km": 4.7
+    },
+    "rail": {
+     "name": "Ramtek",
+     "mr": null,
+     "km": 3.5
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [79.33378, 21.39841],
+     [79.33228, 21.3987]
+    ]
+   }
+  }
+ ]
+}

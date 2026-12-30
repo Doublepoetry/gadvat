@@ -1,0 +1,47 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Alang Traverse 1.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/0/0d/Alang_Traverse_1.jpg"
+  width: 1280
+  height: 849
+  credit: "Mvkulkarni23"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Alang_Traverse_1.jpg"
+- file: "Alang view with caves.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Alang_view_with_caves.jpg/1280px-Alang_view_with_caves.jpg"
+  width: 1280
+  height: 960
+  credit: "Mvkulkarni23"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Alang_view_with_caves.jpg"
+- file: "Alang Curvature.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Alang_Curvature.jpg/1280px-Alang_Curvature.jpg"
+  width: 1280
+  height: 1707
+  credit: "Mvkulkarni23"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Alang_Curvature.jpg"
+- file: "Alang Construction.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Alang_Construction.jpg/1280px-Alang_Construction.jpg"
+  width: 1280
+  height: 960
+  credit: "Mvkulkarni23"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Alang_Construction.jpg"
+- file: "Water storing on Alang.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Water_storing_on_Alang.jpg/1280px-Water_storing_on_Alang.jpg"
+  width: 1280
+  height: 960
+  credit: "Mvkulkarni23"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Water_storing_on_Alang.jpg"

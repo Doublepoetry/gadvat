@@ -1,0 +1,61 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.47526, 73.11822],
+  "osm": "node/7206360959"
+ },
+ "around": {
+  "village": {
+   "name": "Roha",
+   "mr": "रोहा",
+   "m": 4400,
+   "dir": "S"
+  },
+  "bus": {
+   "name": "Roha ST Stand",
+   "mr": null,
+   "m": 4060,
+   "dir": "S"
+  },
+  "pathsKm": 1.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Nidi",
+   "mr": "निडी",
+   "hi": "निडी",
+   "osm": "node/6166890387",
+   "km": 1
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 58
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.11822, 18.47553],
+   "ele": 297,
+   "match": "name"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Roha Taluka",
+  "postcode": "402105",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "town": "Roha"
+ }
+}

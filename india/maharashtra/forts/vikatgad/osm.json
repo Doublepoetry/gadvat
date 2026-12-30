@@ -1,0 +1,57 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.02902, 73.2771],
+  "osm": "node/7181859946"
+ },
+ "around": {
+  "village": {
+   "name": "Dwelling",
+   "mr": null,
+   "m": 950,
+   "dir": "W"
+  },
+  "pathsKm": 41.1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Neral Junction",
+   "mr": "नेरळ जंक्शन",
+   "hi": "नेरल जंक्शन",
+   "osm": "node/658495933",
+   "km": 4
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 23
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.2771, 19.02902],
+   "ele": 640,
+   "match": "name"
+  },
+  "ways": [
+   "komal-teki",
+   "kumalwadi",
+   "bhadvalwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Panvel Subdistrict",
+  "hamlet": "Satyachiwadi",
+  "isolated_dwelling": "Dwelling",
+  "state": "Maharashtra",
+  "state_district": "Raigad"
+ }
+}

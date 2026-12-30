@@ -1,0 +1,86 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Ballarpur",
+   "mr": "बल्लारपूर",
+   "m": 960,
+   "dir": "NE"
+  },
+  "bus": {
+   "name": "Ballarpur",
+   "mr": null,
+   "m": 850,
+   "dir": "NE"
+  },
+  "pathsKm": 3.4,
+  "outline": [
+   [79.34062, 19.85165],
+   [79.34098, 19.85178],
+   [79.34133, 19.85186],
+   [79.34165, 19.85198],
+   [79.34171, 19.85178],
+   [79.34178, 19.85157],
+   [79.34184, 19.85137],
+   [79.3419, 19.85117],
+   [79.34195, 19.85097],
+   [79.34208, 19.85091],
+   [79.3422, 19.85077],
+   [79.34223, 19.85055],
+   [79.34186, 19.85045],
+   [79.34143, 19.85032],
+   [79.34094, 19.85017],
+   [79.34079, 19.85045],
+   [79.34064, 19.85073],
+   [79.34053, 19.85089],
+   [79.3404, 19.85103],
+   [79.34032, 19.85121],
+   [79.3403, 19.85135],
+   [79.3404, 19.85151],
+   [79.34062, 19.85165]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Balharshah",
+   "hi": "बल्हारशाह",
+   "osm": "node/1177103612",
+   "km": 1
+  },
+  "airport": {
+   "name": "Dr. Babasaheb Ambedkar International Airport",
+   "hi": "डॉ॰ बाबासाहेब आंबेडकर अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "NAG",
+   "osm": "way/128552031",
+   "km": 141
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [79.34153, 19.85101],
+   "ele": 194,
+   "match": "pin"
+  },
+  "ways": [
+   "ballarpur"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Ballarpur Taluka",
+  "postcode": "442901",
+  "state": "Maharashtra",
+  "state_district": "Chandrapur",
+  "suburb": "Ballarshah",
+  "town": "Ballarshah"
+ }
+}

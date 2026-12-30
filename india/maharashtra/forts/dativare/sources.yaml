@@ -1,32 +1,32 @@
-short:
-  reach:
-    text: 'ST bus from Safale to Dativare'
-    textMr: 'सफाळेहून दातिवरेला एसटी'
-    textHi: 'सफाळे से दातिवरे तक एसटी'
-reach:
-  - by: 'bus'
-    text: 'ST buses run from Safale station to Dativare.'
-    textMr: 'सफाळे स्थानकापासून दातिवरेला एसटी बस मिळते.'
-    textHi: 'सफाळे स्टेशन से दातिवरे के लिए एसटी बस मिलती है.'
-    sources:
-      - { url: 'https://durgbharari.in/dativare/', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Private rickshaws run from Safale station to Dativare.'
-    textMr: 'सफाळे स्थानकापासून दातिवरेला खाजगी रिक्षा मिळतात.'
-    textHi: 'सफाळे स्टेशन से दातिवरे के लिए निजी रिक्शा मिलते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/dativare/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'The bastion lies 16 km from Safale station; the Varai fork of the Mumbai-Ahmedabad highway is 35 km off.'
-    textMr: 'कोट सफाळे स्थानकापासून 16 किमी आणि मुंबई-अहमदाबाद महामार्गावरील वराई फाट्यापासून 35 किमी आहे.'
-    textHi: 'कोट सफाळे स्टेशन से 16 किमी और मुंबई-अहमदाबाद राजमार्ग के वराई फाटे से 35 किमी है.'
-    sources:
-      - { url: 'https://durgbharari.in/dativare/', checked: '2026-12-24' }
-station:
-  - text: 'Visitors take a Western Railway local train to Safale station.'
-    textMr: 'पश्चिम रेल्वेच्या लोकलने सफाळे स्थानकात उतरावे.'
-    textHi: 'पश्चिम रेलवे की लोकल से सफाळे स्टेशन पर उतरें.'
-    sources:
-      - { url: 'https://durgbharari.in/dativare/', checked: '2026-12-24' }
-notFound:
-  ['water', 'months', 'rope', 'guide', 'access', 'food', 'stay', 'airport', 'signal', 'walk']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/dativare/'
+    quote: This fort must have been a bastion built by the Portuguese
+  - url: 'https://durgbharari.in/dativare/'
+    quote: 'In the Vasai campaign of Chimaji Appa, in 1739, Datiware Kot came under the control of Marathas'
+  - url: 'https://en.wikipedia.org/wiki/Dativare_fort'
+    quote: it was probably built by Portuguese
+First line:
+  - url: 'https://durgbharari.in/dativare/'
+    quote: The locals call Dativare Kot as Madi or Madi's bastion. Dativare fort is a semicircular wall with a bastion.
+History:
+  - url: 'https://durgbharari.in/dativare/'
+    quote: 'In the Vasai campaign of Chimaji Appa, in 1739, Datiware Kot came under the control of Marathas'
+  - url: 'https://durgbharari.in/dativare/'
+    quote: it is mentioned that the Maratha army landed at Dativare port and its environs on the way to Arnala
+  - url: 'https://durgbharari.in/dativare/'
+    quote: The Dativare area in North Konkan is referred to as Dattamitriya in Mahikavati's Bakhar
+How to reach / By bus:
+  - url: 'https://durgbharari.in/dativare/'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://durgbharari.in/dativare/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/dativare/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://durgbharari.in/dativare/'
+    checked: '2026-12-24'

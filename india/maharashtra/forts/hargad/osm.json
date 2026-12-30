@@ -1,0 +1,49 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Mulher",
+   "mr": null,
+   "m": 3850,
+   "dir": "NE"
+  },
+  "pathsKm": 8.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kolde",
+   "osm": "node/6177088496",
+   "km": 49
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 72
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.03891, 20.75546],
+   "ele": 1328,
+   "match": "name"
+  },
+  "ways": [
+   "mulher"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Baglan Taluka",
+  "historic": "Hargad Fort",
+  "postcode": "423302",
+  "road": "VR15",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Mungse"
+ }
+}

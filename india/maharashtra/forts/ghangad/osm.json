@@ -1,0 +1,76 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.54545, 73.35927],
+  "osm": "node/10740447972"
+ },
+ "around": {
+  "village": {
+   "name": "Yekola",
+   "mr": null,
+   "m": 630,
+   "dir": "NE"
+  },
+  "onFort": [
+   {
+    "name": "Shri Garzai Maata Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.36068, 18.5456]
+   },
+   {
+    "name": "Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.36129, 18.54595]
+   },
+   {
+    "name": "Ghaneshwar Mahadev Mandir",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.36173, 18.54632]
+   }
+  ],
+  "pathsKm": 24.3,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kolad",
+   "hi": "कोलाड",
+   "osm": "node/4255635419",
+   "km": 22
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 58
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.35927, 18.54545],
+   "ele": 767,
+   "match": "name"
+  },
+  "ways": [
+   "yekola",
+   "asanwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mulshi Subdistrict",
+  "hamlet": "Yekola",
+  "historic": "Ghangad Fort",
+  "road": "Ghangad trail",
+  "state": "Maharashtra",
+  "state_district": "Pune District"
+ }
+}

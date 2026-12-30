@@ -1,93 +1,42 @@
-short:
-  water:
-    text: 'No drinking water in the fort'
-    textMr: 'किल्ल्यात पिण्याचे पाणी नाही'
-    textHi: 'किले में पीने का पानी नहीं'
-  stay:
-    text: 'No stay in the fort'
-    textMr: 'किल्ल्यात राहण्याची सोय नाही'
-    textHi: 'किले में ठहरने की व्यवस्था नहीं'
-  access:
-    text: 'Private property, but visits allowed'
-    textMr: 'खाजगी मालकी, पण किल्ला पाहता येतो'
-    textHi: 'निजी संपत्ति, पर किला देख सकते हैं'
-  reach:
-    text: 'Bus from Boisar to Tarapur chowk'
-    textMr: 'बोईसरहून तारापूर चौकापर्यंत बस'
-    textHi: 'बोईसर से तारापूर चौक तक बस'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water in the fort.'
-    textMr: 'किल्ल्यावर पिण्याच्या पाण्याची सोय नाही.'
-    textHi: 'किले में पीने के पानी की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur', checked: '2026-12-24' }
-access:
-  - kind: 'rule'
-    text: 'The fort is private property with a resort inside, but visiting it is not restricted.'
-    textMr: 'किल्ला खाजगी मालकीचा असून आत रिसॉर्ट आहे, पण किल्ला पाहण्यास बंधन नाही.'
-    textHi: 'किला निजी संपत्ति है और भीतर रिसॉर्ट है, पर किला देखने पर रोक नहीं है.'
-    sources:
-      - { url: 'https://durgbharari.in/tarapur/', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food in the fort.'
-    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
-    textHi: 'किले में खाने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Tarapur village has eating places.'
-    textMr: 'तारापूर गावात जेवणासाठी हॉटेल आहेत.'
-    textHi: 'तारापूर गाँव में खाने के लिए होटल हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay in the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले में ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Many buses run to Tarapur from the bus stand near Boisar station; get off at Tarapur chowk.'
-    textMr: 'बोईसर स्थानकाजवळच्या बस स्थानकातून तारापूरला भरपूर बस आहेत; तारापूर चौकात उतरावे.'
-    textHi: 'बोईसर स्टेशन के पास के बस अड्डे से तारापूर के लिए बहुत बसें हैं; तारापूर चौक पर उतरें.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Shared six-seater rickshaws to Tarapur chowk wait outside the Boisar bus stand.'
-    textMr: 'बोईसर बस स्थानकाबाहेर तारापूर चौकापर्यंत 6 आसनी शेअर रिक्षा मिळतात.'
-    textHi: 'बोईसर बस अड्डे के बाहर तारापूर चौक तक 6 सीट वाली शेयर रिक्शा मिलती हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'By road, leave the Mumbai-Surat highway at Chilhar Phata and go through Boisar; Mumbai to Tarapur is 122 km.'
-    textMr: 'रस्त्याने मुंबई-सुरत मार्गावरील चिल्हार फाट्यावरून बोईसरमार्गे तारापूर; मुंबई ते तारापूर 122 किमी.'
-    textHi: 'सड़क से मुंबई-सूरत मार्ग के चिल्हार फाटा से बोईसर होकर तारापूर; मुंबई से तारापूर 122 किमी.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur', checked: '2026-12-24' }
-station:
-  - text: 'The station is Boisar on the Western Railway, reached by the Churchgate-Dahanu local or the shuttle from Virar.'
-    textMr: 'पश्चिम रेल्वेवरील बोईसर हे स्थानक; चर्चगेट-डहाणू लोकल किंवा विरारहून सुटणाऱ्या शटलने तिथे जाता येते.'
-    textHi: 'पश्चिम रेलवे का बोईसर स्टेशन; चर्चगेट-डहाणू लोकल या विरार से चलने वाली शटल से वहाँ पहुँचें.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/tarapur/', checked: '2026-12-24' }
-walk:
-  - hours: [0.17, 0.17]
-    covers: 'one way'
-    text: 'Tarapur chowk to the fort along the road, 10 minutes.'
-    textMr: 'तारापूर चौकातून रस्त्याने किल्ल्यापर्यंत 10 मिनिटे.'
-    textHi: 'तारापूर चौक से सड़क से किले तक 10 मिनट.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+First line:
+  - url: 'https://durgbharari.in/tarapur/'
+    quote: 'the remains of the fort, built by the Portuguese in 1593, could be seen on the southern shore of Tarapur creek'
+  - url: 'https://durgbharari.in/tarapur/'
+    quote: 'The fort is privately owned, and within its premises a resort'
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur'
+    checked: '2026-12-24'
+Rules and closures / Rule:
+  - url: 'https://durgbharari.in/tarapur/'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/tarapur/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=tarapur'
+    checked: '2026-12-24'

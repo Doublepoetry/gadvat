@@ -1,0 +1,134 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Daulatabad",
+     "mr": null,
+     "ll": [75.22112, 19.9434],
+     "ele": 604,
+     "away": 500
+    },
+    "km": 1.3,
+    "climb": 155,
+    "min": 30,
+    "grade": "easy",
+    "roadNearTop": false,
+    "profile": [ 604, 604, 607, 609, 615, 617, 633, 639, 640, 643, 706, 731, 741, 759, 759 ],
+    "bus": {
+     "name": "Daulatabad",
+     "mr": null,
+     "km": 0.5
+    },
+    "rail": {
+     "name": "Daulatabad",
+     "mr": "दौलताबाद",
+     "km": 3.2
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [75.22112, 19.9434],
+     [75.22085, 19.94345],
+     [75.22071, 19.94375],
+     [75.22039, 19.94369],
+     [75.22019, 19.94378],
+     [75.22021, 19.94397],
+     [75.21943, 19.9441],
+     [75.2174, 19.94429],
+     [75.21568, 19.94429],
+     [75.21559, 19.9444],
+     [75.21522, 19.94448],
+     [75.21515, 19.94481],
+     [75.21496, 19.94494],
+     [75.2147, 19.94491],
+     [75.21445, 19.94502],
+     [75.21424, 19.94487],
+     [75.21433, 19.94483],
+     [75.21404, 19.94393],
+     [75.21371, 19.94373],
+     [75.21311, 19.94305],
+     [75.21359, 19.94316],
+     [75.21359, 19.94307],
+     [75.2132, 19.94273],
+     [75.21245, 19.94234],
+     [75.21241, 19.94224]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gate",
+    "at": 114,
+    "n": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [75.22028, 19.94377]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "water",
+    "at": 122,
+    "name": "Saraswati Well"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [75.21989, 19.94364]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "water",
+    "at": 245,
+    "name": "Kacheri Well"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [75.21924, 19.94492]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 313,
+    "name": "Hathi Houz"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [75.21857, 19.94381]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "water",
+    "at": 555
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [75.2163, 19.94421]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gate",
+    "at": 613
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [75.21574, 19.94429]
+   }
+  }
+ ]
+}

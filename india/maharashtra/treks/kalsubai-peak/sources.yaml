@@ -1,125 +1,78 @@
-water:
-  - at: 'way'
-    text: 'There is a well on the last stretch just before the ladder; the rest of the route has no water.'
-    textMr: 'शेवटच्या टप्प्यावर शिडीच्या अगोदर एक विहीर आहे; बाकी वाटेत पाणी मिळत नाही.'
-    textHi: 'आख़िरी हिस्से में सीढ़ी से पहले एक कुआँ है; बाकी रास्ते में पानी नहीं मिलता.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kalsubai-fort', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Water bottles can be filled in Bari village before the climb.'
-    textMr: 'चढाईपूर्वी बारी गावात पाणी भरून घेता येते.'
-    textHi: 'चढ़ाई से पहले बारी गाँव में पानी भरा जा सकता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kalsubai-fort', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Meals can be arranged in Bari village or at Bhandardara.'
-    textMr: 'बारी गावात किंवा भंडारदऱ्याला जेवणाची सोय होते.'
-    textHi: 'बारी गाँव में या भंडारदरा में भोजन की व्यवस्था हो जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kalsubai-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is nowhere to stay on the summit; a shed below the summit can be used.'
-    textMr: 'शिखरावर राहण्याची सोय नाही; शिखराखालील शेडमध्ये राहता येते.'
-    textHi: 'शिखर पर ठहरने की व्यवस्था नहीं है; शिखर के नीचे के शेड में ठहरा जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kalsubai-fort', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Stay is possible at Bhandardara, 6 km from Bari.'
-    textMr: 'बारीपासून 6 किमीवरील भंडारदऱ्याला राहण्याची सोय होते.'
-    textHi: 'बारी से 6 किमी दूर भंडारदरा में ठहरने की व्यवस्था हो जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kalsubai-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'From Igatpuri on the Mumbai to Nashik route, a state bus drops you at Bari.'
-    textMr: 'मुंबई-नाशिक मार्गावरील इगतपुरीहून एसटीने बारी गावी उतरता येते.'
-    textHi: 'मुंबई-नाशिक मार्ग पर इगतपुरी से एसटी बस बारी गाँव पर उतारती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kalsubai-fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'From Ghoti take the Sinnar road to the Bhandardara turn; Bari is 6 km before Bhandardara.'
-    textMr: 'घोटी-सिन्नर मार्गावरील भंडारदरा फाट्यावरून जावे; भंडारदऱ्याच्या 6 किमी अलीकडे बारी गाव आहे.'
-    textHi: 'घोटी-सिन्नर मार्ग के भंडारदरा फाटे से मुड़ें; भंडारदरा से 6 किमी पहले बारी गाँव है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [3, 3]
-    covers: 'one way'
-    text: 'Bari village to the summit takes 3 hours, with iron ladders fixed at three places on the way.'
-    textMr: 'बारी गावातून शिखरावर जाण्यास 3 तास लागतात; वाटेत तीन ठिकाणी लोखंडी शिड्या आहेत.'
-    textHi: 'बारी गाँव से शिखर तक 3 घंटे लगते हैं; रास्ते में तीन जगह लोहे की सीढ़ियाँ लगी हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kalsubai-fort', checked: '2026-12-24' }
-  - hours: [5, 6]
-    covers: 'there and back'
-    text: 'Bari to the summit and back takes 5 to 6 hours if bags are left in the village.'
-    textMr: 'सामान गावात ठेवल्यास बारीहून शिखरावर जाऊन येण्यास 5 ते 6 तास लागतात.'
-    textHi: 'सामान गाँव में रखने पर बारी से शिखर तक जाकर लौटने में 5 से 6 घंटे लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'months'
-    text: 'Trekshitiz (Marathi) gives July to March; Triphippies gives October to March.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://www.triphippies.com/kalsubai-trek/', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'Forest Department ban on entry to Kalsubai until 10 August 2025 (news of 25 June 2025); the order has ended. A July 2026 blog says the peak stayed open in the 2026 monsoon. No current order found.'
-    sources:
-      - {
-          url: 'https://www.mypunepulse.com/entry-banned-at-popular-maharashtra-trekking-spots-till-august-10-check-details/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.stayvista.com/blog/monsoon-trekking-rules-2026/',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'Triphippies says no forest permission is needed, only telling the Bari sarpanch; StayVista speaks of a permit sign-off at Bari that is refused to solo climbers.'
-    sources:
-      - { url: 'https://www.triphippies.com/kalsubai-trek/', checked: '2026-12-24' }
-      - {
-          url: 'https://www.stayvista.com/blog/monsoon-trekking-rules-2026/',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'Triphippies lists no entry fee; other pages speak of a Rs 50 charge at Bari. Not settled.'
-    sources:
-      - { url: 'https://www.triphippies.com/kalsubai-trek/', checked: '2026-12-24' }
-notFound: ['water top', 'rope', 'guide', 'food top', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On the way:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+Water / At the base:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://maharashtratourism.gov.in/nature/kalsubai-peak/'
+    checked: '2026-11-12'
+'Rules and closures / Closure, June to August':
+  - url: 'https://www.mypunepulse.com/entry-banned-at-popular-maharashtra-trekking-spots-till-august-10-check-details/'
+    checked: '2026-11-12'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+Ways up / Bari / Time shown:
+  - url: 'https://indiahikes.com/documented-trek/kalsubai-peak-trek'
+    checked: '2026-11-13'
+Ways up / Bari / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+Ways up / Bari / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+Where sources disagree / Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Kalsubai-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.triphippies.com/kalsubai-trek/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.mypunepulse.com/entry-banned-at-popular-maharashtra-trekking-spots-till-august-10-check-details/'
+    checked: '2026-12-24'
+  - url: 'https://www.stayvista.com/blog/monsoon-trekking-rules-2026/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://www.triphippies.com/kalsubai-trek/'
+    checked: '2026-12-24'
+  - url: 'https://www.stayvista.com/blog/monsoon-trekking-rules-2026/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (3):
+  - url: 'https://www.triphippies.com/kalsubai-trek/'
+    checked: '2026-12-24'
+place.yaml / location:
+  - note: "The summit temple's roof as it appears on Esri World Imagery. Bing shows it 50 m to the north-west and OpenStreetMap draws the temple 65 m to the south-east, so the pin is approx"
+place.yaml / summit:
+  - note: SRTM reads about 200 m low on this summit
+place.yaml / skipRoutesFrom:
+  - note: A mapped path from Udadavne that no source describes as a way up
+place.yaml / startNames:
+  - note: The road head of the Bari route sits beside OSM's Karanda point; every source names it for Bari
+place.yaml / plan.moveSpots:
+  - note: The temple is the roof the pin sits on; OSM's point for it is the roof as Bing shows it

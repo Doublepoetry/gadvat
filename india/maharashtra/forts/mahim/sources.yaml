@@ -1,43 +1,36 @@
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahim', checked: '2026-12-24' }
-station:
-  - text: 'Mahim station on the Western Railway, west side.'
-    textMr: 'पश्चिम रेल्वेवरील माहीम स्थानक, पश्चिम बाजू.'
-    textHi: 'पश्चिम रेलवे का माहीम स्टेशन, पश्चिम की ओर.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahim', checked: '2026-12-24' }
-walk:
-  - hours: [0.17, 0.17]
-    covers: 'one way'
-    text: 'About 10 minutes on foot from Mahim station (west) along Mori Road towards the Mahim shore.'
-    textMr: 'माहीम स्थानकाच्या पश्चिमेकडून मोरी रोडने माहीम समुद्रकिनाऱ्याकडे चालत सुमारे 10 मिनिटे.'
-    textHi: 'माहीम स्टेशन के पश्चिम से मोरी रोड होकर माहीम समुद्र तट की ओर पैदल लगभग 10 मिनट.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahim', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'Durgbharari (2020) says slums make it impossible to go inside. Free Press Journal (June 2026) says the slums are mostly cleared and a restoration expected to take two years is agreed, but neither says whether visitors can enter now.'
-    textMr: 'दुर्गभरारीनुसार (2020) झोपड्यांमुळे आत जाणे अशक्य आहे. फ्री प्रेस जर्नलनुसार (जून 2026) बहुतेक झोपड्या हटवल्या आहेत आणि सुमारे दोन वर्षांच्या जीर्णोद्धाराला मंजुरी मिळाली आहे; आता आत जाता येते का, हे दोन्हींत सांगितलेले नाही.'
-    textHi: 'दुर्गभरारी (2020) के अनुसार झुग्गियों के कारण अंदर जाना नामुमकिन है. फ्री प्रेस जर्नल (जून 2026) के अनुसार ज़्यादातर झुग्गियाँ हटाई जा चुकी हैं और करीब दो साल के जीर्णोद्धार पर सहमति हो गई है; अभी अंदर जा सकते हैं या नहीं, यह दोनों में नहीं बताया गया है.'
-    sources:
-      - { url: 'https://durgbharari.in/mahim/', checked: '2026-12-24' }
-      - {
-          url: 'https://www.freepressjournal.in/mumbai/mumbai-heritage-revival-bmc-customs-sign-mou-to-restore-800-year-old-mahim-fort-at-20-crore-cost',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.freepressjournal.in/mumbai/mumbai-heritage-revival-bmc-customs-sign-mou-to-restore-800-year-old-mahim-fort-at-20-crore-cost',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'No source gives an entry fee. Free Press Journal (June 2026) says the municipal corporation is thinking of charging one after the restoration.'
-    textMr: 'प्रवेश शुल्काचा उल्लेख कुठेही नाही. फ्री प्रेस जर्नलनुसार (जून 2026) जीर्णोद्धारानंतर शुल्क घेण्याचा महापालिकेचा विचार आहे.'
-    textHi: 'प्रवेश शुल्क का ज़िक्र कहीं नहीं है. फ्री प्रेस जर्नल (जून 2026) के अनुसार नगर निगम जीर्णोद्धार के बाद शुल्क लेने पर विचार कर रहा है.'
-    sources:
-      - {
-          url: 'https://www.freepressjournal.in/mumbai/mumbai-heritage-revival-bmc-customs-sign-mou-to-restore-800-year-old-mahim-fort-at-20-crore-cost',
-          checked: '2026-12-24'
-        }
-notFound: ['water', 'rope', 'guide', 'food', 'stay', 'reach', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+hi.md / name:
+  - note: the spelling the pages use
+  - url: 'https://hi.wikipedia.org/wiki/माहिम_दुर्ग'
+    quote: माहिम दुर्ग या महिम का किला मुंबई के माहिम इलाके में स्थित हैं
+  - url: 'https://hi.wikipedia.org/wiki/माहिम'
+    quote: माहिम मुंबई का उपनगर है
+History:
+  - url: 'https://hi.wikipedia.org/wiki/माहिम'
+    quote: माहिम मुंबई का उपनगर है
+  - url: 'https://hi.wikipedia.org/wiki/माहिम_दुर्ग'
+    quote: माहिम दुर्ग या महिम का किला मुंबई के माहिम इलाके में स्थित हैं
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahim'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahim'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mahim'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Mahim%20Fort-fort'
+Where sources disagree / Rules and closures:
+  - url: 'https://durgbharari.in/mahim/'
+    checked: '2026-12-24'
+  - url: 'https://www.freepressjournal.in/mumbai/mumbai-heritage-revival-bmc-customs-sign-mou-to-restore-800-year-old-mahim-fort-at-20-crore-cost'
+    checked: '2026-12-24'
+  - url: 'https://www.freepressjournal.in/mumbai/mumbai-heritage-revival-bmc-customs-sign-mou-to-restore-800-year-old-mahim-fort-at-20-crore-cost'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://www.freepressjournal.in/mumbai/mumbai-heritage-revival-bmc-customs-sign-mou-to-restore-800-year-old-mahim-fort-at-20-crore-cost'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'

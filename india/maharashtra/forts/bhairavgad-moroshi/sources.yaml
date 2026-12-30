@@ -1,113 +1,57 @@
-short:
-  water:
-    text: 'Only one drinkable tank on top, all year'
-    textMr: 'गडावर एकाच टाक्यात वर्षभर पिण्याचे पाणी'
-    textHi: 'पीने का पानी एक ही टंकी में, साल भर'
-  stay:
-    text: 'No shelter on top, stay in Moroshi'
-    textMr: 'गडावर सोय नाही, मोरोशी गावात राहता येते'
-    textHi: 'किले पर नहीं, मोरोशी गाँव में ठहरें'
-water:
-  - at: 'top'
-    text: 'A rock-cut cistern at the foot of the citadel holds drinking water all year; it is the only drinking water on the fort.'
-    textMr: 'बालेकिल्ल्याच्या पायथ्याशी कातळात खोदलेल्या टाक्यात वर्षभर पिण्याचे पाणी असते; गडावर पिण्याचे पाणी फक्त इथेच आहे.'
-    textHi: 'बालेकिल्ले के तल पर चट्टान में खुदी टंकी में साल भर पीने का पानी रहता है; गढ़ पर पीने का पानी सिर्फ़ यहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bhairavgad-moroshi/', checked: '2026-12-24' }
-months:
-  best: [11, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad',
-        checked: '2026-12-24'
-      }
-rope:
-  needed: true
-  text: 'Climbing gear and technique are needed for the citadel; a rope is needed on about 100 ft of destroyed steps above the cistern.'
-  textMr: 'बालेकिल्ल्यासाठी गिर्यारोहणाचे साहित्य व तंत्र आवश्यक आहे; टाक्याच्या वर तुटलेल्या पायऱ्यांच्या सुमारे 100 फूट टप्प्यावर दोर लागतो.'
-  textHi: 'बालेकिल्ले के लिए पर्वतारोहण का सामान और तकनीक ज़रूरी है; टंकी के ऊपर टूटी सीढ़ियों के लगभग 100 फुट हिस्से पर रस्सी लगती है.'
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://durgbharari.in/bhairavgad-moroshi/', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'The dhabas at Moroshi serve meals; the order can be placed before the climb.'
-    textMr: 'मोरोशी गावातील धाब्यांवर जेवण मिळते; चढण्यापूर्वी ऑर्डर देता येते.'
-    textHi: 'मोरोशी गाँव के ढाबों पर खाना मिलता है; चढ़ने से पहले ऑर्डर दिया जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'There is no shelter on the fort; tents can be pitched in the forest below the dyke.'
-    textMr: 'गडावर राहण्याची सोय नाही; डाईकखालच्या जंगलात तंबू लावता येतो.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं; डाइक के नीचे जंगल में तंबू लगाया जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bhairavgad-moroshi/', checked: '2026-12-24' }
-  - at: 'base'
-    text: "A night's stay is possible in Moroshi village or at the roadside dhabas."
-    textMr: 'मोरोशी गावात किंवा धाब्यांवर एका रात्रीपुरती राहण्याची सोय होते.'
-    textHi: 'मोरोशी गाँव में या ढाबों पर एक रात ठहरने की व्यवस्था हो जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: 'Go by Mumbai, Kalyan and Murbad to Moroshi village at the foot of Malshej Ghat.'
-    textMr: 'मुंबई-कल्याण-मुरबाड मार्गे माळशेज घाटाच्या पायथ्याचे मोरोशी गाव गाठावे.'
-    textHi: 'मुंबई-कल्याण-मुरबाड होकर माळशेज घाट के नीचे बसे मोरोशी गाँव पहुँचें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bhairavgad-moroshi/', checked: '2026-12-24' }
-walk:
-  - hours: [1.5, 2]
-    covers: 'one way'
-    text: 'From the foot at Moroshi to the machi of the fort, 1.5 to 2 hours.'
-    textMr: 'मोरोशीच्या पायथ्यापासून किल्ल्याच्या माचीपर्यंत 1.5 ते 2 तास.'
-    textHi: 'मोरोशी के तल से किले की माची तक 1.5 से 2 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bhairavgad-moroshi/', checked: '2026-12-24' }
-  - hours: [1, 1]
-    covers: 'one way'
-    text: 'From the col behind the dyke, the roped climb to the top of the citadel takes about 1 hour.'
-    textMr: 'डाईकमागच्या खिंडीतून दोरांच्या सहाय्याने बालेकिल्ला चढण्यास सुमारे 1 तास लागतो.'
-    textHi: 'डाइक के पीछे की खिंड से रस्सियों की मदद से बालेकिल्ला चढ़ने में लगभग 1 घंटा लगता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bhairavgad-moroshi/', checked: '2026-12-24' }
-notFound: ['water way', 'guide', 'access', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+district:
+  - note: the district the pages give; the pin is on the district line
+  - url: 'https://durgbharari.in/bhairavgad-moroshi/'
+    quote: Moroshi is a village near Malshej Ghat in Murbad taluka of Thane district
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad'
+    quote: ठाणे जिल्ह्याच्या मुरबाड तालुक्यात माळशेज घाटाच्या पायथ्याशी मोरोशी गाव आहे
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/bhairavgad-moroshi/'
+    quote: 'In the year 1672, this fort was in the possession of the Marathas'
+First line:
+  - url: 'https://durgbharari.in/bhairavgad-moroshi/'
+    quote: 'The citadel of Bhairavgad is built on a similar dyke, a 400 feet high straight wall of basalt rock'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhairavgad-moroshi/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhairavgad-moroshi/'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhairavgad-moroshi/'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhairavgad-moroshi/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhairavgad-moroshi/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhairavgad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhairavgad-moroshi/'
+    checked: '2026-12-24'

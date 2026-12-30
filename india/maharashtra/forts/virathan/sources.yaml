@@ -1,39 +1,31 @@
-short:
-  access:
-    text: 'The fort is on private land'
-    textMr: 'किल्ला खाजगी जागेत आहे'
-    textHi: 'किला निजी ज़मीन पर है'
-  reach:
-    text: 'ST bus from Saphale to Virathan'
-    textMr: 'सफाळेहून विराथनला एसटी'
-    textHi: 'सफाळे से विराथन तक एसटी'
-access:
-  - kind: 'rule'
-    text: 'The fort stands on private land.'
-    textMr: 'किल्ला खाजगी मालकीच्या जागेत आहे.'
-    textHi: 'किला निजी ज़मीन पर है.'
-    sources:
-      - { url: 'https://durgbharari.in/virathan/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'State transport buses and private rickshaws run from Saphale to Virathan.'
-    textMr: 'सफाळेहून विराथनला एसटी बस आणि खाजगी रिक्षा मिळतात.'
-    textHi: 'सफाळे से विराथन के लिए एसटी बसें और निजी रिक्शा मिलती हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/virathan/', checked: '2026-12-24' }
-station:
-  - text: 'The station is Saphale on the Western Railway; the fort is about 5 km from it.'
-    textMr: 'पश्चिम रेल्वेवरील सफाळे हे स्थानक; तिथून किल्ला सुमारे 5 किमीवर आहे.'
-    textHi: 'पश्चिम रेलवे का सफाळे स्टेशन; वहाँ से किला लगभग 5 किमी पर है.'
-    sources:
-      - { url: 'https://durgbharari.in/virathan/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/virathan/', checked: '2026-12-24' }
-walk:
-  - hours: [0.17, 0.17]
-    covers: 'one way'
-    text: 'The climb up the hillock near Vitthal Wadi in Virathan Budruk takes about 10 minutes.'
-    textMr: 'विराथन बुद्रुकच्या विठ्ठलवाडीजवळची टेकडी चढायला सुमारे 10 मिनिटे लागतात.'
-    textHi: 'विराथन बुद्रुक की विठ्ठलवाडी के पास की टेकरी चढ़ने में लगभग 10 मिनट लगते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/virathan/', checked: '2026-12-24' }
-notFound: ['water', 'months', 'rope', 'guide', 'food', 'stay', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+district:
+  - note: the district the pages give
+  - url: 'https://durgbharari.in/virathan/'
+    quote: 'In Virathan village, near the Vitthal Wadi area of Virathan Budruk, the fort stands atop a small, tree-covered hillock'
+  - url: 'https://mr.wikipedia.org/wiki/विराथन_बुद्रुक'
+    quote: विराथन बुद्रुक हे भारताच्या महाराष्ट्र राज्यातील उत्तर कोकणातील पालघर जिल्ह्यातील पालघर तालुक्यातील एक गाव आहे
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/virathan/'
+    quote: 'These small forts, constructed by the Portuguese around the 16th century, primarily served to supply provisions'
+First line:
+  - url: 'https://durgbharari.in/virathan/'
+    quote: 'near the Vitthal Wadi area of Virathan Budruk, the fort stands atop a small, tree-covered hillock about 100 feet high'
+  - url: 'https://durgbharari.in/virathan/'
+    quote: this fort was likely used as a Portuguese administrative office and warehouse
+Rules and closures / Rule:
+  - url: 'https://durgbharari.in/virathan/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://durgbharari.in/virathan/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://durgbharari.in/virathan/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/virathan/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://durgbharari.in/virathan/'
+    checked: '2026-12-24'

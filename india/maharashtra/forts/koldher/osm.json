@@ -1,0 +1,54 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.37917, 74.17046],
+  "osm": "node/8076594516"
+ },
+ "around": {
+  "onFort": [
+   {
+    "name": "Koldari Dongar",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [74.17041, 20.37903]
+   }
+  ],
+  "pathsKm": 13.2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Lasalgaon",
+   "osm": "node/3655333654",
+   "km": 26
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 39
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.17018, 20.37917],
+   "ele": 1229,
+   "match": "name"
+  },
+  "ways": [
+   "way",
+   "way-2"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Chandwad Taluka",
+  "historic": "Koldher fort",
+  "road": "Koldher fort",
+  "state": "Maharashtra",
+  "state_district": "Nashik District"
+ }
+}

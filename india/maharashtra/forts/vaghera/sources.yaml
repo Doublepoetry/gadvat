@@ -1,115 +1,43 @@
-short:
-  stay:
-    text: 'No stay on top'
-    textMr: 'गडावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की जगह नहीं'
-  reach:
-    text: 'ST bus from Nashik to Vaghera phata'
-    textMr: 'नाशिकहून वाघेरा फाट्यापर्यंत एसटी'
-    textHi: 'नाशिक से वाघेरा फाटे तक एसटी'
-months:
-  best: [6, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    has: false
-    text: 'No food in the village either.'
-    textMr: 'गावातही जेवणाची सोय नाही.'
-    textHi: 'गाँव में भी खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'Nashik to Harsul state buses stop at Vaghera phata; the village is about 700 m from there.'
-    textMr: 'नाशिक-हरसूल एसटीने वाघेरा फाट्यावर उतरावे; तिथून वाघेरा गाव सुमारे 700 मीटर.'
-    textHi: 'नाशिक-हरसूल एसटी बस से वाघेरा फाटे पर उतरें; वहाँ से वाघेरा गाँव लगभग 700 मीटर.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'A private vehicle can go right up to Rajvihirwadi, the village nearest the foot.'
-    textMr: 'खाजगी वाहनाने थेट पायथ्याजवळच्या राजविहीरवाडीपर्यंत जाता येते.'
-    textHi: 'निजी वाहन से सीधे गढ़ के नीचे के पास की राजविहीरवाडी तक जा सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vaghera/', checked: '2026-12-24' }
-walk:
-  - hours: [0.75, 1]
-    covers: 'one way'
-    text: 'From Rajvihirwadi up the spur to the top, 45 minutes to 1 hour, with a short rock scramble at the end.'
-    textMr: 'राजविहीरवाडीतून सोंडेने गडमाथ्यापर्यंत 45 मिनिटे ते 1 तास; शेवटी थोडे कातळ चढावे लागते.'
-    textHi: 'राजविहीरवाडी से धार के रास्ते गढ़ के ऊपर तक 45 मिनट से 1 घंटा; अंत में थोड़ी चट्टान चढ़नी पड़ती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vaghera/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/vaghera/', checked: '2026-12-24' }
-  - hours: [1.2, 1.2]
-    covers: 'one way'
-    text: 'From Vaghera village along the ridge by the dam, about 1 hour to the machi and 10 minutes more to the foot of the summit rock.'
-    textMr: 'वाघेरा गावातून धरणाजवळच्या डोंगरधारेने माचीपर्यंत सुमारे 1 तास, पुढे गडमाथ्याच्या कातळापर्यंत 10 मिनिटे.'
-    textHi: 'वाघेरा गाँव से बाँध के पास की धार से माची तक लगभग 1 घंटा, आगे चोटी की चट्टान तक 10 मिनट.'
-    sources:
-      - {
-          url: 'https://chalaphirayala.blogspot.com/2010/01/blog-post_8222.html',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://chalaphirayala.blogspot.com/2010/01/blog-post_8222.html',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says there is drinking water on the fort. Durgbharari says only the first cistern on the Rajvihirwadi spur is fit to drink from, and a 2010 Sakal article on the blog Chala Phirayala says there is no water on the fort.'
-    textMr: 'ट्रेकक्षितिजनुसार गडावर पिण्यायोग्य पाणी आहे. दुर्गभरारीनुसार राजविहीरवाडीच्या सोंडेवरील फक्त पहिल्या टाक्यातले पाणी पिण्यायोग्य आहे, तर चला फिरायला ब्लॉगवरील सकाळच्या 2010 च्या लेखानुसार गडावर पाणी नाही.'
-    textHi: 'ट्रेकक्षितिज के अनुसार किले पर पीने लायक पानी है. दुर्गभरारी के अनुसार राजविहीरवाडी की ओर की धार पर केवल पहली टंकी का पानी पीने लायक है, जबकि चला फिरायला ब्लॉग पर सकाळ के 2010 के लेख के अनुसार किले पर पानी नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vaghera/', checked: '2026-12-24' }
-      - {
-          url: 'https://chalaphirayala.blogspot.com/2010/01/blog-post_8222.html',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'rope', 'guide', 'access', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort'
+    checked: '2026-12-24'
+'Food / At the base, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vaghera/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vaghera/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vaghera/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://chalaphirayala.blogspot.com/2010/01/blog-post_8222.html'
+    checked: '2026-12-24'
+  - url: 'https://chalaphirayala.blogspot.com/2010/01/blog-post_8222.html'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=waghera-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vaghera/'
+    checked: '2026-12-24'
+  - url: 'https://chalaphirayala.blogspot.com/2010/01/blog-post_8222.html'
+    checked: '2026-12-24'

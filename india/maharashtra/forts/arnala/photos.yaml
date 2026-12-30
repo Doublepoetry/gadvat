@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Arnala-fort-entrance.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Arnala-fort-entrance.jpg/1280px-Arnala-fort-entrance.jpg"
+  width: 1280
+  height: 960
+  credit: "Damitr"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Arnala-fort-entrance.jpg"
+  taken: "2008-03"
+- file: "Arnala killa.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Arnala_killa.jpg/1280px-Arnala_killa.jpg"
+  width: 1280
+  height: 960
+  credit: "Madhav Pai"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Arnala_killa.jpg"
+  taken: "2008-03"
+- file: "Arnala-fort-octagonal-reservoir.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Arnala-fort-octagonal-reservoir.jpg/1280px-Arnala-fort-octagonal-reservoir.jpg"
+  width: 1280
+  height: 960
+  credit: "Damitr"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Arnala-fort-octagonal-reservoir.jpg"
+  taken: "2008-03"
+- file: "Arnala-fort-entrance-detail.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Arnala-fort-entrance-detail.jpg/1280px-Arnala-fort-entrance-detail.jpg"
+  width: 1280
+  height: 1707
+  credit: "Damitr"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Arnala-fort-entrance-detail.jpg"
+  taken: "2008-03"
+- file: "Arnala Fort.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Arnala_Fort.JPG/1280px-Arnala_Fort.JPG"
+  width: 1280
+  height: 851
+  credit: "Silchar"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Arnala_Fort.JPG"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Arnala_Fort.JPG"
+  taken: "2010-01"

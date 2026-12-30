@@ -1,111 +1,65 @@
-short:
-  water:
-    text: 'None to drink on top, well at the foot'
-    textMr: 'गडावर पिण्याचे पाणी नाही, खाली विहीर'
-    textHi: 'किले पर पीने का पानी नहीं, नीचे कुआँ'
-  stay:
-    text: 'Ashram or temple at the foot'
-    textMr: 'पायथ्याला आश्रम किंवा मंदिर'
-    textHi: 'तलहटी में आश्रम या मंदिर'
-  reach:
-    text: 'Hourly ST bus from Sinnar to Dubera'
-    textMr: 'सिन्नरहून डुबेराला दर तासाला एसटी'
-    textHi: 'सिन्नर से डुबेरा हर घंटे एसटी'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water on the fort; the water in its two rock-cut tanks is not drinkable.'
-    textMr: 'किल्ल्यावर पिण्याचे पाणी नाही; दोन खोदीव टाक्यांतील पाणी पिण्यायोग्य नाही.'
-    textHi: 'किले पर पीने का पानी नहीं है; दो खुदी हुई टंकियों का पानी पीने लायक नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=dubergad', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/dubergad/', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'There is a well near the Shankar temple at the foot of the fort.'
-    textMr: 'गडाच्या पायथ्याच्या शंकर मंदिराजवळ विहीर आहे.'
-    textHi: 'गढ़ की तलहटी के शंकर मंदिर के पास कुआँ है.'
-    sources:
-      - { url: 'https://durgbharari.in/dubergad/', checked: '2026-12-24' }
-months:
-  best: [6, 2]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad', checked: '2026-12-24' }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=dubergad', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Meals are available in Sinnar.'
-    textMr: 'जेवणाची सोय सिन्नरला आहे.'
-    textHi: 'भोजन की व्यवस्था सिन्नर में है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=dubergad', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'Trekkers can stay in the ashram below the fort or in the Shankar temple at its foot.'
-    textMr: 'किल्ल्याखालील आश्रमात किंवा पायथ्याच्या शंकर मंदिरात राहता येते.'
-    textHi: 'किले के नीचे के आश्रम में या तलहटी के शंकर मंदिर में ठहरा जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/dubergad/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'ST buses leave Sinnar for Dubera village every hour.'
-    textMr: 'सिन्नरहून डुबेरा गावासाठी दर तासाला एसटी बस आहे.'
-    textHi: 'सिन्नर से डुबेरा गाँव के लिए हर घंटे एसटी बस है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Private shared jeeps run from Sinnar to Dubera and from Sinnar to Thangaon.'
-    textMr: 'खाजगी जीप (वडाप) सिन्नर ते डुबेरा आणि सिन्नर ते ठाणगाव धावतात.'
-    textHi: 'निजी साझा जीपें सिन्नर से डुबेरा और सिन्नर से ठाणगाव चलती हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'From Mumbai, take the Nashik highway to Ghoti and the Ghoti-Sinnar road to Harsul, where the road to Dubera turns off; 180 km in all.'
-    textMr: 'मुंबईहून नाशिक महामार्गाने घोटी, पुढे घोटी-सिन्नर रस्त्याने हरसूल; तिथून डुबेराचा रस्ता. एकूण 180 किमी.'
-    textHi: 'मुंबई से नाशिक राजमार्ग से घोटी, आगे घोटी-सिन्नर सड़क से हरसूल; वहाँ से डुबेरा की सड़क. कुल 180 किमी.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [1, 1]
-    covers: 'one way'
-    text: 'From Dubera village to the top of the fort, 1 hour.'
-    textMr: 'डुबेरा गावातून किल्ल्यावर, 1 तास.'
-    textHi: 'डुबेरा गाँव से किले तक, 1 घंटा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad',
-          checked: '2026-12-24'
-        }
-  - hours: [0.33, 0.5]
-    covers: 'one way'
-    text: 'From the foot, about 500 cement steps reach the top in 20 to 30 minutes.'
-    textMr: 'पायथ्यापासून सुमारे 500 सिमेंटच्या पायऱ्यांनी 20 ते 30 मिनिटांत माथा.'
-    textHi: 'तलहटी से लगभग 500 सीमेंट की सीढ़ियों से 20 से 30 मिनट में चोटी.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/dubergad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/dubergad/', checked: '2026-12-24' }
-notFound: ['rope', 'guide', 'access', 'food top', 'stay top', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+mr.md / name:
+  - note: the spelling the pages use
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad'
+    quote: सिन्नर जवळ असलेल्या डुबेरा गावातील एका टेकडीवर डुबेरा किल्ला आहे
+  - url: 'https://durgbharari.in/डूबेरगड/'
+    quote: डूबेरा गावात डुबेरगड देवीगड म्हणुन ओळखला जातो
+hi.md / name:
+  - note: the spelling the pages use
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad'
+    quote: सिन्नर जवळ असलेल्या डुबेरा गावातील एका टेकडीवर डुबेरा किल्ला आहे
+  - url: 'https://durgbharari.in/डूबेरगड/'
+    quote: डूबेरा गावात डुबेरगड देवीगड म्हणुन ओळखला जातो
+History:
+  - url: 'https://durgbharari.in/डूबेरगड/'
+    quote: डूबेरा गावात डुबेरगड देवीगड म्हणुन ओळखला जातो
+  - url: 'https://durgbharari.in/डूबेरगड/'
+    quote: फाट्यावरून १३ कि.मी. आत डुबेरे गाव आहे
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=dubergad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/dubergad/'
+    checked: '2026-12-24'
+Water / At the base:
+  - url: 'https://durgbharari.in/dubergad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=dubergad'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=dubergad'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/dubergad/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=dubergad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/dubergad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/dubergad/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Dubergad(Dubera)-fort'

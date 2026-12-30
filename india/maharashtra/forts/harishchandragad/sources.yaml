@@ -1,205 +1,84 @@
-short:
-  water:
-    text: 'Plenty on top, the way can be dry'
-    textMr: 'गडावर भरपूर, वाटेत पाणी नसू शकते'
-    textHi: 'किले पर भरपूर, रास्ता सूखा हो सकता है'
-  stay:
-    text: 'Caves on top, tents for a fee'
-    textMr: 'गडावर गुहा, पैसे देऊन तंबू'
-    textHi: 'किले पर गुफाएँ, पैसे देकर तंबू'
-  access:
-    text: 'Entry fee was ₹30 at Pachnai'
-    textMr: 'पाचनईत प्रवेश शुल्क ₹30 होते'
-    textHi: 'पाचनई में प्रवेश शुल्क ₹30 था'
-  reach:
-    text: 'Bus from Rajur to Pachnai'
-    textMr: 'राजूरहून पाचनईला बस'
-    textHi: 'राजूर से पाचनई की बस'
-water:
-  - at: 'top'
-    text: 'Water is plentiful on the fort; the tanks by the caves and two cave tanks west of the Harishchandreshwar temple hold it.'
-    textMr: 'गडावर पाणी विपुल आहे; गुहांजवळील टाक्यांत आणि हरिश्चंद्रेश्वर मंदिराच्या पश्चिमेकडील दोन गुहा-टाक्यांत पाणी असते.'
-    textHi: 'गढ़ पर पानी भरपूर है; गुफाओं के पास की टंकियों और हरिश्चंद्रेश्वर मंदिर के पश्चिम की दो गुफा-टंकियों में पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=harishchandragad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/harishchandragad/', checked: '2026-12-24' }
-  - at: 'way'
-    text: 'On the Khireshwar route through Tolar Khind water gets scarce after December.'
-    textMr: 'खिरेश्वरहून टोलार खिंडीमार्गे जाणाऱ्या वाटेवर डिसेंबरनंतर पाणी कमी होते.'
-    textHi: 'खिरेश्वर से टोलार खिंड होकर जाने वाले रास्ते पर दिसंबर के बाद पानी कम हो जाता है.'
-    sources:
-      - { url: 'https://durgbharari.in/harishchandragad/', checked: '2026-12-24' }
-  - at: 'way'
-    has: false
-    text: 'The Rajdarwaja route from Khireshwar has no water anywhere; the village well is the last source.'
-    textMr: 'खिरेश्वरहून राजदरवाजाच्या वाटेवर कुठेच पाणी नाही; गावातील विहीर हा शेवटचा स्रोत आहे.'
-    textHi: 'खिरेश्वर से राजदरवाज़े वाले रास्ते पर कहीं पानी नहीं है; गाँव का कुआँ आखिरी स्रोत है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort',
-        checked: '2026-12-24'
-      }
-guide:
-  needed: true
-  text: 'A guide is needed on the Rajdarwaja route from Khireshwar, which comes up to the Junnar gate.'
-  textMr: 'खिरेश्वरहून जुन्नर दरवाजापाशी येणाऱ्या राजदरवाजाच्या वाटेवर वाटाड्या आवश्यक आहे.'
-  textHi: 'खिरेश्वर से जुन्नर दरवाज़े पर पहुँचने वाले राजदरवाज़े के रास्ते पर गाइड ज़रूरी है.'
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://durgbharari.in/harishchandragad/', checked: '2026-12-24' }
-access:
-  - kind: 'fee'
-    text: 'The forest department charged an entry fee of 30 rupees at Pachnai village.'
-    textMr: 'पाचनई गावात वनखाते 30 रुपये प्रवेश शुल्क घेत होते.'
-    textHi: 'पाचनई गाँव में वन विभाग 30 रुपये प्रवेश शुल्क लेता था.'
-    sources:
-      - {
-          url: 'https://nomadsofindia.com/trekking-destinations/harishchandragad-trek-complete-guide/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.lokmattimes.com/nashik/nashik-trekking-banned-at-harishchandragad-sandhan-valley-and-amk-forts-till-august-10-a519/',
-          checked: '2026-12-24'
-        }
-food:
-  - at: 'top'
-    text: 'Meals are available on the fort in summer and winter; in the monsoon bring your own.'
-    textMr: 'उन्हाळ्यात आणि हिवाळ्यात गडावर जेवणाची सोय होते; पावसाळ्यात स्वतःचे अन्न आणावे.'
-    textHi: 'गर्मी और सर्दी में गढ़ पर भोजन मिलता है; बरसात में अपना खाना लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=harishchandragad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'The caves on the fort sleep 50 to 60 people, and tents can be had for payment.'
-    textMr: 'गडावरील गुहांमध्ये 50 ते 60 जणांची राहण्याची सोय होते, तसेच पैसे दिल्यास तंबू मिळतात.'
-    textHi: 'गढ़ की गुफाओं में 50 से 60 लोग ठहर सकते हैं, और पैसे देने पर तंबू मिलते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: "In Khireshwar the village school is used for a night's stay."
-    textMr: 'खिरेश्वर गावात शाळेत रात्री राहता येते.'
-    textHi: 'खिरेश्वर गाँव में स्कूल में रात को ठहरा जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=harishchandragad-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'A bus runs from Rajur to Pachnai, about 29 km.'
-    textMr: 'राजूर ते पाचनई बससेवा आहे, अंतर सुमारे 29 किमी.'
-    textHi: 'राजूर से पाचनई तक बस सेवा है, दूरी लगभग 29 किमी.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/harishchandragad/', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'For Khireshwar get off at Khubi Phata on the Malshej Ghat road and walk 5 km along the dam; some state buses run from Pune to Khireshwar.'
-    textMr: 'खिरेश्वरसाठी माळशेज घाट रस्त्यावरील खुबी फाट्यावर उतरून धरणावरून 5 किमी चालावे; पुण्याहून खिरेश्वरला काही एसटी बस आहेत.'
-    textHi: 'खिरेश्वर के लिए माळशेज घाट सड़क के खुबी फाटे पर उतरकर बाँध पर से 5 किमी चलें; पुणे से खिरेश्वर के लिए कुछ एसटी बसें हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/harishchandragad/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'For Pachnai go to Ghoti on the Mumbai to Nashik highway, then to Rajur on the Sangamner road.'
-    textMr: 'पाचनईसाठी मुंबई-नाशिक महामार्गावरील घोटी येथून संगमनेर मार्गावरील राजूरला यावे.'
-    textHi: 'पाचनई के लिए मुंबई-नाशिक राजमार्ग के घोटी से संगमनेर मार्ग पर राजूर आएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Khubi Phata is reached from Pune through Alephata, or from Kalyan through Murbad and Malshej Ghat.'
-    textMr: 'खुबी फाट्याला पुण्याहून आळेफाटा मार्गे किंवा कल्याणहून मुरबाड-माळशेज घाट मार्गे येता येते.'
-    textHi: 'खुबी फाटे पर पुणे से आळेफाटा होकर या कल्याण से मुरबाड-माळशेज घाट होकर पहुँचा जाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [3, 4]
-    covers: 'one way'
-    text: 'Khireshwar to the Harishchandreshwar temple through Tolar Khind, 3 to 4 hours.'
-    textMr: 'खिरेश्वर ते हरिश्चंद्रेश्वर मंदिर, टोलार खिंडीमार्गे, 3 ते 4 तास.'
-    textHi: 'खिरेश्वर से हरिश्चंद्रेश्वर मंदिर, टोलार खिंड होकर, 3 से 4 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/harishchandragad/', checked: '2026-12-24' }
-  - hours: [1.5, 1.5]
-    covers: 'one way'
-    text: 'Khireshwar village to Tolar Khind, about 1.5 hours.'
-    textMr: 'खिरेश्वर गाव ते टोलार खिंड, सुमारे दीड तास.'
-    textHi: 'खिरेश्वर गाँव से टोलार खिंड तक लगभग डेढ़ घंटा.'
-    sources:
-      - { url: 'https://durgbharari.in/harishchandragad/', checked: '2026-12-24' }
-checks:
-  - about: 'walk'
-    text: 'Pachnai to the Harishchandreshwar temple: Trekshitiz says about 3 hours, Durgbharari and Nomads of India say about 2 hours.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/harishchandragad/', checked: '2026-12-24' }
-      - {
-          url: 'https://nomadsofindia.com/trekking-destinations/harishchandragad-trek-complete-guide/',
-          checked: '2026-12-24'
-        }
-  - about: 'walk'
-    text: 'Nalichi Vaat from Belpada to the Kokankada plateau: Trekshitiz says 8 to 12 hours, Nomads of India says 5 to 6 hours.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://nomadsofindia.com/trekking-destinations/harishchandragad-trek-complete-guide/',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'Lokmat Times of 27 June 2025 says the forest department banned trekking and visits until 10 August 2025, with entry shut from Pachnai. That order has ended; no 2026 order is known, and it is not confirmed whether the ban returns each monsoon.'
-    textMr: 'लोकमत टाइम्सच्या 27 जून 2025 च्या बातमीनुसार वन विभागाने 10 ऑगस्ट 2025 पर्यंत ट्रेकिंग आणि पर्यटनाला बंदी घातली होती, आणि पाचनईतून प्रवेश बंद होता. तो आदेश संपला आहे; 2026 चा आदेश आढळला नाही, आणि दर पावसाळ्यात बंदी येते का याची खात्री नाही.'
-    textHi: 'लोकमत टाइम्स की 27 जून 2025 की खबर के अनुसार वन विभाग ने 10 अगस्त 2025 तक ट्रेकिंग और घूमने पर रोक लगाई थी, और पाचनई से प्रवेश बंद था. वह आदेश खत्म हो चुका है; 2026 का कोई आदेश नहीं मिला, और हर बरसात में रोक लगती है या नहीं, यह पक्का नहीं है.'
-    sources:
-      - {
-          url: 'https://www.lokmattimes.com/nashik/nashik-trekking-banned-at-harishchandragad-sandhan-valley-and-amk-forts-till-august-10-a519/',
-          checked: '2026-12-24'
-        }
-notFound: ['rope', 'food base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/harishchandragad/'
+    quote: The fort is believed to have been built in the 5th or 6th century during the Traikutaka or Kalchuri dynasties
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/harishchandragad/'
+    checked: '2026-12-24'
+Water / On the way:
+  - url: 'https://durgbharari.in/harishchandragad/'
+    checked: '2026-12-24'
+'Water / On the way, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+Guide / Needed:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/harishchandragad/'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://nomadsofindia.com/trekking-destinations/harishchandragad-trek-complete-guide/'
+    checked: '2026-12-24'
+  - url: 'https://www.lokmattimes.com/nashik/nashik-trekking-banned-at-harishchandragad-sandhan-valley-and-amk-forts-till-august-10-a519/'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/harishchandragad/'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/harishchandragad/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+Ways up / Khireshwar / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/harishchandragad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://durgbharari.in/harishchandragad/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Harishchandragad-fort'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/harishchandragad/'
+    checked: '2026-12-24'
+  - url: 'https://nomadsofindia.com/trekking-destinations/harishchandragad-trek-complete-guide/'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=harishchandragad-fort'
+    checked: '2026-12-24'
+  - url: 'https://nomadsofindia.com/trekking-destinations/harishchandragad-trek-complete-guide/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.lokmattimes.com/nashik/nashik-trekking-banned-at-harishchandragad-sandhan-valley-and-amk-forts-till-august-10-a519/'
+    checked: '2026-12-24'

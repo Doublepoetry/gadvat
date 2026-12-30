@@ -1,0 +1,56 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Bhamer",
+   "mr": null,
+   "m": 620,
+   "dir": "S"
+  },
+  "pathsKm": 2.6
+ },
+ "nearest": {
+  "station": {
+   "name": "Chaupale",
+   "osm": "node/6177947544",
+   "km": 34
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 115
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.33562, 21.07073],
+   "ele": 722,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Bhamer",
+    "mr": null,
+    "ll": [74.33433, 21.06509],
+    "ele": 561
+   },
+   "straightKm": 0.6,
+   "km": 0.9,
+   "climb": 161,
+   "min": 30,
+   "grade": "easy"
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Sakri Taluka",
+  "state": "Maharashtra",
+  "state_district": "Dhule District",
+  "village": "Bhamer"
+ }
+}

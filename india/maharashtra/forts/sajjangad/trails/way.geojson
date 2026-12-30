@@ -1,0 +1,109 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "foot",
+    "start": {
+     "name": null,
+     "mr": null,
+     "ll": [73.91383, 17.65844],
+     "ele": 715
+    },
+    "km": 1.4,
+    "climb": 281,
+    "min": 40,
+    "grade": "easy",
+    "profile": [ 715, 729, 760, 771, 792, 814, 852, 868, 891, 931, 956, 960, 982, 993, 996, 996 ],
+    "bus": {
+     "name": "Rajwada Bustand",
+     "mr": null,
+     "km": 8.4
+    },
+    "rail": {
+     "name": "Satara",
+     "mr": null,
+     "km": 16.2
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.91383, 17.65844],
+     [73.91422, 17.65793],
+     [73.91423, 17.65641],
+     [73.91401, 17.65609],
+     [73.91397, 17.65571],
+     [73.91411, 17.65502],
+     [73.9143, 17.65484],
+     [73.91439, 17.65444],
+     [73.91392, 17.65321],
+     [73.91403, 17.65289],
+     [73.91392, 17.65244],
+     [73.9137, 17.65217],
+     [73.91362, 17.65186],
+     [73.9134, 17.65164],
+     [73.9134, 17.65065],
+     [73.91315, 17.65027],
+     [73.91348, 17.6497],
+     [73.91383, 17.64942],
+     [73.91394, 17.64921],
+     [73.91349, 17.6494],
+     [73.91332, 17.64957],
+     [73.91317, 17.64959],
+     [73.9118, 17.64932],
+     [73.91183, 17.64919]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 1178,
+    "name": "Ghodale Tale"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.9132, 17.64922]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 1233,
+    "name": "Mukkam Tale"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.91297, 17.64967]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 1316,
+    "name": "Sonale Tale"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.91217, 17.64967]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 1345,
+    "name": "Khambale Tale"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.91181, 17.65005]
+   }
+  }
+ ]
+}

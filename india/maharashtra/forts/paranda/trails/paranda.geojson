@@ -1,0 +1,36 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Paranda",
+     "mr": "परंडा",
+     "ll": [75.4542, 18.26853],
+     "ele": 521,
+     "away": 360
+    },
+    "km": 0.1,
+    "climb": 4,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 521, 524, 525 ],
+    "rail": {
+     "name": "Mahisgaon",
+     "mr": null,
+     "km": 18.2
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [75.4542, 18.26853],
+     [75.45368, 18.26969]
+    ]
+   }
+  }
+ ]
+}

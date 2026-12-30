@@ -1,0 +1,51 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Sinhagad.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Sinhagad.jpg/1280px-Sinhagad.jpg"
+  width: 1280
+  height: 960
+  credit: "Amit mitkar at English Wikipedia"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "http://creativecommons.org/licenses/by-sa/3.0/"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sinhagad.jpg"
+- file: "Sinhagad 2010.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Sinhagad_2010.JPG/1280px-Sinhagad_2010.JPG"
+  width: 1280
+  height: 960
+  credit: "SasmitV"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sinhagad_2010.JPG"
+  taken: "2010-08"
+- file: "Kalyan Darwaza, Sinhgad fort, Pune.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Kalyan_Darwaza%2C_Sinhgad_fort%2C_Pune.jpg/1280px-Kalyan_Darwaza%2C_Sinhgad_fort%2C_Pune.jpg"
+  width: 1280
+  height: 960
+  credit: "DesiBoy101"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kalyan_Darwaza,_Sinhgad_fort,_Pune.jpg"
+  taken: "2019-02"
+- file: "View of Khadakwasla Dam from Sinhgad Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/View_of_Khadakwasla_Dam_from_Sinhgad_Fort.jpg/1280px-View_of_Khadakwasla_Dam_from_Sinhgad_Fort.jpg"
+  width: 1280
+  height: 960
+  credit: "DesiBoy101"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:View_of_Khadakwasla_Dam_from_Sinhgad_Fort.jpg"
+  taken: "2019-02"
+- file: "Attack on Singhur, 1818.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Attack_on_Singhur%2C_1818.jpg/1280px-Attack_on_Singhur%2C_1818.jpg"
+  width: 1280
+  height: 1010
+  credit: "Valentine Blacker"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Attack_on_Singhur,_1818.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Attack_on_Singhur,_1818.jpg"
+  taken: "1821"

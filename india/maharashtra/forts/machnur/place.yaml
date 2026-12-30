@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '123'
+kind: 'fort'
+notable: false
+location: [17.56811, 75.56131]
+locationAccuracy: 'close'
+summit: 'pin'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Machnur%20Fort'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

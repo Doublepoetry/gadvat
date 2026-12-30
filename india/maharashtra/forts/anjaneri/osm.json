@@ -1,0 +1,53 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Pegalwadi Khurd",
+   "mr": null,
+   "m": 1850,
+   "dir": "NW"
+  },
+  "bus": {
+   "name": "Trimbakeshwar Bus Depot",
+   "mr": null,
+   "m": 4130,
+   "dir": "NW"
+  },
+  "pathsKm": 10.1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Padli",
+   "osm": "node/2520350322",
+   "km": 17
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 40
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.57152, 19.92145],
+   "ele": 1265,
+   "match": "name"
+  },
+  "ways": [
+   "anjaneri"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Trimbakeshwar Subdistrict",
+  "road": "Anjaneri",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Anjaneri"
+ }
+}

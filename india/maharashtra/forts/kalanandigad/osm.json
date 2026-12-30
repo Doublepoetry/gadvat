@@ -1,0 +1,49 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Kalivade",
+   "mr": null,
+   "m": 1880,
+   "dir": "NE"
+  },
+  "pathsKm": 7.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Belagavi",
+   "osm": "node/582437498",
+   "km": 27
+  },
+  "airport": {
+   "name": "Belgaum Airport",
+   "iata": "IXG",
+   "osm": "way/555353901",
+   "km": 39
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.25221, 15.86021],
+   "ele": 1017,
+   "match": "pin"
+  },
+  "ways": [
+   "kalivade"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Chandgad",
+  "hamlet": "Ambewadi",
+  "historic": "Kalanidhgarh",
+  "road": "District Highway 76",
+  "state": "Maharashtra",
+  "state_district": "Kolhapur District",
+  "village": "Patane"
+ }
+}

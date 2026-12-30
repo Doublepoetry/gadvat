@@ -1,0 +1,47 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Bhaskargad.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Bhaskargad.jpg/1280px-Bhaskargad.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bhaskargad.jpg"
+- file: "Bhaskargad1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Bhaskargad1.jpg/1280px-Bhaskargad1.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bhaskargad1.jpg"
+- file: "Bhaskargad4.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Bhaskargad4.jpg/1280px-Bhaskargad4.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bhaskargad4.jpg"
+- file: "Bhaskargad3.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Bhaskargad3.jpg/1280px-Bhaskargad3.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bhaskargad3.jpg"
+- file: "Bhaskargad2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Bhaskargad2.jpg/1280px-Bhaskargad2.jpg"
+  width: 1280
+  height: 2276
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bhaskargad2.jpg"

@@ -1,0 +1,36 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '223'
+kind: 'fort'
+notable: false
+locationAccuracy: 'close'
+wikidata: 'Q3078248'
+wikipedia: 'https://en.wikipedia.org/wiki/Sinhagad'
+commons: 'Sinhagad'
+plan:
+  moveSpots:
+    - name: 'Kalyan Gate'
+      at: [18.36214, 73.7538]
+  outline: 'way/126392859'
+  features: ['node/3721058066', 'node/3721058067']
+  paths:
+    [
+      'way/859719572',
+      'way/859739528',
+      'way/1151105805',
+      'way/859718119',
+      'way/859718125',
+      'way/859718122',
+      'way/859718126',
+      'way/859718127',
+      'way/859718128',
+      'way/859718129',
+      'way/859718130',
+      'way/859718131',
+      'way/1190805202',
+      'way/860911830',
+      'way/1530537228',
+      'way/856781948',
+      'way/1530537230'
+    ]
+  sources: 'sources.yaml'

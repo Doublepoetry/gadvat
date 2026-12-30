@@ -1,0 +1,74 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Vaghivali",
+   "mr": null,
+   "m": 3220,
+   "dir": "E"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 330,
+   "dir": "N"
+  },
+  "pathsKm": 50.8,
+  "pathToTop": true,
+  "outline": [
+   [73.02848, 19.00522],
+   [73.0285, 19.00476],
+   [73.02799, 19.00474],
+   [73.02797, 19.00511],
+   [73.02809, 19.00512],
+   [73.02807, 19.00557],
+   [73.02847, 19.00559],
+   [73.02848, 19.00522]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Targhar",
+   "osm": "way/648990356",
+   "km": 2
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 4
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.02826, 19.006],
+   "ele": 31,
+   "match": "wikidata"
+  },
+  "ways": [
+   "navi-mumbai"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city": "Navi Mumbai",
+  "country": "India",
+  "country_code": "in",
+  "county": "Thane Subdistrict",
+  "historic": "Belapur Fort",
+  "postcode": "400706",
+  "road": "CIDCO Guest House Road",
+  "state": "Maharashtra",
+  "state_district": "Thane",
+  "suburb": "Belapur West"
+ }
+}

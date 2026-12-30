@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '107'
+kind: 'fort'
+notable: false
+locationAccuracy: 'close'
+wikidata: 'Q3827817'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Khanderi'
+commons: 'Khanderi'
+plan:
+  outline: 'way/281255137'
+  paths: ['way/1185701039', 'way/1484469973', 'way/1484469977']

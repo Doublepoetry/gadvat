@@ -1,0 +1,53 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.83223, 74.04579],
+  "osm": "node/9196758694"
+ },
+ "around": {
+  "village": {
+   "name": "Borhate",
+   "mr": null,
+   "m": 2360,
+   "dir": "W"
+  },
+  "pathsKm": 2.4,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kolde",
+   "osm": "node/6177088496",
+   "km": 41
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 81
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.04579, 20.83112],
+   "ele": 1134,
+   "match": "name"
+  },
+  "ways": [
+   "dhamandhar"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Baglan Taluka",
+  "historic": "Nhavigad",
+  "postcode": "423302",
+  "road": "ODR3",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Borhate"
+ }
+}

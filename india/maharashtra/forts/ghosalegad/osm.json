@@ -1,0 +1,53 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "onFort": [
+   {
+    "name": "Ghosalgad",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.09093, 18.36387]
+   }
+  ],
+  "pathsKm": 0.8,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Roha",
+   "mr": "रोहे",
+   "hi": "रोहा",
+   "osm": "node/571749457",
+   "km": 10
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 70
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.09144, 18.36379],
+   "ele": 260,
+   "match": "pin"
+  },
+  "ways": [
+   "ghosale"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Roha Taluka",
+  "postcode": "402105",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "town": "Roha"
+ }
+}

@@ -1,0 +1,8 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '193'
+kind: 'fort'
+notable: false
+location: [21.3987, 79.33228]
+locationAccuracy: 'close'
+startNames: [['Pipriyapeth (R)', 'Ramtek', 'रामटेक']]
+skipRoutesFrom: ['Ramtek']

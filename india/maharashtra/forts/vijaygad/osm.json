@@ -1,0 +1,58 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [17.30347, 73.2407],
+  "osm": "node/9196972612"
+ },
+ "around": {
+  "village": {
+   "name": "Tavsal",
+   "mr": null,
+   "m": 770,
+   "dir": "SE"
+  },
+  "bus": {
+   "name": "Free Vehicle Service Karhateshwar Temple",
+   "mr": null,
+   "m": 4030,
+   "dir": "W"
+  },
+  "pathsKm": 0.7
+ },
+ "nearest": {
+  "station": {
+   "name": "Ukshi",
+   "osm": "node/6123882592",
+   "km": 30
+  },
+  "airport": {
+   "name": "Kolhapur Airport",
+   "iata": "KLH",
+   "osm": "way/974689352",
+   "km": 132
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.24293, 17.30403],
+   "ele": 74,
+   "match": "name"
+  },
+  "ways": [
+   "tavsal"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Guhagar Taluka",
+  "hamlet": "Tavsal",
+  "historic": "Vijaygad Fort",
+  "postcode": "415614",
+  "road": "MSH4",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri"
+ }
+}

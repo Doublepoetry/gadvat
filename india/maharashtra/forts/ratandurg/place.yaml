@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '196'
+kind: 'fort'
+notable: false
+location: [16.99654, 73.2703]
+locationAccuracy: 'close'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Ratandurg%20fort'
+skipRoutesFrom: ['Ratnagiri']
+plan:
+  outline: 'way/40263918'
+  features: ['node/485571794']

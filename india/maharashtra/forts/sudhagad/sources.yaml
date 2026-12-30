@@ -1,139 +1,67 @@
-short:
-  water:
-    text: 'Tanks on top, lake not for drinking'
-    textMr: 'गडावर टाकी, तलावाचे पाणी पिऊ नये'
-    textHi: 'गढ़ पर टंकियाँ, तालाब का पानी न पिएँ'
-  stay:
-    text: 'Large wada or temple on top'
-    textMr: 'गडावर वाड्यात किंवा मंदिरात'
-    textHi: 'गढ़ पर वाड़े या मंदिर में'
-  reach:
-    text: 'ST bus from Pali to Thakurwadi'
-    textMr: 'पालीहून ठाकूरवाडीला एसटी'
-    textHi: 'पाली से ठाकूरवाडी तक एसटी'
-water:
-  - at: 'top'
-    text: 'Three large tanks are 5 minutes from the wada; the middle one is the one to drink from in summer. Do not drink the lake water.'
-    textMr: 'वाड्यापासून 5 मिनिटांवर 3 मोठी टाकी आहेत; उन्हाळ्यात मधल्या टाक्यातले पाणी प्यावे. तलावातील पाणी पिऊ नये.'
-    textHi: 'वाड़े से 5 मिनट पर 3 बड़ी टंकियाँ हैं; गर्मी में बीच वाली टंकी का पानी पिएँ. तालाब का पानी न पिएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/sudhagad/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sudhagad-fort', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    text: 'Bring and cook your own food; there are large cooking vessels on the fort.'
-    textMr: 'जेवणाची सोय स्वतः करावी; गडावर मोठी भांडी आहेत.'
-    textHi: 'खाने की व्यवस्था खुद करें; गढ़ पर बड़े बर्तन हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'The Pant Sachiv wada on the fort sleeps about 50; the Bhorai Devi temple can also be used.'
-    textMr: 'गडावरील पंतसचिव वाड्यात सुमारे 50 जण राहू शकतात; भोराई देवीच्या मंदिरातही राहता येते.'
-    textHi: 'गढ़ के पंतसचिव वाड़े में लगभग 50 लोग ठहर सकते हैं; भोराई देवी के मंदिर में भी ठहरा जा सकता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sudhagad-fort', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sudhagad-fort', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Sudhagad', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'Pachhapur is 8 km from Pali on the road to Bhira; Thakurwadi lies beyond it.'
-    textMr: 'पालीपासून भिराकडे जाणाऱ्या रस्त्यावर 8 किमीवर पाच्छापूर गाव आहे; त्यापुढे ठाकूरवाडी आहे.'
-    textHi: 'पाली से भिरा जाने वाली सड़क पर 8 किमी पर पाच्छापूर गाँव है; उसके आगे ठाकूरवाडी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/sudhagad/', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'A state transport bus runs from Pali to Thakurwadi, the base village.'
-    textMr: 'पालीहून पायथ्याच्या ठाकूरवाडीला एसटी बस जाते.'
-    textHi: 'पाली से पायथे के ठाकूरवाडी गाँव तक एसटी बस जाती है.'
-    sources:
-      - {
-          url: 'https://trekraw.com/trek-to-sudhagad-near-khopoli-in-maharashtra-on-a-low-cost/',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Khopoli is the railhead used; from there a bus goes to Pali.'
-    textMr: 'खोपोली हे जवळचे रेल्वे स्थानक वापरतात; तिथून बसने पाली गाठावे.'
-    textHi: 'खोपोली रेलवे स्टेशन काम आता है; वहाँ से बस से पाली पहुँचें.'
-    sources:
-      - {
-          url: 'https://trekraw.com/trek-to-sudhagad-near-khopoli-in-maharashtra-on-a-low-cost/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekraw.com/trek-to-sudhagad-near-khopoli-in-maharashtra-on-a-low-cost/',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'Thakurwadi to the top by an easy path with an iron ladder on the way, about 2 hours.'
-    textMr: 'ठाकूरवाडीतून सोप्या पायवाटेने गडावर सुमारे 2 तास; वाटेत लोखंडी शिडी लागते.'
-    textHi: 'ठाकूरवाडी से आसान पगडंडी से गढ़ तक लगभग 2 घंटे; रास्ते में लोहे की सीढ़ी आती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/sudhagad/', checked: '2026-12-24' }
-  - hours: [2.5, 3]
-    covers: 'one way'
-    text: 'Dhondse to the top by the stone steps through forest, 2.5 to 3 hours.'
-    textMr: 'धोंडसे गावातून झाडीतल्या दगडी पायऱ्यांच्या वाटेने गडावर 2.5 ते 3 तास.'
-    textHi: 'धोंडसे गाँव से जंगल की पत्थर की सीढ़ियों वाले रास्ते से गढ़ तक 2.5 से 3 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/sudhagad/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: "Wikipedia says there are no cisterns on the way up from Thakurwadi, while a trip report on Trek Raw says water is found at one point. Trekshitiz's Marathi page lists a tank by the Pachhapur gate and two rock-cut tanks on the Dhondse route."
-    textMr: 'विकिपीडिया म्हणते की ठाकूरवाडीच्या वाटेवर टाकी नाहीत, तर ट्रेक रॉवरील एका ट्रेकच्या वर्णनात एके ठिकाणी पाणी मिळाल्याचे आहे. ट्रेकक्षितिजचे मराठी पान पाच्छापूर दरवाजाजवळ एक टाके आणि धोंडसे वाटेवर दोन खोदीव टाकी सांगते.'
-    textHi: 'विकिपीडिया कहता है कि ठाकूरवाडी के रास्ते पर टंकियाँ नहीं हैं, जबकि ट्रेक रॉ के एक यात्रा वर्णन में एक जगह पानी मिलने की बात है. ट्रेकक्षितिज का मराठी पन्ना पाच्छापूर दरवाज़े के पास एक टंकी और धोंडसे के रास्ते पर दो खुदी हुई टंकियाँ बताता है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Sudhagad', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekraw.com/trek-to-sudhagad-near-khopoli-in-maharashtra-on-a-low-cost/',
-          checked: '2026-12-24'
-        }
-  - about: 'food'
-    text: 'Trekshitiz English says someone living on the fort can cook for 4 to 5 people; no date, and the Marathi page does not mention it.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sudhagad-fort', checked: '2026-12-24' }
-notFound: ['rope', 'guide', 'access', 'food base', 'stay base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=sudhagad-fort'
+    quote: Sudhagad is one of the ancient forts in Sahyadri.
+  - url: 'https://trekshitiz.com/fort/index.php?slug=sudhagad-fort'
+    quote: Sudhagad was included in ‘Swarajya’ in 1648.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sudhagad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sudhagad-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sudhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sudhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Sudhagad'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sudhagad/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekraw.com/trek-to-sudhagad-near-khopoli-in-maharashtra-on-a-low-cost/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekraw.com/trek-to-sudhagad-near-khopoli-in-maharashtra-on-a-low-cost/'
+    checked: '2026-12-24'
+  - url: 'https://trekraw.com/trek-to-sudhagad-near-khopoli-in-maharashtra-on-a-low-cost/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sudhagad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sudhagad/'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://en.wikipedia.org/wiki/Sudhagad'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sudhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekraw.com/trek-to-sudhagad-near-khopoli-in-maharashtra-on-a-low-cost/'
+    checked: '2026-12-24'
+Where sources disagree / Food:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sudhagad-fort'
+    checked: '2026-12-24'

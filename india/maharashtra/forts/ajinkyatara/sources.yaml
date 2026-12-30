@@ -1,117 +1,50 @@
-short:
-  water:
-    text: 'No water on top in winter and summer'
-    textMr: 'हिवाळ्यात, उन्हाळ्यात गडावर पाणी नाही'
-    textHi: 'सर्दी और गर्मी में किले पर पानी नहीं'
-  stay:
-    text: 'Temple on top for 10 to 15 people'
-    textMr: 'गडावरील मंदिरात 10 ते 15 जण'
-    textHi: 'किले के मंदिर में 10 से 15 लोग'
-  reach:
-    text: 'Bus from Satara to Adalat Wada'
-    textMr: 'साताऱ्याहून अदालत वाड्यापर्यंत बस'
-    textHi: 'सातारा से अदालत वाडा तक बस'
-water:
-  - at: 'top'
-    text: 'There is no water on the fort in summer and winter; its eight small lakes all dry up in summer.'
-    textMr: 'उन्हाळ्यात आणि हिवाळ्यात गडावर पाणी नसते; गडावरील आठ लहान तळी उन्हाळ्यात आटतात.'
-    textHi: 'गर्मी और सर्दी में गढ़ पर पानी नहीं मिलता; गढ़ के आठ छोटे तालाब गर्मी में सूख जाते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=Ajinkyatara-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/ajinkyatara/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ajinkyatara-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ajinkyatara-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=Ajinkyatara-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'The Hanuman temple on the fort sleeps 10 to 15 people.'
-    textMr: 'गडावरील हनुमान मंदिरात 10 ते 15 जण राहू शकतात.'
-    textHi: 'गढ़ के हनुमान मंदिर में 10 से 15 लोग ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ajinkyatara-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=Ajinkyatara-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'From Satara bus stand take any bus that goes by Adalat Wada and get off there; Satara to Rajwada buses run every 10 to 15 minutes.'
-    textMr: 'सातारा एसटी स्थानकावरून अदालत वाड्यामार्गे जाणारी कोणतीही बस पकडून तिथे उतरावे; सातारा ते राजवाडा बस दर 10 ते 15 मिनिटांनी आहे.'
-    textHi: 'सातारा बस अड्डे से अदालत वाडा होकर जाने वाली कोई भी बस लेकर वहीं उतरें; सातारा से राजवाडा की बस हर 10 से 15 मिनट पर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ajinkyatara-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'A paved road climbs from Satara city to the main gate, so a private vehicle can drive up to it.'
-    textMr: 'सातारा शहरातून मुख्य दरवाजापर्यंत पक्का गाडीरस्ता आहे; खाजगी वाहन थेट दरवाजापाशी जाते.'
-    textHi: 'सातारा शहर से मुख्य दरवाज़े तक पक्की सड़क है; निजी वाहन सीधे दरवाज़े तक जाता है.'
-    sources:
-      - { url: 'https://durgbharari.in/ajinkyatara/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ajinkyatara-fort',
-          checked: '2026-12-24'
-        }
-airport:
-  - text: 'The closest airport is Pune.'
-    textMr: 'सर्वात जवळचा विमानतळ पुणे आहे.'
-    textHi: 'सबसे पास का हवाई अड्डा पुणे है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Ajinkyatara', checked: '2026-12-24' }
-walk:
-  - hours: [1, 1.5]
-    covers: 'one way'
-    text: 'On foot from Satara city up to the fort takes 1 to 1.5 hours.'
-    textMr: 'सातारा शहरातून गडावर चालत जाण्यास 1 ते 1.5 तास लागतात.'
-    textHi: 'सातारा शहर से गढ़ तक पैदल 1 से 1.5 घंटे लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ajinkyatara-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/ajinkyatara/', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'On 19 June 2025 the Satara collector ordered tourist spots, this fort among them, shut from 20 June to 19 August 2025. Within a day it was explained as restrictions, not a ban. No order for later years was found.'
-    textMr: '19 जून 2025 रोजी सातारा जिल्हाधिकाऱ्यांनी या किल्ल्यासह पर्यटनस्थळे 20 जून ते 19 ऑगस्ट 2025 बंद ठेवण्याचा आदेश दिला. एका दिवसातच ही बंदी नसून निर्बंध आहेत, असे सांगण्यात आले. नंतरच्या वर्षांचा आदेश सापडला नाही.'
-    textHi: '19 जून 2025 को सातारा के जिलाधिकारी ने इस किले समेत पर्यटन स्थल 20 जून से 19 अगस्त 2025 तक बंद रखने का आदेश दिया. एक दिन के भीतर ही कहा गया कि यह रोक नहीं, सिर्फ़ पाबंदियाँ हैं. बाद के वर्षों का कोई आदेश नहीं मिला.'
-    sources:
-      - {
-          url: 'https://www.aaplamahanagar.com/maharashtra/restrictions-imposed-at-satara-tourist-spots-till-august-19/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.etvbharat.com/mr/!state/tourist-places-in-satara-district-are-not-banned-but-have-restrictions-district-collectors-u-turn-over-tourism-decision-maharashtra-news-mhs25062007108',
-          checked: '2026-12-24'
-        }
-  - about: 'station'
-    text: 'Wikipedia names Satara Road as the nearest railway station, uncited; no trek page says which station visitors use.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Ajinkyatara', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'food base', 'stay base', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ajinkyatara-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/ajinkyatara/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ajinkyatara-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ajinkyatara-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ajinkyatara-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ajinkyatara-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ajinkyatara-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ajinkyatara-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/ajinkyatara/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ajinkyatara-fort'
+    checked: '2026-12-24'
+Airport:
+  - url: 'https://en.wikipedia.org/wiki/Ajinkyatara'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=ajinkyatara-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/ajinkyatara/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.aaplamahanagar.com/maharashtra/restrictions-imposed-at-satara-tourist-spots-till-august-19/'
+    checked: '2026-12-24'
+  - url: 'https://www.etvbharat.com/mr/!state/tourist-places-in-satara-district-are-not-banned-but-have-restrictions-district-collectors-u-turn-over-tourism-decision-maharashtra-news-mhs25062007108'
+    checked: '2026-12-24'
+Where sources disagree / Railway station:
+  - url: 'https://en.wikipedia.org/wiki/Ajinkyatara'
+    checked: '2026-12-24'
+place.yaml / plan.sources:
+  - title: 'Plan of Wassota and Sattara, 1818'
+    year: '1821'
+    source: 'Blacker, Memoir of the Mahratta War'
+    url: 'https://commons.wikimedia.org/wiki/File:Wossota_%26_Sattara.jpg'
+    thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Wossota_%26_Sattara.jpg/250px-Wossota_%26_Sattara.jpg'

@@ -1,0 +1,51 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Shivneri fort1.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Shivneri_fort1.JPG/1280px-Shivneri_fort1.JPG"
+  width: 1280
+  height: 773
+  credit: "Milind.dumbare at English Wikipedia"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Shivneri_fort1.JPG"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Shivneri_fort1.JPG"
+- file: "Shivneripic8.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Shivneripic8.jpg/1280px-Shivneripic8.jpg"
+  width: 1280
+  height: 853
+  credit: "Reflectionsbyprajakta"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Shivneripic8.jpg"
+  taken: "2018-05"
+- file: "Shivneripic7.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Shivneripic7.jpg/1280px-Shivneripic7.jpg"
+  width: 1280
+  height: 853
+  credit: "Reflectionsbyprajakta"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Shivneripic7.jpg"
+  taken: "2018-05"
+- file: "Shivneripic5.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Shivneripic5.jpg/1280px-Shivneripic5.jpg"
+  width: 1280
+  height: 853
+  credit: "Reflectionsbyprajakta"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Shivneripic5.jpg"
+  taken: "2018-05"
+- file: "Boswellia serrata (4399783209).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Boswellia_serrata_%284399783209%29.jpg/1280px-Boswellia_serrata_%284399783209%29.jpg"
+  width: 1280
+  height: 960
+  credit: "Dinesh Valke from Thane, India"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Boswellia_serrata_(4399783209).jpg"
+  taken: "2010-02"

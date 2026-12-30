@@ -1,162 +1,81 @@
-short:
-  stay:
-    text: 'No shelter on top, temple at the foot'
-    textMr: 'गडावर सोय नाही, पायथ्याशी देऊळ'
-    textHi: 'किले पर नहीं, तलहटी में मंदिर'
-  reach:
-    text: 'ST bus from Bhor to Korle, 7.30 am'
-    textMr: 'भोरहून कोर्लेला एसटी, सकाळी 7.30'
-    textHi: 'भोर से कोर्ले की एसटी, सुबह 7.30'
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no shelter on the fort; a tent can be pitched but the wind is very strong.'
-    textMr: 'गडावर राहण्याची सोय नाही; तंबू ठोकून राहता येते, पण वारा प्रचंड असतो.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है; तंबू लगाकर रुक सकते हैं, पर हवा बहुत तेज़ रहती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'The Kenjalai temple in the small settlement on the machi at the foot of the fort sleeps 8 to 12 people.'
-    textMr: 'गडाच्या पायथ्याच्या माचीवरील छोट्या वस्तीतील केंजळाई देवळात 8 ते 12 जण राहू शकतात.'
-    textHi: 'गढ़ की तलहटी की माची पर छोटी बस्ती के केंजळाई मंदिर में 8 से 12 लोग ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/kenjalgad/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'A state bus leaves Bhor for Korle at 7.30 in the morning and takes about an hour.'
-    textMr: 'भोरहून कोर्ले गावासाठी सकाळी 7.30 वाजता एसटी बस आहे; ती तासाभरात पोहोचते.'
-    textHi: 'भोर से कोर्ले गाँव के लिए सुबह 7.30 बजे एसटी बस है; वह लगभग एक घंटे में पहुँचती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'Ten buses a day run from Bhor to Ambavade, about 6 km on foot from Korle; buses for Chikhalavade and Titeghar also reach Korle.'
-    textMr: 'भोरहून आंबवड्याला दिवसातून दहा बस आहेत, तिथून कोर्ले सुमारे 6 किमी पायी; चिखलवडे, टिटेघरकडे जाणाऱ्या बसनेही कोर्ले गाठता येते.'
-    textHi: 'भोर से आंबवडे के लिए दिन में दस बसें हैं, वहाँ से कोर्ले लगभग 6 किमी पैदल; चिखलवडे, टिटेघर की बसों से भी कोर्ले पहुँच सकते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'From the Wai side, take the state bus to Khavali village; the way up starts 5 to 10 minutes beyond the bus stop.'
-    textMr: 'वाईकडून एसटीने खावली गावी यावे; एसटी थांब्यापुढे 5 ते 10 मिनिटांवर गडाकडे जाणारा रस्ता सुरू होतो.'
-    textHi: 'वाई की ओर से एसटी बस से खावली गाँव आएँ; बस स्टॉप से 5 से 10 मिनट आगे गढ़ का रास्ता शुरू होता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'From Pune go by Bhor, Ambavade, Vadtumbi and Korle; a paved road lets a private vehicle reach the settlement with the Kenjalai temple on the machi.'
-    textMr: 'पुण्याहून भोर, आंबवडे, वडतुंबी, कोर्ले मार्गे जावे; पक्क्या रस्त्याने खाजगी वाहन माचीवरील केंजळाई देवळाच्या वस्तीपर्यंत जाते.'
-    textHi: 'पुणे से भोर, आंबवडे, वडतुंबी, कोर्ले होकर जाएँ; पक्की सड़क से निजी वाहन माची पर केंजळाई मंदिर वाली बस्ती तक जाता है.'
-    sources:
-      - { url: 'https://durgbharari.in/kenjalgad/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'The fort is 25 km by road from Wai and 17 km from Bhor.'
-    textMr: 'गड वाईपासून रस्त्याने 25 किमी आणि भोरपासून 17 किमी आहे.'
-    textHi: 'गढ़ वाई से सड़क से 25 किमी और भोर से 17 किमी है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort', checked: '2026-12-24' }
-walk:
-  - hours: [0.5, 0.75]
-    covers: 'one way'
-    text: 'From the settlement with the Kenjalai temple on the machi a clear path, ending in 50 to 55 rock-cut steps, takes 30 to 45 minutes.'
-    textMr: 'माचीवरील केंजळाई देवळाच्या वस्तीतून ठळक पायवाटेने, शेवटी कातळात कोरलेल्या 50 ते 55 पायऱ्या चढून, 30 ते 45 मिनिटे लागतात.'
-    textHi: 'माची की केंजळाई मंदिर वाली बस्ती से साफ़ पगडंडी से, अंत में चट्टान में कटी 50 से 55 सीढ़ियाँ चढ़कर, 30 से 45 मिनट लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/kenjalgad/', checked: '2026-12-24' }
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'On foot from Korle village the fort takes 2 hours.'
-    textMr: 'कोर्ले गावातून चालत गडावर पोहोचण्यास 2 तास लागतात.'
-    textHi: 'कोर्ले गाँव से पैदल गढ़ तक 2 घंटे लगते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
-          checked: '2026-12-24'
-        }
-  - hours: [0.5, 1]
-    covers: 'one way'
-    text: 'From Khavali a dirt road climbs to a hamlet halfway up; from there the footpath takes half an hour to 1 hour.'
-    textMr: 'खावलीहून कच्चा रस्ता अर्ध्या चढावरील वस्तीपर्यंत जातो; तिथून पायवाटेने अर्धा ते 1 तास लागतो.'
-    textHi: 'खावली से कच्चा रास्ता आधी चढ़ाई पर बसी बस्ती तक जाता है; वहाँ से पगडंडी से आधा से 1 घंटा लगता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz in Marathi and Durgbharari say the pond on top is drinkable, and Trekshitiz adds a small drinkable tank just past the cave below the rock steps. Trekshitiz in English and Wikipedia say there is no water on the fort.'
-    textMr: 'ट्रेकक्षितिजचे मराठी पान आणि दुर्गभरारीनुसार गडावरील तळ्याचे पाणी पिण्यायोग्य आहे; कातळ पायऱ्यांखालच्या गुहेपुढे पिण्याच्या पाण्याचे छोटे टाकेही आहे, असे ट्रेकक्षितिज सांगते. ट्रेकक्षितिजचे इंग्रजी पान आणि विकिपीडियानुसार गडावर पाणी नाही.'
-    textHi: 'ट्रेकक्षितिज के मराठी पेज और दुर्गभरारी के अनुसार किले के तालाब का पानी पीने लायक है; ट्रेकक्षितिज यह भी बताता है कि चट्टानी सीढ़ियों के नीचे की गुफा से आगे पीने के पानी की छोटी टंकी है. ट्रेकक्षितिज के अंग्रेज़ी पेज और विकिपीडिया के अनुसार किले पर पानी नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/kenjalgad/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Kenjalgad', checked: '2026-12-24' }
-  - about: 'water'
-    text: 'Trekshitiz in English and Wikipedia say there is no water on the way up. Trekshitiz in Marathi names a small drinkable tank just past the cave below the rock steps.'
-    textMr: 'ट्रेकक्षितिजचे इंग्रजी पान आणि विकिपीडियानुसार वाटेत पाणी नाही. ट्रेकक्षितिजच्या मराठी पानानुसार कातळ पायऱ्यांखालच्या गुहेच्या थोडे पुढे पिण्यायोग्य पाण्याचे छोटे टाके आहे.'
-    textHi: 'ट्रेकक्षितिज के अंग्रेज़ी पेज और विकिपीडिया के अनुसार रास्ते में पानी नहीं है. ट्रेकक्षितिज के मराठी पेज के अनुसार चट्टानी सीढ़ियों के नीचे की गुफा से ज़रा आगे पीने लायक पानी की छोटी टंकी है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
-          checked: '2026-12-24'
-        }
-  - about: 'walk'
-    text: 'From Raireshwar: the Trekshitiz Marathi duration line says 3 hours, its route text about 10 minutes plus 1.5 hours from the temple, and the English page about an hour from the col.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort', checked: '2026-12-24' }
-notFound: ['rope', 'guide', 'access', 'food base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=kenjalgad-fort'
+    quote: This fort is said to have been built by Bhoj Rajas of Panhala who flourished in the 12th century
+  - url: 'https://durgbharari.in/kenjalgad/'
+    quote: this fort is believed to have been built by Bhoj Raja in the 12th century
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kenjalgad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus (3):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/kenjalgad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort'
+    checked: '2026-12-24'
+Ways up / Ghera Kenjal / Time shown:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+  - note: 'Trekshitiz: from Ghera Kenjal "It takes about half an hour to reach the top of the fort"; its Marathi page gives "पाऊण तासात" (three quarters of an hour) from the hamlet'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kenjalgad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (3):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/kenjalgad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Kenjalgad'
+    checked: '2026-12-24'
+Where sources disagree / Water (2):
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=kenjalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Kenjalgad-fort'
+    checked: '2026-12-24'

@@ -1,0 +1,7 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '205'
+kind: 'fort'
+notable: false
+location: [20.20553, 76.39734]
+locationAccuracy: 'approx'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Sakharkherda%20Fort%20%28Buldhana%29'

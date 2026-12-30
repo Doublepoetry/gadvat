@@ -1,0 +1,67 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Gondhanapur",
+   "mr": null,
+   "m": 20,
+   "dir": "NE"
+  },
+  "outline": [
+   [76.5256, 20.67492],
+   [76.5257, 20.67493],
+   [76.52571, 20.67501],
+   [76.52592, 20.67501],
+   [76.52593, 20.67483],
+   [76.52593, 20.67466],
+   [76.5259, 20.67462],
+   [76.52585, 20.67464],
+   [76.52566, 20.67464],
+   [76.52562, 20.67462],
+   [76.52558, 20.67465],
+   [76.52558, 20.67479],
+   [76.5256, 20.67492]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Khamgaon",
+   "osm": "node/1069082556",
+   "km": 6
+  },
+  "airport": {
+   "name": "Jalgaon Airport",
+   "iata": "JLG",
+   "osm": "way/1011950712",
+   "km": 99
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [76.52383, 20.674],
+   "ele": 318,
+   "match": "pin"
+  },
+  "ways": [
+   "gondhanapur"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city_district": "Gondhanapur",
+  "country": "India",
+  "country_code": "in",
+  "county": "Khamgaon",
+  "postcode": "444300",
+  "state": "Maharashtra",
+  "state_district": "Buldhana District",
+  "village": "Gondhanapur"
+ }
+}

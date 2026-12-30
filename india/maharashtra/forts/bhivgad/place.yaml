@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '031'
+kind: 'fort'
+notable: false
+location: [18.91494, 73.38365]
+locationAccuracy: 'approx'
+summit: [18.91522, 73.38365]
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Bhivgad%20Fort'
+skipRoutesFrom: ['Sondewadi', 'Thakurwadi']
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

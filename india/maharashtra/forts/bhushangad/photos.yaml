@@ -1,0 +1,12 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Fort Bhushangad.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Fort_Bhushangad.jpg/1280px-Fort_Bhushangad.jpg"
+  width: 1280
+  height: 731
+  credit: "rohit gowaikar"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fort_Bhushangad.jpg"
+  taken: "2009-03"

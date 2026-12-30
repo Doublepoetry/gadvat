@@ -1,0 +1,41 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "pathsKm": 6.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kasbe Sukene",
+   "osm": "node/1316208848",
+   "km": 46
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 36
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.81641, 20.43197],
+   "ele": 1180,
+   "match": "name"
+  },
+  "ways": [
+   "way"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Dindori Taluka",
+  "historic": "Achala Fort",
+  "road": "NH360;NH953",
+  "state": "Maharashtra",
+  "state_district": "Nashik District"
+ }
+}

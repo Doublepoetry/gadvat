@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Indien2012 1356 Mahur Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Indien2012_1356_Mahur_Fort.jpg/1280px-Indien2012_1356_Mahur_Fort.jpg"
+  width: 1280
+  height: 857
+  credit: "Glasreifen"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Indien2012_1356_Mahur_Fort.jpg"
+  taken: "2012-11"
+- file: "Indien2012 1357 Mahur Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Indien2012_1357_Mahur_Fort.jpg/1280px-Indien2012_1357_Mahur_Fort.jpg"
+  width: 1280
+  height: 857
+  credit: "Glasreifen"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Indien2012_1357_Mahur_Fort.jpg"
+  taken: "2012-11"
+- file: "Mahurgad Temple.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Mahurgad_Temple.JPG/1280px-Mahurgad_Temple.JPG"
+  width: 1280
+  height: 960
+  credit: "Kulkarni1209"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mahurgad_Temple.JPG"
+  taken: "2013-09"
+- file: "Indien2012 1339 Mahur Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Indien2012_1339_Mahur_Fort.jpg/1280px-Indien2012_1339_Mahur_Fort.jpg"
+  width: 1280
+  height: 1912
+  credit: "Glasreifen"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Indien2012_1339_Mahur_Fort.jpg"
+  taken: "2012-11"
+- file: "Sri Renukadevi Temple, Mahur fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Sri_Renukadevi_Temple%2C_Mahur_fort.jpg/1280px-Sri_Renukadevi_Temple%2C_Mahur_fort.jpg"
+  width: 1280
+  height: 725
+  credit: "Yashvardhanbhagat"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sri_Renukadevi_Temple,_Mahur_fort.jpg"
+  taken: "2020-08"

@@ -1,0 +1,46 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "pathsKm": 7.3,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Boisar",
+   "mr": "बोईसर",
+   "hi": "बोईसर",
+   "osm": "node/1149274608",
+   "km": 17
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 82
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.92221, 19.82037],
+   "ele": 515,
+   "match": "pin"
+  },
+  "ways": [
+   "khodkona"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Palghar Subdistrict",
+  "historic": "Asherigad Fort",
+  "road": "NH48",
+  "state": "Maharashtra",
+  "state_district": "Palghar",
+  "village": "Khadkawane"
+ }
+}

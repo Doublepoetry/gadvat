@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Tiracol",
+     "mr": null,
+     "ll": [73.6866, 15.72164],
+     "ele": 23,
+     "away": 360
+    },
+    "km": 0,
+    "climb": 6,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [23, 29],
+    "bus": {
+     "name": "Arambol (Harmal)",
+     "mr": null,
+     "km": 4.6
+    },
+    "rail": {
+     "name": "Pernem",
+     "mr": "पेडणे",
+     "km": 14
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.6866, 15.72164],
+     [73.68623, 15.72162]
+    ]
+   }
+  }
+ ]
+}

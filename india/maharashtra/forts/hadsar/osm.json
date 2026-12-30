@@ -1,0 +1,63 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.27087, 73.80278],
+  "osm": "node/9197167322"
+ },
+ "around": {
+  "village": {
+   "name": "Kotamwadi",
+   "mr": null,
+   "m": 920,
+   "dir": "N"
+  },
+  "onFort": [
+   {
+    "name": "Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.8018, 19.26855]
+   }
+  ],
+  "pathsKm": 27.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ghoti",
+   "mr": "घोटी",
+   "osm": "node/2081254499",
+   "km": 53
+  },
+  "airport": {
+   "name": "Shirdi Airport",
+   "iata": "SAG",
+   "osm": "way/477866775",
+   "km": 76
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.8025, 19.27087],
+   "ele": 1132,
+   "match": "name"
+  },
+  "ways": [
+   "hadsar",
+   "gothaa"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Junnar",
+  "hamlet": "Kauthechiwadi",
+  "historic": "Hadsar",
+  "road": "Mashedicha Dongar",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "village": "Kotamwadi"
+ }
+}

@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Pratapgad The Fort of Valour.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Pratapgad_The_Fort_of_Valour.jpg/1280px-Pratapgad_The_Fort_of_Valour.jpg"
+  width: 1280
+  height: 851
+  credit: "Neeraj Rane"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Pratapgad_The_Fort_of_Valour.jpg"
+  taken: "2016-06"
+- file: "Mahabaleshwar Pratapgad 023.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Mahabaleshwar_Pratapgad_023.jpg/1280px-Mahabaleshwar_Pratapgad_023.jpg"
+  width: 1280
+  height: 960
+  credit: "Dhananjay Odhekar"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mahabaleshwar_Pratapgad_023.jpg"
+  taken: "2006-10"
+- file: "Statue of Chatrapati Shivaji Maharaj at Pratapgad.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Statue_of_Chatrapati_Shivaji_Maharaj_at_Pratapgad.jpg/1280px-Statue_of_Chatrapati_Shivaji_Maharaj_at_Pratapgad.jpg"
+  width: 1280
+  height: 2655
+  credit: "Success think"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Statue_of_Chatrapati_Shivaji_Maharaj_at_Pratapgad.jpg"
+  taken: "2022-03"
+- file: "Mahabaleshwar Pratapgad 004.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mahabaleshwar_Pratapgad_004.jpg/1280px-Mahabaleshwar_Pratapgad_004.jpg"
+  width: 1280
+  height: 960
+  credit: "Dhananjay Odhekar"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mahabaleshwar_Pratapgad_004.jpg"
+  taken: "2006-10"
+- file: "Pratapgad 006.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Pratapgad_006.jpg/1280px-Pratapgad_006.jpg"
+  width: 1280
+  height: 960
+  credit: "Dhananjay Odhekar"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Pratapgad_006.jpg"
+  taken: "2006-10"

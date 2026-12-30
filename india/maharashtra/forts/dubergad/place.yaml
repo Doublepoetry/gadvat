@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '057'
+kind: 'fort'
+notable: false
+location: [19.79139, 73.96905]
+locationAccuracy: 'close'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Dubergad'
+skipRoutesFrom: ['Musalgaon']
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

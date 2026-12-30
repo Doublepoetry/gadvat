@@ -1,0 +1,54 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.1134, 73.76719],
+  "osm": "node/7192403513"
+ },
+ "around": {
+  "onFort": [
+   {
+    "name": "Bhavani Mandir",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.76777, 20.11258]
+   }
+  ],
+  "pathsKm": 2.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Odha",
+   "osm": "node/794350278",
+   "km": 19
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 13
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.76747, 20.1134],
+   "ele": 975,
+   "match": "name"
+  },
+  "ways": [
+   "aashewadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Dindori Taluka",
+  "hamlet": "Zarlipada",
+  "historic": "Ramshej Fort",
+  "road": "NH848;SH22",
+  "state": "Maharashtra",
+  "state_district": "Nashik District"
+ }
+}

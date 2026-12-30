@@ -1,0 +1,51 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Terekhol Fort Entrance.JPG"
+  src: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Terekhol_Fort_Entrance.JPG"
+  width: 1280
+  height: 1707
+  credit: "Mvkulkarni23"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Terekhol_Fort_Entrance.JPG"
+  taken: "2007-01"
+- file: "Terekhol Church 1.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Terekhol_Church_1.JPG/1280px-Terekhol_Church_1.JPG"
+  width: 1280
+  height: 960
+  credit: "Mvkulkarni23"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Terekhol_Church_1.JPG"
+  taken: "2007-01"
+- file: "Terekhol Church.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Terekhol_Church.JPG/1280px-Terekhol_Church.JPG"
+  width: 1280
+  height: 960
+  credit: "Mvkulkarni23"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Terekhol_Church.JPG"
+  taken: "2007-01"
+- file: "Fort Teracol.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Fort_Teracol.jpg/1280px-Fort_Teracol.jpg"
+  width: 1280
+  height: 960
+  credit: "Cajie"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fort_Teracol.jpg"
+  taken: "2015-10"
+- file: "In the memory of Goa Freedom Fighters.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/In_the_memory_of_Goa_Freedom_Fighters.JPG/1280px-In_the_memory_of_Goa_Freedom_Fighters.JPG"
+  width: 1280
+  height: 960
+  credit: "Mvkulkarni23"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:In_the_memory_of_Goa_Freedom_Fighters.JPG"

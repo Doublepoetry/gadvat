@@ -1,0 +1,45 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Ballarpur",
+     "mr": "बल्लारपूर",
+     "ll": [79.34168, 19.85022],
+     "ele": 183,
+     "away": 990
+    },
+    "km": 0.1,
+    "climb": 11,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [183, 191],
+    "toTop": [
+     [79.34125, 19.85101],
+     [79.34153, 19.85101]
+    ],
+    "bus": {
+     "name": "Ballarpur",
+     "mr": null,
+     "km": 0.9
+    },
+    "rail": {
+     "name": "Balharshah",
+     "mr": null,
+     "km": 0.6
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [79.34168, 19.85022],
+     [79.34125, 19.85101]
+    ]
+   }
+  }
+ ]
+}

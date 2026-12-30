@@ -1,0 +1,70 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [21.14843, 79.08404],
+  "osm": "way/123890250"
+ },
+ "around": {
+  "bus": {
+   "name": "Railway Station",
+   "mr": null,
+   "m": 630,
+   "dir": "N"
+  },
+  "pathsKm": 12.2,
+  "outline": [
+   [79.08452, 21.14894],
+   [79.08497, 21.14848],
+   [79.08454, 21.14788],
+   [79.08409, 21.148],
+   [79.08337, 21.14826],
+   [79.08313, 21.1484],
+   [79.08319, 21.14852],
+   [79.08452, 21.14894]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Nagpur Junction railway station",
+   "osm": "node/13360738966",
+   "km": 1
+  },
+  "airport": {
+   "name": "Dr. Babasaheb Ambedkar International Airport",
+   "hi": "डॉ॰ बाबासाहेब आंबेडकर अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "NAG",
+   "osm": "way/128552031",
+   "km": 8
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [79.08432, 21.14815],
+   "ele": 350,
+   "match": "wikidata"
+  },
+  "ways": [
+   "nagpur"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "city": "Nagpur",
+  "country": "India",
+  "country_code": "in",
+  "county": "Nagpur Urban Taluka",
+  "historic": "Sitabuldi Fort",
+  "postcode": "440001",
+  "road": "NH53",
+  "state": "Maharashtra",
+  "state_district": "Nagpur",
+  "suburb": "Ramdaspeth"
+ }
+}

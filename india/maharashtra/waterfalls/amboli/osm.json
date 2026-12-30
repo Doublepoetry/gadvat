@@ -1,0 +1,64 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Amboli",
+   "mr": null,
+   "m": 3430,
+   "dir": "NE"
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Sawantwadi Road",
+   "hi": "सावंतवाड़ी रोड",
+   "osm": "node/1705551315",
+   "km": 24
+  },
+  "airport": {
+   "name": "Manohar International Airport",
+   "hi": "मनोहर अंतर्राष्ट्रीय हवाईअड्डा",
+   "iata": "GOX",
+   "osm": "way/952223958",
+   "km": 27
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.99466, 15.93993],
+   "ele": 642,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": null,
+    "mr": null,
+    "ll": [73.99466, 15.93993],
+    "ele": 642
+   },
+   "bus": {
+    "name": "BANDA BUS STAND",
+    "mr": null,
+    "km": 19.5
+   },
+   "rail": {
+    "name": "Sawantwadi Road",
+    "mr": null,
+    "km": 23.9
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Sawantwadi Taluka",
+  "postcode": "416532",
+  "road": "NH548H",
+  "state": "Maharashtra",
+  "state_district": "Sindhudurg",
+  "village": "Amboli"
+ }
+}

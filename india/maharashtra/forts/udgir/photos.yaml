@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Udgir Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Udgir_Fort.jpg/1280px-Udgir_Fort.jpg"
+  width: 1280
+  height: 365
+  credit: "Creator:Sachin B Parsewar Template:Author: Sachin B Parsewar"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Udgir_Fort.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Udgir_Fort.jpg"
+  taken: "2009"
+- file: "Indien2012 1253 Kandhar Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Indien2012_1253_Kandhar_Fort.jpg/1280px-Indien2012_1253_Kandhar_Fort.jpg"
+  width: 1280
+  height: 857
+  credit: "Glasreifen"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Indien2012_1253_Kandhar_Fort.jpg"
+  taken: "2012-11"
+- file: "Indien2012 1244 Kandhar Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Indien2012_1244_Kandhar_Fort.jpg/1280px-Indien2012_1244_Kandhar_Fort.jpg"
+  width: 1280
+  height: 857
+  credit: "Glasreifen"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Indien2012_1244_Kandhar_Fort.jpg"
+  taken: "2012-11"
+- file: "Indien2012 1252 Kandhar Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Indien2012_1252_Kandhar_Fort.jpg/1280px-Indien2012_1252_Kandhar_Fort.jpg"
+  width: 1280
+  height: 1912
+  credit: "Glasreifen"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Indien2012_1252_Kandhar_Fort.jpg"
+  taken: "2012-11"
+- file: "Indien2012 1241 Kandhar Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Indien2012_1241_Kandhar_Fort.jpg/1280px-Indien2012_1241_Kandhar_Fort.jpg"
+  width: 1280
+  height: 857
+  credit: "Glasreifen"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Indien2012_1241_Kandhar_Fort.jpg"
+  taken: "2012-11"

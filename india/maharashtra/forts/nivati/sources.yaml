@@ -1,104 +1,63 @@
-short:
-  water:
-    text: 'No water anywhere on the fort'
-    textMr: 'गडावर कुठेही पाणी नाही'
-    textHi: 'किले पर कहीं भी पानी नहीं'
-  stay:
-    text: 'No stay on top, homestays near Bhogave'
-    textMr: 'गडावर नाही, भोगवेजवळ घरगुती निवास'
-    textHi: 'किले पर नहीं, भोगवे के पास घरेलू आवास'
-  reach:
-    text: 'Bus from Kudal to Kille Nivati'
-    textMr: 'कुडाळहून किल्ले निवतीला बस'
-    textHi: 'कुडाळ से किल्ले निवती तक बस'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no water anywhere on the fort.'
-    textMr: 'गडावर कुठेही पाण्याची सोय नाही.'
-    textHi: 'गढ़ पर कहीं भी पानी की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/nivti/', checked: '2026-12-24' }
-months:
-  best: [10, 5]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort: bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही: जेवण स्वतः सोबत आणावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: खाना अपने साथ लाएँ.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=nivati', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'There are homestays and resorts near Bhogave beach.'
-    textMr: 'भोगवे किनाऱ्याजवळ घरगुती निवास व विश्रामधामे आहेत.'
-    textHi: 'भोगवे तट के पास घरेलू आवास और विश्रामगृह हैं.'
-    sources:
-      - { url: 'https://www.tanderlust.com/nivati-fort-sindhudurg/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'From Kudal bus stand the Kille Nivati bus goes straight to the village; the fort is in Kille Nivati, not Nivati.'
-    textMr: 'कुडाळ बस स्थानकातून किल्ले निवती बसने थेट गावात जाता येते; किल्ला किल्ले निवती गावात आहे, निवती गावात नाही.'
-    textHi: 'कुडाळ बस स्थानक से किल्ले निवती बस सीधे गाँव जाती है; किला किल्ले निवती गाँव में है, निवती गाँव में नहीं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'From Malvan take a Vasco, Panaji or Vengurla bus to Parule Bazar; buses from there to Kille Nivati are few.'
-    textMr: 'मालवणहून वास्को, पणजी किंवा वेंगुर्ला बसने परुळे बाजार येथे उतरावे; तिथून किल्ले निवतीला मोजक्याच बस आहेत.'
-    textHi: 'मालवण से वास्को, पणजी या वेंगुर्ला बस से परुळे बाजार उतरें; वहाँ से किल्ले निवती के लिए बसें कम हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'A rickshaw from Parule Bazar covers the 7 km to the fort.'
-    textMr: 'परुळे बाजारातून रिक्षाने 7 किमीवरील किल्ल्यापर्यंत जाता येते.'
-    textHi: 'परुळे बाजार से रिक्शा 7 किमी दूर किले तक जाती है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'An auto from Kudal bus stand or station costs about Rs 500 to 600 one way.'
-    textMr: 'कुडाळ बस स्थानक किंवा रेल्वे स्टेशनहून रिक्षाचे एका बाजूचे भाडे सुमारे 500 ते 600 रुपये आहे.'
-    textHi: 'कुडाळ बस स्थानक या रेलवे स्टेशन से ऑटो का एक तरफ़ का किराया लगभग 500 से 600 रुपये है.'
-    sources:
-      - { url: 'https://www.tanderlust.com/nivati-fort-sindhudurg/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Kille Nivati is about 26 km from Malvan by the coastal highway; a paved road runs from its bus stand to the fort gate.'
-    textMr: 'किल्ले निवती मालवणपासून सागरी महामार्गाने सुमारे 26 किमी आहे; बस थांब्यापासून किल्ल्याच्या दरवाजापर्यंत पक्का रस्ता आहे.'
-    textHi: 'किल्ले निवती मालवण से सागरी राजमार्ग से लगभग 26 किमी है; बस अड्डे से किले के दरवाज़े तक पक्की सड़क है.'
-    sources:
-      - { url: 'https://durgbharari.in/nivti/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/nivti/', checked: '2026-12-24' }
-station:
-  - text: 'Kudal is the nearest railway station, 25 to 30 km from the fort.'
-    textMr: 'कुडाळ हे जवळचे रेल्वे स्टेशन आहे, किल्ल्यापासून 25 ते 30 किमी.'
-    textHi: 'कुडाळ पास का रेलवे स्टेशन है, किले से 25 से 30 किमी.'
-    sources:
-      - { url: 'https://www.tanderlust.com/nivati-fort-sindhudurg/', checked: '2026-12-24' }
-walk:
-  - hours: [0.17, 0.25]
-    covers: 'one way'
-    text: 'From the last bus stop in Kille Nivati the climb to the fort takes 10 to 15 minutes.'
-    textMr: 'किल्ले निवती गावातील बसच्या शेवटच्या थांब्यापासून किल्ल्यापर्यंत चढाईला 10 ते 15 मिनिटे लागतात.'
-    textHi: 'किल्ले निवती गाँव के आख़िरी बस अड्डे से किले तक चढ़ाई में 10 से 15 मिनट लगते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati', checked: '2026-12-24' }
-checks:
-  - about: 'airport'
-    text: 'The only page naming an airport is from 2021-07-11: it says Chipi airport had not opened yet and names Goa Dabolim instead. Likely out of date.'
-    sources:
-      - { url: 'https://www.tanderlust.com/nivati-fort-sindhudurg/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=nivati'
+    quote: Shivaji Maharaj built this fort after Sindhudurga.
+  - url: 'https://durgbharari.in/nivti/'
+    quote: it is believed that Shivaji Maharaj built this fort while building a chain of sub-forts around Sindhudurg to protect it
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/nivti/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=nivati'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://www.tanderlust.com/nivati-fort-sindhudurg/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati'
+    checked: '2026-12-24'
+How to reach / By jeep (2):
+  - url: 'https://www.tanderlust.com/nivati-fort-sindhudurg/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/nivti/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/nivti/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://www.tanderlust.com/nivati-fort-sindhudurg/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=nivati'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Nivati%20Fort-fort'
+Where sources disagree / Airport:
+  - url: 'https://www.tanderlust.com/nivati-fort-sindhudurg/'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'middle of the violet wall outline on the headland, on Esri World Imagery; the highest ground within 250 m is off the fort'

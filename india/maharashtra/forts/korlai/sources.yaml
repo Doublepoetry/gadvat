@@ -1,110 +1,50 @@
-short:
-  water:
-    text: 'Tank on top, bring a rope and bucket'
-    textMr: 'गडावर टाके, दोर आणि बादली लागते'
-    textHi: 'किले पर टंकी, रस्सी और बाल्टी चाहिए'
-  stay:
-    text: 'No shelter on top, stay in Revdanda'
-    textMr: 'किल्ल्यावर नाही, रेवदंड्याला सोय'
-    textHi: 'किले पर नहीं, रेवदंडा में व्यवस्था'
-  reach:
-    text: 'Murud-Janjira bus stops by Korlai'
-    textMr: 'मुरुड-जंजिरा बस कोर्लईच्या वेशीवर'
-    textHi: 'मुरुड-जंजिरा की बस, कोर्लई के पास उतरें'
-water:
-  - at: 'top'
-    text: 'A covered cistern on the fort has drinking water; a rope and bucket are needed to draw it.'
-    textMr: 'गडावर पिण्याच्या पाण्याचे बंदिस्त टाके आहे; पाणी काढण्यासाठी दोर आणि बादली लागते.'
-    textHi: 'गढ़ पर पीने के पानी की ढकी हुई टंकी है; पानी निकालने के लिए रस्सी और बाल्टी चाहिए.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/korlai/', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Water is available in the base village.'
-    textMr: 'पायथ्याच्या गावात पाणी मिळते.'
-    textHi: 'तलहटी के गाँव में पानी मिलता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Korlai-fort', checked: '2026-12-24' }
-months:
-  best: [9, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort: bring your own.'
-    textMr: 'किल्ल्यावर जेवणाची सोय नाही: स्वतःचे जेवण सोबत आणावे.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no shelter to stay in on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Stay is available in Revdanda, Murud or Alibag.'
-    textMr: 'रेवदंडा, मुरूड किंवा अलिबाग येथे राहण्याची सोय होते.'
-    textHi: 'रेवदंडा, मुरूड या अलिबाग में ठहरने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Korlai-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Take a bus to Revdanda; buses bound for Murud-Janjira stop at the edge of Korlai village.'
-    textMr: 'रेवदंड्यापर्यंत बसने यावे; मुरुड-जंजिऱ्याला जाणारी बस कोर्लई गावाच्या वेशीवर सोडते.'
-    textHi: 'रेवदंडा तक बस से आएँ; मुरुड-जंजिरा जाने वाली बस कोर्लई गाँव की सीमा पर छोड़ती है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Korlai-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Auto-rickshaws run from Revdanda to Korlai village.'
-    textMr: 'रेवदंड्याहून कोर्लई गावात रिक्षा जातात.'
-    textHi: 'रेवदंडा से कोर्लई गाँव तक रिक्शा जाते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Korlai-fort', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'After Revdanda, cross the Kundalika creek bridge and turn right for Korlai; a rough road runs on from the fishing quarter to the lighthouse.'
-    textMr: 'रेवदंड्यानंतर कुंडलिका खाडीवरील पूल ओलांडून उजवीकडे कोर्लई गाव; कोळीवाड्यातून कच्चा रस्ता दीपगृहापर्यंत जातो.'
-    textHi: 'रेवदंडा के बाद कुंडलिका खाड़ी का पुल पार कर दाएँ कोर्लई गाँव; कोलीवाड़े से कच्ची सड़क दीपगृह तक जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'walk'
-    text: 'Trekshitiz Marathi: 10 to 15 minutes by the steps behind the lighthouse, 40 to 45 minutes from Korlai village by the ridge. Trekshitiz English: 25 minutes by the stairs. Durgbharari: 20 to 30 minutes by the ridge path.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Korlai-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/korlai/', checked: '2026-12-24' }
-notFound: ['rope', 'guide', 'access', 'food base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/korlai/'
+    checked: '2026-12-24'
+Water / At the base:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Korlai-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Korlai-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Korlai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Korlai-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Korlai-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Korlai-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/korlai/'
+    checked: '2026-12-24'
+place.yaml / plan.sources:
+  - title: Portuguese map of Korlai fort
+    year: '1639'
+    source: Mariz Carneiro
+    url: 'https://commons.wikimedia.org/wiki/File:Portuguese_Map_of_Korlai_Fort%2C_1639.jpg'
+    thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Portuguese_Map_of_Korlai_Fort%2C_1639.jpg/250px-Portuguese_Map_of_Korlai_Fort%2C_1639.jpg'

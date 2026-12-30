@@ -1,22 +1,16 @@
-reach:
-  - by: 'road'
-    text: 'Nandoshi village is 36 km from Satara via Rahimatpur, and 15 km from Rahimatpur; it can also be reached through Pusesavali.'
-    textMr: 'नांदोशी गाव सातारापासून रहिमतपूरमार्गे 36 किमी आणि रहिमतपूरपासून 15 किमी आहे; पुसेसावळीमार्गेही येता येते.'
-    textHi: 'नांदोशी गाँव सातारा से रहिमतपूर होकर 36 किमी और रहिमतपूर से 15 किमी है; पुसेसावळी होकर भी पहुँचा जा सकता है.'
-    sources:
-      - { url: 'https://durgbharari.in/nandoshi/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/nandoshi/', checked: '2026-12-24' }
-notFound:
-  [
-    'water',
-    'months',
-    'rope',
-    'guide',
-    'access',
-    'food',
-    'stay',
-    'station',
-    'airport',
-    'signal',
-    'walk'
-  ]
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+district:
+  - note: the district the pages give
+  - url: 'https://durgbharari.in/nandoshi/'
+    quote: 'The fort is located in Nandoshi village of Khatav taluka, Satara district.'
+First line:
+  - url: 'https://durgbharari.in/nandoshi/'
+    quote: 'The fort is located in Nandoshi village of Khatav taluka, Satara district.'
+  - url: 'https://durgbharari.in/nandoshi/'
+    quote: 'In the village, the structure is known as Gosavi’s Fort.'
+How to reach / By road:
+  - url: 'https://durgbharari.in/nandoshi/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/nandoshi/'
+    checked: '2026-12-24'

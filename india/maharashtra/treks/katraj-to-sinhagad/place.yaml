@@ -1,0 +1,7 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '297'
+kind: 'trek'
+notable: false
+location: [18.39749, 73.85758]
+locationAccuracy: 'close'
+startNames: [['Shindewadi', 'Katraj Ghat', 'कात्रज घाट']]

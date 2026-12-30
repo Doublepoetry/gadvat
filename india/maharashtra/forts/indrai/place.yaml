@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '082'
+kind: 'fort'
+notable: false
+location: [20.363, 74.2105]
+locationAccuracy: 'close'
+wikidata: 'Q13115867'
+wikipedia: 'https://en.wikipedia.org/wiki/Indrai_fort'
+commons: 'Indrai Fort'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

@@ -1,0 +1,66 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Olavan",
+   "mr": null,
+   "m": 3260,
+   "dir": "SE"
+  },
+  "pathsKm": 0.4
+ },
+ "nearest": {
+  "station": {
+   "name": "Achirne",
+   "hi": "अचिर्णे",
+   "osm": "node/10251526307",
+   "km": 11
+  },
+  "airport": {
+   "name": "Kolhapur Airport",
+   "iata": "KLH",
+   "osm": "way/974689352",
+   "km": 56
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.84175, 16.413],
+   "ele": 733,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Kurli",
+    "mr": null,
+    "ll": [73.82641, 16.43851],
+    "ele": 203
+   },
+   "straightKm": 3.3,
+   "km": 4.7,
+   "climb": 530,
+   "min": 110,
+   "grade": "hard",
+   "bus": {
+    "name": "Bhui Bavada ST Bus Stop",
+    "mr": null,
+    "km": 14.5
+   },
+   "rail": {
+    "name": "Achirne",
+    "mr": null,
+    "km": 8.8
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Kankavli Taluka",
+  "state": "Maharashtra",
+  "state_district": "Sindhudurg"
+ }
+}

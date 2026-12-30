@@ -1,0 +1,54 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.31823, 73.71441],
+  "osm": "node/9197167317"
+ },
+ "around": {
+  "village": {
+   "name": "Darewadi",
+   "mr": null,
+   "m": 2670,
+   "dir": "E"
+  },
+  "pathsKm": 10.2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Khardi",
+   "mr": "खर्डी",
+   "hi": "खर्डी",
+   "osm": "node/823469674",
+   "km": 44
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 77
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.7158, 19.31657],
+   "ele": 836,
+   "match": "name"
+  },
+  "ways": [
+   "moroshiwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Junnar",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "village": "Anjanwale"
+ }
+}

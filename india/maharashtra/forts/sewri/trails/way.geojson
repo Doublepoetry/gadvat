@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": null,
+     "mr": null,
+     "ll": [72.85984, 19.00104],
+     "ele": 10
+    },
+    "km": 0,
+    "climb": 4,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [10, 14],
+    "bus": {
+     "name": "Prabodhankar Thakare Udyan Sewri",
+     "mr": "प्रभोधनकार ठाकरे उद्यान शिवडी",
+     "km": 0.9
+    },
+    "rail": {
+     "name": "Sewri",
+     "mr": null,
+     "km": 0.6
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [72.85984, 19.00104],
+     [72.85987, 19.00089]
+    ]
+   }
+  }
+ ]
+}

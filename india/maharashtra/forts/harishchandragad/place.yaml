@@ -1,0 +1,40 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '079'
+kind: 'fort'
+notable: false
+location: [19.39145, 73.79387]
+locationAccuracy: 'close'
+wikidata: 'Q3696257'
+wikipedia: 'https://en.wikipedia.org/wiki/Harishchandragad'
+commons: 'Harishchandragad'
+plan:
+  features:
+    [
+      'node/10706350151',
+      'node/13970069823',
+      'node/5666275400',
+      'node/9197143307',
+      'node/13983825787',
+      'node/9197143308'
+    ]
+  paths:
+    [
+      'way/864984587',
+      'way/1350883479',
+      'way/1351729960',
+      'way/1351249110',
+      'way/1150903967',
+      'way/1150616780',
+      'way/1150903968',
+      'way/864984586',
+      'way/1150616779',
+      'way/864984588',
+      'way/1351729963',
+      'way/1150903971',
+      'way/1529160653',
+      'way/1150903965',
+      'way/864984589',
+      'way/1150903970'
+    ]
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

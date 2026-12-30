@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '116'
+kind: 'fort'
+notable: false
+location: [19.5935, 73.63885]
+locationAccuracy: 'close'
+wikidata: 'Q28173976'
+wikipedia: 'https://en.wikipedia.org/wiki/Kulang_Fort'
+commons: 'Kulang Fort'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

@@ -1,0 +1,55 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.20548, 72.88692],
+  "osm": "node/9196813674"
+ },
+ "around": {
+  "village": {
+   "name": "Uplat (Shanwarpada)",
+   "mr": null,
+   "m": 3320,
+   "dir": "SE"
+  },
+  "pathsKm": 0.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Sanjan",
+   "hi": "संजान",
+   "osm": "node/2682274360",
+   "km": 7
+  },
+  "airport": {
+   "name": "Surat Airport",
+   "iata": "STV",
+   "osm": "way/91677201",
+   "km": 102
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.88692, 20.20548],
+   "ele": 111,
+   "match": "name"
+  },
+  "ways": [
+   "kajali"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Talasari Taluka",
+  "historic": "Ballalgad Fort",
+  "neighbourhood": "KK Nagar",
+  "postcode": "401606",
+  "road": "NH48",
+  "state": "Maharashtra",
+  "state_district": "Palghar",
+  "town": "Talasari"
+ }
+}

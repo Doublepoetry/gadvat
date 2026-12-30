@@ -1,136 +1,60 @@
-short:
-  water:
-    text: 'Only two clean tanks on top, all year'
-    textMr: 'गडावर फक्त दोन टाक्यांत, बारमाही'
-    textHi: 'गढ़ पर सिर्फ दो टंकियों में, साल भर'
-  stay:
-    text: 'No stay on top, temple at Wadi Beldar'
-    textMr: 'गडावर नाही, वाडी बेलदारच्या मंदिरात'
-    textHi: 'गढ़ पर नहीं, वाडी बेलदार के मंदिर में'
-water:
-  - at: 'top'
-    text: 'Drinking water is available on the fort all year; only two of its many rock-cut cisterns have clear drinkable water.'
-    textMr: 'गडावर बारमाही पिण्याचे पाणी आहे; अनेक खोदीव टाक्यांपैकी फक्त दोन टाक्यांत स्वच्छ पिण्यायोग्य पाणी आहे.'
-    textHi: 'गढ़ पर साल भर पीने का पानी है; कई खुदी हुई टंकियों में से सिर्फ दो में साफ पीने लायक पानी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Sumargad', checked: '2026-12-24' }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort',
-        checked: '2026-12-24'
-      }
-rope:
-  needed: true
-  text: 'A rope is advised on the foot-wide rock-cut ledge along the cliff before the ladder; an iron peg gives support at its narrowest point.'
-  textMr: 'शिडीच्या आधी कड्यात कोरलेल्या फूटभर रुंद वाटेवर दोर वापरण्याचा सल्ला आहे; सर्वात अरुंद जागी आधारासाठी लोखंडी खुंटी आहे.'
-  textHi: 'सीढ़ी से पहले चट्टान में कटे एक फुट चौड़े रास्ते पर रस्सी की सलाह दी जाती है; सबसे संकरी जगह पर सहारे के लिए लोहे की खूँटी है.'
-  sources:
-    - { url: 'https://durgbharari.in/sumargad/', checked: '2026-12-24' }
-guide:
-  needed: true
-  text: 'A guide is advised from both the Mahipatgad and Rasalgad sides: the forest is dense and wild animals roam; novices can hire one at Wadi Beldar.'
-  textMr: 'महिपतगड आणि रसाळगड या दोन्ही बाजूंनी वाटाड्या घेण्याचा सल्ला आहे: जंगल घनदाट आहे आणि हिंस्र प्राण्यांचा वावर आहे; नवख्यांना वाडी बेलदारमध्ये वाटाड्या मिळतो.'
-  textHi: 'महिपतगड और रसाळगड दोनों ओर से मार्गदर्शक लेने की सलाह है: जंगल घना है और जंगली जानवर घूमते हैं; नए लोगों को वाडी बेलदार में मार्गदर्शक मिलता है.'
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://durgbharari.in/sumargad/', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort; bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही; स्वतःचे जेवण सोबत आणावे.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है; अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sumargad-fort', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Wadi Beldar, a hamlet of 10 to 12 houses, serves tea, snacks and meals.'
-    textMr: '10 ते 12 घरांच्या वाडी बेलदार वस्तीत चहा, नाश्ता आणि जेवण मिळते.'
-    textHi: '10 से 12 घरों की वाडी बेलदार बस्ती में चाय, नाश्ता और खाना मिलता है.'
-    sources:
-      - { url: 'https://durgbharari.in/sumargad/', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no shelter to stay in on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sumargad-fort', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'The Maruti temple at Wadi Beldar serves as a place for trekkers to stay.'
-    textMr: 'वाडी बेलदार येथील मारुती मंदिरात ट्रेकर्सना मुक्काम करता येतो.'
-    textHi: 'वाडी बेलदार के मारुति मंदिर में ट्रेकर ठहर सकते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/sumargad/', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'A dirt road fit for jeeps runs from Wadi Jaitapur to Wadi Beldar, up to where the Sumargad spur meets the road.'
-    textMr: 'वाडी जैतापूर ते वाडी बेलदार जीप जाण्याजोगा कच्चा रस्ता आहे; सुमारगडाची सोंड रस्त्याला मिळते तिथपर्यंत जीप जाते.'
-    textHi: 'वाडी जैतापूर से वाडी बेलदार तक जीप लायक कच्ची सड़क है; जहाँ सुमारगड की धार सड़क से मिलती है वहाँ तक जीप जाती है.'
-    sources:
-      - { url: 'https://durgbharari.in/sumargad/', checked: '2026-12-24' }
-signal:
-  - text: 'A 2016 trek report found mobile signal across the whole Mahipatgad, Sumargad and Rasalgad area.'
-    textMr: '2016 च्या एका ट्रेक वृत्तांतानुसार महिपतगड, सुमारगड आणि रसाळगड या संपूर्ण भागात मोबाईलला रेंज मिळाली.'
-    textHi: '2016 के एक ट्रेक वृत्तांत के अनुसार महिपतगड, सुमारगड और रसाळगड के पूरे इलाके में मोबाइल सिग्नल मिला.'
-    sources:
-      - {
-          url: 'https://www.tripoto.com/maharashtra/trips/mahipat-sumar-rasal-forts-adventurous-trio-in-konkan-maharashtra-india-57ea03de3fb9a',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [2.5, 3]
-    covers: 'one way'
-    text: 'From Wadi Beldar, the base hamlet of Mahipatgad, Sumargad is 2.5 to 3 hours away.'
-    textMr: 'महिपतगडाच्या पायथ्याच्या वाडी बेलदारहून सुमारगड 2.5 ते 3 तासांवर आहे.'
-    textHi: 'महिपतगड की तलहटी के वाडी बेलदार से सुमारगड 2.5 से 3 घंटे दूर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/sumargad/', checked: '2026-12-24' }
-  - hours: [4, 4]
-    covers: 'one way'
-    text: 'From Malde village the fort is about 4 hours away via the Gurkhind pass.'
-    textMr: 'माळदे गावातून गुरुखिंड मार्गे गडावर जायला सुमारे 4 तास लागतात.'
-    textHi: 'माळदे गाँव से गुरुखिंड होकर गढ़ तक करीब 4 घंटे लगते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/sumargad/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz differs between its own pages. The English one says there is a year-round water source on the way, the Marathi one says water is not easily found on the way.'
-    textMr: 'ट्रेकक्षितिजच्याच दोन पानांत फरक आहे. इंग्रजी पान म्हणते की वाटेत बारमाही पाणी आहे, मराठी पान म्हणते की वाटेत पाणी सहज मिळत नाही.'
-    textHi: 'ट्रेकक्षितिज के ही दो पन्नों में फर्क है. अंग्रेज़ी पन्ना कहता है कि रास्ते में साल भर पानी है, मराठी पन्ना कहता है कि रास्ते में पानी आसानी से नहीं मिलता.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Sumargad-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort',
-          checked: '2026-12-24'
-        }
-  - about: 'walk'
-    text: 'Rasalgad to Sumargad: Trekshitiz says 4.5 hours, Durgbharari about 6 hours via Mharkhind and Gurkhind.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/sumargad/', checked: '2026-12-24' }
-notFound: ['access', 'station', 'airport']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Sumargad'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://durgbharari.in/sumargad/'
+    checked: '2026-12-24'
+Guide / Needed:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sumargad/'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sumargad-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://durgbharari.in/sumargad/'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sumargad-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://durgbharari.in/sumargad/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/sumargad/'
+    checked: '2026-12-24'
+Mobile signal:
+  - url: 'https://www.tripoto.com/maharashtra/trips/mahipat-sumar-rasal-forts-adventurous-trio-in-konkan-maharashtra-india-57ea03de3fb9a'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sumargad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://durgbharari.in/sumargad/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sumargad-fort'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Sumargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sumargad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/sumargad/'
+    checked: '2026-12-24'

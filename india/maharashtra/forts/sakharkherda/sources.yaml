@@ -1,31 +1,16 @@
-short:
-  reach:
-    text: 'ST bus from Mehkar to Sakharkherda'
-    textMr: 'मेहकरहून साखरखेर्ड्याला एसटी'
-    textHi: 'मेहकर से साखरखेर्डा तक एसटी'
-reach:
-  - by: 'road'
-    text: 'A small mound next to the road into Sakharkherda village, 22 km from Mehkar and 47 km from Sindkhed Raja, holds what is left of the fort.'
-    textMr: 'किल्ल्याचे अवशेष साखरखेर्डा गावात जाणाऱ्या रस्त्यालगतच्या छोट्या टेकाडावर आहेत; सिंदखेड राजापासून 47 किमी, मेहकरपासून 22 किमी.'
-    textHi: 'किले के अवशेष साखरखेर्डा गाँव में जाने वाली सड़क के पास छोटे टीले पर हैं; सिंदखेड राजा से 47 किमी, मेहकर से 22 किमी.'
-    sources:
-      - { url: 'https://durgbharari.in/sakharkherda/', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'State transport buses run from Mehkar bus stand to Sakharkherda several times a day.'
-    textMr: 'मेहकर बस स्थानकातून साखरखेर्ड्यासाठी दिवसातून अनेक एसटी बस सुटतात.'
-    textHi: 'मेहकर बस स्टैंड से साखरखेर्डा के लिए दिन में कई एसटी बसें चलती हैं.'
-    sources:
-      - {
-          url: 'https://stmahamandalportal.in/mehkar-bus-stand-time-table.html',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.33, 0.33]
-    covers: 'whole route'
-    text: 'Seeing the inside takes about 5 minutes and the walk around the outside about 15 minutes.'
-    textMr: 'आतील भाग पाहायला सुमारे 5 मिनिटे आणि बाहेरून फेरी मारायला सुमारे 15 मिनिटे लागतात.'
-    textHi: 'भीतरी हिस्सा देखने में लगभग 5 मिनट और बाहर से चक्कर लगाने में लगभग 15 मिनट लगते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/sakharkherda/', checked: '2026-12-24' }
-notFound:
-  ['water', 'months', 'rope', 'guide', 'access', 'food', 'stay', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+First line:
+  - url: 'https://durgbharari.in/sakharkherda/'
+    quote: 'at the edge of Sakhar Kherda village, we discovered the last remnants of a small fort'
+  - url: 'https://durgbharari.in/sakharkherda/'
+    quote: in 1724 this very village witnessed an event that changed the political map of the Deccan
+How to reach / By road:
+  - url: 'https://durgbharari.in/sakharkherda/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://stmahamandalportal.in/mehkar-bus-stand-time-table.html'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://durgbharari.in/sakharkherda/'
+    checked: '2026-12-24'

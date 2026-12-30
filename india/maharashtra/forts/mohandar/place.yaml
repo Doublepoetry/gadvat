@@ -1,0 +1,13 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '151'
+kind: 'fort'
+notable: false
+location: [20.44256, 73.89442]
+locationAccuracy: 'approx'
+wikidata: 'Q96393690'
+wikipedia: 'https://en.wikipedia.org/wiki/Mohandar_fort'
+filename: '151-mohandar-fortshidka-fort.md'
+startNames: [[null, 'Mohandari', 'मोहनदरी']]
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

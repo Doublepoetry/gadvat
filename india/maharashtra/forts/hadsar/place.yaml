@@ -1,0 +1,15 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '076'
+kind: 'fort'
+notable: false
+locationAccuracy: 'approx'
+wikidata: 'Q24951841'
+wikipedia: 'https://en.wikipedia.org/wiki/Hadsar'
+commons: 'Hadsar'
+skipRoutesAt: [[19.27323, 73.79509]]
+plan:
+  gates:
+    - at: [19.27116, 73.80674]
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

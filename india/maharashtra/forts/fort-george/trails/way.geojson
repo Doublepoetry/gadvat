@@ -1,0 +1,44 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": null,
+     "mr": null,
+     "ll": [72.83831, 18.94097],
+     "ele": 11
+    },
+    "km": 0,
+    "climb": 9,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [11, 6],
+    "toTop": [
+     [72.83851, 18.94119],
+     [72.83657, 18.94008]
+    ],
+    "bus": {
+     "name": "Indira Dock",
+     "mr": null,
+     "km": 0.4
+    },
+    "rail": {
+     "name": "Mumbai CSMT",
+     "mr": "मुंबई सीएसएमटी",
+     "km": 0.3
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [72.83831, 18.94097],
+     [72.83851, 18.94119]
+    ]
+   }
+  }
+ ]
+}

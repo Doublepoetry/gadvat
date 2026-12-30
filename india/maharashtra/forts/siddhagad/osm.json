@@ -1,0 +1,58 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.15898, 73.52167],
+  "osm": "node/7573091831"
+ },
+ "around": {
+  "village": {
+   "name": "Sidgarh",
+   "mr": null,
+   "m": 510,
+   "dir": "NE"
+  },
+  "pathsKm": 32.8,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Shelu",
+   "mr": "शेलुू",
+   "hi": "शेलु",
+   "osm": "node/1078212032",
+   "km": 24
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 52
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.52139, 19.15981],
+   "ele": 991,
+   "match": "name"
+  },
+  "ways": [
+   "borwadi",
+   "dhaapadpaada",
+   "narivali"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Murbad Subdistrict",
+  "hamlet": "Sidgarh",
+  "historic": "Siddhagad fort",
+  "road": "Siddhagad route",
+  "state": "Maharashtra",
+  "state_district": "Thane"
+ }
+}

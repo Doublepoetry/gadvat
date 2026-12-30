@@ -1,0 +1,85 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.19198, 73.54026],
+  "osm": "node/9197147728"
+ },
+ "around": {
+  "village": {
+   "name": "Daapadpada",
+   "mr": null,
+   "m": 1440,
+   "dir": "SW"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 2010,
+   "dir": "NW"
+  },
+  "onFort": [
+   {
+    "name": "Shiv Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.54014, 19.1919]
+   },
+   {
+    "name": "Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.54155, 19.18851]
+   },
+   {
+    "name": "Mahadev Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.54406, 19.18951]
+   }
+  ],
+  "pathsKm": 27.7,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Shelu",
+   "mr": "शेलुू",
+   "hi": "शेलु",
+   "osm": "node/1078212032",
+   "km": 27
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 55
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.54026, 19.19143],
+   "ele": 544,
+   "match": "wikidata"
+  },
+  "ways": [
+   "deheri",
+   "uchale",
+   "khopivli"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Murbad Subdistrict",
+  "hamlet": "Uchale",
+  "historic": "Gorakhgad",
+  "road": "Uchale to Gorakhgad",
+  "state": "Maharashtra",
+  "state_district": "Thane",
+  "village": "Deheri"
+ }
+}

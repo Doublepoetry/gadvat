@@ -1,0 +1,3 @@
+# How this way is put together, by hand. The trail job reads it and writes samrad.geojson.
+id: samrad
+osm: ['way/865047083', 'way/1528846639']

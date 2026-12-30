@@ -1,0 +1,53 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Gorhe",
+   "mr": null,
+   "m": 3260,
+   "dir": "SE"
+  },
+  "pathsKm": 4.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Saphale",
+   "mr": "सफाळे",
+   "hi": "सफाले",
+   "osm": "node/529961821",
+   "km": 20
+  },
+  "airport": {
+   "name": "Chhatrapati Shivaji Maharaj International Airport",
+   "mr": "छत्रपती शिवाजी महाराज आंतरराष्ट्रीय विमानतळ",
+   "hi": "छत्रपति शिवाजी महाराज अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BOM",
+   "osm": "way/22826676",
+   "km": 66
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [72.98971, 19.67133],
+   "ele": 583,
+   "match": "name"
+  },
+  "ways": [
+   "gorhe"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Wada Subdistrict",
+  "historic": "Kohoj Fort",
+  "postcode": "421303",
+  "road": "Wada - Manor Road",
+  "state": "Maharashtra",
+  "state_district": "Palghar",
+  "village": "Khutal"
+ }
+}

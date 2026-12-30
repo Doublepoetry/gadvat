@@ -1,0 +1,66 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.06747, 74.51671],
+  "osm": "way/1246810193"
+ },
+ "around": {
+  "village": {
+   "name": "Jamgaon",
+   "mr": null,
+   "m": 630,
+   "dir": "SE"
+  },
+  "pathsKm": 3.4,
+  "outline": [
+   [74.51629, 19.06777],
+   [74.51628, 19.06704],
+   [74.51734, 19.06702],
+   [74.51736, 19.06775],
+   [74.51629, 19.06777]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Akolner",
+   "osm": "node/6171411391",
+   "km": 18
+  },
+  "airport": {
+   "name": "Shirdi Airport",
+   "iata": "SAG",
+   "osm": "way/477866775",
+   "km": 71
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.51671, 19.06747],
+   "ele": 773,
+   "match": "name"
+  },
+  "ways": [
+   "jamgaon"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Parner",
+  "historic": "Jamgaon Fort",
+  "industrial": "Substation",
+  "postcode": "414103",
+  "road": "MDR62",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District",
+  "village": "Bhalawani"
+ }
+}

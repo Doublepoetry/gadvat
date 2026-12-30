@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '002'
+kind: 'fort'
+notable: false
+location: [19.46604, 73.68468]
+locationAccuracy: 'close'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Ajobagad%20Fort'
+skipRoutesFrom: ['Veluk']
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

@@ -1,0 +1,59 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.09423, 73.42919],
+  "osm": "node/9197017971"
+ },
+ "around": {
+  "village": {
+   "name": "Mahad",
+   "mr": "महाड",
+   "m": 1580,
+   "dir": "S"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 1270,
+   "dir": "S"
+  },
+  "pathsKm": 1.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Sape Wamane",
+   "osm": "node/6166925966",
+   "km": 7
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 75
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.42891, 18.09423],
+   "ele": 191,
+   "match": "name"
+  },
+  "ways": [
+   "chambharkhind"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mahad Taluka",
+  "historic": "Fort Mahendragad",
+  "postcode": "402300",
+  "road": "NH66",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "town": "Mahad"
+ }
+}

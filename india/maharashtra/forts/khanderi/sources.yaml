@@ -1,111 +1,41 @@
-short:
-  water:
-    text: 'Drinking-water tank on the fort'
-    textMr: 'किल्ल्यावर पिण्याच्या पाण्याचे टाके'
-    textHi: 'किले पर पीने के पानी की टंकी'
-  stay:
-    text: 'No stay on the fort, resorts in Alibag'
-    textMr: 'किल्ल्यावर नाही, अलिबाग व थळला सोय'
-    textHi: 'किले पर नहीं, अलिबाग और थळ में है'
-  reach:
-    text: 'ST bus from Alibag to Thal, then boat'
-    textMr: 'अलिबागहून थळला एसटी, पुढे बोट'
-    textHi: 'अलिबाग से थळ तक एसटी, फिर नाव'
-water:
-  - at: 'top'
-    text: 'Khanderi has a drinking-water tank.'
-    textMr: 'खांदेरीवर पिण्याच्या पाण्याचे टाके आहे.'
-    textHi: 'खांदेरी पर पीने के पानी की टंकी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Khanderi-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Khanderi-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'base'
-    text: 'Alibag and Thal have restaurants.'
-    textMr: 'अलिबाग आणि थळ येथे उपाहारगृहे आहेत.'
-    textHi: 'अलिबाग और थळ में भोजनालय हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Khanderi-fort', checked: '2026-12-24' }
-  - at: 'top'
-    text: 'Bring your own food.'
-    textMr: 'जेवणाची सोय स्वतः करावी.'
-    textHi: 'खाने की व्यवस्था खुद करें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Khanderi-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Khanderi-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Alibag and Thal have resorts.'
-    textMr: 'अलिबाग आणि थळ येथे राहण्यासाठी विश्रामगृहे आहेत.'
-    textHi: 'अलिबाग और थळ में ठहरने के लिए विश्रामगृह हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Khanderi-fort', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'ST buses run from Alibag to Thal, the village the boats leave from.'
-    textMr: 'अलिबागहून थळपर्यंत एसटी बस आहेत; किल्ल्याच्या बोटी थळहून सुटतात.'
-    textHi: 'अलिबाग से थळ तक एसटी बसें चलती हैं; किले की नावें थळ से जाती हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Khanderi-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Khanderi-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'The Thal turn is 4 km from Alibag on the Alibag to Revas road.'
-    textMr: 'अलिबाग-रेवस रस्त्यावर अलिबागपासून 4 किमीवर थळचा फाटा आहे.'
-    textHi: 'अलिबाग-रेवस सड़क पर अलिबाग से 4 किमी पर थळ का मोड़ है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Khanderi-fort', checked: '2026-12-24' }
-  - by: 'boat'
-    text: "Fishermen's boats go to the fort from the shore near Thal market; most leave to fish by about 6 am, so come early."
-    textMr: 'थळ बाजारपेठेजवळच्या किनाऱ्यावरून कोळ्यांच्या बोटी किल्ल्यावर जातात; बहुतेक बोटी सकाळी 6 च्या सुमारास मासेमारीला निघतात, म्हणून लवकर यावे.'
-    textHi: 'थळ बाज़ार के पास के किनारे से मछुआरों की नावें किले तक जाती हैं; ज़्यादातर नावें सुबह करीब 6 बजे मछली पकड़ने निकल जाती हैं, इसलिए जल्दी पहुँचें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Khanderi-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Khanderi-fort', checked: '2026-12-24' }
-  - by: 'boat'
-    text: 'Khanderi has a jetty, so boats can land at high or low tide.'
-    textMr: 'खांदेरीवर धक्का असल्याने भरती-ओहोटी कधीही बोट लावता येते.'
-    textHi: 'खांदेरी पर जेट्टी है, इसलिए ज्वार या भाटे में कभी भी नाव लग सकती है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Khanderi-fort', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'A 2023 article says Mumbai Port Trust permission is needed and the island is not open to tourists. A December 2025 news report says tourists come by boat from Thal and the Gateway of India with nobody controlling them, and Trekshitiz mentions no permission.'
-    textMr: '2023 च्या एका लेखानुसार मुंबई पोर्ट ट्रस्टची परवानगी लागते आणि बेट पर्यटकांसाठी खुले नाही. डिसेंबर 2025 च्या बातमीनुसार पर्यटक थळ आणि गेटवे ऑफ इंडियाहून बोटीने येतात व त्यांच्यावर कोणाचे नियंत्रण नाही; ट्रेकक्षितिजवर परवानगीचा उल्लेख नाही.'
-    textHi: '2023 के एक लेख के अनुसार मुंबई पोर्ट ट्रस्ट की अनुमति चाहिए और द्वीप पर्यटकों के लिए खुला नहीं है. दिसंबर 2025 की एक खबर के अनुसार पर्यटक थळ और गेटवे ऑफ इंडिया से नाव से आते हैं और उन पर किसी का नियंत्रण नहीं है; ट्रेकक्षितिज पर अनुमति का ज़िक्र नहीं है.'
-    sources:
-      - {
-          url: 'https://www.knocksense.com/mumbai/explore-trails-of-history-by-the-arabian-sea-head-to-khanderi-from-mumbai-for-a-one-day-getaway',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://pudhari.news/maharashtra/raigad/filth-at-world-heritage-khanderi-fort-maharashtra-ab96',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'rope', 'guide', 'station', 'airport', 'signal', 'walk']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Khanderi-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Khanderi-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Khanderi-fort'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Khanderi-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Khanderi-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Khanderi-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Khanderi-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Khanderi-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Khanderi-fort'
+    checked: '2026-12-24'
+How to reach / By boat:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Khanderi-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Khanderi-fort'
+    checked: '2026-12-24'
+How to reach / By boat (2):
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Khanderi-fort'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.knocksense.com/mumbai/explore-trails-of-history-by-the-arabian-sea-head-to-khanderi-from-mumbai-for-a-one-day-getaway'
+    checked: '2026-12-24'
+  - url: 'https://pudhari.news/maharashtra/raigad/filth-at-world-heritage-khanderi-fort-maharashtra-ab96'
+    checked: '2026-12-24'

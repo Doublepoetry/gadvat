@@ -1,194 +1,93 @@
-water:
-  - at: 'top'
-    text: 'Drinking water is plentiful at Bhimashankar all year.'
-    textMr: 'भीमाशंकरला वर्षभर पिण्याचे पाणी विपुल प्रमाणात मिळते.'
-    textHi: 'भीमाशंकर में साल भर पीने का पानी भरपूर मिलता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=Bhimashankar-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort',
-          checked: '2026-12-24'
-        }
-food:
-  - at: 'top'
-    text: 'There are eating places at Bhimashankar.'
-    textMr: 'भीमाशंकरला जेवणासाठी हॉटेल आहेत.'
-    textHi: 'भीमाशंकर में खाने के लिए होटल हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    text: 'Bhimashankar has a state tourism hotel outside the village and costly rooms in village homes; rooms are hard to get in the monsoon.'
-    textMr: 'भीमाशंकर गावाबाहेर पर्यटन महामंडळाचे हॉटेल आहे आणि गावात घरगुती पण महाग सोय होते; पावसाळ्यात राहण्याची गैरसोय होते.'
-    textHi: 'भीमाशंकर गाँव के बाहर पर्यटन निगम का होटल है और गाँव में घरों में महँगी व्यवस्था होती है; बरसात में ठहरने में दिक़्क़त होती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=Bhimashankar-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'A night stay can be arranged in Khandas.'
-    textMr: 'खांडस गावात रात्रीच्या मुक्कामाची सोय होऊ शकते.'
-    textHi: 'खांडस गाँव में रात रुकने की व्यवस्था हो सकती है.'
-    sources:
-      - {
-          url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'Buses run from Karjat to Kashele and Khandas, but their timings are unreliable.'
-    textMr: 'कर्जतहून कशेळे आणि खांडसला बस जातात, पण त्यांच्या वेळा बेभरवशाच्या आहेत.'
-    textHi: 'कर्जत से कशेळे और खांडस के लिए बसें जाती हैं, पर उनके समय भरोसे के नहीं हैं.'
-    sources:
-      - {
-          url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Shared tum-tums and vans run from the west side of Neral station to Kashele and on to Khandas; rickshaws also go from Karjat.'
-    textMr: 'नेरळ स्थानकाच्या पश्चिमेकडून कशेळे आणि पुढे खांडसपर्यंत शेअर टमटम व व्हॅन मिळतात; कर्जतहूनही रिक्षा जातात.'
-    textHi: 'नेरळ स्टेशन के पश्चिम की ओर से कशेळे और आगे खांडस तक शेयर टमटम और वैन मिलती हैं; कर्जत से भी रिक्शा जाते हैं.'
-    sources:
-      - {
-          url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=Bhimashankar-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'From the bridge on the tar road at Khandas, the left turn leads to Shidi Ghat and the right to Ganesh Ghat.'
-    textMr: 'खांडसजवळ डांबरी रस्त्यावरील पुलापासून डावीकडची वाट शिडी घाटाकडे आणि उजवीकडची गणेश घाटाकडे जाते.'
-    textHi: 'खांडस के पास पक्की सड़क के पुल से बाईं ओर का रास्ता शिडी घाट और दाईं ओर का गणेश घाट जाता है.'
-    sources:
-      - {
-          url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/',
-          checked: '2026-12-24'
-        }
-station:
-  - text: 'Trekkers come by train to Karjat or Neral.'
-    textMr: 'ट्रेकर्स रेल्वेने कर्जत किंवा नेरळला येतात.'
-    textHi: 'ट्रेकर रेल से कर्जत या नेरळ आते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [4, 4]
-    covers: 'one way'
-    text: 'Khandas to Bhimashankar by Shidi Ghat, about 4 hours; three ladders in the first hour and a half, then a rock patch.'
-    textMr: 'खांडसहून शिडी घाटाने भीमाशंकर सुमारे 4 तास; पहिल्या दीड तासात 3 शिड्या आणि नंतर एक कातळटप्पा लागतो.'
-    textHi: 'खांडस से शिडी घाट होकर भीमाशंकर लगभग 4 घंटे; पहले डेढ़ घंटे में 3 सीढ़ियाँ और फिर एक चट्टानी हिस्सा आता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'access'
-    text: 'In 2024 the Wildlife Department closed the whole Khandas to Bhimashankar route, Shidi Ghat included, until 30 September (news of 3 August 2024). No official page for 2025 or 2026 was found; travel blogs say it recurs.'
-    sources:
-      - {
-          url: 'https://www.thebridgechronicle.com/news/bhimashankar-trails-closed-for-tourism-until-september-30',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'The 2024 closure news says entering restricted parts of the sanctuary without permission brings action under the Wildlife Protection Act; no page says how a trekker gets permission.'
-    sources:
-      - {
-          url: 'https://www.thebridgechronicle.com/news/bhimashankar-trails-closed-for-tourism-until-september-30',
-          checked: '2026-12-24'
-        }
-  - about: 'months'
-    text: "Trekshitiz gives 'all year' for Bhimashankar as a whole, but the same page says Shidi Ghat turns very slippery in the monsoon, and the route was closed in the 2024 monsoon."
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort',
-          checked: '2026-12-24'
-        }
-  - about: 'reach'
-    text: 'Karjat to Khandas is about 14 km on the Marathi Trekshitiz page and around 34 km on its English page.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=Bhimashankar-fort',
-          checked: '2026-12-24'
-        }
-  - about: 'rope'
-    text: 'A page says: A rope is advised for the stream crossing below the ladders; groups fix one from a bolt for beginners on the rock patch above the third ladder.'
-    sources:
-      - {
-          url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/',
-          checked: '2026-12-24'
-        }
-  - about: 'guide'
-    text: 'A page says: Shidi Ghat is hard and should not be taken without an experienced guide.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'A page says: A July 2026 order during heavy rain barred entering fast water, standing under falls, filming at risky spots and alcohol at Bhimashankar.'
-    sources:
-      - {
-          url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'food base', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bhimashankar-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort'
+    checked: '2026-12-24'
+Best months:
+  - note: 'The official season is for Bhimashankar as a whole, not this walk, so no months are shown'
+'Rules and closures / Closure, August to September':
+  - url: 'https://www.thebridgechronicle.com/news/bhimashankar-trails-closed-for-tourism-until-september-30'
+    checked: '2026-11-29'
+Food / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort'
+    checked: '2026-12-24'
+  - url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bhimashankar-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/'
+    checked: '2026-12-24'
+  - url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bhimashankar-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort'
+    checked: '2026-12-24'
+  - url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/'
+    checked: '2026-12-24'
+Ways up / Khandas / Time shown:
+  - url: 'https://tripsaffron.com/blog/bhimashankar/bhimashankar-trek-guide'
+    checked: '2026-11-29'
+  - note: 'Only blogs time it ("around 4.5 hours" up from Khandas), so no time is shown'
+Ways up / Khandas / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort'
+    checked: '2026-12-24'
+  - url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.thebridgechronicle.com/news/bhimashankar-trails-closed-for-tourism-until-september-30'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://www.thebridgechronicle.com/news/bhimashankar-trails-closed-for-tourism-until-september-30'
+    checked: '2026-12-24'
+Where sources disagree / Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort'
+    checked: '2026-12-24'
+Where sources disagree / How to reach:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bhimashankar-fort'
+    checked: '2026-12-24'
+Where sources disagree / Rope:
+  - url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/'
+    checked: '2026-12-24'
+  - url: 'https://nomadosauras.com/2017/09/12/bhimashankar-sidhi-ghat/'
+    checked: '2026-12-24'
+Where sources disagree / Guide:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bhimashankar-fort'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (3):
+  - url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/'
+    checked: '2026-12-24'
+  - url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/'
+    checked: '2026-12-24'
+  - url: 'https://www.punekarnews.in/heavy-rain-restrictions-imposed-at-tourist-spots-in-junnar-ambegaon-to-ensure-visitor-safety/'
+    checked: '2026-12-24'
+place.yaml / location:
+  - note: "OSM's Bhimashankar Temple, where the climb from Khandas by Shidi Ghat ends"
+place.yaml / summit:
+  - note: 'The temple is the top: the walk ends there, not on higher ground on the plateau'
+place.yaml / startNames:
+  - note: OSM maps Kadhewadi nearest the road head; every source starts the walk from Khandas

@@ -1,135 +1,70 @@
-short:
-  water:
-    text: 'On the plateau all year'
-    textMr: 'पठारावर बारमाही'
-    textHi: 'पठार पर साल भर'
-  stay:
-    text: 'Homes or tents on top, tell them ahead'
-    textMr: 'पठारावर घरात किंवा तंबूत, आधी कळवा'
-    textHi: 'पठार पर घर या तंबू में, पहले बताएँ'
-  reach:
-    text: 'ST bus from Bhor to the foot'
-    textMr: 'भोरहून पायथ्यापर्यंत एसटी'
-    textHi: 'भोर से पायथे तक एसटी'
-water:
-  - at: 'top'
-    text: 'Drinking water is available on the plateau all year; the families living there drink from the gomukh cistern on the way to the temple.'
-    textMr: 'पठारावर पिण्याचे पाणी बारमाही मिळते; तिथे राहणारी कुटुंबे मंदिराच्या वाटेवरील गोमुखी टाक्याचे पाणी पितात.'
-    textHi: 'पठार पर पीने का पानी साल भर मिलता है; वहाँ रहने वाले परिवार मंदिर के रास्ते के गोमुखी टाके का पानी पीते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Raireshwar-fort', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/raireshwar/', checked: '2026-12-24' }
-months:
-  best: [9, 3]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort',
-        checked: '2026-12-24'
-      }
-stay:
-  - at: 'top'
-    text: 'Villagers on the plateau put visitors up in their homes or in tents if told in advance; the shed beside the temple sleeps 10 to 15.'
-    textMr: 'पूर्वकल्पना दिल्यास पठारावरील ग्रामस्थ घरात किंवा तंबूत राहण्याची सोय करतात; मंदिराशेजारच्या शेडमध्ये 10 ते 15 जण राहू शकतात.'
-    textHi: 'पहले से बताने पर पठार के ग्रामीण घर में या तंबू में ठहरने की व्यवस्था करते हैं; मंदिर के पास के शेड में 10 से 15 लोग ठहर सकते हैं.'
-    sources:
-      - {
-          url: 'https://pilgrimdata.in/temple/raireshwar-temple-raireshwar-plateau-ta-bhor-dist-pune/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/raireshwar/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'ST buses from Bhor reach the foot of the plateau by the Bhor, Ambawade, Vadtumbi, Korle road.'
-    textMr: 'भोरहून एसटी बस भोर-आंबवडे-वडतुंबी-कोर्ले रस्त्याने पठाराच्या पायथ्यापर्यंत जाते.'
-    textHi: 'भोर से एसटी बस भोर-आंबवडे-वडतुंबी-कोर्ले सड़क से पठार के पायथे तक जाती है.'
-    sources:
-      - { url: 'https://durgbharari.in/raireshwar/', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'A bus runs from Bhor to Rayri village, where the Sambardara route starts.'
-    textMr: 'भोरहून रायरी गावासाठी बस आहे; तिथून सांबरदऱ्याची वाट सुरू होते.'
-    textHi: 'भोर से रायरी गाँव के लिए बस है; वहाँ से सांबरदरा का रास्ता शुरू होता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Raireshwar is 29 km from Bhor, and a private vehicle can go up to the foot of the plateau.'
-    textMr: 'रायरेश्वर भोरपासून 29 किमी आहे आणि खाजगी वाहन पठाराच्या पायथ्यापर्यंत जाते.'
-    textHi: 'रायरेश्वर भोर से 29 किमी है और निजी वाहन पठार के पायथे तक जाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [0.5, 0.75]
-    covers: 'one way'
-    text: 'From the road head at the foot to the temple takes 30 to 45 minutes: cement steps, then an iron ladder on the last stage, then a path across the plateau.'
-    textMr: 'पायथ्याच्या रस्त्यापासून मंदिरापर्यंत 30 ते 45 मिनिटे लागतात: सिमेंटच्या पायऱ्या, शेवटच्या टप्प्यात लोखंडी शिडी आणि मग पठारावरची वाट.'
-    textHi: 'पायथे की सड़क से मंदिर तक 30 से 45 मिनट लगते हैं: सीमेंट की सीढ़ियाँ, आखिरी हिस्से में लोहे की सीढ़ी और फिर पठार का रास्ता.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/raireshwar/', checked: '2026-12-24' }
-      - {
-          url: 'https://pilgrimdata.in/temple/raireshwar-temple-raireshwar-plateau-ta-bhor-dist-pune/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort',
-          checked: '2026-12-24'
-        }
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'From Rayri village by the Sambardara route, about 2 hours to Raireshwar.'
-    textMr: 'रायरी गावातून सांबरदऱ्याच्या वाटेने रायरेश्वरला सुमारे 2 तास.'
-    textHi: 'रायरी गाँव से सांबरदरा के रास्ते रायरेश्वर तक लगभग 2 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort',
-          checked: '2026-12-24'
-        }
-  - hours: [3, 3]
-    covers: 'one way'
-    text: 'From the Tite dam and Korle side, about 3 hours; the path is hard in places.'
-    textMr: 'टिटेधरण कोर्ले बाजूने सुमारे 3 तास; वाट काही ठिकाणी अवघड आहे.'
-    textHi: 'टिटेधरण कोर्ले की ओर से लगभग 3 घंटे; रास्ता कुछ जगहों पर कठिन है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'food'
-    text: 'Trekshitiz says to arrange your own food; Durgbharari says the Jangam family can arrange meals, and Pilgrimdata (2026) says locals arrange breakfast with notice.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/raireshwar/', checked: '2026-12-24' }
-      - {
-          url: 'https://pilgrimdata.in/temple/raireshwar-temple-raireshwar-plateau-ta-bhor-dist-pune/',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'In June 2021, during Covid, the Bhor taluka administration banned tourism on Raireshwar and Rohideshwar, Lokmat reported. It is not known whether that order still stands, and no later ban was found.'
-    textMr: 'जून 2021 मध्ये कोविडच्या काळात भोर तालुका प्रशासनाने रायरेश्वर आणि रोहिडेश्वरवर पर्यटनबंदी घातली होती, असे लोकमतने म्हटले आहे. तो आदेश अजून लागू आहे का हे कळत नाही, आणि नंतरची बंदी आढळली नाही.'
-    textHi: 'जून 2021 में कोविड के दौरान भोर तालुका प्रशासन ने रायरेश्वर और रोहिडेश्वर पर पर्यटन बंद किया था, ऐसा लोकमत ने बताया. वह आदेश अब भी लागू है या नहीं, यह पता नहीं, और बाद की कोई रोक नहीं मिली.'
-    sources:
-      - {
-          url: 'https://www.lokmat.com/pune/big-decision-bhor-administration-tourism-ban-raireshwar-rohideshwar-forts-avoid-congestion-a727/',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'rope', 'guide', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+History:
+  - url: 'https://durgbharari.in/raireshwar/'
+    quote: this not exactly a fort but an 11 km long and 1.5 km wide plateau
+  - url: 'https://mr.wikipedia.org/wiki/रायरेश्वर'
+    quote: 'गडावर रायरेश्वर पठाराची लांबी ११.०४ कि.मी. असून, रुंदी १.०२ कि.मी. आहे.'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Raireshwar-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/raireshwar/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://pilgrimdata.in/temple/raireshwar-temple-raireshwar-plateau-ta-bhor-dist-pune/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/raireshwar/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://durgbharari.in/raireshwar/'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort'
+    checked: '2026-12-24'
+Ways up / Pudchewadi / Grade:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=raireshwar-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/raireshwar/'
+    checked: '2026-12-24'
+  - note: a fixed iron ladder on the last stage of this route
+  - site: trekshitiz.com
+    quote: शेवटच्या टप्प्यात शिडी लावलेली आहे
+  - site: durgbharari.in
+    quote: 'Previously when the ladder was not placed here, one had to climb this path by using mountaineering equipment and techniques.'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/raireshwar/'
+    checked: '2026-12-24'
+  - url: 'https://pilgrimdata.in/temple/raireshwar-temple-raireshwar-plateau-ta-bhor-dist-pune/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (3):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Raireshwar-fort'
+Where sources disagree / Food:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Raireshwar-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/raireshwar/'
+    checked: '2026-12-24'
+  - url: 'https://pilgrimdata.in/temple/raireshwar-temple-raireshwar-plateau-ta-bhor-dist-pune/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.lokmat.com/pune/big-decision-bhor-administration-tourism-ban-raireshwar-rohideshwar-forts-avoid-congestion-a727/'
+    checked: '2026-12-24'

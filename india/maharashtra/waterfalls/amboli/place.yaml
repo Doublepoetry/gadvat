@@ -1,0 +1,6 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '300'
+kind: 'waterfall'
+notable: false
+location: [15.93993, 73.99466]
+locationAccuracy: 'close'

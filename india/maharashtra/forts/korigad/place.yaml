@@ -1,0 +1,14 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '113'
+kind: 'fort'
+notable: false
+location: [18.62, 73.385]
+locationAccuracy: 'close'
+wikidata: 'Q378531'
+wikipedia: 'https://en.wikipedia.org/wiki/Korigad'
+commons: 'Korigad'
+skipRoutesFrom: ['Ambevane']
+plan:
+  outline: 'way/97391941'
+  features: ['way/252848697']
+  paths: ['way/96974917', 'way/96974863', 'way/615429652', 'way/1150983591', 'way/96974836']

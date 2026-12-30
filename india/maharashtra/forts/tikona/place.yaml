@@ -1,0 +1,27 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '242'
+kind: 'fort'
+notable: false
+locationAccuracy: 'close'
+wikidata: 'Q3633183'
+wikipedia: 'https://en.wikipedia.org/wiki/Tikona'
+commons: 'Tikona'
+startNames: [['Shindewadi', 'Tikona Peth', 'तिकोनापेठ']]
+plan:
+  moveSpots:
+    - name: 'Tikona Fort Lake'
+      at: [18.63174, 73.51245]
+  outline: 'way/83510498'
+  features: ['way/83672406', 'way/1174147646', 'way/83672542', 'node/974335115']
+  paths:
+    [
+      'way/83672541',
+      'way/1232083480',
+      'way/1232083479',
+      'way/83717410',
+      'way/83672382',
+      'way/83716551',
+      'way/83716861',
+      'way/1150983592'
+    ]

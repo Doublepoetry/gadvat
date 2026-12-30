@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": null,
+     "mr": null,
+     "ll": [72.83833, 19.04176],
+     "ele": 13
+    },
+    "km": 0,
+    "climb": 0,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [13, 5],
+    "bus": {
+     "name": "Mahim Church",
+     "mr": null,
+     "km": 0.3
+    },
+    "rail": {
+     "name": "Mahim Junction",
+     "mr": "माहिम जंक्शन",
+     "km": 0.9
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [72.83833, 19.04176],
+     [72.838, 19.042]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '069'
+kind: 'fort'
+notable: false
+location: [18.36407, 73.09116]
+locationAccuracy: 'approx'
+wikidata: 'Q24950067'
+wikipedia: 'https://en.wikipedia.org/wiki/Ghosalegad_Fort'
+commons: 'Ghosalegad Fort'
+startNames: [[null, 'Ghosale', 'घोसाळे']]

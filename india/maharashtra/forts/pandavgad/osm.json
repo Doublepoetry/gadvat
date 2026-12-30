@@ -1,0 +1,52 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [17.99827, 73.86364],
+  "osm": "node/5458494016"
+ },
+ "around": {
+  "village": {
+   "name": "Menwali",
+   "mr": null,
+   "m": 3280,
+   "dir": "S"
+  },
+  "pathsKm": 4.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Wathar",
+   "osm": "node/6163559239",
+   "km": 31
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 65
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.86336, 17.99855],
+   "ele": 1272,
+   "match": "name"
+  },
+  "ways": [
+   "way",
+   "menwali"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Wai",
+  "postcode": "412803",
+  "state": "Maharashtra",
+  "state_district": "Satara",
+  "town": "Wai"
+ }
+}

@@ -1,0 +1,10 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '063'
+kind: 'fort'
+notable: false
+location: [20.77319, 74.53351]
+locationAccuracy: 'close'
+wikidata: 'Q21076421'
+wikipedia: 'https://en.wikipedia.org/wiki/Galna_Fort'
+commons: 'Galna fort'
+startNames: [[null, 'Galna', 'गाळणा']]

@@ -1,0 +1,9 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '299'
+kind: 'waterfall'
+notable: false
+location: [17.59661, 73.84854]
+locationAccuracy: 'close'
+wikidata: 'Q7796893'
+wikipedia: 'https://en.wikipedia.org/wiki/Thoseghar_Waterfalls'
+commons: 'Thoseghar Falls'

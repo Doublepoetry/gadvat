@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '019'
+kind: 'fort'
+notable: false
+location: [19.85101, 79.34125]
+locationAccuracy: 'close'
+wikidata: 'Q85745061'
+wikipedia: 'https://en.wikipedia.org/wiki/Ballarpur_Fort'
+skipRoutesFrom: ['Ballarshah']
+plan:
+  outline: 'way/20000000423'

@@ -1,0 +1,47 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Asheri Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Asheri_Fort.jpg/1280px-Asheri_Fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Asheri_Fort.jpg"
+- file: "Asheri1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Asheri1.jpg/1280px-Asheri1.jpg"
+  width: 1280
+  height: 960
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Asheri1.jpg"
+- file: "Asheri2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Asheri2.jpg/1280px-Asheri2.jpg"
+  width: 1280
+  height: 960
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Asheri2.jpg"
+- file: "Asheri3.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Asheri3.jpg/1280px-Asheri3.jpg"
+  width: 1280
+  height: 960
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Asheri3.jpg"
+- file: "Asheri4.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Asheri4.jpg/1280px-Asheri4.jpg"
+  width: 1280
+  height: 960
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Asheri4.jpg"

@@ -1,76 +1,47 @@
-short:
-  water:
-    text: 'Tank and well on top all year'
-    textMr: 'गडावर तळे आणि विहीर, बारमाही'
-    textHi: 'किले पर तालाब और कुआँ, साल भर'
-  stay:
-    text: 'Ganesh temple on the fort'
-    textMr: 'गडावरील गणेश मंदिरात'
-    textHi: 'किले के गणेश मंदिर में'
-water:
-  - at: 'top'
-    text: 'There is water on the fort: a rock-cut tank behind the Ganesh temple holds water all year, and there is a perennial well.'
-    textMr: 'गडावर पाणी आहे: गणेश मंदिरामागील खोदीव तळ्यात वर्षभर पाणी असते आणि एक बारमाही विहीरही आहे.'
-    textHi: 'गढ़ पर पानी है: गणेश मंदिर के पीछे चट्टान में खुदे तालाब में साल भर पानी रहता है और एक बारहमासी कुआँ भी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mandangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/mandangad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/mandangad/', checked: '2026-12-24' }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mandangad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort; bring your own.'
-    textMr: 'गडावर जेवणाची सोय नाही; स्वतः करावी.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है; अपना इंतज़ाम खुद करें.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mandangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mandangad-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    text: 'Visitors can stay in the Ganesh temple on the fort.'
-    textMr: 'गडावरील गणेश मंदिरात राहण्याची सोय आहे.'
-    textHi: 'गढ़ पर गणेश मंदिर में ठहरने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mandangad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Mandangad-fort', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'From the Mumbai-Goa highway, turn at the junction called Tol before Mahad and go via Ambet and Mhapral to Mandangad.'
-    textMr: 'मुंबई-गोवा महामार्गावर महाडच्या अलीकडील टोल नावाच्या फाट्यावरून आंबेत-म्हाप्रळ मार्गे मंडणगडला जाता येते.'
-    textHi: 'मुंबई-गोवा राजमार्ग पर महाड से पहले टोल नाम के मोड़ से आंबेत-म्हाप्रळ होकर मंडणगड पहुँचा जाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mandangad-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'walk'
-    text: 'Trekshitiz: vehicles go only to Dhangarwadi, 2 km from town, then a 20 minute walk. Durgbharari and Esakal (September 2020): a tar road takes vehicles right up to the fort top.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mandangad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.esakal.com/kokan/old-fort-ratnagiri-mandangad-and-describe-its-nature-beauty-342292',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/mandangad/', checked: '2026-12-24' }
-notFound:
-  ['water way', 'rope', 'guide', 'access', 'food base', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=mandangad-fort'
+    quote: It is said that Mandangad was built by King Bhoj.
+  - url: 'https://durgbharari.in/mandangad/'
+    quote: Mandangad and Bankot forts were built in the 12th century during the reign of King Bhoj
+First line:
+  - url: 'https://durgbharari.in/mandangad/'
+    quote: 'Situated on a hill behind the town, the Mandangad Fort stands as a testament to its once-glorious history.'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=mandangad-fort'
+    quote: Mandangad and Bankot were built to safeguard the trade route through Savitri River
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mandangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/mandangad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/mandangad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mandangad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mandangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Mandangad-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mandangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Mandangad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mandangad-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Mandangad-fort'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Mandangad-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.esakal.com/kokan/old-fort-ratnagiri-mandangad-and-describe-its-nature-beauty-342292'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/mandangad/'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'

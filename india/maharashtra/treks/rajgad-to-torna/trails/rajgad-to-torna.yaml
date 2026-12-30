@@ -1,0 +1,20 @@
+# How this way is put together, by hand. The trail job reads it and writes rajgad-to-torna.geojson.
+id: rajgad-to-torna
+headingIsName: true # its heading in README.md is shown as its name
+shape: 'crossing'
+from: [18.25475, 73.70473]
+# Base village to base village, all on OSM: "Base to Rajgad" from Gunjavane by Chor Darwaza to
+# Padmavati Machi, the path on to the junction below Alu Darwaja, the "Rajgad - Torna trail" along
+# the ridge, and "Velhe to Torna" over Torna by Bini Darwaza down to Velhe. OSM maps no path up
+# from Pali, the start the trek page below names. The 44 m stub to Alu Darwaja itself
+# (way/1530537234) is a dead end the walk passes
+osm:
+  [
+    'way/772034046',
+    'way/772034047',
+    'way/868208162',
+    'way/772034048',
+    'way/1530537235',
+    'way/1151102844',
+    'way/860650105'
+  ]

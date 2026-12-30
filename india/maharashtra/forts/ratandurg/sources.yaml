@@ -1,132 +1,57 @@
-short:
-  water:
-    text: 'Near the temple on top'
-    textMr: 'गडावर मंदिराजवळ मिळू शकते'
-    textHi: 'किले पर मंदिर के पास मिल सकता है'
-  stay:
-    text: 'No stay on top, lodging in Ratnagiri'
-    textMr: 'गडावर सोय नाही, रत्नागिरी शहरात आहे'
-    textHi: 'किले पर नहीं, रत्नागिरी शहर में है'
-  access:
-    text: 'Lighthouse open only 4 to 5 pm'
-    textMr: 'दीपगृह सायंकाळी 4 ते 5 खुले'
-    textHi: 'दीपस्तंभ शाम 4 से 5 बजे खुला'
-  reach:
-    text: 'Rickshaw from Ratnagiri bus stand'
-    textMr: 'रत्नागिरी बस स्थानकाहून रिक्षा'
-    textHi: 'रत्नागिरी बस अड्डे से रिक्शा'
-water:
-  - at: 'top'
-    text: 'Drinking water can be had near the temple.'
-    textMr: 'मंदिराजवळ पिण्याचे पाणी मिळू शकते.'
-    textHi: 'मंदिर के पास पीने का पानी मिल सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ratnadurg-fort', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort',
-        checked: '2026-12-24'
-      }
-access:
-  - kind: 'hours'
-    text: 'The lighthouse on the fort is open to visitors from 4 to 5 in the evening.'
-    textMr: 'किल्ल्यावरील दीपगृह सायंकाळी 4 ते 5 या वेळेत पाहण्यासाठी खुले असते.'
-    textHi: 'किले का दीपस्तंभ शाम 4 से 5 बजे तक देखने के लिए खुला रहता है.'
-    sources:
-      - { url: 'https://durgbharari.in/ratnadurg/', checked: '2026-12-24' }
-      - {
-          url: 'https://www.majhapaper.com/2017/09/02/%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%87-%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%97/',
-          checked: '2026-12-24'
-        }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ratnadurg-fort', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Meals are available in Ratnagiri city.'
-    textMr: 'रत्नागिरी शहरात जेवणाची सोय आहे.'
-    textHi: 'रत्नागिरी शहर में खाने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ratnadurg-fort', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Lodging is available in Ratnagiri city.'
-    textMr: 'रत्नागिरी शहरात राहण्याची सोय आहे.'
-    textHi: 'रत्नागिरी शहर में ठहरने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'jeep'
-    text: 'Rickshaws run from Ratnagiri bus stand to the fort.'
-    textMr: 'रत्नागिरी बस स्थानकापासून किल्ल्यापर्यंत रिक्षा मिळतात.'
-    textHi: 'रत्नागिरी बस अड्डे से किले तक रिक्शा मिलते हैं.'
-    sources:
-      - {
-          url: 'https://www.majhapaper.com/2017/09/02/%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%87-%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%97/',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'A tar road runs right up to the fort, which is 2 to 3 km from Ratnagiri city.'
-    textMr: 'किल्ल्यावर वरपर्यंत डांबरी रस्ता आहे; किल्ला रत्नागिरी शहरापासून 2 ते 3 किमीवर आहे.'
-    textHi: 'किले के ऊपर तक डामर की सड़क है; किला रत्नागिरी शहर से 2 से 3 किमी दूर है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/ratnadurg/', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'For the citadel gate at the Bhagwati temple, Durgbharari and Majha Paper (2017) say 8 am to 6 pm. Pilgrim Data (December 2026) says 7 am to 7 pm.'
-    textMr: 'भगवती मंदिराच्या बालेकिल्ल्याचा दरवाजा सकाळी 8 ते संध्याकाळी 6 उघडा असतो, असे दुर्गभरारी आणि माझा पेपर (2017) म्हणतात. पिलग्रिम डेटा (डिसेंबर 2026) सकाळी 7 ते संध्याकाळी 7 म्हणते.'
-    textHi: 'भगवती मंदिर वाले बालेकिले का दरवाज़ा सुबह 8 से शाम 6 बजे तक खुला रहता है, ऐसा दुर्गभरारी और माझा पेपर (2017) कहते हैं. पिलग्रिम डेटा (दिसंबर 2026) सुबह 7 से शाम 7 बजे कहता है.'
-    sources:
-      - { url: 'https://durgbharari.in/ratnadurg/', checked: '2026-12-24' }
-      - {
-          url: 'https://pilgrimdata.in/temple/bhagvati-devi-temple-ratnadurg-fort-ratnagiri-dist-ratnagiri/',
-          checked: '2026-12-24'
-        }
-  - about: 'walk'
-    text: 'Trekshitiz Marathi says 10 minutes from the village, Trekshitiz English 45 minutes; Majha Paper says 20 minutes on foot from the bus stand.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Ratnadurg-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://www.majhapaper.com/2017/09/02/%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%87-%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%97/',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'rope', 'guide', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=ratnadurg-fort'
+    quote: Ratnadurg was built during the reign of Bahamanis
+  - url: 'https://durgbharari.in/ratnadurg/'
+    quote: Originally built during the Bahamani rule
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ratnadurg-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort'
+    checked: '2026-12-24'
+Rules and closures / Hours:
+  - url: 'https://durgbharari.in/ratnadurg/'
+    checked: '2026-12-24'
+  - url: 'https://www.majhapaper.com/2017/09/02/%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%87-%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%97/'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ratnadurg-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ratnadurg-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://www.majhapaper.com/2017/09/02/%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%87-%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%97/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/ratnadurg/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://durgbharari.in/ratnadurg/'
+    checked: '2026-12-24'
+  - url: 'https://pilgrimdata.in/temple/bhagvati-devi-temple-ratnadurg-fort-ratnagiri-dist-ratnagiri/'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Ratnadurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Ratnadurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.majhapaper.com/2017/09/02/%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%87-%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%A8%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%97/'
+    checked: '2026-12-24'

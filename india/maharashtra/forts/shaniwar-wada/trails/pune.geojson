@@ -1,0 +1,79 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Pune",
+     "mr": "पुणे",
+     "ll": [73.8546, 18.51941],
+     "ele": 555,
+     "away": 220
+    },
+    "km": 0.1,
+    "climb": 0,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [555, 554],
+    "bus": {
+     "name": "Shaniwarwada",
+     "mr": "शनिवारवाडा",
+     "km": 0
+    },
+    "rail": {
+     "name": "Shivajinagar",
+     "mr": "शिवाजीनगर",
+     "km": 1.5
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.8546, 18.51941],
+     [73.85522, 18.51944]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gate",
+    "at": 66,
+    "name": "Delhi Darwaza",
+    "mr": "दिल्ली दरवाजा"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.8553, 18.52007]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gate",
+    "at": 66,
+    "name": "Khidaki Darwaza",
+    "mr": "खिडकी दरवाजा"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.85597, 18.51972]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 66,
+    "n": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.8554, 18.51923]
+   }
+  }
+ ]
+}

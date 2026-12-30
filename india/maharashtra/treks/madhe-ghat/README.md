@@ -1,66 +1,58 @@
 ---
-id: '294'
-name: 'Madhe Ghat'
-nameMarathi: 'मढे घाट'
-nameHindi: 'मढे घाट'
-# OSM's Madhe Ghat Waterfall, where the walk down from Kelad ends; Wikidata puts it 6 m away
-coordinates: [18.19746, 73.57444]
-locationAccuracy: 'close'
-type: 'Trek'
-district: 'Pune'
-region: 'Western Maharashtra'
-notable: false
-# The fall is where the walk ends, below the plateau it starts on
-summit: [18.19746, 73.57444]
-# Mapped paths up from the Konkan that no source describes as a way to the fall
-skipRoutesFrom: ['Karanavdi', 'Dhangarwadi']
-place:
-  access:
-    - kind: closure
-      text: 'Was closed to visitors from 22 June until 30 September in 2025 by order of the sub-divisional officer, with Rajgad and Torna forts.'
-      textMr: '2025 मध्ये 22 जूनपासून 30 सप्टेंबरपर्यंत उपविभागीय अधिकाऱ्यांच्या आदेशाने राजगड आणि तोरणा किल्ल्यांसोबत पर्यटकांसाठी बंद ठेवले.'
-      textHi: '2025 में 22 जून से 30 सितंबर तक उप-मंडल अधिकारी के आदेश से राजगढ़ और तोरणा किलों के साथ पर्यटकों के लिए बंद रखा.'
-      short: '22 June to 30 September 2025'
-      shortMr: '22 जून ते 30 सप्टेंबर 2025'
-      shortHi: '22 जून से 30 सितंबर 2025'
-      closed: [6, 9]
-      source: 'https://www.punekarnews.in/pune-tourism-banned-at-rajgad-torna-forts-madhe-ghat-and-dam-areas-until-september-30-due-to-heavy-rainfall-risk/'
-      checked: '2026-11-29'
-  # The only page with flow months is a listings guide, so no months are shown
-  sources: {}
-# One page gives "2-3 hours one way" from Kelad for 2.5 km, another "a little walk of 30 minutes" to the
-# fall. They are too far apart to show either
-routeTimes:
-  - from: 'Kelad'
-    hours: 'none'
-    sources:
-      - { url: 'https://mumbaitreks.com/madheghat-waterfall-trek/', checked: '2026-11-29' }
-      - {
-          url: 'https://www.thealpinist.org.in/tours/madhe-ghat-waterfall-rappelling-126669',
-          checked: '2026-11-29'
-        }
-wikipediaLink: 'https://en.wikipedia.org/wiki/Madhe_Ghat'
-wikidata: 'Q6727336'
-images:
-  - file: 'Madhe ghat clear view.jpg'
-    alt: 'A thin white fall dropping down a green cliff into a wooded valley under low cloud'
-    caption: 'The fall in the monsoon'
-    captionMarathi: 'पावसाळ्यातील धबधबा'
-    captionHindi: 'बरसात में झरना'
+name: Madhe Ghat
+type: Trek
+district: Pune
+region: Western Maharashtra
 ---
 
-## Short description
+# Madhe Ghat
 
 A walk from Kelad on the plateau down into the valley to the waterfall at the head of Madhe Ghat, an old pass down to the Konkan
 
-# Marathi
+## Rules and closures
 
-## Short description
+- Closure, June to September: Was closed to visitors from 22 June until 30 September in 2025 by order of the sub-divisional officer, with Rajgad and Torna forts.
+  - In short: 22 June to 30 September 2025
 
-पठारावरील केळद गावापासून दरीत उतरून मढे घाटाच्या माथ्याजवळील धबधब्यापर्यंतची वाट; मढे घाट ही कोकणात उतरणारी जुनी घाटवाट
+## Food
 
-# Hindi
+- At the base: Home-cooked meals are available in Kelad, and tea and snack stalls open near the fall on weekends.
+- At the base: Velhe, the taluka town about 18 km before the fall, has food, water and rooms.
 
-## Short description
+## Stay
 
-पठार पर बसे केलद गाँव से घाटी में उतरकर मढे घाट के सिरे पर झरने तक का रास्ता; मढे घाट कोंकण में उतरने वाला पुराना घाट मार्ग है
+- At the base: Home stay is available in Kelad, and rooms in Velhe.
+
+## How to reach
+
+- By bus: Public transport to Madhe Ghat is infrequent.
+- By road: From Pune by Nasrapur or by Khanapur and Pabe Ghat to Velhe, then Bhatti and Kelad; parking is 1 km before the fall.
+
+## Ways up
+
+### Kelad
+
+- Time shown: none
+
+## Photos
+
+- Madhe ghat clear view.jpg: The fall in the monsoon
+  - Shows: A thin white fall dropping down a green cliff into a wooded valley under low cloud
+
+## Where sources disagree
+
+- Rules and closures: In 2025 the Sub-Divisional Officer banned tourism at the Madhe Ghat waterfall from 22 June to 30 September 2025 (news of 23 June 2025). No order for 2026 was found, so whether it repeats each monsoon is not established.
+- Rules and closures: In July 2023 the Bhor sub-divisional magistrate barred lowering tourists by rope down the flowing waterfall for 60 days (news of 20 July 2023); an old order that has ended.
+- Other walking times: One page gives '2-3 hours one way' from Kelad and another a 30 minute walk; neither is confirmed. The 2015 blog gives only a 1 km walk from the parking.
+- Best months: A page says: June to December.
+
+## Not found yet
+
+- Water
+- Rope
+- Guide
+- Food, on top
+- Stay, on top
+- Railway station
+- Airport
+- Mobile signal

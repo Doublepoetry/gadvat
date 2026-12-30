@@ -1,0 +1,68 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Patana",
+   "mr": null,
+   "m": 2170,
+   "dir": "N"
+  },
+  "pathsKm": 0.5
+ },
+ "nearest": {
+  "station": {
+   "name": "Hirapur",
+   "osm": "node/6173569373",
+   "km": 11
+  },
+  "airport": {
+   "name": "Chhatrapati Sambhajinagar Airport",
+   "mr": "छत्रपती संभाजीनगर विमानतळ",
+   "hi": "छत्रपती संभाजीनगर विमानक्षेत्र",
+   "iata": "IXU",
+   "osm": "way/120132718",
+   "km": 68
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.96959, 20.33056],
+   "ele": 643,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Patana",
+    "mr": null,
+    "ll": [74.97435, 20.35171],
+    "ele": 412
+   },
+   "straightKm": 2.4,
+   "km": 3.5,
+   "climb": 231,
+   "min": 70,
+   "grade": "moderate",
+   "bus": {
+    "name": "shirasgaon bus stop",
+    "mr": null,
+    "km": 20.6
+   },
+   "rail": {
+    "name": "Hirapur",
+    "mr": null,
+    "km": 9
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Chalisgaon",
+  "state": "Maharashtra",
+  "state_district": "Jalgaon District",
+  "town": "Chalisgaon"
+ }
+}

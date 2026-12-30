@@ -1,0 +1,15 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '089'
+kind: 'fort'
+notable: false
+location: [18.3, 72.964]
+locationAccuracy: 'close'
+wikidata: 'Q301996'
+wikipedia: 'https://en.wikipedia.org/wiki/Murud-Janjira'
+commons: 'Murud-Janjira'
+maps: 'https://www.google.com/maps/search/?api=1&query=18.300,72.964'
+plan:
+  outline: 'way/19798705'
+  features: ['node/2712559148', 'way/265621030', 'way/265621045', 'way/313374677', 'way/265621386']
+  paths: ['way/1043662036']
+  sources: 'sources.yaml'

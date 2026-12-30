@@ -1,71 +1,12 @@
 ---
-id: '203'
-name: 'Sagargad'
-nameMarathi: 'सागरगड'
-nameHindi: 'सागरगढ़'
-coordinates: [18.65572, 72.9588]
-locationAccuracy: 'approx'
-type: 'Hill Fort'
-district: 'Raigad'
-region: 'Konkan'
-notable: false
-# builder or period, as the page has it
-#   https://durgbharari.in/sagargad/: "The fort may have been built during the Bahamani or Nizamshahi period"
-builtByOrEra: 'May be Bahmani or Nizam Shahi period'
-builtByOrEraMr: 'बहमनी किंवा निजामशाही काळातील असू शकतो'
-builtByOrEraHi: 'बहमनी या निज़ामशाही काल का हो सकता है'
-wikipediaLink: 'https://en.wikipedia.org/wiki/Sagargad'
-wikidata: 'Q20583012'
-plan:
-  factsUrl: 'https://trekshitiz.com/fort/index.php?slug=Sagargad-fort'
-  facts:
-    - kind: 'gate'
-      name: 'Main entrance'
-    - kind: 'other'
-      name: 'Vanartok'
-    - kind: 'bastion'
-      name: '5 bastions'
-    - kind: 'structure'
-      name: 'Moat'
-    - kind: 'gate'
-      name: 'Secret door'
-    - kind: 'temple'
-      name: 'Temple'
-    - kind: 'water'
-      name: 'Gomukh tank'
-    - kind: 'structure'
-      name: 'Saticha Mal'
-    - kind: 'structure'
-      name: 'Rest house remains'
-images:
-  - file: 'Sagargad.jpg'
-    alt: 'Cliff edge of dark rock and dry golden grass with a thin rock pinnacle at Sagargad above a hazy plain'
-    caption: 'Fort sagargad near alibaug'
-    captionMarathi: 'अलिबागजवळील सागरगड किल्ला'
-    captionHindi: 'अलीबाग के पास सागरगढ़ किला'
-  - file: 'Sagardgad Shivaji Statue 03.jpg'
-    alt: 'Sagargad: Sagardgad Shivaji Statue'
-    caption: 'Sagardgad Shivaji Statue'
-    captionMarathi: 'सागरगडावरील शिवाजी महाराजांचा पुतळा'
-    captionHindi: 'सागरगढ़ पर शिवाजी की प्रतिमा'
-  - file: 'Sagardgad Shivaji Statue 01.jpg'
-    alt: 'Sagargad: Sagardgad Shivaji Statue'
-    caption: 'Sagardgad Shivaji Statue'
-    captionMarathi: 'सागरगडावरील शिवाजी महाराजांचा पुतळा'
-    captionHindi: 'सागरगढ़ पर शिवाजी की प्रतिमा'
-  - file: 'Sagargad Dodhane Falls Close.jpg'
-    alt: 'Sagargad: Dodhane Falls'
-    caption: 'Dodhane Falls'
-    captionMarathi: 'दोधाणे धबधबा'
-    captionHindi: 'दोधाणे जलप्रपात'
-  - file: 'Sagargad Monkey Point.jpg'
-    alt: 'Sheer rock cliff and a small pinnacle at Sagargad Monkey Point rising from dense green monsoon forest'
-    caption: 'Sagargad Monkey Point'
-    captionMarathi: 'सागरगड मंकी पॉइंट'
-    captionHindi: 'सागरगढ़ मंकी पॉइंट'
+name: Sagargad
+type: Hill Fort
+district: Raigad
+region: Konkan
+built: May be Bahmani or Nizam Shahi period
 ---
 
-## Short description
+# Sagargad
 
 Near Alibag
 
@@ -73,22 +14,75 @@ Near Alibag
 
 Sagargad, once called Kheddurg, stands east of Alibag about five miles from the sea, watching the Alibag coast and the Dharamtar creek; it alone guarded this shore until Khanderi and Kolaba were built. Little is known of who built it, though it may date from the Bahmani or Nizam Shahi period. In 1660 Shivaji's officer Doroji took it from the Adil Shahis. In 1665 it was among the 23 forts given to the Mughals under the Treaty of Purandar, and between 1670 and 1672 it was won back and renamed Sagargad. English prisoners taken at Khanderi in 1679 were held here. After Sambhaji's death the Siddi of Janjira seized it, and in 1698 Kanhoji Angre won it back. It was among the forts confirmed to Kanhoji in 1713, and after his death it changed hands in Angre family quarrels, Sambhaji Angre taking it from Manaji in 1738, until it passed to the British in 1818. The Siddheshwar temple stands below the fort. On the top stand a small Shiva temple with images of Ganesha and the goddess Mahishasuramardini, a spring-fed cistern, a sati memorial, ramparts, bastions and ruins of a mansion and a British rest house.
 
-# Marathi
+## In short
 
-## Short description
+- Water: One tank on top has it all year
+- Stay: Khandale hall, or temple on the way
+- How to reach: Boat from Mumbai to Alibag
 
-अलिबागजवळ
+## Water
 
-## History
+- On top: Of three cisterns on the fort, the third holds drinkable spring water all year.
+- On the way: The ashram at the Siddheshwar temple on the way up has water.
 
-सागरगड, ज्याचे पूर्वीचे नाव खेडदुर्ग, अलिबागच्या पूर्वेला समुद्रापासून सुमारे पाच मैलांवर उभा आहे आणि अलिबागचा किनारा व धरमतर खाडी यांवर नजर ठेवतो; खांदेरी आणि कुलाबा बांधले जाईपर्यंत या किनाऱ्याचे रक्षण एकट्या त्याच्यावर होते. तो कोणी बांधला याबद्दल फारसे माहीत नाही, पण तो बहमनी किंवा निजामशाही काळातील असावा. 1660 मध्ये शिवाजी महाराजांचे सरदार दोरोजी यांनी तो आदिलशहाकडून घेतला. 1665 मध्ये पुरंदरच्या तहात मुघलांना दिलेल्या 23 किल्ल्यांत तो होता, आणि 1670 ते 1672 दरम्यान तो परत जिंकून त्याचे नाव सागरगड ठेवण्यात आले. 1679 मध्ये खांदेरी येथे पकडलेल्या इंग्रज कैद्यांना येथे ठेवले होते. संभाजी महाराजांच्या मृत्यूनंतर जंजिऱ्याच्या सिद्दीने तो घेतला, आणि 1698 मध्ये कान्होजी आंग्र्यांनी तो परत जिंकला. 1713 मध्ये कान्होजींना पक्के करून दिलेल्या किल्ल्यांत तो होता, आणि त्यांच्या मृत्यूनंतर आंग्रे घराण्यातील भांडणांत त्याने हात बदलले; 1738 मध्ये संभाजी आंग्र्यांनी तो मानाजींकडून घेतला. 1818 मध्ये तो इंग्रजांकडे गेला. किल्ल्याखाली सिद्धेश्वराचे मंदिर आहे. माथ्यावर गणपती आणि महिषासुरमर्दिनी देवीच्या मूर्ती असलेले एक लहान शिवमंदिर, झऱ्याचे पाणी येणारे एक टाके, एक सतीशिळा, तटबंदी, बुरुज आणि एका वाड्याचे व इंग्रजांच्या विश्रामगृहाचे अवशेष आहेत.
+## Best months
 
-# Hindi
+- January to December
 
-## Short description
+## Food
 
-अलीबाग के पास
+- On top, none: No food on the fort; tea may be had at the Siddheshwar math on the way.
 
-## History
+## Stay
 
-सागरगढ़, जिसका पहले नाम खेडदुर्ग था, अलीबाग के पूर्व में समुद्र से लगभग पाँच मील दूर खड़ा है और अलीबाग तट व धरमतर खाड़ी पर नज़र रखता है; खांदेरी और कुलाबा बनने तक इस तट की रक्षा अकेले इसी पर थी। इसे किसने बनवाया, इसके बारे में कम ही ज्ञात है, हालाँकि यह बहमनी या निज़ामशाही काल का हो सकता है। 1660 में शिवाजी के सरदार दोरोजी ने इसे आदिलशाही से ले लिया। 1665 में पुरंदर की संधि के तहत मुग़लों को दिए गए 23 किलों में यह भी था, और 1670 से 1672 के बीच इसे वापस जीतकर इसका नाम सागरगढ़ रखा गया। 1679 में खांदेरी पर पकड़े गए अंग्रेज़ बंदी यहाँ रखे गए। संभाजी की मृत्यु के बाद जंजीरा के सिद्दी ने इस पर क़ब्ज़ा किया, और 1698 में कान्होजी आंग्रे ने इसे वापस जीत लिया। 1713 में कान्होजी को पुष्टि करके दिए गए किलों में यह भी था, और उनकी मृत्यु के बाद आंग्रे परिवार के झगड़ों में इसके हाथ बदलते रहे, 1738 में संभाजी आंग्रे ने इसे मानाजी से ले लिया, और 1818 में यह अंग्रेज़ों के पास चला गया। किले के नीचे सिद्धेश्वर मंदिर है। ऊपर गणेश और महिषासुरमर्दिनी देवी की मूर्तियों वाला एक छोटा शिव मंदिर, झरने से भरने वाला एक टांका, एक सती स्मारक, परकोटे, बुर्ज और एक हवेली व एक अंग्रेज़ी विश्रामगृह के खंडहर हैं।
+- At the base: The community hall in Khandale village can be used for a night's stay.
+- On the way: On the way up, a stay is possible at the Siddheshwar temple or the school at Sagargad Machi.
+
+## How to reach
+
+- By road: The main route starts at Khandale on the Mumbai to Alibag road, after the Karla pass and short of Alibag.
+- By road: The road from Khandale to the foot of the hill is partly unpaved; a car can reach the foot except in the monsoon.
+- By boat: The Gateway of India in Mumbai has boats to Alibag, which take about an hour and a half.
+
+## Other walking times
+
+- Time in the sources: 2 hours, one way. Khandale to the fort, about 2 hours.
+
+## On the fort
+
+- gate: Main entrance
+- other: Vanartok
+- bastion: 5 bastions
+- structure: Moat
+- gate: Secret door
+- temple: Temple
+- water: Gomukh tank
+- structure: Saticha Mal
+- structure: Rest house remains
+
+## Photos
+
+- Sagargad.jpg: Fort sagargad near alibaug
+  - Shows: Cliff edge of dark rock and dry golden grass with a thin rock pinnacle at Sagargad above a hazy plain
+- Sagardgad Shivaji Statue 03.jpg: Sagardgad Shivaji Statue
+  - Shows: Sagargad: Sagardgad Shivaji Statue
+- Sagardgad Shivaji Statue 01.jpg: Sagardgad Shivaji Statue
+  - Shows: Sagargad: Sagardgad Shivaji Statue
+- Sagargad Dodhane Falls Close.jpg: Dodhane Falls
+  - Shows: Sagargad: Dodhane Falls
+- Sagargad Monkey Point.jpg: Sagargad Monkey Point
+  - Shows: Sheer rock cliff and a small pinnacle at Sagargad Monkey Point rising from dense green monsoon forest
+
+## Where sources disagree
+
+- Stay: Trekshitiz says there is no place to stay on the fort. Durgbharari says 5 to 6 people can sleep in the temple on the fort and 5 in its gallery.
+
+## Not found yet
+
+- Rope
+- Guide
+- Rules and closures
+- Food, at the base
+- Railway station
+- Airport
+- Mobile signal

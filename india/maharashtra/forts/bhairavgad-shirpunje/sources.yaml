@@ -1,126 +1,65 @@
-short:
-  water:
-    text: 'Only 2 of 23 tanks on top are drinkable'
-    textMr: '23 पैकी 2 टाक्यांतच पिण्याचे पाणी'
-    textHi: '23 में से 2 टंकियों में ही पीने का पानी'
-  stay:
-    text: 'Hall by the shrine on top, 10 people'
-    textMr: 'गडावर गुहेशेजारील दालनात 10 जण'
-    textHi: 'किले पर गुफा के पास के कक्ष में 10 लोग'
-water:
-  - at: 'top'
-    text: 'Tank water on the fort is drinkable; of the 23 tanks only two hold drinking water.'
-    textMr: 'गडावरील टाक्यातील पाणी पिण्यायोग्य आहे; 23 टाक्यांपैकी फक्त दोन टाक्यांत पिण्याचे पाणी आहे.'
-    textHi: 'गढ़ की टंकियों का पानी पीने लायक है; 23 टंकियों में से केवल दो में पीने का पानी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bhairavgad-shirpunje/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own; the cave has a hearth and some utensils for cooking.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न आणावे; गुहेत चूल आणि काही भांडी आहेत.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना लाएँ; गुफा में चूल्हा और कुछ बर्तन हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bhairavgad-shirpunje/', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    text: 'The hall beside the Bhairoba cave shrine has room for ten people.'
-    textMr: 'भैरोबाच्या गुहेशेजारील दालनात दहा जणांना राहता येते.'
-    textHi: 'भैरोबा की गुफा के बगल वाले कक्ष में दस लोग ठहर सकते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/bhairavgad-shirpunje/', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'There is lodging in Pachnai village, 27 km away.'
-    textMr: '27 किमीवरील पाचनई गावात राहण्याची व्यवस्था आहे.'
-    textHi: '27 किमी दूर पाचनई गाँव में ठहरने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: 'From Manik Ozar, 4 km from Rajur on the Kotul road, the Ambit road reaches Shirpunje Khurd in 16 km.'
-    textMr: 'राजूर-कोतूळ रस्त्यावर राजूरपासून 4 किमीवरील माणिक ओझर येथून आंबितच्या रस्त्याने 16 किमीवर शिरपुंजे खुर्द आहे.'
-    textHi: 'राजूर-कोतूळ सड़क पर राजूर से 4 किमी दूर माणिक ओझर से आंबित की सड़क पर 16 किमी बाद शिरपुंजे खुर्द है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Just after the river bridge before Shirpunje a road climbs left to the foot of the fort; a jeep-type vehicle can drive it.'
-    textMr: 'शिरपुंजे गावाआधी नदीवरील पूल ओलांडताच डावीकडे वर चढणारा रस्ता गडाच्या पायथ्यापर्यंत जातो; जीपसारखे वाहन तिथपर्यंत जाते.'
-    textHi: 'शिरपुंजे गाँव से पहले नदी का पुल पार करते ही बाईं ओर चढ़ती सड़क गढ़ के नीचे तक जाती है; जीप जैसा वाहन वहाँ तक जाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bhairavgad-shirpunje/', checked: '2026-12-24' }
-walk:
-  - hours: [1, 1]
-    covers: 'one way'
-    text: "About 1 hour up from the foot of the fort; the forest department's iron railings guard the dangerous places below the col."
-    textMr: 'गडाच्या पायथ्यापासून वर सुमारे 1 तास; खिंडीखालील धोकादायक जागी वनखात्याने लोखंडी कठडे लावले आहेत.'
-    textHi: 'गढ़ के नीचे से ऊपर लगभग 1 घंटा; दर्रे के नीचे खतरनाक जगहों पर वन विभाग ने लोहे की रेलिंग लगाई है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bhairavgad-shirpunje/', checked: '2026-12-24' }
-  - hours: [0.75, 0.75]
-    covers: 'one way'
-    text: 'From the Shirpunje turn-off on the Rajur to Ambit road to the foot of the fort, 45 minutes on foot.'
-    textMr: 'राजूर-आंबित रस्त्यावरील शिरपुंजे फाट्यापासून गडपायथ्यापर्यंत चालत पाऊण तास.'
-    textHi: 'राजूर-आंबित सड़क के शिरपुंजे मोड़ से गढ़ के नीचे तक पैदल पौन घंटा.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort',
-          checked: '2026-12-24'
-        }
-  - hours: [1, 1]
-    covers: 'whole route'
-    text: 'A round of the fort top takes 1 hour.'
-    textMr: 'गडमाथ्याची पूर्ण फेरी 1 तासात होते.'
-    textHi: 'गढ़ के ऊपर का पूरा चक्कर 1 घंटे में होता है.'
-    sources:
-      - { url: 'https://durgbharari.in/bhairavgad-shirpunje/', checked: '2026-12-24' }
-checks:
-  - about: 'reach'
-    text: 'Trekshitiz says a state bus runs from Rajur to Ambit past the Shirpunje turn-off. Durgbharari (2020) says there is no public transport in the area.'
-    textMr: 'ट्रेकक्षितिजनुसार राजूर-आंबित एसटी बस शिरपुंजे फाट्यावरून जाते. दुर्गभरारीनुसार (2020) या भागात सार्वजनिक वाहतूक नाही.'
-    textHi: 'ट्रेकक्षितिज के अनुसार राजूर से आंबित की एसटी बस शिरपुंजे के मोड़ से होकर जाती है. दुर्गभरारी (2020) के अनुसार इस इलाके में सार्वजनिक परिवहन नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bhairavgad-shirpunje/', checked: '2026-12-24' }
-  - about: 'reach'
-    text: 'Trekshitiz says jeeps run from Rajur to Ambit. Durgbharari (2020) says there is no public transport in the area.'
-    textMr: 'ट्रेकक्षितिजनुसार राजूरहून आंबितला जीप जातात. दुर्गभरारीनुसार (2020) या भागात सार्वजनिक वाहतूक नाही.'
-    textHi: 'ट्रेकक्षितिज के अनुसार राजूर से आंबित तक जीपें चलती हैं. दुर्गभरारी (2020) के अनुसार इस इलाके में सार्वजनिक परिवहन नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bhairavgad-shirpunje/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+district:
+  - note: the district the pages give; the pin is on the district line
+  - url: 'https://durgbharari.in/bhairavgad-shirpunje/'
+    quote: Harishchandragad fort in Akole Taluka of Ahmednagar district is a favorite fort of trekkers
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/bhairavgad-shirpunje/'
+    quote: forts were built in ancient times to keep an eye on the various routes leading to Harishchandragad and its region
+First line:
+  - url: 'https://durgbharari.in/bhairavgad-shirpunje/'
+    quote: Bhairavgad fort was built between the villages of Shirpunje and Kumshet on the way to Harishchandragad via Rajur to keep an eye on the Mula river valley
+  - url: 'https://durgbharari.in/bhairavgad-shirpunje/'
+    quote: 'The cave has two halls, one with a five-foot-tall equestrian statue of Bhairoba'
+Water / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhairavgad-shirpunje/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhairavgad-shirpunje/'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://durgbharari.in/bhairavgad-shirpunje/'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhairavgad-shirpunje/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhairavgad-shirpunje/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (3):
+  - url: 'https://durgbharari.in/bhairavgad-shirpunje/'
+    checked: '2026-12-24'
+Where sources disagree / How to reach:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhairavgad-shirpunje/'
+    checked: '2026-12-24'
+Where sources disagree / How to reach (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhairavgad_shirpunje_-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhairavgad-shirpunje/'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'flat grassy top of the knob east of the col, on Esri World Imagery; the highest ground within 250 m is off the fort'

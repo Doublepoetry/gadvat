@@ -1,74 +1,39 @@
-short:
-  water:
-    text: 'None to drink on top, fill up in Harne'
-    textMr: 'गडावर पिण्याचे पाणी नाही, हर्णेत मिळते'
-    textHi: 'किले पर पीने का पानी नहीं, हर्णे में है'
-  stay:
-    text: 'None on top, stay in Harne or Dapoli'
-    textMr: 'गडावर सोय नाही, हर्णे, दापोलीत आहे'
-    textHi: 'किले पर नहीं, हर्णे या दापोली में ठहरें'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water on the fort; the water in its round pond is mossy.'
-    textMr: 'गडावर पिण्याच्या पाण्याची सोय नाही; गडावरील गोल तलावातील पाणी शेवाळलेले आहे.'
-    textHi: 'गढ़ पर पीने के पानी की व्यवस्था नहीं है; गढ़ के गोल तालाब का पानी काई से भरा है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/goa-harne/', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Water is available in Harne village.'
-    textMr: 'हर्णे गावात पाणी मिळते.'
-    textHi: 'हर्णे गाँव में पानी मिलता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Goa', checked: '2026-12-24' }
-months:
-  best: [10, 5]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Harne village and Dapoli have meals.'
-    textMr: 'हर्णे गावात आणि दापोली येथे जेवणाची सोय आहे.'
-    textHi: 'हर्णे गाँव और दापोली में खाने की व्यवस्था है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Harne village and Dapoli have places to stay.'
-    textMr: 'हर्णे गावात आणि दापोली येथे राहण्याची सोय आहे.'
-    textHi: 'हर्णे गाँव और दापोली में ठहरने की व्यवस्था है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'From Mumbai go through Dapoli to Harne; the fort is about 1 km from the village, on the right of the way to Harne port.'
-    textMr: 'मुंबईहून दापोली मार्गे हर्णेला जावे; किल्ला गावापासून सुमारे 1 किमीवर, हर्णे बंदराकडे जाताना उजव्या बाजूस आहे.'
-    textHi: 'मुंबई से दापोली होकर हर्णे जाएँ; किला गाँव से लगभग 1 किमी दूर, हर्णे बंदरगाह की ओर जाते हुए दाईं तरफ़ है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Goa', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/goa-harne/', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa', checked: '2026-12-24' }
-walk:
-  - hours: [0.17, 0.17]
-    covers: 'one way'
-    text: 'The fort is 10 minutes from Harne village.'
-    textMr: 'हर्णे गावातून किल्ल्यापर्यंत 10 मिनिटे लागतात.'
-    textHi: 'हर्णे गाँव से किले तक 10 मिनट लगते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa', checked: '2026-12-24' }
-notFound: ['rope', 'guide', 'access', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/goa-harne/'
+    quote: the main gate of the fort by the sea and the sculptures on it must have been built before Shivaji Maharaj’s period
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/goa-harne/'
+    checked: '2026-12-24'
+Water / At the base:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Goa'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Goa'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/goa-harne/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Goa'
+    checked: '2026-12-24'

@@ -1,0 +1,5 @@
+# How this way is put together, by hand. The trail job reads it and writes khandas.geojson.
+# Up OSM's "Shidi ghat" path from the road head, on by its "Ganesh ghat" path to the village roads
+# below the temple
+id: khandas
+osm: ['way/862907757', 'way/860765474', 'way/1454255942']

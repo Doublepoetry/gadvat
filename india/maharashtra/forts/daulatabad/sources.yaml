@@ -1,95 +1,42 @@
-short:
-  water:
-    text: 'None inside, restaurants outside have it'
-    textMr: 'किल्ल्यात नाही, समोरच्या हॉटेलांत मिळते'
-    textHi: 'किले में नहीं, सामने के होटलों में है'
-  stay:
-    text: 'No stay in the fort, hotels in the city'
-    textMr: 'किल्ल्यात सोय नाही, शहरात हॉटेल'
-    textHi: 'किले में नहीं, शहर में होटल'
-  access:
-    text: 'Entry ₹25'
-    textMr: 'प्रवेश ₹25'
-    textHi: 'प्रवेश ₹25'
-  reach:
-    text: 'ST bus from Sambhajinagar, past the fort'
-    textMr: 'संभाजीनगरहून एसटी किल्ल्यावरून जाते'
-    textHi: 'संभाजीनगर से एसटी, किले से होकर'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water in the fort; the restaurants in front of it have water.'
-    textMr: 'किल्ल्यात पिण्याचे पाणी नाही; किल्ल्यासमोरील हॉटेलांत पाणी मिळते.'
-    textHi: 'किले में पीने का पानी नहीं है; किले के सामने के होटलों में पानी मिलता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Devgiri', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=Devgiri', checked: '2026-12-24' }
-access:
-  - kind: 'fee'
-    text: 'The entry ticket costs 25 rupees per person.'
-    textMr: 'प्रवेश तिकीट प्रति व्यक्ती 25 रुपये आहे.'
-    textHi: 'प्रवेश टिकट प्रति व्यक्ति 25 रुपये है.'
-    sources:
-      - {
-          url: 'https://www.esakal.com/marathwada/aurangabad/diwali-tourism-surge-aurangabad',
-          checked: '2026-12-24'
-        }
-food:
-  - at: 'base'
-    text: 'There are restaurants in front of the fort.'
-    textMr: 'किल्ल्याच्या समोर खाण्यासाठी हॉटेल्स आहेत.'
-    textHi: 'किले के सामने खाने के लिए होटल हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Devgiri', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay in the fort.'
-    textMr: 'किल्ल्यात राहण्याची सोय नाही.'
-    textHi: 'किले में ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Devgiri', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Chhatrapati Sambhajinagar city has many hotels to stay in.'
-    textMr: 'छत्रपती संभाजीनगर शहरात राहण्यासाठी अनेक हॉटेल्स आहेत.'
-    textHi: 'छत्रपती संभाजीनगर शहर में ठहरने के लिए कई होटल हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Devgiri', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'The fort is on the route of state transport buses from Chhatrapati Sambhajinagar to Khuldabad, Kannad, Chalisgaon and Dhule.'
-    textMr: 'छत्रपती संभाजीनगरहून धुळे, कन्नड, चाळीसगाव व खुलदाबादकडे जाणाऱ्या एसटी बस किल्ल्यावरून जातात.'
-    textHi: 'छत्रपती संभाजीनगर से धुळे, कन्नड, चाळीसगाव और खुलदाबाद जाने वाली एसटी बसें किले से होकर जाती हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Devgiri', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Private jeeps and other vehicles run from Chhatrapati Sambhajinagar to Daulatabad.'
-    textMr: 'छत्रपती संभाजीनगरहून खाजगी जीप व इतर वाहने दौलताबादला जातात.'
-    textHi: 'छत्रपती संभाजीनगर से निजी जीप और दूसरे वाहन दौलताबाद जाते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Devgiri', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'The fort is on the road from Chhatrapati Sambhajinagar to Dhule.'
-    textMr: 'किल्ला छत्रपती संभाजीनगर ते धुळे रस्त्यावर आहे.'
-    textHi: 'किला छत्रपती संभाजीनगर से धुळे जाने वाली सड़क पर है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Devgiri', checked: '2026-12-24' }
-station:
-  - text: 'Daulatabad has its own railway station on the Manmad to Purna line; Aurangabad is the major station nearby.'
-    textMr: 'दौलताबादला मनमाड-पूर्णा मार्गावर स्वतःचे रेल्वे स्थानक आहे; जवळचे मोठे स्थानक औरंगाबाद.'
-    textHi: 'दौलताबाद का मनमाड-पूर्णा लाइन पर अपना रेलवे स्टेशन है; पास का बड़ा स्टेशन औरंगाबाद है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Daulatabad_Fort', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Daulatabad_Fort', checked: '2026-12-24' }
-walk:
-  - hours: [0.75, 0.75]
-    covers: 'one way'
-    text: 'Climbing the fort takes about 45 minutes.'
-    textMr: 'किल्ला चढून जाण्यासाठी सुमारे 45 मिनिटे लागतात.'
-    textHi: 'किला चढ़ने में लगभग 45 मिनट लगते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Devgiri', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'food top', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+History:
+  - url: 'https://en.wikipedia.org/wiki/Daulatabad_Fort'
+    quote: 'In 1308, the city was annexed by Alauddin Khalji of the Delhi Sultanate'
+  - url: 'https://durgbharari.in/devgiri/'
+    quote: 'In 1316, Qutbuddin Mubarak attacked Devagiri'
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Devgiri'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Devgiri'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://www.esakal.com/marathwada/aurangabad/diwali-tourism-surge-aurangabad'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Devgiri'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Devgiri'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Devgiri'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Devgiri'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Devgiri'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Devgiri'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://en.wikipedia.org/wiki/Daulatabad_Fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Daulatabad_Fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Devgiri'
+    checked: '2026-12-24'

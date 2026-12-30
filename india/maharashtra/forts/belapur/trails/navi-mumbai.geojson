@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Navi Mumbai",
+     "mr": "नवी मुंबई",
+     "ll": [73.0276, 19.00616],
+     "ele": 10,
+     "away": 2860
+    },
+    "km": 0.1,
+    "climb": 21,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [10, 31],
+    "bus": {
+     "name": "NMMC",
+     "mr": null,
+     "km": 0.3
+    },
+    "rail": {
+     "name": "CBD Belapur",
+     "mr": "सी बी डी बेलापूर",
+     "km": 1.9
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.0276, 19.00616],
+     [73.02826, 19.006]
+    ]
+   }
+  }
+ ]
+}

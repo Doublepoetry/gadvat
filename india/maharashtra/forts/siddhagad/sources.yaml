@@ -1,187 +1,118 @@
-short:
-  water:
-    text: 'Summit water unfit, wells on the machi'
-    textMr: 'माथ्यावर पिण्यायोग्य नाही, माचीवर विहिरी'
-    textHi: 'शिखर पर पीने लायक नहीं, माची पर कुएँ'
-  stay:
-    text: 'School on the machi, cave higher up'
-    textMr: 'माचीवर शाळा, वरच्या वाटेत गुहा'
-    textHi: 'माची पर स्कूल, ऊपर के रास्ते में गुफा'
-  access:
-    text: 'Permit needed on the Jamburde route'
-    textMr: 'जांबुर्डे मार्गासाठी परवानगी लागते'
-    textHi: 'जांबुर्डे के रास्ते के लिए अनुमति चाहिए'
-  reach:
-    text: 'Bus from Murbad to Narivali'
-    textMr: 'मुरबाडहून नारिवलीपर्यंत बस'
-    textHi: 'मुरबाड से नारिवली तक बस'
-water:
-  - at: 'way'
-    text: 'On the climb from Dhaptapada, a rock-cut tank on the left, reached by rock-cut steps below the machi gate, has drinkable water.'
-    textMr: 'ढापटपाड्याहून चढताना माचीच्या दरवाजाखाली डावीकडे, कातळातील पायऱ्यांनी गाठता येणाऱ्या खोदीव टाक्यात पिण्यायोग्य पाणी आहे.'
-    textHi: 'ढापटपाडा से चढ़ते समय माची के दरवाज़े के नीचे बाईं ओर, चट्टान की सीढ़ियों से पहुँची जाने वाली टंकी में पीने लायक पानी है.'
-    sources:
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-  - at: 'top'
-    text: 'Siddhagadwadi on the machi has wells with drinking water.'
-    textMr: 'माचीवरील सिद्धगडवाडीत विहिरींमध्ये पिण्याचे पाणी आहे.'
-    textHi: 'माची पर सिद्धगडवाडी के कुओं में पीने का पानी है.'
-    sources:
-      - { url: 'https://www.oocities.org/trekforts/f_siddhagad.html', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-  - at: 'top'
-    text: 'No drinking water between the machi and the Balekilla except one tank left of the cave; the summit tanks are not drinkable.'
-    textMr: 'माची ते बालेकिल्ला या वाटेवर गुहेच्या डावीकडील एका टाक्याशिवाय पिण्याचे पाणी नाही; माथ्यावरील टाक्यांचे पाणी पिण्यायोग्य नाही.'
-    textHi: 'माची से बालेकिल्ला के रास्ते में गुफा के बाईं ओर की एक टंकी के सिवा पीने का पानी नहीं; शिखर की टंकियों का पानी पीने लायक नहीं.'
-    sources:
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=sidhhagad-fort', checked: '2026-12-24' }
-    - { url: 'https://www.oocities.org/trekforts/f_siddhagad.html', checked: '2026-12-24' }
-guide:
-  needed: true
-  text: 'A guide is advised for the climb from the machi to the Balekilla, at least for the first stretch through little-used forest.'
-  textMr: 'माचीवरून बालेकिल्ल्याच्या चढाईसाठी, निदान कमी वापराच्या जंगलातील सुरुवातीच्या टप्प्यासाठी, वाटाड्या घेण्याचा सल्ला दिला जातो.'
-  textHi: 'माची से बालेकिल्ला की चढ़ाई के लिए, कम से कम कम चले जंगल वाले शुरुआती हिस्से के लिए, मार्गदर्शक लेने की सलाह दी जाती है.'
-  sources:
-    - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-    - { url: 'https://www.oocities.org/trekforts/f_siddhagad.html', checked: '2026-12-24' }
-access:
-  - kind: 'permit'
-    text: "The Jamburde route crosses the Bhimashankar sanctuary and needs the forest department's permission."
-    textMr: 'जांबुर्डे मार्ग भीमाशंकर अभयारण्यातून जातो आणि त्यासाठी वनखात्याची परवानगी लागते.'
-    textHi: 'जांबुर्डे का रास्ता भीमाशंकर अभयारण्य से गुज़रता है और उसके लिए वन विभाग की अनुमति चाहिए.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=sidhhagad-fort', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Bhakri may be had at Narivali.'
-    textMr: 'नारिवलीत भाकरी मिळू शकते.'
-    textHi: 'नारिवली में भाकरी मिल सकती है.'
-    sources:
-      - { url: 'https://www.oocities.org/trekforts/f_siddhagad.html', checked: '2026-12-24' }
-  - at: 'top'
-    text: 'Meals can be arranged in Siddhagadwadi on the machi.'
-    textMr: 'माचीवरील सिद्धगडवाडीत जेवणाची सोय होऊ शकते.'
-    textHi: 'माची पर सिद्धगडवाडी में भोजन की व्यवस्था हो सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=sidhhagad-fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    text: 'The small school at the entrance of Siddhagadwadi can sleep 15 to 20 people.'
-    textMr: 'सिद्धगडवाडीच्या सुरुवातीला असलेल्या लहान शाळेत 15 ते 20 जण राहू शकतात.'
-    textHi: 'सिद्धगडवाडी के प्रवेश पर बने छोटे विद्यालय में 15 से 20 लोग ठहर सकते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-  - at: 'top'
-    text: 'The rock-cut cave on the way up to the Balekilla can sleep 15 to 20 people.'
-    textMr: 'बालेकिल्ल्याच्या वाटेवरील कातळातील गुहेत 15 ते 20 जण राहू शकतात.'
-    textHi: 'बालेकिल्ला के रास्ते की चट्टान में खुदी गुफा में 15 से 20 लोग ठहर सकते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'State buses run from Kalyan to Murbad; from Murbad a bus or jeep goes to Mhasa, and a rickshaw, jeep or bus on to Jamburde, 5 km.'
-    textMr: 'कल्याणहून मुरबाडला एसटी बस जाते; मुरबाडहून एसटी किंवा जीपने म्हसा, आणि तिथून रिक्षा, जीप किंवा एसटीने 5 किमीवरील जांबुर्डे गाठता येते.'
-    textHi: 'कल्याण से मुरबाड तक एसटी बस जाती है; मुरबाड से एसटी या जीप से म्हसा, और वहाँ से रिक्शा, जीप या एसटी से 5 किमी दूर जांबुर्डे पहुँचा जाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'Public transport runs as far as Narivali; buses to it leave from the Murbad bus stand.'
-    textMr: 'सार्वजनिक वाहतूक नारिवलीपर्यंत आहे; तिथे जाणाऱ्या बस मुरबाड बस स्थानकातून सुटतात.'
-    textHi: 'सार्वजनिक परिवहन नारिवली तक है; वहाँ की बसें मुरबाड बस स्थानक से छूटती हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-      - { url: 'https://www.oocities.org/trekforts/f_siddhagad.html', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'A private jeep can drive through Uchale to Dhaptapada, which shortens the walk by about an hour.'
-    textMr: 'खाजगी जीपने उचलेमार्गे ढापटपाड्यापर्यंत जाता येते; त्यामुळे चाल सुमारे एक तासाने कमी होते.'
-    textHi: 'निजी जीप से उचले होकर ढापटपाडा तक जाया जा सकता है; इससे पैदल रास्ता लगभग एक घंटा कम हो जाता है.'
-    sources:
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'By road it is Kalyan, Murbad, Mhasa, Narivali, Uchale, Dhaptapada, about 60 km, or Kalyan, Murbad, Mhasa, Jamburde, Borwadi, about 70 km.'
-    textMr: 'रस्त्याने कल्याण, मुरबाड, म्हसा, नारिवली, उचले, ढापटपाडा सुमारे 60 किमी, किंवा कल्याण, मुरबाड, म्हसा, जांबुर्डे, बोरवाडी सुमारे 70 किमी.'
-    textHi: 'सड़क से कल्याण, मुरबाड, म्हसा, नारिवली, उचले, ढापटपाडा लगभग 60 किमी, या कल्याण, मुरबाड, म्हसा, जांबुर्डे, बोरवाडी लगभग 70 किमी.'
-    sources:
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-walk:
-  - hours: [3, 3]
-    covers: 'one way'
-    text: 'Jamburde to Siddhagadwadi on the machi, 3 hours.'
-    textMr: 'जांबुर्डे ते माचीवरील सिद्धगडवाडी, 3 तास.'
-    textHi: 'जांबुर्डे से माची पर सिद्धगडवाडी, 3 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=sidhhagad-fort', checked: '2026-12-24' }
-  - hours: [3, 3]
-    covers: 'one way'
-    text: 'Dhaptapada to the machi, about 3 hours.'
-    textMr: 'ढापटपाडा ते माची, सुमारे 3 तास.'
-    textHi: 'ढापटपाडा से माची, लगभग 3 घंटे.'
-    sources:
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-  - hours: [1.5, 1.5]
-    covers: 'one way'
-    text: 'The machi to the Balekilla, a steep climb of about 1.5 hours.'
-    textMr: 'माची ते बालेकिल्ला, सुमारे 1.5 तासांची उभी चढाई.'
-    textHi: 'माची से बालेकिल्ला, लगभग 1.5 घंटे की खड़ी चढ़ाई.'
-    sources:
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-      - { url: 'https://www.oocities.org/trekforts/f_siddhagad.html', checked: '2026-12-24' }
-checks:
-  - about: 'walk'
-    text: 'Narivali to the machi: Trekshitiz says 4 hours, Durgbharari about 3 hours, TrekFORTS (2006) 2.5 to 3 hours.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-      - { url: 'https://www.oocities.org/trekforts/f_siddhagad.html', checked: '2026-12-24' }
-  - about: 'stay'
-    text: 'Trekshitiz says the temple on the machi sleeps 10 to 15 people. Durgbharari says 20 to 25.'
-    textMr: 'ट्रेकक्षितिज म्हणते की माचीवरील मंदिरात 10 ते 15 जण राहू शकतात. दुर्गभरारी 20 ते 25 जण म्हणते.'
-    textHi: 'ट्रेकक्षितिज कहता है कि माची के मंदिर में 10 से 15 लोग ठहर सकते हैं. दुर्गभरारी 20 से 25 लोग कहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/siddhgad/', checked: '2026-12-24' }
-  - about: 'access'
-    text: "The Thane collector's monsoon orders named Siddhagad from 8 June 2021 until further orders, and news of 4 July 2024 again reported a ban on tourists. It is not known whether an order is in force now or comes every year."
-    textMr: 'ठाणे जिल्हाधिकाऱ्यांच्या पावसाळी आदेशात 8 जून 2021 पासून पुढील आदेशापर्यंत सिद्धगडाचे नाव होते, आणि 4 जुलै 2024 च्या बातमीत पुन्हा पर्यटकांना बंदी होती. आता बंदी लागू आहे का किंवा ती दरवर्षी असते का हे कळत नाही.'
-    textHi: 'ठाणे कलेक्टर के बरसाती आदेश में 8 जून 2021 से अगले आदेश तक सिद्धगढ़ का नाम था, और 4 जुलाई 2024 की खबर में फिर पर्यटकों पर रोक थी. रोक अभी लागू है या हर साल लगती है, यह पता नहीं.'
-    sources:
-      - {
-          url: 'https://www.navarashtra.com/latest-news/ban-on-monsoon-tourist-spots-in-thane-district-orders-of-collectors-562376.html',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.mumbailive.com/en/environment/ban-on-going-to-any-waterfall-lake-or-dam-area-in-thane-district-65586',
-          checked: '2026-12-24'
-        }
-notFound: ['rope', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+height:
+  - note: the height two sites give; the terrain model reads 800 m here
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort'
+    quote: समुद्र सपाटीपासून उंची (फ़ूट) 3250
+  - url: 'https://durgbharari.in/siddhgad/'
+    quote: 'DISTRICT : THANE HEIGHT : 3215 FEET'
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/siddhgad/'
+    quote: the Shilahara dynasty likely built this fort in the 9th century to guard the Gaydara pass
+Water / On the way:
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+Water / On top:
+  - url: 'https://www.oocities.org/trekforts/f_siddhagad.html'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+Water / On top (2):
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=sidhhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://www.oocities.org/trekforts/f_siddhagad.html'
+    checked: '2026-12-24'
+Guide / Needed:
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+  - url: 'https://www.oocities.org/trekforts/f_siddhagad.html'
+    checked: '2026-12-24'
+Rules and closures / Permit:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=sidhhagad-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://www.oocities.org/trekforts/f_siddhagad.html'
+    checked: '2026-12-24'
+Food / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=sidhhagad-fort'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+Stay / On top (2):
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+  - url: 'https://www.oocities.org/trekforts/f_siddhagad.html'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+Ways up / Borwadi / Time shown:
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+  - note: 'Durgbharari: "It takes about three hours to reach the machi from Narivali or Borwadi and an additional hour and a half to ascend to the Balekilla", and "about three hours to reach the machi from Dhaptapada"'
+Ways up / Dhaapadpaada / Time shown:
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+Ways up / Narivali / Time shown:
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=sidhhagad-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (3):
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+  - url: 'https://www.oocities.org/trekforts/f_siddhagad.html'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+  - url: 'https://www.oocities.org/trekforts/f_siddhagad.html'
+    checked: '2026-12-24'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/siddhgad/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.navarashtra.com/latest-news/ban-on-monsoon-tourist-spots-in-thane-district-orders-of-collectors-562376.html'
+    checked: '2026-12-24'
+  - url: 'https://www.mumbailive.com/en/environment/ban-on-going-to-any-waterfall-lake-or-dam-area-in-thane-district-65586'
+    checked: '2026-12-24'
+place.yaml / keepRoutesAt:
+  - note: 'the route most trekkers take, from the village the bus reaches; OpenStreetMap spells it Nanvali'
+  - url: 'https://durgbharari.in/siddhgad/'
+    quote: 'Since public transport is available up to Narivali, most trekkers prefer this route.'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=sidhhagad-fort'
+    quote: जांबुर्डे गावाच्या पुढे ६ किलोमीटरवर असलेल्या नारिवली गावातून सिध्दगडवर जाण्याचा मार्ग आहे.

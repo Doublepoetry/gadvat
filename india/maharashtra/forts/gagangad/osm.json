@@ -1,0 +1,104 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Gaganbawada",
+   "mr": "गगनबावडा",
+   "m": 1320,
+   "dir": "E"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 1740,
+   "dir": "E"
+  },
+  "pathsKm": 3.3,
+  "outline": [
+   [73.81494, 16.54413],
+   [73.81482, 16.54421],
+   [73.81486, 16.54433],
+   [73.81535, 16.54489],
+   [73.81535, 16.54504],
+   [73.8159, 16.54513],
+   [73.81608, 16.54572],
+   [73.81619, 16.54581],
+   [73.81636, 16.54582],
+   [73.81663, 16.54536],
+   [73.81668, 16.54469],
+   [73.81679, 16.54425],
+   [73.81738, 16.54382],
+   [73.81737, 16.54371],
+   [73.81714, 16.54355],
+   [73.81689, 16.54368],
+   [73.8166, 16.54398],
+   [73.81614, 16.54409],
+   [73.81596, 16.54437],
+   [73.81556, 16.54441],
+   [73.81512, 16.54418],
+   [73.81494, 16.54413]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Vaibhavwadi Road",
+   "osm": "node/6166954073",
+   "km": 12
+  },
+  "airport": {
+   "name": "Kolhapur Airport",
+   "iata": "KLH",
+   "osm": "way/974689352",
+   "km": 52
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.81577, 16.54507],
+   "ele": 673,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Gaganbawada",
+    "mr": "गगनबावडा",
+    "ll": [73.82843, 16.54411],
+    "ele": 629
+   },
+   "straightKm": 1.4,
+   "km": 2,
+   "climb": 44,
+   "min": 30,
+   "grade": "easy",
+   "bus": {
+    "name": "Bhui Bavada ST Bus Stop",
+    "mr": null,
+    "km": 4.4
+   },
+   "rail": {
+    "name": "Vaibhavwadi Road",
+    "mr": null,
+    "km": 13.3
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Vaibhavwadi Taluka",
+  "hamlet": "Revyachiwad",
+  "road": "NH166G",
+  "state": "Maharashtra",
+  "state_district": "Sindhudurg",
+  "village": "Khokurle"
+ }
+}

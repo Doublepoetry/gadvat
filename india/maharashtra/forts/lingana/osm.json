@@ -1,0 +1,75 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.25307, 73.50191],
+  "osm": "node/9197017972"
+ },
+ "around": {
+  "village": {
+   "name": "Lingana Machi",
+   "mr": null,
+   "m": 670,
+   "dir": "W"
+  },
+  "pathsKm": 38.1
+ },
+ "nearest": {
+  "station": {
+   "name": "Goregaon Road",
+   "mr": "गोरेगांव रोड",
+   "hi": "गोरेगांव रोड",
+   "osm": "node/6166893592",
+   "km": 23
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 57
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.50164, 18.25279],
+   "ele": 905,
+   "match": "name"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Lingana Machi",
+    "mr": null,
+    "ll": [73.49563, 18.25381],
+    "ele": 391
+   },
+   "straightKm": 0.6,
+   "km": 0.9,
+   "climb": 514,
+   "min": 60,
+   "grade": "moderate",
+   "bus": {
+    "name": "Mangaon Bus Station",
+    "mr": null,
+    "km": 22.8
+   },
+   "rail": {
+    "name": "Goregaon Road",
+    "mr": null,
+    "km": 22.7
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mahad Taluka",
+  "hamlet": "Lingana Machi",
+  "historic": "Lingana Fort",
+  "road": "Boratyachi naal",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "village": "Pane"
+ }
+}

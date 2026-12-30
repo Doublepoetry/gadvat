@@ -1,0 +1,40 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '048'
+kind: 'fort'
+notable: false
+location: [19.943, 75.213]
+locationAccuracy: 'close'
+wikidata: 'Q88667786'
+wikipedia: 'https://en.wikipedia.org/wiki/Daulatabad_Fort'
+commons: 'Daulatabad Fort'
+plan:
+  outline: 'way/1246827867'
+  features:
+    [
+      'node/13249787002',
+      'node/13249784954',
+      'node/13249743587',
+      'way/1028089777',
+      'node/3306484871',
+      'way/323874974',
+      'way/1302993329',
+      'way/1302993326',
+      'way/1302993327'
+    ]
+  paths:
+    [
+      'way/28852721',
+      'way/1444729590',
+      'way/1444729589',
+      'way/549229788',
+      'way/549229790',
+      'way/549229789',
+      'way/1444729591',
+      'way/1028089773',
+      'way/1444729594',
+      'way/549229787',
+      'way/28852726',
+      'way/1444729592',
+      'way/1444729593',
+      'way/1444729597'
+    ]

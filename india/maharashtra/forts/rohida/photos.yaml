@@ -1,0 +1,48 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Rohida 1930168465.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Rohida_1930168465.jpg/1280px-Rohida_1930168465.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe (talk) (Uploads)"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rohida_1930168465.jpg"
+- file: "Rohida.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Rohida.jpg/1280px-Rohida.jpg"
+  width: 1280
+  height: 960
+  credit: "Pranav Lawate"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rohida.jpg"
+  taken: "2017-06"
+- file: "Rohida4.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Rohida4.jpg/1280px-Rohida4.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe (talk) (Uploads)"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rohida4.jpg"
+- file: "Rohida fort 1.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Rohida_fort_1.jpg"
+  width: 1280
+  height: 960
+  credit: "Ccmarathe (talk) (Uploads)"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rohida_fort_1.jpg"
+- file: "Rohida5.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rohida5.jpg/1280px-Rohida5.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe (talk) (Uploads)"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rohida5.jpg"

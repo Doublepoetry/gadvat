@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '184'
+kind: 'fort'
+notable: false
+location: [17.22578, 73.69095]
+locationAccuracy: 'close'
+wikidata: 'Q19809121'
+wikipedia: 'https://en.wikipedia.org/wiki/Prachitgad'
+checkFlag: 'Pin falls in Ratnagiri district, listed as Sangli'
+startNames: [[null, 'Shringarpur', 'शृंगारपूर']]
+plan:
+  features: []

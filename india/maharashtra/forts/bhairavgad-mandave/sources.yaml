@@ -1,15 +1,3 @@
-notFound:
-  [
-    'water',
-    'months',
-    'rope',
-    'guide',
-    'access',
-    'food',
-    'stay',
-    'reach',
-    'station',
-    'airport',
-    'signal',
-    'walk'
-  ]
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+{}

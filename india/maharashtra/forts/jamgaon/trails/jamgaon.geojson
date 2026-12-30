@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Jamgaon",
+     "mr": null,
+     "ll": [74.51746, 19.06738],
+     "ele": 767,
+     "away": 570
+    },
+    "km": 0.1,
+    "climb": 6,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [767, 773],
+    "bus": {
+     "name": "Bus Stop, Kinhi",
+     "mr": null,
+     "km": 8.8
+    },
+    "rail": {
+     "name": "Akolner",
+     "mr": null,
+     "km": 18.4
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [74.51746, 19.06738],
+     [74.51671, 19.06747]
+    ]
+   }
+  }
+ ]
+}

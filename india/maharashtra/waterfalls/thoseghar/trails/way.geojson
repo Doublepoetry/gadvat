@@ -1,0 +1,53 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": null,
+     "mr": null,
+     "ll": [73.84737, 17.59861],
+     "ele": 996
+    },
+    "km": 0.3,
+    "climb": 0,
+    "min": 10,
+    "grade": "easy",
+    "descent": 73,
+    "roadNearTop": true,
+    "profile": [ 996, 984, 943, 923 ],
+    "bus": {
+     "name": "Rajwada Bustand",
+     "mr": null,
+     "km": 17.7
+    },
+    "rail": {
+     "name": "Satara",
+     "mr": null,
+     "km": 25
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.84737, 17.59861],
+     [73.84854, 17.59661]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "view",
+    "at": 253,
+    "name": "Thosegar Water Fall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.84854, 17.59661]
+   }
+  }
+ ]
+}

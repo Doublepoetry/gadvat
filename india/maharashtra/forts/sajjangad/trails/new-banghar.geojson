@@ -1,0 +1,89 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "New Banghar",
+     "mr": null,
+     "ll": [73.91373, 17.64832],
+     "ele": 942,
+     "away": 2930
+    },
+    "km": 0.2,
+    "climb": 54,
+    "min": 10,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 942, 970, 996, 996 ],
+    "bus": {
+     "name": "Rajwada Bustand",
+     "mr": null,
+     "km": 8.9
+    },
+    "rail": {
+     "name": "Satara",
+     "mr": null,
+     "km": 16.4
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.91373, 17.64832],
+     [73.91183, 17.64919]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 94,
+    "name": "Ghodale Tale"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.9132, 17.64922]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 137,
+    "name": "Mukkam Tale"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.91297, 17.64967]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 214,
+    "name": "Sonale Tale"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.91217, 17.64967]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 223,
+    "name": "Khambale Tale"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [73.91181, 17.65005]
+   }
+  }
+ ]
+}

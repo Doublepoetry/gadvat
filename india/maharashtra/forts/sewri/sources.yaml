@@ -1,61 +1,42 @@
-short:
-  access:
-    text: 'No entry fee'
-    textMr: 'प्रवेश शुल्क नाही'
-    textHi: 'प्रवेश शुल्क नहीं'
-  reach:
-    text: 'Bus to Sewri depot, fort on east side'
-    textMr: 'शिवडी आगारापर्यंत बस, किल्ला पूर्वेला'
-    textHi: 'शिवड़ी डिपो तक बस, किला पूर्व की ओर'
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sewri', checked: '2026-12-24' }
-access:
-  - kind: 'fee'
-    text: 'There is no entry fee.'
-    textMr: 'प्रवेश शुल्क नाही.'
-    textHi: 'प्रवेश शुल्क नहीं है.'
-    sources:
-      - { url: 'https://lemonicks.com/asia/india/mumbai/sewri-fort-mumbai/', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'There is no food near the fort; the nearest is at Sewri station.'
-    textMr: 'किल्ल्याजवळ खाण्याची सोय नाही; सर्वात जवळ शिवडी स्थानकाजवळ मिळते.'
-    textHi: 'किले के पास खाने की व्यवस्था नहीं; सबसे पास शिवड़ी स्टेशन पर मिलता है.'
-    sources:
-      - { url: 'https://lemonicks.com/asia/india/mumbai/sewri-fort-mumbai/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Buses that end at Sewri depot stop on the west side of Sewri; cross over to the east side for the fort.'
-    textMr: 'शिवडी आगारापर्यंत जाणाऱ्या बस शिवडीच्या पश्चिम बाजूला थांबतात; किल्ल्यासाठी पूर्व बाजूला जावे.'
-    textHi: 'शिवड़ी डिपो तक जाने वाली बसें शिवड़ी के पश्चिम की ओर रुकती हैं; किले के लिए पूर्व की ओर जाएँ.'
-    sources:
-      - { url: 'https://lemonicks.com/asia/india/mumbai/sewri-fort-mumbai/', checked: '2026-12-24' }
-      - { url: 'https://lemonicks.com/asia/india/mumbai/sewri-fort-mumbai/', checked: '2026-12-24' }
-station:
-  - text: 'Sewri station on the Harbour line is the station for the fort; leave from platform 2.'
-    textMr: 'हार्बर मार्गावरील शिवडी स्थानक किल्ल्यासाठी जवळचे आहे; फलाट क्रमांक 2 वरून बाहेर पडावे.'
-    textHi: 'हार्बर लाइन का शिवड़ी स्टेशन किले के लिए है; प्लेटफ़ॉर्म नंबर 2 से बाहर निकलें.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sewri', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/shivdi/', checked: '2026-12-24' }
-walk:
-  - hours: [0.17, 0.17]
-    covers: 'one way'
-    text: 'From Sewri station it is a 10 minute walk to the foot of the fort; steps go up from there.'
-    textMr: 'शिवडी स्थानकापासून किल्ल्याच्या पायथ्यापर्यंत 10 मिनिटे चालावे लागते; तिथून वर पायऱ्या आहेत.'
-    textHi: 'शिवड़ी स्टेशन से किले के नीचे तक 10 मिनट पैदल; वहाँ से ऊपर सीढ़ियाँ हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sewri', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/shivdi/', checked: '2026-12-24' }
-      - { url: 'https://lemonicks.com/asia/india/mumbai/sewri-fort-mumbai/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/shivdi/', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'The blog Lemonicks (2010, updated 2025) says 6 am to 6 pm. Other listings give different hours, and no official hours were found.'
-    textMr: 'लेमनिक्स हा ब्लॉग (2010, 2025 मध्ये सुधारित) सकाळी 6 ते संध्याकाळी 6 म्हणतो. इतर ठिकाणी वेगळ्या वेळा दिल्या आहेत, आणि अधिकृत वेळ आढळली नाही.'
-    textHi: 'लेमनिक्स ब्लॉग (2010, 2025 में अपडेट) सुबह 6 से शाम 6 बजे कहता है. दूसरी जगहों पर अलग समय दिए हैं, और कोई आधिकारिक समय नहीं मिला.'
-    sources:
-      - { url: 'https://lemonicks.com/asia/india/mumbai/sewri-fort-mumbai/', checked: '2026-12-24' }
-notFound: ['water', 'rope', 'guide', 'food top', 'stay', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+hi.md / name:
+  - note: the spelling the pages use
+  - url: 'https://hi.wikipedia.org/wiki/सेवरी_किला'
+    quote: सिवरी दुर्ग (शिवड़ी किला) ब्रिटिश द्वारा मुम्बई के सिवरी में बनवाया गया था
+  - url: 'https://hi.wikipedia.org/wiki/शिवड़ी_रेलवे_स्टेशन'
+    quote: शिवड़ी मुंबई का एक उपनगरीय रेलवे स्थानक है
+History:
+  - url: 'https://hi.wikipedia.org/wiki/सेवरी_किला'
+    quote: सिवरी दुर्ग (शिवड़ी किला) ब्रिटिश द्वारा मुम्बई के सिवरी में बनवाया गया था
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sewri'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://lemonicks.com/asia/india/mumbai/sewri-fort-mumbai/'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://lemonicks.com/asia/india/mumbai/sewri-fort-mumbai/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://lemonicks.com/asia/india/mumbai/sewri-fort-mumbai/'
+    checked: '2026-12-24'
+  - url: 'https://lemonicks.com/asia/india/mumbai/sewri-fort-mumbai/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sewri'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/shivdi/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Sewri'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/shivdi/'
+    checked: '2026-12-24'
+  - url: 'https://lemonicks.com/asia/india/mumbai/sewri-fort-mumbai/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/shivdi/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://lemonicks.com/asia/india/mumbai/sewri-fort-mumbai/'
+    checked: '2026-12-24'

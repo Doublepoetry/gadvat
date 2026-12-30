@@ -1,0 +1,68 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Ahilyanagar",
+     "mr": "अहिल्यानगर",
+     "ll": [74.75204, 19.09464],
+     "ele": 657,
+     "away": 340
+    },
+    "km": 0.2,
+    "climb": 0,
+    "min": 0,
+    "grade": "easy",
+    "end": {
+     "name": "Main Gate",
+     "mr": "मुख्य दरवाजा",
+     "ll": [74.75306, 19.09547],
+     "ele": 657,
+     "hi": "मुख्य दरवाज़ा"
+    },
+    "roadNearTop": false,
+    "endAt": 2,
+    "profile": [ 657, 658, 660, 658, 656, 657 ],
+    "toTop": [
+     [74.75306, 19.09547],
+     [74.75552, 19.09581]
+    ],
+    "bus": {
+     "name": "Nityaseva Bus stop",
+     "mr": null,
+     "km": 3.7
+    },
+    "rail": {
+     "name": "Ahmadnagar",
+     "mr": null,
+     "km": 3.9
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [74.75204, 19.09464],
+     [74.75245, 19.09532],
+     [74.75285, 19.09537],
+     [74.75306, 19.09547]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gate",
+    "at": 154,
+    "name": "Main Gate",
+    "mr": "मुख्य दरवाजा"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [74.75306, 19.09547]
+   }
+  }
+ ]
+}

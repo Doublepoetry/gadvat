@@ -1,0 +1,56 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Kandhar",
+     "mr": "कंधार",
+     "ll": [77.2015, 18.87539],
+     "ele": 412,
+     "away": 1040
+    },
+    "km": 0.1,
+    "climb": 0,
+    "min": 0,
+    "grade": "easy",
+    "end": {
+     "name": "Main gate",
+     "mr": "मुख्य दरवाजा",
+     "ll": [77.20158, 18.8748],
+     "ele": 410,
+     "hi": "मुख्य दरवाज़ा"
+    },
+    "roadNearTop": false,
+    "endAt": 1,
+    "profile": [ 412, 411, 413, 413 ],
+    "toTop": [
+     [77.20158, 18.8748],
+     [77.20166, 18.87358]
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [77.2015, 18.87539],
+     [77.20158, 18.8748]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gate",
+    "at": 66,
+    "name": "Main Gate",
+    "mr": "मुख्य दरवाजा"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [77.20158, 18.8748]
+   }
+  }
+ ]
+}

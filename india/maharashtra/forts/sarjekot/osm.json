@@ -1,0 +1,66 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Sarejkot",
+   "mr": null,
+   "m": 720,
+   "dir": "NW"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 2710,
+   "dir": "S"
+  },
+  "pathsKm": 5.9
+ },
+ "nearest": {
+  "station": {
+   "name": "Sindhudurg",
+   "osm": "node/6166996097",
+   "km": 23
+  },
+  "airport": {
+   "name": "Sindhudurg Airport",
+   "iata": "SDW",
+   "osm": "way/890926946",
+   "km": 11
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.46944, 16.08139],
+   "ele": 25,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Malvan",
+    "mr": "मालवण",
+    "ll": [73.46695, 16.06064],
+    "ele": 12
+   },
+   "at": [73.4701, 16.08112],
+   "bus": {
+    "name": "Talyache Bharad",
+    "mr": null,
+    "km": 16.6
+   },
+   "rail": {
+    "name": "Kudal",
+    "mr": "कुडाल",
+    "km": 23.1
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "county": "Malvan Taluka",
+  "postcode": "415612",
+  "src": "photon",
+  "state_district": "Kolamb",
+  "village": "Kolamb"
+ }
+}

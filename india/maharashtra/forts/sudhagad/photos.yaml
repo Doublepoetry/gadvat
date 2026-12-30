@@ -1,0 +1,50 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Sudhagad Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sudhagad_Fort.jpg/1280px-Sudhagad_Fort.jpg"
+  width: 1280
+  height: 720
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sudhagad_Fort.jpg"
+- file: "Sudhagad gates.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/0/04/Sudhagad_gates.jpg"
+  width: 1280
+  height: 1707
+  credit: "Madhu"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sudhagad_gates.jpg"
+  taken: "2007-07"
+- file: "Sudhagad entrance 2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Sudhagad_entrance_2.jpg/1280px-Sudhagad_entrance_2.jpg"
+  width: 1280
+  height: 1707
+  credit: "be_franktome"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sudhagad_entrance_2.jpg"
+  taken: "2008-10"
+- file: "Sudhagad 2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Sudhagad_2.jpg/1280px-Sudhagad_2.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sudhagad_2.jpg"
+  taken: "2015-12"
+- file: "Sudhagad 1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Sudhagad_1.jpg/1280px-Sudhagad_1.jpg"
+  width: 1280
+  height: 719
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sudhagad_1.jpg"

@@ -1,0 +1,79 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "onFort": [
+   {
+    "name": "Chandangad",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [74.04533, 17.84741]
+   }
+  ],
+  "pathsKm": 7.6,
+  "pathToTop": true,
+  "outline": [
+   [74.04118, 17.84505],
+   [74.04266, 17.84526],
+   [74.04327, 17.84529],
+   [74.04439, 17.8459],
+   [74.04525, 17.84614],
+   [74.04749, 17.84601],
+   [74.04772, 17.8461],
+   [74.048, 17.84704],
+   [74.04744, 17.84735],
+   [74.04579, 17.84905],
+   [74.04549, 17.84974],
+   [74.04524, 17.85036],
+   [74.04514, 17.85037],
+   [74.04482, 17.84975],
+   [74.04441, 17.84863],
+   [74.04365, 17.84746],
+   [74.04203, 17.84595],
+   [74.04161, 17.84554],
+   [74.04108, 17.84514],
+   [74.04108, 17.84501],
+   [74.04118, 17.84505]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Palsi",
+   "osm": "node/775174481",
+   "km": 8
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 83
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.04507, 17.84724],
+   "ele": 1135,
+   "match": "wikidata"
+  },
+  "ways": [
+   "belmachi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Koregaon",
+  "historic": "Chandan Fort",
+  "postcode": "415011",
+  "road": "Vandan Fort Trail",
+  "state": "Maharashtra",
+  "state_district": "Satara"
+ }
+}

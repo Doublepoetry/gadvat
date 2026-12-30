@@ -1,67 +1,36 @@
-short:
-  water:
-    text: 'No drinking water in the fort'
-    textMr: 'किल्ल्यात पिण्याचे पाणी नाही'
-    textHi: 'किले में पीने का पानी नहीं'
-  stay:
-    text: 'No stay in the fort'
-    textMr: 'किल्ल्यात राहण्याची सोय नाही'
-    textHi: 'किले में ठहरने की व्यवस्था नहीं'
-  access:
-    text: 'Shinde mansion shut on college days'
-    textMr: 'कॉलेज चालू असताना शिंदे वाडा बंद'
-    textHi: 'कॉलेज के समय शिंदे वाड़ा बंद'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water arrangement in the fort.'
-    textMr: 'किल्ल्यात पाण्याची व्यवस्था नाही.'
-    textHi: 'किले में पानी की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jamgaon', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=jamgaon', checked: '2026-12-24' }
-months:
-  best: [7, 3]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jamgaon', checked: '2026-12-24' }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=jamgaon', checked: '2026-12-24' }
-access:
-  - kind: 'hours'
-    text: 'The Shinde mansion in the citadel houses a college and is shut to visitors while it is in session; it can be seen on weekends and holidays.'
-    textMr: 'बालेकिल्ल्यातील शिंदे वाड्यात महाविद्यालय आहे आणि ते चालू असताना वाडा बंद असतो; शनिवार-रविवारी आणि सुट्टीच्या दिवशी वाडा पाहता येतो.'
-    textHi: 'बालेकिले के शिंदे वाड़े में कॉलेज है और उसके चलते समय वाड़ा बंद रहता है; शनिवार-रविवार और छुट्टी के दिन वाड़ा देखा जा सकता है.'
-    sources:
-      - { url: 'https://durgbharari.in/jamgaon/', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Meals are available in Parner, 12 km away.'
-    textMr: '12 किमीवरील पारनेरला जेवणाची व्यवस्था होते.'
-    textHi: '12 किमी दूर पारनेर में भोजन की व्यवस्था है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jamgaon', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jamgaon', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is nowhere to stay in the fort.'
-    textMr: 'किल्ल्यात राहण्याची व्यवस्था नाही.'
-    textHi: 'किले में ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jamgaon', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'From Takli Dhokeshwar on the Kalyan to Nagar road a road runs 33 km to Parner; the fort is 12 km on, beside the Parner to Jamgaon road.'
-    textMr: 'कल्याण-नगर रस्त्यावरील टाकळी ढोकेश्वरहून 33 किमीवर पारनेर आहे; तिथून 12 किमीवर पारनेर-जामगाव रस्त्याला लागून किल्ला आहे.'
-    textHi: 'कल्याण-नगर सड़क के टाकळी ढोकेश्वर से 33 किमी पर पारनेर है; वहाँ से 12 किमी आगे पारनेर-जामगाव सड़क से लगा हुआ किला है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jamgaon', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/jamgaon/', checked: '2026-12-24' }
-walk:
-  - hours: [3, 4]
-    covers: 'whole route'
-    text: 'Seeing the whole fort takes 3 to 4 hours.'
-    textMr: 'संपूर्ण किल्ला पाहायला 3 ते 4 तास लागतात.'
-    textHi: 'पूरा किला देखने में 3 से 4 घंटे लगते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/jamgaon/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'food top', 'stay base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+History:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jamgaon-fort'
+    quote: जामगाव पारनेर रस्त्यावर मळगंगा मंदिराच्या समोर किल्ल्याचा मुख्य दरवाजा आहे
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jamgaon'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=jamgaon'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jamgaon'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=jamgaon'
+    checked: '2026-12-24'
+Rules and closures / Hours:
+  - url: 'https://durgbharari.in/jamgaon/'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jamgaon'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jamgaon'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jamgaon'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=jamgaon'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/jamgaon/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://durgbharari.in/jamgaon/'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'

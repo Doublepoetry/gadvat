@@ -1,0 +1,36 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Palashi",
+     "mr": null,
+     "ll": [74.40046, 19.28199],
+     "ele": 642,
+     "away": 60
+    },
+    "km": 0,
+    "climb": 1,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [642, 643],
+    "bus": {
+     "name": "Bus Stop, Kinhi",
+     "mr": null,
+     "km": 22
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [74.40046, 19.28199],
+     [74.4007, 19.28211]
+    ]
+   }
+  }
+ ]
+}

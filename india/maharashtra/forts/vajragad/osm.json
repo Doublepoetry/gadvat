@@ -1,0 +1,53 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.28438, 73.98914],
+  "osm": "node/7400492386"
+ },
+ "around": {
+  "village": {
+   "name": "Narayanpur",
+   "mr": "नारायणपूर",
+   "m": 2430,
+   "dir": "NW"
+  },
+  "pathsKm": 5.2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Phursungi",
+   "osm": "node/2429344218",
+   "km": 19
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 34
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.98859, 18.28438],
+   "ele": 1355,
+   "match": "name"
+  },
+  "ways": [
+   "narayanpur"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Purandhar",
+  "historic": "Vajragad Fort",
+  "postcode": "412302",
+  "road": "SH63",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "village": "Narayanpur"
+ }
+}

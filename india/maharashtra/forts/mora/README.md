@@ -1,31 +1,25 @@
 ---
-id: '153'
-name: 'Mora Fort'
-nameMarathi: 'मोरा किल्ला'
-nameHindi: 'मोरा किला'
-coordinates: [18.88, 72.93]
-locationAccuracy: 'rough'
-skipRoutesFrom: ['Uran']
-type: 'Coastal Fort'
-district: 'Raigad'
-region: 'Konkan'
-notable: false
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.88,72.93'
-wikipediaLink: 'https://en.wikipedia.org/w/index.php?search=Mora%20fort'
+name: Mora Fort
+type: Coastal Fort
+district: Raigad
+region: Konkan
 ---
 
-## Short description
+# Mora Fort
 
 Near Uran
 
-# Marathi
+## Not found yet
 
-## Short description
-
-उरणजवळ
-
-# Hindi
-
-## Short description
-
-उरण के पास
+- Water
+- Best months
+- Rope
+- Guide
+- Rules and closures
+- Food
+- Stay
+- How to reach
+- Railway station
+- Airport
+- Mobile signal
+- Other walking times

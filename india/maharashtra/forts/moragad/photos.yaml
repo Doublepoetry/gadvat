@@ -1,0 +1,41 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Mora fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Mora_fort.jpg/1280px-Mora_fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Ccmarathe"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mora_fort.jpg"
+- file: "Mora gad.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Mora_gad.jpg/1280px-Mora_gad.jpg"
+  width: 1280
+  height: 960
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mora_gad.jpg"
+  taken: "2015-12"
+- file: "Moragad2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Moragad2.jpg/1280px-Moragad2.jpg"
+  width: 1280
+  height: 960
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Moragad2.jpg"
+  taken: "2015-12"
+- file: "Moragad1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Moragad1.jpg/1280px-Moragad1.jpg"
+  width: 1280
+  height: 960
+  credit: "Ccmarathe"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Moragad1.jpg"
+  taken: "2015-12"

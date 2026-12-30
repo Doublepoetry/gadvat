@@ -1,0 +1,35 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Sakharkherda",
+     "mr": "साखरखेर्डा",
+     "ll": [76.39672, 20.20549],
+     "ele": 585,
+     "away": 90
+    },
+    "km": 0.1,
+    "climb": 5,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [585, 585],
+    "toTop": [
+     [76.39734, 20.20553],
+     [76.39762, 20.20331]
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [76.39672, 20.20549],
+     [76.39734, 20.20553]
+    ]
+   }
+  }
+ ]
+}

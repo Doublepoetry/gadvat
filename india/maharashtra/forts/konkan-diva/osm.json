@@ -1,0 +1,55 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.29481, 73.42149],
+  "osm": "node/7242753998"
+ },
+ "around": {
+  "village": {
+   "name": "Garjaiwadi",
+   "mr": null,
+   "m": 1370,
+   "dir": "NE"
+  },
+  "pathsKm": 14.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Mangaon",
+   "mr": "माणगांव",
+   "hi": "मानगांव",
+   "osm": "node/4854000230",
+   "km": 16
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 61
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.42177, 18.29481],
+   "ele": 810,
+   "match": "name"
+  },
+  "ways": [
+   "garjaiwadi",
+   "sandoshi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mahad Taluka",
+  "historic": "Konkan Diva",
+  "road": "Konkandiva trail",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "village": "Sandoshi"
+ }
+}

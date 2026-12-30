@@ -1,0 +1,49 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Mahipalgad",
+   "mr": null,
+   "m": 100,
+   "dir": "W"
+  },
+  "pathsKm": 10.2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Belagavi",
+   "osm": "node/582437498",
+   "km": 14
+  },
+  "airport": {
+   "name": "Belgaum Airport",
+   "iata": "IXG",
+   "osm": "way/555353901",
+   "km": 25
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.38645, 15.9028],
+   "ele": 996,
+   "match": "wikidata"
+  },
+  "ways": [
+   "mahipalgad"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Chandgad",
+  "historic": "Mahipalgad Fort",
+  "postcode": "591128",
+  "road": "SH20",
+  "state": "Maharashtra",
+  "state_district": "Kolhapur District",
+  "village": "Turumuri"
+ }
+}

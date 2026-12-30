@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Nagardhan Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Nagardhan_Fort.jpg/1280px-Nagardhan_Fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Ganesh Dhamodkar"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Nagardhan_Fort.jpg"
+  taken: "2011-10"
+- file: "Nagardhan-Fort-Main-Entrance.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Nagardhan-Fort-Main-Entrance.jpg/1280px-Nagardhan-Fort-Main-Entrance.jpg"
+  width: 1280
+  height: 1707
+  credit: "Damitr"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Nagardhan-Fort-Main-Entrance.jpg"
+  taken: "2009-10"
+- file: "Nagardhan-Fort-View-from-other-side.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nagardhan-Fort-View-from-other-side.jpg/1280px-Nagardhan-Fort-View-from-other-side.jpg"
+  width: 1280
+  height: 960
+  credit: "Damitr"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Nagardhan-Fort-View-from-other-side.jpg"
+  taken: "2009-10"
+- file: "Main Entrance of Nagardhan Fort (Inner View) - panoramio.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Main_Entrance_of_Nagardhan_Fort_%28Inner_View%29_-_panoramio.jpg/1280px-Main_Entrance_of_Nagardhan_Fort_%28Inner_View%29_-_panoramio.jpg"
+  width: 1280
+  height: 960
+  credit: "Kailash Mohankar"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Main_Entrance_of_Nagardhan_Fort_(Inner_View)_-_panoramio.jpg"
+  taken: "2015-12"
+- file: "Nagardhan Fort entrance.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Nagardhan_Fort_entrance.jpg/1280px-Nagardhan_Fort_entrance.jpg"
+  width: 1280
+  height: 960
+  credit: "VikrantVaze"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Nagardhan_Fort_entrance.jpg"
+  taken: "2018-09"

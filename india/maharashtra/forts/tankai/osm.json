@@ -1,0 +1,53 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.19136, 74.45484],
+  "osm": "node/10705831793"
+ },
+ "around": {
+  "village": {
+   "name": "Ankai",
+   "mr": null,
+   "m": 860,
+   "dir": "S"
+  },
+  "pathsKm": 3.2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ankaikila",
+   "osm": "node/6171493784",
+   "km": 2
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 56
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.45484, 20.19108],
+   "ele": 905,
+   "match": "name"
+  },
+  "ways": [
+   "ankai"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Yeola Taluka",
+  "historic": "Tankai Fort",
+  "postcode": "423403",
+  "road": "MDR22",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Kusmadi"
+ }
+}

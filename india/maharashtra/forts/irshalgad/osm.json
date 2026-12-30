@@ -1,0 +1,74 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.93483, 73.23259],
+  "osm": "node/5910872204"
+ },
+ "around": {
+  "village": {
+   "name": "Irshalwadi",
+   "mr": "इरसालवाडी",
+   "m": 290,
+   "dir": "SE"
+  },
+  "bus": {
+   "name": "Dand Phata",
+   "mr": null,
+   "m": 4080,
+   "dir": "SW"
+  },
+  "onFort": [
+   {
+    "name": "Irshal Devi Maata Mandir",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.23202, 18.93445]
+   },
+   {
+    "name": "Temple",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [73.23263, 18.93207]
+   }
+  ],
+  "pathsKm": 38.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Chowk",
+   "hi": "चौक",
+   "osm": "node/960296252",
+   "km": 4
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 19
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.23231, 18.93455],
+   "ele": 511,
+   "match": "name"
+  },
+  "ways": [
+   "chowk"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Khalapur Taluka",
+  "hamlet": "Irshalwadi",
+  "postcode": "410102",
+  "state": "Maharashtra",
+  "state_district": "Raigad"
+ }
+}

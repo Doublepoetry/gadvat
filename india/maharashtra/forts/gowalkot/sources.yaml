@@ -1,76 +1,35 @@
-short:
-  water:
-    text: 'None on top, tank dry outside the rains'
-    textMr: 'पाणी नाही, पावसाळ्याबाहेर टाके कोरडे'
-    textHi: 'पानी नहीं, बरसात के बाद टाँका सूखा'
-  reach:
-    text: 'Rickshaw from Chiplun to the foot'
-    textMr: 'चिपळूणहून पायथ्यापर्यंत रिक्षा'
-    textHi: 'चिपळूण से तलहटी तक रिक्शा'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no water on the fort; its cistern is dry except in the rainy season.'
-    textMr: 'गडावर पाण्याची सोय नाही; गडावरील टाके पावसाळा सोडून कोरडे असते.'
-    textHi: 'गढ़ पर पानी की व्यवस्था नहीं है; गढ़ का टाँका बरसात को छोड़कर सूखा रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gowalkot-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/gowalkot/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gowalkot-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gowalkot-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'jeep'
-    text: 'Autorickshaws run from Chiplun to the Karanjeshwari temple at the foot of the fort.'
-    textMr: 'चिपळूणहून किल्ल्याच्या पायथ्याच्या करंजेश्वरी देवीच्या मंदिरापर्यंत रिक्षा मिळतात.'
-    textHi: 'चिपळूण से किले की तलहटी के करंजेश्वरी देवी मंदिर तक रिक्शा मिलते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gowalkot-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Gowalkot-fort', checked: '2026-12-24' }
-walk:
-  - hours: [0.25, 0.25]
-    covers: 'one way'
-    text: 'The fort is 15 minutes up the steps behind the Karanjeshwari temple.'
-    textMr: 'करंजेश्वरी मंदिरामागील पायऱ्यांनी 15 मिनिटांत गडावर जाता येते.'
-    textHi: 'करंजेश्वरी मंदिर के पीछे की सीढ़ियों से 15 मिनट में गढ़ पर पहुँचा जाता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Gowalkot-fort', checked: '2026-12-24' }
-checks:
-  - about: 'stay'
-    text: 'Of Trekshitiz and Durgbharari, one says there is no place to stay on the fort. The other says one can stay in the Redjai temple on the fort, which has no water.'
-    textMr: 'ट्रेकक्षितिज आणि दुर्गभरारी यांपैकी एकानुसार गडावर राहण्याची सोय नाही. दुसऱ्यानुसार गडावरील रेडजाई मंदिरात राहता येते, पण तिथे पाणी नाही.'
-    textHi: 'ट्रेकक्षितिज और दुर्गभरारी में से एक के अनुसार गढ़ पर ठहरने की व्यवस्था नहीं है. दूसरे के अनुसार गढ़ के रेडजाई मंदिर में ठहर सकते हैं, पर वहाँ पानी नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gowalkot-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/gowalkot/', checked: '2026-12-24' }
-  - about: 'stay'
-    text: 'Only Durgbharari speaks of this, and its wording is unclear: it says a stay "at the fort" must be in the Karanjeshwari temple at the foot.'
-    textMr: 'याबद्दल फक्त दुर्गभरारीत लिहिले आहे आणि ते स्पष्ट नाही: "गडावर" मुक्काम पायथ्याच्या करंजेश्वरी मंदिरातच करावा लागतो, असे त्यात म्हटले आहे.'
-    textHi: 'इसके बारे में सिर्फ़ दुर्गभरारी में लिखा है और वह साफ़ नहीं है: उसमें कहा है कि "किले पर" ठहरना हो तो तलहटी के करंजेश्वरी मंदिर में ही ठहरना होगा.'
-    sources:
-      - { url: 'https://durgbharari.in/gowalkot/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'food base', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/gowalkot/'
+    quote: this fort is believed to have been built by Siddi during the Adilshahi period
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gowalkot-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/gowalkot/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gowalkot-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gowalkot-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gowalkot-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Gowalkot-fort'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Gowalkot-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Gowalkot-fort'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Gowalkot-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/gowalkot/'
+    checked: '2026-12-24'
+Where sources disagree / Stay (2):
+  - url: 'https://durgbharari.in/gowalkot/'
+    checked: '2026-12-24'

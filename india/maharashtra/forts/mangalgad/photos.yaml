@@ -1,0 +1,11 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Mangalgad.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mangalgad.jpg/1280px-Mangalgad.jpg"
+  width: 1280
+  height: 960
+  credit: "Kavatya Mahakal"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Mangalgad.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mangalgad.jpg"

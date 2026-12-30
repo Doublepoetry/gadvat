@@ -1,0 +1,51 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Main Gateway, Ajinkyatara 02.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Main_Gateway%2C_Ajinkyatara_02.jpg/1280px-Main_Gateway%2C_Ajinkyatara_02.jpg"
+  width: 1280
+  height: 853
+  credit: "Pratishkhedekar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Main_Gateway,_Ajinkyatara_02.jpg"
+  taken: "2018-09"
+- file: "Ajinkyatara fort, Satara.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ajinkyatara_fort%2C_Satara.jpg/1280px-Ajinkyatara_fort%2C_Satara.jpg"
+  width: 1280
+  height: 853
+  credit: "Pratishkhedekar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ajinkyatara_fort,_Satara.jpg"
+  taken: "2018-09"
+- file: "Satara From Yewteshwar.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Satara_From_Yewteshwar.jpg"
+  width: 1280
+  height: 376
+  credit: "Mangeshjadhav"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Satara_From_Yewteshwar.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Satara_From_Yewteshwar.jpg"
+- file: "Satara city from Ajinkyatara fort 02.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Satara_city_from_Ajinkyatara_fort_02.jpg/1280px-Satara_city_from_Ajinkyatara_fort_02.jpg"
+  width: 1280
+  height: 853
+  credit: "Pratishkhedekar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Satara_city_from_Ajinkyatara_fort_02.jpg"
+  taken: "2018-09"
+- file: "Ajinkyatara entrance.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Ajinkyatara_entrance.jpg/1280px-Ajinkyatara_entrance.jpg"
+  width: 1280
+  height: 1707
+  credit: "chaitra y"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ajinkyatara_entrance.jpg"
+  taken: "2008-03"

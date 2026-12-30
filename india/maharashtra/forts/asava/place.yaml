@@ -1,0 +1,8 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '013'
+kind: 'fort'
+notable: false
+location: [19.76035, 72.8146]
+locationAccuracy: 'close'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Asava%20Fort'
+startNames: [[null, 'Baripada', 'बारीपाडा']]

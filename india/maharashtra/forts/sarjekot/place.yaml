@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '213'
+kind: 'fort'
+notable: false
+location: [16.08, 73.47]
+locationAccuracy: 'rough'
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Sarjekot%20fort'
+skipRoutesFrom: ['Sarejkot']
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

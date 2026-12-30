@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Ghodbunder",
+     "mr": null,
+     "ll": [72.88889, 19.29574],
+     "ele": 21,
+     "away": 1090
+    },
+    "km": 0.1,
+    "climb": 6,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 21, 27, 27 ],
+    "bus": {
+     "name": "Ghodbunder Village",
+     "mr": null,
+     "km": 1.1
+    },
+    "rail": {
+     "name": "Mira Road",
+     "mr": "मिरा रोड",
+     "km": 3.8
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [72.88889, 19.29574],
+     [72.88835, 19.29652]
+    ]
+   }
+  }
+ ]
+}

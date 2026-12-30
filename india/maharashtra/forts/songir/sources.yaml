@@ -1,76 +1,48 @@
-short:
-  water:
-    text: 'No drinking water on the fort'
-    textMr: 'गडावर पिण्याचे पाणी नाही'
-    textHi: 'गढ़ पर पीने का पानी नहीं'
-  stay:
-    text: 'No stay on the fort'
-    textMr: 'गडावर राहण्याची सोय नाही'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं'
-  reach:
-    text: 'ST bus from Dhule to Songir junction'
-    textMr: 'धुळ्याहून सोनगिर फाट्यापर्यंत एसटी'
-    textHi: 'धुळे से सोनगिर फाटे तक एसटी'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water on the fort; its deep well now holds little water.'
-    textMr: 'गडावर पिण्याचे पाणी नाही; तिथल्या खोल विहिरीत आता थोडेच पाणी आहे.'
-    textHi: 'गढ़ पर पीने का पानी नहीं है; वहाँ के गहरे कुएँ में अब थोड़ा ही पानी है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Songir', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/songir/', checked: '2026-12-24' }
-months:
-  best: [1, 12]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Songir', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'There are some hotels at Songir junction on the highway.'
-    textMr: 'महामार्गावरील सोनगिर फाट्यावर काही हॉटेल्स आहेत.'
-    textHi: 'राजमार्ग पर सोनगिर फाटे पर कुछ होटल हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Songir', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Songir', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'For Songir, take an ST bus from Dhule towards Shahada or Dondaicha and get off at the junction on the highway.'
-    textMr: 'धुळ्याहून शहादा किंवा दोंडाईचाकडे जाणाऱ्या एसटी महामार्गावरील सोनगिर फाट्यावर थांबतात.'
-    textHi: 'धुळे से शहादा या दोंडाईचा जाने वाली एसटी बसें राजमार्ग पर सोनगिर फाटे पर रुकती हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Songir', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Songir is on the Dhule to Agra highway; the only path up starts opposite the Gram Panchayat office in the village.'
-    textMr: 'सोनगिर धुळे-आग्रा महामार्गावर आहे; गडावरची एकमेव वाट गावातील ग्रामपंचायत कार्यालयासमोरून सुरू होते.'
-    textHi: 'सोनगिर धुळे-आगरा राजमार्ग पर है; गढ़ का एकमात्र रास्ता गाँव के ग्राम पंचायत कार्यालय के सामने से शुरू होता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Songir', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/songir/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/songir/', checked: '2026-12-24' }
-station:
-  - text: 'Dhule is the nearest railway station, linked to Chalisgaon junction.'
-    textMr: 'धुळे हे जवळचे रेल्वे स्थानक आहे; ते चाळीसगाव जंक्शनला जोडलेले आहे.'
-    textHi: 'धुळे सबसे पास का रेलवे स्टेशन है; यह चाळीसगाव जंक्शन से जुड़ा है.'
-    sources:
-      - { url: 'https://dhule.gov.in/en/tourist-place/songir-fort/', checked: '2026-12-24' }
-airport:
-  - text: 'The district site names Chikkalthana airport at Aurangabad, about 146 km from Dhule city.'
-    textMr: 'जिल्हा संकेतस्थळ औरंगाबादचे चिकलठाणा विमानतळ सांगते; ते धुळे शहरापासून सुमारे 146 किमी.'
-    textHi: 'ज़िला वेबसाइट औरंगाबाद का चिकलठाणा हवाई अड्डा बताती है; वह धुळे शहर से लगभग 146 किमी है.'
-    sources:
-      - { url: 'https://dhule.gov.in/en/tourist-place/songir-fort/', checked: '2026-12-24' }
-checks:
-  - about: 'walk'
-    text: 'Trekshitiz says 10 minutes from Songir village to the fort; Durgbharari says 15 minutes to the gate and about half an hour to the summit; Wikipedia says 20 minutes.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Songir', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/songir/', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Songir', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'food top', 'stay base', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/songir/'
+    quote: it is believed that King Ugrasen of this dynasty built the fort
+First line:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=songir'
+    quote: This fort was built to keep an eye on the Surat-Burhanpur trade route
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Songir'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/songir/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Songir'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Songir'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Songir'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Songir'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Songir'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/songir/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/songir/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://dhule.gov.in/en/tourist-place/songir-fort/'
+    checked: '2026-12-24'
+Airport:
+  - url: 'https://dhule.gov.in/en/tourist-place/songir-fort/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Songir%20(Dhule)-fort'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Songir'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/songir/'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Songir'
+    checked: '2026-12-24'

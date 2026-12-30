@@ -1,0 +1,50 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Sindhudurg Fort, Back Wall.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sindhudurg_Fort%2C_Back_Wall.jpg/1280px-Sindhudurg_Fort%2C_Back_Wall.jpg"
+  width: 1280
+  height: 848
+  credit: "Aparnavenugopal"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sindhudurg_Fort,_Back_Wall.jpg"
+  taken: "2012-12"
+- file: "Sindhudurg Fort West wall.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/7/71/Sindhudurg_Fort_West_wall.jpg"
+  width: 1280
+  height: 960
+  credit: "Sanndesh"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "http://creativecommons.org/licenses/by-sa/3.0/"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sindhudurg_Fort_West_wall.jpg"
+- file: "Sindhudurg Fort Exterior Wall.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Sindhudurg_Fort_Exterior_Wall.jpg/1280px-Sindhudurg_Fort_Exterior_Wall.jpg"
+  width: 1280
+  height: 853
+  credit: "Kanj Saurav"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sindhudurg_Fort_Exterior_Wall.jpg"
+  taken: "2019-03"
+- file: "Underwater rocks make the way to Sindhudurg Fort difficult.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Underwater_rocks_make_the_way_to_Sindhudurg_Fort_difficult.jpg/1280px-Underwater_rocks_make_the_way_to_Sindhudurg_Fort_difficult.jpg"
+  width: 1280
+  height: 848
+  credit: "Debazoti1985"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Underwater_rocks_make_the_way_to_Sindhudurg_Fort_difficult.jpg"
+  taken: "2016-12"
+- file: "Malvanfort1.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/d/de/Malvanfort1.jpg"
+  width: 1280
+  height: 896
+  credit: "Nilesh2 str at en.wikipedia"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "http://creativecommons.org/licenses/by-sa/3.0/"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Malvanfort1.jpg"

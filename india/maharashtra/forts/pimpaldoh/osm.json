@@ -1,0 +1,59 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Hordewadi",
+   "mr": null,
+   "m": 4560,
+   "dir": "S"
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Dhulghat",
+   "osm": "node/6200205191",
+   "km": 17
+  },
+  "airport": {
+   "name": "Jalgaon Airport",
+   "iata": "JLG",
+   "osm": "way/1011950712",
+   "km": 107
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [76.63526, 21.1858],
+   "ele": 930,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Hordewadi",
+    "mr": null,
+    "ll": [76.64944, 21.14803],
+    "ele": 394
+   },
+   "straightKm": 4.4,
+   "km": 6.5,
+   "climb": 536,
+   "min": 130,
+   "grade": "hard",
+   "rail": {
+    "name": "Wan Road",
+    "mr": null,
+    "km": 19.3
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Sangrampur",
+  "state": "Maharashtra",
+  "state_district": "Buldhana District"
+ }
+}

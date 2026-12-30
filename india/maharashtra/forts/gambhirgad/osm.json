@@ -1,0 +1,54 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.05432, 73.04817],
+  "osm": "node/9196813675"
+ },
+ "around": {
+  "village": {
+   "name": "Sukad Amba",
+   "mr": null,
+   "m": 3370,
+   "dir": "SE"
+  },
+  "pathsKm": 10.1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Sanjan",
+   "hi": "संजान",
+   "osm": "node/2682274360",
+   "km": 28
+  },
+  "airport": {
+   "name": "Nashik International Airport",
+   "iata": "ISK",
+   "osm": "way/1183562361",
+   "km": 89
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.04817, 20.05404],
+   "ele": 661,
+   "match": "name"
+  },
+  "ways": [
+   "sukad-amba",
+   "raipur",
+   "raipur-2"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Dahanu Taluka",
+  "postcode": "104606",
+  "state": "Maharashtra",
+  "state_district": "Palghar",
+  "village": "Raipur"
+ }
+}

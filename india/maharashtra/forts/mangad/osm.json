@@ -1,0 +1,52 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [18.31193, 73.35115],
+  "osm": "node/9198729626"
+ },
+ "around": {
+  "village": {
+   "name": "Manjurne",
+   "mr": null,
+   "m": 1110,
+   "dir": "E"
+  },
+  "pathsKm": 5.3
+ },
+ "nearest": {
+  "station": {
+   "name": "Mangaon",
+   "mr": "माणगांव",
+   "hi": "मानगांव",
+   "osm": "node/4854000230",
+   "km": 11
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 67
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.35115, 18.31193],
+   "ele": 220,
+   "match": "name"
+  },
+  "ways": [
+   "mashidwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mangaon Taluka",
+  "postcode": "402120",
+  "state": "Maharashtra",
+  "state_district": "Raigad",
+  "village": "Manjurne"
+ }
+}

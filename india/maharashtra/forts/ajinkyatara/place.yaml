@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '003'
+kind: 'fort'
+notable: false
+location: [17.672, 73.997]
+locationAccuracy: 'close'
+wikidata: 'Q4699755'
+wikipedia: 'https://en.wikipedia.org/wiki/Ajinkyatara'
+commons: 'Ajinkyatara'
+plan:
+  outline: 'way/218693444'
+  sources: 'sources.yaml'

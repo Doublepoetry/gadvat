@@ -1,0 +1,5 @@
+# How this way is put together, by hand. The trail job reads it and writes trimbak.geojson.
+# The stairway from Trimbak, to where it tops the cliff onto the plateau. No mapped path goes on
+# to the pin, on the rock above
+id: trimbak
+osm: ['way/1150865736']

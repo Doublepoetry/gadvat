@@ -1,0 +1,46 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Kanherwadi",
+   "mr": null,
+   "m": 2160,
+   "dir": "S"
+  },
+  "pathsKm": 12.8,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ugaon",
+   "osm": "node/6171506358",
+   "km": 31
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 32
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.03009, 20.38483],
+   "ele": 1319,
+   "match": "name"
+  },
+  "ways": [
+   "kanherwadi"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Kalwan Taluka",
+  "road": "Dhodap trail",
+  "state": "Maharashtra",
+  "state_district": "Nashik District"
+ }
+}

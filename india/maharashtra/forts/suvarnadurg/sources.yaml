@@ -1,123 +1,53 @@
-short:
-  water:
-    text: 'No drinking water on the fort'
-    textMr: 'किल्ल्यावर पिण्याचे पाणी नाही'
-    textHi: 'किले पर पीने का पानी नहीं'
-  stay:
-    text: 'No stay on the fort, lodging in Harnai'
-    textMr: 'किल्ल्यावर नाही, हर्णै गावात सोय'
-    textHi: 'किले पर नहीं, हर्णै गाँव में व्यवस्था'
-  reach:
-    text: 'ST bus to Harnai, then a fishing boat'
-    textMr: 'हर्णैपर्यंत एसटी, पुढे मच्छीमारांची होडी'
-    textHi: 'हर्णै तक एसटी, फिर मछुआरों की नाव'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water on the fort; its well and tanks are not drinkable.'
-    textMr: 'किल्ल्यावर पिण्याचे पाणी नाही; विहीर आणि टाक्यांतील पाणी पिण्यायोग्य नाही.'
-    textHi: 'किले पर पीने का पानी नहीं है; कुएँ और टंकियों का पानी पीने लायक नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Suvarnadurg-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/suvarnadurg/', checked: '2026-12-24' }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Suvarnadurg-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Suvarnadurg-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Meals are available in Harnai village.'
-    textMr: 'हर्णै गावात जेवणाची सोय आहे.'
-    textHi: 'हर्णै गाँव में खाने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Suvarnadurg-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is nowhere to stay on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Suvarnadurg-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Lodging is available in Harnai village.'
-    textMr: 'हर्णै गावात राहण्याची सोय आहे.'
-    textHi: 'हर्णै गाँव में ठहरने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Suvarnadurg-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: 'Harnai is 15 km from Dapoli by road; the fort is reached only by boat from Harnai.'
-    textMr: 'हर्णै दापोलीपासून रस्त्याने 15 किमी आहे; किल्ल्यावर फक्त हर्णैहून होडीने जाता येते.'
-    textHi: 'हर्णै दापोली से सड़क से 15 किमी है; किले तक केवल हर्णै से नाव से पहुँचा जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=Suvarnadurg-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'boat'
-    text: 'There is no regular boat service; local fishermen take visitors across from Harnai in 15 to 20 minutes.'
-    textMr: 'नियमित बोटसेवा नाही; स्थानिक मच्छीमार हर्णैहून 15 ते 20 मिनिटांत होडीने किल्ल्यावर नेतात.'
-    textHi: 'नियमित नाव सेवा नहीं है; स्थानीय मछुआरे हर्णै से 15 से 20 मिनट में नाव से किले तक ले जाते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/suvarnadurg/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Suvarnadurg-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=Suvarnadurg-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'State transport buses run from Dapoli to Harnai; the port is 10 to 15 minutes from the Harnai bus stand.'
-    textMr: 'दापोलीहून हर्णैला एसटी बस मिळतात; हर्णै बसस्थानकापासून बंदर 10 ते 15 मिनिटांवर आहे.'
-    textHi: 'दापोली से हर्णै के लिए एसटी बसें मिलती हैं; हर्णै बस स्टैंड से बंदरगाह 10 से 15 मिनट दूर है.'
-    sources:
-      - { url: 'https://durgbharari.in/suvarnadurg/', checked: '2026-12-24' }
-station:
-  - text: 'Khed on the Konkan Railway is the nearest railway station.'
-    textMr: 'कोकण रेल्वेवरील खेड हे सर्वांत जवळचे रेल्वे स्थानक आहे.'
-    textHi: 'कोंकण रेलवे का खेड सबसे नज़दीकी रेलवे स्टेशन है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=Suvarnadurg-fort',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'access'
-    text: 'For the boat from Harnai, Durgbharari (July 2025) says about ₹60 to ₹70 a person return, while a June 2025 trip report on Life of Aash says ₹200 a person. No official rate was found.'
-    textMr: 'हर्णैहून होडीचे भाडे दुर्गभरारी (जुलै 2025) जाऊन-येऊन माणशी सुमारे ₹60 ते ₹70 सांगते, तर लाइफ ऑफ आश ब्लॉग (जून 2025) माणशी ₹200 सांगतो. अधिकृत दर आढळला नाही.'
-    textHi: 'हर्णै से नाव का किराया दुर्गभरारी (जुलाई 2025) आने-जाने का प्रति व्यक्ति लगभग ₹60 से ₹70 बताता है, जबकि लाइफ ऑफ आश ब्लॉग (जून 2025) प्रति व्यक्ति ₹200 बताता है. कोई आधिकारिक दर नहीं मिली.'
-    sources:
-      - { url: 'https://durgbharari.in/suvarnadurg/', checked: '2026-12-24' }
-      - {
-          url: 'https://lifeofaash.com/konkan-road-trip-part-3-harnai-fish-market-suvarnadurg-fort-hidden-gems-of-dapoli',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'rope', 'guide', 'airport', 'signal', 'walk']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=suvarnadurg-fort'
+    quote: This fort which was built during the Shilahar dynasty was captured by Shivaji Maharaj in 1660
+  - url: 'https://trekshitiz.com/fort/index.php?slug=suvarnadurg-fort'
+    quote: Shivaji Maharaj later rebuilt and strengthened the fort.
+  - url: 'https://durgbharari.in/suvarnadurg/'
+    quote: 'Initially constructed by the Shilaharas, the fort came under Adilshahi control in the 16th century.'
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Suvarnadurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/suvarnadurg/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Suvarnadurg-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Suvarnadurg-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Suvarnadurg-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Suvarnadurg-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Suvarnadurg-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Suvarnadurg-fort'
+    checked: '2026-12-24'
+How to reach / By boat:
+  - url: 'https://durgbharari.in/suvarnadurg/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Suvarnadurg-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Suvarnadurg-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://durgbharari.in/suvarnadurg/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Suvarnadurg-fort'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://durgbharari.in/suvarnadurg/'
+    checked: '2026-12-24'
+  - url: 'https://lifeofaash.com/konkan-road-trip-part-3-harnai-fish-market-suvarnadurg-fort-hidden-gems-of-dapoli'
+    checked: '2026-12-24'
+place.yaml / plan.outline:
+  - note: 'our trace, in shared/patch.osc'

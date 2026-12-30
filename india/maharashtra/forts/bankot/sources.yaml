@@ -1,122 +1,54 @@
-short:
-  water:
-    text: 'No water on the fort'
-    textMr: 'किल्ल्यावर पाणी नाही'
-    textHi: 'किले पर पानी नहीं'
-  stay:
-    text: 'No stay on top, places in Velas'
-    textMr: 'किल्ल्यावर सोय नाही, वेळासमध्ये आहे'
-    textHi: 'किले पर नहीं, वेळास में ठहर सकते हैं'
-  reach:
-    text: 'Ferry from Bagmandala to Bankot'
-    textMr: 'बागमांडल्याहून बाणकोटला फेरीबोट'
-    textHi: 'बागमांडला से बाणकोट तक फेरी नाव'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no water on the fort.'
-    textMr: 'किल्ल्यावर पाण्याची सोय नाही.'
-    textHi: 'किले पर पानी की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [1, 12]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'किल्ल्यावर जेवणाची सोय नाही.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Velas village, 3 km from Bankot, has meals.'
-    textMr: 'बाणकोटपासून 3 किमीवरील वेळास गावात जेवणाची सोय होते.'
-    textHi: 'बाणकोट से 3 किमी दूर वेळास गाँव में खाने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'For tea and snacks there are small hotels on the coast road.'
-    textMr: 'किनारी रस्त्यालगतच्या छोट्या हॉटेलांत चहा-नाश्ता मिळतो.'
-    textHi: 'तटीय सड़क के किनारे छोटे होटलों में चाय-नाश्ता मिलता है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Bankot_fort', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Bankot-fort', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Velas village, 3 km from Bankot, has places to stay.'
-    textMr: 'बाणकोटपासून 3 किमीवरील वेळास गावात राहण्याची सोय होते.'
-    textHi: 'बाणकोट से 3 किमी दूर वेळास गाँव में ठहरने की व्यवस्था है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: 'From the Mumbai-Goa highway, turn off at the toll junction before Mahad and go through Ambet and Mandangad to Bankot.'
-    textMr: 'मुंबई-गोवा महामार्गावर महाडच्या आधी टोल फाट्यावरून आंबेत, मंडणगड मार्गे बाणकोटला जाता येते.'
-    textHi: 'मुंबई-गोवा राजमार्ग पर महाड से पहले टोल फाटे से आंबेत, मंडणगड होकर बाणकोट पहुँचा जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'A paved road runs from Bankot village to the fort gate, so a vehicle can go all the way.'
-    textMr: 'बाणकोट गावातून किल्ल्याच्या दरवाजापर्यंत पक्का रस्ता आहे, त्यामुळे वाहन थेट वर जाते.'
-    textHi: 'बाणकोट गाँव से किले के दरवाज़े तक पक्की सड़क है, इसलिए गाड़ी सीधे ऊपर जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/bankot/', checked: '2026-12-24' }
-  - by: 'boat'
-    text: 'From Harihareshwar, the ferry from Bagmandala to Bankot crosses the Savitri river.'
-    textMr: 'हरिहरेश्वरहून येताना बागमांडला ते बाणकोट फेरीबोटीने सावित्री नदी ओलांडावी लागते.'
-    textHi: 'हरिहरेश्वर से आते समय बागमांडला से बाणकोट की फेरी नाव से सावित्री नदी पार करनी होती है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Bankot_fort', checked: '2026-12-24' }
-checks:
-  - about: 'walk'
-    text: 'Walk from Bankot village to the fort: half an hour on the Marathi page, around one hour on the English page of the same site.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Bankot-fort', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'access', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+History:
+  - url: 'https://durgbharari.in/bankot/'
+    quote: Bankot fort can be seen on the nearby hill while Panburuj is on the surface between the road and the sea
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bankot-fort'
+    quote: किंवा मधला बूरूज लागतो. मुळ किल्ल्याला बळकटी आणण्यासाठी सिध्दीने हा बुरूज बांधला
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort'
+    checked: '2026-12-24'
+Food / At the base (2):
+  - url: 'https://en.wikipedia.org/wiki/Bankot_fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bankot-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bankot/'
+    checked: '2026-12-24'
+How to reach / By boat:
+  - url: 'https://en.wikipedia.org/wiki/Bankot_fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bankot-fort'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Bankot-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bankot-fort'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'the highest ground within 250 m is off the fort; the pin is on it, on Esri World Imagery'

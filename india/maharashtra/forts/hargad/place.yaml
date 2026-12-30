@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '077'
+kind: 'fort'
+notable: false
+location: [20.75556, 74.03985]
+locationAccuracy: 'close'
+wikidata: 'Q55423524'
+wikipedia: 'https://en.wikipedia.org/wiki/Hargad_Fort'
+plan:
+  factsUrl: 'sources.yaml'
+  facts: 'README.md'

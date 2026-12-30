@@ -1,0 +1,58 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [17.54661, 73.48785],
+  "osm": "node/9198729624"
+ },
+ "around": {
+  "village": {
+   "name": "Parshuram",
+   "mr": null,
+   "m": 1970,
+   "dir": "NE"
+  },
+  "bus": {
+   "name": "Chiplun Bus Stand",
+   "mr": "चिपळूण बस स्थानक",
+   "m": 3740,
+   "dir": "SE"
+  },
+  "pathsKm": 1.2
+ },
+ "nearest": {
+  "station": {
+   "name": "Chiplun",
+   "osm": "node/506820143",
+   "km": 4
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 124
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.48785, 17.54661],
+   "ele": 81,
+   "match": "name"
+  },
+  "ways": [
+   "parshuram"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Chiplun Taluka",
+  "historic": "Gowalkot Fort",
+  "postcode": "415600",
+  "road": "NH166E",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri",
+  "town": "Chiplun"
+ }
+}

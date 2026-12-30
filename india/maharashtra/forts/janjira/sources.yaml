@@ -1,119 +1,57 @@
-short:
-  stay:
-    text: 'Stay in Murud or Rajapuri village'
-    textMr: 'मुरुड किंवा राजापुरी गावात'
-    textHi: 'मुरुड या राजापुरी गाँव में'
-  access:
-    text: 'Closed in the monsoon, entry ₹25'
-    textMr: 'पावसाळ्यात बंद, प्रवेश ₹25'
-    textHi: 'बरसात में बंद, प्रवेश ₹25'
-  reach:
-    text: 'Boat from Danda Rajapuri'
-    textMr: 'दंडा राजापुरीहून बोट'
-    textHi: 'दंडा राजापुरी से नाव'
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort',
-        checked: '2026-12-24'
-      }
-access:
-  - kind: 'closure'
-    closed: [6, 9]
-    text: 'The fort is shut to visitors every monsoon for safety; in 2026 it closed on 26 May and reopened on 14 October.'
-    textMr: 'सुरक्षेसाठी किल्ला दर पावसाळ्यात पर्यटकांसाठी बंद असतो; 2026 मध्ये तो 26 मे रोजी बंद झाला आणि 14 ऑक्टोबरला पुन्हा उघडला.'
-    textHi: 'सुरक्षा के लिए किला हर बरसात में पर्यटकों के लिए बंद रहता है; 2026 में यह 26 मई को बंद हुआ और 14 अक्टूबर को फिर खुला.'
-    sources:
-      - { url: 'https://krushival.in/the-gates-of-janjira-fort-are-open/', checked: '2026-12-24' }
-      - {
-          url: 'https://pudhari.news/maharashtra/raigad/janjira-fort-closed-from-26-may-2026-due-to-rough-sea-conditions-sb97',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://www.esakal.com/mumbai/todays-latest-marathi-news-mum26i92473-txt-raigad-20261014110644',
-          checked: '2026-12-24'
-        }
-  - kind: 'fee'
-    text: 'Entry is 25 rupees for each visitor over 15; children under 15 enter free, and the fee can be paid by QR code.'
-    textMr: '15 वर्षांवरील प्रत्येक पर्यटकासाठी प्रवेश शुल्क 25 रुपये; 15 वर्षांखालील मुलांना माफ, आणि शुल्क क्यूआर कोडने भरता येते.'
-    textHi: '15 साल से ऊपर के हर पर्यटक के लिए प्रवेश शुल्क 25 रुपये; 15 साल से कम के बच्चों के लिए माफ़, और शुल्क क्यूआर कोड से भरा जा सकता है.'
-    sources:
-      - {
-          url: 'https://www.esakal.com/mumbai/todays-latest-marathi-news-mum26i92473-txt-raigad-20261014110644',
-          checked: '2026-12-24'
-        }
-food:
-  - at: 'base'
-    text: 'Murud has hotels and restaurants.'
-    textMr: 'मुरुड गावात जेवणाची सोय आहे.'
-    textHi: 'मुरुड में होटल और भोजनालय हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=janjira-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'top'
-    has: false
-    text: 'Carry your own food to the fort.'
-    textMr: 'किल्ल्यावर स्वतःचे अन्न सोबत न्यावे.'
-    textHi: 'किले पर अपना खाना साथ ले जाएँ.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=janjira-fort', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'Stay in Murud or in Rajapuri village.'
-    textMr: 'मुरुड किंवा राजापुरी गावात राहण्याची सोय होते.'
-    textHi: 'मुरुड या राजापुरी गाँव में ठहरने की व्यवस्था है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=janjira-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'road'
-    text: 'Drive to Alibag, on via Revdanda to Murud, then 5 km to Danda Rajapuri village for the boat.'
-    textMr: 'अलिबाग गाठून रेवदंडामार्गे मुरुड, तिथून 5 किमी वरील दंडा राजापुरी गावातून बोट मिळते.'
-    textHi: 'अलिबाग पहुँचकर रेवदंडा होते हुए मुरुड, वहाँ से 5 किमी दूर दंडा राजापुरी गाँव से नाव मिलती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Murud can also be reached through Pali, Roha, Nagothane, Salav and Nandgaon without going by Alibag.'
-    textMr: 'अलिबागमार्गे न जाता पाली, रोहा, नागोठणे, साळाव, नांदगावमार्गेही मुरुडला जाता येते.'
-    textHi: 'अलिबाग से न जाकर पाली, रोहा, नागोठणे, साळाव, नांदगाव होकर भी मुरुड पहुँचा जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'boat'
-    text: 'Boats cross from Danda Rajapuri to the fort in about half an hour; boats also run from Dighi.'
-    textMr: 'दंडा राजापुरीहून बोटीने किल्ल्यावर सुमारे अर्ध्या तासात पोहोचता येते; दिघीहूनही बोटसेवा आहे.'
-    textHi: 'दंडा राजापुरी से नाव से किले तक लगभग आधा घंटा लगता है; दिघी से भी नाव सेवा है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/janjira/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says there is no drinking water on the fort. Wikipedia says a deep well there still gives fresh water.'
-    textMr: 'ट्रेकक्षितिजनुसार किल्ल्यावर पिण्याचे पाणी नाही. विकिपीडियानुसार तिथल्या एका खोल विहिरीला अजूनही गोडे पाणी आहे.'
-    textHi: 'ट्रेकक्षितिज के अनुसार किले पर पीने का पानी नहीं है. विकिपीडिया के अनुसार वहाँ के एक गहरे कुएँ में अब भी मीठा पानी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Murud-Janjira', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'stay top', 'station', 'airport', 'signal', 'walk']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+History:
+  - url: 'https://durgbharari.in/janjira/'
+    quote: Nizam Shah upgraded the fortifications on the fort from 1567 to 1571
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort'
+    quote: लाकडी मेढेकोटा ऐवजी दगडी कोट बांधण्यास सुरुवात झाली. हे काम इ.स १५७१ पर्यंत पूर्ण झाले
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort'
+    checked: '2026-12-24'
+'Rules and closures / Closure, June to September':
+  - url: 'https://krushival.in/the-gates-of-janjira-fort-are-open/'
+    checked: '2026-12-24'
+  - url: 'https://pudhari.news/maharashtra/raigad/janjira-fort-closed-from-26-may-2026-due-to-rough-sea-conditions-sb97'
+    checked: '2026-12-24'
+  - url: 'https://www.esakal.com/mumbai/todays-latest-marathi-news-mum26i92473-txt-raigad-20261014110644'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://www.esakal.com/mumbai/todays-latest-marathi-news-mum26i92473-txt-raigad-20261014110644'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=janjira-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/fort/index.php?slug=janjira-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=janjira-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort'
+    checked: '2026-12-24'
+How to reach / By boat:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/janjira/'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=janjira-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Murud-Janjira'
+    checked: '2026-12-24'
+place.yaml / plan.sources:
+  - title: Plan and view of Gingerah
+    year: '1784'
+    source: 'A. Werner, BnF'
+    url: 'https://commons.wikimedia.org/wiki/File:Plan_and_view_of_Gingerah%2C_commonly_called_Donda_Rajapore_on_the_Malabar_coast_in_Lat._18%C2%B0.16%27N._-_by_A._Werner_%3B_engrav%27d_by_P._Begbie_-_btv1b53258353m.jpg'
+    thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Plan_and_view_of_Gingerah%2C_commonly_called_Donda_Rajapore_on_the_Malabar_coast_in_Lat._18%C2%B0.16%27N._-_by_A._Werner_%3B_engrav%27d_by_P._Begbie_-_btv1b53258353m.jpg/250px-Plan_and_view_of_Gingerah%2C_commonly_called_Donda_Rajapore_on_the_Malabar_coast_in_Lat._18%C2%B0.16%27N._-_by_A._Werner_%3B_engrav%27d_by_P._Begbie_-_btv1b53258353m.jpg'

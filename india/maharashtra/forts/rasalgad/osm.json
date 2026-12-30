@@ -1,0 +1,52 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Pethwadi",
+   "mr": null,
+   "m": 610,
+   "dir": "NW"
+  },
+  "pathsKm": 8.2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kalambani Budruk",
+   "mr": "कळंबणी बुद्रुक",
+   "hi": "कलंबणी बुद्रुक",
+   "osm": "node/6580407097",
+   "km": 10
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 100
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.51155, 17.76461],
+   "ele": 536,
+   "match": "name"
+  },
+  "ways": [
+   "pethwadi",
+   "wadi-bid"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Khed Taluka",
+  "hamlet": "Pethwadi",
+  "postcode": "415730",
+  "road": "Rasalgad",
+  "state": "Maharashtra",
+  "state_district": "Ratnagiri",
+  "village": "Humbari Varchi"
+ }
+}

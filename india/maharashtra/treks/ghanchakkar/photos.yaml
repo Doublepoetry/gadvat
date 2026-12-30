@@ -1,0 +1,12 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Ghanchakkar pleateau from top.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Ghanchakkar_pleateau_from_top.jpg/1280px-Ghanchakkar_pleateau_from_top.jpg"
+  width: 1280
+  height: 720
+  credit: "pankajshirke"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Ghanchakkar_pleateau_from_top.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ghanchakkar_pleateau_from_top.jpg"
+  taken: "2011-11"

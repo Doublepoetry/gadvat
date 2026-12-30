@@ -1,0 +1,17 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '290'
+kind: 'trek'
+notable: false
+location: [19.60178, 73.70957]
+locationAccuracy: 'approx'
+summit: [19.60178, 73.70957]
+wikidata: 'Q3629166'
+wikipedia: 'https://en.wikipedia.org/wiki/Kalsubai'
+commons: 'Kalsubai'
+startNames: [['Karanda', 'Bari', 'बारी']]
+skipRoutesFrom: ['Udadavne']
+plan:
+  moveSpots:
+    - name: 'Kalsubai Devi Temple'
+      at: [19.60178, 73.70957]
+  features: ['node/2084413111', 'node/12875175791']

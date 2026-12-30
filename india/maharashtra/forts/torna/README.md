@@ -1,86 +1,12 @@
 ---
-id: '244'
-name: 'Torna Fort'
-nameMarathi: 'तोरणा (प्रचंडगड)'
-nameHindi: 'तोरणा (प्रचंडगढ़)'
-coordinates: [18.276, 73.623]
-locationAccuracy: 'close'
-type: 'Hill Fort'
-district: 'Pune'
-region: 'Western Maharashtra'
-altitude: 1403
-notable: false
-# builder or period, as the page has it
-#   https://trekshitiz.com/marathi/fort/index.php?slug=torna-fort: "तोरणा किल्ला कधी आणि कोणी बांधला याचा पुरावा आज उपलब्ध नाही"
-#   https://trekshitiz.com/marathi/fort/index.php?slug=torna-fort: "इ.स. १४७० ते १४८६ च्या दरम्यान बहमनी राजवटीसाठी मालिक अहमद याने हा किल्ला जिंकला"
-builtByOrEra: 'On record from 1470-1486 (Bahmani)'
-builtByOrEraMr: '1470-1486 पासून नोंद (बहमनी)'
-builtByOrEraHi: '1470-1486 से उल्लेख (बहमनी)'
-routes:
-  - ways: ['way/860650105']
-    # OSM's way runs on past the gate, which it doesn't map, to Budhla machi
-    stop: [18.27665, 73.62222]
-    end: 'Bini Darwaza'
-    endMr: 'बिनी दरवाजा'
-    endHi: 'बिनी दरवाज़ा'
-mapsLink: 'https://www.google.com/maps/search/?api=1&query=18.276,73.623'
-wikipediaLink: 'https://en.wikipedia.org/wiki/Torna_Fort'
-wikidata: 'Q7825964'
-commonsCategory: 'Torna Fort'
-plan:
-  outline: 'way/20000000318'
-  features:
-    - 'way/1450013139'
-    - 'way/1450013140'
-    - 'way/1450013152'
-    - 'way/1450013143'
-    - 'node/13299504398'
-    - 'node/14251182591'
-  paths:
-    - 'way/860650105'
-    - 'way/1450013149'
-    - 'way/1450013148'
-    - 'way/1450013144'
-    - 'way/1450013146'
-    - 'way/1565101681'
-    - 'way/1151102844'
-    - 'way/1530537235'
-    - 'way/868283903'
-  machis:
-    - name: 'Zunjar machi'
-      mr: 'झुंजार माची'
-      hi: 'झुंजार माची'
-      at: [18.2769, 73.627]
-    - name: 'Budhla machi'
-      mr: 'बुधला माची'
-      hi: 'बुधला माची'
-      at: [18.271, 73.6179]
-images:
-  - file: 'A view of fort torna in monsoon.jpg'
-    alt: 'Torna fort wrapped in monsoon cloud and green slopes'
-    caption: 'Torna in the monsoon'
-    captionMarathi: 'पावसाळ्यातील तोरणा'
-    captionHindi: 'मानसून में तोरणा'
-  - file: 'Battlements of torna fort.jpg'
-    alt: 'Stone battlements along the edge of Torna fort'
-    caption: 'Battlements on the main ridge'
-    captionMarathi: 'मुख्य धारेवरील तटबंदी'
-    captionHindi: 'मुख्य धार पर प्राचीर'
-  - file: 'Budhla Machi.jpg'
-    alt: 'Budhla Machi, a long spur of Torna, seen from above'
-  - file: 'A view of torna fort from Zunjar machi.jpg'
-    alt: 'Torna summit seen across the valley from Zunjar Machi'
-    caption: 'Torna from Zunjar Machi'
-    captionMarathi: 'झुंजार माचीवरून तोरणा'
-    captionHindi: 'झुंजार माची से तोरणा'
-  - file: 'A view of Zunjar machi from torna fort.jpg'
-    alt: 'Zunjar Machi and its walls dropping away below the fort'
-    caption: 'Looking down on Zunjar Machi'
-    captionMarathi: 'झुंजार माचीकडे वरून पाहताना'
-    captionHindi: 'ऊपर से झुंजार माची का दृश्य'
+name: Torna Fort
+type: Hill Fort
+district: Pune
+region: Western Maharashtra
+built: On record from 1470-1486 (Bahmani)
 ---
 
-## Short description
+# Torna Fort
 
 Highest fort in Pune district
 
@@ -92,30 +18,77 @@ First fort taken by Shivaji Maharaj, about 1646
 
 Nobody knows who first built Torna; caves and shrines on top suggest a Shaiva hermitage, and Malik Ahmad took the hill for the Bahmani kingdom in the late 15th century. By the 1640s it was held for Bijapur, and in the middle of that decade the teenage Shivaji seized it while the Bijapur court was in disarray, making it the first fort of his state. He renamed it Prachandagad, the huge fort, and treasure said to have been found during its repairs paid for the works on nearby Rajgad. At 1,398 m it is the highest fort in Pune district, and its summit runs out into the walled spurs of Zunjar machi and Budhla machi. After Sambhaji's execution in 1689 the fort fell to the Mughals, and Shankaraji Narayan won it back. In 1704 Aurangzeb's generals took it and the emperor named it Futulgaib; the Marathas regained it within a few years. On the summit stand the temple of Mengai, the fort's presiding goddess, and beside it the rebuilt Torneshwar temple of Shiva; the goddess Tornajai has a small shrine by the Kothi gate, and the walls of both machis survive.
 
-# Marathi
+## In short
 
-## Short description
+- Water: None on the climb, small pond on top
+- Rules and closures: No night stay, gates 8 am to 5 pm
+- How to reach: Hourly bus from Swargate to Velhe
 
-पुणे जिल्ह्यातील सर्वात उंच किल्ला
+## Water
 
-## Associated with
+- On top: A small pond near Kothi Darwaja has drinking water.
+- On the way, none: There is no water on the climb from Velhe.
 
-शिवाजी महाराजांनी घेतलेला पहिला किल्ला, सुमारे 1646
+## Best months
 
-## History
+- July to March
 
-तोरणा प्रथम कोणी बांधला हे कोणालाच ठाऊक नाही; माथ्यावरील गुहा आणि देवस्थाने तेथे एखादा शैव आश्रम असावा असे सुचवतात, आणि 15 व्या शतकाच्या उत्तरार्धात मलिक अहमदने बहमनी राज्यासाठी हा डोंगर घेतला. 1640 च्या दशकापर्यंत तो विजापूरच्या ताब्यात गेला होता, आणि त्या दशकाच्या मध्यात, विजापूरचा दरबार गोंधळात असताना, किशोरवयीन शिवाजी महाराजांनी तो काबीज केला; तो त्यांच्या राज्याचा पहिला किल्ला ठरला. त्यांनी त्याचे नाव प्रचंडगड, म्हणजे प्रचंड किल्ला, ठेवले, आणि त्याच्या दुरुस्तीच्या वेळी सापडला असे सांगितले जाणाऱ्या खजिन्यातून जवळच्या राजगडाच्या कामाचा खर्च भागला. 1,398 मीटर उंचीचा हा पुणे जिल्ह्यातील सर्वात उंच किल्ला आहे, आणि त्याचा माथा झुंजार माची आणि बुधला माची या तटबंदीच्या सोंडांपर्यंत पसरतो. 1689 मध्ये संभाजींच्या वधानंतर गड मुघलांकडे गेला, आणि शंकराजी नारायण यांनी तो परत जिंकला. 1704 मध्ये औरंगजेबाच्या सरदारांनी तो घेतला आणि बादशहाने त्याचे नाव फुतुलगैब ठेवले; काही वर्षांतच मराठ्यांनी तो परत मिळवला. माथ्यावर गडाची अधिष्ठात्री देवी मेंगाईचे मंदिर आणि त्याच्या शेजारी पुन्हा बांधलेले तोरणेश्वर शिवमंदिर आहे; कोठी दरवाज्याजवळ तोरणजाई देवीचे छोटे देवस्थान आहे, आणि दोन्ही माच्यांची तटबंदी टिकून आहे.
+## Rules and closures
 
-# Hindi
+- Hours: Night stays on the fort are not allowed: the gates close at 5 pm and open again at 8 am.
 
-## Short description
+## Food
 
-पुणे ज़िले का सबसे ऊँचा किला
+- On top, none: No food on the fort: bring your own.
 
-## Associated with
+## How to reach
 
-शिवाजी महाराज द्वारा लिया गया पहला किला, लगभग 1646
+- By bus: Buses leave Swargate bus stand in Pune for Velhe every hour.
+- By jeep: Jeeps run from Nasrapur to Velhe.
+- By road: Turn off the Mumbai to Bangalore highway at Nasrapur, 36 km past Pune; Velhe is 29 km from there.
+- By road: A motor road now climbs from Velhe to a small plateau below the fort; private vehicles can go that far, saving about half an hour.
 
-## History
+## Ways up
 
-तोरणा को सबसे पहले किसने बनाया, यह कोई नहीं जानता; शिखर की गुफ़ाएँ और देवस्थान किसी शैव आश्रम की ओर इशारा करते हैं, और 15वीं सदी के उत्तरार्ध में मलिक अहमद ने बहमनी राज्य के लिए यह पहाड़ी ली। 1640 के दशक तक यह बीजापुर के अधिकार में आ चुका था, और उस दशक के मध्य में, जब बीजापुर का दरबार अस्त-व्यस्त था, किशोर शिवाजी ने इस पर कब्ज़ा कर लिया, और यह उनके राज्य का पहला किला बना। उन्होंने इसका नाम प्रचंडगढ़, यानी विशाल किला, रखा, और कहा जाता है कि इसकी मरम्मत के दौरान मिले खज़ाने से पास के राजगढ़ के निर्माण का ख़र्च निकला। 1,398 मीटर की ऊँचाई पर यह पुणे ज़िले का सबसे ऊँचा किला है, और इसका शिखर झुंजार माची और बुधला माची की परकोटे वाली धारों तक फैला है। 1689 में संभाजी को मृत्युदंड दिए जाने के बाद किला मुग़लों के हाथ चला गया, और शंकराजी नारायण ने इसे वापस जीता। 1704 में औरंगज़ेब के सेनापतियों ने इसे ले लिया और बादशाह ने इसका नाम फ़ुतूलग़ैब रखा; कुछ ही वर्षों में मराठों ने इसे फिर हासिल कर लिया। शिखर पर किले की अधिष्ठात्री देवी मेंगाई का मंदिर है और उसके बगल में फिर से बना शिव का तोरणेश्वर मंदिर; कोठी दरवाज़े के पास देवी तोरणजाई का एक छोटा देवस्थान है, और दोनों माचियों की दीवारें बची हुई हैं।
+### Velhe
+
+- Ends at: Bini Darwaza
+- Time in the sources: 2 to 2.5 hours, one way. Velhe to the fort takes 2 to 2.5 hours; from the plateau where the road ends, about 2 hours.
+
+## Other walking times
+
+- Time in the sources: 6 to 8 hours, one way. Coming over the ridge from Rajgad to Torna takes 6 to 8 hours.
+
+## Names on the fort
+
+- Zunjar machi
+- Budhla machi
+
+## Photos
+
+- A view of fort torna in monsoon.jpg: Torna in the monsoon
+  - Shows: Torna fort wrapped in monsoon cloud and green slopes
+- Battlements of torna fort.jpg: Battlements on the main ridge
+  - Shows: Stone battlements along the edge of Torna fort
+- Budhla Machi.jpg
+  - Shows: Budhla Machi, a long spur of Torna, seen from above
+- A view of torna fort from Zunjar machi.jpg: Torna from Zunjar Machi
+  - Shows: Torna summit seen across the valley from Zunjar Machi
+- A view of Zunjar machi from torna fort.jpg: Looking down on Zunjar Machi
+  - Shows: Zunjar Machi and its walls dropping away below the fort
+
+## Where sources disagree
+
+- Water: For the tank by the Mengai temple, Trekshitiz in Marathi and Durgbharari say it has water all year. Trekshitiz in English says there is enough in winter, and most sources dry up in summer.
+- Stay: Trekshitiz says 10 to 15 people can stay in the Mengai temple. Durgbharari (2025) and Wikipedia say staying overnight is not allowed.
+- Rules and closures: My Pune Pulse reported on 24 June 2025 that trekking and entry to Torna were banned from 22 June to 30 September 2025. That order is over, and the report does not say if it comes back each monsoon.
+
+## Not found yet
+
+- Rope
+- Guide
+- Food, at the base
+- Stay, at the base
+- Railway station
+- Airport
+- Mobile signal

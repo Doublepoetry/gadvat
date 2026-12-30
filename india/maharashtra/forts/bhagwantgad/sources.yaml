@@ -1,124 +1,69 @@
-short:
-  water:
-    text: 'No water on top, fill up in Masure'
-    textMr: 'गडावर पाणी नाही, मसुरे गावात भरा'
-    textHi: 'किले पर पानी नहीं, मसुरे गाँव में भरें'
-  stay:
-    text: 'No stay on top, possible in Malvan'
-    textMr: 'गडावर नाही, मालवणमध्ये सोय होऊ शकते'
-    textHi: 'किले पर नहीं, मालवण में ठहरना संभव'
-  reach:
-    text: 'ST bus from Malvan to Bhagwantgad'
-    textMr: 'मालवणहून भगवंतगड गावात एसटी'
-    textHi: 'मालवण से भगवंतगड गाँव तक एसटी'
-water:
-  - at: 'top'
-    has: false
-    text: 'There is no drinking water on the fort.'
-    textMr: 'गडावर पिण्याच्या पाण्याची सोय नाही.'
-    textHi: 'गढ़ पर पीने के पानी की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Water is available in Masure village or in Malvan.'
-    textMr: 'पाणी मसुरे गावात किंवा मालवणमध्ये मिळते.'
-    textHi: 'पानी मसुरे गाँव में या मालवण में मिलता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=bhagwantgad-fort',
-          checked: '2026-12-24'
-        }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort',
-        checked: '2026-12-24'
-      }
-food:
-  - at: 'top'
-    has: false
-    text: 'There is no food on the fort.'
-    textMr: 'गडावर जेवणाची सोय नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Meals can be had in Masure village and in Malvan.'
-    textMr: 'जेवणाची सोय मसुरे गावात व मालवणमध्ये होऊ शकते.'
-    textHi: 'खाने की व्यवस्था मसुरे गाँव और मालवण में हो सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'गडावर राहण्याची सोय नाही.'
-    textHi: 'गढ़ पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'Stay is possible in Malvan.'
-    textMr: 'मालवणमध्ये राहण्याची सोय होऊ शकते.'
-    textHi: 'मालवण में ठहरने की व्यवस्था हो सकती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'An ST bus or a rickshaw from Malvan goes straight to Bhagwantgad village.'
-    textMr: 'मालवणहून एसटी किंवा रिक्षाने थेट भगवंतगड गावात जाता येते.'
-    textHi: 'मालवण से एसटी बस या रिक्शा सीधे भगवंतगड गाँव तक जाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=bhagwantgad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'boat'
-    text: 'From Kavavadi, 1 km from the main square of Masure, a boat crosses the creek to Bhagwantgad village.'
-    textMr: 'मसुरे गावातील मुख्य चौकातून 1 किमीवरील कावावाडीहून होडीने खाडी ओलांडून भगवंतगड गावात जाता येते.'
-    textHi: 'मसुरे गाँव के मुख्य चौक से 1 किमी दूर कावावाडी से नाव खाड़ी पार कर भगवंतगड गाँव पहुँचाती है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Bhagwantgad', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Bhagwantgad village is 5 km from Achra-Masure, which is 20 km from Malvan.'
-    textMr: 'भगवंतगड गाव आचरा-मसुरेपासून 5 किमी आहे; आचरा-मसुरे मालवणपासून 20 किमी आहे.'
-    textHi: 'भगवंतगड गाँव आचरा-मसुरे से 5 किमी है; आचरा-मसुरे मालवण से 20 किमी है.'
-    sources:
-      - { url: 'https://durgbharari.in/bhagwantgad/', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/bhagwantgad/', checked: '2026-12-24' }
-walk:
-  - hours: [0.17, 0.17]
-    covers: 'one way'
-    text: 'From Bhagwantgad village it is 10 minutes to the fort, by the path that starts behind the school.'
-    textMr: 'भगवंतगड गावातील शाळेमागची वाट 10 मिनिटांत गडावर पोहोचते.'
-    textHi: 'भगवंतगड गाँव के विद्यालय के पीछे का रास्ता 10 मिनट में गढ़ पर पहुँचाता है.'
-    sources:
-      - { url: 'https://durgbharari.in/bhagwantgad/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/fort/index.php?slug=bhagwantgad-fort',
-          checked: '2026-12-24'
-        }
-notFound: ['rope', 'guide', 'access', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+district:
+  - note: the district the pages give; the pin is on the district line
+  - url: 'https://durgbharari.in/bhagwantgad/'
+    quote: Achara Masure is the nearest village to Bhagwantgad in Malvan taluka of Sindhudurg district
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bhagwantgad-fort'
+    quote: Bhagwantgad stands by the Kalaval creek in Malwan Taluka of Sindhudurg district
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/bhagwantgad/'
+    quote: 'In response, the Bawdekar Prime Minister of Kolhapur built Bhagwantgad on a hill on the north bank of Kalaval Bay'
+First line:
+  - url: 'https://durgbharari.in/bhagwantgad/'
+    quote: the Bawdekar Prime Minister of Kolhapur built Bhagwantgad on a hill on the north bank of Kalaval Bay
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bhagwantgad-fort'
+    quote: On the other side of creek one can see Bharatgad fort
+History:
+  - url: 'https://durgbharari.in/bhagwantgad/'
+    quote: 'Later in 1747, this fort came under the control of Sawantwadikar'
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort'
+    checked: '2026-12-24'
+Water / At the base:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bhagwantgad-fort'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bhagwantgad-fort'
+    checked: '2026-12-24'
+How to reach / By boat:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Bhagwantgad'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/bhagwantgad/'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/bhagwantgad/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://durgbharari.in/bhagwantgad/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=bhagwantgad-fort'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Bhagwantgad-fort'
+place.yaml / startNames:
+  - note: the base village the pages name
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=bhagwantgad-fort'
+    quote: भगवंतगड गावात उतरल्यावर डाव्या हाताच्या रस्त्याने ५ मिनीटे चालल्यावर आपण शाळेजवळ पोहचतो.
+  - url: 'https://durgbharari.in/bhagwantgad/'
+    quote: The path behind the school in Bhagwantgad village takes you to the fort in 10 minutes.

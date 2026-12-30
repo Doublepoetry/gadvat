@@ -1,0 +1,57 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [19.27847, 73.68724],
+  "osm": "node/8742166459"
+ },
+ "around": {
+  "village": {
+   "name": "Ghatghar",
+   "mr": null,
+   "m": 1040,
+   "dir": "NE"
+  },
+  "pathsKm": 31.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Asangaon",
+   "mr": "आसनगांव",
+   "hi": "आसनगांव",
+   "osm": "node/823469588",
+   "km": 44
+  },
+  "airport": {
+   "name": "Navi Mumbai International Airport",
+   "mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+   "hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+   "iata": "NMI",
+   "osm": "way/455547086",
+   "km": 73
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.6864, 19.27764],
+   "ele": 1145,
+   "match": "name"
+  },
+  "ways": [
+   "ghatghar",
+   "ghatghar-2"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Junnar",
+  "historic": "jivdhan fort",
+  "road": "Jivdhan route",
+  "state": "Maharashtra",
+  "state_district": "Pune District",
+  "village": "Ghatghar"
+ }
+}

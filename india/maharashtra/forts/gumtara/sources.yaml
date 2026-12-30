@@ -1,64 +1,29 @@
-short:
-  reach:
-    text: 'Bus to Dugad phata in 2018, 4 km walk'
-    textMr: 'दुगाड फाट्याला 2018 मध्ये बस, 4 किमी चाल'
-    textHi: 'दुगाड फाटे तक 2018 में बस, 4 किमी पैदल'
-guide:
-  needed: true
-  text: 'From Mohili a guide is needed, because the path forks and trees and grass have grown over it.'
-  textMr: 'मोहिलीहून वाट झाडी-गवतात झाकलेली असून तिला फाटे आहेत, म्हणून वाटाड्या सोबत घेणे आवश्यक आहे.'
-  textHi: 'मोहिली से रास्ता पेड़ों और घास से ढका है और उसमें कई मोड़ हैं, इसलिए गाइड साथ लेना ज़रूरी है.'
-  sources:
-    - { url: 'https://durgbharari.in/gumtara/', checked: '2026-12-24' }
-reach:
-  - by: 'road'
-    text: 'Mohili, the base village, is 4 km from Dugad phata on the Bhiwandi to Wada road; without a vehicle that stretch is walked.'
-    textMr: 'पायथ्याचे मोहिली गाव भिवंडी-वाडा रस्त्यावरील दुगाड फाट्यापासून 4 किमीवर आहे; वाहन नसल्यास हे अंतर चालावे लागते.'
-    textHi: 'तलहटी का मोहिली गाँव भिवंडी-वाडा सड़क के दुगाड फाटे से 4 किमी पर है; वाहन न हो तो यह दूरी पैदल चलनी पड़ती है.'
-    sources:
-      - { url: 'https://durgbharari.in/gumtara/', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Rickshaws run between Mohili and Vajreshwari, 10 km away.'
-    textMr: 'मोहिली आणि 10 किमीवरील वज्रेश्वरी दरम्यान रिक्षा मिळतात.'
-    textHi: 'मोहिली और 10 किमी दूर वज्रेश्वरी के बीच रिक्शा मिलते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/gumtara/', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'In 2018 a bus ran from Virar to Dugad phata by way of Ambadi.'
-    textMr: '2018 मध्ये विरारहून अंबाडी मार्गे दुगाड फाट्यापर्यंत बस होती.'
-    textHi: '2018 में विरार से अंबाडी होकर दुगाड फाटे तक बस थी.'
-    sources:
-      - {
-          url: 'https://travelnew.tumblr.com/post/176741902110/gumtara-gotara-fort-trek',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [2, 2]
-    covers: 'one way'
-    text: 'From Mohili either path reaches the foot of the fort gate in about 2 hours.'
-    textMr: 'मोहिलीहून दोन्ही वाटांनी सुमारे 2 तासांत किल्ल्याच्या दरवाजाखाली पोहोचता येते.'
-    textHi: 'मोहिली से दोनों रास्तों से लगभग 2 घंटे में किले के दरवाज़े के नीचे पहुँचा जाता है.'
-    sources:
-      - { url: 'https://durgbharari.in/gumtara/', checked: '2026-12-24' }
-  - hours: [5, 5]
-    covers: 'there and back'
-    text: 'From Dugad in the monsoon, 3 hours up and 2 hours down.'
-    textMr: 'दुगाडहून पावसाळ्यात चढण्यास 3 तास आणि उतरण्यास 2 तास.'
-    textHi: 'दुगाड से बरसात में चढ़ने में 3 घंटे और उतरने में 2 घंटे.'
-    sources:
-      - {
-          url: 'https://travelnew.tumblr.com/post/176741902110/gumtara-gotara-fort-trek',
-          checked: '2026-12-24'
-        }
-checks:
-  - about: 'water'
-    text: 'Durgbharari says a spring below the gorge is the only drinking water on the fort, and it lasts all year. A 2018 monsoon trip report on the Travelnew blog says they drank from a cistern on top.'
-    textMr: 'दुर्गभरारीनुसार घळीखालचा झरा हेच गडावरील एकमेव पिण्याचे पाणी आहे आणि ते वर्षभर असते. ट्रॅव्हलन्यू ब्लॉगवरील 2018 च्या पावसाळी भटकंतीच्या लेखात माथ्यावरील टाक्याचे पाणी प्यायल्याचे लिहिले आहे.'
-    textHi: 'दुर्गभरारी के अनुसार घाटी के नीचे का झरना ही गढ़ पर पीने का एकमात्र पानी है और वह साल भर रहता है. ट्रैवलन्यू ब्लॉग के 2018 के बरसाती सफ़र के लेख में ऊपर की टंकी का पानी पीने की बात लिखी है.'
-    sources:
-      - { url: 'https://durgbharari.in/gumtara/', checked: '2026-12-24' }
-      - {
-          url: 'https://travelnew.tumblr.com/post/176741902110/gumtara-gotara-fort-trek',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'months', 'rope', 'access', 'food', 'stay', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=ghotawada'
+    quote: This fort must have been existent since Shilahar era
+Guide / Needed:
+  - url: 'https://durgbharari.in/gumtara/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://durgbharari.in/gumtara/'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://durgbharari.in/gumtara/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://travelnew.tumblr.com/post/176741902110/gumtara-gotara-fort-trek'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://durgbharari.in/gumtara/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://travelnew.tumblr.com/post/176741902110/gumtara-gotara-fort-trek'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://durgbharari.in/gumtara/'
+    checked: '2026-12-24'
+  - url: 'https://travelnew.tumblr.com/post/176741902110/gumtara-gotara-fort-trek'
+    checked: '2026-12-24'

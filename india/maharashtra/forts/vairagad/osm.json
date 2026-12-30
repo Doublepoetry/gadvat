@@ -1,0 +1,80 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Vairagad",
+   "mr": null,
+   "m": 270,
+   "dir": "S"
+  },
+  "outline": [
+   [80.09076, 20.43154],
+   [80.09145, 20.43129],
+   [80.09256, 20.43124],
+   [80.09261, 20.43154],
+   [80.09294, 20.43215],
+   [80.09305, 20.43222],
+   [80.09306, 20.43237],
+   [80.0929, 20.43257],
+   [80.09292, 20.43368],
+   [80.09241, 20.4338],
+   [80.09168, 20.43349],
+   [80.0909, 20.43208],
+   [80.09076, 20.43154]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Wadsa",
+   "osm": "node/8999711330",
+   "km": 25
+  },
+  "airport": {
+   "name": "Dr. Babasaheb Ambedkar International Airport",
+   "hi": "डॉ॰ बाबासाहेब आंबेडकर अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "NAG",
+   "osm": "way/128552031",
+   "km": 131
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [80.09149, 20.43164],
+   "ele": 232,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Vairagad",
+    "mr": null,
+    "ll": [80.09118, 20.43019],
+    "ele": 228
+   },
+   "straightKm": 0.2,
+   "km": 0.2,
+   "climb": 4,
+   "min": 0,
+   "grade": "easy"
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Armori Taluka",
+  "hamlet": "Patanwada",
+  "historic": "Vairagad Fort",
+  "road": "SH278",
+  "state": "Maharashtra",
+  "state_district": "Gadchiroli",
+  "village": "Vairagad"
+ }
+}

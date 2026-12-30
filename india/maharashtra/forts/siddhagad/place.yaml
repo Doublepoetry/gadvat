@@ -1,0 +1,10 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '220'
+kind: 'fort'
+notable: false
+locationAccuracy: 'approx'
+summit: [19.15981, 73.52139]
+wikipedia: 'https://en.wikipedia.org/w/index.php?search=Siddhagad'
+startNames: [['Nanvali', 'Narivali', 'नारिवली']]
+keepRoutesAt: [[19.19203, 73.51005]]

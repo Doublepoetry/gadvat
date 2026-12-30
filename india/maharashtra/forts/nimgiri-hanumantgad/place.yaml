@@ -1,0 +1,18 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '164'
+kind: 'fort'
+notable: false
+location: [19.29496, 73.773]
+locationAccuracy: 'approx'
+wikidata: 'Q13118310'
+wikipedia: 'https://en.wikipedia.org/wiki/Nimgiri-Hanumantgad_Fort'
+plan:
+  paths:
+    [
+      'way/1529341625',
+      'way/1529341624',
+      'way/864072018',
+      'way/1529341622',
+      'way/1150906886',
+      'way/1529341623'
+    ]

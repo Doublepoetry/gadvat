@@ -1,61 +1,54 @@
-food:
-  - at: 'base'
-    text: 'Home-cooked meals are available in Kelad, and tea and snack stalls open near the fall on weekends.'
-    textMr: 'केळद गावात घरगुती जेवण मिळते आणि धबधब्याजवळ शनिवार-रविवारी चहा-नाश्त्याच्या टपऱ्या लागतात.'
-    textHi: 'केळद गाँव में घर का खाना मिलता है और झरने के पास सप्ताहांत में चाय-नाश्ते की दुकानें लगती हैं.'
-    sources:
-      - { url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html', checked: '2026-12-24' }
-      - { url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Velhe, the taluka town about 18 km before the fall, has food, water and rooms.'
-    textMr: 'धबधब्याच्या सुमारे 18 किमी अलीकडे असलेल्या वेल्हे या तालुक्याच्या गावात जेवण, पाणी आणि खोल्या मिळतात.'
-    textHi: 'झरने से लगभग 18 किमी पहले तालुका मुख्यालय वेल्हे में खाना, पानी और कमरे मिलते हैं.'
-    sources:
-      - { url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html', checked: '2026-12-24' }
-      - { url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'Home stay is available in Kelad, and rooms in Velhe.'
-    textMr: 'केळद गावात घरगुती मुक्कामाची सोय आहे आणि वेल्हे येथे खोल्या मिळतात.'
-    textHi: 'केळद गाँव में होमस्टे की व्यवस्था है और वेल्हे में कमरे मिलते हैं.'
-    sources:
-      - { url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html', checked: '2026-12-24' }
-      - { url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Public transport to Madhe Ghat is infrequent.'
-    textMr: 'मढे घाटाकडे जाणारी सार्वजनिक वाहतूक फार कमी आहे.'
-    textHi: 'मढे घाट के लिए सार्वजनिक परिवहन बहुत कम है.'
-    sources:
-      - { url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'From Pune by Nasrapur or by Khanapur and Pabe Ghat to Velhe, then Bhatti and Kelad; parking is 1 km before the fall.'
-    textMr: 'पुण्याहून नसरापूरमार्गे किंवा खानापूर-पाबे घाटमार्गे वेल्हे, पुढे भट्टी आणि केळद; वाहनतळ धबधब्याच्या 1 किमी अलीकडे आहे.'
-    textHi: 'पुणे से नसरापुर होकर या खानापुर-पाबे घाट होकर वेल्हे, आगे भट्टी और केळद; पार्किंग झरने से 1 किमी पहले है.'
-    sources:
-      - { url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html', checked: '2026-12-24' }
-      - { url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html', checked: '2026-12-24' }
-checks:
-  - about: 'access'
-    text: 'In 2025 the Sub-Divisional Officer banned tourism at the Madhe Ghat waterfall from 22 June to 30 September 2025 (news of 23 June 2025). No order for 2026 was found, so whether it repeats each monsoon is not established.'
-    sources:
-      - {
-          url: 'https://www.punekarnews.in/pune-tourism-banned-at-rajgad-torna-forts-madhe-ghat-and-dam-areas-until-september-30-due-to-heavy-rainfall-risk/',
-          checked: '2026-12-24'
-        }
-  - about: 'access'
-    text: 'In July 2023 the Bhor sub-divisional magistrate barred lowering tourists by rope down the flowing waterfall for 60 days (news of 20 July 2023); an old order that has ended.'
-    sources:
-      - {
-          url: 'https://www.lokmat.com/pune/prohibitory-order-issued-in-madhe-ghat-waterfall-area-in-velha-taluka-a-a737/',
-          checked: '2026-12-24'
-        }
-  - about: 'walk'
-    text: "One page gives '2-3 hours one way' from Kelad and another a 30 minute walk; neither is confirmed. The 2015 blog gives only a 1 km walk from the parking."
-    sources:
-      - { url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html', checked: '2026-12-24' }
-  - about: 'months'
-    text: 'A page says: June to December.'
-    sources:
-      - { url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html', checked: '2026-12-24' }
-notFound: ['water', 'rope', 'guide', 'food top', 'stay top', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Best months:
+  - note: 'The only page with flow months is a listings guide, so no months are shown'
+'Rules and closures / Closure, June to September':
+  - url: 'https://www.punekarnews.in/pune-tourism-banned-at-rajgad-torna-forts-madhe-ghat-and-dam-areas-until-september-30-due-to-heavy-rainfall-risk/'
+    checked: '2026-11-29'
+Food / At the base:
+  - url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html'
+    checked: '2026-12-24'
+  - url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html'
+    checked: '2026-12-24'
+Food / At the base (2):
+  - url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html'
+    checked: '2026-12-24'
+  - url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html'
+    checked: '2026-12-24'
+  - url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html'
+    checked: '2026-12-24'
+  - url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html'
+    checked: '2026-12-24'
+Ways up / Kelad / Time shown:
+  - url: 'https://mumbaitreks.com/madheghat-waterfall-trek/'
+    checked: '2026-11-29'
+  - url: 'https://www.thealpinist.org.in/tours/madhe-ghat-waterfall-rappelling-126669'
+    checked: '2026-11-29'
+  - note: 'One page gives "2-3 hours one way" from Kelad for 2.5 km, another "a little walk of 30 minutes" to the fall. They are too far apart to show either'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.punekarnews.in/pune-tourism-banned-at-rajgad-torna-forts-madhe-ghat-and-dam-areas-until-september-30-due-to-heavy-rainfall-risk/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://www.lokmat.com/pune/prohibitory-order-issued-in-madhe-ghat-waterfall-area-in-velha-taluka-a-a737/'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html'
+    checked: '2026-12-24'
+Where sources disagree / Best months:
+  - url: 'https://punetrekss.blogspot.com/2015/08/madheghat.html'
+    checked: '2026-12-24'
+place.yaml / location:
+  - note: "OSM's Madhe Ghat Waterfall, where the walk down from Kelad ends; Wikidata puts it 6 m away"
+place.yaml / summit:
+  - note: 'The fall is where the walk ends, below the plateau it starts on'
+place.yaml / skipRoutesFrom:
+  - note: Mapped paths up from the Konkan that no source describes as a way to the fall

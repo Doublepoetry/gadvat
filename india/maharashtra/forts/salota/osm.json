@@ -1,0 +1,53 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [20.72265, 73.95337],
+  "osm": "node/9196758701"
+ },
+ "around": {
+  "village": {
+   "name": "Waghambe",
+   "mr": null,
+   "m": 2500,
+   "dir": "NE"
+  },
+  "pathsKm": 14.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Waghai",
+   "hi": "वघई",
+   "osm": "node/1357056846",
+   "km": 47
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 68
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.95337, 20.72237],
+   "ele": 1438,
+   "match": "name"
+  },
+  "ways": [
+   "salher",
+   "waghambe",
+   "waghambe-2"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Baglan Taluka",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Waghambe"
+ }
+}

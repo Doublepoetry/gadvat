@@ -1,0 +1,77 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Parola",
+   "mr": "पारोळा",
+   "m": 170,
+   "dir": "SW"
+  },
+  "outline": [
+   [75.11518, 20.87681],
+   [75.11618, 20.87667],
+   [75.11665, 20.87665],
+   [75.11681, 20.87774],
+   [75.11645, 20.8778],
+   [75.11544, 20.87792],
+   [75.11518, 20.87681]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Takarkhede",
+   "osm": "node/6177946163",
+   "km": 18
+  },
+  "airport": {
+   "name": "Jalgaon Airport",
+   "iata": "JLG",
+   "osm": "way/1011950712",
+   "km": 54
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [75.11584, 20.87754],
+   "ele": 260,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Parola",
+    "mr": "पारोळा",
+    "ll": [75.11476, 20.87636],
+    "ele": 252
+   },
+   "at": [75.11513, 20.87794],
+   "bus": {
+    "name": "Amalner Bus Stand",
+    "mr": null,
+    "km": 19.1
+   },
+   "rail": {
+    "name": "Takarkhede",
+    "mr": null,
+    "km": 18.5
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Parola",
+  "postcode": "425111",
+  "state": "Maharashtra",
+  "state_district": "Jalgaon District",
+  "town": "Parola"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Devichiwadi",
+   "mr": null,
+   "m": 1680,
+   "dir": "NE"
+  },
+  "onFort": [
+   {
+    "name": "Ghanchakkar Dogar",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.75943, 19.47602]
+   }
+  ],
+  "pathsKm": 39.9,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ghoti",
+   "mr": "घोटी",
+   "osm": "node/2081254499",
+   "km": 30
+  },
+  "airport": {
+   "name": "Shirdi Airport",
+   "iata": "SAG",
+   "osm": "way/477866775",
+   "km": 69
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.75999, 19.47602],
+   "ele": 1480,
+   "match": "pin"
+  },
+  "ways": [
+   "shirpunje-budruk",
+   "shirpunje-khurd",
+   "kumshet"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Akola",
+  "road": "Bhairavgad to ghanchakkar",
+  "state": "Maharashtra",
+  "state_district": "Ahilyanagar District",
+  "village": "Ambavchiwadi"
+ }
+}

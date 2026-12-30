@@ -1,109 +1,64 @@
-short:
-  stay:
-    text: 'Cave on top, homes in Peth village'
-    textMr: 'गडावर गुहा, पेठ गावात घरांत सोय'
-    textHi: 'किले पर गुफा, पेठ गाँव के घरों में'
-  access:
-    text: 'Entry ₹20 per person'
-    textMr: 'प्रवेश प्रत्येकी ₹20'
-    textHi: 'प्रवेश ₹20 प्रति व्यक्ति'
-  reach:
-    text: 'ST bus from Karjat to Ambivali'
-    textMr: 'कर्जतहून आंबिवलीला एसटी'
-    textHi: 'कर्जत से आंबिवली की एसटी'
-months:
-  best: [7, 3]
-  sources:
-    - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth', checked: '2026-12-24' }
-access:
-  - kind: 'fee'
-    text: 'Entry to Kothaligad costs Rs 20 per person.'
-    textMr: 'कोथळीगडावर प्रवेश शुल्क प्रत्येकी 20 रुपये आहे.'
-    textHi: 'कोथळीगड पर प्रवेश शुल्क प्रति व्यक्ति 20 रुपये है.'
-    sources:
-      - { url: 'https://trekbook.in/kothaligad-trek/', checked: '2026-12-24' }
-food:
-  - at: 'base'
-    text: 'Meals are available in Peth village.'
-    textMr: 'जेवणाची सोय पेठ गावात आहे.'
-    textHi: 'खाने की व्यवस्था पेठ गाँव में है.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth', checked: '2026-12-24' }
-stay:
-  - at: 'top'
-    text: "Bhairoba's cave sleeps 20 to 25 people."
-    textMr: 'भैरोबाच्या गुहेत 20 ते 25 जण राहू शकतात.'
-    textHi: 'भैरोबा की गुफा में 20 से 25 लोग ठहर सकते हैं.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'Houses in Peth at the foot of the fort take overnight guests for a small charge.'
-    textMr: 'गडाच्या पायथ्याच्या पेठ गावातील घरांत थोड्या शुल्कात राहण्याची सोय होते.'
-    textHi: 'गढ़ की तलहटी के पेठ गाँव के घरों में थोड़े शुल्क पर ठहरने की व्यवस्था है.'
-    sources:
-      - { url: 'https://trekbook.in/kothaligad-trek/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'ST buses run from Karjat through Kashele to Ambivali, about 30 km.'
-    textMr: 'कर्जतहून कशेळे मार्गे आंबिवलीला एसटी बस जातात; अंतर सुमारे 30 किमी.'
-    textHi: 'कर्जत से कशेळे होकर आंबिवली तक एसटी बसें जाती हैं; दूरी लगभग 30 किमी.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Peth', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Peth', checked: '2026-12-24' }
-  - by: 'bus'
-    text: 'From Neral, reach Kashele and take the Jamrukh ST bus to Ambivali.'
-    textMr: 'नेरळहून कशेळे येथे येऊन जामरुखची एसटी पकडून आंबिवलीला यावे.'
-    textHi: 'नेरळ से कशेळे पहुँचकर जामरुख की एसटी बस से आंबिवली आएँ.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Peth', checked: '2026-12-24' }
-  - by: 'jeep'
-    text: 'Private rickshaws and jeeps go from Ambivali up to Peth village.'
-    textMr: 'आंबिवलीहून पेठ गावापर्यंत खाजगी रिक्षा व जीप जातात.'
-    textHi: 'आंबिवली से पेठ गाँव तक निजी रिक्शा और जीप जाते हैं.'
-    sources:
-      - { url: 'https://trekbook.in/kothaligad-trek/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'A road runs from Ambivali up to Peth village.'
-    textMr: 'आंबिवलीहून पेठ गावापर्यंत रस्ता जातो.'
-    textHi: 'आंबिवली से पेठ गाँव तक सड़क जाती है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Peth', checked: '2026-12-24' }
-station:
-  - text: 'Karjat and Neral, both on the Mumbai to Pune line, are the stations trekkers use.'
-    textMr: 'मुंबई-पुणे मार्गावरील कर्जत आणि नेरळ ही स्थानके सोयीची आहेत.'
-    textHi: 'मुंबई-पुणे लाइन के कर्जत और नेरळ स्टेशन से यहाँ आया जाता है.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Peth', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Peth', checked: '2026-12-24' }
-walk:
-  - hours: [0.75, 1]
-    covers: 'one way'
-    text: 'Peth village to the top by the steps, 45 minutes to 1 hour.'
-    textMr: 'पेठ गावातून पायऱ्यांच्या मार्गाने गडावर 45 मिनिटे ते 1 तास.'
-    textHi: 'पेठ गाँव से सीढ़ियों के रास्ते गढ़ तक 45 मिनट से 1 घंटा.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Peth', checked: '2026-12-24' }
-  - hours: [1, 1]
-    covers: 'one way'
-    text: 'Dukkarpada (Devacha Pada) near Jamrung to Pethwadi by the footpath, 1 hour.'
-    textMr: 'जामरुंगजवळील डुक्करपाडा (देवाचा पाडा) येथून पायवाटेने पेठवाडीत 1 तास.'
-    textHi: 'जामरुंग के पास डुक्करपाडा (देवाचा पाडा) से पगडंडी से पेठवाडी तक 1 घंटा.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says the fort has drinking-water tanks all year. A 2020 write-up on Trekbook says the cistern water is dirty and tells walkers to carry their own.'
-    textMr: 'ट्रेकक्षितिजनुसार गडावर बारमाही पिण्याच्या पाण्याची टाकी आहेत. ट्रेकबुकवरील 2020 च्या लेखानुसार टाक्यांतील पाणी घाण आहे आणि स्वतःचे पाणी न्यावे.'
-    textHi: 'ट्रेकक्षितिज के अनुसार किले पर साल भर पीने के पानी की टंकियाँ हैं. ट्रेकबुक के 2020 के लेख के अनुसार टंकियों का पानी गंदा है और अपना पानी साथ ले जाना चाहिए.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth', checked: '2026-12-24' }
-      - { url: 'https://trekbook.in/kothaligad-trek/', checked: '2026-12-24' }
-  - about: 'walk'
-    text: 'Ambivali: Trekshitiz Marathi says 2 hours from Ambivali to the fort; Trekshitiz English says 2 hours from Ambivali to Peth and 1 more to the top; a 2020 write-up says 1.5 hours to Peth.'
-    sources:
-      - { url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth', checked: '2026-12-24' }
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=Peth', checked: '2026-12-24' }
-      - { url: 'https://trekbook.in/kothaligad-trek/', checked: '2026-12-24' }
-notFound: ['water way', 'rope', 'guide', 'food top', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://en.wikipedia.org/wiki/Kothaligad'
+    quote: The cave and the temple carvings date back to the 13th century
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://trekbook.in/kothaligad-trek/'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+Stay / On top:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://trekbook.in/kothaligad-trek/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekbook.in/kothaligad-trek/'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+Other walking times / Time in the sources (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+  - url: 'https://trekbook.in/kothaligad-trek/'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Peth'
+    checked: '2026-12-24'
+  - url: 'https://trekbook.in/kothaligad-trek/'
+    checked: '2026-12-24'
+place.yaml / summit:
+  - note: 'middle of the flat top of the rock pinnacle, on Esri World Imagery; the highest ground within 250 m is off the fort'

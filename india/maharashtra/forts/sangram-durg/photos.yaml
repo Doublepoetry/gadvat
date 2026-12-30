@@ -1,0 +1,22 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Chakan Fort- Sangram Durg (7637611332).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Chakan_Fort-_Sangram_Durg_%287637611332%29.jpg/1280px-Chakan_Fort-_Sangram_Durg_%287637611332%29.jpg"
+  width: 1280
+  height: 960
+  credit: "shankar s. from sharjah, united arab emirates"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Chakan_Fort-_Sangram_Durg_(7637611332).jpg"
+  taken: "2007-07"
+- file: "Attack on Chakun, 1818.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Attack_on_Chakun%2C_1818.jpg/1280px-Attack_on_Chakun%2C_1818.jpg"
+  width: 1280
+  height: 1516
+  credit: "Valentine Blacker"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Attack_on_Chakun,_1818.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Attack_on_Chakun,_1818.jpg"
+  taken: "1821"

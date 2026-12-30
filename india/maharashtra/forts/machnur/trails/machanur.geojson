@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Machanur",
+     "mr": null,
+     "ll": [75.56277, 17.56805],
+     "ele": 446,
+     "away": 130
+    },
+    "km": 0.2,
+    "climb": 5,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 446, 451, 451 ],
+    "bus": {
+     "name": "Mangalwedha  Bus Station",
+     "mr": null,
+     "km": 13.7
+    },
+    "rail": {
+     "name": "Mundhewadi",
+     "mr": null,
+     "km": 24.6
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [75.56277, 17.56805],
+     [75.56131, 17.56811]
+    ]
+   }
+  }
+ ]
+}

@@ -1,166 +1,72 @@
-short:
-  water:
-    text: 'On top until March, none after that'
-    textMr: 'गडावर मार्चपर्यंत, त्यानंतर पाणी नाही'
-    textHi: 'किले पर मार्च तक, उसके बाद नहीं'
-  stay:
-    text: 'No stay on the fort'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं'
-  reach:
-    text: 'ST bus from Khopoli to Chowk'
-    textMr: 'खोपोलीहून चौकला एसटी'
-    textHi: 'खोपोली से चौक की एसटी'
-water:
-  - at: 'top'
-    text: 'The rock-cut tank just past the needle hole has drinkable water until March; after that there is none.'
-    textMr: 'नेढ्याच्या थोडे पुढे असलेल्या टाक्यात मार्चपर्यंत पिण्याचे पाणी असते; त्यानंतर पाणी नसते.'
-    textHi: 'नेढे के थोड़ा आगे की टंकी में मार्च तक पीने का पानी रहता है; उसके बाद पानी नहीं मिलता.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=irshalgad-fort', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/irshalgad/', checked: '2026-12-24' }
-months:
-  best: [10, 5]
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort',
-        checked: '2026-12-24'
-      }
-rope:
-  needed: true
-  text: 'The top of the pinnacle, above the needle hole, needs rock-climbing skill, a 100 ft rope and climbing gear.'
-  textMr: 'नेढ्याच्या वरील सुळक्याच्या माथ्यावर जाण्यासाठी प्रस्तरारोहणाचे तंत्र, 100 फुटी दोर आणि गिर्यारोहणाचे साहित्य आवश्यक आहे.'
-  textHi: 'नेढे के ऊपर सुळके की चोटी पर जाने के लिए चट्टान-आरोहण की तकनीक, 100 फुट की रस्सी और आरोहण का सामान ज़रूरी है.'
-  sources:
-    - {
-        url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort',
-        checked: '2026-12-24'
-      }
-    - { url: 'https://trekshitiz.com/fort/index.php?slug=irshalgad-fort', checked: '2026-12-24' }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own.'
-    textMr: 'किल्ल्यावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे.'
-    textHi: 'किले पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort',
-          checked: '2026-12-24'
-        }
-stay:
-  - at: 'top'
-    has: false
-    text: 'There is no place to stay on the fort.'
-    textMr: 'किल्ल्यावर राहण्याची सोय नाही.'
-    textHi: 'किले पर ठहरने की व्यवस्था नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort',
-          checked: '2026-12-24'
-        }
-reach:
-  - by: 'bus'
-    text: 'From Khopoli an ST bus goes the 20 km to Chowk.'
-    textMr: 'खोपोलीहून एसटीने 20 किमी वरील चौक गाठता येते.'
-    textHi: 'खोपोली से एसटी बस से 20 किमी दूर चौक पहुँचा जा सकता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'jeep'
-    text: 'Six-seater rickshaws run from Khopoli to Chowk, 20 km.'
-    textMr: 'खोपोलीहून चौकपर्यंत 20 किमी सहा आसनी रिक्षा मिळतात.'
-    textHi: 'खोपोली से चौक तक 20 किमी छह सीटों वाले रिक्शा मिलते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'With your own vehicle the road head is Nanivali village, 2.3 km from Chowk town.'
-    textMr: 'स्वतःच्या वाहनाने चौकपासून 2.3 किमी वरील नानिवली गावापर्यंत जाता येते.'
-    textHi: 'अपने वाहन से चौक से 2.3 किमी दूर नानिवली गाँव तक जाया जा सकता है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Irshalgad', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/Irshalgad', checked: '2026-12-24' }
-station:
-  - text: 'Take a train from Mumbai to Khopoli, then go on to Chowk.'
-    textMr: 'मुंबईहून रेल्वेने खोपोली गाठावी आणि तिथून चौकला जावे.'
-    textHi: 'मुंबई से रेल से खोपोली पहुँचें और वहाँ से चौक जाएँ.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort',
-          checked: '2026-12-24'
-        }
-  - text: 'Chowk has its own railway station, 2.3 km on foot from Nanivali; the Pune to Bhusaval express stops there.'
-    textMr: 'चौकला रेल्वे स्थानक आहे, नानिवलीपासून पायी 2.3 किमी; पुणे-भुसावळ एक्सप्रेस तिथे थांबते.'
-    textHi: 'चौक में रेलवे स्टेशन है, नानिवली से पैदल 2.3 किमी; पुणे-भुसावल एक्सप्रेस वहाँ रुकती है.'
-    sources:
-      - { url: 'https://en.wikipedia.org/wiki/Irshalgad', checked: '2026-12-24' }
-signal:
-  - has: false
-    text: 'There is no mobile network in the forest between Irshalgad and Machi Prabalgad.'
-    textMr: 'इर्शाळगड ते माची प्रबळगड दरम्यानच्या जंगलात मोबाईल नेटवर्क नाही.'
-    textHi: 'इर्शाळगड और माची प्रबळगड के बीच के जंगल में मोबाइल नेटवर्क नहीं है.'
-    sources:
-      - {
-          url: 'https://news18marathi.com/maharashtra/tcs-13-trekkers-lost-in-irshalgad-machi-prabalgad-forest-rescued-by-police-raigad-news-ws-l-1735708.html',
-          checked: '2026-12-24'
-        }
-walk:
-  - hours: [1.5, 2]
-    covers: 'one way'
-    text: 'From the foot near Chowk (Nanivali) up through Irshalwadi to the pinnacle: 1.5 to 2 hours, with a fixed ladder below the needle hole.'
-    textMr: 'चौकजवळच्या पायथ्यापासून (नानिवली) ईरशाळवाडीमार्गे सुळक्यापर्यंत: 1.5 ते 2 तास; नेढ्याच्या खाली एक शिडी लावलेली आहे.'
-    textHi: 'चौक के पास के तल (नानिवली) से ईरशाळवाडी होकर सुळके तक: 1.5 से 2 घंटे; नेढे के नीचे एक सीढ़ी लगी है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/Irshalgad', checked: '2026-12-24' }
-      - { url: 'https://durgbharari.in/irshalgad/', checked: '2026-12-24' }
-checks:
-  - about: 'walk'
-    text: 'Irshalwadi to the fort is one hour on Trekshitiz but half an hour on Durgbharari, which gives one and a half hours for the walk up to the village from the road end (Thakarwadi).'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/irshalgad/', checked: '2026-12-24' }
-  - about: 'stay'
-    text: 'Trekshitiz says trekkers can stay in the school in Irshalwadi, but that page is older than the landslide of 19 July 2023, which buried much of the hamlet according to Wikipedia. It is not confirmed whether there is any place to stay there now.'
-    textMr: 'ट्रेकक्षितिजनुसार इर्शाळवाडीच्या शाळेत राहता येते, पण ते पान 19 जुलै 2023 च्या दरडीपूर्वीचे आहे; विकिपीडियानुसार त्या दरडीत वाडीचा मोठा भाग गाडला गेला. आता तिथे राहण्याची सोय आहे का याची खात्री नाही.'
-    textHi: 'ट्रेकक्षितिज के अनुसार इर्शाळवाडी के स्कूल में ठहर सकते हैं, पर वह पन्ना 19 जुलाई 2023 के भूस्खलन से पहले का है; विकिपीडिया के अनुसार उसमें बस्ती का बड़ा हिस्सा दब गया. अब वहाँ ठहरने की कोई व्यवस्था है या नहीं, यह पक्का नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://en.wikipedia.org/wiki/2023_Raigad_landslide', checked: '2026-12-24' }
-  - about: 'food'
-    text: 'Trekshitiz says food for 5-6 people can be arranged at Irshalwadi; the page predates the July 2023 landslide there, so this is unconfirmed.'
-    sources:
-      - { url: 'https://trekshitiz.com/fort/index.php?slug=irshalgad-fort', checked: '2026-12-24' }
-      - { url: 'https://en.wikipedia.org/wiki/2023_Raigad_landslide', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'News of 23 July 2023 says entry around Irshalwadi and Irshalgad was banned for tourists and citizens after the landslide, and it is not known when that ended. A July 2026 news report shows trekkers on Irshalgad and does not mention a ban.'
-    textMr: '23 जुलै 2023 च्या बातमीनुसार दरडीनंतर इर्शाळवाडी आणि इर्शाळगड परिसरात पर्यटक आणि नागरिकांना प्रवेशबंदी करण्यात आली; ती कधी संपली हे कळलेले नाही. जुलै 2026 च्या एका बातमीत इर्शाळगडावर ट्रेकर्स दिसतात आणि बंदीचा उल्लेख नाही.'
-    textHi: '23 जुलाई 2023 की खबर के अनुसार भूस्खलन के बाद इर्शाळवाडी और इर्शाळगड इलाके में पर्यटकों और नागरिकों का प्रवेश बंद किया गया; यह रोक कब हटी, पता नहीं. जुलाई 2026 की एक खबर में इर्शाळगड पर ट्रेकर दिखते हैं और रोक का ज़िक्र नहीं है.'
-    sources:
-      - {
-          url: 'https://policekaka.com/main-news/irshalwadi-landslide-rescue-operation-will-stop-says-minister-uday-samant/1058/',
-          checked: '2026-12-24'
-        }
-      - {
-          url: 'https://news18marathi.com/maharashtra/tcs-13-trekkers-lost-in-irshalgad-machi-prabalgad-forest-rescued-by-police-raigad-news-ws-l-1735708.html',
-          checked: '2026-12-24'
-        }
-notFound: ['water way', 'guide', 'airport']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+Water / On top:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=irshalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/irshalgad/'
+    checked: '2026-12-24'
+Best months:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort'
+    checked: '2026-12-24'
+Rope / Needed:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/fort/index.php?slug=irshalgad-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort'
+    checked: '2026-12-24'
+How to reach / By jeep:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://en.wikipedia.org/wiki/Irshalgad'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Irshalgad'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort'
+    checked: '2026-12-24'
+Railway station (2):
+  - url: 'https://en.wikipedia.org/wiki/Irshalgad'
+    checked: '2026-12-24'
+Mobile signal / None:
+  - url: 'https://news18marathi.com/maharashtra/tcs-13-trekkers-lost-in-irshalgad-machi-prabalgad-forest-rescued-by-police-raigad-news-ws-l-1735708.html'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/Irshalgad'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/irshalgad/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Irshalgad-fort'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/irshalgad/'
+    checked: '2026-12-24'
+Where sources disagree / Stay:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=irshalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/2023_Raigad_landslide'
+    checked: '2026-12-24'
+Where sources disagree / Food:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=irshalgad-fort'
+    checked: '2026-12-24'
+  - url: 'https://en.wikipedia.org/wiki/2023_Raigad_landslide'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://policekaka.com/main-news/irshalwadi-landslide-rescue-operation-will-stop-says-minister-uday-samant/1058/'
+    checked: '2026-12-24'
+  - url: 'https://news18marathi.com/maharashtra/tcs-13-trekkers-lost-in-irshalgad-machi-prabalgad-forest-rescued-by-police-raigad-news-ws-l-1735708.html'
+    checked: '2026-12-24'

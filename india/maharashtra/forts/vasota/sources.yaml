@@ -1,252 +1,129 @@
-short:
-  water:
-    text: 'Stream on the way above Met Indavali'
-    textMr: 'वाटेत मेट इंदवलीच्या वर ओढा'
-    textHi: 'रास्ते में मेट इंदवली के ऊपर नाला'
-  stay:
-    text: 'Not allowed on top, temple in Bamnoli'
-    textMr: 'गडावर मनाई, बामणोलीत मंदिर'
-    textHi: 'किले पर मना, बामणोली में मंदिर'
-  access:
-    text: 'Permit needed, shut mid-June to mid-Oct'
-    textMr: 'परवानगी हवी, 15 जून ते 15 ऑक्टो. बंद'
-    textHi: 'अनुमति ज़रूरी, 15 जून से 15 अक्टू. बंद'
-  reach:
-    text: 'Bus from Satara to Bamnoli, then boat'
-    textMr: 'साताऱ्याहून बामणोलीला बस, मग बोट'
-    textHi: 'सातारा से बामणोली तक बस, फिर नाव'
-water:
-  - at: 'way'
-    text: 'Bottles can be filled at the stream by the roofless Hanuman temple above Met Indavali.'
-    textMr: 'मेट इंदवलीच्या वर छप्पर नसलेल्या हनुमान मंदिराजवळच्या ओढ्यात बाटल्या भरता येतात.'
-    textHi: 'मेट इंदवली के ऊपर बिना छत वाले हनुमान मंदिर के पास के नाले से बोतलें भरी जा सकती हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-  - at: 'way'
-    has: false
-    text: 'The Choravane route has no water anywhere before Nageshwar.'
-    textMr: 'चोरवणे मार्गावर नागेश्वरपर्यंत वाटेत कुठेही पाणी नाही.'
-    textHi: 'चोरवणे मार्ग पर नागेश्वर तक रास्ते में कहीं पानी नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-  - at: 'way'
-    text: 'The Nageshwar kund near the Nageshwar cave holds water all year.'
-    textMr: 'नागेश्वर गुहेजवळच्या नागेश्वर कुंडात वर्षभर पाणी असते.'
-    textHi: 'नागेश्वर गुफा के पास के नागेश्वर कुंड में साल भर पानी रहता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-access:
-  - kind: 'closure'
-    closed: [6, 10]
-    text: 'The forest department shuts the fort every monsoon, about 15 June to 15 October.'
-    textMr: 'वन विभाग दर पावसाळ्यात, साधारण 15 जून ते 15 ऑक्टोबर, किल्ला बंद ठेवतो.'
-    textHi: 'वन विभाग हर बरसात में, लगभग 15 जून से 15 अक्टूबर तक, किला बंद रखता है.'
-    sources:
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-      - { url: 'https://sataratoday.com/post/satara-maharashtra-38051', checked: '2026-12-24' }
-  - kind: 'closure'
-    text: 'The fort is fully shut to visitors on 30 and 31 December 2026 by the Bamnoli forest office.'
-    textMr: 'बामणोली वन कार्यालयाने 30 आणि 31 डिसेंबर 2026 रोजी किल्ला पर्यटनासाठी पूर्ण बंद ठेवला आहे.'
-    textHi: 'बामणोली वन कार्यालय ने 30 और 31 दिसंबर 2026 को किला पर्यटकों के लिए पूरी तरह बंद रखा है.'
-    sources:
-      - {
-          url: 'https://pudhari.news/maharashtra/satara/satara-vasota-fort-to-remain-closed-for-tourists-on-new-years-eve-sk95',
-          checked: '2026-12-24'
-        }
-  - kind: 'hours'
-    text: 'Entry to the sanctuary is allowed from 7:30 am to 1:30 pm.'
-    textMr: 'अभयारण्यात प्रवेश सकाळी 7:30 ते दुपारी 1:30 या वेळेत मिळतो.'
-    textHi: 'अभयारण्य में प्रवेश सुबह 7:30 से दोपहर 1:30 बजे तक मिलता है.'
-    sources:
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-  - kind: 'rule'
-    text: 'Trekkers must be back at Bamnoli before sunset; the forest department fines late returns.'
-    textMr: 'सूर्यास्तापूर्वी बामणोलीला परत पोहोचणे आवश्यक आहे; उशिरा परतल्यास वन विभाग दंड करतो.'
-    textHi: 'सूर्यास्त से पहले बामणोली लौटना ज़रूरी है; देर से लौटने पर वन विभाग जुर्माना लगाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-  - kind: 'rule'
-    text: 'The fort and its surroundings are a silence zone: no shouting, noise or speakers.'
-    textMr: 'किल्ला आणि परिसर शांतता क्षेत्र आहे: घोषणा, गोंगाट आणि स्पीकर यांना मनाई आहे.'
-    textHi: 'किला और आसपास का इलाका शांति क्षेत्र है: नारे, शोर और स्पीकर मना हैं.'
-    sources:
-      - { url: 'https://sataratoday.com/post/satara-maharashtra-38051', checked: '2026-12-24' }
-  - kind: 'fee'
-    text: 'Forest entry is Rs 150 an adult and Rs 75 a child of 5 to 12; guide Rs 300, boat parking Rs 200, DSLR camera Rs 100.'
-    textMr: 'वन प्रवेश शुल्क प्रौढांसाठी 150 रुपये, 5 ते 12 वर्षांच्या मुलांसाठी 75 रुपये; गाईड 300, बोट पार्किंग 200, मोठा कॅमेरा 100 रुपये.'
-    textHi: 'वन प्रवेश शुल्क वयस्क के लिए 150 रुपये, 5 से 12 साल के बच्चे के लिए 75 रुपये; गाइड 300, नाव पार्किंग 200, बड़ा कैमरा 100 रुपये.'
-    sources:
-      - { url: 'https://sataratoday.com/post/satara-maharashtra-38051', checked: '2026-12-24' }
-      - {
-          url: 'https://marathichowkvishesh.com/vasota-fort-open-from-15-october-know-rules-and-entrance-fee/',
-          checked: '2026-12-24'
-        }
-  - kind: 'permit'
-    text: 'Entry needs a forest department permit; the formalities mean the trek cannot start before 8 am.'
-    textMr: 'प्रवेशासाठी वन विभागाची परवानगी लागते; त्या प्रक्रियेमुळे ट्रेक सकाळी 8 च्या आधी सुरू होत नाही.'
-    textHi: 'प्रवेश के लिए वन विभाग की अनुमति चाहिए; इस प्रक्रिया के कारण ट्रेक सुबह 8 बजे से पहले शुरू नहीं होता.'
-    sources:
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
-          checked: '2026-12-24'
-        }
-food:
-  - at: 'top'
-    has: false
-    text: 'No food on the fort: bring your own; lighting a fire is not allowed in the sanctuary.'
-    textMr: 'गडावर जेवणाची सोय नाही: स्वतःचे अन्न सोबत घ्यावे; अभयारण्यात आग पेटवण्यास परवानगी नाही.'
-    textHi: 'गढ़ पर खाने की व्यवस्था नहीं: अपना खाना साथ लाएँ; अभयारण्य में आग जलाने की अनुमति नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
-          checked: '2026-12-24'
-        }
-  - at: 'base'
-    text: 'The shop facing the Vitthal temple in Choravane makes meals if told in advance.'
-    textMr: 'चोरवणे येथील विठ्ठल मंदिरासमोरच्या दुकानात आधी कळवल्यास जेवणाची सोय होते.'
-    textHi: 'चोरवणे के विट्ठल मंदिर के सामने की दुकान पर पहले बताने से खाने की व्यवस्था हो जाती है.'
-    sources:
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-stay:
-  - at: 'base'
-    text: 'Bamnoli has shelter for the night in the Bhairavnath temple.'
-    textMr: 'बामणोलीत भैरवनाथ मंदिरात रात्री राहण्याची सोय आहे.'
-    textHi: 'बामणोली में भैरवनाथ मंदिर में रात को ठहरने की जगह है.'
-    sources:
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-  - at: 'base'
-    text: 'On the Konkan side trekkers sleep in the Vitthal temple at Choravane.'
-    textMr: 'कोकण बाजूला ट्रेकर चोरवणे येथील विठ्ठल मंदिरात मुक्काम करतात.'
-    textHi: 'कोंकण की ओर ट्रेकर चोरवणे के विट्ठल मंदिर में रात बिताते हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-  - at: 'top'
-    has: false
-    text: 'Night stays are not allowed on Vasota or at Nageshwar, as both lie in the Koyna sanctuary.'
-    textMr: 'वासोटा आणि नागेश्वर कोयना अभयारण्यात असल्याने तिथे रात्री राहण्यास परवानगी नाही.'
-    textHi: 'वासोटा और नागेश्वर कोयना अभयारण्य में हैं, इसलिए वहाँ रात को ठहरने की अनुमति नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-reach:
-  - by: 'bus'
-    text: 'Buses run from Satara to Bamnoli.'
-    textMr: 'साताऱ्याहून बामणोलीला बस आहे.'
-    textHi: 'सातारा से बामणोली के लिए बस है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'bus'
-    text: 'A morning bus runs from Chiplun to Choravane.'
-    textMr: 'चिपळूणहून चोरवणेला सकाळची बस आहे.'
-    textHi: 'चिपळूण से चोरवणे के लिए सुबह की बस है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'road'
-    text: 'Bamnoli is reached from Satara by the road over the Kas plateau in about an hour.'
-    textMr: 'साताऱ्याहून कास पठार मार्गे बामणोलीला साधारण तासाभरात पोहोचता येते.'
-    textHi: 'सातारा से कास पठार होकर बामणोली लगभग एक घंटे में पहुँचा जाता है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
-          checked: '2026-12-24'
-        }
-  - by: 'boat'
-    text: 'From Bamnoli a boat crosses the Shivsagar reservoir of the Koyna dam to Met Indavali.'
-    textMr: 'बामणोलीहून बोटीने कोयना धरणाचा शिवसागर जलाशय पार करून मेट इंदवलीला जातात.'
-    textHi: 'बामणोली से नाव से कोयना बाँध का शिवसागर जलाशय पार करके मेट इंदवली पहुँचते हैं.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-  - by: 'road'
-    text: 'Choravane, the Konkan-side base, is about 30 km from Chiplun.'
-    textMr: 'कोकण बाजूचे पायथ्याचे गाव चोरवणे चिपळूणपासून सुमारे 30 किमी आहे.'
-    textHi: 'कोंकण की ओर का तलहटी गाँव चोरवणे चिपळूण से लगभग 30 किमी है.'
-    sources:
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-walk:
-  - hours: [2, 2.5]
-    covers: 'one way'
-    text: 'Met Indavali to the fort by the beaten path, 2 to 2.5 hours.'
-    textMr: 'मेट इंदवली ते गड, मळलेल्या वाटेने 2 ते 2.5 तास.'
-    textHi: 'मेट इंदवली से गढ़ तक, चलते रास्ते से 2 से 2.5 घंटे.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-  - hours: [12, 12]
-    covers: 'whole route'
-    text: 'The Vasota and Nageshwar trek takes about twelve hours and must be finished in one day.'
-    textMr: 'वासोटा-नागेश्वर ट्रेकला सुमारे 12 तास लागतात आणि तो एका दिवसात पूर्ण करावा लागतो.'
-    textHi: 'वासोटा-नागेश्वर ट्रेक में लगभग 12 घंटे लगते हैं और इसे एक ही दिन में पूरा करना होता है.'
-    sources:
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-checks:
-  - about: 'water'
-    text: 'Trekshitiz says the joined tanks on the fort have drinking water. Durgbharari says the water on the fort, in the well, the joined tank and the stepped tank, is not fit to drink.'
-    textMr: 'ट्रेकक्षितिजनुसार गडावरील जोडटाक्यांत पिण्याचे पाणी आहे. दुर्गभरारीनुसार गडावरील विहीर, जोडटाके आणि पायऱ्यांचे टाके यांतील पाणी पिण्यायोग्य नाही.'
-    textHi: 'ट्रेकक्षितिज के अनुसार किले की जुड़ी हुई टंकियों में पीने का पानी है. दुर्गभरारी के अनुसार किले के कुएँ, जुड़ी टंकी और सीढ़ियों वाली टंकी का पानी पीने लायक नहीं है.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'For a boat for 12 people from Bamnoli to Met Indavali, Trekshitiz gives Rs 3,000 (2014). Durgbharari gives Rs 3,540 (2025).'
-    textMr: 'बामणोली ते मेट इंदवली या 12 जणांच्या बोटीचे भाडे ट्रेकक्षितिजनुसार 3,000 रुपये आहे (2014). दुर्गभरारीनुसार 3,540 रुपये (2025).'
-    textHi: 'बामणोली से मेट इंदवली तक 12 लोगों की नाव का किराया ट्रेकक्षितिज के अनुसार 3,000 रुपये है (2014). दुर्गभरारी के अनुसार 3,540 रुपये (2025).'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-  - about: 'access'
-    text: 'Only Trekshitiz mentions a deposit of Rs 10 for each plastic bottle or bag at the Met Indavali forest office, paid back on return. No newer page confirms it or the amount.'
-    textMr: 'मेट इंदवलीच्या वन कार्यालयात प्रत्येक प्लास्टिक बाटली किंवा पिशवीसाठी 10 रुपये परत मिळणारी अनामत घेतात, असे फक्त ट्रेकक्षितिज सांगते. नव्या कोणत्याही पानावर याची किंवा रकमेची खात्री मिळत नाही.'
-    textHi: 'मेट इंदवली के वन कार्यालय में हर प्लास्टिक बोतल या थैली के लिए 10 रुपये की वापस मिलने वाली जमा राशि ली जाती है, यह केवल ट्रेकक्षितिज बताता है. किसी नए पन्ने पर इसकी या रकम की पुष्टि नहीं मिलती.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
-          checked: '2026-12-24'
-        }
-  - about: 'walk'
-    text: 'Choravane route: Trekshitiz says 7 hours (4 to 5 to Nageshwar, 2 to 3 on to Vasota); Durgbharari adds up to about 4.5 hours (2.5 to the plateau, 1.5 to the Met Indavali trail, 0.5 to the fort). Kusapur route: Trekshitiz 4 hours, but Durgbharari says only the Bamnoli and Choravane routes are in use.'
-    sources:
-      - {
-          url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort',
-          checked: '2026-12-24'
-        }
-      - { url: 'https://durgbharari.in/vasota/', checked: '2026-12-24' }
-  - about: 'guide'
-    text: 'The forest department charges a Rs 300 guide fee (2026 news), but no page found says outright that a guide is compulsory.'
-    sources:
-      - { url: 'https://sataratoday.com/post/satara-maharashtra-38051', checked: '2026-12-24' }
-notFound: ['months', 'rope', 'station', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - note: 'builder or period, as the page has it'
+  - url: 'https://durgbharari.in/vasota/'
+    quote: It is believed to have been built during the reign of Shilahara King Bhoj II
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    quote: हा किल्ला शिलाहारकालीन असावा
+Water / On the way:
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+'Water / On the way, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+Water / On the way (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+'Rules and closures / Closure, June to October':
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+  - url: 'https://sataratoday.com/post/satara-maharashtra-38051'
+    checked: '2026-12-24'
+Rules and closures / Closure:
+  - url: 'https://pudhari.news/maharashtra/satara/satara-vasota-fort-to-remain-closed-for-tourists-on-new-years-eve-sk95'
+    checked: '2026-12-24'
+Rules and closures / Hours:
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+Rules and closures / Rule:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+Rules and closures / Rule (2):
+  - url: 'https://sataratoday.com/post/satara-maharashtra-38051'
+    checked: '2026-12-24'
+Rules and closures / Fee:
+  - url: 'https://sataratoday.com/post/satara-maharashtra-38051'
+    checked: '2026-12-24'
+  - url: 'https://marathichowkvishesh.com/vasota-fort-open-from-15-october-know-rules-and-entrance-fee/'
+    checked: '2026-12-24'
+Rules and closures / Permit:
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    checked: '2026-12-24'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    checked: '2026-12-24'
+Food / At the base:
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+Stay / At the base:
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+Stay / At the base (2):
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    checked: '2026-12-24'
+How to reach / By bus (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    checked: '2026-12-24'
+How to reach / By road:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    checked: '2026-12-24'
+How to reach / By boat:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+How to reach / By road (2):
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+Ways up / Met Indavli / Time in the sources:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+On the fort:
+  - url: 'https://trekshitiz.com/fort/index.php?slug=Vasota-fort'
+Where sources disagree / Water:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    checked: '2026-12-24'
+Where sources disagree / Other walking times:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    checked: '2026-12-24'
+  - url: 'https://durgbharari.in/vasota/'
+    checked: '2026-12-24'
+Where sources disagree / Guide:
+  - url: 'https://sataratoday.com/post/satara-maharashtra-38051'
+    checked: '2026-12-24'
+place.yaml / plan.sources:
+  - title: 'Plan of Wassota and Sattara, 1818'
+    year: '1821'
+    source: 'Blacker, Memoir of the Mahratta War'
+    url: 'https://commons.wikimedia.org/wiki/File:Wossota_%26_Sattara.jpg'
+    thumb: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Wossota_%26_Sattara.jpg/250px-Wossota_%26_Sattara.jpg'
+place.yaml / startNames:
+  - note: the base village the pages name
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=vasota-fort'
+    quote: वासोटा किल्ल्यावर जाण्यासाठी वापरली जाणारी सर्वात प्रचलित वाट मेट इंदवलीहून आहे.
+  - url: 'https://durgbharari.in/vasota/'
+    quote: 'From Met Indavli, a well-defined trail takes about 2.5 hours to reach the fort.'
+  - url: 'https://durgbharari.in/vasota/'
+    quote: one from Bamnoli in Satara district on the plateau and another from Choravane near Chiplun in Konkan.

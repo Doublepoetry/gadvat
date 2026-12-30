@@ -1,0 +1,10 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '246'
+kind: 'fort'
+notable: false
+location: [19.91519, 73.5236]
+locationAccuracy: 'close'
+wikidata: 'Q55636258'
+wikipedia: 'https://en.wikipedia.org/wiki/Trymbakgad'
+commons: 'Rohida Fort'
+formerIds: ['150']

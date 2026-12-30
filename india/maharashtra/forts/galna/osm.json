@@ -1,0 +1,46 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Lule",
+   "mr": null,
+   "m": 4220,
+   "dir": "SW"
+  },
+  "pathsKm": 14.1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Mohadi Pragane Laling",
+   "osm": "node/1224895637",
+   "km": 27
+  },
+  "airport": {
+   "name": "Ojhar Air Force Station",
+   "iata": "ISK",
+   "osm": "way/958045672",
+   "km": 97
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.53351, 20.77319],
+   "ele": 706,
+   "match": "name"
+  },
+  "ways": [
+   "galna"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Malegaon Taluka",
+  "state": "Maharashtra",
+  "state_district": "Nashik District",
+  "village": "Lule"
+ }
+}

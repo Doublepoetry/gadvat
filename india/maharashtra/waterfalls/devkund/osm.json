@@ -1,0 +1,49 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Dongerwadi",
+   "mr": "डोंगरवाडी",
+   "m": 1660,
+   "dir": "S"
+  },
+  "pathsKm": 18.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kolad",
+   "hi": "कोलाड",
+   "osm": "node/4255635419",
+   "km": 22
+  },
+  "airport": {
+   "name": "Pune International Airport",
+   "iata": "PNQ",
+   "osm": "way/481312177",
+   "km": 55
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.40685, 18.47955],
+   "ele": 213,
+   "match": "pin"
+  },
+  "ways": [
+   "bhira"
+  ],
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Mulshi Subdistrict",
+  "hamlet": "Bhira Camp",
+  "road": "Devkund trail",
+  "state": "Maharashtra",
+  "state_district": "Pune",
+  "village": "Patnus"
+ }
+}

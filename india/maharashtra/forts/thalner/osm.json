@@ -1,0 +1,56 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Thalner",
+   "mr": null,
+   "m": 520,
+   "dir": "NE"
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Betawad",
+   "osm": "node/6177946178",
+   "km": 13
+  },
+  "airport": {
+   "name": "Jalgaon Airport",
+   "iata": "JLG",
+   "osm": "way/1011950712",
+   "km": 77
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [74.95075, 21.25275],
+   "ele": 158,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Thalner",
+    "mr": null,
+    "ll": [74.95463, 21.25577],
+    "ele": 160
+   },
+   "at": [74.95118, 21.25344],
+   "rail": {
+    "name": "Betawad",
+    "mr": null,
+    "km": 13.7
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "ISO3166-2-lvl4": "IN-MH",
+  "country": "India",
+  "country_code": "in",
+  "county": "Shirpur Taluka",
+  "state": "Maharashtra",
+  "state_district": "Dhule District",
+  "village": "Thalner"
+ }
+}

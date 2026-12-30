@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '252'
+kind: 'fort'
+notable: false
+locationAccuracy: 'close'
+wikidata: 'Q13121299'
+wikipedia: 'https://en.wikipedia.org/wiki/Vairatgad_Fort'
+plan:
+  outline: 'way/1216323732'
+  paths: ['way/1150729978', 'way/1150729980', 'way/1150729979']

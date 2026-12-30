@@ -1,22 +1,13 @@
-reach:
-  - by: 'road'
-    text: 'Ballarpur, a taluka town, is 18 km from Chandrapur city.'
-    textMr: 'बल्लारपूर हे तालुक्याचे ठिकाण चंद्रपूर शहरापासून 18 किमी आहे.'
-    textHi: 'तालुका मुख्यालय बल्लारपूर चंद्रपूर शहर से 18 किमी है.'
-    sources:
-      - { url: 'https://durgbharari.in/ballarsha/', checked: '2026-12-24' }
-station:
-  - text: 'The fort stands near Ballarsha railway station, on the north bank of the Wardha river.'
-    textMr: 'किल्ला बल्लारशा रेल्वे स्थानकाजवळ, वर्धा नदीच्या उत्तर काठावर आहे.'
-    textHi: 'किला बल्लारशा रेलवे स्टेशन के पास, वर्धा नदी के उत्तरी किनारे पर है.'
-    sources:
-      - { url: 'https://durgbharari.in/ballarsha/', checked: '2026-12-24' }
-walk:
-  - hours: [2, 2]
-    covers: 'whole route'
-    text: 'About two hours are enough to see the whole fort.'
-    textMr: 'संपूर्ण किल्ला पाहायला सुमारे 2 तास पुरतात.'
-    textHi: 'पूरा किला देखने के लिए लगभग 2 घंटे काफी हैं.'
-    sources:
-      - { url: 'https://durgbharari.in/ballarsha/', checked: '2026-12-24' }
-notFound: ['water', 'months', 'rope', 'guide', 'access', 'food', 'stay', 'airport', 'signal']
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+How to reach / By road:
+  - url: 'https://durgbharari.in/ballarsha/'
+    checked: '2026-12-24'
+Railway station:
+  - url: 'https://durgbharari.in/ballarsha/'
+    checked: '2026-12-24'
+Other walking times / Time in the sources:
+  - url: 'https://durgbharari.in/ballarsha/'
+    checked: '2026-12-24'
+place.yaml / plan.outline:
+  - note: 'our trace, in shared/patch.osc'
