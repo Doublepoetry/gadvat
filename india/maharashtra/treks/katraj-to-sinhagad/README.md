@@ -1,6 +1,7 @@
 ---
 name: Katraj to Sinhagad
 type: Trek
+terrain: hill
 district: Pune
 region: Western Maharashtra
 ---

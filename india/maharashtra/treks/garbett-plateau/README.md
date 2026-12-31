@@ -1,6 +1,7 @@
 ---
 name: Garbett Plateau
 type: Trek
+terrain: hill
 district: Raigad
 region: Konkan
 ---

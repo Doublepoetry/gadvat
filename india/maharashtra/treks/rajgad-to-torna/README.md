@@ -1,6 +1,7 @@
 ---
 name: Rajgad to Torna
 type: Trek
+terrain: hill
 district: Pune
 region: Western Maharashtra
 ---

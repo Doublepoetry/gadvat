@@ -1,6 +1,7 @@
 ---
 name: Nakhind
 type: Trek
+terrain: hill
 goes to: peak
 district: Raigad
 region: Konkan

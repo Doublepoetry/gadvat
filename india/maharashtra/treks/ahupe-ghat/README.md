@@ -1,6 +1,7 @@
 ---
 name: Ahupe Ghat
 type: Trek
+terrain: forest
 goes to: pass
 district: Pune
 region: Western Maharashtra

@@ -1,6 +1,7 @@
 ---
 name: Kalsubai Peak
 type: Trek
+terrain: hill
 goes to: peak
 district: Ahilyanagar
 region: North Maharashtra

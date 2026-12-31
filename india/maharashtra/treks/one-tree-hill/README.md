@@ -1,6 +1,7 @@
 ---
 name: One Tree Hill
 type: Trek
+terrain: hill
 district: Raigad
 region: Konkan
 ---

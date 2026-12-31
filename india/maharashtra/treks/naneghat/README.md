@@ -1,6 +1,7 @@
 ---
 name: Naneghat
 type: Trek
+terrain: hill
 goes to: pass
 district: Pune
 region: Western Maharashtra
