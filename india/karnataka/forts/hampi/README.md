@@ -23,7 +23,7 @@ Hampi was the walled capital of the Vijayanagara empire, which the brothers Hari
 
 - Water: Bottled water sold around Hampi
 - Stay: Hampi, Kamalapura and Hosapete
-- Rules and closures: Sunrise to sunset
+- Rules and closures: Ticketed sites may open only at 8.30 am
 - How to reach: Bus from Hosapete
 
 ## Water
@@ -38,7 +38,6 @@ Hampi was the walled capital of the Vijayanagara empire, which the brothers Hari
 
 - Fee: Bhima's Gate has no entry fee.
 - Fee: For the ticketed Hampi monuments, foreign visitors pay 600 rupees; those from SAARC and BIMSTEC countries pay 40.
-- Hours: The Hampi monuments are open from sunrise to sunset.
 
 ## Food
 
@@ -50,7 +49,7 @@ Hampi was the walled capital of the Vijayanagara empire, which the brothers Hari
 
 ## How to reach
 
-- By bus: Local buses leave Hosapete for Hampi every 15 to 20 minutes.
+- By bus: Local buses run from Hosapete to Hampi every 15 to 30 minutes, from about 6 am to 9 pm.
 - By road: The road from Kamalapura to the river at Talarigatta passes right through the Talarigatta Gate.
 
 ## Railway station
@@ -64,13 +63,17 @@ Hampi was the walled capital of the Vijayanagara empire, which the brothers Hari
 ## Photos
 
 - Bhima's Gate at Hampi - Rupesh Sarkar - 6.jpg: Bhima's Gate, one of the city gates
-  - Shows: Paved way between low walls leading to a tall pointed arch built of large granite blocks
+  - Shows: Earth and grass way between low walls leading to a tall pointed arch built of large granite blocks
 - Bhima's Gate at Hampi - Rupesh Sarkar - 2.jpg: The walled court of Bhima's Gate
   - Shows: High walls of fitted granite blocks round a grassy court, an arched gate on the left
 - Domed Gateway.jpg: The Domed Gate
-  - Shows: Tall gateway with a pointed arch and remains of a dome above, lit by low sun
+  - Shows: Tall gateway with pointed arches under a dome, lit by low sun
 - Hampi Walls.jpg: Remains of high walls
   - Shows: Broken stretches of high dark stone wall standing on a green lawn
+
+## Where sources disagree
+
+- Rules and closures: The Archaeological Survey says Hampi is open from sunrise to sunset. Three guides give 8.30 am to 5.30 pm for the ticketed Vittala temple, and one of them the same for the Lotus Mahal. Plan the ticketed sites between those hours.
 
 ## Not found yet
 

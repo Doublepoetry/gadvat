@@ -8,15 +8,15 @@
     "start": {
      "name": "Mirjan",
      "mr": "मिर्जान",
-     "ll": [74.41726, 14.48794],
-     "ele": 11
+     "ll": [74.41857, 14.48934],
+     "ele": 14
     },
-    "km": 0.1,
-    "climb": 10,
+    "km": 0.2,
+    "climb": 7,
     "min": 0,
     "grade": "easy",
     "roadNearTop": true,
-    "profile": [ 11, 20, 20 ],
+    "profile": [ 14, 18, 20, 20 ],
     "toTop": [
      [74.41733, 14.48899],
      [74.41761, 14.48927]
@@ -29,13 +29,20 @@
     "rail": {
      "name": "Mirjan",
      "mr": null,
-     "km": 1.6
+     "km": 1.4
     }
    },
    "geometry": {
     "type": "LineString",
     "coordinates": [
-     [74.41726, 14.48794],
+     [74.41857, 14.48934],
+     [74.41843, 14.48925],
+     [74.41809, 14.48926],
+     [74.41804, 14.48946],
+     [74.41791, 14.48947],
+     [74.41764, 14.48921],
+     [74.41737, 14.48921],
+     [74.41722, 14.48897],
      [74.41733, 14.48899]
     ]
    }
@@ -44,7 +51,7 @@
    "type": "Feature",
    "properties": {
     "kind": "tank",
-    "at": 21
+    "at": 27
    },
    "geometry": {
     "type": "Point",
@@ -54,19 +61,8 @@
   {
    "type": "Feature",
    "properties": {
-    "kind": "water",
-    "at": 112
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [74.41697, 14.48898]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "kind": "view",
-    "at": 160
+    "at": 37
    },
    "geometry": {
     "type": "Point",
@@ -77,11 +73,22 @@
    "type": "Feature",
    "properties": {
     "kind": "water",
-    "at": 160
+    "at": 92
    },
    "geometry": {
     "type": "Point",
     "coordinates": [74.41779, 14.48961]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "water",
+    "at": 193
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [74.41697, 14.48898]
    }
   }
  ]

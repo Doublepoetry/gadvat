@@ -4,7 +4,7 @@ also called: ['ಕವಲೇದುರ್ಗ ಕೋಟೆ', 'Bhuvanagiri', 'ಭು
 type: Forest Fort
 district: Shivamogga
 region: Malnad
-built: 9th century; rebuilt by Venkatappa Nayaka of Keladi
+built: 9th century by tradition; strengthened by Venkatappa Nayaka of Keladi
 ---
 
 # Kavaledurga Fort
@@ -17,14 +17,14 @@ Keladi Nayakas, Rani Chennamma, Rajaram
 
 ## History
 
-Kavaledurga stands on a hill in thick forest near Thirthahalli. The first fort here goes back to about the 9th century, but its great days came with the Nayakas of Keladi. They served Vijayanagara and became independent when that empire fell in 1565. Venkatappa Nayaka made the walls much stronger and built a palace, a treasury, a granary, stables and ponds. The place was also called Bhuvanagiri, and it became the kingdom's fourth capital, and its last. Accounts say that Queen Chennamma gathered her forces here in 1677, and that the Maratha prince Rajaram was given shelter in 1689 while Aurangzeb's army hunted him. Hyder Ali of Mysore took over the Keladi lands in 1763. Later garrisons came and went, and the forest closed in. Three rings of granite wall follow the shape of the hill, each with a gateway and rooms for the guards. Beyond them stand the Kashi Vishwanatha temple, the low walls and pillars of the palace, a stone stove and a stepped pond. A little temple sits on a huge boulder, and another marks the highest point, looking west towards the sea.
+Kavaledurga stands on a hill in thick forest near Thirthahalli. By tradition the first fort here goes back to about the 9th century, but its great days came with the Nayakas of Keladi. They served Vijayanagara, and after that empire fell in 1565 they slowly became independent. Venkatappa Nayaka made the walls much stronger and built a palace, a treasury, a granary, stables and ponds. The place was also called Bhuvanagiri. It was the main stronghold of the Nayakas, and some pages call it their last capital. Accounts say that Queen Chennamma gathered her forces here in the 1670s. In 1689 she gave the Maratha prince Rajaram shelter in her kingdom while Aurangzeb's army hunted him. Hyder Ali of Mysore took over the Keladi lands in 1763. Later garrisons came and went, and the forest closed in. Three rings of granite wall follow the shape of the hill, each with a gateway and rooms for the guards. Inside them stand the Kashi Vishwanatha temple, the low walls and pillars of the palace, a stone stove and a stepped pond. A little temple sits on a huge boulder, and another marks the highest point, looking west towards the sea.
 
 ## In short
 
 - Water: Nothing sold on top, carry water
 - Stay: Thirthahalli, about 18 km
-- Rules and closures: No entry after 5 pm, no drones
-- How to reach: Few buses from Thirthahalli
+- Rules and closures: Ask first if it is open; arrive by 3 pm
+- How to reach: Thirthahalli, then taxi or a rare bus
 
 ## Water
 
@@ -32,8 +32,8 @@ Kavaledurga stands on a hill in thick forest near Thirthahalli. The first fort h
 
 ## Rules and closures
 
-- Fee: There is a ticket at the entrance; it was Rs 25 a person in 2022.
-- Hours: Nobody is let in after 5 pm.
+- Fee: There is a ticket at the entrance: Rs 25 a person in 2022. One travel page now says Rs 50, another says entry is free.
+- Hours: Be at the entrance by 3 pm. A visitor's blog gives that as the last entry and says to be back before 5; the state tourism site says entry closes at 5 pm.
 - Rule: Bags are checked at the entrance. Ordinary cameras are fine, drones are not.
 
 ## Food
@@ -47,12 +47,18 @@ Kavaledurga stands on a hill in thick forest near Thirthahalli. The first fort h
 
 ## How to reach
 
-- By bus: Buses run from Thirthahalli, but only a few, and the times are not published.
+- By bus: A few buses may run from Thirthahalli, but the state tourism site says none go direct. Ask at the bus stand, or take a taxi.
 - By road: Take the Agumbe highway from Thirthahalli, turn right after about 7 km and go on for 10 km or so to Kavaledurga village.
 
 ## Railway station
 
 - Shivamogga is the closest railway station, 72 km away.
+
+## Ways up
+
+### Kavaledurga
+
+- Time shown: 1.5 to 2 hours, one way
 
 ## Other walking times
 
@@ -74,6 +80,7 @@ Kavaledurga stands on a hill in thick forest near Thirthahalli. The first fort h
 ## Where sources disagree
 
 - Best months: The blog that describes the way best prefers July to January; a travel site says December to April. In the rains the path is very slippery.
+- Rules and closures: On 11 May 2026 Karnataka suspended treks in forests with leopards, bears or elephants until further orders. Some trails have reopened; we found no page that settles whether this hill is open. Ask the local forest range office before you go.
 - Rules and closures: A blogger wrote in August 2024 that the topmost part was closed to visitors. A newspaper writer reached the summit in 2025. Ask at the entrance.
 
 ## Not found yet

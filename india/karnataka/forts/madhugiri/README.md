@@ -4,7 +4,7 @@ also called: ['ಮಧುಗಿರಿ ಕೋಟೆ', 'Madhugiri-durga', 'Maddagir
 type: Hill Fort
 district: Tumakuru
 region: South Karnataka
-built: Raja Hire Gowda, 17th century; enlarged by Haidar Ali
+built: Said to be Raja Hire Gowda; enlarged by Haidar Ali
 ---
 
 # Madhugiri Fort
@@ -17,7 +17,7 @@ Gowda chiefs, Haidar Ali, Madhavrao, Tipu Sultan
 
 ## History
 
-The whole hill of Madhugiri is one rock, and its top is 3,935 feet above the sea. A local chief, Raja Hire Gowda, is said to have founded the town and the first fort, which had walls of mud. Springs on the hill gave the garrison water. About 1678 the army of the Mysuru king besieged the place for a year and carried off the ruling family. In the next century Haidar Ali made the fort far stronger, and most of the great walls date from his time. He kept the captive queen of Bednur here from 1763. The Maratha leader Madhavrao took the fort in 1767, and the Marathas held it for seven years, until Tipu Sultan drove them out. Tipu renamed the town Fattehabad, the city of victory. In 1791 a Maratha army surrounded the fort for five months but could not take it. A line of gates still leads up the rock, among them the Antaralada, Diddi and Mysuru gates. Higher up are round domed stores for grain and oil, broken barracks, and the Gopalakrishna temple, which no longer has an idol.
+The whole hill of Madhugiri is one rock, and its top is 3,935 feet above the sea. A local chief, Raja Hire Gowda, is said to have founded the town and the first fort, which had walls of mud. Springs on the hill gave the garrison water. In 1678 the army of the Mysuru king captured the fort and carried off the ruling family, who were later set free. In the next century Haidar Ali made the fort far stronger, and most of the great walls date from his time. He kept the captive queen of Bednur here from 1763. The Maratha leader Madhavrao took the fort in 1767, and the Marathas held it for seven years, until Tipu Sultan drove them out. Tipu renamed the town Fattehabad, the city of victory. Accounts of 1791 differ: one has a Maratha army besiege the fort for five months in vain, others say the Marathas or the British took it. A line of gates still leads up the rock, among them the Antaralada, Diddi and Mysuru gates. Higher up are round domed stores for grain and oil, broken barracks, and the Gopalakrishna temple, which no longer has an idol.
 
 ## In short
 
@@ -29,7 +29,7 @@ The whole hill of Madhugiri is one rock, and its top is 3,935 feet above the sea
 ## Water
 
 - On the way, none: No water can be had once you start up the rock.
-- On top: The pond high in the fort is usually dry in summer.
+- On the way: The pond near the start, below the railed rock, is usually dry in summer.
 
 ## Best months
 
@@ -37,7 +37,7 @@ The whole hill of Madhugiri is one rock, and its top is 3,935 feet above the sea
 
 ## Rope
 
-- Needed: Iron railings fixed on the steepest rock are what make it passable; above half way there are none.
+- Needed: Fixed iron railings are the support on the steepest rock. A visitor in 2017 and a guide revised in 2024 found some damaged, with only a rope tied on the hardest crossing. Above half way there are no railings.
 
 ## Guide
 
@@ -61,7 +61,7 @@ The whole hill of Madhugiri is one rock, and its top is 3,935 feet above the sea
 
 ## How to reach
 
-- By bus: State buses run regularly to Madhugiri from Majestic bus stand in Bengaluru.
+- By bus: State buses run to Madhugiri from Majestic bus stand in Bengaluru, but a guide revised in 2024 says direct ones are few.
 - By jeep: Taxis go to Madhugiri from Bengaluru airport.
 - By road: A good road leads from Bengaluru by way of Tumakuru to Madhugiri.
 
@@ -77,6 +77,10 @@ The whole hill of Madhugiri is one rock, and its top is 3,935 feet above the sea
 
 - Grade: hard
 
+### Madhugiri
+
+- Time shown: 1.5 to 3 hours, one way
+
 ## Photos
 
 - Madhugiri Hill Fort.jpg: The rock with the lower walls in front
@@ -84,7 +88,7 @@ The whole hill of Madhugiri is one rock, and its top is 3,935 feet above the sea
 - Madhugiri 1.JPG: Walls climbing the bare rock
   - Shows: Steep bare rock with a line of wall running up it to the top
 - Madhugiri Fort entrance at summit Karnataka.jpg: Gateway at the summit
-  - Shows: Low stone wall with a gateway in the middle, across a sheet of cracked rock
+  - Shows: High stone wall with square bastions and a small doorway, across a sheet of cracked rock
 - Madhugiri Fort top.jpg: Railings on the way up
   - Shows: Metal railings along a rock slope under dark clouds, the rocky top glowing in low sun
 

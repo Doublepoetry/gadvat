@@ -14,14 +14,15 @@
     },
     "km": 1.4,
     "climb": 423,
-    "min": 60,
-    "grade": "moderate",
+    "min": 150,
+    "grade": "hard",
     "roadNearTop": false,
     "profile": [ 945, 981, 993, 1016, 1043, 1066, 1119, 1145, 1165, 1190, 1217, 1234, 1259, 1320, 1338 ],
     "toTop": [
      [77.22277, 13.16978],
      [77.22334, 13.16952]
     ],
+    "timed": true,
     "bus": {
      "name": "Sompura Tumkur Road",
      "mr": null,

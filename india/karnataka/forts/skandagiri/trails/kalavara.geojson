@@ -14,10 +14,11 @@
     },
     "km": 1.7,
     "climb": 488,
-    "min": 70,
-    "grade": "moderate",
+    "min": 140,
+    "grade": "hard",
     "roadNearTop": false,
     "profile": [ 962, 966, 1005, 1025, 1060, 1073, 1104, 1124, 1151, 1177, 1208, 1241, 1299, 1324, 1381, 1413, 1433, 1446, 1446 ],
+    "timed": true,
     "bus": {
      "name": "Chikkaballapura",
      "mr": null,

@@ -1,6 +1,6 @@
 ---
 name: Aguada Fort
-also called: ['Fort Aguada', 'Upper Aguada', 'Lower Aguada', 'Sinquerim Fort']
+also called: ['Fort Aguada', 'Upper Aguada', 'Lower Aguada']
 type: Coastal Fort
 district: North Goa (Goa)
 region: Goa
@@ -17,14 +17,14 @@ Dutch blockades, ships from Lisbon, prisoners of Goa's freedom struggle
 
 ## History
 
-Ships coming in from Europe took on water at the springs of this hill, and the Portuguese word for a watering place gave the fort its name. In 1604 a Dutch fleet lay off the river mouth for a month without harm, which showed how weak the defences were, and a new fort was ordered. Its shore part was in use by 1606 and complete in 1612. Walls then spread round the peninsula for about 4.5 km, with 14 bastions, and a citadel went up on the hilltop, mostly done by 1635. Aguada was never taken; in 1741 it held out against the Bhonsles. The hilltop fort is a rough square of laterite walls behind a dry moat. A huge cistern lies in its yard, and the stone dug out for it went into the walls. The old lighthouse of 1864 stands here; a new one replaced it in 1976. Down by the water, the shore fort became Goa's main prison after 1961. It held prisoners until 2015, and in December 2021 it opened as a museum of the freedom struggle.
+Ships coming in from Europe took on water at the springs of this hill, and the Portuguese word for a watering place gave the fort its name. In 1604 a Dutch fleet lay off the river mouth for a month without harm, which showed how weak the defences were, and a new fort was ordered. Its shore part was in use by 1606 and complete in 1612. Walls then spread round the peninsula for about 4.5 km, with 14 bastions, and a citadel went up on the hilltop, mostly done by 1635. Aguada was never taken; in 1741 it held out against the Bhonsles. The hilltop fort is a rough square of laterite walls behind a dry moat. A huge cistern lies in its yard, and the stone dug out for it went into the walls. The old lighthouse of 1864 stands here; a new one replaced it in 1976. Down by the water, the shore fort became Goa's main prison after 1961. It held prisoners until 2015, and in December 2021 it was inaugurated as a museum of the freedom struggle.
 
 ## In short
 
 - Water: None on the fort, carry your own
 - Stay: Beach hotel in the lower walls
 - Rules and closures: Old lighthouse from outside only
-- How to reach: Bus to Candolim, then 3 km
+- How to reach: Bus to Candolim, then about 4 km
 
 ## Water
 
@@ -52,7 +52,7 @@ Ships coming in from Europe took on water at the springs of this hill, and the P
 
 ## How to reach
 
-- By bus: Take a bus to Mapusa, then another to Candolim; the hilltop fort is 3 km beyond the lower fort.
+- By bus: Take a bus to Mapusa, then another to Candolim; the hilltop fort is about 4 km from Candolim beach.
 - By road: Cars use a 4 km road from Sinquerim beach; walkers have a steep 2 km path.
 
 ## Railway station
@@ -61,7 +61,7 @@ Ships coming in from Europe took on water at the springs of this hill, and the P
 
 ## Airport
 
-- Mopa airport is about 35 km away and Dabolim airport 44 km.
+- Dabolim airport is 44 km away.
 
 ## Photos
 
@@ -73,14 +73,15 @@ Ships coming in from Europe took on water at the springs of this hill, and the P
   - Shows: A round stone bastion juts into the surf from a sandy beach, with palms behind and people on top
 - Old Central Jail Goa-1 012016.jpg: The shore fort from the water; it was the central jail until 2015
   - Shows: A long sea wall with low buildings at the foot of a green hill, seen across blue water
-- FortAquada5.jpg: Paved ground slopes to the cistern under the yard
-  - Shows: A broad paved yard with a raised platform and a small stone hatch, walls along the far edge
+- FortAquada5.jpg: The raised roof of the cistern under the yard
+  - Shows: A broad paved yard with a low platform dotted with square vents, a stone hut with a door, walls behind
 
 ## Where sources disagree
 
 - Rules and closures: Goa Tourism lists the fort as open daily from 9:30 am to 6 pm. A travel page citing an ASI ticket gives 6 am to 6 pm, with entry ending 30 minutes before sunset. Arrive well before sunset.
 - Rules and closures: Goa Diaries (2026) says the hilltop fort is free. Another page, checked in December 2026, says Indian adults pay Rs 20 online or Rs 25 at the counter. Carry small notes and photo ID.
 - Rules and closures: Jail museum in the lower fort: one page calls it free and open 10 am to 8 pm; Goa Diaries repeats 2023 reports of Rs 100 for Goans, Rs 200 for other Indians and Rs 400 for foreigners. Ask at the gate.
+- Airport: One travel page puts Mopa airport about 35 km from the fort by road; Goa Diaries says 48 km. Allow time for the longer distance.
 
 ## Not found yet
 

@@ -18,6 +18,10 @@ History:
     quote: 'eventually of little use for defending the Mandovi bar against incursions from Dutch vessels'
   - url: 'https://goa-tourism.com/fort/reis-magos-fort/'
     quote: 'initially used to house Viceroys and other dignitaries who were arriving from or departing to Portugal'
+  - url: 'https://archive.org/stream/historicalarch00fons/historicalarch00fons_djvu.txt'
+    quote: 'where the viceroys resided for a time on their arrival in India, previous to assuming charge of their office'
+  - url: 'https://www.thegoan.net/life-sunday/sentinels-of-colonial-era-goa%E2%80%99s-fortified-legacy/156110.html'
+    quote: 'A Franciscan college once stood adjoining it, accommodating newly arrived Portuguese viceroys before they assumed office'
   - url: 'https://goa-tourism.com/fort/reis-magos-fort/'
     quote: 'Boasting an arsenal of 33 cannons of various sizes'
   - url: 'https://web.archive.org/web/2023/https://hpip.org/en/Heritage/Details/1917'
@@ -34,13 +38,13 @@ Water / On top:
   - url: 'https://reismagosfortgoa.com/'
     checked: '2026-12-30'
 Rules and closures / Fee:
-  - url: 'https://goadiaries.in/goa-forts-timings-entry-fees/'
-    checked: '2026-12-30'
+  - url: 'https://reismagosfortgoa.com/'
+    checked: '2026-12-31'
 Rules and closures / Hours:
   - url: 'https://goa-tourism.com/fort/reis-magos-fort/'
-    checked: '2026-12-30'
-  - url: 'https://goadiaries.in/goa-forts-timings-entry-fees/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - url: 'https://reismagosfortgoa.com/'
+    checked: '2026-12-31'
 Rules and closures / Rule:
   - url: 'https://goadiaries.in/goa-forts-timings-entry-fees/'
     checked: '2026-12-30'
@@ -49,12 +53,32 @@ How to reach / By bus:
     checked: '2026-12-30'
 How to reach / By road:
   - url: 'https://www.trawell.in/goa/panjim/reis-magos-fort'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - url: 'https://reismagosfortgoa.com/'
+    checked: '2026-12-31'
+  - url: 'https://archive.org/stream/dli.csl.3386/3386_djvu.txt'
+    checked: '2026-12-31'
 Railway station:
   - url: 'https://www.trawell.in/goa/panjim/reis-magos-fort'
     checked: '2026-12-30'
 Airport:
   - url: 'https://reismagosfortgoa.com/'
     checked: '2026-12-30'
+Where sources disagree / Rules and closures:
+  - url: 'https://reismagosfortgoa.com/'
+    checked: '2026-12-31'
+  - url: 'https://goa-tourism.com/fort/reis-magos-fort/'
+    checked: '2026-12-31'
+  - url: 'https://goadiaries.in/goa-forts-timings-entry-fees/'
+    checked: '2026-12-31'
+  - url: 'https://www.triphippies.com/reis-magos-fort/'
+    checked: '2026-12-31'
+'Where sources disagree / Rules and closures (2)':
+  - url: 'https://reismagosfortgoa.com/'
+    checked: '2026-12-31'
+  - url: 'https://goadiaries.in/goa-forts-timings-entry-fees/'
+    checked: '2026-12-31'
+  - url: 'https://www.triphippies.com/reis-magos-fort/'
+    checked: '2026-12-31'
 place.yaml / summit:
   - note: "The highest ground within 250 m is in the woods above the fort; the pin, on the fort on imagery, is the top"

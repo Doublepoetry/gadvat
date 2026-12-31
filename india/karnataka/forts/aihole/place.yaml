@@ -5,3 +5,5 @@ kind: 'fort'
 notable: false
 locationAccuracy: 'close'
 wikipedia: 'https://en.wikipedia.org/wiki/Aihole'
+# OpenStreetMap maps the path and steps from the road north of the hill to the fort wall; without this the job drew a straight line
+keepRoutesAt: [[16.0186, 75.88468]]

@@ -8,3 +8,5 @@ wikidata: 'Q11917007'
 wikipedia: 'https://en.wikipedia.org/wiki/Devarayanadurga'
 commons: 'Devarayanadurga'
 summit: 'pin'
+# OpenStreetMap maps the temple steps from the bend in the road; without this the job drew a straight line
+keepRoutesAt: [[13.37771, 77.21298]]

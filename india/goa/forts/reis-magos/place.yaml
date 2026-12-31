@@ -8,5 +8,7 @@ wikidata: 'Q10283654'
 wikipedia: 'https://en.wikipedia.org/wiki/Reis_Magos'
 commons: 'Fort Reis Magos (Goa)'
 summit: 'pin'
+# OpenStreetMap maps the paved ramp from the road by the church to the fort gate; without this the job drew a straight line
+keepRoutesAt: [[15.49731, 73.80906]]
 plan:
   outline: 'way/194550880'

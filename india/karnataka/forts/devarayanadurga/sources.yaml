@@ -1,11 +1,15 @@
 # Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
 # With a day: a page the line stands on. Without one: a note on how we settled it.
 built:
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.281494/2015.281494.History-Of_djvu.txt'
+    quote: 'In January 1676, Chikkadevaraja came into possession of Jadakana-durga from Narasappa Wodeyar, after a tough siege'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
     quote: 'after its capture in 1696 by tbe Mysore king Chikka-Deva-Eaja-Wodeyar. He erected the existing fortifications'
 History:
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
     quote: 'originally known as Anebiddasari or “the precipice where the elephant fell,” then as Jadakanadurga, after a chief named'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.281494/2015.281494.History-Of_djvu.txt'
+    quote: 'In January 1676, Chikkadevaraja came into possession of Jadakana-durga from Narasappa Wodeyar, after a tough siege'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
     quote: 'after its capture in 1696 by tbe Mysore king Chikka-Deva-Eaja-Wodeyar. He erected the existing fortifications'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
@@ -16,8 +20,10 @@ History:
     quote: 'the enclosure and tower were repaired in 1858 by the Mysore king'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
     quote: 'There are also remains of dwelling houses and offices which once stood here. On the third elevation stands, facing east, a temple of Lakshminarasimha'
-  - url: 'https://www.trayaan.com/2020/10/devarayanadurga-namada-chilume-tumkur-bangalore-road-trip.html'
-    quote: 'I could see some remnants and ruins of the fort walls here, but there I didn''t see much signs of a fort visible at the top'
+  - url: 'https://karnatakatravel.blogspot.com/2015/08/sunset-at-devarayanadurga.html'
+    quote: 'Two bastions flank the gateway to the fort'
+  - url: 'https://karnatakatravel.blogspot.com/2015/08/sunset-at-devarayanadurga.html'
+    quote: 'Another gateway just before the temple gates'
   - url: 'https://www.trayaan.com/2020/10/devarayanadurga-namada-chilume-tumkur-bangalore-road-trip.html'
     quote: 'You can see the remnants of a fort''s wall and entranceway here'
   - url: 'https://twinsontoes.com/dd-hills-or-devarayanadurga-from-bangalore/'
@@ -33,10 +39,7 @@ Rules and closures / Fee (2):
     checked: '2026-12-30'
 Rules and closures / Closure:
   - url: 'https://twinsontoes.com/dd-hills-or-devarayanadurga-from-bangalore/'
-    checked: '2026-12-30'
-Rules and closures / Hours:
-  - url: 'https://twinsontoes.com/dd-hills-or-devarayanadurga-from-bangalore/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
 Food / At the base:
   - url: 'https://twinsontoes.com/dd-hills-or-devarayanadurga-from-bangalore/'
     checked: '2026-12-30'
@@ -71,8 +74,25 @@ Mobile signal:
     checked: '2026-12-30'
 Other walking times / Time in the sources:
   - url: 'https://twinsontoes.com/dd-hills-or-devarayanadurga-from-bangalore/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+'Other walking times / Time in the sources (2)':
+  - url: 'https://www.trayaan.com/2020/10/devarayanadurga-namada-chilume-tumkur-bangalore-road-trip.html'
+    checked: '2026-12-31'
 Where sources disagree / Rules and closures:
+  - url: 'https://www.treksandtrails.in/treks/devarayanadurga/'
+    checked: '2026-12-31'
+  - url: 'https://greenminute.in/2026/05/12/karnataka-suspends-all-trekking-trail-activities-in-forest-areas-with-wildlife/'
+    checked: '2026-12-31'
+'Where sources disagree / Rules and closures (2)':
+  - url: 'https://twinsontoes.com/dd-hills-or-devarayanadurga-from-bangalore/'
+    checked: '2026-12-31'
+  - url: 'https://www.trayaan.com/2020/10/devarayanadurga-namada-chilume-tumkur-bangalore-road-trip.html'
+    checked: '2026-12-31'
+  - url: 'https://traveltwosome.com/sunrise-at-devarayanadurga-a-blissful-experience/'
+    checked: '2026-12-31'
+  - url: 'https://karnatakatourism.org/en/attractions/devarayanadurga-trek/'
+    checked: '2026-12-31'
+'Where sources disagree / Rules and closures (3)':
   - url: 'https://karnatakatourism.org/en/experiences/trekking-to-devarayanadurga/'
     checked: '2026-12-30'
   - url: 'https://www.treksandtrails.in/treks/devarayanadurga/'

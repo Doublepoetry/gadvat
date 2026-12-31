@@ -15,7 +15,13 @@ History:
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
     quote: 'Madhava Rao, and after a like period retaken by Tipu'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
-    quote: 'dated in 1766, the hill is called Chandrayadurga'
+    quote: 'situated midway between Koratagere and Madhugiri'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'pradhan. In the latter, dated in 1766, the hill is called Chandrayadurga'
+  - url: 'https://www.teamgsquare.com/2010/10/channarayana-durga-fort-best-day.html'
+    quote: 'There is an inscription on the entrance of the fort in Marathi'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'as also a fine semi-circular done with clear water'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
     quote: 'There are several gates leading to the higher elevation, which is also fortified with brick walls raised over stone walls'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
@@ -32,8 +38,12 @@ History:
   - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
     checked: '2026-12-30'
 'Water / On top, none':
-  - url: 'https://www.trawell.in/karnataka/bangalore/channarayana-durga'
-    checked: '2026-12-30'
+  - url: 'https://www.treksandtrails.in/treks/channarayana-durga/'
+    checked: '2026-12-31'
+  - url: 'https://www.teamgsquare.com/2010/10/channarayana-durga-fort-best-day.html'
+    checked: '2026-12-31'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    checked: '2026-12-31'
 Best months:
   - url: 'https://www.karnataka.com/madhugiri/channarayana-durga/'
     checked: '2026-12-30'
@@ -47,7 +57,7 @@ Rules and closures / Fee:
     checked: '2026-12-30'
 Rules and closures / Permit:
   - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
 Rules and closures / Hours:
   - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
     checked: '2026-12-30'
@@ -91,8 +101,16 @@ Ways up / Grade:
     quote: 'This stairway is really steep, steps are short, had to place my feet side diagonally.'
   - site: twinsontoes.com
     quote: 'The initial climb is very steep, with an inclination of approximately 70° on the slippery granite.'
-Other walking times / Time in the sources:
+Ways up / Channarayanadurga / Time shown:
   - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
   - url: 'https://www.theloapers.com/2025/10/211-channarayana-durga-21102025.html'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - note: 'one guide gives 2 hours up; a visitor in October 2025 took about an hour from the foot'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.treksandtrails.in/treks/channarayana-durga/'
+    checked: '2026-12-31'
+  - url: 'https://greenminute.in/2026/05/12/karnataka-suspends-all-trekking-trail-activities-in-forest-areas-with-wildlife/'
+    checked: '2026-12-31'
+  - url: 'https://www.treksandtrails.in/treks/devarayanadurga/'
+    checked: '2026-12-31'

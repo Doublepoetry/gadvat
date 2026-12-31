@@ -65,7 +65,9 @@ Stay / At the base:
     checked: '2026-12-30'
 How to reach / By bus:
   - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aguada-fort'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - url: 'https://goadiaries.in/fort-aguada-timings-entry-fee/'
+    checked: '2026-12-31'
 How to reach / By road:
   - url: 'https://goa-tourism.com/fort/fort-aguada/'
     checked: '2026-12-30'
@@ -74,7 +76,9 @@ Railway station:
     checked: '2026-12-30'
 Airport:
   - url: 'https://suzutravels.com/fort-aguada/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - url: 'https://goadiaries.in/fort-aguada-timings-entry-fee/'
+    checked: '2026-12-31'
 Where sources disagree / Rules and closures:
   - url: 'https://goa-tourism.com/fort/fort-aguada/'
     checked: '2026-12-30'
@@ -90,3 +94,8 @@ Where sources disagree / Rules and closures (3):
     checked: '2026-12-30'
   - url: 'https://goadiaries.in/fort-aguada-timings-entry-fee/'
     checked: '2026-12-30'
+Where sources disagree / Airport:
+  - url: 'https://suzutravels.com/fort-aguada/'
+    checked: '2026-12-31'
+  - url: 'https://goadiaries.in/fort-aguada-timings-entry-fee/'
+    checked: '2026-12-31'

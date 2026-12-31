@@ -54,9 +54,26 @@
    "ele": 481,
    "match": "pin"
   },
-  "ways": [
-   "kalaburagi"
-  ],
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Kalaburagi",
+    "mr": "गुलबर्गा",
+    "ll": [76.83342, 17.331],
+    "ele": 457
+   },
+   "at": [76.83073, 17.34262],
+   "bus": {
+    "name": "Government Hospital - Sedam Road",
+    "mr": null,
+    "km": 0.2
+   },
+   "rail": {
+    "name": "Kalaburagi Junction",
+    "mr": null,
+    "km": 2
+   }
+  },
   "flags": []
  },
  "address": {

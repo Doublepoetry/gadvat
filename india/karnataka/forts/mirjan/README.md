@@ -17,7 +17,7 @@ Rani Chennabhairadevi, the 'pepper queen'; Sharif-ul-Mulk
 
 ## History
 
-Mirjan Fort guarded a river port on the Aghanashini, from where pepper and other forest goods went overseas. Who built it is not settled. Many accounts name Chennabhairadevi, the 16th-century queen of Gersoppa whom the Portuguese called the pepper queen. A booklet of the Archaeological Survey credits Sharif-ul-Mulk instead, who held Ponda for the Sultan of Bijapur from 1608 to 1640. The Keladi queen Chennamma extended her rule up to Mirjan in 1676, and the Marathas seized the fort in 1757. Under Hyder Ali an officer was in charge here; his clay seals carry a date matching 1769-70. British troops captured the place in 1783-84. The fort covers about 10 acres on a low mound. Its walls are of red laterite, with sloping round bastions, holes for guns and a moat outside. There are four entrances; the northern one is the largest. Digging around the year 2000 uncovered a large U-shaped hall, a kitchen with charred pepper and rice, cannonballs, Chinese porcelain and a Portuguese gold coin of 1652. Inside you find foundations, deep wells with steps, hidden passages and old stone images under a tree. Damaged walls have been repaired with dressed laterite.
+Mirjan Fort guarded a river port on the Aghanashini, from where pepper and other forest goods went overseas. Who built it is not settled. Many accounts name Chennabhairadevi, the 16th-century queen of Gersoppa whom the Portuguese called the pepper queen. A booklet of the Archaeological Survey credits Sharif-ul-Mulk instead, who held Ponda for the Sultan of Bijapur from 1608 to 1640. By the 1670s it belonged to the Keladi rulers of Bednur, handed to them by its own governor, and the Marathas seized it in 1757. Under Hyder Ali an officer was in charge here; his clay seals carry a date matching 1769-70. British troops captured the place in 1783. The fort covers 11.8 acres on a low mound. Its walls are of red laterite, with sloping round bastions, holes for guns and a moat outside. There are four entrances; the northern one is the largest. Digging around the year 2000 uncovered a large U-shaped hall, a kitchen with charred pepper and rice, cannonballs, Chinese porcelain and a Portuguese gold coin of 1652. Inside you find foundations, deep wells with steps, hidden passages and old stone images under a tree. Damaged walls have been repaired with dressed laterite.
 
 ## In short
 
@@ -60,14 +60,14 @@ Mirjan Fort guarded a river port on the Aghanashini, from where pepper and other
 
 - Mirjan fort 3.jpg: Bastion covered in monsoon grass
   - Shows: Round laterite bastion with sloping mossy sides, green lawn around it
-- Front e view of Mirjan fort1.jpg: Front wall and entrance side
-  - Shows: Long laterite wall with small battlements behind an open yard with trees
+- Front e view of Mirjan fort1.jpg: The front wall
+  - Shows: Long laterite wall with small battlements behind an open yard with one tree
 - Another deep well in Mirjan fort.jpg: One of the deep round wells
-  - Shows: Round well cut deep into red laterite, a walled opening on its side and green water below
+  - Shows: Deep round well lined with rows of laterite blocks, an arched opening on its side and green water below
 - Mirjan fort, Kumta.jpg: Rows of stone plinths inside
   - Shows: Low mossy laterite plinths in rows on grass, with the fort wall behind
 - Mirjan-Fort.jpg: The inside of the fort in August
-  - Shows: Wide view over green ground with ruined walls and round wells under a cloudy sky
+  - Shows: Wide view over green ground with ruined walls, a round well and a square-cornered pit under a blue sky with clouds
 
 ## Where sources disagree
 

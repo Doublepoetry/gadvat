@@ -5,7 +5,7 @@ built:
     quote: 'sent a force to reduce Nandidmg, Kalavaradrug, Gudi- banda, Itikaldrug and Kotikonda'
 History:
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
-    quote: 'height to the north of Nandidrug, from which it is 6 miles distant, forming part of the same range. The summit, 4,749 feet above the sea, was formerly fortified'
+    quote: 'height to the north of Nandidrug, from which it is 6 miles distant, forming part of the same range. The summit, 4,749 feet above the sea, was formerly fortified and directly commanded the town of Chik-Ballapur'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
     quote: 'is said to have its source in this hill. The fort was taken by the British in 1791 and has been dismantled'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
@@ -20,12 +20,20 @@ History:
     quote: 'Tucked within the fort ruins at the summit is a small, ancient Shiva temple'
   - url: 'https://www.trawell.in/karnataka/bangalore/skandagiri-kalavara-durga'
     quote: 'There are six series of stonewalls protecting an abandoned ancient temple on the hilltop'
+  - url: 'https://travelsa.ai/destinations/chikkaballapur/things-to-do/skandagiri-trek'
+    quote: 'near the top you often come out above it, with the cloud lying below you'
+  - url: 'https://karnatakatourism.org/en/experiences/skandagiri-trek/'
+    quote: 'Skandagiri is a protected forest area managed by the Karnataka Forest Department'
 Water / At the base:
   - url: 'https://twinsontoes.com/skandagiri-hiking-guide/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - url: 'https://travelsa.ai/destinations/chikkaballapur/things-to-do/skandagiri-trek'
+    checked: '2026-12-31'
 'Water / On top, none':
   - url: 'https://twinsontoes.com/skandagiri-hiking-guide/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - url: 'https://travelsa.ai/destinations/chikkaballapur/things-to-do/skandagiri-trek'
+    checked: '2026-12-31'
 Best months:
   - url: 'https://karnatakatourism.org/en/experiences/skandagiri-trek/'
     checked: '2026-12-30'
@@ -39,11 +47,10 @@ Rules and closures / Permit:
   - url: 'https://karnatakatourism.org/en/experiences/skandagiri-trek/'
     checked: '2026-12-30'
 Rules and closures / Closure:
+  - url: 'https://www.deccanherald.com/india/karnataka/prior-permission-mandatory-for-dj-at-resorts-homestays-sp-4271701'
+    checked: '2026-12-31'
   - url: 'https://aranyavihaara.karnataka.gov.in/'
-    checked: '2026-12-30'
-Rules and closures / Closure (2):
-  - url: 'https://pravasiprapancha.com/news/trekking-resumes-at-skandagiri-and-kaivara-after-6-months-3948.html'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
 Rules and closures / Rule:
   - url: 'https://karnatakatourism.org/en/experiences/skandagiri-trek/'
     checked: '2026-12-30'
@@ -58,16 +65,22 @@ Food / At the base:
     checked: '2026-12-30'
 'Food / On top, none':
   - url: 'https://twinsontoes.com/skandagiri-hiking-guide/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - url: 'https://travelsa.ai/destinations/chikkaballapur/things-to-do/skandagiri-trek'
+    checked: '2026-12-31'
 Stay / At the base:
   - url: 'https://karnatakatourism.org/en/experiences/skandagiri-trek/'
     checked: '2026-12-30'
 'Stay / On top, none':
   - url: 'https://twinsontoes.com/skandagiri-hiking-guide/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - url: 'https://karnatakatourism.org/en/experiences/skandagiri-trek/'
+    checked: '2026-12-31'
 How to reach / By bus:
-  - url: 'https://twinsontoes.com/skandagiri-hiking-guide/'
-    checked: '2026-12-30'
+  - url: 'https://travelsa.ai/destinations/chikkaballapur/things-to-do/skandagiri-trek'
+    checked: '2026-12-31'
+  - url: 'https://www.escape2explore.com/blog/trekking/the-ancient-secrets-of-skandagiri-hill/486'
+    checked: '2026-12-31'
 How to reach / By jeep:
   - url: 'https://twinsontoes.com/skandagiri-hiking-guide/'
     checked: '2026-12-30'
@@ -78,11 +91,35 @@ Railway station:
   - url: 'https://karnatakatourism.org/en/experiences/skandagiri-trek/'
     checked: '2026-12-30'
 Mobile signal:
-  - url: 'https://twinsontoes.com/skandagiri-hiking-guide/'
-    checked: '2026-12-30'
-Other walking times / Time in the sources:
+  - url: 'https://travelsa.ai/destinations/chikkaballapur/things-to-do/skandagiri-trek'
+    checked: '2026-12-31'
+  - url: 'https://www.wanderophile.com/treks/skandagiri-trek'
+    checked: '2026-12-31'
+Ways up / Grade:
+  - url: 'https://travelsa.ai/destinations/chikkaballapur/things-to-do/skandagiri-trek'
+    checked: '2026-12-31'
+    quote: 'Near the top, a narrow ledge has a drop on one side. One steep rock face needs your hands as well as your feet.'
   - url: 'https://karnatakatourism.org/en/experiences/skandagiri-trek/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+    quote: 'steep rock scrambles, narrow ledges, and sections where you will need hands as well as feet'
+  - url: 'https://www.wanderophile.com/treks/skandagiri-trek'
+    checked: '2026-12-31'
+    quote: 'That stretch has loose rock, a narrow ledge with a long drop on one side, and a short, steep rock face near the summit.'
+  - note: 'The one way up has a narrow ledge above a drop and a rock face that needs the hands, so a slip could be a long fall. The pages call the trek moderate; hard is our own grade'
+Ways up / Kalavara / Time shown:
+  - url: 'https://karnatakatourism.org/en/experiences/skandagiri-trek/'
+    checked: '2026-12-31'
+    quote: 'The ascent typically takes 2–2.5 hours, and the descent 1.5–2 hours'
+  - url: 'https://travelsa.ai/destinations/chikkaballapur/things-to-do/skandagiri-trek'
+    checked: '2026-12-31'
+    quote: 'about 3 km each way, 6 km there and back, about 2 hours up'
+Ways up / Kalavara / Time in the sources:
+  - url: 'https://karnatakatourism.org/en/experiences/skandagiri-trek/'
+    checked: '2026-12-31'
+  - url: 'https://travelsa.ai/destinations/chikkaballapur/things-to-do/skandagiri-trek'
+    checked: '2026-12-31'
+  - url: 'https://www.wanderophile.com/treks/skandagiri-trek'
+    checked: '2026-12-31'
 Where sources disagree / Rules and closures:
   - url: 'https://karnatakatourism.org/en/experiences/skandagiri-trek/'
     checked: '2026-12-30'

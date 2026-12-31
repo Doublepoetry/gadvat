@@ -14,10 +14,11 @@
     },
     "km": 1.6,
     "climb": 289,
-    "min": 50,
-    "grade": "moderate",
+    "min": 120,
+    "grade": "hard",
     "roadNearTop": false,
     "profile": [ 828, 846, 851, 858, 868, 866, 882, 902, 922, 960, 999, 1047, 1080, 1098, 1134, 1128, 1141 ],
+    "timed": true,
     "bus": {
      "name": "KEB Circle",
      "mr": null,

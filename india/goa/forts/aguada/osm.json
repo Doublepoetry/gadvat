@@ -39,9 +39,26 @@
    "ele": 76,
    "match": "pin"
   },
-  "ways": [
-   "sinquerim"
-  ],
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Sinquerim",
+    "mr": null,
+    "ll": [73.77098, 15.49996],
+    "ele": 15
+   },
+   "at": [73.7736, 15.49314],
+   "bus": {
+    "name": "Kala Academy",
+    "mr": null,
+    "km": 5.1
+   },
+   "rail": {
+    "name": "Dabolim",
+    "mr": null,
+    "km": 15.2
+   }
+  },
   "flags": []
  },
  "address": {

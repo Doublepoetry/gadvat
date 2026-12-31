@@ -14,14 +14,15 @@
     },
     "km": 1,
     "climb": 270,
-    "min": 40,
-    "grade": "moderate",
+    "min": 90,
+    "grade": "hard",
     "roadNearTop": false,
     "profile": [ 853, 887, 901, 927, 968, 1005, 1033, 1054, 1076, 1102, 1123 ],
     "toTop": [
      [77.20873, 13.5969],
      [77.20839, 13.59774]
     ],
+    "timed": true,
     "bus": {
      "name": "VAJRADAHALLI",
      "mr": null,

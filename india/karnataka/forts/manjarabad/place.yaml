@@ -7,5 +7,7 @@ locationAccuracy: 'close'
 wikidata: 'Q24951959'
 wikipedia: 'https://en.wikipedia.org/wiki/Manjarabad_Fort'
 commons: 'Manjarabad Fort'
+# OpenStreetMap maps the way from the highway to the fort gate; without this the job drew a straight line
+keepRoutesAt: [[12.91936, 75.75805]]
 plan:
   outline: 'way/186011857'

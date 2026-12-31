@@ -14,10 +14,11 @@
     },
     "km": 2.1,
     "climb": 227,
-    "min": 50,
-    "grade": "moderate",
+    "min": 100,
+    "grade": "hard",
     "roadNearTop": false,
     "profile": [ 695, 698, 700, 699, 702, 718, 725, 738, 747, 760, 781, 791, 803, 818, 840, 845, 857, 868, 882, 891, 919, 921, 922 ],
+    "timed": true,
     "bus": {
      "name": "Ranjada Katte",
      "mr": null,

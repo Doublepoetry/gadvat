@@ -8,5 +8,7 @@ wikidata: 'Q6873592'
 wikipedia: 'https://en.wikipedia.org/wiki/Mirjan_Fort'
 commons: 'Mirjan Fort'
 startNames: [['Mirjana', 'Mirjan', 'मिर्जान']]
+# OpenStreetMap maps the path from the road on the east side through the gate; without this the job drew a straight line
+keepRoutesAt: [[14.48934, 74.41857]]
 plan:
   outline: 'way/394975110'

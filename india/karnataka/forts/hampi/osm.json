@@ -61,13 +61,30 @@
  },
  "trail": {
   "top": {
-   "ll": [76.48231, 15.31392],
-   "ele": 475,
+   "ll": [76.48037, 15.31281],
+   "ele": 459,
    "match": "pin"
   },
-  "ways": [
-   "kamalapura"
-  ],
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Kamalapura",
+    "mr": null,
+    "ll": [76.47562, 15.30447],
+    "ele": 460
+   },
+   "at": [76.48009, 15.31293],
+   "bus": {
+    "name": "Kamalapura Bus Stand",
+    "mr": null,
+    "km": 0.2
+   },
+   "rail": {
+    "name": "Kariganuru",
+    "mr": null,
+    "km": 7.4
+   }
+  },
   "flags": []
  },
  "address": {

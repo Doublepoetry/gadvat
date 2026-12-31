@@ -1,6 +1,6 @@
 ---
 name: Kalaburagi Fort
-also called: ['ಕಲ್ಬುರ್ಗಿ ಕೋಟೆ', 'Gulbarga Fort', 'Bahmani Fort']
+also called: ['ಕಲಬುರಗಿ ಕೋಟೆ', 'Gulbarga Fort', 'Bahmani Fort']
 type: Land Fort
 district: Kalaburagi
 region: North Karnataka
@@ -13,11 +13,11 @@ Double walls, a moat, a cannon tower and a fully roofed mosque
 
 ## Associated with
 
-First capital of the Bahmani sultans, 1347 to 1424
+First capital of the Bahmani sultans, from 1347 to the 1420s
 
 ## History
 
-This is a fort on level ground in Kalaburagi, the city long known as Gulbarga. An earlier fort here is said to have been the work of a Raja Gulchand. In 1347 Alauddin Hasan Bahman Shah broke with the Delhi Sultanate, founded the Bahmani kingdom and chose this place as his capital, with far stronger walls. The court stayed until 1424, when it moved to Bidar. The Adil Shahis of Vijayapura held the fort later, the Mughal emperor Aurangzeb captured it in 1687, and from 1724 it belonged to the Nizam's Hyderabad. Two rings of walls, the inner one higher, stand behind a moat and carry 15 bastions. Several old guns are still in place, one of them remarkably long. In the centre rises the Bala Hisar, a massive tower with three cannons on top and a wide view of the city. The palaces lie in ruins, but the Jami Masjid of 1367 is well kept. It has no open courtyard; five large domes and dozens of small ones cover the whole mosque. Families still live within the walls, and the High Court is hearing a case about moving them elsewhere.
+This is a fort on level ground in Kalaburagi, the city long known as Gulbarga. An earlier fort here is said to have been the work of a Raja Gulchand. In 1347 Alauddin Hasan Bahman Shah broke with the Delhi Sultanate, founded the Bahmani kingdom and chose this place as his capital, with far stronger walls. The court stayed until the 1420s, when it moved to Bidar. The Adil Shahis of Vijayapura held the fort later, the Mughal emperor Aurangzeb captured it in 1687, and from 1724 it belonged to the Nizam's Hyderabad. Two rings of walls, the inner one higher, stand behind a moat and carry 15 bastions. Several old guns are still in place, one of them remarkably long. In the centre rises the Bala Hisar, a massive tower with three cannons on top and a wide view of the city. The palaces lie in ruins, but the Jami Masjid of 1367 is well kept. It has no open courtyard; five large domes and dozens of small ones cover the whole mosque. Families still live within the walls, and the High Court is hearing a case about moving them elsewhere.
 
 ## In short
 
@@ -48,7 +48,7 @@ This is a fort on level ground in Kalaburagi, the city long known as Gulbarga. A
 
 ## Airport
 
-- Kalaburagi has its own airport, 15 km from the city centre.
+- Kalaburagi airport is 12 to 15 km from the city centre. Its Bengaluru flights stopped in October 2025 and were to restart on 10 June 2026: check before you plan.
 
 ## Photos
 
@@ -59,7 +59,7 @@ This is a fort on level ground in Kalaburagi, the city long known as Gulbarga. A
 - Fort Wall of Gulbarga Fort.jpg: Walls and a round bastion
   - Shows: Double line of stone walls leading to a round bastion, the city behind
 - Gulbarga Jama Mosque in Kalaburgi, Karnataka 13.jpg: The mosque inside the fort
-  - Shows: Long low mosque with a large dome and many small ones, seen across grass
+  - Shows: Long low mosque with an arcade and two large domes, seen across grass
 - Cannon-I at Balahisar of Gulbarga fort.jpg: Cannon on top of the Bala Hisar
   - Shows: Long iron cannon lying across a round stone pit on a tower roof
 

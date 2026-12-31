@@ -7,5 +7,7 @@ locationAccuracy: 'close'
 wikidata: 'Q5015741'
 wikipedia: 'https://en.wikipedia.org/wiki/Cabo_de_Rama_Fort'
 commons: 'Cabo de Rama'
+# OpenStreetMap maps the walk from the road end through the gate and across the fort; without this the job drew a straight line
+keepRoutesAt: [[15.0889, 73.92191]]
 plan:
   outline: 'way/265848074'

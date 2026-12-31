@@ -36,9 +36,6 @@ Rules and closures / Fee:
 Rules and closures / Fee (2):
   - url: 'https://asi.nic.in/pages/WorldHeritageHampi'
     checked: '2026-12-30'
-Rules and closures / Hours:
-  - url: 'https://asi.nic.in/pages/WorldHeritageHampi'
-    checked: '2026-12-30'
 Food / At the base:
   - url: 'https://en.wikivoyage.org/wiki/Hampi'
     checked: '2026-12-30'
@@ -47,7 +44,9 @@ Stay / At the base:
     checked: '2026-12-30'
 How to reach / By bus:
   - url: 'https://en.wikivoyage.org/wiki/Hampi'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - url: 'https://explorekarnataka.in/hampi-trip-cost/'
+    checked: '2026-12-31'
 How to reach / By road:
   - url: 'https://hampi.in/talarigatta-gate'
     checked: '2026-12-30'
@@ -59,3 +58,12 @@ Railway station:
 Airport:
   - url: 'https://en.wikivoyage.org/wiki/Hampi'
     checked: '2026-12-30'
+Where sources disagree / Rules and closures:
+  - url: 'https://asi.nic.in/pages/WorldHeritageHampi'
+    checked: '2026-12-31'
+  - url: 'https://explorekarnataka.in/hampi-trip-cost/'
+    checked: '2026-12-31'
+  - url: 'https://www.tripplusone.com/itinerary/hampi'
+    checked: '2026-12-31'
+  - url: 'https://hampi.in/vittala-temple'
+    checked: '2026-12-31'

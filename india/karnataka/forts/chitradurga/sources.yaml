@@ -3,6 +3,10 @@
 built:
   - url: 'https://en.wikipedia.org/wiki/Chitradurga_Fort'
     quote: 'were most responsible for the expansion of the fort between the 15th and 18th centuries'
+  - url: 'https://barry-lewis.com/research/chitradurga/'
+    quote: 'most of the standing walls and gateways were constructed by the Chitradurga nayakas and Tipu Sultan'
+  - url: 'https://archive.org/download/in.ernet.dli.2015.206998/2015.206998.The-Imperial_djvu.txt'
+    quote: 'fortifications and batteries were erected at the end of the eighteenth century under Haidar and Tipu'
 History:
   - url: 'https://www.trawell.in/karnataka/chitradurga/chitradurga-fort'
     quote: 'spans 1500 acres across a series of seven granite hills'
@@ -12,12 +16,20 @@ History:
     quote: 'A number of inscriptions of the Chalukyas , the Hoysalas and the Vijayanagar kings have been found in and around the fort'
   - url: 'https://en.wikipedia.org/wiki/Chitradurga_Fort'
     quote: 'The fort was built in stages between the 11th and 13th centuries'
+  - url: 'https://barry-lewis.com/research/chitradurga/'
+    quote: 'most of the standing walls and gateways were constructed by the Chitradurga nayakas and Tipu Sultan'
+  - url: 'https://archive.org/download/in.ernet.dli.2015.206998/2015.206998.The-Imperial_djvu.txt'
+    quote: 'fortifications and batteries were erected at the end of the eighteenth century under Haidar and Tipu'
   - url: 'https://en.wikipedia.org/wiki/Chitradurga_Fort'
     quote: 'under their control as their feudatory until their dynastic reign ended in 1565 A.D. Thereafter, the Nayakas of Chitradurga took independent control'
   - url: 'https://en.wikipedia.org/wiki/Chitradurga_Fort'
-    quote: 'who ruled from 1689 until 1722, is regarded as the greatest of the Nayaka rulers famed for building forts, palaces, tanks, and temples, including several gateways and bastions'
-  - url: 'https://en.wikipedia.org/wiki/Chitradurga_Fort'
-    quote: 'Hyder Ali attacked the Chitradurga Fort the first time in 1760, the second time in 1770, and the third time successfully in 1779'
+    quote: 'is regarded as the greatest of the Nayaka rulers famed for building forts, palaces, tanks, and temples, including several gateways and bastions'
+  - url: 'https://en.wikipedia.org/wiki/Nayakas_of_Chitradurga'
+    quote: 'From 1689 to 1721, Bharamappa Nayaka of Bilichodu rose to prominence'
+  - url: 'https://barry-lewis.com/research/chitradurga/'
+    quote: 'He succeeded to the Chitradurga throne in 1721'
+  - url: 'https://barry-lewis.com/research/chitradurga/'
+    quote: 'After three sharp clashes with Chitradurga in the 1760s and 1770s, Haidar Ali finally took the fort in 1779'
   - url: 'https://en.wikipedia.org/wiki/Chitradurga_Fort'
     quote: 'Between 1799 and 1809, the British garrisoned their troops in the fort'
   - url: 'https://www.trawell.in/karnataka/chitradurga/chitradurga-fort'
@@ -44,7 +56,9 @@ Rules and closures / Fee (2):
     checked: '2026-12-30'
 Rules and closures / Rule:
   - url: 'https://www.deccanherald.com/india/karnataka/visitors-to-c-durga-fort-find-digital-hurdle-difficult-to-breach-3651228'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - url: 'https://www.district.in/events/chitradurga-fort-buy-tickets'
+    checked: '2026-12-31'
 Food / At the base:
   - url: 'https://revolvingcompass.com/day-trip-to-chitradurga-fort-from-bangalore-karnataka/'
     checked: '2026-12-30'
@@ -56,16 +70,30 @@ How to reach / By bus:
     checked: '2026-12-30'
 How to reach / By road:
   - url: 'https://revolvingcompass.com/day-trip-to-chitradurga-fort-from-bangalore-karnataka/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - url: 'https://www.district.in/events/chitradurga-fort-buy-tickets'
+    checked: '2026-12-31'
 Railway station:
   - url: 'https://www.trawell.in/karnataka/chitradurga/chitradurga-fort'
     checked: '2026-12-30'
 Airport:
   - url: 'https://www.karnataka.com/chitradurga/about-chitradurga/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - url: 'https://karnatakatourism.org/en/attractions/chitradurga-fort/'
+    checked: '2026-12-31'
+  - url: 'https://en.wikipedia.org/wiki/Shivamogga_Airport'
+    checked: '2026-12-31'
+Mobile signal:
+  - url: 'https://www.deccanherald.com/india/karnataka/visitors-to-c-durga-fort-find-digital-hurdle-difficult-to-breach-3651228'
+    checked: '2026-12-31'
 Other walking times / Time in the sources:
   - url: 'https://revolvingcompass.com/day-trip-to-chitradurga-fort-from-bangalore-karnataka/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+Other walking times / Time in the sources (2):
+  - url: 'https://revolvingcompass.com/day-trip-to-chitradurga-fort-from-bangalore-karnataka/'
+    checked: '2026-12-31'
+  - url: 'https://solopassport.com/chitradurga-fort/'
+    checked: '2026-12-31'
 Where sources disagree / Rules and closures:
   - url: 'https://www.district.in/events/chitradurga-fort-buy-tickets'
     checked: '2026-12-30'
@@ -75,9 +103,11 @@ Where sources disagree / Rules and closures:
     checked: '2026-12-30'
 Where sources disagree / Water:
   - url: 'https://revolvingcompass.com/day-trip-to-chitradurga-fort-from-bangalore-karnataka/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - url: 'https://www.district.in/events/chitradurga-fort-buy-tickets'
+    checked: '2026-12-31'
   - url: 'https://solopassport.com/chitradurga-fort/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
 Where sources disagree / Food:
   - url: 'https://revolvingcompass.com/day-trip-to-chitradurga-fort-from-bangalore-karnataka/'
     checked: '2026-12-30'

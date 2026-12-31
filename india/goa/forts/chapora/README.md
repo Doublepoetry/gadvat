@@ -17,13 +17,13 @@ Adil Shahis, Sambhaji, Bhonsles of Sawantwadi, a 2001 film
 
 ## History
 
-The hill above the Chapora river was a frontier post. The sultans of Bijapur kept an outpost here, and the name is said to come from Shahapura, the Shah's town. The Portuguese held the Bardez district from 1543, but the Marathas under Sambhaji took the fort in the 1680s. After winning the land back, the Portuguese began the present fort in 1717, under Viceroy Count of Ericeira, and finished it in the early 1720s. It watched the river mouth and the border, because Pernem on the far bank belonged to Sawantwadi. The Bhonsles captured it in 1739, and by 1741 the Portuguese had it back. Once Pernem too was theirs, the border moved north and the fort lost its purpose. The laterite walls bend with the edge of the hill, with bastions at uneven distances, round turrets and a small, plain main gate. Inside, almost nothing is left of the barracks or of Saint Anthony's church. You can still see the mouths of the tunnels dug as a way out in a siege. The Hindi film Dil Chahta Hai of 2001 made the place famous.
+The hill above the Chapora river was a frontier post. The sultans of Bijapur kept an outpost here, and the name is said to come from Shahapura, the Shah's town. The Portuguese held the Bardez district from 1543, but the Marathas under Sambhaji took the fort in the 1680s. The Portuguese began the present fort in 1717, under Viceroy Count of Ericeira, and finished it in the early 1720s. It watched the river mouth and the border, because Pernem on the far bank belonged to Sawantwadi. The Bhonsles captured it in 1739, and by 1741 the Portuguese had it back. Once Pernem too was theirs, the border moved north and the fort lost its purpose. The laterite walls bend with the edge of the hill, with bastions at uneven distances, round turrets and a small, plain main gate. Inside, almost nothing is left of the barracks or of Saint Anthony's church. You can still see the mouths of the tunnels dug as a way out in a siege. The Hindi film Dil Chahta Hai of 2001 made the place famous.
 
 ## In short
 
 - Water: None on the fort
-- Stay: No night stay at the fort
-- Rules and closures: No set hours, be down before dark
+- Stay: No place to stay at the fort
+- Rules and closures: No railings; be down before dark
 - How to reach: Bus from Mapusa
 
 ## Water
@@ -36,7 +36,8 @@ The hill above the Chapora river was a frontier post. The sultans of Bijapur kep
 
 ## Rules and closures
 
-- Hours: No set hours, but the path is unlit, so be down before dark.
+- Rule: The walls stand above sheer drops and have no railings. Stay back from the edge and keep children close.
+- Rule: The path is unlit, so be down before dark.
 
 ## Food
 
@@ -45,7 +46,7 @@ The hill above the Chapora river was a frontier post. The sultans of Bijapur kep
 
 ## Stay
 
-- On top, none: You cannot stay the night at the fort.
+- On top, none: There is no place to stay on the fort, and staff send visitors out at dusk.
 
 ## How to reach
 
@@ -72,6 +73,7 @@ The hill above the Chapora river was a frontier post. The sultans of Bijapur kep
 ## Where sources disagree
 
 - Rules and closures: The Navhind Times reported in January 2025 that Chapora was notified for an entry fee of Rs 50 a person. A Goa fort guide for 2026 still says there is no fee and no ticket counter, so carry small notes.
+- Rules and closures: Trawell and Goa Diaries say the fort has no set hours. Goawala (October 2026) gives official hours of 9:30 am to 5:30 pm. Going between those times fits both.
 
 ## Not found yet
 

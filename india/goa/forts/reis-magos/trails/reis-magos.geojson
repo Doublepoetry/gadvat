@@ -8,16 +8,20 @@
     "start": {
      "name": "Reis Magos",
      "mr": null,
-     "ll": [73.80901, 15.4973],
-     "ele": 29,
+     "ll": [73.80906, 15.49731],
+     "ele": 23,
      "away": 100
     },
     "km": 0.1,
-    "climb": 6,
+    "climb": 12,
     "min": 0,
     "grade": "easy",
     "roadNearTop": true,
-    "profile": [29, 35],
+    "profile": [ 23, 29, 35 ],
+    "toTop": [
+     [73.80929, 15.49658],
+     [73.8089, 15.49663]
+    ],
     "bus": {
      "name": "Kala Academy",
      "mr": null,
@@ -32,8 +36,8 @@
    "geometry": {
     "type": "LineString",
     "coordinates": [
-     [73.80901, 15.4973],
-     [73.8089, 15.49663]
+     [73.80906, 15.49731],
+     [73.80929, 15.49658]
     ]
    }
   }

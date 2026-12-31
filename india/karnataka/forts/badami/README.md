@@ -17,7 +17,7 @@ Early Chalukyas, Pallavas, Adil Shahis, Tipu Sultan
 
 ## History
 
-Two hill forts face each other at Badami, and a third, lower fort once closed in the town between them. The northern one, the larger and stronger, is called Bavanbande-kote, the fort of fifty-two rocks. The southern one, above the famous caves, is Ranamandala-kote, the battlefield fort. Pulakeshin I fortified the hill in 543 and made Badami, then named Vatapi, the Chalukya capital. The Pallavas took it in about 642. Vijayanagara, the Adil Shahis of Vijayapura, Hyder Ali and Tipu Sultan all left their mark later. Both forts were pulled down in about 1845, yet the north hill is still striking. Stone steps climb through narrow gates in deep clefts, and masonry joins one huge sandstone block to the next. Up there you find round granaries, an old cannon and two temples from about the 7th century. The Upper Shivalaya stands on the highest point; of the Lower Shivalaya only the tower remains. On the south hill, walls, bastions and a lone cannon survive among thorn bushes. The Archaeological Survey of India protects the site, and its museum below the north hill keeps many carvings found in the area.
+Two hill forts face each other at Badami, and a third, lower fort once closed in the town between them. The northern one, the larger and stronger, is called Bavanbande-kote, the fort of fifty-two rocks. The southern one, above the famous caves, is Ranamandala-kote, the battlefield fort. Pulakeshin I fortified the hill in 543 and made Badami, then named Vatapi, the Chalukya capital. The Pallavas took it in about 642. Vijayanagara, the Adil Shahis of Vijayapura, Hyder Ali and Tipu Sultan all left their mark later. Both forts were pulled down in about 1845, yet the north hill is still striking. Stone steps climb through narrow gates in deep clefts, and masonry joins one huge sandstone block to the next. Up there you find round granaries, an old cannon and two temples from about the 7th century. The Upper Shivalaya stands on the highest point; of the Lower Shivalaya only the sanctuary and its tower remain. On the south hill, walls, bastions and a lone cannon survive among thorn bushes. The Archaeological Survey of India protects the site, and its museum below the north hill keeps many carvings found in the area.
 
 ## In short
 
@@ -27,7 +27,7 @@ Two hill forts face each other at Badami, and a third, lower fort once closed in
 
 ## Best months
 
-- October to February: October to February is the most comfortable time in Badami; from March to May it can pass 40°C on the open steps.
+- October to February: October to February is the most comfortable time in Badami; from March to May it often passes 40°C on the open steps.
 
 ## Rules and closures
 
@@ -56,7 +56,7 @@ Two hill forts face each other at Badami, and a third, lower fort once closed in
 
 ## Other walking times
 
-- Time in the sources: 0.5 to 0.75 hours, one way. From the foot of the north hill, allow 30 to 45 minutes up to the fort on uneven stone.
+- Time in the sources: 0.5 to 0.75 hours, one way. The state tourism site gives 30 to 45 minutes up to the fort, over uneven stone. It does not say from where.
 
 ## Photos
 

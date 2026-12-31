@@ -4,7 +4,7 @@ also called: ['ಬಳ್ಳಾರಿ ಕೋಟೆ', 'Bellary Fort', 'Bellary Kot
 type: Hill Fort
 district: Ballari
 region: North Karnataka
-built: Hanumappa Nayaka; enlarged by Hyder Ali, 18th century
+built: Hanumappa Nayaka, then Hyder Ali in the 18th century
 ---
 
 # Ballari Fort
@@ -17,20 +17,30 @@ Hanumappa Nayaka, Hyder Ali and his French engineer
 
 ## History
 
-Ballari Fort covers Ballari Gudda, a bare granite hill in the middle of the city once spelt Bellary. It is really two forts. The upper one, with a citadel on the summit, is usually credited to Hanumappa Nayaka, a local chief under Vijayanagara. After that empire fell in 1565, the hill came under the Sultans of Vijayapura, and later the ruler of Adoni. In the 18th century Hyder Ali of Mysuru took it. A French engineer working for him repaired the upper fort and laid out the lower one at the eastern foot of the hill, with two gates and a deep ditch. A grave at its east gate is said to be the engineer's. Hyder's son Tipu Sultan held the place until 1792; after a spell under the Nizam it went to the East India Company in 1800. Today the upper fort is the part to see. A path of steps squeezes between boulders, and in places under them, to a tall arched gate. Beyond it are granite walls topped with brick, round bastions, ruined buildings and hollows that hold rain water. The lower fort is now full of offices, schools, temples and churches.
+Ballari Fort covers Ballari Gudda, a bare granite hill in the middle of the city once spelt Bellary. It is really two forts. The upper one is often credited to Hanumappa Nayaka, a local chief under Vijayanagara. The state gazetteer says he only gave the hill some defences, and that Hyder Ali built both forts as we see them. After Vijayanagara fell in 1565, Hanumappa's family held the hill, paying tribute to the Sultans of Vijayapura and later to Adoni. Shivaji took it briefly in about 1678. In the 18th century Hyder Ali of Mysuru seized it. The lower fort, at the eastern foot of the hill, is said to be the work of his French engineer, whose grave is shown at its east gate. Hyder's son Tipu Sultan held the place until 1792, and the East India Company got it in 1800. Today the upper fort is the part to see. Steps squeeze between boulders, and in places under them, to a tall arched gate. Beyond it are granite walls topped with brick, round bastions, ruined buildings and hollows that hold rain water. The lower fort is now full of offices, schools, temples and churches.
 
 ## In short
 
 - Water: One point reported, bring your own
+- Stay: Hotels in Ballari city
 - How to reach: Buses from Bengaluru and Hubballi
 
 ## Water
 
 - On the way: A visitor mentions a drinking water point at the fort, but advises bringing your own water too.
+- On top: There are old rock-cut cisterns and ponds in the upper fort; no page says their water is fit to drink.
 
 ## Best months
 
 - November to February: November to February is the best season at Ballari; from March to June it often goes over 40°C.
+
+## Food
+
+- On top: Two visitors advise carrying your own food up as well as water.
+
+## Stay
+
+- At the base: Ballari city has hotels; the state tourism page on the fort names five.
 
 ## How to reach
 
@@ -47,8 +57,8 @@ Ballari Fort covers Ballari Gudda, a bare granite hill in the middle of the city
 
 ## Other walking times
 
-- Time in the sources: 0.4 to 0.5 hours, one way. From the foot of the hill to the upper fort, about 400 stone steps take 25 to 30 minutes.
-- Time in the sources: 2 to 3 hours, whole route. From the entrance up, around the fort and back, plan 2 to 3 hours.
+- Time in the sources: 0.4 to 0.5 hours, one way. Nearly 400 steps cut in the rock lead to the upper fort; the climb takes 25 to 30 minutes.
+- Time in the sources: 2 to 3 hours, whole route. Allow 2 to 3 hours for the fort.
 
 ## Photos
 
@@ -70,9 +80,8 @@ Ballari Fort covers Ballari Gudda, a bare granite hill in the middle of the city
 
 ## Not found yet
 
-- Water, on top
 - Rope
 - Guide
-- Food
-- Stay
+- Food, at the base
+- Stay, on top
 - Mobile signal

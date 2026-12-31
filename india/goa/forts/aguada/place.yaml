@@ -7,3 +7,5 @@ locationAccuracy: 'close'
 wikidata: 'Q4991900'
 wikipedia: 'https://en.wikipedia.org/wiki/Fort_Aguada'
 commons: 'Fort Aguada'
+# A straight line from the road on the hilltop, not a way up: the page says there is a road to the fort
+skipRoutesAt: [[15.49222, 73.77279]]

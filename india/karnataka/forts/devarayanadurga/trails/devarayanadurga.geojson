@@ -8,16 +8,16 @@
     "start": {
      "name": "Devarayanadurga",
      "mr": null,
-     "ll": [77.21291, 13.37779],
-     "ele": 1171,
+     "ll": [77.21298, 13.37771],
+     "ele": 1169,
      "away": 810
     },
-    "km": 0.1,
-    "climb": 39,
+    "km": 0.2,
+    "climb": 41,
     "min": 10,
     "grade": "easy",
     "roadNearTop": true,
-    "profile": [ 1171, 1198, 1210 ],
+    "profile": [ 1169, 1199, 1198, 1210 ],
     "bus": {
      "name": "Devarayana Durga Bus Stop",
      "mr": null,
@@ -32,7 +32,16 @@
    "geometry": {
     "type": "LineString",
     "coordinates": [
-     [77.21291, 13.37779],
+     [77.21298, 13.37771],
+     [77.21291, 13.37793],
+     [77.21259, 13.37803],
+     [77.21256, 13.37818],
+     [77.21258, 13.37823],
+     [77.21283, 13.3782],
+     [77.21308, 13.37834],
+     [77.21306, 13.37845],
+     [77.21324, 13.37881],
+     [77.21331, 13.37891],
      [77.21338, 13.37887]
     ]
    }
@@ -41,7 +50,7 @@
    "type": "Feature",
    "properties": {
     "kind": "view",
-    "at": 130
+    "at": 213
    },
    "geometry": {
     "type": "Point",
@@ -52,7 +61,7 @@
    "type": "Feature",
    "properties": {
     "kind": "water",
-    "at": 130
+    "at": 213
    },
    "geometry": {
     "type": "Point",
@@ -63,7 +72,7 @@
    "type": "Feature",
    "properties": {
     "kind": "tank",
-    "at": 130
+    "at": 213
    },
    "geometry": {
     "type": "Point",

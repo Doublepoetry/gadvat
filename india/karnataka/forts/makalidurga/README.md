@@ -16,7 +16,7 @@ Vijayanagara, Shahaji, Kempe Gowda, Tipu Sultan
 
 ## History
 
-Nobody has recorded who first walled this granite hill, and the pages about it do not tell quite the same story. The Bengaluru Rural district administration says that the Vijayanagara empire drilled its troops here. Shahaji, the father of Shivaji, took the place afterwards, and Kempe Gowda won it from him. A hikers' account adds later owners: the Marathas under Peshwa Madhavrao, then the men of Haidar Ali of Mysore. It credits Tipu Sultan with making the defences stronger, and mentions lookout towers and water stores from his time. The same account says a British officer seized the fort in a surprise attack in 1790. A traveller who came after Tipu's rule found it a quiet home of holy men. Today the summit, 1,117 metres high, holds an outer and an inner fort. Long stretches of wall survive with their bastions, along with several ponds and a domed building that may have been a sentry post. The old temple of Shiva, with its Nandi, stands near the middle, and beside it rises a rough granite pillar. Lakes and the railway line lie below. The hill is reserve forest, looked after by the forest department.
+No page we read names who first walled this granite hill, and their stories differ. The Bengaluru Rural district administration says the Vijayanagara empire drilled its troops here. It adds that Shahaji, the father of Shivaji, took the place next and lost it to Kempe Gowda. Yet in 1638 it was Bijapur that seized Bengaluru from Kempe Gowda, and Shahaji was granted the region after that. A hikers' account adds later owners: the Marathas under Peshwa Madhavrao, then the men of Haidar Ali of Mysore. It credits Tipu Sultan with making the defences stronger, and mentions lookout towers and water stores from his time. The same account says a British officer seized the fort in a surprise attack in 1790. It also says that Francis Buchanan, who came after Tipu's rule, found a quiet home of holy men. At 1,117 metres, the summit holds an outer and an inner fort. Long walls with bastions survive, along with several ponds and a domed building, perhaps a sentry post. The old Shiva temple, with its Nandi, stands near the middle beside a rough granite pillar. Lakes and the railway line lie below. The hill is reserve forest under the forest department.
 
 ## In short
 
@@ -28,6 +28,7 @@ Nobody has recorded who first walled this granite hill, and the pages about it d
 ## Water
 
 - On the way, none: There is no drinking water along the trail; carry at least 1 litre per person.
+- On top: The fort has several ponds, but in 2013 a visitor found the water green and neglected; bring your own.
 
 ## Best months
 
@@ -66,9 +67,15 @@ Nobody has recorded who first walled this granite hill, and the pages about it d
 
 - Kempegowda International Airport at Devanahalli is 46 km away.
 
-## Other walking times
+## Mobile signal
 
-- Time in the sources: 1 to 3 hours, one way. From the gate at the foot to the summit temple takes 1 to 3 hours; coming down takes up to an hour.
+- Airtel and Jio phones work as far as the summit; BSNL has no signal.
+
+## Ways up
+
+### Gunjuru
+
+- Time shown: 1 to 3 hours, one way
 
 ## Photos
 
@@ -83,7 +90,5 @@ Nobody has recorded who first walled this granite hill, and the pages about it d
 
 ## Not found yet
 
-- Water, on top
 - Rope
 - Stay, at the base
-- Mobile signal

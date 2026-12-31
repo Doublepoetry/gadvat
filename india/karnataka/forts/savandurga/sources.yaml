@@ -10,8 +10,12 @@ History:
     quote: 'The earliest record of the name of the hill is from 1340 AD by Hoysala Ballala III'
   - url: 'https://en.wikipedia.org/wiki/Magadi'
     quote: 'who had appointed Samanta Raya to manage the affairs of the district that Magadi was a part of'
-  - url: 'https://www.karnataka.com/bangalore/savandurga-fort/'
-    quote: 'Around 1570, the chief of Bangalore acquired the fort and the Magadi region'
+  - url: 'https://archive.org/stream/imperialgazettee22greauoft/imperialgazettee22greauoft_djvu.txt'
+    quote: 'The chief of Bangalore next acquired it, with Magadi, about 1570'
+  - url: 'https://archive.org/stream/mysoreagazettee02ricegoog/mysoreagazettee02ricegoog_djvu.txt'
+    quote: 'He ruled for 1 7 years, and was followed by his son Chikka Raya, who, after a rule of 16 years'
+  - url: 'https://archive.org/stream/dli.ernet.29464/29464-Mysore%20Gazetteer%20Vol-v_djvu.txt'
+    quote: 'He died in 1571 and was succeeded by his son'
   - url: 'https://en.wikipedia.org/wiki/Savandurga'
     quote: 'This was the secondary capital of the Magadi rulers such as Kempegowda'
   - url: 'https://www.karnataka.com/bangalore/savandurga-fort/'
@@ -33,6 +37,9 @@ History:
 'Water / On the way, none':
   - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
     checked: '2026-12-30'
+Water / On top:
+  - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
+    checked: '2026-12-31'
 Best months:
   - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
     checked: '2026-12-30'
@@ -49,7 +56,8 @@ Rules and closures / Permit:
     checked: '2026-12-30'
 Rules and closures / Closure:
   - url: 'https://aranyavihaara.karnataka.gov.in/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+    quote: 'trekking at Savandurga and Bidirukatte is temporarily suspended on 01-01-2027'
 Rules and closures / Hours:
   - url: 'https://www.wanderophile.com/post/karnataka-trekking-permits'
     checked: '2026-12-30'
@@ -74,15 +82,23 @@ Airport:
     checked: '2026-12-30'
   - url: 'https://www.indianetzone.com/savandurga_fort'
     checked: '2026-12-30'
+Mobile signal:
+  - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
+    checked: '2026-12-31'
 Ways up / Grade:
   - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
     checked: '2026-12-31'
   - note: 'said of the permitted way up Karigudda: steep open rock without railings, where a slip is a long fall'
   - site: twinsontoes.com
     quote: 'The terrain is very steep with no support. Please be very careful and sure of your steps while hiking the hill of Savandurga. One wrong step would cost your life.'
-Other walking times / Time in the sources:
+Ways up / Savandurga / Time shown:
   - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+    quote: 'Duration: 1- 2 hours for the ascend, 30 mins – 1 hour to descend'
+  - url: 'https://www.quicreach.com/getaways/savandurga'
+    checked: '2026-12-31'
+    quote: 'About 5.5 km round trip taking 2 to 3 hours, with steep sections on open granite'
+  - note: 'both climb Karigudda from the Narasimha temple; our way starts beside it and ends at the Nandi shrine on top'
 Where sources disagree / Rope:
   - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
     checked: '2026-12-30'

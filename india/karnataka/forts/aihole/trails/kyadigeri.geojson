@@ -1,0 +1,71 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Kyadigeri",
+     "mr": null,
+     "ll": [75.88468, 16.0186],
+     "ele": 531,
+     "away": 1380
+    },
+    "km": 0.2,
+    "climb": 25,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 531, 548, 555 ],
+    "toTop": [
+     [75.88428, 16.01779],
+     [75.88407, 16.01736],
+     [75.8849, 16.01625]
+    ],
+    "bus": {
+     "name": "Guduru sc",
+     "mr": null,
+     "km": 9.5
+    },
+    "rail": {
+     "name": "Guledgudda Road",
+     "mr": null,
+     "km": 21
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [75.88468, 16.0186],
+     [75.8846, 16.01841],
+     [75.88431, 16.01822],
+     [75.88428, 16.01779]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 0,
+    "name": "Pushkarini"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [75.88427, 16.01901]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [75.88522, 16.02007]
+   }
+  }
+ ]
+}

@@ -7,3 +7,5 @@ locationAccuracy: 'close'
 wikidata: 'Q5617266'
 wikipedia: 'https://en.wikipedia.org/wiki/Gulbarga_Fort'
 commons: 'Kalaburagi Fort'
+# A straight line from the road inside the fort, not a way up: the page says there is a road to the fort
+skipRoutesAt: [[17.34173, 76.83272]]

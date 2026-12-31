@@ -1,9 +1,10 @@
 # Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
 # With a day: a page the line stands on. Without one: a note on how we settled it.
-built:
+History:
   - url: 'https://en.wikipedia.org/wiki/Shivagange'
     quote: 'The hill was fortified during the 16th century by Shivappa Nayaka'
-History:
+  - url: 'https://en.wikipedia.org/wiki/Shivappa_Nayaka'
+    quote: 'Reign 1645–1660'
   - url: 'https://en.wikipedia.org/wiki/Shivagange'
     quote: 'it was an Ancient Jain site during the rule of The Hoysala and Ganga Dynasty'
   - url: 'https://en.wikipedia.org/wiki/Shivagange'
@@ -22,20 +23,28 @@ History:
     quote: 'The temple shrine is a protected monument under the Karnataka Ancient and Historical Monuments and archaeological sites and remains act 1962'
   - url: 'https://bangalorerural.nic.in/en/tourist-place/shivagange-hill/'
     quote: 'safety rails are provided in such areas'
+Water / On the way:
+  - url: 'https://twinsontoes.com/shivagange-hill-hiking-guide/'
+    checked: '2026-12-31'
 Best months:
+  - url: 'https://trekentrip.com/shivagange-trek-from-bangalore/'
+    checked: '2026-12-31'
+    quote: 'particularly from October to February when temperatures are more comfortable'
   - url: 'https://www.karnataka.com/bangalore/shivagange/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+    quote: 'During rainy seasons the steep rocky terrain is slippery. Summers are too hot to handle'
 Guide / Not needed:
   - url: 'https://twinsontoes.com/shivagange-hill-hiking-guide/'
     checked: '2026-12-30'
   - url: 'https://bangalorerural.nic.in/en/tourist-place/shivagange-hill/'
     checked: '2026-12-30'
-Rules and closures / Fee:
-  - url: 'https://twinsontoes.com/shivagange-hill-hiking-guide/'
-    checked: '2026-12-30'
 Rules and closures / Permit:
   - url: 'https://twinsontoes.com/shivagange-hill-hiking-guide/'
     checked: '2026-12-30'
+Rules and closures / Closure:
+  - url: 'https://thebengalurulive.com/shivagange-siddara-betta-closed-to-climbers-december-30-6pm-january-2-6am-bengaluru-rural-dc-new-year'
+    checked: '2026-12-31'
+    quote: 'from 6 pm on December 30, 2026, to 6 am on January 2, 2027, as a New Year safety measure'
 Rules and closures / Hours:
   - url: 'https://twinsontoes.com/shivagange-hill-hiking-guide/'
     checked: '2026-12-30'
@@ -67,6 +76,28 @@ Railway station:
 Airport:
   - url: 'https://bangalorerural.nic.in/en/tourist-place/shivagange-hill/'
     checked: '2026-12-30'
-Other walking times / Time in the sources:
+Mobile signal:
   - url: 'https://twinsontoes.com/shivagange-hill-hiking-guide/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+Ways up / Shivagange / Time shown:
+  - url: 'https://twinsontoes.com/shivagange-hill-hiking-guide/'
+    checked: '2026-12-31'
+    quote: 'Duration: 2-3 hours for the ascend and 1 hour to descend'
+  - url: 'https://trekentrip.com/shivagange-trek-from-bangalore/'
+    checked: '2026-12-31'
+    quote: 'The complete ascent and descent generally takes around 3–5 hours'
+  - note: 'Trawell says 30 to 40 minutes, but counts to the cave temple, which the other pages put at the start of the climb'
+Where sources disagree / Rules and closures:
+  - url: 'https://greenminute.in/2026/05/12/karnataka-suspends-all-trekking-trail-activities-in-forest-areas-with-wildlife/'
+    checked: '2026-12-31'
+    quote: 'This circular comes into effect immediately from May 11, 2026 and will remain in force until further orders'
+  - url: 'https://www.treksandtrails.in/treks/shivagange/'
+    checked: '2026-12-31'
+    quote: 'Some trails have since reopened for booking on the Aranya Vihaara portal, but we could not confirm the current status of this route'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://twinsontoes.com/shivagange-hill-hiking-guide/'
+    checked: '2026-12-31'
+    quote: 'Rs. 100 for four-wheelers'
+  - url: 'https://www.ajeyarao.com/2024/10/shivgange-trek.html'
+    checked: '2026-12-31'
+    quote: 'We parked our cars, paid a parking fee of Rs40'

@@ -1,6 +1,6 @@
 ---
 name: Skandagiri Fort
-also called: ['ಸ್ಕಂದಗಿರಿ ಕೋಟೆ', 'Kalavara Durga', 'Kalavaradurga', 'Kalavarabetta', 'Kalavarahallibetta']
+also called: ['ಸ್ಕಂದಗಿರಿ', 'Kalavara Durga', 'Kalavaradurga', 'Kalavarabetta', 'Kalwarbetta']
 type: Hill Fort
 district: Chikkaballapura
 region: South Karnataka
@@ -17,7 +17,7 @@ Haidar Ali, Tipu Sultan, British capture in 1791
 
 ## History
 
-Skandagiri, long known as Kalavara Durga, belongs to the same line of hills as Nandi. It is the most striking height north of Nandi, and its top is 4,749 feet above the sea. From up there a garrison could watch over the town of Chikkaballapura, so the summit was given walls. The Papagni river is said to rise on this hill. Who built the first fort is not certain. In the 18th century Haidar Ali of Mysuru besieged Chikkaballapura and quarrelled with its chief. He then sent soldiers against several hill forts of the area, and Kalavara Durga was one of them. Later it was held by his son Tipu Sultan. The British captured it in 1791, during their war with Tipu, and the defences were taken apart. Nobody used the fort again. Today the climb from Kalavara village passes old lines of stone wall. On the summit there are rough granite walls without roofs, arches that no longer lead anywhere, and a small old temple of Shiva. The Forest Department looks after the trail, and people come mostly for the sunrise above the clouds.
+Skandagiri, long known as Kalavara Durga, belongs to the same line of hills as Nandi. It is the most striking height north of Nandi, and its top is 4,749 feet above the sea. The summit was fortified, and it looks straight down on the town of Chikkaballapura. The Papagni river is said to rise on this hill. Who built the first fort is not certain. In the 18th century Haidar Ali of Mysuru besieged Chikkaballapura and quarrelled with its chief. He then sent soldiers against several hill forts of the area, and Kalavara Durga was one of them. Later it was held by his son Tipu Sultan. The British captured it in 1791, during their war with Tipu, and the defences were taken apart. Nobody used the fort again. Today the climb from Kalavara village passes old lines of stone wall. On the summit there are rough granite walls without roofs, arches that no longer lead anywhere, and a small old temple of Shiva. The Forest Department looks after the trail, and in winter many people climb it hoping to see the clouds lying below them.
 
 ## In short
 
@@ -43,8 +43,7 @@ Skandagiri, long known as Kalavara Durga, belongs to the same line of hills as N
 
 - Fee: Parking a vehicle in Kalavara village costs 50 to 100 rupees.
 - Permit: You must book online on the state eco-tourism site; nobody can register at the gate.
-- Closure: The booking site says there is no trekking here on 1 January 2027.
-- Closure: The trek opened again in October 2026 after being shut for about 6 months.
+- Closure: Around New Year the hill is closed; in 2026-27 from 12 noon on 31 December to the end of 1 January.
 - Rule: In heavy or long rain the Forest Department may close the trail.
 - Rule: Book at least 1 day before you go; dates open 30 days ahead.
 - Rule: Bring the original of the identity card you used for booking.
@@ -61,7 +60,7 @@ Skandagiri, long known as Kalavara Durga, belongs to the same line of hills as N
 
 ## How to reach
 
-- By bus: City buses run often from Majestic in Bengaluru to Chikkaballapura.
+- By bus: KSRTC, the state bus company, has express buses from Majestic in Bengaluru to Chikkaballapura, the first at 4 am.
 - By jeep: Autos go from Chikkaballapura to Kalavara village, where the walk begins.
 - By road: From Bengaluru take the Hyderabad highway to Chikkaballapura, then turn off for Kalavara.
 
@@ -71,16 +70,21 @@ Skandagiri, long known as Kalavara Durga, belongs to the same line of hills as N
 
 ## Mobile signal
 
-- Airtel, Jio and BSNL phones work along the climb.
+- Airtel, Jio and Vi phones work on most of the climb, but expect gaps in places.
 
-## Other walking times
+## Ways up
 
-- Time in the sources: 2 to 2.5 hours, one way. From Kalavara to the summit takes 2 to 2.5 hours; coming down is quicker.
+- Grade: hard
+
+### Kalavara
+
+- Time shown: 2 to 2.5 hours, one way
+- Time in the sources: 2 to 2.5 hours, one way. The climb takes 2 to 2.5 hours. Near the top you cross a narrow ledge above a drop and climb a steep rock face using your hands; coming down is quicker.
 
 ## Photos
 
-- Skandagiri.jpg: The hill from the plain; the fort lay along the flat top
-  - Shows: A broad rocky hill with a flat top above green scrub and boulders
+- Skandagiri.jpg: The hill from the plain
+  - Shows: A broad rocky hill with a rounded, sloping ridge above green scrub and boulders
 - Cloud over Skandagiri hills.jpg: Skandagiri under cloud, seen from Muddenahalli
   - Shows: A steep brown rock hill with a cap of white cloud over its summit
 - Skandagiri hills top in Chikkaballapur district -2.jpg: Boulders on the summit, high above the plain
@@ -95,6 +99,5 @@ Skandagiri, long known as Kalavara Durga, belongs to the same line of hills as N
 
 ## Not found yet
 
-- Water, on the way
 - Rope
 - Airport

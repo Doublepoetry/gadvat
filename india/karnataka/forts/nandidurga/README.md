@@ -17,29 +17,39 @@ Tipu Sultan, Lord Cornwallis, Sir Mark Cubbon
 
 ## History
 
-Cliffs guard this hill on every side but the west. The chiefs of Chikkaballapur walled it first. Haidar Ali of Mysore and Tipu Sultan, his son, then turned it into a great fortress with two rings of ramparts, and three on the weaker western slope. Tipu also spent his summers here. In 1791 a British force under Lord Cornwallis dragged its guns up that slope and battered the walls for 21 days. General Medows led the storming party by moonlight early on 19 October. Defenders rolled stones down on the attackers, but the inner fort fell. Later the cool air made the hill a summer resort for British officials, and Sir Mark Cubbon built a large house on the summit. Leaders of South Asia held a summit here in 1986. Much of the wall can still be followed, with bastions, a narrow inner gateway and smaller gates. Tipu's lodge, built on the wall above a gate, is closed to visitors. The stepped tank Amrita Sarovar, the Yoga Nandeeshwara temple and the cliff called Tipu's Drop are on top.
+Cliffs guard this hill on every side but the west. The chiefs of Chikkaballapur walled it first. Haidar Ali of Mysore and Tipu Sultan, his son, then turned it into a great fortress behind two rings of ramparts. Tipu also spent his summers here. In 1791 Lord Cornwallis sent a British force against it. Hauling the guns up the steep western side took two weeks of hard work, and their fire then broke the walls open in two places. General Medows led the storming party by moonlight early on 19 October. Defenders rolled stones down on the attackers, but the inner fort fell. Later the cool air made the hill a summer resort for British officials, and Sir Mark Cubbon built a large house on the summit. The leaders at the 1986 SAARC summit in Bengaluru came up here for a retreat. Much of the wall can still be followed, with bastions, a narrow inner gateway and smaller gates. Tipu's lodge, built on the wall above a gate, is closed to visitors. The stepped tank Amrita Sarovar, the Yoga Nandeeshwara temple and the cliff called Tipu's Drop are on top.
 
 ## In short
 
+- Water: None on the steps, bring your own
 - Stay: One hotel on top, no camping
 - Rules and closures: 6 am to 6 pm, no booking needed
-- How to reach: Bus from Chikkaballapur
+- How to reach: A few buses a day from Chikkaballapur
+
+## Water
+
+- On the way, none: There is no water on the climb up the steps; bring enough from below.
 
 ## Best months
 
 - September to February: The state tourism department recommends September to February, when it is cool.
 
+## Guide
+
+- Not needed: The way up the steps is one clear path.
+
 ## Rules and closures
 
-- Fee: Entry is about 10 to 20 rupees a person, paid at the gate.
+- Fee: Entry is 20 rupees a person, paid at the gate; carry cash.
 - Fee: Parking costs 30 rupees for a two-wheeler and 60 for a car on weekdays, 50 and 100 at weekends.
 - Permit: No advance booking is needed.
-- Closure: No entry from 12 noon on 31 December 2026 to 10 in the morning on 1 January 2027, except for guests with a room booked on the hill.
+- Closure: Around New Year the hill is closed; in 2026-27 from 12 noon on 31 December to 10 am on 1 January, except for guests with a room booked on the hill.
 - Hours: Open daily from 6 in the morning to 6 in the evening.
 - Rule: The forest footpath about 3 km from the Sultanpet steps is closed to the public; use the steps or the road.
 
 ## Food
 
+- At the base: Restaurants and cafes stand along the road at the foot of the hill.
 - On top: There are shops near the parking and ticket counter, and a state-run restaurant on the hilltop.
 
 ## Stay
@@ -49,20 +59,20 @@ Cliffs guard this hill on every side but the west. The chiefs of Chikkaballapur 
 
 ## How to reach
 
-- By bus: Buses go up from Chikkaballapur about every two hours, and one a day leaves Bengaluru's Majestic bus stand at 8:30 in the morning.
+- By bus: A few buses a day go up from Chikkaballapur, between about 8 am and 4 pm, with a gap of up to 4 hours in the morning; ask at the stand. One a day leaves Bengaluru's Majestic bus stand at 8:30 am.
 - By road: A surfaced road climbs to the top; Bengaluru is about 60 km away, a drive of 1.5 to 2 hours.
 
 ## Railway station
 
-- Chikkaballapur is the nearest railway station, about 9 km away; go on by taxi or auto.
+- Nandi Halt is about 2 km from the foot of the steps; an early train from Bengaluru stops there, Monday to Saturday. From Chikkaballapur station it is about 22 km by road to the top.
 
 ## Airport
 
 - Kempegowda International Airport at Bengaluru is 38 km away.
 
-## Other walking times
+## Mobile signal
 
-- Time in the sources: 2 hours, one way. On foot by the steps from Sultanpet village to Tipu's lodge takes about 2 hours up; coming down 40 minutes.
+- On top: Jio and Airtel phones usually work, but the signal is weak in places.
 
 ## Photos
 
@@ -75,10 +85,12 @@ Cliffs guard this hill on every side but the west. The chiefs of Chikkaballapur 
 - Nehru Nilaya @ Nandi Hills.jpg: Nehru Nilaya, now a guest house of the horticulture department
   - Shows: White statue in a flower garden before steps leading to a large pale bungalow
 
+## Where sources disagree
+
+- Other walking times: For the steps from Sultanpet to Tipu's lodge, a 2024 blog gives 2 hours up and 40 minutes down. A December 2026 guide gives 40 minutes to 1 hour up. Plan for the longer time.
+
 ## Not found yet
 
-- Water
+- Water, at the base
+- Water, on top
 - Rope
-- Guide
-- Food, at the base
-- Mobile signal

@@ -1,15 +1,26 @@
 # Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
 # With a day: a page the line stands on. Without one: a note on how we settled it.
 built:
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'The erection of the original fort and town is ascribed to a local chief named Raja Hera Gauda'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'The fortifications of Madhugiri were greatly increased by Haidar All'
   - url: 'https://tumkur.nic.in/en/tourist-place/madhugiri/'
     quote: 'was built in the 17th century by the Vijayanagara dynasty, under the supervision of Raja Hire Gowda. The fort was later fortified by Hyder Ali'
+  - url: 'https://twinsontoes.com/madhugiri-fort-hiking-guide/'
+    quote: 'In 1601 AD, Maha Nada Prabhu Immadi Chikkappagowda of Bijawara built the Madhugiri Fort'
+  - note: 'the pages disagree on builder and date, so no century is given'
 History:
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
     quote: 'The erection of the original fort and town is ascribed to a local chief named Raja Hera Gauda'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
     quote: 'mud fortifications were constructed on the hill for its protection. About 1678'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.281494/2015.281494.History-Of_djvu.txt'
+    quote: 'fort of Maddagiri was bombarded and taken, during May- June 1678'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
-    quote: 'after a siege of a year, took the place and led the Gaudas with their families captive'
+    quote: 'took the place and led the Gaudas with their families captive'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'They were, however, released and sent back to Midagesi'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
     quote: 'The fortifications on the Madhu- giri hill are formidable erections, of the time of Haidar Ali'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
@@ -20,6 +31,10 @@ History:
     quote: 'Tipu bestowed on it the name of Fattehabad, city of victory'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
     quote: 'besieged it, though without success, for five months'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'When Madhugiri was taken by the Mahrattas, cooperating with Lord Cornwallis'
+  - url: 'https://tumkur.nic.in/en/tourist-place/madhugiri/'
+    quote: 'was captured by the British in 1791 during the Anglo- Mysore Wars'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
     quote: 'This hill is one mass of rock strongly fortified'
   - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
@@ -33,17 +48,23 @@ History:
 'Water / On the way, none':
   - url: 'https://karnatakatourism.org/en/experiences/madhugiri-trek-ascent-to-a-thrilling-affair/'
     checked: '2026-12-30'
-Water / On top:
+Water / On the way:
   - url: 'https://twinsontoes.com/madhugiri-fort-hiking-guide/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - url: 'https://indianglobetrotting.blogspot.com/2017/01/madhugiri-fort-trekking-tumkur.html'
+    checked: '2026-12-31'
 Best months:
   - url: 'https://karnatakatourism.org/en/experiences/madhugiri-trek-ascent-to-a-thrilling-affair/'
     checked: '2026-12-30'
 Rope / Needed:
+  - url: 'https://twinsontoes.com/madhugiri-fort-hiking-guide/'
+    checked: '2026-12-31'
+  - url: 'https://indianglobetrotting.blogspot.com/2017/01/madhugiri-fort-trekking-tumkur.html'
+    checked: '2026-12-31'
   - url: 'https://www.teamgsquare.com/2014/02/the-mighty-madhugiri.html'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
   - url: 'https://www.trawell.in/karnataka/bangalore/madhugiri'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
 Guide / Not needed:
   - url: 'https://twinsontoes.com/madhugiri-fort-hiking-guide/'
     checked: '2026-12-30'
@@ -72,7 +93,9 @@ Stay / At the base:
     checked: '2026-12-30'
 How to reach / By bus:
   - url: 'https://karnatakatourism.org/en/attractions/madhugiri-trek/'
-    checked: '2026-12-30'
+    checked: '2026-12-31'
+  - url: 'https://twinsontoes.com/madhugiri-fort-hiking-guide/'
+    checked: '2026-12-31'
 How to reach / By jeep:
   - url: 'https://karnatakatourism.org/en/attractions/madhugiri-trek/'
     checked: '2026-12-30'
@@ -95,6 +118,12 @@ Ways up / Grade:
     quote: 'This short 50m wall is steep and has a vertical drop on your right.'
   - site: karnatakatourism.org
     quote: 'It’s raw, exposed, and vertically intense.'
+Ways up / Madhugiri / Time shown:
+  - url: 'https://karnatakatourism.org/en/experiences/madhugiri-trek-ascent-to-a-thrilling-affair/'
+    checked: '2026-12-31'
+  - url: 'https://twinsontoes.com/madhugiri-fort-hiking-guide/'
+    checked: '2026-12-31'
+  - note: 'Karnataka Tourism gives 1.5 to 2 hours up, the guide 2 to 3'
 Where sources disagree / Other walking times:
   - url: 'https://tumkur.nic.in/en/tourist-place/madhugiri/'
     checked: '2026-12-30'
