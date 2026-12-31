@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Reis Magos Fort - View from Mandovi River.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Reis_Magos_Fort_-_View_from_Mandovi_River.JPG/1280px-Reis_Magos_Fort_-_View_from_Mandovi_River.JPG"
+  width: 1280
+  height: 725
+  credit: "Rajib Ghosh"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Reis_Magos_Fort_-_View_from_Mandovi_River.JPG"
+  taken: "2014-09"
+- file: "Halls on Reis Magos Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Halls_on_Reis_Magos_Fort.jpg/1280px-Halls_on_Reis_Magos_Fort.jpg"
+  width: 1280
+  height: 720
+  credit: "iMahesh"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Halls_on_Reis_Magos_Fort.jpg"
+  taken: "2024-08"
+- file: "Rei magos, forte, 03.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Rei_magos%2C_forte%2C_03.JPG/1280px-Rei_magos%2C_forte%2C_03.JPG"
+  width: 1280
+  height: 853
+  credit: "Sailko"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rei_magos,_forte,_03.JPG"
+  taken: "2019-11"
+- file: "Reis Magos Fort (17495743002).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Reis_Magos_Fort_%2817495743002%29.jpg/1280px-Reis_Magos_Fort_%2817495743002%29.jpg"
+  width: 1280
+  height: 668
+  credit: "Ashwin Kumar from Bangalore, India"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Reis_Magos_Fort_(17495743002).jpg"
+  taken: "2015-04"
+- file: "Reis Magos from the Fort entrance.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Reis_Magos_from_the_Fort_entrance.jpg/1280px-Reis_Magos_from_the_Fort_entrance.jpg"
+  width: 1280
+  height: 853
+  credit: "iMahesh"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Reis_Magos_from_the_Fort_entrance.jpg"
+  taken: "2024-08"

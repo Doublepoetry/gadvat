@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '314'
+kind: 'fort'
+notable: false
+locationAccuracy: 'close'
+wikidata: 'Q5073352'
+wikipedia: 'https://en.wikipedia.org/wiki/Chapora_Fort'
+commons: 'Chapora Fort'
+# OpenStreetMap maps the walk from the car park by the steps to the fort gate; without this the job drew a straight line up the slope from the road below
+keepRoutesAt: [[15.60337, 73.73712]]

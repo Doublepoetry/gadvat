@@ -1,0 +1,116 @@
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'about the middle of the 17th century. In his family it remained for a long period'
+  - url: 'https://www.trawell.in/karnataka/bangalore/channarayana-durga'
+    quote: 'The fort was originally built by Channapa Gouda in the 17th century, a feudal lord from Madhugiri'
+History:
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'In his family it remained for a long period when it was taken by the Mahrattas, and Rama Gauda, at that time the chief, took refuge in Madhugiri'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'In two years, however, he retook it, but only to hold it for eight years longer. It was then captured by Komaraiya, general of the Mysore Raja'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'Its name was also changed to Prasannagiri. It was subsequently taken by Haidar, and after six years by the Mahrattas under'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'Madhava Rao, and after a like period retaken by Tipu'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'situated midway between Koratagere and Madhugiri'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'pradhan. In the latter, dated in 1766, the hill is called Chandrayadurga'
+  - url: 'https://www.teamgsquare.com/2010/10/channarayana-durga-fort-best-day.html'
+    quote: 'There is an inscription on the entrance of the fort in Marathi'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'as also a fine semi-circular done with clear water'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'There are several gates leading to the higher elevation, which is also fortified with brick walls raised over stone walls'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    quote: 'There are besides granaries and powder magazines'
+  - url: 'https://www.trawell.in/karnataka/bangalore/channarayana-durga'
+    quote: 'The British took over the fort during third Mysore war and then abandoned it'
+  - url: 'https://www.trawell.in/karnataka/bangalore/channarayana-durga'
+    quote: 'The second stage of the fort was damaged by treasure hunters who dug up and destroyed several structures'
+  - url: 'https://karnatakatravel.blogspot.com/2015/08/fort-channarayanadurga-part-2.html'
+    quote: 'This stairway is really steep, steps are short'
+  - url: 'https://karnatakatravel.blogspot.com/2015/08/fort-channarayanadurga-part-2.html'
+    quote: 'the summit crowned by bastions and rampart walls'
+'Water / On the way, none':
+  - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
+    checked: '2026-12-30'
+'Water / On top, none':
+  - url: 'https://www.treksandtrails.in/treks/channarayana-durga/'
+    checked: '2026-12-31'
+  - url: 'https://www.teamgsquare.com/2010/10/channarayana-durga-fort-best-day.html'
+    checked: '2026-12-31'
+  - url: 'https://archive.org/stream/in.ernet.dli.2015.11584/2015.11584.Mysore-Gazetteer-Vol-v-1930_djvu.txt'
+    checked: '2026-12-31'
+Best months:
+  - url: 'https://www.karnataka.com/madhugiri/channarayana-durga/'
+    checked: '2026-12-30'
+Guide / Not needed:
+  - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
+    checked: '2026-12-30'
+  - url: 'https://www.trawell.in/karnataka/bangalore/channarayana-durga'
+    checked: '2026-12-30'
+Rules and closures / Fee:
+  - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
+    checked: '2026-12-30'
+Rules and closures / Permit:
+  - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
+    checked: '2026-12-31'
+Rules and closures / Hours:
+  - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
+    checked: '2026-12-30'
+Rules and closures / Rule:
+  - url: 'https://www.karnataka.com/madhugiri/channarayana-durga/'
+    checked: '2026-12-30'
+Food / At the base:
+  - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
+    checked: '2026-12-30'
+'Food / On top, none':
+  - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
+    checked: '2026-12-30'
+'Stay / At the base, none':
+  - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
+    checked: '2026-12-30'
+'Stay / On top, none':
+  - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
+    checked: '2026-12-30'
+How to reach / By bus:
+  - url: 'https://www.trawell.in/karnataka/bangalore/channarayana-durga'
+    checked: '2026-12-30'
+How to reach / By road:
+  - url: 'https://www.trawell.in/karnataka/bangalore/channarayana-durga'
+    checked: '2026-12-30'
+Railway station:
+  - url: 'https://www.karnataka.com/madhugiri/channarayana-durga/'
+    checked: '2026-12-30'
+Airport:
+  - url: 'https://www.karnataka.com/madhugiri/channarayana-durga/'
+    checked: '2026-12-30'
+Mobile signal:
+  - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
+    checked: '2026-12-30'
+Ways up / Grade:
+  - url: 'https://karnatakatravel.blogspot.com/2015/08/fort-channarayanadurga-part-2.html'
+    checked: '2026-12-31'
+  - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
+    checked: '2026-12-31'
+  - note: 'steep smooth rock at the start and a steep stair with short steps; no page names a drop beside the way'
+  - site: karnatakatravel.blogspot.com
+    quote: 'This stairway is really steep, steps are short, had to place my feet side diagonally.'
+  - site: twinsontoes.com
+    quote: 'The initial climb is very steep, with an inclination of approximately 70° on the slippery granite.'
+Ways up / Channarayanadurga / Time shown:
+  - url: 'https://twinsontoes.com/channarayana-durga-hiking-guide/'
+    checked: '2026-12-31'
+  - url: 'https://www.theloapers.com/2025/10/211-channarayana-durga-21102025.html'
+    checked: '2026-12-31'
+  - note: 'one guide gives 2 hours up; a visitor in October 2025 took about an hour from the foot'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.treksandtrails.in/treks/channarayana-durga/'
+    checked: '2026-12-31'
+  - url: 'https://greenminute.in/2026/05/12/karnataka-suspends-all-trekking-trail-activities-in-forest-areas-with-wildlife/'
+    checked: '2026-12-31'
+  - url: 'https://www.treksandtrails.in/treks/devarayanadurga/'
+    checked: '2026-12-31'

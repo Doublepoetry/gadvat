@@ -1,0 +1,95 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Mirjan",
+     "mr": "मिर्जान",
+     "ll": [74.41857, 14.48934],
+     "ele": 14
+    },
+    "km": 0.2,
+    "climb": 7,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 14, 18, 20, 20 ],
+    "toTop": [
+     [74.41733, 14.48899],
+     [74.41761, 14.48927]
+    ],
+    "bus": {
+     "name": "Angadikere",
+     "mr": null,
+     "km": 6.1
+    },
+    "rail": {
+     "name": "Mirjan",
+     "mr": null,
+     "km": 1.4
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [74.41857, 14.48934],
+     [74.41843, 14.48925],
+     [74.41809, 14.48926],
+     [74.41804, 14.48946],
+     [74.41791, 14.48947],
+     [74.41764, 14.48921],
+     [74.41737, 14.48921],
+     [74.41722, 14.48897],
+     [74.41733, 14.48899]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 27
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [74.41754, 14.48909]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "view",
+    "at": 37
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [74.41824, 14.48905]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "water",
+    "at": 92
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [74.41779, 14.48961]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "water",
+    "at": 193
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [74.41697, 14.48898]
+   }
+  }
+ ]
+}

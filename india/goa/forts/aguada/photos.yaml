@@ -1,0 +1,51 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Fort Aguada Panorama.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Fort_Aguada_Panorama.JPG/1280px-Fort_Aguada_Panorama.JPG"
+  width: 1280
+  height: 281
+  credit: "Rahulpattuvam"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fort_Aguada_Panorama.JPG"
+  taken: "2011-06"
+- file: "FortAquada2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/FortAquada2.jpg/1280px-FortAquada2.jpg"
+  width: 1280
+  height: 960
+  credit: "AaronC's Photos"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:FortAquada2.jpg"
+  taken: "2008-02"
+- file: "Sinquerim Fort Sunset point.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sinquerim_Fort_Sunset_point.jpg/1280px-Sinquerim_Fort_Sunset_point.jpg"
+  width: 1280
+  height: 853
+  credit: "iMahesh"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sinquerim_Fort_Sunset_point.jpg"
+  taken: "2024-08"
+- file: "Old Central Jail Goa-1 012016.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Old_Central_Jail_Goa-1_012016.jpg/1280px-Old_Central_Jail_Goa-1_012016.jpg"
+  width: 1280
+  height: 621
+  credit: "Nikhilb239"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Old_Central_Jail_Goa-1_012016.jpg"
+  taken: "2016-01"
+- file: "FortAquada5.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/FortAquada5.jpg/1280px-FortAquada5.jpg"
+  width: 1280
+  height: 960
+  credit: "Aaron C --> (Flickr: https://www.flickr.com/photos/aaron-photoalbum/) (Theoffice89 (talk))"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:FortAquada5.jpg"

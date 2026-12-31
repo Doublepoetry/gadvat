@@ -1,0 +1,42 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Channarayanadurga1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Channarayanadurga1.jpg/1280px-Channarayanadurga1.jpg"
+  width: 1280
+  height: 960
+  credit: "Vikashegde"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Channarayanadurga1.jpg"
+  taken: "2018-01"
+- file: "Channarayanadurga2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Channarayanadurga2.jpg/1280px-Channarayanadurga2.jpg"
+  width: 1280
+  height: 720
+  credit: "Vikashegde"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Channarayanadurga2.jpg"
+  taken: "2018-01"
+- file: "Chenarayanadurga 03.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Chenarayanadurga_03.jpg/1280px-Chenarayanadurga_03.jpg"
+  width: 1280
+  height: 853
+  credit: "Sivahari"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Chenarayanadurga_03.jpg"
+  taken: "2017-12"
+- file: "Channarayana durga3.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Channarayana_durga3.jpg/1280px-Channarayana_durga3.jpg"
+  width: 1280
+  height: 960
+  credit: "Shyamal"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Channarayana_durga3.jpg"
+  taken: "2017-08"

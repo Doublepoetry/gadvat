@@ -1,0 +1,67 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [13.65148, 77.19965],
+  "osm": "node/1132561849"
+ },
+ "around": {
+  "village": {
+   "name": "Gurammanakatte",
+   "mr": null,
+   "m": 950,
+   "dir": "N"
+  },
+  "pathsKm": 3.1,
+  "pathToTop": true,
+  "outline": [
+   [77.20003, 13.65199],
+   [77.19988, 13.65222],
+   [77.20034, 13.6525],
+   [77.20049, 13.65227],
+   [77.20003, 13.65199]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Viduraswattha",
+   "osm": "node/6069958871",
+   "km": 34
+  },
+  "airport": {
+   "name": "Kempegowda International Airport",
+   "hi": "केम्पेगोडा अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BLR",
+   "osm": "way/252746837",
+   "km": 74
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [77.20132, 13.65287],
+   "ele": 1196,
+   "match": "pin"
+  },
+  "ways": [
+   "madhugiri"
+  ],
+  "flags": []
+ },
+ "address": {
+  "natural": "Madhugiri Betta",
+  "road": "NH69",
+  "hamlet": "Gollahalli",
+  "village": "Dabbegatta",
+  "county": "Madhugiri taluk",
+  "state_district": "Tumakuru",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "country": "India",
+  "country_code": "in"
+ }
+}

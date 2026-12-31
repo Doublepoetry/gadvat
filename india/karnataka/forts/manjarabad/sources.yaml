@@ -1,0 +1,88 @@
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - url: 'https://hassan.nic.in/en/tourist-place/manjrabad-fort/'
+    quote: 'This fort was built by Tipu Sultan in 1792.'
+History:
+  - url: 'https://karnatakatravel.blogspot.com/2019/07/manjrabad-fort.html'
+    quote: 'Its a eight pointed star when viewed from the sky'
+  - url: 'https://www.deccanherald.com/india/karnataka/a-star-attraction-fort-2264304'
+    quote: 'The Manjarabad Fort was built in 1792 when Tipu Sultan wanted to guard the approaches to Mangalore and Coorg'
+  - url: 'https://en.wikipedia.org/wiki/Manjarabad_Fort'
+    quote: 'At this time even the Marathas and the Nizam of Hyderabad had aligned with the British'
+  - url: 'https://www.deccanherald.com/india/karnataka/a-star-attraction-fort-2264304'
+    quote: 'It is his name that is most often associated with sloping-walled, arrow-shaped bastions'
+  - url: 'https://www.deccanherald.com/india/karnataka/a-star-attraction-fort-2264304'
+    quote: 'when he visited the completed fort, Tipu Sultan found the mountain covered by fog and so named the place Manjarabad'
+  - url: 'https://www.livehistoryindia.com/story/monuments/tipu-sultans-star-shaped-fort'
+    quote: 'after the Kannada word ‘manju’ , meaning ‘fog’'
+  - url: 'https://hassan.nic.in/en/tourist-place/manjrabad-fort/'
+    quote: 'wonderstruck by the scenic beauty of Majirabad after witnessing it from the fort and therefore named the fort'
+  - url: 'https://en.wikipedia.org/wiki/Manjarabad_Fort'
+    quote: 'The external walls of the fort have been built with granite stones and lime mortar'
+  - url: 'https://karnatakatravel.blogspot.com/2019/07/manjrabad-fort.html'
+    quote: 'it runs all around except at the entrance'
+  - url: 'https://www.deccanherald.com/india/karnataka/a-star-attraction-fort-2264304'
+    quote: 'carved on the roof of the archway was an eight-pointed star'
+  - url: 'https://www.deccanherald.com/india/karnataka/a-star-attraction-fort-2264304'
+    quote: 'a deep well with steps leading down to it from all four sides'
+  - url: 'https://en.wikipedia.org/wiki/Manjarabad_Fort'
+    quote: 'two cellars were built next to a deep well which were underground structures used to store gunpowder'
+  - url: 'https://www.deccanherald.com/india/karnataka/a-star-attraction-fort-2264304'
+    quote: 'probably the most complete Vaubanesque star-shaped fort in India that you can still see'
+  - url: 'https://www.deccanherald.com/india/karnataka/a-star-attraction-fort-2264304'
+    quote: 'the Archaeological Survey of India, which looks after Manjarabad Fort'
+Best months:
+  - url: 'https://karnatakatourism.org/en/attractions/manjarabad-fort/'
+    checked: '2026-12-31'
+    quote: 'the best time to visit the fort is during winter or post-monsoon'
+  - url: 'https://traveltriangle.com/blog/manjarabad-fort/'
+    checked: '2026-12-31'
+    quote: 'The best months to visit Manjarabad Fort are between June and September, and October and February'
+Rules and closures / Fee:
+  - url: 'https://karnatakatourism.org/en/attractions/manjarabad-fort/'
+    checked: '2026-12-30'
+Rules and closures / Fee (2):
+  - url: 'https://www.drifterbaba.com/2020/12/manjarabad-fort-sakleshpur-karnataka.html'
+    checked: '2026-12-30'
+Rules and closures / Hours:
+  - url: 'https://karnatakatourism.org/en/attractions/manjarabad-fort/'
+    checked: '2026-12-30'
+  - url: 'https://theunstumbled.com/places-to-visit-in-and-around-sakleshpur/'
+    checked: '2026-12-30'
+Food / At the base:
+  - url: 'https://www.drifterbaba.com/2020/12/manjarabad-fort-sakleshpur-karnataka.html'
+    checked: '2026-12-31'
+    quote: 'lots of restaurants are available near the Fort'
+  - url: 'https://karnatakatravel.blogspot.com/2019/07/manjrabad-fort.html'
+    checked: '2026-12-31'
+    quote: 'there are plenty of shops at the base of the hill selling snacks and water'
+'Food / On top, none':
+  - url: 'https://www.drifterbaba.com/2020/12/manjarabad-fort-sakleshpur-karnataka.html'
+    checked: '2026-12-30'
+Stay / At the base:
+  - url: 'https://karnatakatourism.org/en/attractions/manjarabad-fort/'
+    checked: '2026-12-30'
+How to reach / By bus:
+  - url: 'https://theunstumbled.com/places-to-visit-in-and-around-sakleshpur/'
+    checked: '2026-12-31'
+    quote: 'Local buses from the Sakleshpur Bus Stand will drop you at the base of the fort'
+  - url: 'https://www.ontheeve.com/reach/how-to-reach-manjarabad-fort'
+    checked: '2026-12-31'
+    quote: 'these last-mile options may be infrequent, so plan accordingly'
+How to reach / By road:
+  - url: 'https://hassan.nic.in/en/tourist-place/manjrabad-fort/'
+    checked: '2026-12-30'
+How to reach / By road (2):
+  - url: 'https://www.trawell.in/karnataka/sakleshpur/manjarabad-fort'
+    checked: '2026-12-30'
+Railway station:
+  - url: 'https://www.drifterbaba.com/2020/12/manjarabad-fort-sakleshpur-karnataka.html'
+    checked: '2026-12-30'
+Airport:
+  - url: 'https://www.drifterbaba.com/2020/12/manjarabad-fort-sakleshpur-karnataka.html'
+    checked: '2026-12-30'
+Other walking times / Time in the sources:
+  - url: 'https://karnatakatravel.blogspot.com/2019/07/manjrabad-fort.html'
+    checked: '2026-12-31'
+    quote: 'we took the concrete footpath going up the hillock'

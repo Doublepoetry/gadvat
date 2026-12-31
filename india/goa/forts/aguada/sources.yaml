@@ -1,0 +1,97 @@
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - url: 'https://goa-tourism.com/fort/fort-aguada/'
+    quote: 'The fort was completed in 1612 under the watchful eye of Viceroy Ruy Tavara'
+  - url: 'https://web.archive.org/web/2023/https://hpip.org/en/heritage/details/1396'
+    quote: 'The so-called Royal Fortress was operational by 1606. It stood in the shore area on the south side of the peninsula and was completed six years later'
+History:
+  - url: 'https://web.archive.org/web/2023/https://hpip.org/en/heritage/details/1396'
+    quote: 'vessels entering the Mandovi River stopped to take on water from the springs on the current Aguada Hill'
+  - url: 'https://web.archive.org/web/2023/https://hpip.org/en/heritage/details/1396'
+    quote: 'In 1604 a Dutch fleet comprising seven sailing ships anchored for a month in a bay near the peninsula, but the ships suffered no damage'
+  - url: 'https://web.archive.org/web/2023/https://hpip.org/en/heritage/details/1396'
+    quote: 'totalled 14 bastions and extended over about four and a half kilometres'
+  - url: 'https://web.archive.org/web/2023/https://hpip.org/en/heritage/details/1396'
+    quote: 'the fortification was essentially finished by 1635'
+  - url: 'https://goa-tourism.com/fort/fort-aguada/'
+    quote: 'it has never fallen into enemy hands'
+  - url: 'https://web.archive.org/web/2023/https://hpip.org/en/Heritage/Details/1917'
+    quote: 'In 1741 the Aguada and Reis Magos forts resisted an incursion by Bhonsle forces'
+  - url: 'https://goa-tourism.com/fort/fort-aguada/'
+    quote: 'The excavation that was done for the cistern provided the stone which was used to construct the walls'
+  - url: 'https://goa-tourism.com/fort/fort-aguada/'
+    quote: 'The citadel was built in a more or less square shape with bastions'
+  - url: 'https://en.wikipedia.org/wiki/Fort_Aguada'
+    quote: 'The Aguada lighthouse was built in 1864 on a hill located on the west to the fort'
+  - url: 'https://en.wikipedia.org/wiki/Fort_Aguada'
+    quote: 'It was replaced by a new lighthouse in 1976'
+  - url: 'https://web.archive.org/web/2023/https://hpip.org/en/heritage/details/1396'
+    quote: 'after 1961 the Royal Fortress was converted into the Goa territory’s main prison'
+  - url: 'https://en.wikipedia.org/wiki/Fort_Aguada'
+    quote: 'The jail is a part of the fort and was the largest prison in Goa until 2015'
+  - url: 'https://en.wikipedia.org/wiki/Fort_Aguada'
+    quote: 'It was inaugurated on December 19, 2021'
+'Water / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aguada-fort'
+    checked: '2026-12-30'
+Best months:
+  - url: 'https://goadiaries.in/fort-aguada-timings-entry-fee/'
+    checked: '2026-12-30'
+Rules and closures / Fee:
+  - url: 'https://goa-tourism.com/fort/fort-aguada/'
+    checked: '2026-12-30'
+Rules and closures / Closure:
+  - url: 'https://goa-tourism.com/fort/fort-aguada/'
+    checked: '2026-12-30'
+Rules and closures / Rule:
+  - url: 'https://suzutravels.com/fort-aguada/'
+    checked: '2026-12-30'
+Food / At the base:
+  - url: 'https://suzutravels.com/fort-aguada/'
+    checked: '2026-12-30'
+  - url: 'https://goadiaries.in/fort-aguada-timings-entry-fee/'
+    checked: '2026-12-30'
+'Food / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aguada-fort'
+    checked: '2026-12-30'
+  - url: 'https://goadiaries.in/fort-aguada-timings-entry-fee/'
+    checked: '2026-12-30'
+Stay / At the base:
+  - url: 'https://goa-tourism.com/fort/fort-aguada/'
+    checked: '2026-12-30'
+'Stay / On top, none':
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aguada-fort'
+    checked: '2026-12-30'
+How to reach / By bus:
+  - url: 'https://trekshitiz.com/marathi/fort/index.php?slug=aguada-fort'
+    checked: '2026-12-31'
+  - url: 'https://goadiaries.in/fort-aguada-timings-entry-fee/'
+    checked: '2026-12-31'
+How to reach / By road:
+  - url: 'https://goa-tourism.com/fort/fort-aguada/'
+    checked: '2026-12-30'
+Railway station:
+  - url: 'https://suzutravels.com/fort-aguada/'
+    checked: '2026-12-30'
+Where sources disagree / Rules and closures:
+  - url: 'https://goa-tourism.com/fort/fort-aguada/'
+    checked: '2026-12-30'
+  - url: 'https://suzutravels.com/fort-aguada/'
+    checked: '2026-12-30'
+Where sources disagree / Rules and closures (2):
+  - url: 'https://goadiaries.in/goa-forts-timings-entry-fees/'
+    checked: '2026-12-30'
+  - url: 'https://suzutravels.com/fort-aguada/'
+    checked: '2026-12-30'
+Where sources disagree / Rules and closures (3):
+  - url: 'https://suzutravels.com/fort-aguada/'
+    checked: '2026-12-30'
+  - url: 'https://goadiaries.in/fort-aguada-timings-entry-fee/'
+    checked: '2026-12-30'
+Where sources disagree / Airport:
+  - url: 'https://suzutravels.com/fort-aguada/'
+    checked: '2026-12-31'
+    quote: 'about 35 km from Mopa airport and 44 km from Dabolim airport'
+  - url: 'https://goadiaries.in/fort-aguada-timings-entry-fee/'
+    checked: '2026-12-31'

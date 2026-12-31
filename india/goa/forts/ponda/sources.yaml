@@ -1,0 +1,61 @@
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - url: 'https://en.wikipedia.org/wiki/Ponda_Fort'
+    quote: 'probably dates from the rule of the Adil Shahi sultans of Bijapur'
+  - url: 'https://en.wikipedia.org/wiki/Ponda_Fort'
+    quote: 'Shivaji took Ponda in the middle of May 1675 [ 2 ] : 167 and rebuilt the fort'
+History:
+  - url: 'https://en.wikipedia.org/wiki/Ponda_Fort'
+    quote: 'The Portuguese under João de Castro destroyed it in 1549'
+  - url: 'https://en.wikipedia.org/wiki/Ponda_Fort'
+    quote: 'The Portuguese secretly sent the garrison ammunition, and it held out'
+  - url: 'https://en.wikipedia.org/wiki/Siege_of_Ponda_(1675)'
+    quote: 'By 16 May 1675, Ponda fort fell to Shivaji''s forces'
+  - url: 'https://en.wikipedia.org/wiki/Ponda_Fort'
+    quote: 'The small Maratha garrison held out until Sambhaji arrived with 600 men, and the viceroy was forced into a retreat'
+  - url: 'https://mygoldengoa.com/mardangad-maratha-fort-in-ponda'
+    quote: 'to start the construction of a Fort on the highest hillock of Ponda and named it “Mardangad”'
+  - url: 'https://en.wikipedia.org/wiki/Ponda_Fort'
+    quote: 'The Mughals took Ponda from Sambhaji in January 1689'
+  - url: 'https://en.wikipedia.org/wiki/Ponda_Fort'
+    quote: 'Ponda passed permanently to Portugal under treaties with Sonda in 1764 and 1771'
+  - url: 'https://en.wikipedia.org/wiki/Ponda_Fort'
+    quote: 'The fort at Farmagudi was renovated as a park after Goa became part of India'
+  - url: 'https://www.heraldgoa.in/goa/hidden-from-view-by-overgrown-trees-and-bushes-the-majestic-shivaji-fort-at-farmagudi-has-seen-better-days/256908/'
+    quote: 'then rebuilt during the tenure of former Chief Minister Shashikala Kakodkar a few decades ago'
+  - url: 'https://vatadya139873074.wordpress.com/2019/07/28/%E0%A4%AB%E0%A5%8B%E0%A4%82%E0%A4%A1%E0%A4%BE-%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%BE-ponda-fort/'
+    quote: 'गोपाळ गणेश मंदिरासमोर सध्या एक प्रतिकात्मक किल्ल्याची वास्तू उभारली आहे'
+  - url: 'https://en.wikipedia.org/wiki/Ponda_Fort'
+    quote: 'The state government holds its annual Shivaji Jayanti celebrations near the fort, and the fort is repainted beforehand each year. Parts of its walls collapsed in 2015 and 2017'
+  - url: 'https://web.archive.org/web/20230213080737/https://www.navhindtimes.in/2023/02/13/goanews/farmagudi-fort-in-a-state-of-neglect-despite-promises/'
+    quote: 'Even a part of the fort wall had collapsed in 2015'
+  - url: 'https://goanewslink.com/honble-minister-for-tourism-shri-rohan-a-khaunte-reviews-progress-of-chhatrapati-shivaji-maharaj-digital-museum/'
+    quote: 'inspected the ongoing construction of the upcoming Chhatrapati Shivaji Maharaj Digital Museum at Farmagudi, Ponda'
+  - url: 'https://goanewslink.com/honble-minister-for-tourism-shri-rohan-a-khaunte-reviews-progress-of-chhatrapati-shivaji-maharaj-digital-museum/'
+    quote: 'Nearly 60 per cent of the work has been completed, and we are working to complete and inaugurate it in November'
+Rules and closures / Fee:
+  - url: 'https://www.thetoptours.com/asia/india/goa/ponda/top-rated-places-to-visit-in-ponda'
+    checked: '2026-12-30'
+  - url: 'https://www.travanya.com/tourism/india/goa/forts/ponda-fort/'
+    checked: '2026-12-30'
+How to reach / By bus:
+  - url: 'https://ictcon2026.cit.ac.in/venue'
+    checked: '2026-12-30'
+How to reach / By road:
+  - url: 'https://en.wikipedia.org/wiki/Farmagudi'
+    checked: '2026-12-30'
+Railway station:
+  - url: 'https://ictcon2026.cit.ac.in/venue'
+    checked: '2026-12-30'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.thetoptours.com/asia/india/goa/ponda/top-rated-places-to-visit-in-ponda'
+    checked: '2026-12-31'
+  - url: 'https://www.travanya.com/tourism/india/goa/forts/ponda-fort/'
+    checked: '2026-12-31'
+  - url: 'https://audiala.com/en/india/ponda/ponda-fort'
+    checked: '2026-12-31'
+  - url: 'https://goanewslink.com/honble-minister-for-tourism-shri-rohan-a-khaunte-reviews-progress-of-chhatrapati-shivaji-maharaj-digital-museum/'
+    checked: '2026-12-31'
+place.yaml / summit:
+  - note: "The highest ground within 250 m is the next hill, off the fort; the pin, on the fort on imagery, is the top"

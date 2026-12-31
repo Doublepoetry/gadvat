@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '317'
+kind: 'fort'
+notable: false
+locationAccuracy: 'approx'
+# The highest ground within 250 m is the next knob, not Bhima's Gate at the pin
+summit: 'pin'
+wikipedia: 'https://en.wikipedia.org/wiki/Medieval_city_of_Vijayanagara'
+commons: 'Fortifications and gates of the group of monuments at Hampi'
+# A straight line from the road inside the walled city, not a way up: a city on the plain has none
+skipRoutesAt: [[15.31293, 76.48009]]

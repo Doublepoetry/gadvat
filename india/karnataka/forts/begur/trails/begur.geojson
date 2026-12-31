@@ -1,0 +1,46 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Begur",
+     "mr": "बेगूर",
+     "ll": [77.62313, 12.87113],
+     "ele": 922
+    },
+    "km": 0.1,
+    "climb": 3,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [922, 924],
+    "toTop": [
+     [77.62273, 12.87084],
+     [77.62273, 12.86973]
+    ],
+    "bus": {
+     "name": "Begur",
+     "mr": null,
+     "km": 0.4
+    },
+    "rail": {
+     "name": "Huskuru",
+     "mr": null,
+     "km": 9.5
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [77.62313, 12.87113],
+     [77.62295, 12.87097],
+     [77.62269, 12.87093],
+     [77.62273, 12.87084]
+    ]
+   }
+  }
+ ]
+}

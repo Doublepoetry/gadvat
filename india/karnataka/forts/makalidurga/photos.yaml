@@ -1,0 +1,42 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Trail to Makalidurg Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Trail_to_Makalidurg_Fort.jpg/1280px-Trail_to_Makalidurg_Fort.jpg"
+  width: 1280
+  height: 719
+  credit: "Shreekanth Ramasamy"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Trail_to_Makalidurg_Fort.jpg"
+  taken: "2018-11"
+- file: "Makalidurga.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Makalidurga.jpg/1280px-Makalidurga.jpg"
+  width: 1280
+  height: 960
+  credit: "Shyamal"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Makalidurga.jpg"
+  taken: "2015"
+- file: "Makalidurga Hill.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Makalidurga_Hill.jpg/1280px-Makalidurga_Hill.jpg"
+  width: 1280
+  height: 960
+  credit: "Sanjeevengineer"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Makalidurga_Hill.jpg"
+  taken: "2020-11"
+- file: "Maklidurga IMG 7678.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Maklidurga_IMG_7678.jpg/1280px-Maklidurga_IMG_7678.jpg"
+  width: 1280
+  height: 853
+  credit: "Firos AK"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Maklidurga_IMG_7678.jpg"
+  taken: "2017-10"

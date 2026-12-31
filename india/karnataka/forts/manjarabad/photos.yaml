@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Manjarabad Fort 2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Manjarabad_Fort_2.jpg/1280px-Manjarabad_Fort_2.jpg"
+  width: 1280
+  height: 960
+  credit: "Aravind K G"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Manjarabad_Fort_2.jpg"
+  taken: "2008-07"
+- file: "Manjarabad Fort bhvrvb2k23 (193).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Manjarabad_Fort_bhvrvb2k23_%28193%29.jpg/1280px-Manjarabad_Fort_bhvrvb2k23_%28193%29.jpg"
+  width: 1280
+  height: 322
+  credit: "Vinayaraj"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Manjarabad_Fort_bhvrvb2k23_(193).jpg"
+  taken: "2023-01"
+- file: "Manjarabad Fort (26427974255).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Manjarabad_Fort_%2826427974255%29.jpg/1280px-Manjarabad_Fort_%2826427974255%29.jpg"
+  width: 1280
+  height: 848
+  credit: "Ashwin Kumar from Bangalore, India"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Manjarabad_Fort_(26427974255).jpg"
+  taken: "2016-03"
+- file: "Manjarabad fort , Hasan (1).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Manjarabad_fort_%2C_Hasan_%281%29.jpg/1280px-Manjarabad_fort_%2C_Hasan_%281%29.jpg"
+  width: 1280
+  height: 720
+  credit: "Shanmugamp7"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Manjarabad_fort_,_Hasan_(1).jpg"
+  taken: "2018-03"
+- file: "Fort of Sakleshpur.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Fort_of_Sakleshpur.jpg/1280px-Fort_of_Sakleshpur.jpg"
+  width: 1280
+  height: 853
+  credit: "Kushal P K"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fort_of_Sakleshpur.jpg"
+  taken: "2018-04"

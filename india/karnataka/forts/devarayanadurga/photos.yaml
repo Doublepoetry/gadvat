@@ -1,0 +1,32 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "View of Yoga Narasimha temple atop Devarayana Durga hill.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/View_of_Yoga_Narasimha_temple_atop_Devarayana_Durga_hill.jpg/1280px-View_of_Yoga_Narasimha_temple_atop_Devarayana_Durga_hill.jpg"
+  width: 1280
+  height: 853
+  credit: "Dineshkannambadi"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:View_of_Yoga_Narasimha_temple_atop_Devarayana_Durga_hill.jpg"
+  taken: "2016-10"
+- file: "Yoga Narasimha Temple Devarayanadurga.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Yoga_Narasimha_Temple_Devarayanadurga.JPG/1280px-Yoga_Narasimha_Temple_Devarayanadurga.JPG"
+  width: 1280
+  height: 851
+  credit: "Srinivasa83"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Yoga_Narasimha_Temple_Devarayanadurga.JPG"
+  taken: "2009-09"
+- file: "View from Devarayanadurga (33897360691).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_from_Devarayanadurga_%2833897360691%29.jpg/1280px-View_from_Devarayanadurga_%2833897360691%29.jpg"
+  width: 1280
+  height: 720
+  credit: "Aniket Suryavanshi from Solapur, India"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:View_from_Devarayanadurga_(33897360691).jpg"
+  taken: "2017-03"

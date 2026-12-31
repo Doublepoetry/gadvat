@@ -1,0 +1,84 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Devarayanadurga",
+     "mr": null,
+     "ll": [77.21298, 13.37771],
+     "ele": 1169,
+     "away": 810
+    },
+    "km": 0.2,
+    "climb": 41,
+    "min": 20,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 1169, 1199, 1198, 1210 ],
+    "timed": true,
+    "bus": {
+     "name": "Devarayana Durga Bus Stop",
+     "mr": null,
+     "km": 0.7
+    },
+    "rail": {
+     "name": "Kyatsandra",
+     "mr": null,
+     "km": 9.9
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [77.21298, 13.37771],
+     [77.21291, 13.37793],
+     [77.21259, 13.37803],
+     [77.21256, 13.37818],
+     [77.21258, 13.37823],
+     [77.21283, 13.3782],
+     [77.21308, 13.37834],
+     [77.21306, 13.37845],
+     [77.21324, 13.37881],
+     [77.21331, 13.37891],
+     [77.21338, 13.37887]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "view",
+    "at": 213
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [77.21282, 13.37926]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "water",
+    "at": 213
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [77.21352, 13.37929]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "tank",
+    "at": 213
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [77.21329, 13.37931]
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+# No location here: it is OpenStreetMap's, in osm.json, so its licence stays apart from ours.
+id: '325'
+kind: 'fort'
+notable: false
+locationAccuracy: 'close'
+wikidata: 'Q18479272'
+wikipedia: 'https://en.wikipedia.org/wiki/Ponda_Fort'
+commons: 'Ponda Fort'
+summit: 'pin'
+plan:
+  outline: 'way/1185083513'

@@ -1,0 +1,50 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Northern Fort Temple - Badami - Karnataka.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Northern_Fort_Temple_-_Badami_-_Karnataka.jpg/1280px-Northern_Fort_Temple_-_Badami_-_Karnataka.jpg"
+  width: 1280
+  height: 848
+  credit: "Ganesh Subramaniam"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Northern_Fort_Temple_-_Badami_-_Karnataka.jpg"
+  taken: "2015-10"
+- file: "Entrance to the Badami Fort.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/d/df/Entrance_to_the_Badami_Fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Itsmalay~commonswiki"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Badami_Fort.jpg"
+  taken: "2006-12"
+- file: "HBPA N 1008 Badami NorthFort View.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/HBPA_N_1008_Badami_NorthFort_View.jpg/1280px-HBPA_N_1008_Badami_NorthFort_View.jpg"
+  width: 1280
+  height: 594
+  credit: "VasuVR"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:HBPA_N_1008_Badami_NorthFort_View.jpg"
+- file: "HBPA N 574 Badami Lower Shivalaya.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/HBPA_N_574_Badami_Lower_Shivalaya.jpg/1280px-HBPA_N_574_Badami_Lower_Shivalaya.jpg"
+  width: 1280
+  height: 960
+  credit: "VasuVR"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:HBPA_N_574_Badami_Lower_Shivalaya.jpg"
+- file: "Tipu fort Badami.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Tipu_fort_Badami.jpg/1280px-Tipu_fort_Badami.jpg"
+  width: 1280
+  height: 377
+  credit: "Shyamal L."
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tipu_fort_Badami.jpg"
+  taken: "2021-04"

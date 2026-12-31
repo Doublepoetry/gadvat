@@ -1,0 +1,73 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [15.41272, 73.98936],
+  "osm": "way/1185083513"
+ },
+ "around": {
+  "village": {
+   "name": "Ponda",
+   "mr": "फोंडा",
+   "m": 2240,
+   "dir": "SE"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 70,
+   "dir": "W"
+  },
+  "pathsKm": 3,
+  "pathToTop": true,
+  "outline": [
+   [73.98933, 15.41226],
+   [73.98978, 15.41254],
+   [73.98947, 15.41319],
+   [73.98894, 15.41283],
+   [73.98933, 15.41226]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Verna",
+   "osm": "node/4359885197",
+   "km": 11
+  },
+  "airport": {
+   "name": "Goa International Airport",
+   "iata": "GOI",
+   "osm": "way/91549529",
+   "km": 17
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.98936, 15.41272],
+   "ele": 95,
+   "match": "wikidata"
+  },
+  "ways": [
+   "ponda"
+  ],
+  "flags": []
+ },
+ "address": {
+  "tourism": "Shivaji Statue",
+  "road": "Belgaum - Panaji Highway",
+  "suburb": "Farmagudi",
+  "town": "Ponda",
+  "county": "Ponda",
+  "state_district": "South Goa",
+  "state": "Goa",
+  "ISO3166-2-lvl4": "IN-GA",
+  "postcode": "403401",
+  "country": "India",
+  "country_code": "in"
+ }
+}

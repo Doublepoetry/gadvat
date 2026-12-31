@@ -1,0 +1,93 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [17.34192, 76.83207],
+  "osm": "way/329746100"
+ },
+ "around": {
+  "village": {
+   "name": "Nijampura",
+   "mr": null,
+   "m": 3350,
+   "dir": "NE"
+  },
+  "bus": {
+   "name": "Super Market Bus Stand",
+   "mr": null,
+   "m": 450,
+   "dir": "SE"
+  },
+  "onFort": [
+   {
+    "name": "Jama Masjid",
+    "mr": null,
+    "kind": "Mosque",
+    "ll": [76.83064, 17.34093]
+   },
+   {
+    "name": "Mosque",
+    "mr": null,
+    "kind": "Mosque",
+    "ll": [76.83669, 17.34363]
+   }
+  ],
+  "pathsKm": 1.3,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kalaburagi Junction",
+   "hi": "कलबुरगि जंक्शन",
+   "osm": "node/4411002319",
+   "km": 3
+  },
+  "airport": {
+   "name": "Kalaburagi Airport",
+   "iata": "GBI",
+   "osm": "way/574968261",
+   "km": 15
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [76.83068, 17.34275],
+   "ele": 481,
+   "match": "pin"
+  },
+  "ways": [],
+  "road": {
+   "start": {
+    "name": "Kalaburagi",
+    "mr": "गुलबर्गा",
+    "ll": [76.83342, 17.331],
+    "ele": 457
+   },
+   "at": [76.83073, 17.34262],
+   "bus": {
+    "name": "Government Hospital - Sedam Road",
+    "mr": null,
+    "km": 0.2
+   },
+   "rail": {
+    "name": "Kalaburagi Junction",
+    "mr": null,
+    "km": 2
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "historic": "Gulbarga Fort",
+  "road": "Alanda Road",
+  "neighbourhood": "Fort",
+  "suburb": "Rauza",
+  "city": "Kalaburagi",
+  "county": "Kalaburagi taluku",
+  "state_district": "Kalaburagi",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "postcode": "585101",
+  "country": "India",
+  "country_code": "in"
+ }
+}

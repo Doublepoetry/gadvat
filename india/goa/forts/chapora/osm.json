@@ -1,0 +1,89 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [15.606, 73.7364],
+  "osm": "relation/15959326"
+ },
+ "around": {
+  "village": {
+   "name": "Chapora",
+   "mr": null,
+   "m": 670,
+   "dir": "SE"
+  },
+  "bus": {
+   "name": "To Mapusa",
+   "mr": null,
+   "m": 350,
+   "dir": "E"
+  },
+  "onFort": [
+   {
+    "name": "Chapora Fort Hill",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [73.73636, 15.60595]
+   },
+   {
+    "name": "Siddeshwar Devasthan",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.73515, 15.60829]
+   },
+   {
+    "name": "Ganapathy",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [73.73532, 15.60859]
+   },
+   {
+    "name": "Holy Cross Chapel",
+    "mr": null,
+    "kind": "Church",
+    "ll": [73.74072, 15.60361]
+   }
+  ],
+  "pathsKm": 49,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Pernem",
+   "mr": "पेडणे",
+   "hi": "पेडणे",
+   "osm": "node/2093284065",
+   "km": 14
+  },
+  "airport": {
+   "name": "Manohar International Airport",
+   "hi": "मनोहर अंतर्राष्ट्रीय हवाईअड्डा",
+   "iata": "GOX",
+   "osm": "way/952223958",
+   "km": 20
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.7364, 15.606],
+   "ele": 69,
+   "match": "pin"
+  },
+  "ways": [
+   "chapora"
+  ],
+  "flags": []
+ },
+ "address": {
+  "historic": "Chapora Fort",
+  "road": "Chapora Jetty Road",
+  "neighbourhood": "Dabhol Vaddo",
+  "village": "Chapora",
+  "county": "Bardez",
+  "state_district": "North Goa",
+  "state": "Goa",
+  "ISO3166-2-lvl4": "IN-GA",
+  "postcode": "403509",
+  "country": "India",
+  "country_code": "in"
+ }
+}

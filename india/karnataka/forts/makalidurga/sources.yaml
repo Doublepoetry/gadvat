@@ -1,0 +1,87 @@
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+History:
+  - url: 'https://bangalorerural.nic.in/en/tourist-place/makalidurga-hill/'
+    quote: 'The place was later captured by Shahaji (father of Shivaji) after Vijayanagara Empire and then was ruled by Kempe Gowda after he captured that from Shahaji'
+  - url: 'https://twinsontoes.com/trek-to-the-nine-hill-forts-from-bangalore-navadurga/'
+    quote: 'there is not much information on the history of the Makalidurga fort'
+  - url: 'https://en.wikipedia.org/wiki/Shahaji'
+    quote: 'In 1638, he received the jagir of Bangalore after Bijapur''s invasion of Kempe Gowda III''s territories'
+  - url: 'https://archive.org/stream/dli.ernet.29464/29464-Mysore%20Gazetteer%20Vol-v_djvu.txt'
+    quote: 'he was afterwards granted as a Jagir Bangalore, Kolar. Hoskote, Dodballapur and Sira'
+  - url: 'https://twinsontoes.com/makalidurga-hiking-guide/'
+    quote: 'The famous Tippu Sultan has been credited with strengthening this fort during his administration'
+  - url: 'https://twinsontoes.com/makalidurga-hiking-guide/'
+    quote: 'by Mr. Peshwa Madhavarao in 1761 AD'
+  - url: 'https://twinsontoes.com/makalidurga-hiking-guide/'
+    quote: 'On the 10th of September, 1790, Major Goudi orchestrated a surprise attack on this fort and seized it'
+  - url: 'https://twinsontoes.com/makalidurga-hiking-guide/'
+    quote: 'Francis Bukan, who visited this place after Tippu’s reign, recites the Maakali fort in his reports. By that time, it had become a peaceful place and a hospitable place to many saints and sages'
+  - url: 'https://karnatakatravel.blogspot.com/2014/01/fort-makalidurga.html'
+    quote: 'There''s an outer fort and an inner fort'
+  - url: 'https://karnatakatravel.blogspot.com/2014/01/fort-makalidurga.html'
+    quote: 'Close to the temple is a 6'' tall rough cut granite pillar'
+  - url: 'https://bangalorerural.nic.in/en/tourist-place/makalidurga-hill/'
+    quote: 'Hill has a fort on top, at a height of 1,117 m'
+'Water / On the way, none':
+  - url: 'https://twinsontoes.com/makalidurga-hiking-guide/'
+    checked: '2026-12-30'
+Water / On top:
+  - url: 'https://karnatakatravel.blogspot.com/2014/01/fort-makalidurga.html'
+    checked: '2026-12-31'
+Best months:
+  - url: 'https://bangalorerural.nic.in/en/tourist-place/makalidurga-hill/'
+    checked: '2026-12-30'
+Guide / Needed:
+  - url: 'https://www.outlooktraveller.com/News/karnataka-makes-certified-nature-guides-mandatory-for-all-official-trekking-routes'
+    checked: '2026-12-30'
+  - url: 'https://www.wanderophile.com/post/karnataka-trekking-permits'
+    checked: '2026-12-30'
+Rules and closures / Fee:
+  - url: 'https://www.wanderophile.com/post/karnataka-trekking-permits'
+    checked: '2026-12-30'
+Rules and closures / Permit:
+  - url: 'https://www.wanderophile.com/post/karnataka-trekking-permits'
+    checked: '2026-12-30'
+Rules and closures / Hours:
+  - url: 'https://www.wanderophile.com/post/karnataka-trekking-permits'
+    checked: '2026-12-30'
+Rules and closures / Rule:
+  - url: 'https://en.wikipedia.org/wiki/Makalidurga'
+    checked: '2026-12-30'
+'Food / At the base, none':
+  - url: 'https://twinsontoes.com/makalidurga-hiking-guide/'
+    checked: '2026-12-30'
+'Food / On top, none':
+  - url: 'https://twinsontoes.com/makalidurga-hiking-guide/'
+    checked: '2026-12-30'
+'Stay / On top, none':
+  - url: 'https://twinsontoes.com/makalidurga-hiking-guide/'
+    checked: '2026-12-30'
+How to reach / By bus:
+  - url: 'https://bangalorerural.nic.in/en/tourist-place/makalidurga-hill/'
+    checked: '2026-12-30'
+How to reach / By road:
+  - url: 'https://bangalorerural.nic.in/en/tourist-place/makalidurga-hill/'
+    checked: '2026-12-30'
+  - url: 'https://en.wikipedia.org/wiki/Makalidurga'
+    checked: '2026-12-30'
+Railway station:
+  - url: 'https://twinsontoes.com/makalidurga-hiking-guide/'
+    checked: '2026-12-30'
+Airport:
+  - url: 'https://bangalorerural.nic.in/en/tourist-place/makalidurga-hill/'
+    checked: '2026-12-30'
+Mobile signal:
+  - url: 'https://twinsontoes.com/makalidurga-hiking-guide/'
+    checked: '2026-12-31'
+Ways up / Gunjuru / Time shown:
+  - url: 'https://twinsontoes.com/makalidurga-hiking-guide/'
+    checked: '2026-12-31'
+    quote: 'Duration: 1-3 hours for the ascend, 30-60 minutes to descend'
+  - note: 'the page crosses the railway to a gate beside a small temple and ends at the Shiva temple on top; on OpenStreetMap the Gunjuru way starts at that railway crossing, with the car park across the line. Wikipedia: 4 km and about 3 hours in all'
+mr.md:
+  - url: 'https://kn.wikipedia.org/wiki/ಮಾಕಳಿದುರ್ಗ'
+    quote: 'ಮಾಕಳಿದುರ್ಗ ಎಂಬುದು ದೊಡ್ಡಬಳ್ಳಾಪುರ ತಾಲೂಕಿನಲ್ಲಿರುವ ಬೆಟ್ಟ'
+hi.md:
+  - note: 'the name is spelt as on the station sign in our photo Makalidurga.jpg: माकलीदुर्ग'

@@ -17,7 +17,11 @@ export const REGIONS = {
 	'North Maharashtra': 'उत्तर महाराष्ट्र',
 	Marathwada: 'मराठवाडा',
 	Vidarbha: 'विदर्भ',
-	'Outside Maharashtra': 'महाराष्ट्राबाहेर'
+	Goa: 'गोवा',
+	'Coastal Karnataka': 'किनारी कर्नाटक',
+	Malnad: 'मलनाड',
+	'North Karnataka': 'उत्तर कर्नाटक',
+	'South Karnataka': 'दक्षिण कर्नाटक'
 };
 
 export const DISTRICTS = {
@@ -56,7 +60,40 @@ export const DISTRICTS = {
 	Wardha: 'वर्धा',
 	Washim: 'वाशिम',
 	Yavatmal: 'यवतमाळ',
-	'North Goa (Goa)': 'उत्तर गोवा'
+	'North Goa (Goa)': 'उत्तर गोवा',
+	'South Goa (Goa)': 'दक्षिण गोवा',
+	'Kushavati (Goa)': 'कुशावती',
+	Bagalkote: 'बागलकोट',
+	Ballari: 'बळ्ळारी',
+	Belagavi: 'बेळगाव',
+	'Bengaluru North': 'बेंगळुरू उत्तर',
+	'Bengaluru South': 'बेंगळुरू दक्षिण',
+	'Bengaluru Urban': 'बेंगळुरू शहर',
+	Bidar: 'बीदर',
+	Chamarajanagara: 'चामराजनगर',
+	Chikkaballapura: 'चिक्कबळ्ळापूर',
+	Chikkamagaluru: 'चिकमगळूर',
+	Chitradurga: 'चित्रदुर्ग',
+	'Dakshina Kannada': 'दक्षिण कन्नड',
+	Davanagere: 'दावणगेरे',
+	Dharwad: 'धारवाड',
+	Gadag: 'गदग',
+	Hassan: 'हासन',
+	Haveri: 'हावेरी',
+	Kalaburagi: 'कलबुर्गी',
+	Kodagu: 'कोडगू',
+	Kolar: 'कोलार',
+	Koppal: 'कोप्पळ',
+	Mandya: 'मंड्या',
+	Mysuru: 'म्हैसूर',
+	Raichur: 'रायचूर',
+	Shivamogga: 'शिवमोग्गा',
+	Tumakuru: 'तुमकुरू',
+	Udupi: 'उडुपी',
+	'Uttara Kannada': 'उत्तर कन्नड',
+	Vijayanagara: 'विजयनगर',
+	Vijayapura: 'विजयपुरा',
+	Yadgir: 'यादगीर'
 };
 
 // close: pin checked; approx: near the fort; rough: may be some way off; none: not on the map.

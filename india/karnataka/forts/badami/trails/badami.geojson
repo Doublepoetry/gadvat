@@ -1,0 +1,80 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Badami",
+     "mr": null,
+     "ll": [75.68458, 15.92133],
+     "ele": 591,
+     "away": 420
+    },
+    "km": 0.2,
+    "climb": 49,
+    "min": 10,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 591, 617, 633 ],
+    "toTop": [
+     [75.68389, 15.92215],
+     [75.68429, 15.92296]
+    ],
+    "bus": {
+     "name": "Bus station",
+     "mr": null,
+     "km": 19.6
+    },
+    "rail": {
+     "name": "Yaragoppa",
+     "mr": null,
+     "km": 4.2
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [75.68458, 15.92133],
+     [75.68428, 15.92152],
+     [75.68422, 15.92177],
+     [75.68389, 15.92215]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gate",
+    "at": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [75.68446, 15.92139]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "view",
+    "at": 113
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [75.68328, 15.92155]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gate",
+    "at": 122
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [75.68363, 15.92209]
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '319'
+kind: 'fort'
+notable: false
+location: [13.72003, 75.11907]
+locationAccuracy: 'close'
+wikidata: 'Q6379055'
+wikipedia: 'https://en.wikipedia.org/wiki/Kavaledurga_Fort'
+commons: 'Kavaledurga Fort'
+plan:
+  outline: 'way/187756773'

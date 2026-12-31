@@ -1,0 +1,42 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Bhima's Gate at Hampi - Rupesh Sarkar - 6.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bhima%27s_Gate_at_Hampi_-_Rupesh_Sarkar_-_6.jpg/1280px-Bhima%27s_Gate_at_Hampi_-_Rupesh_Sarkar_-_6.jpg"
+  width: 1280
+  height: 853
+  credit: "Rupeshsarkar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bhima%27s_Gate_at_Hampi_-_Rupesh_Sarkar_-_6.jpg"
+  taken: "2022-08"
+- file: "Bhima's Gate at Hampi - Rupesh Sarkar - 2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bhima%27s_Gate_at_Hampi_-_Rupesh_Sarkar_-_2.jpg/1280px-Bhima%27s_Gate_at_Hampi_-_Rupesh_Sarkar_-_2.jpg"
+  width: 1280
+  height: 853
+  credit: "Rupeshsarkar"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bhima%27s_Gate_at_Hampi_-_Rupesh_Sarkar_-_2.jpg"
+  taken: "2022-08"
+- file: "Domed Gateway.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Domed_Gateway.jpg/1280px-Domed_Gateway.jpg"
+  width: 1280
+  height: 1920
+  credit: "Shriram Swaminathan"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Domed_Gateway.jpg"
+  taken: "2012-09"
+- file: "Hampi Walls.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Hampi_Walls.jpg/1280px-Hampi_Walls.jpg"
+  width: 1280
+  height: 960
+  credit: "PP Yoonus (ppyoonus@yahoo.co.in)"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Hampi_Walls.jpg"
+  taken: "2011-09"

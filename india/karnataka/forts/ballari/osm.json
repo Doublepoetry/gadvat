@@ -1,0 +1,89 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [15.1485, 76.91048],
+  "osm": "way/1408833773"
+ },
+ "around": {
+  "village": {
+   "name": "Batri",
+   "mr": null,
+   "m": 2900,
+   "dir": "NW"
+  },
+  "bus": {
+   "name": "Private Bus Terminal",
+   "mr": null,
+   "m": 1230,
+   "dir": "SE"
+  },
+  "onFort": [
+   {
+    "name": "Ballari Gudda",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [76.91116, 15.14931]
+   }
+  ],
+  "pathsKm": 1.2,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Ballari Junction",
+   "osm": "node/6132090321",
+   "km": 1
+  },
+  "airport": {
+   "name": "Vidyanagar Jindal Airport",
+   "iata": "VDY",
+   "osm": "way/1157260545",
+   "km": 29
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [76.91104, 15.14794],
+   "ele": 602,
+   "match": "pin"
+  },
+  "ways": [],
+  "estimate": {
+   "start": {
+    "name": "Ballari",
+    "mr": "बेळ्ळारी",
+    "ll": [76.91733, 15.14302],
+    "ele": 462
+   },
+   "straightKm": 0.9,
+   "km": 1.3,
+   "climb": 140,
+   "min": 30,
+   "grade": "easy",
+   "bus": {
+    "name": "Veni Virapura",
+    "mr": null,
+    "km": 13.4
+   },
+   "rail": {
+    "name": "Ballari Junction",
+    "mr": null,
+    "km": 0.7
+   }
+  },
+  "flags": []
+ },
+ "address": {
+  "historic": "Ballari Fort",
+  "road": "Uphill Fort Entry Road",
+  "suburb": "Cowl Bazar",
+  "city": "Ballari",
+  "county": "Bellary taluk",
+  "state_district": "Ballari",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "postcode": "583102",
+  "country": "India",
+  "country_code": "in"
+ }
+}

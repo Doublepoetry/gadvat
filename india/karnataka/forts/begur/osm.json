@@ -1,0 +1,94 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [12.87084, 77.62273],
+  "osm": "way/128222249"
+ },
+ "around": {
+  "village": {
+   "name": "Vittasandra",
+   "mr": null,
+   "m": 2580,
+   "dir": "SE"
+  },
+  "bus": {
+   "name": "Begur",
+   "mr": null,
+   "m": 480,
+   "dir": "NE"
+  },
+  "pathsKm": 29.8,
+  "pathToTop": true,
+  "outline": [
+   [77.6226, 12.8702],
+   [77.62231, 12.87033],
+   [77.62212, 12.87057],
+   [77.62206, 12.87079],
+   [77.62206, 12.87093],
+   [77.62216, 12.87118],
+   [77.62231, 12.87135],
+   [77.62243, 12.87143],
+   [77.62265, 12.87149],
+   [77.62282, 12.87149],
+   [77.62305, 12.87142],
+   [77.62315, 12.87135],
+   [77.62323, 12.87128],
+   [77.62324, 12.87126],
+   [77.62331, 12.87117],
+   [77.62339, 12.87095],
+   [77.6234, 12.87082],
+   [77.62334, 12.87058],
+   [77.62321, 12.87039],
+   [77.62309, 12.87029],
+   [77.62288, 12.87021],
+   [77.62273, 12.87019],
+   [77.6226, 12.8702]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Huskuru",
+   "osm": "node/10124208025",
+   "km": 10
+  },
+  "airport": {
+   "name": "Kempegowda International Airport",
+   "hi": "केम्पेगोडा अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BLR",
+   "osm": "way/252746837",
+   "km": 37
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [77.62273, 12.86973],
+   "ele": 925,
+   "match": "pin"
+  },
+  "ways": [
+   "begur"
+  ],
+  "flags": []
+ },
+ "address": {
+  "historic": "Begur Fort",
+  "road": "Begur-Koppa Road",
+  "neighbourhood": "Yelenahalli",
+  "suburb": "Beguru",
+  "city_district": "Bengaluru South City Corporation",
+  "city": "Bengaluru",
+  "county": "Bangalore South",
+  "state_district": "Bengaluru Urban",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "postcode": "560114",
+  "country": "India",
+  "country_code": "in"
+ }
+}

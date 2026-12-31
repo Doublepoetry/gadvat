@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Bellary Fort 1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Bellary_Fort_1.jpg/1280px-Bellary_Fort_1.jpg"
+  width: 1280
+  height: 853
+  credit: "Marc Roberts"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bellary_Fort_1.jpg"
+  taken: "2008-01"
+- file: "Ballari-Fort-01.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Ballari-Fort-01.JPG/1280px-Ballari-Fort-01.JPG"
+  width: 1280
+  height: 853
+  credit: "Vikashegde"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ballari-Fort-01.JPG"
+  taken: "2014-10"
+- file: "BELLARY FORT1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/BELLARY_FORT1.jpg/1280px-BELLARY_FORT1.jpg"
+  width: 1280
+  height: 849
+  credit: "Ravibhalli"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:BELLARY_FORT1.jpg"
+  taken: "2010-07"
+- file: "Ballari-Fort-02.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ballari-Fort-02.JPG/1280px-Ballari-Fort-02.JPG"
+  width: 1280
+  height: 853
+  credit: "Vikashegde"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ballari-Fort-02.JPG"
+  taken: "2014-10"
+- file: "BELLARY FORT 2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/BELLARY_FORT_2.jpg/1280px-BELLARY_FORT_2.jpg"
+  width: 1280
+  height: 859
+  credit: "Ravibhalli"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:BELLARY_FORT_2.jpg"
+  taken: "2010-07"

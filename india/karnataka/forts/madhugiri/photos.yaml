@@ -1,0 +1,42 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Madhugiri Hill Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Madhugiri_Hill_Fort.jpg/1280px-Madhugiri_Hill_Fort.jpg"
+  width: 1280
+  height: 720
+  credit: "Anu 21 Anusha"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Madhugiri_Hill_Fort.jpg"
+  taken: "2021-10"
+- file: "Madhugiri 1.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Madhugiri_1.JPG/1280px-Madhugiri_1.JPG"
+  width: 1280
+  height: 960
+  credit: "Saurabh Sharan"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Madhugiri_1.JPG"
+  taken: "2008-12"
+- file: "Madhugiri Fort entrance at summit Karnataka.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Madhugiri_Fort_entrance_at_summit_Karnataka.jpg/1280px-Madhugiri_Fort_entrance_at_summit_Karnataka.jpg"
+  width: 1280
+  height: 960
+  credit: "NithishKWiki"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Madhugiri_Fort_entrance_at_summit_Karnataka.jpg"
+  taken: "2024-12"
+- file: "Madhugiri Fort top.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Madhugiri_Fort_top.jpg/1280px-Madhugiri_Fort_top.jpg"
+  width: 1280
+  height: 917
+  credit: "Sangrambiswas"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Madhugiri_Fort_top.jpg"
+  taken: "2016-05"

@@ -65,7 +65,7 @@ Rajgad began as Murumbdev, a hill the young Shivaji took in the 1640s …
 | `name`          | Yes    | `Raigad Fort`, not `Raigad`                                                                                                |
 | `type`          | Yes    | See [Types](#types)                                                                                                        |
 | `district`      | Yes    | See [Districts](#districts); may be left out where nobody knows the location                                               |
-| `region`        | No     | `Konkan`, `Western Maharashtra`, `North Maharashtra`, `Marathwada`, `Vidarbha` or `Outside Maharashtra` (Terekhol, in Goa) |
+| `region`        | No     | See [Regions](#regions)                                                                                                    |
 | `also called`   | No     | A list of other names, in any script. Search finds the place by them; they are not shown                                   |
 | `built`         | No     | Builder or period: `Nizam Shahi; present fort 1559`. Not on a trek or a waterfall                                          |
 | `height`        | No     | `1394 m`, only where the map's own height is wrong: see [The top's height](#the-tops-height)                               |
@@ -382,6 +382,17 @@ A page with a day is one the line stands on: its `url` (https) and the day it wa
 - `Trek` (ट्रेक): a walk to a peak, pass, valley, cave or pinnacle that is not a fort
 - `Waterfall` (धबधबा): a waterfall, reached on foot or seen from the road
 
+## Regions
+
+The list, with Marathi names, is `REGIONS` in `checks/places.js`:
+
+- Maharashtra: `Konkan`, `Western Maharashtra`, `North Maharashtra`, `Marathwada`, `Vidarbha`
+- Goa: `Goa`
+- `Coastal Karnataka`: Uttara Kannada, Udupi, Dakshina Kannada
+- `Malnad`: Shivamogga, Chikkamagaluru, Hassan, Kodagu
+- `North Karnataka`: Bagalkote, Ballari, Belagavi, Bidar, Dharwad, Gadag, Haveri, Kalaburagi, Koppal, Raichur, Vijayanagara, Vijayapura, Yadgir
+- `South Karnataka`: the other districts, from Chitradurga and Davanagere to Mysuru and Chamarajanagara
+
 ## Districts
 
 Use the current official names (`Ahilyanagar`, not `Ahmednagar`). The list, with Marathi names, is `DISTRICTS` in `checks/places.js`:
@@ -391,7 +402,14 @@ Ahilyanagar, Akola, Amravati, Beed, Bhandara, Buldhana, Chandrapur,
 Chhatrapati Sambhajinagar, Dharashiv, Dhule, Gadchiroli, Gondia, Hingoli,
 Jalgaon, Jalna, Kolhapur, Latur, Mumbai, Nagpur, Nanded, Nandurbar, Nashik,
 Palghar, Parbhani, Pune, Raigad, Ratnagiri, Sangli, Satara, Sindhudurg,
-Solapur, Thane, Wardha, Washim, Yavatmal, North Goa (Goa)
+Solapur, Thane, Wardha, Washim, Yavatmal
+
+North Goa (Goa), South Goa (Goa), Kushavati (Goa),
+Bagalkote, Ballari, Belagavi, Bengaluru North, Bengaluru South, Bengaluru
+Urban, Bidar, Chamarajanagara, Chikkaballapura, Chikkamagaluru, Chitradurga,
+Dakshina Kannada, Davanagere, Dharwad, Gadag, Hassan, Haveri, Kalaburagi,
+Kodagu, Kolar, Koppal, Mandya, Mysuru, Raichur, Shivamogga, Tumakuru, Udupi,
+Uttara Kannada, Vijayanagara, Vijayapura, Yadgir
 ```
 
 ## Checklist

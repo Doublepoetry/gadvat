@@ -1,0 +1,12 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Fort entrance, Begur.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/b/b0/Fort_entrance%2C_Begur.jpg"
+  width: 1280
+  height: 960
+  credit: "MDyuvanD"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fort_entrance,_Begur.jpg"
+  taken: "2025-08"
