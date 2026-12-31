@@ -59,10 +59,6 @@ Ships coming in from Europe took on water at the springs of this hill, and the P
 
 - Thivim station is 23 km away by road and Madgaon station 47 km.
 
-## Airport
-
-- Dabolim airport is 44 km away.
-
 ## Photos
 
 - Fort Aguada Panorama.JPG: The yard of the hilltop fort, with the lighthouse of 1864
@@ -81,7 +77,7 @@ Ships coming in from Europe took on water at the springs of this hill, and the P
 - Rules and closures: Goa Tourism lists the fort as open daily from 9:30 am to 6 pm. A travel page citing an ASI ticket gives 6 am to 6 pm, with entry ending 30 minutes before sunset. Arrive well before sunset.
 - Rules and closures: Goa Diaries (2026) says the hilltop fort is free. Another page, checked in December 2026, says Indian adults pay Rs 20 online or Rs 25 at the counter. Carry small notes and photo ID.
 - Rules and closures: Jail museum in the lower fort: one page calls it free and open 10 am to 8 pm; Goa Diaries repeats 2023 reports of Rs 100 for Goans, Rs 200 for other Indians and Rs 400 for foreigners. Ask at the gate.
-- Airport: One travel page puts Mopa airport about 35 km from the fort by road; Goa Diaries says 48 km. Allow time for the longer distance.
+- Airport: One travel page puts Dabolim airport 44 km from the fort and Mopa airport about 35 km; Goa Diaries says 45 and 48 km. Allow time for the longer distance.
 
 ## Not found yet
 

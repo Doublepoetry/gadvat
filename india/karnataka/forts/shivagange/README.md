@@ -93,6 +93,7 @@ Come here for the temples and the climb rather than for ramparts. Shivagange was
 
 - Rules and closures: On 11 May 2026 Karnataka suspended treks in forests with leopards, bears or elephants until further orders. Some trails have reopened; we found no page that settles whether this hill is open. Ask the local forest range office before you go.
 - Rules and closures: A hiking guide from 2024 gives the parking charge at the foot as 40 rupees for a two-wheeler and 100 for a car; a visitor in September 2024 paid 40 for a car.
+- Other walking times: A hiking guide gives 2 to 3 hours up and 1 hour down, and a trek page 3 to 5 hours there and back, breaks included. Trawell says 30 to 40 minutes to the hilltop, one way. Plan for the longer time.
 
 ## Not found yet
 

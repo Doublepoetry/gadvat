@@ -4,7 +4,7 @@ also called: ['ಐಹೊಳೆ ಕೋಟೆ', 'Aivalli', 'Ahivolal', 'Aryapura']
 type: Hill Fort
 district: Bagalkote
 region: North Karnataka
-built: 'Walls of Aihole: 6th or 11th-12th century, pages differ'
+built: 'Aihole walled in the 11th-12th century; one page names a 6th-century fort'
 ---
 
 # Aihole Fort
@@ -17,7 +17,7 @@ Pulakeshin II and Ravikirti's inscription of 634
 
 ## History
 
-The fort stands on the flat top of Meguti hill, above Aihole and its many temples. Its rubble wall forms an enclosure around the Meguti temple, a Jain shrine. An inscription there dates the temple to 634, in the reign of the Chalukya king Pulakeshin II, and names the poet Ravikirti, who had it built. Aihole was walled too, in a rough circle. The district website dates that fort to the 6th century, Wikipedia to the 11th and 12th, under the Late Chalukyas, when a famous guild of craftsmen and merchants was based here. After Vijayanagara lost the battle of Talikota in 1565, the place went to the Adil Shahis of Vijayapura. By 2011 the hilltop walls had been repaired with stones and mud. In places they are barely 10 feet high, with bastions at some of the corners. The gateway faces the temple, and from it a long stairway runs down past a two-storey Buddhist shrine, partly cut into the rock. Apart from the walls, no buildings of the fort survive. Outside them, dozens of megalithic tombs lie on the hill, far older than any wall. From the top you look out over the whole village and its monuments.
+The fort stands on the flat top of Meguti hill, above Aihole and its many temples. Its rubble wall encloses the Meguti temple, a Jain shrine. An inscription there dates the temple to 634, in the reign of the Chalukya king Pulakeshin II, and names the poet Ravikirti, who had it built. Aihole was walled too, in a rough circle, by the Late Chalukyas in the 11th and 12th centuries, says Wikipedia. A famous guild of craftsmen and merchants was then based here. The district website mentions traces of a 6th-century fort, but not where. After Vijayanagara lost the battle of Talikota in 1565, the place went to the Adil Shahis of Vijayapura. By 2011 the hilltop walls had been repaired with stones and mud. In places they are barely 10 feet high, with bastions at some of the corners. The gateway faces the temple, and from it a long stairway runs down past a two-storey Buddhist shrine, partly cut into the rock. Apart from the walls, no buildings of the fort survive. Outside them, dozens of megalithic tombs lie on the hill, far older than any wall. From the top you look out over the whole village and its monuments.
 
 ## In short
 

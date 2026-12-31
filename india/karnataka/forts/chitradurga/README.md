@@ -58,7 +58,7 @@ Chitradurga spreads over seven rocky hills beside its town. Its local name means
 
 ## Airport
 
-- Hubballi airport is about 186 km away, Bengaluru airport 197 to 210 km. Shivamogga airport, with flights since 2023, is nearer in a straight line.
+- Hubballi airport is about 186 km away, Bengaluru airport 197 to 210 km. Shivamogga has an airport too, with flights since 2023; no page we read gives its distance.
 
 ## Mobile signal
 

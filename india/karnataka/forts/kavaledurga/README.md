@@ -60,10 +60,6 @@ Kavaledurga stands on a hill in thick forest near Thirthahalli. By tradition the
 
 - Time shown: 1.5 to 2 hours, one way
 
-## Other walking times
-
-- Time in the sources: 2 to 3 hours, there and back. Going up from the parking area, round the fort and back takes two to three hours.
-
 ## Photos
 
 - Aerial view of Kavale Durga Fort, Thirthahalli, Shimoga.jpg: Ruins on the hill, seen from above
@@ -82,6 +78,7 @@ Kavaledurga stands on a hill in thick forest near Thirthahalli. By tradition the
 - Best months: The blog that describes the way best prefers July to January; a travel site says December to April. In the rains the path is very slippery.
 - Rules and closures: On 11 May 2026 Karnataka suspended treks in forests with leopards, bears or elephants until further orders. Some trails have reopened; we found no page that settles whether this hill is open. Ask the local forest range office before you go.
 - Rules and closures: A blogger wrote in August 2024 that the topmost part was closed to visitors. A newspaper writer reached the summit in 2025. Ask at the entrance.
+- Other walking times: Two blogs give the climb alone 1.5 hours at most and 2 hours; the second allows 4 hours in all. The Shivamogga tourism site says 1.5 to 2 hours, not for which part. Another blog says about 3 hours in all, and Karnataka Tourism 2 to 3 hours to explore the fort. Allow 4 hours.
 
 ## Not found yet
 

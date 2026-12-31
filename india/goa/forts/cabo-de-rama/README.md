@@ -4,7 +4,7 @@ also called: ['Kholgad', 'खोलगड', 'Praça do Cabo de Rama', 'Cape of R
 type: Coastal Fort
 district: Kushavati (Goa)
 region: Goa
-built: Older than the Portuguese, who got it in 1763-64
+built: Older than the Portuguese, who got it in 1763 or 1791
 ---
 
 # Cabo de Rama Fort
@@ -17,7 +17,7 @@ Raja of Soonda, the Portuguese, prison of 1935 to 1955
 
 ## History
 
-Before any European flag flew here, Hindu and Muslim rulers held this headland by turns. In 1763-64, when Hyder Ali of Mysuru attacked the Raja of Soonda, it passed to the Portuguese, who gave the Raja shelter. The new owners put up barracks, command posts and rooms for officers, mounted 21 guns and built a chapel to Saint Anthony. British troops occupied it for some years between 1797 and 1813. Mysuru, the main rival of the Portuguese here, was defeated in 1799, and in time the stronghold became a prison, in use from 1935 to 1955. The walls take in about 18 hectares of the cape. Much of it is now in ruins: only one wall is said to survive whole, though the main entrance has been rebuilt. A few old cannon lie where they were left. The white chapel is still used for worship and is the best kept building, while the old prison rooms serve as a government outpost. On the west the ground breaks off in cliffs above the Arabian Sea. The name, Cape of Rama, comes from a tradition that Rama and Sita stayed here in exile.
+Before any European flag flew here, Hindu and Muslim rulers held this headland by turns. When Hyder Ali of Mysuru attacked the Raja of Soonda in 1763, the Raja took shelter with the Portuguese. Goa Tourism says they took the fort that year; a Marathi blog says they only kept a garrison until 1791. The new owners put up barracks, command posts and rooms for officers, mounted 21 guns and built a chapel to Saint Anthony. British troops occupied it for some years between 1797 and 1813. Mysuru, the main rival of the Portuguese here, was defeated in 1799, and in time the stronghold became a prison, in use from 1935 to 1955. The walls take in about 18 hectares of the cape. Much of it is now in ruins: only one wall is said to survive whole, though the main entrance has been rebuilt. A few old cannon lie where they were left. The white chapel is still used for worship and is the best kept building, while the old prison rooms serve as a government outpost. On the west the ground breaks off in cliffs above the Arabian Sea. The name, Cape of Rama, comes from a tradition that Rama and Sita stayed here in exile.
 
 ## In short
 

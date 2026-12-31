@@ -14,10 +14,11 @@
     },
     "km": 0.2,
     "climb": 41,
-    "min": 10,
+    "min": 20,
     "grade": "easy",
     "roadNearTop": true,
     "profile": [ 1169, 1199, 1198, 1210 ],
+    "timed": true,
     "bus": {
      "name": "Devarayana Durga Bus Stop",
      "mr": null,

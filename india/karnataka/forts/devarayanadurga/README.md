@@ -17,7 +17,7 @@ Chikka Devaraja Wodeyar; the chief Jadaka before him
 
 ## History
 
-Devarayanadurga is first of all a temple hill, but parts of its fort still stand. In old times the place was called Anebiddasari, the cliff where the elephant fell. A chief named Jadaka later held the hill, and it became Jadakanadurga. In 1676 the Mysuru king Chikka Devaraja Wodeyar captured it after a long siege; an older book says 1696. He built the fort walls and gave the hill his own name. An inscription from 1699 records the new name. In its full form the fort had seven gates, and the hill rises in three levels. The village and the temple of Lakshmi Narasimha are on the lowest level. The middle one had houses and offices, already in ruins about a hundred years ago. The summit has a second Narasimha temple, close to a large rock pool. The Mysuru king repaired the lower temple in 1858. Today a road and long flights of steps take pilgrims up. Next to these steps, above the parking place, are pieces of wall and a gateway between two bastions. Another gateway comes just before the upper temple. The forest and the view are reasons to come too.
+Devarayanadurga is first of all a temple hill, but parts of its fort still stand. In old times the place was called Anebiddasari, the cliff where the elephant fell. A chief named Jadaka later held the hill, and it became Jadakanadurga. In 1676 the Mysuru king Chikka Devaraja Wodeyar captured it after a hard siege; an older book says 1696. He built the fort walls and gave the hill his own name. An inscription from 1699 records the new name. In its full form the fort had seven gates, and the hill rises in three levels. The village and the temple of Lakshmi Narasimha are on the lowest level. The middle one had houses and offices, already in ruins about a hundred years ago. The summit has a second Narasimha temple, close to a large rock pool. The Mysuru king repaired the lower temple in 1858. Today a road and long flights of steps take pilgrims up. Next to these steps, above the parking place, are pieces of wall and a gateway between two bastions. Another gateway comes just before the upper temple. The forest and the view are reasons to come too.
 
 ## In short
 
@@ -63,10 +63,15 @@ Devarayanadurga is first of all a temple hill, but parts of its fort still stand
 
 - Only Jio phones work on the hill.
 
+## Ways up
+
+### Devarayanadurga
+
+- Time shown: 0.3 hours, one way
+
 ## Other walking times
 
 - Time in the sources: 0.5 to 0.7 hours, one way. One guide gives 30 to 40 minutes to the hilltop, but does not say from which starting point.
-- Time in the sources: 0.3 hours, one way. From the upper parking place up the steps to the Yoga Narasimha temple took a family about 20 minutes.
 
 ## Photos
 
@@ -80,7 +85,7 @@ Devarayanadurga is first of all a temple hill, but parts of its fort still stand
 ## Where sources disagree
 
 - Rules and closures: On 11 May 2026 Karnataka suspended treks in forests with leopards, bears or elephants until further orders. Some trails have reopened; we found no page that settles whether this hill is open. A trekking site says to stay on the temple steps. Ask the local forest range office before you go.
-- Rules and closures: Two travel blogs give 10 am to 5 pm for the Yoga Narasimha temple on top. A third says it opens at 8 am, and Karnataka Tourism says early in the morning. Ask before you go.
+- Rules and closures: One travel blog gives 10 am to 5 pm for the Yoga Narasimha temple on top; a second gives those hours without saying which temple. A third says it opens at 8 am, and Karnataka Tourism says early in the morning. Ask before you go.
 - Rules and closures: Karnataka Tourism says no forest permission is needed. A trekking site says in 2026 that this holds for the temple steps and road, and that forest trails need a booking. Keep to the steps and the road.
 
 ## Not found yet

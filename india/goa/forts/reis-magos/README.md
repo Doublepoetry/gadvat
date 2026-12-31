@@ -38,7 +38,7 @@ Reis Magos is Portuguese for the Three Wise Men. The fort guards the narrowest p
 ## How to reach
 
 - By bus: Buses from Panaji or Mapusa go to Verem; walk the short last stretch.
-- By road: By road the fort is 7 km from Panaji bus stand and about 12 km from Mapusa.
+- By road: By road the fort is 7 km from Panaji bus stand.
 
 ## Railway station
 
@@ -65,6 +65,7 @@ Reis Magos is Portuguese for the Three Wise Men. The fort guards the narrowest p
 
 - Rules and closures: The fort's website and Goa Tourism open it at 11 am. Goa Diaries and Trip Hippies say 9:30 am to 5 pm, and Goa Diaries puts the last entry at 4:30 pm. Arriving between 11 am and 4 pm suits both.
 - Rules and closures: The fort's website lists Rs 20 for children; Goa Diaries and Trip Hippies say Rs 25. Trip Hippies adds Rs 100 for foreign visitors and Rs 250 for a DSLR, while Goa Diaries counts the camera as included. Carry small notes.
+- How to reach, by road: From Mapusa the fort's website gives 12 km, Trawell 15 km.
 
 ## Not found yet
 

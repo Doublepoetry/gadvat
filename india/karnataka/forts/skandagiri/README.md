@@ -43,7 +43,7 @@ Skandagiri, long known as Kalavara Durga, belongs to the same line of hills as N
 
 - Fee: Parking a vehicle in Kalavara village costs 50 to 100 rupees.
 - Permit: You must book online on the state eco-tourism site; nobody can register at the gate.
-- Closure: Around New Year the hill is closed; in 2026-27 from 12 noon on 31 December to the end of 1 January.
+- Closure: The hill is closed from 12 noon on 31 December 2026 to the end of 1 January 2027; ask first around any New Year.
 - Rule: In heavy or long rain the Forest Department may close the trail.
 - Rule: Book at least 1 day before you go; dates open 30 days ahead.
 - Rule: Bring the original of the identity card you used for booking.
@@ -60,7 +60,7 @@ Skandagiri, long known as Kalavara Durga, belongs to the same line of hills as N
 
 ## How to reach
 
-- By bus: KSRTC, the state bus company, has express buses from Majestic in Bengaluru to Chikkaballapura, the first at 4 am.
+- By bus: State buses (KSRTC) run express from Majestic in Bengaluru to Chikkaballapura; the earliest one listed leaves at 4 am.
 - By jeep: Autos go from Chikkaballapura to Kalavara village, where the walk begins.
 - By road: From Bengaluru take the Hyderabad highway to Chikkaballapura, then turn off for Kalavara.
 

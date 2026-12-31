@@ -1,4 +1,4 @@
-<!-- Written by scripts/osm/build_trails.py. Do not edit: a way is set in trails/<way>.yaml. -->
+<!-- Written by our trail job. Do not edit: a way is set in trails/<way>.yaml. -->
 
 # Ways up: Badami Fort
 

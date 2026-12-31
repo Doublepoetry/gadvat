@@ -74,11 +74,6 @@ How to reach / By road:
 Railway station:
   - url: 'https://suzutravels.com/fort-aguada/'
     checked: '2026-12-30'
-Airport:
-  - url: 'https://suzutravels.com/fort-aguada/'
-    checked: '2026-12-31'
-  - url: 'https://goadiaries.in/fort-aguada-timings-entry-fee/'
-    checked: '2026-12-31'
 Where sources disagree / Rules and closures:
   - url: 'https://goa-tourism.com/fort/fort-aguada/'
     checked: '2026-12-30'
@@ -97,5 +92,6 @@ Where sources disagree / Rules and closures (3):
 Where sources disagree / Airport:
   - url: 'https://suzutravels.com/fort-aguada/'
     checked: '2026-12-31'
+    quote: 'about 35 km from Mopa airport and 44 km from Dabolim airport'
   - url: 'https://goadiaries.in/fort-aguada-timings-entry-fee/'
     checked: '2026-12-31'

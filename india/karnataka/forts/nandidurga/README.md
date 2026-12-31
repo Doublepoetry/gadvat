@@ -17,7 +17,7 @@ Tipu Sultan, Lord Cornwallis, Sir Mark Cubbon
 
 ## History
 
-Cliffs guard this hill on every side but the west. The chiefs of Chikkaballapur walled it first. Haidar Ali of Mysore and Tipu Sultan, his son, then turned it into a great fortress behind two rings of ramparts. Tipu also spent his summers here. In 1791 Lord Cornwallis sent a British force against it. Hauling the guns up the steep western side took two weeks of hard work, and their fire then broke the walls open in two places. General Medows led the storming party by moonlight early on 19 October. Defenders rolled stones down on the attackers, but the inner fort fell. Later the cool air made the hill a summer resort for British officials, and Sir Mark Cubbon built a large house on the summit. The leaders at the 1986 SAARC summit in Bengaluru came up here for a retreat. Much of the wall can still be followed, with bastions, a narrow inner gateway and smaller gates. Tipu's lodge, built on the wall above a gate, is closed to visitors. The stepped tank Amrita Sarovar, the Yoga Nandeeshwara temple and the cliff called Tipu's Drop are on top.
+Cliffs guard this hill on every side but the west. The chiefs of Chikkaballapur walled it first. Haidar Ali of Mysore and Tipu Sultan, his son, then turned it into a great fortress behind two rings of ramparts. Tipu also spent his summers here. In 1791 Lord Cornwallis sent a British force against it. Hauling the guns up the steep western side took two weeks of hard work, and their fire then broke the walls open in two places. General Medows led the storming party by moonlight early on 19 October. Defenders rolled stones down on the attackers, but the inner fort fell. Later the cool air made the hill a summer resort for British officials, and Sir Mark Cubbon built a large house on the summit. In 1986 Rajiv Gandhi and the SAARC delegates came up here for a retreat after their talks. Much of the wall can still be followed, with bastions, a narrow inner gateway and smaller gates. Tipu's lodge, built on the wall above a gate, is closed to visitors. The stepped tank Amrita Sarovar, the Yoga Nandeeshwara temple and the cliff called Tipu's Drop are on top.
 
 ## In short
 
@@ -40,10 +40,9 @@ Cliffs guard this hill on every side but the west. The chiefs of Chikkaballapur 
 
 ## Rules and closures
 
-- Fee: Entry is 20 rupees a person, paid at the gate; carry cash.
 - Fee: Parking costs 30 rupees for a two-wheeler and 60 for a car on weekdays, 50 and 100 at weekends.
 - Permit: No advance booking is needed.
-- Closure: Around New Year the hill is closed; in 2026-27 from 12 noon on 31 December to 10 am on 1 January, except for guests with a room booked on the hill.
+- Closure: The hill is closed from 12 noon on 31 December 2026 to 10 am on 1 January 2027, except for guests with a room booked on top; ask first around any New Year.
 - Hours: Open daily from 6 in the morning to 6 in the evening.
 - Rule: The forest footpath about 3 km from the Sultanpet steps is closed to the public; use the steps or the road.
 
@@ -59,7 +58,7 @@ Cliffs guard this hill on every side but the west. The chiefs of Chikkaballapur 
 
 ## How to reach
 
-- By bus: A few buses a day go up from Chikkaballapur, between about 8 am and 4 pm, with a gap of up to 4 hours in the morning; ask at the stand. One a day leaves Bengaluru's Majestic bus stand at 8:30 am.
+- By bus: A few state buses a day go up from Chikkaballapur bus stand, the last useful one at about 4 pm.
 - By road: A surfaced road climbs to the top; Bengaluru is about 60 km away, a drive of 1.5 to 2 hours.
 
 ## Railway station
@@ -88,6 +87,8 @@ Cliffs guard this hill on every side but the west. The chiefs of Chikkaballapur 
 ## Where sources disagree
 
 - Other walking times: For the steps from Sultanpet to Tipu's lodge, a 2024 blog gives 2 hours up and 40 minutes down. A December 2026 guide gives 40 minutes to 1 hour up. Plan for the longer time.
+- Rules and closures: Two guides give the entry fee as 20 rupees a person, the state tourism site as about 10 to 20. A December 2026 guide says the gate has taken cash only; a guide revised in 2024 says phone payment works there. Carry small notes.
+- How to reach: A December 2026 guide lists buses up from Chikkaballapur at 8 am, 12:15, 2:15 and 4:15 pm. A blog revised in 2024 has other times, and one bus a day at 8:30 am from Majestic in Bengaluru, which the newer guide does not list. Ask at the bus stand.
 
 ## Not found yet
 
