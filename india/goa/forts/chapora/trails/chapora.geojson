@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Chapora",
+     "mr": null,
+     "ll": [73.73576, 15.60423],
+     "ele": 30,
+     "away": 670
+    },
+    "km": 0.2,
+    "climb": 39,
+    "min": 10,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 30, 60, 69, 69 ],
+    "bus": {
+     "name": "Chapora Village",
+     "mr": null,
+     "km": 0.5
+    },
+    "rail": {
+     "name": "Pernem",
+     "mr": "पेडणे",
+     "km": 14.5
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.73576, 15.60423],
+     [73.7364, 15.606]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [13.36852, 77.6838],
+  "osm": "way/306788563"
+ },
+ "around": {
+  "village": {
+   "name": "Sultanapete",
+   "mr": null,
+   "m": 1620,
+   "dir": "N"
+  },
+  "onFort": [
+   {
+    "name": "Yoga Nandeeshwara Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [77.6838, 13.36852]
+   },
+   {
+    "name": "Nandi Hill",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [77.68478, 13.37001]
+   },
+   {
+    "name": "Bull Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [77.68606, 13.36937]
+   },
+   {
+    "name": "Source of Arkavathi River",
+    "mr": null,
+    "kind": "Tank",
+    "ll": [77.68082, 13.369]
+   },
+   {
+    "name": "Source of Palar River",
+    "mr": null,
+    "kind": "Tank",
+    "ll": [77.68669, 13.37029]
+   },
+   {
+    "name": "Amruth Sarovar",
+    "mr": null,
+    "kind": "Tank",
+    "ll": [77.68095, 13.37135]
+   },
+   {
+    "name": "Tipu's Rest House",
+    "mr": null,
+    "kind": "Ruins",
+    "ll": [77.68053, 13.37189]
+   }
+  ],
+  "pathsKm": 25.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Nandi",
+   "osm": "node/6071994601",
+   "km": 3
+  },
+  "airport": {
+   "name": "Kempegowda International Airport",
+   "hi": "केम्पेगोडा अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BLR",
+   "osm": "way/252746837",
+   "km": 19
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [77.68478, 13.37001],
+   "ele": 1479,
+   "match": "name"
+  },
+  "ways": [
+   "sultanapete"
+  ],
+  "flags": []
+ },
+ "address": {
+  "amenity": "Yoga Nandeeshwara Temple",
+  "road": "Nandi Hill Road",
+  "village": "Sultanapete",
+  "county": "Chikkaballapura taluk",
+  "state_district": "Chikkaballapura",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "postcode": "562103",
+  "country": "India",
+  "country_code": "in"
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [13.37887, 77.21338],
+  "osm": "way/362450977"
+ },
+ "around": {
+  "village": {
+   "name": "Devarayanadurga",
+   "mr": null,
+   "m": 930,
+   "dir": "SW"
+  },
+  "bus": {
+   "name": "Devarayana Durga Bus Stop",
+   "mr": null,
+   "m": 870,
+   "dir": "SW"
+  },
+  "onFort": [
+   {
+    "name": "Yoga Narasimha Swamy Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [77.21338, 13.37887]
+   }
+  ],
+  "pathsKm": 19.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kyatsandra",
+   "osm": "node/389475419",
+   "km": 10
+  },
+  "airport": {
+   "name": "Kempegowda International Airport",
+   "hi": "केम्पेगोडा अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BLR",
+   "osm": "way/252746837",
+   "km": 57
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [77.21338, 13.37887],
+   "ele": 1210,
+   "match": "name"
+  },
+  "ways": [
+   "devarayanadurga"
+  ],
+  "flags": [
+   {
+    "reason": "pin-far",
+    "m": 550
+   }
+  ]
+ },
+ "address": {
+  "amenity": "Yoga Narasimha Swamy Temple",
+  "road": "Durgadhahalli Road",
+  "neighbourhood": "Halekote",
+  "hamlet": "Timmanayakanahalli",
+  "village": "Durgadahalli",
+  "county": "Tumkur taluk",
+  "state_district": "Tumakuru",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "postcode": "572140",
+  "country": "India",
+  "country_code": "in"
+ }
+}

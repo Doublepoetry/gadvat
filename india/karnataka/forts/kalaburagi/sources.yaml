@@ -1,0 +1,49 @@
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - url: 'https://en.wikipedia.org/wiki/Gulbarga_Fort'
+    quote: 'it was subsequently significantly enlarged in 1347 by Ala-ud-Din Bahman Shah of the Bahmani Kingdom after he cut off his ties with the Delhi Sultanate'
+History:
+  - url: 'https://karnatakatourism.org/en/attractions/kalaburagi-fort/'
+    quote: 'Said to have originally been built by Raja Gulchand of Warangal, Gulbarga Fort was later strengthened by Alauddin Hasan Bahman Shah'
+  - url: 'https://en.wikipedia.org/wiki/Gulbarga_Fort'
+    quote: 'It remained the capital of the Bahmani Kingdom until 1424 where after the capital was shifted to Bidar'
+  - url: 'https://en.wikipedia.org/wiki/Gulbarga_Fort'
+    quote: 'was subsequently rebuilt by Yusuf Adil Shah of the Sultanate of Bijapur'
+  - url: 'https://en.wikipedia.org/wiki/Gulbarga_Fort'
+    quote: 'captured the fort in 1687 and appointed Asaf Jah I'
+  - url: 'https://en.wikipedia.org/wiki/Gulbarga_Fort'
+    quote: 'In 1724, when the Mughal Empire was declining, the Nizam became independent and formed the Hyderabad State , of which Gulbarga area was a part.'
+  - url: 'https://karnatakatravel.blogspot.com/2011/02/gulburga-fort.html'
+    quote: 'consists of two rounds of fortifications. The outer wall is os lesser height while tinner fort wall is of greater height.'
+  - url: 'https://karnatakatravel.blogspot.com/2011/02/gulburga-fort.html'
+    quote: 'has 15 bastions and 26 guns. One of the cannon is about 29 feet long.'
+  - url: 'https://en.wikivoyage.org/wiki/Gulbarga'
+    quote: 'Three large cannons rest atop the tower.'
+  - url: 'https://karnatakatravel.blogspot.com/2011/02/gulburga-fort.html'
+    quote: 'Though the palace and other structures inside the fort are in ruins, the Jumma Masjid which is still well preserved is noteworthy.'
+  - url: 'https://karnatakatravel.blogspot.com/2011/02/gulburga-fort.html'
+    quote: 'it has 250 arches and five large domes of which the central dome is 80 feet in diameter'
+  - url: 'https://www.livelaw.in/amp/high-court/karnataka-high-court/karnataka-high-court-seeks-asi-reply-illegal-occupants-gulbarga-fort-encroachment-550157'
+    quote: 'the State Government informed the Court that rehabilitation of the inhabitants inside the fort was progressing'
+Best months:
+  - url: 'https://karnatakatourism.org/en/destinations/kalaburagi/'
+    checked: '2026-12-30'
+Rules and closures / Closure:
+  - url: 'https://karnatakatravel.blogspot.com/2011/02/gulburga-fort.html'
+    checked: '2026-12-30'
+Stay / At the base:
+  - url: 'https://karnatakatourism.org/en/attractions/kalaburagi-fort/'
+    checked: '2026-12-30'
+How to reach / By bus:
+  - url: 'https://kalaburagi.nic.in/en/tourist-place/gulbarga-fort/'
+    checked: '2026-12-30'
+How to reach / By road:
+  - url: 'https://en.wikivoyage.org/wiki/Gulbarga'
+    checked: '2026-12-30'
+Railway station:
+  - url: 'https://kalaburagi.nic.in/en/tourist-place/gulbarga-fort/'
+    checked: '2026-12-30'
+Airport:
+  - url: 'https://karnatakatourism.org/en/attractions/kalaburagi-fort/'
+    checked: '2026-12-30'

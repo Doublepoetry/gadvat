@@ -1,0 +1,51 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Mirjan fort 3.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Mirjan_fort_3.jpg/1280px-Mirjan_fort_3.jpg"
+  width: 1280
+  height: 853
+  credit: "FarEnd2018"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mirjan_fort_3.jpg"
+  taken: "2018-08"
+- file: "Front e view of Mirjan fort1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Front_e_view_of_Mirjan_fort1.jpg/1280px-Front_e_view_of_Mirjan_fort1.jpg"
+  width: 1280
+  height: 623
+  credit: "Nvvchar"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Front_e_view_of_Mirjan_fort1.jpg"
+  taken: "2010-05"
+- file: "Another deep well in Mirjan fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Another_deep_well_in_Mirjan_fort.jpg/1280px-Another_deep_well_in_Mirjan_fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Nvvchar"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Another_deep_well_in_Mirjan_fort.jpg"
+- file: "Mirjan fort, Kumta.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/1/10/Mirjan_fort%2C_Kumta.jpg"
+  width: 1280
+  height: 960
+  credit: "Wins10"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mirjan_fort,_Kumta.jpg"
+  taken: "2021-09"
+- file: "Mirjan-Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Mirjan-Fort.jpg/1280px-Mirjan-Fort.jpg"
+  width: 1280
+  height: 444
+  credit: "Lalithreddy"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mirjan-Fort.jpg"
+  taken: "2017-08"

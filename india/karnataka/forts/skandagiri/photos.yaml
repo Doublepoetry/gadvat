@@ -1,0 +1,41 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Skandagiri.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Skandagiri.jpg/1280px-Skandagiri.jpg"
+  width: 1280
+  height: 960
+  credit: "Vijets at English Wikipedia"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Skandagiri.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Skandagiri.jpg"
+- file: "Cloud over Skandagiri hills.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cloud_over_Skandagiri_hills.jpg/1280px-Cloud_over_Skandagiri_hills.jpg"
+  width: 1280
+  height: 587
+  credit: "Aranyaparva"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Cloud_over_Skandagiri_hills.jpg"
+  taken: "2020-06"
+- file: "Skandagiri hills top in Chikkaballapur district -2.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Skandagiri_hills_top_in_Chikkaballapur_district_-2.jpg/1280px-Skandagiri_hills_top_in_Chikkaballapur_district_-2.jpg"
+  width: 1280
+  height: 720
+  credit: "Photos Worldwide"
+  license: "CC0"
+  licenseCode: "cc0"
+  licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Skandagiri_hills_top_in_Chikkaballapur_district_-2.jpg"
+  taken: "2014-04"
+- file: "Skandagiri Trek Forest Reception Counter 3.jpg"
+  src: "https://upload.wikimedia.org/wikipedia/commons/6/61/Skandagiri_Trek_Forest_Reception_Counter_3.jpg"
+  width: 1280
+  height: 850
+  credit: "mmindia"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Skandagiri_Trek_Forest_Reception_Counter_3.jpg"
+  taken: "2017-10"

@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Chapora fort 25012016.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Chapora_fort_25012016.jpg/1280px-Chapora_fort_25012016.jpg"
+  width: 1280
+  height: 529
+  credit: "Nikhilb239"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Chapora_fort_25012016.jpg"
+  taken: "2016-01"
+- file: "Chapora Fort - Bardez (front view) 02.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Chapora_Fort_-_Bardez_%28front_view%29_02.jpg/1280px-Chapora_Fort_-_Bardez_%28front_view%29_02.jpg"
+  width: 1280
+  height: 720
+  credit: "Savikagomes"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Chapora_Fort_-_Bardez_(front_view)_02.jpg"
+  taken: "2016-09"
+- file: "Vagator Fort, Goa, India, Portuguese military outpost fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Vagator_Fort%2C_Goa%2C_India%2C_Portuguese_military_outpost_fort.jpg/1280px-Vagator_Fort%2C_Goa%2C_India%2C_Portuguese_military_outpost_fort.jpg"
+  width: 1280
+  height: 853
+  credit: "Vyacheslav Argenberg"
+  license: "CC BY 4.0"
+  licenseCode: "cc-by-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vagator_Fort,_Goa,_India,_Portuguese_military_outpost_fort.jpg"
+  taken: "2007-10"
+- file: "Walls of Fort Chapora 2 26012016.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Walls_of_Fort_Chapora_2_26012016.jpg/1280px-Walls_of_Fort_Chapora_2_26012016.jpg"
+  width: 1280
+  height: 822
+  credit: "Nikhilb239"
+  license: "CC BY 3.0"
+  licenseCode: "cc-by-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Walls_of_Fort_Chapora_2_26012016.jpg"
+  taken: "2016-01"
+- file: "Chapora fort, Goa,India.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Chapora_fort%2C_Goa%2CIndia.JPG/1280px-Chapora_fort%2C_Goa%2CIndia.JPG"
+  width: 1280
+  height: 960
+  credit: "Kumars"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Chapora_fort,_Goa,India.JPG"
+  taken: "2010-09"

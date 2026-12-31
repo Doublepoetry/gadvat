@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Aerial view of Kavale Durga Fort, Thirthahalli, Shimoga.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Aerial_view_of_Kavale_Durga_Fort%2C_Thirthahalli%2C_Shimoga.jpg/1280px-Aerial_view_of_Kavale_Durga_Fort%2C_Thirthahalli%2C_Shimoga.jpg"
+  width: 1280
+  height: 850
+  credit: "Manjeshpv"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Kavale_Durga_Fort,_Thirthahalli,_Shimoga.jpg"
+  taken: "2012-12"
+- file: "Kavaledurga Fort Entrance.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Kavaledurga_Fort_Entrance.jpg/1280px-Kavaledurga_Fort_Entrance.jpg"
+  width: 1280
+  height: 960
+  credit: "SidhardhRamesh"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kavaledurga_Fort_Entrance.jpg"
+  taken: "2019-10"
+- file: "Road to Fort built by Stones 2nd Round.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Road_to_Fort_built_by_Stones_2nd_Round.JPG/1280px-Road_to_Fort_built_by_Stones_2nd_Round.JPG"
+  width: 1280
+  height: 850
+  credit: "Manjeshpv"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Road_to_Fort_built_by_Stones_2nd_Round.JPG"
+  taken: "2012-12"
+- file: "Fort walls inside.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Fort_walls_inside.JPG/1280px-Fort_walls_inside.JPG"
+  width: 1280
+  height: 853
+  credit: "Subramanya shastri"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fort_walls_inside.JPG"
+  taken: "2012-07"
+- file: "Sight from the top.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Sight_from_the_top.JPG/1280px-Sight_from_the_top.JPG"
+  width: 1280
+  height: 853
+  credit: "Subramanya shastri"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Sight_from_the_top.JPG"
+  taken: "2012-07"

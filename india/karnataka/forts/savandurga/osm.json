@@ -1,0 +1,86 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [12.9194, 77.2921],
+  "osm": "node/10763170449"
+ },
+ "around": {
+  "village": {
+   "name": "Savandurga",
+   "mr": null,
+   "m": 720,
+   "dir": "SE"
+  },
+  "bus": {
+   "name": "Savanadurga",
+   "mr": null,
+   "m": 710,
+   "dir": "SE"
+  },
+  "onFort": [
+   {
+    "name": "Nandi Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [77.2921, 12.9194]
+   },
+   {
+    "name": "Savanadurga",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [77.29209, 12.91942]
+   },
+   {
+    "name": "Karigudda",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [77.29433, 12.92072]
+   },
+   {
+    "name": "Biligudda",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [77.28866, 12.91645]
+   }
+  ],
+  "pathsKm": 9.5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Hejjala",
+   "osm": "node/308061696",
+   "km": 16
+  },
+  "airport": {
+   "name": "Kempegowda International Airport",
+   "hi": "केम्पेगोडा अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BLR",
+   "osm": "way/252746837",
+   "km": 54
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [77.2921, 12.91996],
+   "ele": 1228,
+   "match": "pin"
+  },
+  "ways": [
+   "savandurga"
+  ],
+  "flags": []
+ },
+ "address": {
+  "amenity": "Nandi Temple",
+  "road": "Savanadurga road",
+  "village": "Savandurga",
+  "county": "Magadi taluku",
+  "state_district": "Bengaluru South",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "postcode": "561201",
+  "country": "India",
+  "country_code": "in"
+ }
+}

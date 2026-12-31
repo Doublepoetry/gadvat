@@ -1,6 +1,6 @@
 # Gadvat · गडवाट
 
-**The forts, treks and waterfalls of Maharashtra as open data: 305 places, in English, Marathi and Hindi.**
+**The forts, treks and waterfalls of Maharashtra, Goa and Karnataka as open data: 328 places, in English, Marathi and Hindi.**
 
 महाराष्ट्रातील गडकोट, खुल्या माहितीच्या रूपात.
 
@@ -19,7 +19,7 @@ Each place is a folder you can read here on GitHub: its history, water, food, ho
 
 ## One place's folder
 
-[`india/maharashtra/forts/rajgad`](india/maharashtra/forts/rajgad) is Rajgad. Treks are under `treks/`, waterfalls under `waterfalls/`. Terekhol lies just over the border and is under [`india/goa`](india/goa/forts/terekhol).
+[`india/maharashtra/forts/rajgad`](india/maharashtra/forts/rajgad) is Rajgad. Treks are under `treks/`, waterfalls under `waterfalls/`. The forts of Goa are under [`india/goa`](india/goa/forts), those of Karnataka under [`india/karnataka`](india/karnataka/forts).
 
 | File                                                          | What it holds                                                      | Written by             |
 | ------------------------------------------------------------- | ------------------------------------------------------------------ | ---------------------- |

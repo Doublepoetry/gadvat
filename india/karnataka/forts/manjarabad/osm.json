@@ -1,0 +1,85 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [12.91735, 75.75836],
+  "osm": "relation/5419632"
+ },
+ "around": {
+  "village": {
+   "name": "Donigal",
+   "mr": null,
+   "m": 450,
+   "dir": "W"
+  },
+  "bus": {
+   "name": "KSRTC New Bus stand",
+   "mr": null,
+   "m": 3650,
+   "dir": "NE"
+  },
+  "pathsKm": 0.3,
+  "pathToTop": true,
+  "outline": [
+   [75.75811, 12.91784],
+   [75.75837, 12.9177],
+   [75.75858, 12.91792],
+   [75.75864, 12.91764],
+   [75.75893, 12.91768],
+   [75.75879, 12.91741],
+   [75.759, 12.91722],
+   [75.75876, 12.91714],
+   [75.75877, 12.91686],
+   [75.75849, 12.91697],
+   [75.75832, 12.91677],
+   [75.75822, 12.91703],
+   [75.75795, 12.917],
+   [75.75806, 12.91726],
+   [75.75786, 12.91745],
+   [75.7581, 12.91752],
+   [75.75811, 12.91784]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Donigal",
+   "osm": "node/1967082966",
+   "km": 3
+  },
+  "airport": {
+   "name": "Mangalore International Airport",
+   "iata": "IXE",
+   "osm": "way/26346595",
+   "km": 95
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [75.75836, 12.91735],
+   "ele": 1038,
+   "match": "pin"
+  },
+  "ways": [
+   "donigal"
+  ],
+  "flags": []
+ },
+ "address": {
+  "tourism": "Manjarabad Fort",
+  "road": "SH27",
+  "hamlet": "Kesaganahalli",
+  "village": "Kyanahalli",
+  "county": "Sakaleshapura taluk",
+  "state_district": "Hassan",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "postcode": "573134",
+  "country": "India",
+  "country_code": "in"
+ }
+}

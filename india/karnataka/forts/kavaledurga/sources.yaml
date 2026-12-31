@@ -1,0 +1,75 @@
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - url: 'https://www.deccanherald.com/india/karnataka/nestled-in-the-western-ghats-the-kavaledurga-fort-3721872'
+    quote: 'Built in the 9th century, this fort was the stronghold of the Keladi kings'
+  - url: 'https://www.teamgsquare.com/2017/06/Kavaledurga-Fort-Kote-Shivamogga-Tirthahalli-a-monsoon-trek-in-western-ghats-Karnataka-Mountains-travel-tourism.html'
+    quote: 'The credit of building this forest fort goes to King Venkatappa Nayaka'
+History:
+  - url: 'https://karnatakatourism.org/en/attractions/kavaledurga-fort/'
+    quote: 'Kavaledurga is a fort resting on the top of a hill amidst a dense forest'
+  - url: 'https://en.wikipedia.org/wiki/Kavaledurga_Fort'
+    quote: 'It was the fourth and last capital of Keladi kingdom'
+  - url: 'https://en.wikipedia.org/wiki/Kavaledurga_Fort'
+    quote: 'After the fall of Vijayanagara in 1565, Kavaledurga declared independence and held sway here until Hyder Ali annexed their territories in 1763'
+  - url: 'https://kn.wikipedia.org/wiki/ಕವಲೇದುರ್ಗ'
+    quote: 'ಒಂದು ಖಜಾನೆ, ಒಂದು ಕಣಜ, ಆನೆಗಳಿಗಾಗಿ ಗಜಶಾಲೆ, ಕುದುರೆಗಳಿಗಾಗಿ ಅಶ್ವಶಾಲೆ ಮತ್ತು ಕೊಳಗಳನ್ನು ನಿರ್ಮಿಸಿದನು'
+  - url: 'https://en.wikipedia.org/wiki/Kavaledurga_Fort'
+    quote: 'in 1689, the young Maratha prince Rajaram found asylum within its walls while on the run from Aurangzeb’s armies'
+  - url: 'https://en.wikipedia.org/wiki/Kavaledurga_Fort'
+    quote: 'used Kavaledurga as a secure base from which to rally her forces'
+  - url: 'https://kn.wikipedia.org/wiki/ಕವಲೇದುರ್ಗ'
+    quote: 'ಪ್ರತಿ ಸುತ್ತಿನಲ್ಲೂ ಒಂದು ಮಹಾದ್ವಾರವಿದ್ದು ಅದರ ಇಕ್ಕೆಲಗಳಲ್ಲೂ ರಕ್ಷಣಾ ಕೊಠಡಿಗಳಿವೆ'
+  - url: 'https://www.deccanherald.com/india/karnataka/nestled-in-the-western-ghats-the-kavaledurga-fort-3721872'
+    quote: 'At the fourth gate, there was Kashi Vishwanath Temple and the ruins of a palace'
+  - url: 'https://en.wikipedia.org/wiki/Kavaledurga_Fort'
+    quote: 'a T-shaped stepped tank, a stone toilet, and even a firewood stove'
+  - url: 'https://www.deccanherald.com/india/karnataka/nestled-in-the-western-ghats-the-kavaledurga-fort-3721872'
+    quote: 'the Lakshminarayana temple emerges perched on a massive rock'
+  - url: 'https://kn.wikipedia.org/wiki/ಕವಲೇದುರ್ಗ'
+    quote: 'ದುರ್ಗದ ತುತ್ತತುದಿಯಲ್ಲಿ ಅರಬ್ಬಿ ಸಮುದ್ರಕ್ಕೆ ಅಭಿಮುಖವಾಗಿರುವ ಶಿಖರೇಶ್ವರ'
+'Water / On top, none':
+  - url: 'https://www.enidhi.net/2017/10/kavaledurga-fort-thirthahalli-karnataka.html'
+    checked: '2026-12-30'
+Rules and closures / Fee:
+  - url: 'https://www.enidhi.net/2017/10/kavaledurga-fort-thirthahalli-karnataka.html'
+    checked: '2026-12-30'
+Rules and closures / Hours:
+  - url: 'https://karnatakatourism.org/en/attractions/kavaledurga-fort/'
+    checked: '2026-12-30'
+Rules and closures / Rule:
+  - url: 'https://www.enidhi.net/2017/10/kavaledurga-fort-thirthahalli-karnataka.html'
+    checked: '2026-12-30'
+Food / At the base:
+  - url: 'https://www.enidhi.net/2017/10/kavaledurga-fort-thirthahalli-karnataka.html'
+    checked: '2026-12-30'
+'Food / On top, none':
+  - url: 'https://www.enidhi.net/2017/10/kavaledurga-fort-thirthahalli-karnataka.html'
+    checked: '2026-12-30'
+Stay / At the base:
+  - url: 'https://karnatakatourism.org/en/attractions/kavaledurga-fort/'
+    checked: '2026-12-30'
+How to reach / By bus:
+  - url: 'https://www.enidhi.net/2017/10/kavaledurga-fort-thirthahalli-karnataka.html'
+    checked: '2026-12-30'
+How to reach / By road:
+  - url: 'https://www.teamgsquare.com/2017/06/Kavaledurga-Fort-Kote-Shivamogga-Tirthahalli-a-monsoon-trek-in-western-ghats-Karnataka-Mountains-travel-tourism.html'
+    checked: '2026-12-30'
+Railway station:
+  - url: 'https://karnatakatourism.org/en/attractions/kavaledurga-fort/'
+    checked: '2026-12-30'
+Other walking times / Time in the sources:
+  - url: 'https://www.enidhi.net/2017/10/kavaledurga-fort-thirthahalli-karnataka.html'
+    checked: '2026-12-30'
+  - url: 'https://karnatakatourism.org/en/attractions/kavaledurga-fort/'
+    checked: '2026-12-30'
+Where sources disagree / Best months:
+  - url: 'https://www.enidhi.net/2017/10/kavaledurga-fort-thirthahalli-karnataka.html'
+    checked: '2026-12-30'
+  - url: 'https://www.trawell.in/karnataka/udupi/kavaledurga-fort'
+    checked: '2026-12-30'
+Where sources disagree / Rules and closures:
+  - url: 'https://www.enidhi.net/2017/10/kavaledurga-fort-thirthahalli-karnataka.html'
+    checked: '2026-12-30'
+  - url: 'https://www.deccanherald.com/india/karnataka/nestled-in-the-western-ghats-the-kavaledurga-fort-3721872'
+    checked: '2026-12-30'

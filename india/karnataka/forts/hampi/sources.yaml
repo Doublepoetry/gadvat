@@ -1,0 +1,61 @@
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - url: 'https://asi.nic.in/pages/WorldHeritageHampi'
+    quote: 'were built between AD 1336-1570, from the times of Harihara-I to Sadasiva Raya'
+History:
+  - url: 'https://karnatakatourism.org/en/destinations/hampi/'
+    quote: 'The city’s story began in 1336, when the brothers Harihara and Bukka Raya founded the Vijayanagara Empire.'
+  - url: 'https://en.wikipedia.org/wiki/Medieval_city_of_Vijayanagara'
+    quote: 'The city itself was a fortress and designed as such in every possible way. It was built of massive stone and earthen walls'
+  - url: 'https://en.wikipedia.org/wiki/Medieval_city_of_Vijayanagara'
+    quote: 'mention seven fortifications before the gates to the royal palace. The large area between the first and third fortifications contained agricultural fields, gardens and residences.'
+  - url: 'https://en.wikipedia.org/wiki/Hampi'
+    quote: 'its capital was conquered, pillaged and destroyed by Muslim armies in 1565, after which Hampi remained in ruins'
+  - url: 'https://karnatakatravel.blogspot.com/2025/01/sringarada-hebbagilu-hampi.html'
+    quote: 'As I know there are at least six gateways'
+  - url: 'https://hampi.in/bhimas-gateway'
+    quote: 'You turn right, left and then once again left to go around this obstruction to reach the exit at the north.'
+  - url: 'https://karnatakatravel.blogspot.com/2025/02/domed-gateway-hampi.html'
+    quote: 'The square entrance has four massive arches.'
+  - url: 'https://hampi.in/talarigatta-gate'
+    quote: 'This largely damaged structure still maintains its original intent, a gateway on the main road.'
+  - url: 'https://karnatakatravel.blogspot.com/2025/07/'
+    quote: 'This is two storied structure with a provision for guard pavilion in the first storey'
+  - url: 'https://karnatakatravel.blogspot.com/2025/01/sringarada-hebbagilu-hampi.html'
+    quote: 'The walls are about 18 feet high, at places shorter since blocks have gone missing.'
+Water / At the base:
+  - url: 'https://en.wikivoyage.org/wiki/Hampi'
+    checked: '2026-12-30'
+Best months:
+  - url: 'https://karnatakatourism.org/en/destinations/hampi/'
+    checked: '2026-12-30'
+Rules and closures / Fee:
+  - url: 'https://hampi.in/bhimas-gateway'
+    checked: '2026-12-30'
+Rules and closures / Fee (2):
+  - url: 'https://asi.nic.in/pages/WorldHeritageHampi'
+    checked: '2026-12-30'
+Rules and closures / Hours:
+  - url: 'https://asi.nic.in/pages/WorldHeritageHampi'
+    checked: '2026-12-30'
+Food / At the base:
+  - url: 'https://en.wikivoyage.org/wiki/Hampi'
+    checked: '2026-12-30'
+Stay / At the base:
+  - url: 'https://en.wikivoyage.org/wiki/Hampi'
+    checked: '2026-12-30'
+How to reach / By bus:
+  - url: 'https://en.wikivoyage.org/wiki/Hampi'
+    checked: '2026-12-30'
+How to reach / By road:
+  - url: 'https://hampi.in/talarigatta-gate'
+    checked: '2026-12-30'
+Railway station:
+  - url: 'https://en.wikivoyage.org/wiki/Hampi'
+    checked: '2026-12-30'
+  - url: 'https://karnatakatourism.org/en/destinations/hampi/'
+    checked: '2026-12-30'
+Airport:
+  - url: 'https://en.wikivoyage.org/wiki/Hampi'
+    checked: '2026-12-30'

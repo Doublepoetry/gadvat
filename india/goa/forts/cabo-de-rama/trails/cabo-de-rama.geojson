@@ -1,0 +1,41 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Cabo de Rama",
+     "mr": null,
+     "ll": [73.92195, 15.08877],
+     "ele": 36,
+     "away": 190
+    },
+    "km": 0.3,
+    "climb": 14,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 36, 39, 46, 50 ],
+    "bus": {
+     "name": "Форт Кабо де Рама",
+     "mr": null,
+     "km": 0
+    },
+    "rail": {
+     "name": "Balli",
+     "mr": null,
+     "km": 12.7
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.92195, 15.08877],
+     [73.9197, 15.0878]
+    ]
+   }
+  }
+ ]
+}

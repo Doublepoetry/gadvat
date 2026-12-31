@@ -1,0 +1,85 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [15.31281, 76.48037],
+  "osm": "way/129325631"
+ },
+ "around": {
+  "village": {
+   "name": "Kamalapura",
+   "mr": null,
+   "m": 1060,
+   "dir": "SW"
+  },
+  "bus": {
+   "name": "New bus station",
+   "mr": null,
+   "m": 850,
+   "dir": "SW"
+  },
+  "onFort": [
+   {
+    "name": "Bhima's Gateway",
+    "mr": null,
+    "kind": "Ruins",
+    "ll": [76.48032, 15.31281]
+   },
+   {
+    "name": "Ganagitti Jain Temple",
+    "mr": null,
+    "kind": "Ruins",
+    "ll": [76.47816, 15.31346]
+   },
+   {
+    "name": "Upparige Bagilu",
+    "mr": null,
+    "kind": "Gate",
+    "ll": [76.47776, 15.31603]
+   },
+   {
+    "name": "Palace Ruins",
+    "mr": null,
+    "kind": "Archaeological site",
+    "ll": [76.47625, 15.31615]
+   }
+  ],
+  "pathsKm": 45.1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Kariganuru",
+   "osm": "node/6129724720",
+   "km": 8
+  },
+  "airport": {
+   "name": "Jindal Vijaynagar Airport",
+   "iata": "VDY",
+   "osm": "node/678810688",
+   "km": 22
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [76.48231, 15.31392],
+   "ele": 475,
+   "match": "pin"
+  },
+  "ways": [
+   "kamalapura"
+  ],
+  "flags": []
+ },
+ "address": {
+  "historic": "Bhima's Gateway",
+  "road": "SH49",
+  "town": "Kamalapura",
+  "county": "Hosapete taluk",
+  "state_district": "Vijayanagara",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "postcode": "583221",
+  "country": "India",
+  "country_code": "in"
+ }
+}

@@ -1,0 +1,9 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '313'
+kind: 'fort'
+notable: false
+location: [13.5974, 77.20837]
+locationAccuracy: 'close'
+wikidata: 'Q13159215'
+wikipedia: 'https://en.wikipedia.org/wiki/Channarayana_Durga'
+commons: 'Channarayana Durga'

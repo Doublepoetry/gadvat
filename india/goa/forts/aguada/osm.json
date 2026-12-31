@@ -1,0 +1,60 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [15.4922, 73.7737],
+  "osm": "relation/6411419"
+ },
+ "around": {
+  "village": {
+   "name": "Sinquerim",
+   "mr": null,
+   "m": 910,
+   "dir": "N"
+  },
+  "bus": {
+   "name": null,
+   "mr": null,
+   "m": 770,
+   "dir": "N"
+  },
+  "pathsKm": 14.3,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Vasco da Gama",
+   "osm": "way/1166324961",
+   "km": 12
+  },
+  "airport": {
+   "name": "Goa International Airport",
+   "iata": "GOI",
+   "osm": "way/91549529",
+   "km": 14
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [73.77342, 15.49359],
+   "ele": 76,
+   "match": "pin"
+  },
+  "ways": [
+   "sinquerim"
+  ],
+  "flags": []
+ },
+ "address": {
+  "tourism": "Fort Aguada",
+  "road": "Fort Aguada Road",
+  "suburb": "Nerul",
+  "village": "Sinquerim",
+  "county": "Bardez",
+  "state_district": "North Goa",
+  "state": "Goa",
+  "ISO3166-2-lvl4": "IN-GA",
+  "postcode": "403515",
+  "country": "India",
+  "country_code": "in"
+ }
+}

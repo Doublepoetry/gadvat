@@ -1,0 +1,45 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Sinquerim",
+     "mr": null,
+     "ll": [73.77279, 15.49222],
+     "ele": 74,
+     "away": 880
+    },
+    "km": 0.1,
+    "climb": 2,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [74, 71],
+    "toTop": [
+     [73.7737, 15.4922],
+     [73.77342, 15.49359]
+    ],
+    "bus": {
+     "name": "Old Post Office",
+     "mr": null,
+     "km": 4.6
+    },
+    "rail": {
+     "name": "Dabolim",
+     "mr": null,
+     "km": 14.4
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.77279, 15.49222],
+     [73.7737, 15.4922]
+    ]
+   }
+  }
+ ]
+}

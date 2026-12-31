@@ -2,7 +2,7 @@
 name: Terekhol Fort
 type: Coastal Fort
 district: North Goa (Goa)
-region: Outside Maharashtra
+region: Goa
 built: Sawant Bhonsle of Sawantwadi; later Portuguese
 ---
 

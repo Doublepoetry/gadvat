@@ -1,0 +1,81 @@
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - url: 'https://www.karnataka.com/gokarna/mirjan-fort/'
+    quote: 'The fort has many origin stories.'
+  - url: 'https://en.wikipedia.org/wiki/Mirjan_Fort'
+    quote: 'Built in 16th century by Rani Chennabhairadevi and refurbished in 17th century'
+  - url: 'https://karnatakatravel.blogspot.com/2010/01/asi-booklet-on-mirjan-fort.html'
+    quote: 'it becomes evident that this fort is a construction of 17th century'
+History:
+  - url: 'https://karnatakatravel.blogspot.com/2010/01/asi-booklet-on-mirjan-fort.html'
+    quote: 'Black pepper, cinnamon and other forest produces were exported from this port'
+  - url: 'https://en.wikipedia.org/wiki/Mirjan_Fort'
+    quote: 'the Portuguese gave Chennabhairadevi the epithet "Rani, the Pepper queen"'
+  - url: 'https://karnatakatravel.blogspot.com/2010/01/asi-booklet-on-mirjan-fort.html'
+    quote: 'Shareeff-Ul-Mulk (1608-1640 AD), ruling Ponda as the fuedatory of the Adil Shahi Sultan of Bijapur, got this fort constructed'
+  - url: 'https://en.wikipedia.org/wiki/Mirjan_Fort'
+    quote: 'In 1676, Keladi queen Chennamma had captured this territory up to Mirjan'
+  - url: 'https://en.wikipedia.org/wiki/Mirjan_Fort'
+    quote: 'In 1757, the Marathas had seized the Mirjan Fort'
+  - url: 'https://karnatakatravel.blogspot.com/2010/01/asi-booklet-on-mirjan-fort.html'
+    quote: 'which corresponds to AD 1769-70. From this sealing it appears that Hyder Ali (1763-82 AD) had appointed Rehman Khan to look after Mirjana Fort'
+  - url: 'https://en.wikipedia.org/wiki/Mirjan_Fort'
+    quote: 'In the period between May 1783 and March 1784, the British'
+  - url: 'https://en.wikipedia.org/wiki/Mirjan_Fort'
+    quote: 'The fort is built over an area of about 4.1 hectares (10 acres)'
+  - url: 'https://karnatakatravel.blogspot.com/2010/01/asi-booklet-on-mirjan-fort.html'
+    quote: 'The fort has four enterances of which the northern one is big'
+  - url: 'https://karnatakatravel.blogspot.com/2010/01/asi-booklet-on-mirjan-fort.html'
+    quote: 'charred black pepper, rice along with a saddle quern, iron pan, coconut scraper are found'
+  - url: 'https://karnatakatravel.blogspot.com/2010/01/asi-booklet-on-mirjan-fort.html'
+    quote: 'Another important discovery is a gold coin dated 1652 AD minted in Goa by the Portuguese'
+  - url: 'https://en.wikipedia.org/wiki/Mirjan_Fort'
+    quote: 'Stone images of Hindu gods and goddesses are also seen under a large tree'
+  - url: 'https://en.wikipedia.org/wiki/Mirjan_Fort'
+    quote: 'The damaged portions of the fort walls were redone with dressed laterite stones'
+Water / At the base:
+  - url: 'https://pallavibhat.com/mirjan-fort-kumta-an-unplanned-visit/'
+    checked: '2026-12-30'
+Rules and closures / Fee:
+  - url: 'https://karnatakatourism.org/en/attractions/mirjan-fort/'
+    checked: '2026-12-30'
+Rules and closures / Rule:
+  - url: 'https://twinsontoes.com/mirjan-fort/'
+    checked: '2026-12-30'
+Food / At the base:
+  - url: 'https://twinsontoes.com/mirjan-fort/'
+    checked: '2026-12-30'
+Stay / At the base:
+  - url: 'https://karnatakatourism.org/en/attractions/mirjan-fort/'
+    checked: '2026-12-30'
+How to reach / By bus:
+  - url: 'https://pallavibhat.com/mirjan-fort-kumta-an-unplanned-visit/'
+    checked: '2026-12-30'
+How to reach / By road:
+  - url: 'https://en.wikipedia.org/wiki/Mirjan_Fort'
+    checked: '2026-12-30'
+  - url: 'https://www.trawell.in/karnataka/gokarna/mirjan-fort'
+    checked: '2026-12-30'
+Railway station:
+  - url: 'https://karnatakatourism.org/en/attractions/mirjan-fort/'
+    checked: '2026-12-30'
+  - url: 'https://www.karnataka.com/gokarna/mirjan-fort/'
+    checked: '2026-12-30'
+Airport:
+  - url: 'https://www.karnataka.com/gokarna/mirjan-fort/'
+    checked: '2026-12-30'
+Where sources disagree / Rules and closures:
+  - url: 'https://karnatakatourism.org/en/attractions/mirjan-fort/'
+    checked: '2026-12-30'
+  - url: 'https://pallavibhat.com/mirjan-fort-kumta-an-unplanned-visit/'
+    checked: '2026-12-30'
+  - url: 'https://www.trawell.in/karnataka/gokarna/mirjan-fort'
+    checked: '2026-12-30'
+Where sources disagree / Best months:
+  - url: 'https://pallavibhat.com/mirjan-fort-kumta-an-unplanned-visit/'
+    checked: '2026-12-30'
+  - url: 'https://karnatakatourism.org/en/attractions/mirjan-fort/'
+    checked: '2026-12-30'
+place.yaml / startNames:
+  - note: "OSM spells the village Mirjana; the sources and its railway station say Mirjan"

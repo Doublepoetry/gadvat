@@ -1,0 +1,98 @@
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - url: 'https://www.karnataka.com/bangalore/savandurga-fort/'
+    quote: 'this fort was first built in 1543 by Samantha Raya, an officer under the Vijayanagar Empire'
+  - url: 'https://en.wikipedia.org/wiki/Magadi'
+    quote: 'in return for his fortification of Savandurga'
+History:
+  - url: 'https://en.wikipedia.org/wiki/Savandurga'
+    quote: 'The earliest record of the name of the hill is from 1340 AD by Hoysala Ballala III'
+  - url: 'https://en.wikipedia.org/wiki/Magadi'
+    quote: 'who had appointed Samanta Raya to manage the affairs of the district that Magadi was a part of'
+  - url: 'https://www.karnataka.com/bangalore/savandurga-fort/'
+    quote: 'Around 1570, the chief of Bangalore acquired the fort and the Magadi region'
+  - url: 'https://en.wikipedia.org/wiki/Savandurga'
+    quote: 'This was the secondary capital of the Magadi rulers such as Kempegowda'
+  - url: 'https://www.karnataka.com/bangalore/savandurga-fort/'
+    quote: 'The fort was taken by Mysore in 1728. During the time of Hyder Ali, the fort prison was located among the hills'
+  - url: 'https://en.wikipedia.org/wiki/Siege_of_Savendroog'
+    quote: 'in December 1791, during the Third Anglo-Mysore War'
+  - url: 'https://www.karnataka.com/bangalore/savandurga-fort/'
+    quote: 'Lord Cornwallis captured the fort in 1791, but it was later abandoned'
+  - url: 'https://karnatakatravel.blogspot.com/2021/10/basavanadurga-lower-fort-of-savandurga.html'
+    quote: 'The wall running from east to west is about 950 meters'
+  - url: 'https://karnatakatravel.blogspot.com/2021/10/basavanadurga-lower-fort-of-savandurga.html'
+    quote: 'the lower half is dressed stones upon which sits a rammed earth wall'
+  - url: 'https://karnatakatravel.blogspot.com/2018/10/bili-gudda-savandurga.html'
+    quote: 'Savandurga fort can be divided into three parts- Karigudda, Biligudda and Basavana Durga'
+  - url: 'https://karnatakatravel.blogspot.com/2021/10/nandi-and-hanuman-of-savandurga.html'
+    quote: 'its fortifications which are spread over the two hills (Biligudda and Karigudda)'
+  - url: 'https://karnatakatravel.blogspot.com/2021/10/nandi-and-hanuman-of-savandurga.html'
+    quote: 'Nandi Mantapa standing at the summit of Karigudda'
+'Water / On the way, none':
+  - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
+    checked: '2026-12-30'
+Best months:
+  - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
+    checked: '2026-12-30'
+Guide / Needed:
+  - url: 'https://www.outlooktraveller.com/News/karnataka-makes-certified-nature-guides-mandatory-for-all-official-trekking-routes'
+    checked: '2026-12-30'
+  - url: 'https://www.wanderophile.com/post/karnataka-trekking-permits'
+    checked: '2026-12-30'
+Rules and closures / Fee:
+  - url: 'https://www.wanderophile.com/post/karnataka-trekking-permits'
+    checked: '2026-12-30'
+Rules and closures / Permit:
+  - url: 'https://www.wanderophile.com/post/karnataka-trekking-permits'
+    checked: '2026-12-30'
+Rules and closures / Closure:
+  - url: 'https://aranyavihaara.karnataka.gov.in/'
+    checked: '2026-12-30'
+Rules and closures / Hours:
+  - url: 'https://www.wanderophile.com/post/karnataka-trekking-permits'
+    checked: '2026-12-30'
+Food / At the base:
+  - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
+    checked: '2026-12-30'
+  - url: 'https://www.karnataka.com/bangalore/savandurga-fort/'
+    checked: '2026-12-30'
+Food / On top:
+  - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
+    checked: '2026-12-30'
+'Stay / On top, none':
+  - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
+    checked: '2026-12-30'
+How to reach / By road:
+  - url: 'https://www.karnataka.com/bangalore/savandurga-trek/'
+    checked: '2026-12-30'
+  - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
+    checked: '2026-12-30'
+Airport:
+  - url: 'https://www.karnataka.com/bangalore/savandurga-trek/'
+    checked: '2026-12-30'
+  - url: 'https://www.indianetzone.com/savandurga_fort'
+    checked: '2026-12-30'
+Other walking times / Time in the sources:
+  - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
+    checked: '2026-12-30'
+Where sources disagree / Rope:
+  - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
+    checked: '2026-12-30'
+  - url: 'https://www.karnataka.com/bangalore/savandurga-fort/'
+    checked: '2026-12-30'
+  - url: 'https://www.trawell.in/karnataka/bangalore/savandurga-hills'
+    checked: '2026-12-30'
+Where sources disagree / How to reach:
+  - url: 'https://twinsontoes.com/savandurga-hiking-guide/'
+    checked: '2026-12-30'
+  - url: 'https://www.karnataka.com/bangalore/savandurga-fort/'
+    checked: '2026-12-30'
+Where sources disagree / Railway station:
+  - url: 'https://www.karnataka.com/bangalore/savandurga-trek/'
+    checked: '2026-12-30'
+  - url: 'https://www.karnataka.com/bangalore/savandurga-fort/'
+    checked: '2026-12-30'
+  - url: 'https://www.indianetzone.com/savandurga_fort'
+    checked: '2026-12-30'

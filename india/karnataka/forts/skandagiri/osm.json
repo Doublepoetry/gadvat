@@ -1,0 +1,69 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [13.41716, 77.68322],
+  "osm": "node/447879872"
+ },
+ "around": {
+  "village": {
+   "name": "Suddahalli",
+   "mr": null,
+   "m": 1270,
+   "dir": "SE"
+  },
+  "onFort": [
+   {
+    "name": "Old Temple",
+    "mr": null,
+    "kind": "Ruins",
+    "ll": [77.68322, 13.41716]
+   },
+   {
+    "name": "Kalawara Betta",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [77.68267, 13.41726]
+   }
+  ],
+  "pathsKm": 6.1,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Nandi",
+   "osm": "node/6071994601",
+   "km": 5
+  },
+  "airport": {
+   "name": "Kempegowda International Airport",
+   "hi": "केम्पेगोडा अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BLR",
+   "osm": "way/252746837",
+   "km": 25
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [77.6835, 13.41753],
+   "ele": 1450,
+   "match": "name"
+  },
+  "ways": [
+   "kalavara"
+  ],
+  "flags": []
+ },
+ "address": {
+  "historic": "Old Temple",
+  "road": "NH69",
+  "hamlet": "Gollahalli",
+  "village": "Nallakadirenahalli",
+  "county": "Chikkaballapura taluk",
+  "state_district": "Chikkaballapura",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "postcode": "561211",
+  "country": "India",
+  "country_code": "in"
+ }
+}

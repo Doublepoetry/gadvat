@@ -1,0 +1,60 @@
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - url: 'https://en.wikipedia.org/wiki/Reis_Magos'
+    quote: 'was erected in 1551 to protect the narrowest point at the mouth of the Mandovi estuary. It was enlarged subsequently on different occasions and finally re-erected in 1707'
+History:
+  - url: 'https://en.wikipedia.org/wiki/Reis_Magos'
+    quote: '"Reis Magos" is the Portuguese name for the Three Wise Men from the Bible'
+  - url: 'https://goa-tourism.com/fort/reis-magos-fort/'
+    quote: 'The first incarnation of this fort was a military outpost, built in 1493 by the Adil Shahi Sultanate of Bijapur'
+  - url: 'https://web.archive.org/web/2023/https://hpip.org/en/Heritage/Details/1917'
+    quote: 'during the government of Viceroy Afonso de Noronha (1551-54), a new riverside fortification was built on the same site'
+  - url: 'https://web.archive.org/web/2023/https://hpip.org/en/Heritage/Details/1917'
+    quote: 'From 1589 on the Reis Magos Fort was subject to various improvements. New bastions and a platform at shore level were built'
+  - url: 'https://web.archive.org/web/2023/https://hpip.org/en/Heritage/Details/1917'
+    quote: 'The construction work lasted until 1605'
+  - url: 'https://web.archive.org/web/2023/https://hpip.org/en/Heritage/Details/1917'
+    quote: 'eventually of little use for defending the Mandovi bar against incursions from Dutch vessels'
+  - url: 'https://goa-tourism.com/fort/reis-magos-fort/'
+    quote: 'initially used to house Viceroys and other dignitaries who were arriving from or departing to Portugal'
+  - url: 'https://goa-tourism.com/fort/reis-magos-fort/'
+    quote: 'Boasting an arsenal of 33 cannons of various sizes'
+  - url: 'https://web.archive.org/web/2023/https://hpip.org/en/Heritage/Details/1917'
+    quote: 'In 1741 the Aguada and Reis Magos forts resisted an incursion by Bhonsle forces'
+  - url: 'https://en.wikipedia.org/wiki/Reis_Magos'
+    quote: 'From 1900, it lost its defensive role and was used as a jail and was finally abandoned in 1993'
+  - url: 'https://en.wikipedia.org/wiki/Reis_Magos'
+    quote: 'Restoration work on the fort began in 2008 with the funds being provided by the UK-based Helen Hamlyn Trust, INTACH'
+  - url: 'https://goa-tourism.com/fort/reis-magos-fort/'
+    quote: 'The fort now serves as a cultural centre'
+  - url: 'https://goa-tourism.com/fort/reis-magos-fort/'
+    quote: 'has a wealth of underground rooms and passages'
+Water / On top:
+  - url: 'https://reismagosfortgoa.com/'
+    checked: '2026-12-30'
+Rules and closures / Fee:
+  - url: 'https://goadiaries.in/goa-forts-timings-entry-fees/'
+    checked: '2026-12-30'
+Rules and closures / Hours:
+  - url: 'https://goa-tourism.com/fort/reis-magos-fort/'
+    checked: '2026-12-30'
+  - url: 'https://goadiaries.in/goa-forts-timings-entry-fees/'
+    checked: '2026-12-30'
+Rules and closures / Rule:
+  - url: 'https://goadiaries.in/goa-forts-timings-entry-fees/'
+    checked: '2026-12-30'
+How to reach / By bus:
+  - url: 'https://reismagosfortgoa.com/'
+    checked: '2026-12-30'
+How to reach / By road:
+  - url: 'https://www.trawell.in/goa/panjim/reis-magos-fort'
+    checked: '2026-12-30'
+Railway station:
+  - url: 'https://www.trawell.in/goa/panjim/reis-magos-fort'
+    checked: '2026-12-30'
+Airport:
+  - url: 'https://reismagosfortgoa.com/'
+    checked: '2026-12-30'
+place.yaml / summit:
+  - note: "The highest ground within 250 m is in the woods above the fort; the pin, on the fort on imagery, is the top"

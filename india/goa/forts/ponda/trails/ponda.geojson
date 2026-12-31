@@ -1,0 +1,42 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Ponda",
+     "mr": "फोंडा",
+     "ll": [73.98906, 15.41278],
+     "ele": 89,
+     "away": 2270
+    },
+    "km": 0,
+    "climb": 6,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [89, 95],
+    "bus": {
+     "name": "Mardol",
+     "mr": null,
+     "km": 3.6
+    },
+    "rail": {
+     "name": "Verna",
+     "mr": null,
+     "km": 10.5
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [73.98906, 15.41278],
+     [73.98938, 15.41278],
+     [73.98936, 15.41272]
+    ]
+   }
+  }
+ ]
+}

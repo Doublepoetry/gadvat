@@ -1,0 +1,56 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Kalaburagi",
+     "mr": "गुलबर्गा",
+     "ll": [76.83272, 17.34173],
+     "ele": 468,
+     "away": 1200
+    },
+    "km": 0.1,
+    "climb": 13,
+    "min": 0,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [468, 469],
+    "toTop": [
+     [76.83207, 17.34192],
+     [76.83068, 17.34275]
+    ],
+    "bus": {
+     "name": "Super Market Bus Stand",
+     "mr": null,
+     "km": 0.4
+    },
+    "rail": {
+     "name": "Kalaburagi Junction",
+     "mr": null,
+     "km": 3.1
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [76.83272, 17.34173],
+     [76.83207, 17.34192]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "gate",
+    "at": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [76.83323, 17.34197]
+   }
+  }
+ ]
+}

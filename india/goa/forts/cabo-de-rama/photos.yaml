@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Cabo de Rama Entrance.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Cabo_de_Rama_Entrance.jpg/1280px-Cabo_de_Rama_Entrance.jpg"
+  width: 1280
+  height: 858
+  credit: "Trinidade"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Cabo_de_Rama_Entrance.jpg"
+  taken: "2016-04"
+- file: "Cabo Da Rama.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Cabo_Da_Rama.jpg/1280px-Cabo_Da_Rama.jpg"
+  width: 1280
+  height: 960
+  credit: "Bonnybedi"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Cabo_Da_Rama.jpg"
+  taken: "2018-09"
+- file: "Cabo da Rama 839.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Cabo_da_Rama_839.jpg/1280px-Cabo_da_Rama_839.jpg"
+  width: 1280
+  height: 960
+  credit: "Klaus Nahr from Germany"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Cabo_da_Rama_839.jpg"
+  taken: "2006-02"
+- file: "Cabo da Rama 843.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Cabo_da_Rama_843.jpg/1280px-Cabo_da_Rama_843.jpg"
+  width: 1280
+  height: 960
+  credit: "Klaus Nahr from Germany"
+  license: "CC BY-SA 2.0"
+  licenseCode: "cc-by-sa-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Cabo_da_Rama_843.jpg"
+  taken: "2006-02"
+- file: "Church at Cabo da Rama (5371170489).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Church_at_Cabo_da_Rama_%285371170489%29.jpg/1280px-Church_at_Cabo_da_Rama_%285371170489%29.jpg"
+  width: 1280
+  height: 857
+  credit: "Selmer van Alten from Rotterdam, Netherlands"
+  license: "CC BY 2.0"
+  licenseCode: "cc-by-2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/2.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Church_at_Cabo_da_Rama_(5371170489).jpg"
+  taken: "2011-01"

@@ -1,0 +1,86 @@
+---
+name: Shivagange Fort
+also called: ['ಶಿವಗಂಗೆ ಕೋಟೆ', 'Shivaganga', 'Sivaganga', 'Dakshina Kashi', 'Kakudgiri']
+type: Hill Fort
+district: Bengaluru North
+region: South Karnataka
+built: Fortified by Shivappa Nayaka
+---
+
+# Shivagange Fort
+
+A temple hill with rock-cut steps, and only ruins left of its fort
+
+## Associated with
+
+Kempe Gowda of Magadi; Hoysala queen Shantala
+
+## History
+
+Come here for the temples and the climb rather than for ramparts. Shivagange was holy ground long before it was a fort: it was a Jain place under the Gangas and the Hoysalas, and the Hoysala queen Shantala is believed to have fasted to death here in 1131. Later it became a great Shiva pilgrimage, called the Kashi of the South. A chief named Shivappa Nayaka fortified the hill; the usual date is the 16th century. Kempe Gowda of Magadi, the founder of Bengaluru, improved the defences and kept part of his treasure inside them. The spot shown as his treasury is within the Gangadhareshwara temple. Those fortifications are now in ruins, and one page places the remains low down, close to the temple near the foot. What stands and is in use is the pilgrim hill: two cave temples, of Gangadhareshwara and Honnamma Devi, sacred pools, and a Nandi carved on a high rock. The steps, many cut into the stone, climb towards a summit at 1,368 metres, with railings on the steepest stretches. The shrine is protected under a state law of 1962.
+
+## In short
+
+- Stay: None at the temple, no camping
+- Rules and closures: No permit; hilltop temple shuts at 4
+- How to reach: Bus to Dobbaspet, then bus or taxi
+
+## Best months
+
+- November to February: Winter suits the climb best; the rock is slippery in the rains and very hot in summer.
+
+## Guide
+
+- Not needed: No guide is needed; the way to the top is marked and busy with pilgrims.
+
+## Rules and closures
+
+- Fee: Parking at the foot costs 40 rupees for a two-wheeler and 100 for a car.
+- Permit: No permit or advance booking is needed to climb.
+- Hours: The temple at the foot is open from 6 in the morning to 7 in the evening; the cave temple shuts at 6, the hilltop one around 4.
+
+## Food
+
+- At the base: Small shops at the foot sell snacks and drinks; there is no proper restaurant close by.
+- On top: Stalls along the climb and near the top sell water, juice, fruit and snacks.
+
+## Stay
+
+- At the base, none: There is nowhere to stay beside the temple; most people come for the day.
+- On top, none: Camping on the hill is forbidden.
+
+## How to reach
+
+- By bus: Take a bus from Bengaluru to Dobbaspet, about 8 km from the hill, then another bus or a taxi.
+- By road: The hill is 50 km from Bengaluru's main bus station and 7 km off the Bengaluru–Tumakuru highway.
+
+## Railway station
+
+- Dobbaspet has the closest railway station; autorickshaws go from there to the hill.
+
+## Airport
+
+- Kempegowda International Airport at Devanahalli is 55 km away.
+
+## Other walking times
+
+- Time in the sources: 2 to 3 hours, one way. From the foot of the steps to the summit takes 2 to 3 hours, and about one hour back down.
+
+## Photos
+
+- Shivagange From Foot Hills.JPG: The hill seen from its foot
+  - Shows: Steep grey rock peak rising above green scrub and trees under a cloudy sky
+- Sivaganga hills climbing - Top 2.jpg: The last steps to the Nandi, between railings
+  - Shows: People climbing steep steps with yellow railings up a boulder topped by a dark stone bull
+- Shivagange Architecture 1.JPG: Pillared shelter beside an old wall on the slope
+  - Shows: Small four-pillared stone pavilion on sloping rock beside a wall with a rounded crest
+- Shivagange.JPG: Footholds cut in the bare rock on the way up
+  - Shows: Pillared stone pavilion and tall column on a bare rock slope with a line of cut steps
+- Open mantapa with Yali pillars and minor shrines on Shivagange hill beside the Gavi Gangadhareshwara temple.jpg: Carved hall beside the Gangadhareshwara cave temple
+  - Shows: Stone courtyard with richly carved pillars on the right and a row of small shrines behind
+
+## Not found yet
+
+- Water
+- Rope
+- Mobile signal

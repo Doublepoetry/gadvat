@@ -1,0 +1,91 @@
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - url: 'https://en.wikisource.org/wiki/Page:The_Imperial_Gazetteer_of_India_-_Volume_10_(2nd_edition).pdf/204'
+    quote: 'but the extensive works whose ruins now crown the summit were constructed by Haidar Ali'
+  - url: 'https://chikkaballapur.nic.in/en/tourist-place/nandi-hills/'
+    quote: 'He and his father Haider Ali expanded the existing fort, built by local feudatory chieftains, into twin forts'
+History:
+  - url: 'https://en.wikisource.org/wiki/Page:The_Imperial_Gazetteer_of_India_-_Volume_10_(2nd_edition).pdf/204'
+    quote: 'It is protected by a double line of ramparts'
+  - url: 'https://en.wikisource.org/wiki/Page:The_Imperial_Gazetteer_of_India_-_Volume_10_(2nd_edition).pdf/204'
+    quote: 'The sides are precipitous, except on the west, where the defences had been strengthened by a triple line of ramparts'
+  - url: 'https://en.wikisource.org/wiki/Page:The_Imperial_Gazetteer_of_India_-_Volume_10_(2nd_edition).pdf/204'
+    quote: 'after a bombardment of 21 days, two breaches were reported practicable'
+  - url: 'https://en.wikisource.org/wiki/Page:The_Imperial_Gazetteer_of_India_-_Volume_10_(2nd_edition).pdf/204'
+    quote: 'The storming party was headed by General Medows in person, and the assault was delivered by clear moonlight on the morning of the 19th October'
+  - url: 'https://en.wikisource.org/wiki/Page:The_Imperial_Gazetteer_of_India_-_Volume_10_(2nd_edition).pdf/204'
+    quote: 'chiefly struck by stones rolled down from above'
+  - url: 'https://en.wikisource.org/wiki/Page:The_Imperial_Gazetteer_of_India_-_Volume_10_(2nd_edition).pdf/204'
+    quote: 'The large house on the summit was erected by Sir Mark Cubbon'
+  - url: 'https://chikkaballapur.nic.in/en/tourist-place/nandi-hills/'
+    quote: 'was the summer retreat of Tipu Sultan'
+  - url: 'https://en.wikipedia.org/wiki/Nandi_Hills,_India'
+    quote: 'The second SAARC summit was held at Nandi Hills in 1986'
+  - url: 'https://karnatakatravel.blogspot.com/2013/02/nandidurga-nandi-hills-fort.html'
+    quote: 'This is the inner gateway, its quite narrow, designed for security reasons'
+  - url: 'https://karnatakatravel.blogspot.com/2013/02/nandidurga-nandi-hills-fort.html'
+    quote: 'The brick and mortar structure is built on the fort wall itself with a gateway below. Tipu lodge is not open to public'
+  - url: 'https://karnatakatourism.org/en/attractions/nandi-hills/'
+    quote: 'Another historic attraction is Amrita Sarovar, an old water reservoir built to supply water to the hill fort'
+Best months:
+  - url: 'https://karnatakatourism.org/en/attractions/nandi-hills/'
+    checked: '2026-12-30'
+Rules and closures / Fee:
+  - url: 'https://karnatakatourism.org/en/attractions/nandi-hills/'
+    checked: '2026-12-30'
+  - url: 'https://goplanready.com/nandi-hills-entry-fee/'
+    checked: '2026-12-30'
+Rules and closures / Fee (2):
+  - url: 'https://karnatakatourism.org/en/attractions/nandi-hills/'
+    checked: '2026-12-30'
+Rules and closures / Permit:
+  - url: 'https://twinsontoes.com/nandi-hills-bangalore/'
+    checked: '2026-12-30'
+  - url: 'https://goplanready.com/nandi-hills-entry-fee/'
+    checked: '2026-12-30'
+Rules and closures / Closure:
+  - url: 'https://www.deccanherald.com/india/karnataka/prior-permission-mandatory-for-dj-at-resorts-homestays-sp-4271701'
+    checked: '2026-12-30'
+  - url: 'https://www.siasat.com/new-year-ban-tourists-barred-from-nandi-hills-for-22-hours-3610372/'
+    checked: '2026-12-30'
+  - url: 'https://goplanready.com/nandi-hills-entry-fee/'
+    checked: '2026-12-30'
+Rules and closures / Hours:
+  - url: 'https://karnatakatourism.org/en/attractions/nandi-hills/'
+    checked: '2026-12-30'
+Rules and closures / Rule:
+  - url: 'https://twinsontoes.com/nandi-hills-bangalore/'
+    checked: '2026-12-30'
+Food / On top:
+  - url: 'https://twinsontoes.com/nandi-hills-bangalore/'
+    checked: '2026-12-30'
+  - url: 'https://goplanready.com/nandi-hills-entry-fee/'
+    checked: '2026-12-30'
+Stay / At the base:
+  - url: 'https://karnatakatourism.org/en/attractions/nandi-hills/'
+    checked: '2026-12-30'
+Stay / On top:
+  - url: 'https://twinsontoes.com/nandi-hills-bangalore/'
+    checked: '2026-12-30'
+How to reach / By bus:
+  - url: 'https://twinsontoes.com/nandi-hills-bangalore/'
+    checked: '2026-12-30'
+How to reach / By road:
+  - url: 'https://karnatakatourism.org/en/attractions/nandi-hills/'
+    checked: '2026-12-30'
+  - url: 'https://twinsontoes.com/nandi-hills-bangalore/'
+    checked: '2026-12-30'
+Railway station:
+  - url: 'https://karnatakatourism.org/en/attractions/nandi-hills/'
+    checked: '2026-12-30'
+  - url: 'https://goplanready.com/nandi-hills-entry-fee/'
+    checked: '2026-12-30'
+Airport:
+  - url: 'https://chikkaballapur.nic.in/en/tourist-place/nandi-hills/'
+    checked: '2026-12-30'
+Other walking times / Time in the sources:
+  - url: 'https://twinsontoes.com/nandi-hills-bangalore/'
+    checked: '2026-12-30'
+place.yaml / skipRoutesAt:
+  - note: "A straight line between two points on the hilltop, not a way up"

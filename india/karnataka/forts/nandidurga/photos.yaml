@@ -1,0 +1,41 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "N.W. view of Nandydroog (North West view of Nandy Droog) (cropped).jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/N.W._view_of_Nandydroog_%28North_West_view_of_Nandy_Droog%29_%28cropped%29.jpg/1280px-N.W._view_of_Nandydroog_%28North_West_view_of_Nandy_Droog%29_%28cropped%29.jpg"
+  width: 1280
+  height: 926
+  credit: "John William Edy / After Robert Hyde Colebrooke / After James Caldwell"
+  license: "Public domain"
+  licenseCode: "pd"
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:N.W._view_of_Nandydroog_(North_West_view_of_Nandy_Droog)_(cropped).jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:N.W._view_of_Nandydroog_(North_West_view_of_Nandy_Droog)_(cropped).jpg"
+- file: "Nandi Hills Trekking Path.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Nandi_Hills_Trekking_Path.jpg/1280px-Nandi_Hills_Trekking_Path.jpg"
+  width: 1280
+  height: 960
+  credit: "Wise Droid"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Nandi_Hills_Trekking_Path.jpg"
+  taken: "2016-07"
+- file: "Nandi at Nandi Hills-1.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nandi_at_Nandi_Hills-1.jpg/1280px-Nandi_at_Nandi_Hills-1.jpg"
+  width: 1280
+  height: 587
+  credit: "Aranyaparva"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Nandi_at_Nandi_Hills-1.jpg"
+  taken: "2020-07"
+- file: "Nehru Nilaya @ Nandi Hills.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Nehru_Nilaya_%40_Nandi_Hills.jpg/1280px-Nehru_Nilaya_%40_Nandi_Hills.jpg"
+  width: 1280
+  height: 832
+  credit: "Vipul ji"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Nehru_Nilaya_@_Nandi_Hills.jpg"
+  taken: "2012-11"

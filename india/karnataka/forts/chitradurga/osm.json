@@ -1,0 +1,109 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [14.21557, 76.39571],
+  "osm": "way/502086036"
+ },
+ "around": {
+  "village": {
+   "name": "Malappanahatti",
+   "mr": null,
+   "m": 2460,
+   "dir": "W"
+  },
+  "bus": {
+   "name": "Chitradurga KSRTC Bus Station",
+   "mr": null,
+   "m": 1270,
+   "dir": "N"
+  },
+  "onFort": [
+   {
+    "name": "Hidambeshwara Temple",
+    "mr": null,
+    "kind": "Archaeological site",
+    "ll": [76.39574, 14.21563]
+   },
+   {
+    "name": "Ekanatheshwari Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [76.39522, 14.21608]
+   },
+   {
+    "name": "Mint and Palegar Office",
+    "mr": null,
+    "kind": "Archaeological site",
+    "ll": [76.39425, 14.21544]
+   },
+   {
+    "name": "Aane Ganesha Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [76.3969, 14.21653]
+   },
+   {
+    "name": "Sampige Siddeshwara Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [76.39566, 14.21401]
+   },
+   {
+    "name": "Thangi Honda",
+    "mr": null,
+    "kind": "Tank",
+    "ll": [76.39341, 14.215]
+   },
+   {
+    "name": "Akka Honda",
+    "mr": null,
+    "kind": "Tank",
+    "ll": [76.3935, 14.21465]
+   },
+   {
+    "name": "Obbavana Kindi",
+    "mr": null,
+    "kind": "Archaeological site",
+    "ll": [76.39247, 14.21578]
+   }
+  ],
+  "pathsKm": 11.8,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Chitradurga",
+   "osm": "node/659537076",
+   "km": 2
+  },
+  "airport": {
+   "name": "Shivamogga Airport",
+   "iata": "RQY",
+   "osm": "way/1022328797",
+   "km": 93
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [76.39488, 14.21363],
+   "ele": 880,
+   "match": "pin"
+  },
+  "ways": [
+   "chitradurga"
+  ],
+  "flags": []
+ },
+ "address": {
+  "historic": "Hidambeshwara Temple",
+  "road": "Chitradurga Fort",
+  "city": "Chitradurga",
+  "county": "Chitradurga taluku",
+  "state_district": "Chitradurga",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "postcode": "577501",
+  "country": "India",
+  "country_code": "in"
+ }
+}

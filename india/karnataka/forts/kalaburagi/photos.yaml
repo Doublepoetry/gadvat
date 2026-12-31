@@ -1,0 +1,52 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Gulbarga Fort Entry.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Gulbarga_Fort_Entry.jpg/1280px-Gulbarga_Fort_Entry.jpg"
+  width: 1280
+  height: 960
+  credit: "Naidugari Jayanna"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Gulbarga_Fort_Entry.jpg"
+  taken: "2015-01"
+- file: "Balahissar of Gulbarga Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Balahissar_of_Gulbarga_Fort.jpg/1280px-Balahissar_of_Gulbarga_Fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Naidugari Jayanna"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Balahissar_of_Gulbarga_Fort.jpg"
+  taken: "2015-01"
+- file: "Fort Wall of Gulbarga Fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Fort_Wall_of_Gulbarga_Fort.jpg/1280px-Fort_Wall_of_Gulbarga_Fort.jpg"
+  width: 1280
+  height: 960
+  credit: "Naidugari Jayanna"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fort_Wall_of_Gulbarga_Fort.jpg"
+  taken: "2015-01"
+- file: "Gulbarga Jama Mosque in Kalaburgi, Karnataka 13.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Gulbarga_Jama_Mosque_in_Kalaburgi%2C_Karnataka_13.jpg/1280px-Gulbarga_Jama_Mosque_in_Kalaburgi%2C_Karnataka_13.jpg"
+  width: 1280
+  height: 559
+  credit: "Pinakpani"
+  license: "CC BY 4.0"
+  licenseCode: "cc-by-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Gulbarga_Jama_Mosque_in_Kalaburgi,_Karnataka_13.jpg"
+  taken: "2025-10"
+- file: "Cannon-I at Balahisar of Gulbarga fort.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Cannon-I_at_Balahisar_of_Gulbarga_fort.jpg/1280px-Cannon-I_at_Balahisar_of_Gulbarga_fort.jpg"
+  width: 1280
+  height: 1700
+  credit: "Kiranpawar3210"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Cannon-I_at_Balahisar_of_Gulbarga_fort.jpg"
+  taken: "2025-01"

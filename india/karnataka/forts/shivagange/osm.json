@@ -1,0 +1,74 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [13.16952, 77.22279],
+  "osm": "node/11593407710"
+ },
+ "around": {
+  "village": {
+   "name": "Shivagange",
+   "mr": null,
+   "m": 1150,
+   "dir": "NE"
+  },
+  "onFort": [
+   {
+    "name": "Shivagange Betta",
+    "mr": null,
+    "kind": "Peak",
+    "ll": [77.22279, 13.16952]
+   },
+   {
+    "name": "Shivagange Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [77.22294, 13.16924]
+   },
+   {
+    "name": "Shiva Parvathi Statue",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [77.22266, 13.17112]
+   }
+  ],
+  "pathsKm": 10.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Dobaspet",
+   "osm": "node/6087895168",
+   "km": 8
+  },
+  "airport": {
+   "name": "Kempegowda International Airport",
+   "hi": "केम्पेगोडा अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BLR",
+   "osm": "way/252746837",
+   "km": 52
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [77.22334, 13.16952],
+   "ele": 1368,
+   "match": "wikidata"
+  },
+  "ways": [
+   "shivagange"
+  ],
+  "flags": []
+ },
+ "address": {
+  "road": "Shivagange trek",
+  "city_district": "Shivagange",
+  "village": "Shivagange",
+  "county": "Nelamangala taluk",
+  "state_district": "Bengaluru North",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "postcode": "562111",
+  "country": "India",
+  "country_code": "in"
+ }
+}

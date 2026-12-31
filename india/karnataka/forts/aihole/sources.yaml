@@ -1,0 +1,51 @@
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+built:
+  - url: 'https://en.wikipedia.org/wiki/Aihole'
+    quote: 'Aihole was fortified by Late Chalukya kings in the 11th and 12th centuries, in an approximate circle.'
+History:
+  - url: 'https://en.wikipedia.org/wiki/Aihole'
+    quote: 'The Meguti Jain temple is on the level-topped Meguti hill, surrounded by the Aihole fort'
+  - url: 'https://www.deccanherald.com/amp/story/india/karnataka/portals-another-world-2176169'
+    quote: 'for all the way till 634-635 AD, when Ravikirti had the temple built'
+  - url: 'https://en.wikipedia.org/wiki/Aihole'
+    quote: 'Aihole served as a hub of Hindu temple arts in this period with guild of artisans and merchants'
+  - url: 'https://en.wikipedia.org/wiki/Aihole'
+    quote: 'at Talikota , Aihole became a part of the Adil Shahi rule from Bijapur'
+  - url: 'https://karnatakatravel.blogspot.com/2011/06/aihole-fort-and-meguthi-temple.html'
+    quote: 'The fort walls are restored recently, stones packed with mud. The wall is not very high, at places its barely 10 feet.'
+  - url: 'https://karnatakatravel.blogspot.com/2026/06/aihole-trip-of-aug-2023.html'
+    quote: 'Out thro the gateway, we get the stairs which goes down to the two tiered Buddhist Chaitya.'
+  - url: 'https://www.trawell.in/karnataka/aihole/meguti-jain-temple'
+    quote: 'The hill is supposed to be the site of Aihole Fort, but except the walls, none of the structures survive today.'
+  - url: 'https://www.deccanherald.com/amp/story/india/karnataka/portals-another-world-2176169'
+    quote: 'A stone’s throw from here are dozens of dolmens or megalithic monuments.'
+  - url: 'https://www.trawell.in/karnataka/aihole/meguti-jain-temple'
+    quote: 'One can have a panoramic view of the entire Aihole village and all the monuments of Aihole from the hilltop.'
+Best months:
+  - url: 'https://karnatakatourism.org/en/destinations/aihole/'
+    checked: '2026-12-30'
+Food / At the base:
+  - url: 'https://karnatakatravel.blogspot.com/2026/06/aihole-trip-of-aug-2023.html'
+    checked: '2026-12-30'
+Stay / At the base:
+  - url: 'https://karnatakatravel.blogspot.com/2026/06/aihole-trip-of-aug-2023.html'
+    checked: '2026-12-30'
+Stay / At the base (2):
+  - url: 'https://karnatakatourism.org/en/destinations/aihole/'
+    checked: '2026-12-30'
+How to reach / By bus:
+  - url: 'https://maverickbird.com/india/south/karnataka/badami-travel-guide-and-tips/'
+    checked: '2026-12-30'
+How to reach / By bus (2):
+  - url: 'https://www.trawell.in/karnataka/aihole/meguti-jain-temple'
+    checked: '2026-12-30'
+How to reach / By road:
+  - url: 'https://karnatakatourism.org/en/destinations/badami/'
+    checked: '2026-12-30'
+Railway station:
+  - url: 'https://karnatakatourism.org/en/destinations/aihole/'
+    checked: '2026-12-30'
+Airport:
+  - url: 'https://karnatakatourism.org/en/destinations/aihole/'
+    checked: '2026-12-30'

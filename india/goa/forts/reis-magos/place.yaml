@@ -1,0 +1,12 @@
+# For the scripts: the number, map points and OpenStreetMap ids. What a person reads is in README.md.
+id: '326'
+kind: 'fort'
+notable: false
+location: [15.49663, 73.8089]
+locationAccuracy: 'close'
+wikidata: 'Q10283654'
+wikipedia: 'https://en.wikipedia.org/wiki/Reis_Magos'
+commons: 'Fort Reis Magos (Goa)'
+summit: 'pin'
+plan:
+  outline: 'way/194550880'

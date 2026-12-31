@@ -1,0 +1,103 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [16.01736, 75.88407],
+  "osm": "way/705368853"
+ },
+ "around": {
+  "village": {
+   "name": "Kyadigeri",
+   "mr": null,
+   "m": 1350,
+   "dir": "SE"
+  },
+  "onFort": [
+   {
+    "name": "Meguti Temple",
+    "mr": null,
+    "kind": "Jain temple",
+    "ll": [75.88407, 16.01736]
+   },
+   {
+    "name": "Chaityalaya",
+    "mr": null,
+    "kind": "Place of worship",
+    "ll": [75.88422, 16.01772]
+   },
+   {
+    "name": "Pushkarini",
+    "mr": null,
+    "kind": "Tank",
+    "ll": [75.88427, 16.01901]
+   },
+   {
+    "name": "Trimbakeshwar Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [75.88249, 16.01838]
+   },
+   {
+    "name": "Mallikarjuna Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [75.88417, 16.01925]
+   },
+   {
+    "name": "Huchchappayana Matha",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [75.8814, 16.01713]
+   },
+   {
+    "name": "Kunti Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [75.88153, 16.01829]
+   },
+   {
+    "name": "Chakra Gudi",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [75.88137, 16.01942]
+   }
+  ],
+  "pathsKm": 3.6,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Guledgudda Road",
+   "osm": "node/655264344",
+   "km": 21
+  },
+  "airport": {
+   "name": "Hubballi Airport",
+   "iata": "HBX",
+   "osm": "way/353329026",
+   "km": 113
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [75.8849, 16.01625],
+   "ele": 556,
+   "match": "pin"
+  },
+  "ways": [
+   "kalligudda"
+  ],
+  "flags": []
+ },
+ "address": {
+  "amenity": "Meguti temple",
+  "road": "SH133",
+  "village": "Kalligudda",
+  "county": "Hunagunda taluku",
+  "state_district": "Bagalkote",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "postcode": "587124",
+  "country": "India",
+  "country_code": "in"
+ }
+}

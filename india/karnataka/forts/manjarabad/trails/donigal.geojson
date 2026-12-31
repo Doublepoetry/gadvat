@@ -1,0 +1,36 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "direct",
+    "start": {
+     "name": "Donigal",
+     "mr": null,
+     "ll": [75.75763, 12.91873],
+     "ele": 990,
+     "away": 360
+    },
+    "km": 0.2,
+    "climb": 48,
+    "min": 10,
+    "grade": "easy",
+    "roadNearTop": true,
+    "profile": [ 990, 1028, 1038 ],
+    "rail": {
+     "name": "Donigal",
+     "mr": null,
+     "km": 2.9
+    }
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [75.75763, 12.91873],
+     [75.75836, 12.91735]
+    ]
+   }
+  }
+ ]
+}

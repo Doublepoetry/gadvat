@@ -1,0 +1,12 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Aihole temple placed at the top.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Aihole_temple_placed_at_the_top.jpg/1280px-Aihole_temple_placed_at_the_top.jpg"
+  width: 1280
+  height: 1707
+  credit: "Santosh A Soudi"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Aihole_temple_placed_at_the_top.jpg"
+  taken: "2017-04"

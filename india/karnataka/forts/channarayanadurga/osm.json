@@ -1,0 +1,51 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Channarayanadurga",
+   "mr": null,
+   "m": 900,
+   "dir": "S"
+  },
+  "pathsKm": 5,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Tumakuru",
+   "hi": "तुमकुर",
+   "osm": "node/853131485",
+   "km": 31
+  },
+  "airport": {
+   "name": "Kempegowda International Airport",
+   "hi": "केम्पेगोडा अंतर्राष्ट्रीय विमानक्षेत्र",
+   "iata": "BLR",
+   "osm": "way/252746837",
+   "km": 70
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [77.20839, 13.59774],
+   "ele": 1123,
+   "match": "name"
+  },
+  "ways": [
+   "channarayanadurga"
+  ],
+  "flags": []
+ },
+ "address": {
+  "road": "SH3",
+  "hamlet": "Biradenahalli",
+  "village": "Tumbadi",
+  "county": "Madhugiri taluk",
+  "state_district": "Tumakuru",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "postcode": "572129",
+  "country": "India",
+  "country_code": "in"
+ }
+}

@@ -1,0 +1,38 @@
+# Where each line of README.md was read. The key is the heading and the label there; "(2)" is the second line with that label.
+# With a day: a page the line stands on. Without one: a note on how we settled it.
+History:
+  - url: 'https://www.electronic-city.in/travel/bengaluru/begur-fort-temple.php'
+    quote: 'was an important centre for business, vedic learning and administration of the Ganga, Chola and subsequent dynasties'
+  - url: 'https://www.livehistoryindia.com/story/amazing-india/the-hidden-forts-of-bengaluru'
+    quote: 'Also discovered here was an inscription from 890 CE'
+  - url: 'https://www.livehistoryindia.com/story/amazing-india/the-hidden-forts-of-bengaluru'
+    quote: 'This is the earliest known reference to a place called Bengaluru'
+  - url: 'https://www.livehistoryindia.com/story/amazing-india/the-hidden-forts-of-bengaluru'
+    quote: 'Nagattara’s daughter Tondabbe ended her life through the Jain custom of Sallekhana'
+  - url: 'https://www.electronic-city.in/travel/bengaluru/begur-fort-temple.php'
+    quote: 'When the Gangas were defeated by Rajendra Chola I , Begur saw the gradual decline of Jain settlement'
+  - url: 'https://www.livehistoryindia.com/story/amazing-india/the-hidden-forts-of-bengaluru'
+    quote: 'Begur Fort is said to be 400 years old, but little research has been done on the fort'
+  - url: 'https://www.fortsofkarnataka.com/Fort/Begur/'
+    quote: 'It is said to be around 1000 years old'
+  - url: 'https://www.fortsofkarnataka.com/Fort/Begur/'
+    quote: 'It has neither bastions nor does it offer a commanding view of the country side'
+  - url: 'https://www.fortsofkarnataka.com/Fort/Begur/'
+    quote: 'The fort has one entrance which has a gateway made of stone pillars. The pillars have some sculptures made on it'
+  - url: 'https://touringwithpk.com/begur-fort/'
+    quote: 'originally had a circular boundary built with stone slabs and mud walls until 19 th century CE'
+  - url: 'https://www.livehistoryindia.com/story/amazing-india/the-hidden-forts-of-bengaluru'
+    quote: 'The entrance is through a stone gateway to the northeast. Inside are two temples dedicated to Kashi Vishwanath and Krishna'
+  - url: 'https://lakshmisharath.com/begur-which-gives-bangalore-a-piece-of-its-history/'
+    quote: 'shares its compound wall with chaotic constructions'
+Water / On top:
+  - url: 'https://www.livehistoryindia.com/story/amazing-india/the-hidden-forts-of-bengaluru'
+    checked: '2026-12-30'
+How to reach / By bus:
+  - url: 'https://en.wikipedia.org/wiki/Begur,_Bengaluru'
+    checked: '2026-12-30'
+How to reach / By road:
+  - url: 'https://www.electronic-city.in/travel/bengaluru/begur-fort-temple.php'
+    checked: '2026-12-30'
+place.yaml / startNames:
+  - note: "OSM maps Vittasandra nearest the start, 2.6 km off; every source places the fort in Begur"

@@ -1,0 +1,85 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "around": {
+  "village": {
+   "name": "Kavaledurga",
+   "mr": null,
+   "m": 890,
+   "dir": "E"
+  },
+  "pathsKm": 2.9,
+  "pathToTop": true,
+  "outline": [
+   [75.12026, 13.72112],
+   [75.11807, 13.72137],
+   [75.11681, 13.7209],
+   [75.11632, 13.71952],
+   [75.11667, 13.71799],
+   [75.11766, 13.71766],
+   [75.12007, 13.71772],
+   [75.12166, 13.7173],
+   [75.12356, 13.71727],
+   [75.12473, 13.71761],
+   [75.12529, 13.71841],
+   [75.12529, 13.71948],
+   [75.12511, 13.72043],
+   [75.12468, 13.7209],
+   [75.12294, 13.72112],
+   [75.12126, 13.72102],
+   [75.12026, 13.72112]
+  ],
+  "plan": {
+   "tier": "outline",
+   "areas": [
+    {
+     "k": "ruins",
+     "ring": [
+      [75.12155, 13.71937],
+      [75.12146, 13.71907],
+      [75.12161, 13.71902],
+      [75.1217, 13.71933],
+      [75.12155, 13.71937]
+     ]
+    }
+   ],
+   "dots": [],
+   "unnamed": {}
+  }
+ },
+ "nearest": {
+  "station": {
+   "name": "Arasalu",
+   "osm": "node/1368274364",
+   "km": 37
+  },
+  "airport": {
+   "name": "Shivamogga Airport",
+   "iata": "RQY",
+   "osm": "way/1022328797",
+   "km": 56
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [75.11705, 13.71975],
+   "ele": 922,
+   "match": "wikidata"
+  },
+  "ways": [
+   "kavaledurga"
+  ],
+  "flags": []
+ },
+ "address": {
+  "historic": "Kavaledurga Fort",
+  "road": "Kundapura-Shimoga Road",
+  "hamlet": "Honnakotige",
+  "village": "Horani",
+  "county": "Tirthahalli taluk",
+  "state_district": "Shimoga",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "country": "India",
+  "country_code": "in"
+ }
+}

@@ -1,0 +1,32 @@
+# From Wikimedia Commons, by npm run commons:sync. Do not edit: the list, the captions and what
+# each shows are in README.md.
+- file: "Savandurga Hill 01.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Savandurga_Hill_01.jpg/1280px-Savandurga_Hill_01.jpg"
+  width: 1280
+  height: 855
+  credit: "Pravega"
+  license: "CC BY-SA 4.0"
+  licenseCode: "cc-by-sa-4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Savandurga_Hill_01.jpg"
+  taken: "2023-02"
+- file: "SavanDurga MandapAtTop.JPG"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/SavanDurga_MandapAtTop.JPG/1280px-SavanDurga_MandapAtTop.JPG"
+  width: 1280
+  height: 960
+  credit: "Vinod Murali"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:SavanDurga_MandapAtTop.JPG"
+  taken: "2009-07"
+- file: "Savana Durga.jpg"
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Savana_Durga.jpg/1280px-Savana_Durga.jpg"
+  width: 1280
+  height: 852
+  credit: "Pavithrah"
+  license: "CC BY-SA 3.0"
+  licenseCode: "cc-by-sa-3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Savana_Durga.jpg"
+  taken: "2010-07"

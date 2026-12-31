@@ -1,0 +1,110 @@
+{
+ "licence": "OpenStreetMap contributors, ODbL 1.0",
+ "location": {
+  "coordinates": [15.9224, 75.68401],
+  "osm": "way/1134286593"
+ },
+ "around": {
+  "village": {
+   "name": "Badami",
+   "mr": null,
+   "m": 410,
+   "dir": "SW"
+  },
+  "bus": {
+   "name": "Badami Bus Station",
+   "mr": null,
+   "m": 570,
+   "dir": "W"
+  },
+  "onFort": [
+   {
+    "name": "Upper Shivalaya",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [75.68399, 15.92241]
+   },
+   {
+    "name": "Lower Shivalaya",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [75.68327, 15.92164]
+   },
+   {
+    "name": "Hazrat Sayyada Badshah Rahmatullahi Alaihi Dargah",
+    "mr": null,
+    "kind": "Tomb",
+    "ll": [75.68509, 15.92259]
+   },
+   {
+    "name": "Kappe Arabatta Shilashasana",
+    "mr": null,
+    "kind": "Ruins",
+    "ll": [75.68584, 15.92217]
+   },
+   {
+    "name": "Yellamma Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [75.68435, 15.91955]
+   },
+   {
+    "name": "Upper Bhoothanatha Temple",
+    "mr": null,
+    "kind": "Temple",
+    "ll": [75.68707, 15.92141]
+   },
+   {
+    "name": "Agasthya Lake",
+    "mr": null,
+    "kind": "Water",
+    "ll": [75.68665, 15.92017]
+   },
+   {
+    "name": "Jamia Masjid",
+    "mr": null,
+    "kind": "Mosque",
+    "ll": [75.68417, 15.91881]
+   }
+  ],
+  "pathsKm": 17.4,
+  "pathToTop": true
+ },
+ "nearest": {
+  "station": {
+   "name": "Badami",
+   "osm": "way/785411472",
+   "km": 4
+  },
+  "airport": {
+   "name": "Hubballi Airport",
+   "iata": "HBX",
+   "osm": "way/353329026",
+   "km": 90
+  }
+ },
+ "trail": {
+  "top": {
+   "ll": [75.68429, 15.92296],
+   "ele": 640,
+   "match": "pin"
+  },
+  "ways": [
+   "badami"
+  ],
+  "flags": []
+ },
+ "address": {
+  "amenity": "Upper Shivalaya",
+  "road": "Station Road",
+  "neighbourhood": "Agastya Tirtha",
+  "town": "Badami",
+  "county": "Badami taluku",
+  "state_district": "Bagalkote",
+  "state": "Karnataka",
+  "ISO3166-2-lvl4": "IN-KA",
+  "postcode": "587201",
+  "country": "India",
+  "country_code": "in"
+ }
+}
