@@ -17,7 +17,7 @@ Gowda chiefs, Haidar Ali, Madhavrao, Tipu Sultan
 
 ## History
 
-The whole hill of Madhugiri is one rock, and its top is 3,935 feet above the sea. A local chief, Raja Hire Gowda, is said to have founded the town and the first fort, which had walls of mud. Springs on the hill gave the garrison water. About 1678 the army of the Mysuru king besieged the place for a year and carried off the ruling family. In the next century Haidar Ali made the fort far stronger, and most of the great walls date from his time. He kept the captive queen of Bednur here from 1763. The Maratha leader Madhavrao took the fort in 1767 and held it for seven years, until Tipu Sultan drove him out. Tipu renamed the town Fattehabad, the city of victory. In 1791 a Maratha army surrounded the fort for five months but could not take it. A line of gates still leads up the rock, among them the Antaralada, Diddi and Mysuru gates. Higher up are round domed stores for grain and oil, broken barracks, and the Gopalakrishna temple, which no longer has an idol.
+The whole hill of Madhugiri is one rock, and its top is 3,935 feet above the sea. A local chief, Raja Hire Gowda, is said to have founded the town and the first fort, which had walls of mud. Springs on the hill gave the garrison water. About 1678 the army of the Mysuru king besieged the place for a year and carried off the ruling family. In the next century Haidar Ali made the fort far stronger, and most of the great walls date from his time. He kept the captive queen of Bednur here from 1763. The Maratha leader Madhavrao took the fort in 1767, and the Marathas held it for seven years, until Tipu Sultan drove them out. Tipu renamed the town Fattehabad, the city of victory. In 1791 a Maratha army surrounded the fort for five months but could not take it. A line of gates still leads up the rock, among them the Antaralada, Diddi and Mysuru gates. Higher up are round domed stores for grain and oil, broken barracks, and the Gopalakrishna temple, which no longer has an idol.
 
 ## In short
 
@@ -72,6 +72,10 @@ The whole hill of Madhugiri is one rock, and its top is 3,935 feet above the sea
 ## Mobile signal
 
 - Airtel and Jio phones work from the foot to the summit.
+
+## Ways up
+
+- Grade: hard
 
 ## Photos
 

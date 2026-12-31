@@ -7,4 +7,4 @@ the climb, and is for one way, or the whole of a loop or a crossing.
 
 | Way | From | To | Length | Climb | Time | Grade |
 | --- | --- | --- | --- | --- | --- | --- |
-| [madhugiri](trails/madhugiri.geojson) | Madhugiri | the top | 1.6 km | 428 m | 1 h | moderate |
+| [madhugiri](trails/madhugiri.geojson) | Madhugiri | the top | 1.6 km | 428 m | 1 h | hard |

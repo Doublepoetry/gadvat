@@ -61,6 +61,10 @@ The rock appears under the name Savandi in a Hoysala record of 1340. Two hills f
 
 - Kempegowda International Airport at Bengaluru is the closest, about 90 km away.
 
+## Ways up
+
+- Grade: hard
+
 ## Other walking times
 
 - Time in the sources: 1 to 2 hours, one way. From the Narasimha temple at the foot to the summit takes 1 to 2 hours; the way down up to an hour.

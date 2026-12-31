@@ -73,6 +73,10 @@ A chief of Madhugiri built this fort on a great dome of rock around the middle o
 
 - Airtel and Jio phones work all the way to the top.
 
+## Ways up
+
+- Grade: moderate
+
 ## Other walking times
 
 - Time in the sources: 1 to 2 hours, one way. Going from the foot to the summit takes about 1 to 2 hours.

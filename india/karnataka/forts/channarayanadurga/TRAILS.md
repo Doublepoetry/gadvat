@@ -7,4 +7,4 @@ the climb, and is for one way, or the whole of a loop or a crossing.
 
 | Way | From | To | Length | Climb | Time | Grade |
 | --- | --- | --- | --- | --- | --- | --- |
-| [channarayanadurga](trails/channarayanadurga.geojson) | Channarayanadurga | the top | 1 km | 270 m | 40 min | easy |
+| [channarayanadurga](trails/channarayanadurga.geojson) | Channarayanadurga | the top | 1 km | 270 m | 40 min | moderate |

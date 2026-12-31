@@ -7,4 +7,4 @@ the climb, and is for one way, or the whole of a loop or a crossing.
 
 | Way | From | To | Length | Climb | Time | Grade |
 | --- | --- | --- | --- | --- | --- | --- |
-| [savandurga](trails/savandurga.geojson) | Savandurga | the top | 1.9 km | 368 m | 1 h | moderate |
+| [savandurga](trails/savandurga.geojson) | Savandurga | the top | 1.9 km | 368 m | 1 h | hard |

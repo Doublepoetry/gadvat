@@ -85,6 +85,16 @@ Airport:
 Mobile signal:
   - url: 'https://twinsontoes.com/madhugiri-fort-hiking-guide/'
     checked: '2026-12-30'
+Ways up / Grade:
+  - url: 'https://twinsontoes.com/madhugiri-fort-hiking-guide/'
+    checked: '2026-12-31'
+  - url: 'https://karnatakatourism.org/en/experiences/madhugiri-trek-ascent-to-a-thrilling-affair/'
+    checked: '2026-12-31'
+  - note: 'above half way a steep wall is climbed on the hands beside a vertical drop, without railings'
+  - site: twinsontoes.com
+    quote: 'This short 50m wall is steep and has a vertical drop on your right.'
+  - site: karnatakatourism.org
+    quote: 'It’s raw, exposed, and vertically intense.'
 Where sources disagree / Other walking times:
   - url: 'https://tumkur.nic.in/en/tourist-place/madhugiri/'
     checked: '2026-12-30'
